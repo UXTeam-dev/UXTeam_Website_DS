@@ -43,7 +43,7 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 | `uxt-h3-sm` | anywhere | pages/homepage.html, pages/what-we-do.html, pages/white-label.html +8 |
 | `uxt-heading` | anywhere | global/footer-global.html, pages/homepage.html, pages/what-we-do.html +14 |
 | `uxt-home` | anywhere | pages/homepage.html, pages/what-we-do.html, pages/white-label.html +1 |
-| `uxt-label` | anywhere | global/footer-global.html |
+| `uxt-label` | anywhere | global/footer-global.html, pages/white-label.html, partials/sections/wl-compare.html |
 | `uxt-link` | anywhere | not used yet |
 | `uxt-link-navy` | anywhere | not used yet |
 | `uxt-p` | anywhere | pages/homepage.html, pages/what-we-do.html, pages/white-label.html +20 |
@@ -202,7 +202,7 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 | `uxt-cta-success` | anywhere | global/footer-global.html |
 | `uxt-cta-success-icon` | anywhere | global/footer-global.html |
 | `uxt-h2` | anywhere | global/footer-global.html, pages/homepage.html, pages/what-we-do.html +14 |
-| `uxt-label` | anywhere | global/footer-global.html |
+| `uxt-label` | anywhere | global/footer-global.html, pages/white-label.html, partials/sections/wl-compare.html |
 | `uxt-p` | anywhere | pages/homepage.html, pages/what-we-do.html, pages/white-label.html +20 |
 
 ## PART F: October 2026 enhancements. Original styles kept unchanged.
@@ -502,6 +502,7 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 | `uxt-h3-sm` | anywhere | pages/homepage.html, pages/what-we-do.html, pages/white-label.html +8 |
 | `uxt-heading` | anywhere | global/footer-global.html, pages/homepage.html, pages/what-we-do.html +14 |
 | `uxt-hero` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, pages/white-label.html +2 |
+| `uxt-label` | anywhere | global/footer-global.html, pages/white-label.html, partials/sections/wl-compare.html |
 | `uxt-p` | anywhere | pages/homepage.html, pages/what-we-do.html, pages/white-label.html +20 |
 | `uxt-step-icon` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, pages/white-label.html +1 |
 | `uxt-wl` | anywhere | pages/white-label.html |

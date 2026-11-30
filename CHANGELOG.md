@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.7.0 · 30 Nov 2026
+
+- White label comparison table back to the approved demo look, as asked with a screenshot: row titles in Manrope SemiBold 16 Navy (`uxt-label`, was Besley), no border around the UXTeam column (Navy head, Mist column, radius 8). "What matters" stays in Besley. PART U of `uxteam-site.css` and the page markup (`th` class) changed: hand over both files.
+
 ## 2.6.0 · 26 Nov 2026
 
 **New CSS goes straight into `uxteam-site.css`.** Changes to a page's styles are made in that page's own PART (PART U for White label); a new page adds a new PART at the end (next V). No separate part files to approve and merge later. The developers' PARTs A to S and their page files are still never changed.
