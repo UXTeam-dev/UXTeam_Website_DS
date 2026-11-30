@@ -22,9 +22,11 @@
    Text uses the Part B classes (uxt-h1, uxt-h2, uxt-h3, uxt-h3-sm, uxt-p,
    uxt-label, uxt-accent, uxt-subheading); the dark hero, buttons and FAQ
    accordion are the homepage ones (Part C, G, H). New here: the four
-   route cards over the hero fade, Follow UXTeam and the message form on
-   the Warm Glow band, the founder panel (the booking card look of Part E
-   and L), the office clocks on the Deep Navy band, and the one column FAQ.
+   route cards with gradient icon tiles over the hero fade, the "Other
+   ways to talk to us" band (message form and social cards), the founder
+   panel (the booking card look of Part E and L), the centred office
+   clocks on the Deep Navy band, and the one column FAQ.
+   Figma: "Contact Us · v3 · Review (as built + changes)", 2866:1138.
    ===================================================================== */
 
 /* ---------- Shared on this page ---------- */
@@ -37,18 +39,9 @@
     color: var(--uxt-color-navy) !important;
 }
 
-/* Left aligned heading for the two halves of the Connect band */
-.uxt-contact .uxt-contact-head {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 10px;
-    margin-bottom: 40px;
-}
-
 /* ---------- 1. Hero (homepage dark hero, extra room for the cards) ---------- */
 .uxt-contact .uxt-contact-hero {
-    padding: 100px 0 230px;
+    padding: 100px 0 210px;
 }
 
 .uxt-contact .uxt-contact-hero .uxt-subheading {
@@ -60,8 +53,9 @@
     margin-bottom: 0 !important;
 }
 
-/* ---------- 2. Routes: four cards over the hero fade ---------- */
-/* .uxt-full hides overflow; the cards rise 130px into the hero fade */
+/* ---------- 2. Routes: four cards over the hero fade (Figma Routes · V4) ---------- */
+/* .uxt-full hides overflow; the cards rise 130px into the hero fade and
+   sit 80px under the hero text, 120px above the next section (Figma) */
 .uxt-contact .uxt-contact-routes {
     position: relative;
     z-index: 1;
@@ -76,11 +70,12 @@
     margin-top: -130px;
 }
 
+/* Card: white, Steel line, radius 8, padding 36; icon tile then text */
 .uxt-contact .uxt-contact-route {
     display: flex;
-    flex-direction: column;
     align-items: flex-start;
-    padding: 40px 40px 36px;
+    gap: 24px;
+    padding: 36px;
     background: #ffffff;
     border: 1px solid var(--uxt-color-border);
     border-radius: 8px;
@@ -93,81 +88,146 @@
     border-color: var(--uxt-color-navy);
 }
 
-.uxt-contact .uxt-contact-route-num {
+/* 64px tile, Sky to Peach, Navy 32px Phosphor icon */
+.uxt-contact .uxt-contact-route-icon {
+    display: flex;
+    flex: 0 0 64px;
+    align-items: center;
+    justify-content: center;
+    width: 64px;
+    height: 64px;
+    color: var(--uxt-color-navy);
+    background: linear-gradient(135deg, #a9fbff 14.644%, #fedfba 85.356%);
+    border-radius: 8px;
+}
+
+.uxt-contact .uxt-contact-route-icon svg {
     display: block;
-    margin-bottom: 18px !important;
-    font-variant-numeric: lining-nums tabular-nums;
+    width: 32px;
+    height: 32px;
+}
+
+.uxt-contact .uxt-contact-route-text {
+    display: flex;
+    flex: 1 1 auto;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    min-width: 0;
 }
 
 .uxt-contact .uxt-contact-route-title {
     display: block;
-    margin-bottom: 10px !important;
     color: var(--uxt-color-navy) !important;
 }
 
-.uxt-contact .uxt-contact-route .uxt-p {
-    margin: 0 0 28px !important;
+.uxt-contact .uxt-contact-route-text .uxt-p {
+    display: block;
+    margin: 0 !important;
 }
 
 .uxt-contact .uxt-contact-route .uxt-button {
-    margin-top: auto;
+    margin-top: 12px;
 }
 
-/* ---------- 3. Connect: Warm Glow band, follow list and message form ---------- */
+/* ---------- 3. Connect: write to us and reach us on social (white) ---------- */
 .uxt-contact .uxt-contact-connect {
-    padding: 100px 0 120px;
-    background: radial-gradient(70% 60% at 50% 100%, rgba(255, 252, 192, 0.9) 0%, rgba(237, 253, 255, 0.6) 55%, rgba(255, 255, 255, 0) 100%), #ffffff;
+    padding: 80px 0;
+    background: #ffffff;
 }
 
+.uxt-contact .uxt-contact-connect .uxt-heading {
+    margin-bottom: 64px;
+}
+
+/* Two halves: 613px form column and the social column, 56px apart */
 .uxt-contact .uxt-contact-connect-grid {
     display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-    gap: 72px;
+    grid-template-columns: minmax(0, 613fr) minmax(0, 531fr);
+    gap: 56px;
     align-items: start;
 }
 
+.uxt-contact .uxt-contact-connect-col {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    min-width: 0;
+}
+
+.uxt-contact .uxt-contact-connect-title {
+    margin: 0 !important;
+    color: var(--uxt-color-navy) !important;
+}
+
+/* Social: two cards stacked, each with its own Steel line */
 .uxt-contact .uxt-contact-social-list {
-    border-top: 1px solid var(--uxt-color-border);
+    display: flex;
+    flex-direction: column;
 }
 
 .uxt-contact .uxt-contact-social {
     display: flex;
     align-items: center;
-    justify-content: space-between;
-    gap: 24px;
-    padding: 28px 0;
-    border-bottom: 1px solid var(--uxt-color-border);
+    gap: 20px;
+    padding: 28px;
+    background: #ffffff;
+    border: 1px solid var(--uxt-color-border);
+    border-radius: 8px;
     text-decoration: none;
+    transition: border-color 0.3s ease;
+}
+
+.uxt-contact .uxt-contact-social:hover,
+.uxt-contact .uxt-contact-social:focus-visible {
+    border-color: var(--uxt-color-navy);
+}
+
+/* Footer style icon: 40px circle, Ink line, 20px logo */
+.uxt-contact .uxt-contact-social-icon {
+    display: flex;
+    flex: 0 0 40px;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    color: #0d1315;
+    border: 1px solid #0d1315;
+    border-radius: 100px;
+}
+
+.uxt-contact .uxt-contact-social-icon svg {
+    display: block;
+    width: 20px;
+    height: 20px;
 }
 
 .uxt-contact .uxt-contact-social-text {
     display: flex;
+    flex: 1 1 auto;
     flex-direction: column;
     gap: 4px;
+    min-width: 0;
 }
 
 .uxt-contact .uxt-contact-social-text .uxt-h3-sm {
     color: var(--uxt-color-navy) !important;
 }
 
+.uxt-contact .uxt-contact-social-text .uxt-p {
+    margin: 0 !important;
+}
+
 .uxt-contact .uxt-contact-social .uxt-button {
     flex: none;
 }
 
-/* Message form card: white, Steel line, radius 8 */
+/* Message form card: white, Steel line, radius 8, padding 48 */
 .uxt-contact .uxt-contact-message {
     padding: 48px;
     background: #ffffff;
     border: 1px solid var(--uxt-color-border);
     border-radius: 8px;
-}
-
-.uxt-contact .uxt-contact-message .uxt-contact-head {
-    margin-bottom: 32px;
-}
-
-.uxt-contact .uxt-contact-message-title {
-    color: var(--uxt-color-navy) !important;
 }
 
 .uxt-contact .uxt-contact-message-form {
@@ -184,9 +244,10 @@
     resize: vertical;
 }
 
+/* 8px over the 16px gap (beats the 25px of button.uxt-button-primary) */
 .uxt-contact .uxt-contact-message-form .uxt-button {
     align-self: flex-start;
-    margin-top: 8px;
+    margin-top: 8px !important;
 }
 
 .uxt-contact .uxt-contact-message-sent {
@@ -428,8 +489,8 @@
 }
 
 /* ---------- 5. Locations: Deep Navy band, offices with a live clock ---------- */
-/* Deep Navy (as the homepage services band); cards have no fill and a
-   peach stroke, as the service cards on that band */
+/* Deep Navy (as the homepage services band); three centred columns with
+   no card line (Figma "Where to find us · Dark · No strokes, centred") */
 .uxt-contact .uxt-contact-find {
     padding: 120px 0;
     background: linear-gradient(180deg, #0d1315 0%, rgba(10, 27, 51, 0.9) 98.24%);
@@ -444,13 +505,11 @@
 .uxt-contact .uxt-contact-office {
     display: flex;
     flex-direction: column;
-    align-items: flex-start;
-    padding: 32px 32px 36px;
-    border: 1px solid var(--uxt-color-peach);
-    border-radius: 8px;
+    align-items: center;
+    text-align: center;
 }
 
-/* Analogue clock on dark: white rim and hands, peach marks at 12, 3, 6, 9 */
+/* Analogue clock on dark: white rim and hands, white marks at 12, 3, 6, 9 */
 .uxt-contact .uxt-contact-clock-face {
     display: block;
     width: 200px;
@@ -496,7 +555,7 @@
     fill: currentColor;
 }
 
-/* Time zone line: Besley, as the wireframe's small caps label */
+/* Time zone line: Besley 14, Peach, 12px above the city */
 .uxt-contact .uxt-contact-zone {
     margin: 0 0 12px !important;
     padding: 0 !important;
@@ -505,15 +564,15 @@
     font-size: 14px !important;
     line-height: 1.7 !important;
     letter-spacing: 0.08em;
+    text-transform: uppercase;
     color: var(--uxt-color-peach) !important;
 }
 
 .uxt-contact .uxt-contact-office .uxt-h3 {
-    margin-bottom: 16px !important;
+    margin: 0 0 16px !important;
 }
 
 .uxt-contact .uxt-contact-office-address {
-    flex: 1 1 auto;
     margin: 0 0 28px !important;
     font-style: normal;
     opacity: 0.85;
@@ -524,6 +583,11 @@
     padding: 120px 0 80px;
 }
 
+/* 60px under the title, as every section on this page (homepage FAQ: 70) */
+.uxt-contact .uxt-contact-faq .uxt-heading {
+    margin-bottom: 60px;
+}
+
 .uxt-contact .uxt-contact-faq .uxt-faq-list {
     max-width: 850px;
     margin: 0 auto;
@@ -531,21 +595,15 @@
     border-image: none !important;
 }
 
-.uxt-contact .uxt-contact-faq .uxt-faq-item:first-child > .uxt-faq-question {
-    padding-top: 0;
-}
-
-.uxt-contact .uxt-contact-faq .uxt-faq-item:last-child:not(.is-expanded) > .uxt-faq-question {
-    padding-bottom: 0;
+/* Items keep their 22px top and bottom room; no line under the last one
+   (Figma: 146px items, the last 145px) */
+.uxt-contact .uxt-contact-faq .uxt-faq-item:last-child {
+    border-bottom: 0 !important;
 }
 
 /* Answers run the full 850px width of the list (Figma) */
 .uxt-contact .uxt-contact-faq .uxt-faq-panel .uxt-p {
     padding-right: 0 !important;
-}
-
-.uxt-contact .uxt-contact-faq .uxt-faq-item:last-child .uxt-faq-panel .uxt-p {
-    padding-bottom: 0 !important;
 }
 
 /* Open answer sits 8px under its question, as in Figma */
@@ -583,12 +641,14 @@
 
 @media (max-width: 1024px) {
     .uxt-contact .uxt-contact-hero {
-        padding: 90px 0 210px;
+        padding: 90px 0 200px;
     }
     .uxt-contact .uxt-contact-routes {
         padding-bottom: 100px;
     }
-    .uxt-contact .uxt-contact-connect,
+    .uxt-contact .uxt-contact-connect {
+        padding: 72px 0;
+    }
     .uxt-contact .uxt-contact-book,
     .uxt-contact .uxt-contact-find {
         padding: 100px 0;
@@ -602,9 +662,6 @@
     .uxt-contact .uxt-contact-offices {
         gap: 20px;
     }
-    .uxt-contact .uxt-contact-office {
-        padding: 28px 24px 32px;
-    }
     .uxt-contact .uxt-contact-clock-face {
         width: 160px;
         height: 160px;
@@ -614,11 +671,12 @@
 /* Tablet: panel stacks (as the booking card on tablet), Connect stacks */
 @media (max-width: 999px) {
     .uxt-contact .uxt-contact-route {
-        padding: 32px 28px 28px;
+        padding: 28px;
+        gap: 20px;
     }
     .uxt-contact .uxt-contact-connect-grid {
         grid-template-columns: 1fr;
-        gap: 64px;
+        gap: 56px;
     }
     .uxt-contact .uxt-contact-panel {
         display: block;
@@ -683,18 +741,7 @@
     }
     .uxt-contact .uxt-contact-offices {
         grid-template-columns: 1fr;
-        gap: 24px;
-    }
-    .uxt-contact .uxt-contact-office {
-        display: grid;
-        grid-template-columns: 160px 1fr;
-        grid-template-rows: auto auto 1fr auto;
-        column-gap: 40px;
-        padding: 32px;
-    }
-    .uxt-contact .uxt-contact-clock-face {
-        grid-row: 1 / -1;
-        margin: 0;
+        gap: 64px;
     }
 }
 
@@ -708,12 +755,18 @@
         margin-top: -100px;
     }
     .uxt-contact .uxt-contact-route {
-        padding: 28px 24px 24px;
+        flex-direction: column;
+        padding: 24px;
     }
     .uxt-contact .uxt-contact-routes {
         padding-bottom: 72px;
     }
-    .uxt-contact .uxt-contact-connect,
+    .uxt-contact .uxt-contact-connect {
+        padding: 56px 0;
+    }
+    .uxt-contact .uxt-contact-connect .uxt-heading {
+        margin-bottom: 40px;
+    }
     .uxt-contact .uxt-contact-book,
     .uxt-contact .uxt-contact-find {
         padding: 72px 0;
@@ -724,11 +777,12 @@
     .uxt-contact .uxt-heading {
         margin-bottom: 36px;
     }
-    .uxt-contact .uxt-contact-head {
-        margin-bottom: 28px;
+    .uxt-contact .uxt-contact-connect-col {
+        gap: 24px;
     }
     .uxt-contact .uxt-contact-social {
-        padding: 22px 0;
+        gap: 16px;
+        padding: 20px;
     }
     .uxt-contact .uxt-contact-message {
         padding: 32px 20px;
@@ -757,14 +811,13 @@
     .uxt-contact .uxt-contact-panel-head {
         margin-bottom: 32px !important;
     }
-    .uxt-contact .uxt-contact-office {
-        display: flex;
-        padding: 28px 24px;
+    .uxt-contact .uxt-contact-offices {
+        gap: 56px;
     }
     .uxt-contact .uxt-contact-clock-face {
         width: 180px;
         height: 180px;
-        margin: 0 0 28px;
+        margin-bottom: 28px;
     }
 }
 
@@ -772,7 +825,8 @@
     .uxt-contact .uxt-contact-faq .uxt-faq-item > .uxt-faq-question {
         transition: none;
     }
-    .uxt-contact .uxt-contact-route {
+    .uxt-contact .uxt-contact-route,
+    .uxt-contact .uxt-contact-social {
         transition: none;
     }
 }

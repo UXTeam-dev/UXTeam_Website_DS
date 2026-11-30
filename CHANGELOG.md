@@ -2,6 +2,14 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 3.2.0 · 30 Nov 2026
+
+Contact page built from Figma "Contact Us · v3 · Review (as built + changes)" (2866:1138), with its section spacing:
+- Hero and routes: the four cards now have a 64px Sky to Peach icon tile (Phosphor Light magnifying glass, handshake, microphone stage, briefcase) beside the title (H3 Small), line and link; no numbers. "Careers" is now "Work with us"; the email links read "Email connect@ux.team" and "Email careers@ux.team". Cards sit 80px under the hero text and 120px above the next section.
+- Connect (2867:1186): white band, 80px top and bottom. Eyebrow "Reach out", title "Other ways to talk to us" (64px above the columns). Left, "Write to us" over the message form card; right, "Reach us on social" over two stacked cards (/company/uxteam, /uxteam_studio) with the footer style circle icons. Replaces Follow UXTeam and the Warm Glow.
+- Where to find us (2873:9930): no card lines, each office centred; addresses on three lines.
+- FAQ (2868:1328): 60px under the title, 22px above and below each item, no line under the last one.
+
 ## 3.1.2 · 30 Nov 2026
 
 Contact page, Send us a message: placeholders as in the booking form ("John Anderson", "johna@agencywebsite.com"), and "Tell us a little about your product and what you'd like to improve." in the message box.

@@ -175,7 +175,6 @@
    "example": ".uxt-accent",
    "usedIn": [
     "global/footer-global.html",
-    "pages/contact.html",
     "pages/homepage.html",
     "pages/what-we-do.html",
     "partials/sections/approach-stats.html",
@@ -2684,8 +2683,8 @@
    "scope": ".uxt-home",
    "scopes": [
     ".uxt-about",
-    ".uxt-contact",
-    ".uxt-home"
+    ".uxt-home",
+    ".uxt-contact"
    ],
    "example": ".uxt-home .uxt-faq-item > .uxt-faq-question",
    "usedIn": [
@@ -2707,8 +2706,8 @@
    "scope": ".uxt-home",
    "scopes": [
     ".uxt-home",
-    ".uxt-contact",
-    ".uxt-about"
+    ".uxt-about",
+    ".uxt-contact"
    ],
    "example": ".uxt-home .uxt-faq-item > .uxt-faq-panel",
    "usedIn": [
@@ -5370,20 +5369,6 @@
     "pages/contact.html"
    ]
   },
-  "uxt-contact-head": {
-   "kind": "styled",
-   "sources": [
-    "PART W (new)"
-   ],
-   "scope": ".uxt-contact",
-   "scopes": [
-    ".uxt-contact"
-   ],
-   "example": ".uxt-contact .uxt-contact-head",
-   "usedIn": [
-    "pages/contact.html"
-   ]
-  },
   "uxt-contact-hero": {
    "kind": "styled",
    "sources": [
@@ -5440,7 +5425,7 @@
     "pages/contact.html"
    ]
   },
-  "uxt-contact-route-num": {
+  "uxt-contact-route-icon": {
    "kind": "styled",
    "sources": [
     "PART W (new)"
@@ -5449,7 +5434,21 @@
    "scopes": [
     ".uxt-contact"
    ],
-   "example": ".uxt-contact .uxt-contact-route-num",
+   "example": ".uxt-contact .uxt-contact-route-icon",
+   "usedIn": [
+    "pages/contact.html"
+   ]
+  },
+  "uxt-contact-route-text": {
+   "kind": "styled",
+   "sources": [
+    "PART W (new)"
+   ],
+   "scope": ".uxt-contact",
+   "scopes": [
+    ".uxt-contact"
+   ],
+   "example": ".uxt-contact .uxt-contact-route-text",
    "usedIn": [
     "pages/contact.html"
    ]
@@ -5496,6 +5495,34 @@
     "pages/contact.html"
    ]
   },
+  "uxt-contact-connect-col": {
+   "kind": "styled",
+   "sources": [
+    "PART W (new)"
+   ],
+   "scope": ".uxt-contact",
+   "scopes": [
+    ".uxt-contact"
+   ],
+   "example": ".uxt-contact .uxt-contact-connect-col",
+   "usedIn": [
+    "pages/contact.html"
+   ]
+  },
+  "uxt-contact-connect-title": {
+   "kind": "styled",
+   "sources": [
+    "PART W (new)"
+   ],
+   "scope": ".uxt-contact",
+   "scopes": [
+    ".uxt-contact"
+   ],
+   "example": ".uxt-contact .uxt-contact-connect-title",
+   "usedIn": [
+    "pages/contact.html"
+   ]
+  },
   "uxt-contact-social-list": {
    "kind": "styled",
    "sources": [
@@ -5520,6 +5547,20 @@
     ".uxt-contact"
    ],
    "example": ".uxt-contact .uxt-contact-social",
+   "usedIn": [
+    "pages/contact.html"
+   ]
+  },
+  "uxt-contact-social-icon": {
+   "kind": "styled",
+   "sources": [
+    "PART W (new)"
+   ],
+   "scope": ".uxt-contact",
+   "scopes": [
+    ".uxt-contact"
+   ],
+   "example": ".uxt-contact .uxt-contact-social-icon",
    "usedIn": [
     "pages/contact.html"
    ]
@@ -5552,20 +5593,6 @@
     "pages/contact.html"
    ]
   },
-  "uxt-contact-message-title": {
-   "kind": "styled",
-   "sources": [
-    "PART W (new)"
-   ],
-   "scope": ".uxt-contact",
-   "scopes": [
-    ".uxt-contact"
-   ],
-   "example": ".uxt-contact .uxt-contact-message-title",
-   "usedIn": [
-    "pages/contact.html"
-   ]
-  },
   "uxt-contact-message-form": {
    "kind": "styled",
    "sources": [
@@ -5589,7 +5616,7 @@
    "scopes": [
     ".uxt-contact"
    ],
-   "example": ".uxt-contact .uxt-contact-field textarea",
+   "example": ".uxt-contact .uxt-contact-message-form .uxt-contact-field textarea",
    "usedIn": [
     "pages/contact.html"
    ]
