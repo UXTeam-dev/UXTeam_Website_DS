@@ -2,6 +2,11 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.7.0 · 30 Nov 2026
+
+- Why choose UXTeam pillars: the drawn diagrams are replaced by the Round 3 graphics from Figma (working page "Why Choose UXTeam · Pillar graphics (working)", node 2898:718), built as HTML cards in PART T: AI first pass to a senior review with three ranked fixes; the agreed metric card with the approved VORO result (4.0% to 5.4%, 4-week homepage A/B test); the project team card (founder, senior designer, senior strategist, junior designer struck through). Each panel has one aria-label; the text inside is decorative. Old SVG diagram styles removed.
+- Note: these are simplified UI-style cards in an approach section (LLM.md 13.6 prefers no mockups there). Used at the person's request; agree with Chintan.
+
 ## 2.6.5 · 30 Nov 2026
 
 - Why choose UXTeam comparison: one plain line per UXTeam answer (the second Besley value line is removed, and its style).

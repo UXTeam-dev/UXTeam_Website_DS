@@ -94,30 +94,28 @@
     font-weight: 500 !important;
 }
 
-/* Diagram panel: Mist, radius 8, drawing in Navy 1.5 with one G4 shape */
+/* Graphic panel: Mist, radius 8. Each pillar shows one concrete moment as
+   simple HTML cards (white, Navy stroke, one Aqua to Peach accent). The text
+   inside is decorative; the panel carries one aria-label. */
 .uxt-choose .uxt-choose-diagram {
     flex: 0 0 auto;
     width: 518px;
     max-width: 100%;
+    min-height: 400px;
     display: flex;
-    flex-direction: column;
+    align-items: center;
     justify-content: center;
-    gap: 24px;
-    padding: 40px 24px 32px;
+    padding: 40px 32px;
     box-sizing: border-box;
     background: #f2f3f8;
     border-radius: 8px;
     color: var(--uxt-color-navy);
 }
 
-.uxt-choose .uxt-choose-diagram-art {
-    display: block;
+.uxt-choose .uxt-choose-scene {
+    display: flex;
+    justify-content: center;
     width: 100%;
-    height: auto;
-}
-
-.uxt-choose .uxt-choose-fill-white {
-    fill: #ffffff;
 }
 
 .uxt-choose .uxt-choose-stop-start {
@@ -128,8 +126,269 @@
     stop-color: #fedfba;
 }
 
+/* 1. AI first pass to senior review */
+.uxt-choose .uxt-choose-scene-flow {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    width: 100%;
+    max-width: 440px;
+}
 
+.uxt-choose .uxt-choose-mini {
+    flex: 1 1 0;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    padding: 16px;
+    background: #ffffff;
+    border: 1px solid #c1ccde;
+    border-radius: 10px;
+}
 
+.uxt-choose .uxt-choose-mini.uxt-choose-mini-lead {
+    flex-grow: 1.25;
+    gap: 12px;
+    padding: 18px;
+    border: 1.5px solid var(--uxt-color-navy);
+}
+
+.uxt-choose .uxt-choose-mini-label,
+.uxt-choose .uxt-choose-mini-title,
+.uxt-choose .uxt-choose-kpi-pill,
+.uxt-choose .uxt-choose-kpi-name,
+.uxt-choose .uxt-choose-kpi-source,
+.uxt-choose .uxt-choose-team-title,
+.uxt-choose .uxt-choose-team-member {
+    font-family: var(--uxt-font-manrope);
+    line-height: 1.3;
+}
+
+.uxt-choose .uxt-choose-mini-label {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--uxt-color-border);
+}
+
+.uxt-choose .uxt-choose-mini-title {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.uxt-choose .uxt-choose-mini-avatar {
+    flex: 0 0 22px;
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    border: 1.5px solid var(--uxt-color-navy);
+    background: linear-gradient(135deg, #a9fbff 0%, #fedfba 100%);
+    box-sizing: border-box;
+}
+
+.uxt-choose .uxt-choose-mini-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.uxt-choose .uxt-choose-mini-item::before {
+    content: "";
+    flex: 0 0 8px;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #c1ccde;
+}
+
+.uxt-choose .uxt-choose-mini-line {
+    display: block;
+    height: 6px;
+    width: 80%;
+    border-radius: 3px;
+    background: #c1ccde;
+}
+
+.uxt-choose .uxt-choose-mini-item:nth-child(odd) .uxt-choose-mini-line {
+    width: 64%;
+}
+
+.uxt-choose .uxt-choose-mini-item:nth-child(3n) .uxt-choose-mini-line {
+    width: 92%;
+}
+
+.uxt-choose .uxt-choose-mini-fix {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.uxt-choose .uxt-choose-mini-fix:nth-child(4) .uxt-choose-mini-line {
+    width: 64%;
+}
+
+.uxt-choose .uxt-choose-mini-fix.uxt-choose-mini-top {
+    padding: 8px 10px;
+    border-radius: 8px;
+    background: linear-gradient(135deg, #a9fbff 0%, #fedfba 100%);
+}
+
+.uxt-choose .uxt-choose-mini-top .uxt-choose-mini-line {
+    height: 7px;
+    width: 100%;
+    background: var(--uxt-color-navy);
+}
+
+.uxt-choose .uxt-choose-mini-num {
+    font-family: var(--uxt-font-besley);
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1;
+}
+
+.uxt-choose .uxt-choose-scene-arrow {
+    flex: 0 0 34px;
+    width: 34px;
+    height: 17px;
+}
+
+/* 2. The agreed metric */
+.uxt-choose .uxt-choose-kpi {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    width: 100%;
+    max-width: 340px;
+    padding: 22px 24px;
+    box-sizing: border-box;
+    background: #ffffff;
+    border: 1.5px solid var(--uxt-color-navy);
+    border-radius: 12px;
+}
+
+.uxt-choose .uxt-choose-kpi-top,
+.uxt-choose .uxt-choose-kpi-nums {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px 10px;
+}
+
+.uxt-choose .uxt-choose-kpi-nums {
+    flex-wrap: nowrap;
+}
+
+.uxt-choose .uxt-choose-kpi-pill {
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 600;
+    background: linear-gradient(135deg, #a9fbff 0%, #fedfba 100%);
+}
+
+.uxt-choose .uxt-choose-kpi-name {
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.uxt-choose .uxt-choose-kpi-before,
+.uxt-choose .uxt-choose-kpi-after {
+    font-family: var(--uxt-font-besley);
+    font-weight: 700;
+    line-height: 1;
+}
+
+.uxt-choose .uxt-choose-kpi-before {
+    font-size: 30px;
+    color: var(--uxt-color-border);
+}
+
+.uxt-choose .uxt-choose-kpi-after {
+    font-size: 42px;
+}
+
+.uxt-choose .uxt-choose-kpi-arrow {
+    width: 30px;
+    height: 16px;
+}
+
+.uxt-choose .uxt-choose-kpi-chart {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.uxt-choose .uxt-choose-kpi-launch {
+    stroke: var(--uxt-color-border);
+}
+
+.uxt-choose .uxt-choose-kpi-source {
+    font-size: 11px;
+    color: var(--uxt-color-border);
+}
+
+/* 3. The project team */
+.uxt-choose .uxt-choose-team {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 310px;
+    padding: 18px 22px;
+    box-sizing: border-box;
+    background: #ffffff;
+    border: 1.5px solid var(--uxt-color-navy);
+    border-radius: 12px;
+}
+
+.uxt-choose .uxt-choose-team-title {
+    padding-bottom: 6px;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.uxt-choose .uxt-choose-team-member {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 0;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.uxt-choose .uxt-choose-team-member + .uxt-choose-team-member {
+    border-top: 1px solid #c1ccde;
+}
+
+.uxt-choose .uxt-choose-team-avatar {
+    flex: 0 0 30px;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    border: 1.5px solid var(--uxt-color-navy);
+    box-sizing: border-box;
+    background: #ffffff;
+}
+
+.uxt-choose .uxt-choose-team-lead {
+    font-weight: 700;
+}
+
+.uxt-choose .uxt-choose-team-lead .uxt-choose-team-avatar {
+    background: linear-gradient(135deg, #a9fbff 0%, #fedfba 100%);
+}
+
+.uxt-choose .uxt-choose-team-out {
+    color: var(--uxt-color-border);
+    text-decoration: line-through;
+}
+
+.uxt-choose .uxt-choose-team-out .uxt-choose-team-avatar {
+    border-color: #c1ccde;
+    background: #f2f3f8;
+}
 
 .uxt-choose .uxt-choose-center {
     display: flex;
@@ -369,10 +628,6 @@
     .uxt-choose .uxt-choose-diagram {
         width: 100%;
     }
-    .uxt-choose .uxt-choose-diagram-art {
-        max-width: 480px;
-        margin: 0 auto;
-    }
     .uxt-choose .uxt-choose-pillar-title {
         font-size: 32px !important;
     }
@@ -424,7 +679,28 @@
         padding: 24px 20px;
     }
     .uxt-choose .uxt-choose-diagram {
-        padding: 24px 16px;
+        min-height: 0;
+        padding: 28px 16px;
+    }
+    .uxt-choose .uxt-choose-scene-flow {
+        gap: 8px;
+    }
+    .uxt-choose .uxt-choose-mini,
+    .uxt-choose .uxt-choose-mini.uxt-choose-mini-lead {
+        padding: 12px;
+    }
+    .uxt-choose .uxt-choose-scene-arrow {
+        flex-basis: 22px;
+        width: 22px;
+    }
+    .uxt-choose .uxt-choose-kpi {
+        padding: 18px;
+    }
+    .uxt-choose .uxt-choose-kpi-before {
+        font-size: 24px;
+    }
+    .uxt-choose .uxt-choose-kpi-after {
+        font-size: 34px;
     }
     .uxt-choose .uxt-choose-pillar-title {
         font-size: 26px !important;

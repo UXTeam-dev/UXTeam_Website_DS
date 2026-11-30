@@ -49,7 +49,7 @@ Markup lives in `src/pages/why-choose-uxteam.html`. Copy from there; move the st
 
 | Section | Classes to know |
 |---|---|
-| Pillar cards: label, title, one line, arrow points, drawn diagram on a Mist panel | `uxt-choose-pillar`, `uxt-choose-pillar-title`, `uxt-choose-points`, `uxt-choose-bullet`, `uxt-choose-diagram` |
+| Pillar cards: label, title, one line, arrow points, and an HTML graphic on a Mist panel (`uxt-choose-scene`: `uxt-choose-mini-*` review flow, `uxt-choose-kpi-*` metric card, `uxt-choose-team-*` team card) | `uxt-choose-pillar`, `uxt-choose-pillar-title`, `uxt-choose-points`, `uxt-choose-bullet`, `uxt-choose-diagram` |
 | Comparison table, UXTeam column highlighted, scrolls on small screens | `uxt-choose-compare-section`, `uxt-choose-compare-wrap`, `uxt-choose-compare`, `uxt-choose-compare-us`, `uxt-choose-compare-logo` |
 | Good fit: two equal cards, the good fit highlighted with a dark head and Mist body | `uxt-choose-fit`, `uxt-choose-fit-grid`, `uxt-choose-fit-card`, `uxt-choose-fit-good`, `uxt-choose-fit-head`, `uxt-choose-fit-list`, `uxt-choose-fit-icon` |
 
