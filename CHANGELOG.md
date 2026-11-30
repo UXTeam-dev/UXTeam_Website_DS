@@ -2,6 +2,15 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.8.0 · 30 Nov 2026
+
+Why choose UXTeam, written for the buyer of a project or a partnership (not only the audit):
+- Hero sub opens with "Whether it's one project or an ongoing partnership". Pillars intro: "Three things you get on every project and every partnership"; the team card is "Your team".
+- Comparison rewritten from the buyer's questions, six rows: how the work starts, who you work with, when you see progress, design and build, when your needs grow (continue as a partnership without starting over), how you know it worked. Intro speaks to both projects and partnerships.
+- Good fit adds "You want one team for a project now and ongoing support later"; intro shortened.
+- FAQ: new "Can we start with a project and continue as a partnership?"; "How long does it take?" now covers projects, partnerships and the audit.
+- Order for rhythm: hero, pillars, outcomes, how we work, comparison, good fit, success stories, ways to work, FAQ, so no more than two high-emphasis sections sit together after the outcomes.
+
 ## 2.7.0 · 30 Nov 2026
 
 - Why choose UXTeam pillars: the drawn diagrams are replaced by the Round 3 graphics from Figma (working page "Why Choose UXTeam · Pillar graphics (working)", node 2898:718), built as HTML cards in PART T: AI first pass to a senior review with three ranked fixes; the agreed metric card with the approved VORO result (4.0% to 5.4%, 4-week homepage A/B test); the project team card (founder, senior designer, senior strategist, junior designer struck through). Each panel has one aria-label; the text inside is decorative. Old SVG diagram styles removed.
