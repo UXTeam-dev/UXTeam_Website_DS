@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.6.2 · 30 Nov 2026
+
+- Why choose UXTeam comparison: UXTeam column restyled to the approved reference, a dark Ink to Navy header with the title in white and Mist body cells inside the Steel outline. No copy changes.
+
 ## 2.6.1 · 30 Nov 2026
 
 - Why choose UXTeam fit section polished: heading "Is UXTeam right for you?"; the good fit leads as a tinted card (same tint as the UXTeam column) with larger points, hairlines and a Book a Discovery Call button; the poor fit is a quieter note beside it in Steel. The section is on white now (no Warm Glow).
