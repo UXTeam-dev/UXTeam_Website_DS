@@ -275,17 +275,12 @@
     color: #ffffff;
 }
 
-/* UXTeam column leads: wider, Navy answers, a Besley line on what it means
-   for the client. The agency column stays quieter in Steel. */
+/* UXTeam column leads: wider, Navy answers. The agency column stays
+   quieter in Steel. */
 .uxt-choose .uxt-choose-compare thead .uxt-choose-compare-us {
     width: 42%;
 }
 
-.uxt-choose .uxt-choose-compare .uxt-choose-compare-value {
-    display: block;
-    margin-top: 10px;
-    color: var(--uxt-color-navy) !important;
-}
 
 .uxt-choose .uxt-choose-compare td:not(.uxt-choose-compare-us) .uxt-p {
     color: var(--uxt-color-border) !important;

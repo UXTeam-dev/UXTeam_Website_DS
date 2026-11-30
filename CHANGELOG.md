@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.6.5 · 30 Nov 2026
+
+- Why choose UXTeam comparison: one plain line per UXTeam answer (the second Besley value line is removed, and its style).
+
 ## 2.6.4 · 30 Nov 2026
 
 - Why choose UXTeam fit section: two equal cards with the same structure (label, title, hairline list). The good fit is highlighted like the UXTeam column in the comparison table (dark Ink to Navy head, white title, Mist body, Navy points); the poor fit stays white with Steel icons. The button in the card is removed so both cards match.
