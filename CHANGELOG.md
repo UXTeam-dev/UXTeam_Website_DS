@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 3.2.1 · 30 Nov 2026
+
+Contact page, Other ways to talk to us: 24px (was 32px) between "Write to us" and the form card, and between "Reach us on social" and the social cards.
+
 ## 3.2.0 · 30 Nov 2026
 
 Contact page built from Figma "Contact Us · v3 · Review (as built + changes)" (2866:1138), with its section spacing:
