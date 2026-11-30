@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.1 · 30 Nov 2026
+
+- Why choose UXTeam comparison table now has two columns: UXTeam and Traditional agencies (freelancers column removed). On phones each row stacks: label on top, the two answers side by side. Heading "UXTeam and traditional agencies"; intro, note and table label updated.
+
 ## 2.2.0 · 30 Nov 2026
 
 Why choose UXTeam, second pass (section ideas taken from a competitor comparison page, rewritten for UXTeam in our own words and system):

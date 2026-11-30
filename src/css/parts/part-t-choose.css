@@ -227,7 +227,7 @@
 
 .uxt-choose .uxt-choose-compare {
     width: 100%;
-    min-width: 880px;
+    min-width: 640px;
     margin: 0 !important;
     border: 0 !important;
     border-collapse: separate !important;
@@ -246,7 +246,7 @@
 }
 
 .uxt-choose .uxt-choose-compare th:first-child {
-    width: 22%;
+    width: 24%;
     padding-left: 2px !important;
 }
 
@@ -474,11 +474,39 @@
 }
 
 @media (max-width: 767px) {
-    .uxt-choose .uxt-choose-compare {
-        min-width: 760px;
+    /* Phone: each row becomes its label on top, then UXTeam and
+       Traditional agencies side by side. No sideways scroll. */
+    .uxt-choose .uxt-choose-compare,
+    .uxt-choose .uxt-choose-compare thead,
+    .uxt-choose .uxt-choose-compare tbody {
+        display: block;
+        min-width: 0;
+    }
+    .uxt-choose .uxt-choose-compare tr {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+    .uxt-choose .uxt-choose-compare th,
+    .uxt-choose .uxt-choose-compare td {
+        padding: 16px 12px !important;
     }
     .uxt-choose .uxt-choose-compare th:first-child {
-        width: 120px;
+        position: static;
+        width: auto;
+    }
+    .uxt-choose .uxt-choose-compare thead th:first-child {
+        display: none;
+    }
+    .uxt-choose .uxt-choose-compare tbody th {
+        grid-column: 1 / -1;
+        padding: 24px 2px 8px !important;
+        border-bottom: 0 !important;
+    }
+    .uxt-choose .uxt-choose-compare tbody tr:last-child th {
+        padding-bottom: 8px !important;
+    }
+    .uxt-choose .uxt-choose-compare-icon {
+        display: none;
     }
     .uxt-choose .uxt-choose-band {
         flex-direction: column;
