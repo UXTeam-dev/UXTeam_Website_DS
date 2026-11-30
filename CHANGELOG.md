@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.3.1 · 30 Nov 2026
+
+- Why choose UXTeam hero: H1 is now "Why B2B teams choose UXTeam" with the eyebrow "Judgment you can measure" (the old line could read as a price argument; "Measured results" left a lone word on phones). The sub now gives the reasons to choose UXTeam instead of describing the studio. The pillars heading becomes "Three things that set us apart" so it does not repeat the H1.
+
 ## 2.3.0 · 30 Nov 2026
 
 - Why choose UXTeam: new section "Reasons to choose UXTeam" before the FAQ. Five numbered reasons with hairlines (built for B2B buying, clarity before you commit, one team from audit to launch, honest about results, a partner not a vendor) beside a sticky proof panel with the approved AgentSelect result (+20 to 30% lead generation, measured after launch) and the page's closing Book a Discovery Call. Stacks on tablet and mobile. PART T updated.
