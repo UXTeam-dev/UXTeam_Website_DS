@@ -49,10 +49,10 @@ Markup lives in `src/pages/why-choose-uxteam.html`. Copy from there; move the st
 
 | Section | Classes to know |
 |---|---|
-| At a glance: four Besley numerals with hairlines | `uxt-choose-facts`, `uxt-choose-fact-grid`, `uxt-choose-fact` (+ `uxt-stat-num`, `uxt-stat-text`) |
+| Hero facts line under the CTA | `uxt-choose-hero-facts` (+ `uxt-nowrap` per fact) |
 | Pillar cards: label, title, one line, arrow points, drawn diagram on a Mist panel | `uxt-choose-pillar`, `uxt-choose-pillar-title`, `uxt-choose-points`, `uxt-choose-bullet`, `uxt-choose-diagram` |
 | Comparison table, UXTeam column highlighted, scrolls on small screens | `uxt-choose-compare-section`, `uxt-choose-compare-wrap`, `uxt-choose-compare`, `uxt-choose-compare-us` |
-| Principles: six icon points, 3 x 2 grid with hairlines, Warm Glow | `uxt-choose-principles`, `uxt-choose-principle-grid`, `uxt-choose-principle`, `uxt-choose-principle-icon` |
+| Good fit: two matching white cards with icon lists, Warm Glow | `uxt-choose-fit`, `uxt-choose-fit-grid`, `uxt-choose-fit-card`, `uxt-choose-fit-list`, `uxt-choose-fit-icon` |
 
 ## Global (`src/global/`)
 

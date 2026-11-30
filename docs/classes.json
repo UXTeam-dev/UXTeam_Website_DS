@@ -26,8 +26,7 @@
     "PART C",
     "PART E",
     "PART D",
-    "PART R",
-    "PART T (new)"
+    "PART R"
    ],
    "scope": "global",
    "scopes": [],
@@ -36,7 +35,6 @@
     "global/footer-global.html",
     "pages/homepage.html",
     "pages/what-we-do.html",
-    "pages/why-choose-uxteam.html",
     "partials/elements/heading-intro.html",
     "partials/elements/heading.html",
     "partials/sections/approach-stats.html",
@@ -830,11 +828,13 @@
    "kind": "styled",
    "sources": [
     "PART C",
-    "PART F"
+    "PART F",
+    "PART T (new)"
    ],
    "scope": ".uxt-home",
    "scopes": [
-    ".uxt-home"
+    ".uxt-home",
+    ".uxt-choose"
    ],
    "example": ".uxt-home .uxt-hero",
    "usedIn": [
@@ -1487,15 +1487,13 @@
    "kind": "styled",
    "sources": [
     "PART C",
-    "PART R",
-    "PART T (new)"
+    "PART R"
    ],
    "scope": "global",
    "scopes": [],
    "example": ".uxt-home .uxt-stat-num",
    "usedIn": [
     "pages/homepage.html",
-    "pages/why-choose-uxteam.html",
     "partials/sections/approach-stats.html"
    ]
   },
@@ -1511,7 +1509,6 @@
    "example": ".uxt-home .uxt-stat-text",
    "usedIn": [
     "pages/homepage.html",
-    "pages/why-choose-uxteam.html",
     "partials/sections/approach-stats.html"
    ]
   },
@@ -3863,12 +3860,12 @@
    ],
    "scope": "global",
    "scopes": [],
-   "example": ".uxt-choose .uxt-choose-facts",
+   "example": ".uxt-choose .uxt-hero .uxt-choose-hero-facts",
    "usedIn": [
     "pages/why-choose-uxteam.html"
    ]
   },
-  "uxt-choose-facts": {
+  "uxt-choose-hero-facts": {
    "kind": "styled",
    "sources": [
     "PART T (new)"
@@ -3877,35 +3874,7 @@
    "scopes": [
     ".uxt-choose"
    ],
-   "example": ".uxt-choose .uxt-choose-facts",
-   "usedIn": [
-    "pages/why-choose-uxteam.html"
-   ]
-  },
-  "uxt-choose-fact-grid": {
-   "kind": "styled",
-   "sources": [
-    "PART T (new)"
-   ],
-   "scope": ".uxt-choose",
-   "scopes": [
-    ".uxt-choose"
-   ],
-   "example": ".uxt-choose .uxt-choose-fact-grid",
-   "usedIn": [
-    "pages/why-choose-uxteam.html"
-   ]
-  },
-  "uxt-choose-fact": {
-   "kind": "styled",
-   "sources": [
-    "PART T (new)"
-   ],
-   "scope": ".uxt-choose",
-   "scopes": [
-    ".uxt-choose"
-   ],
-   "example": ".uxt-choose .uxt-choose-fact",
+   "example": ".uxt-choose .uxt-hero .uxt-choose-hero-facts",
    "usedIn": [
     "pages/why-choose-uxteam.html"
    ]
@@ -3919,7 +3888,7 @@
    "scopes": [
     ".uxt-choose"
    ],
-   "example": ".uxt-choose .uxt-choose-pillars",
+   "example": ".uxt-choose .uxt-choose-pillars .uxt-heading .uxt-p",
    "usedIn": [
     "pages/why-choose-uxteam.html"
    ]
@@ -4148,7 +4117,7 @@
     "pages/why-choose-uxteam.html"
    ]
   },
-  "uxt-choose-principles": {
+  "uxt-choose-fit": {
    "kind": "styled",
    "sources": [
     "PART T (new)"
@@ -4157,12 +4126,12 @@
    "scopes": [
     ".uxt-choose"
    ],
-   "example": ".uxt-choose .uxt-choose-principles",
+   "example": ".uxt-choose .uxt-choose-fit",
    "usedIn": [
     "pages/why-choose-uxteam.html"
    ]
   },
-  "uxt-choose-principle-grid": {
+  "uxt-choose-fit-grid": {
    "kind": "styled",
    "sources": [
     "PART T (new)"
@@ -4171,12 +4140,12 @@
    "scopes": [
     ".uxt-choose"
    ],
-   "example": ".uxt-choose .uxt-choose-principle-grid",
+   "example": ".uxt-choose .uxt-choose-fit-grid",
    "usedIn": [
     "pages/why-choose-uxteam.html"
    ]
   },
-  "uxt-choose-principle": {
+  "uxt-choose-fit-card": {
    "kind": "styled",
    "sources": [
     "PART T (new)"
@@ -4185,12 +4154,12 @@
    "scopes": [
     ".uxt-choose"
    ],
-   "example": ".uxt-choose .uxt-choose-principle",
+   "example": ".uxt-choose .uxt-choose-fit-card",
    "usedIn": [
     "pages/why-choose-uxteam.html"
    ]
   },
-  "uxt-choose-principle-icon": {
+  "uxt-choose-fit-list": {
    "kind": "styled",
    "sources": [
     "PART T (new)"
@@ -4199,7 +4168,21 @@
    "scopes": [
     ".uxt-choose"
    ],
-   "example": ".uxt-choose .uxt-choose-principle-icon",
+   "example": ".uxt-choose .uxt-choose-fit-list",
+   "usedIn": [
+    "pages/why-choose-uxteam.html"
+   ]
+  },
+  "uxt-choose-fit-icon": {
+   "kind": "styled",
+   "sources": [
+    "PART T (new)"
+   ],
+   "scope": ".uxt-choose",
+   "scopes": [
+    ".uxt-choose"
+   ],
+   "example": ".uxt-choose .uxt-choose-fit-icon",
    "usedIn": []
   },
   "uxt-insights": {

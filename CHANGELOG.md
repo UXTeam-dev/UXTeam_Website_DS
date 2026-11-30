@@ -2,6 +2,17 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.5.0 · 30 Nov 2026
+
+Why choose UXTeam, storytelling review applied (approved sections from other pages reused whole and unchanged):
+- **New order:** hero, outcomes, three pillars, side by side, how we work, success stories, good fit, ways to work, FAQ. Proof now comes right after the hero.
+- **Hero:** facts become a trust line under the CTA (8+ years in business · 450+ projects designed · offices in India, the UAE and the USA), replacing the At a glance section. Sub rewritten so it no longer repeats "strategy".
+- **Comparison table** cut to four rows (where the work starts, who does the work, time to first findings, how you know it worked) so it no longer repeats the pillars and process.
+- **New section "Who we work best with" (Warm Glow):** a good fit and not the right fit, as two matching white cards; the principles are folded into the good fit points. Replaces the Our principles section.
+- **Ways to work** (approved engagement section) added before the FAQ.
+- **FAQ** trimmed to questions the page does not already answer, plus in-house teams, regions and project length.
+- PART T: facts row and principles styles removed; hero facts line and good fit cards added.
+
 ## 2.4.8 · 30 Nov 2026
 
 - Why choose UXTeam comparison: eyebrow "UXTeam vs traditional agencies" replaced by "How we compare" (every section keeps an eyebrow); check icons removed from the UXTeam column, with their styles.

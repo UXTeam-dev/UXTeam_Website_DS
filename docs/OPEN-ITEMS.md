@@ -50,7 +50,7 @@ Each is built as a partial with a new PART the first time a page needs it (LLM.m
 
 ## Copy to review
 
-- Why choose UXTeam page: all copy written from the brand guide and knowledge file; needs Chintan's sign off. It reuses the outcomes section as approved, so the 3motionAI card shows there too (see placeholder copy above).
+- Why choose UXTeam page: all copy written from the brand guide and knowledge file; needs Chintan's sign off. It reuses approved sections whole, so: the outcomes section still shows the unapproved 3motionAI card; the stories section is labelled "Agency owners voices" and shows agency clients on a direct-client page; the ways to work section says "Fixed-Cost Project" and "Retainership" where the brand guide says Project and Partnership. Each needs a fix in the shared section, agreed with the developers.
 
 
 "Synergy" and "solutions" appear in approved Figma copy on the Insights article and the Squaircle success story (old system pages). Confirm with Chintan whether to keep or change them before those pages are converted.

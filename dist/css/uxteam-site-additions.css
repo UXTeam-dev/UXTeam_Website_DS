@@ -59,54 +59,21 @@
    HTML: src/pages/why-choose-uxteam.html, wrapped in
          <div class="uxt-home uxt-choose">
    Scope: .uxt-choose
-   Reuses the homepage styles (Part C) for the hero, logos, outcomes and
-   FAQ. This part adds only what is new:
-     1. At a glance: four Besley numerals with hairlines
+   Reuses the homepage styles (Part C) for the hero, logos, outcomes,
+   process, stories, ways to work and FAQ. This part adds only what is new:
+     1. Hero facts line under the CTA
      2. Three pillars: white cards with a drawn diagram on a Mist panel
-     3. Our principles: six icon points on Warm Glow
-     4. Side by side: comparison table with the UXTeam column highlighted
+     3. Side by side: comparison table with the UXTeam column highlighted
+     4. Good fit: two matching white cards on Warm Glow
    ===================================================================== */
 
-/* ---------- 1. At a glance ---------- */
-.uxt-choose .uxt-choose-facts {
-    padding-bottom: 60px;
-}
-
-.uxt-choose .uxt-choose-fact-grid {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    border-top: 1px solid var(--uxt-color-border);
-    border-bottom: 1px solid var(--uxt-color-border);
-}
-
-.uxt-choose .uxt-choose-fact {
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
-    padding: 40px 32px 44px;
-    border-left: 1px solid var(--uxt-color-border);
-}
-
-.uxt-choose .uxt-choose-fact:first-child {
-    padding-left: 2px;
-    border-left: 0;
-}
-
-.uxt-choose .uxt-choose-fact .uxt-h2,
-.uxt-choose .uxt-choose-fact .uxt-h3-sm,
-.uxt-choose .uxt-choose-fact .uxt-p {
-    margin: 0 !important;
-}
-
-.uxt-choose .uxt-choose-fact .uxt-p {
-    margin-top: 8px !important;
-    max-width: 240px;
+/* ---------- 1. Hero facts line (a trust line under the CTA, LLM.md 13.1) ---------- */
+.uxt-choose .uxt-hero .uxt-choose-hero-facts {
+    margin: 24px 0 0 !important;
+    opacity: 0.85;
 }
 
 /* ---------- 2. Three pillars ---------- */
-.uxt-choose .uxt-choose-pillars {
-    padding-top: 60px;
-}
 
 .uxt-choose .uxt-choose-pillars .uxt-heading .uxt-p {
     max-width: 760px;
@@ -315,40 +282,65 @@
 
 
 
-/* ---------- 4. Our principles (Warm Glow): 3 x 2 grid with hairlines ---------- */
-.uxt-choose .uxt-choose-principles {
+/* ---------- 4. Good fit (Warm Glow): two matching white cards ---------- */
+.uxt-choose .uxt-choose-fit {
     background: radial-gradient(1376px 747px at 50% 100%, #ffecbc 0%, #edfdff 42.79%, #ffffff 100%);
 }
 
-.uxt-choose .uxt-choose-principles .uxt-heading .uxt-p {
+.uxt-choose .uxt-choose-fit .uxt-heading .uxt-p {
     max-width: 760px;
     margin: 6px 0 0 !important;
 }
 
-.uxt-choose .uxt-choose-principle-grid {
+.uxt-choose .uxt-choose-fit-grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    column-gap: 40px;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
 }
 
-.uxt-choose .uxt-choose-principle {
+.uxt-choose .uxt-choose-fit-card {
     display: flex;
     flex-direction: column;
-    align-items: flex-start;
-    gap: 10px;
-    padding: 32px 2px 40px;
-    border-top: 1px solid var(--uxt-color-border);
+    gap: 24px;
+    padding: 40px;
+    background: #ffffff;
+    border: 1px solid var(--uxt-color-border);
+    border-radius: 8px;
 }
 
-.uxt-choose .uxt-choose-principle-icon {
-    width: 32px;
-    height: 32px;
-    margin-bottom: 6px;
+.uxt-choose .uxt-choose-fit-card .uxt-h3-sm {
+    margin: 0 !important;
+    padding-bottom: 20px;
+    border-bottom: 1px solid var(--uxt-color-border);
+}
+
+.uxt-choose .uxt-choose-fit-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin: 0 !important;
+    padding: 0 !important;
+    list-style: none !important;
+}
+
+.uxt-choose .uxt-choose-fit-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin: 0 !important;
+    padding: 0 !important;
+    list-style: none !important;
+}
+
+.uxt-choose .uxt-choose-fit-icon {
+    flex: 0 0 24px;
+    width: 24px;
+    height: 24px;
+    margin-top: 2px;
     color: var(--uxt-color-navy);
 }
 
-.uxt-choose .uxt-choose-principle .uxt-h3-sm,
-.uxt-choose .uxt-choose-principle .uxt-p {
+.uxt-choose .uxt-choose-fit-list .uxt-p {
     margin: 0 !important;
 }
 
@@ -360,25 +352,15 @@
 }
 
 @media (max-width: 999px) {
-    .uxt-choose .uxt-choose-principle-grid {
-        grid-template-columns: repeat(2, 1fr);
-        column-gap: 32px;
+    .uxt-choose .uxt-choose-fit-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
     }
     .uxt-choose .uxt-choose-compare th:first-child {
         position: sticky;
         left: 0;
         z-index: 1;
         width: 150px;
-    }
-    .uxt-choose .uxt-choose-fact-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
-    .uxt-choose .uxt-choose-fact:nth-child(odd) {
-        padding-left: 2px;
-        border-left: 0;
-    }
-    .uxt-choose .uxt-choose-fact:nth-child(n + 3) {
-        border-top: 1px solid var(--uxt-color-border);
     }
 
     .uxt-choose .uxt-choose-pillar {
@@ -397,19 +379,13 @@
     .uxt-choose .uxt-choose-pillar-title {
         font-size: 32px !important;
     }
-    .uxt-choose .uxt-choose-fact .uxt-h2.uxt-stat-num {
-        font-size: 48px !important;
-    }
 
 
 }
 
 @media (max-width: 767px) {
-    .uxt-choose .uxt-choose-principle-grid {
-        grid-template-columns: 1fr;
-    }
-    .uxt-choose .uxt-choose-principle {
-        padding: 24px 2px 28px;
+    .uxt-choose .uxt-choose-fit-card {
+        padding: 28px 24px;
     }
     /* Phone: each row becomes its label on top, then UXTeam and
        Traditional agencies side by side. No sideways scroll. */
@@ -441,18 +417,6 @@
     }
     .uxt-choose .uxt-choose-compare tbody tr:last-child th {
         padding-bottom: 8px !important;
-    }
-    .uxt-choose .uxt-choose-facts {
-        padding-bottom: 40px;
-    }
-    .uxt-choose .uxt-choose-pillars {
-        padding-top: 40px;
-    }
-    .uxt-choose .uxt-choose-fact {
-        padding: 24px 16px 28px;
-    }
-    .uxt-choose .uxt-choose-fact .uxt-h2.uxt-stat-num {
-        font-size: 40px !important;
     }
     .uxt-choose .uxt-choose-pillar {
         padding: 24px 20px;
