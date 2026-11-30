@@ -2,6 +2,12 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.5.0 · 30 Nov 2026
+
+How we work:
+- **How we report:** the left rows use Phosphor icons (target, flag, flask, trend-up) instead of 01 to 04, so numbers stay reserved for the steps. The right card is now a generic **Results report** labeled Illustrative, with no client named: a Mist document header (agreed metric, period, method), baseline to result (the result set larger), the absolute and relative change, then what we changed, what didn't work and what's next. VORO is no longer on this page. The card is highlighted: wider column (5:7), Navy border, Mist header, larger result.
+- **How we treat every engagement** (`hww-trust.html`) replaces NDA and IP, from the supplied design: four columns, each under its own hairline, with a tint icon tile (A senior person leads; One metric, in writing; Honest reports; NDA and IP, every time). Keeps the `#nda-ip` anchor.
+
 ## 2.4.0 · 30 Nov 2026
 
 - How we work: the approved services section (`sections/services.html`, Deep Navy) added whole after The story, so readers see which services the five steps apply to. It is the page's one Deep Navy band. Its "Learn More" links stay `#` (open item).

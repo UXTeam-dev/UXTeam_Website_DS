@@ -66,7 +66,7 @@
      2. The story (step timeline with do, give, get cards)
      3. How we report (Warm Glow band, numbered rows, report card)
      4. Three ways to work (comparison grid, pricing notes row)
-     5. NDA and IP (expectations row)
+     5. How we treat every engagement (expectations row, NDA and IP)
    ===================================================================== */
 
 /* ---------- 1. Shared on this page ---------- */
@@ -208,9 +208,9 @@
 
 .uxt-hww .uxt-hww-report-grid {
     display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 30px;
-    align-items: start;
+    grid-template-columns: 5fr 7fr;
+    gap: 64px;
+    align-items: center;
 }
 
 .uxt-hww .uxt-hww-report-steps {
@@ -222,10 +222,15 @@
 
 .uxt-hww .uxt-hww-report-step {
     display: grid;
-    grid-template-columns: 64px 1fr;
+    grid-template-columns: 48px 1fr;
     gap: 16px;
     padding: 24px 0;
     border-bottom: 1px solid var(--uxt-color-border);
+}
+
+.uxt-hww .uxt-hww-report-icon {
+    display: flex;
+    color: var(--uxt-color-navy);
 }
 
 .uxt-hww .uxt-hww-report-step .uxt-h3-sm {
@@ -244,15 +249,32 @@
     display: flex;
     flex-direction: column;
     gap: 24px;
-    padding: 40px;
+    padding: 0 40px 40px;
     background: #ffffff;
-    border: 1px solid var(--uxt-color-border);
+    border: 1px solid var(--uxt-color-navy);
     border-radius: 8px;
+    overflow: hidden;
+}
+
+/* Report highlight: a Mist document header across the top of the card */
+.uxt-hww .uxt-hww-report-head {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin: 0 -40px;
+    padding: 32px 40px 28px;
+    background: #f2f3f8;
+    border-bottom: 1px solid var(--uxt-color-border);
 }
 
 .uxt-hww .uxt-hww-report-metric {
-    padding-top: 24px;
-    border-top: 1px solid var(--uxt-color-border);
+    padding-top: 8px;
+}
+
+/* The result is the focal point: larger than the stat style */
+.uxt-hww .uxt-hww-report-value:not(.is-before) .uxt-stat-num {
+    font-size: 80px !important;
+    line-height: 1.1 !important;
 }
 
 .uxt-hww .uxt-hww-report-metric .uxt-label {
@@ -261,10 +283,38 @@
     color: var(--uxt-color-body);
 }
 
+/* Labels share one row, numbers share the next, so both line up */
 .uxt-hww .uxt-hww-report-values {
-    display: flex;
-    align-items: flex-end;
-    gap: 24px;
+    display: grid;
+    grid-template-columns: auto auto auto;
+    justify-content: start;
+    align-items: end;
+    column-gap: 24px;
+}
+
+.uxt-hww .uxt-hww-report-value {
+    display: contents;
+}
+
+.uxt-hww .uxt-hww-report-value .uxt-p {
+    grid-row: 1;
+}
+
+.uxt-hww .uxt-hww-report-value .uxt-stat-num {
+    grid-row: 2;
+}
+
+.uxt-hww .uxt-hww-report-value.is-before > * {
+    grid-column: 1;
+}
+
+.uxt-hww .uxt-hww-report-value:not(.is-before) > * {
+    grid-column: 3;
+}
+
+.uxt-hww .uxt-hww-report-arrow {
+    grid-row: 2;
+    grid-column: 2;
 }
 
 .uxt-hww .uxt-hww-report-value .uxt-p {
@@ -287,13 +337,56 @@
     color: var(--uxt-color-border);
 }
 
+.uxt-hww .uxt-hww-report-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.uxt-hww .uxt-hww-report-top .uxt-h3-sm {
+    margin: 0 !important;
+}
+
 .uxt-hww .uxt-hww-report-meta {
     display: grid;
     grid-template-columns: auto 1fr;
     gap: 8px 24px;
     margin: 0;
-    padding-top: 24px;
+}
+
+.uxt-hww .uxt-hww-report-delta {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 12px 0 0 !important;
+    font-weight: 600 !important;
+    color: var(--uxt-color-navy) !important;
+}
+
+.uxt-hww .uxt-hww-report-findings {
+    margin: 0;
+}
+
+.uxt-hww .uxt-hww-report-finding {
+    display: grid;
+    grid-template-columns: 172px 1fr;
+    gap: 16px;
+    padding: 12px 0;
     border-top: 1px solid var(--uxt-color-border);
+}
+
+.uxt-hww .uxt-hww-report-finding:last-child {
+    border-bottom: 1px solid var(--uxt-color-border);
+}
+
+.uxt-hww .uxt-hww-report-finding dd {
+    margin: 0 !important;
+}
+
+.uxt-hww .uxt-hww-report-foot {
+    margin: 0 !important;
+    color: var(--uxt-color-border) !important;
 }
 
 .uxt-hww .uxt-hww-report-meta dt,
@@ -400,12 +493,11 @@
     margin: 0 !important;
 }
 
-/* ---------- 5. NDA and IP ---------- */
+/* ---------- 5. How we treat every engagement ---------- */
 .uxt-hww .uxt-hww-trust-grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    border-top: 1px solid var(--uxt-color-border);
-    border-bottom: 1px solid var(--uxt-color-border);
+    grid-template-columns: repeat(4, 1fr);
+    gap: 32px;
 }
 
 .uxt-hww .uxt-hww-trust-item {
@@ -413,18 +505,14 @@
     flex-direction: column;
     align-items: flex-start;
     gap: 16px;
-    padding: 32px 32px 40px;
+    padding-top: 28px;
+    border-top: 1px solid var(--uxt-color-border);
 }
 
-.uxt-hww .uxt-hww-trust-item:first-child {
-    padding-left: 0;
+.uxt-hww .uxt-hww-trust-item .uxt-h3-sm {
+    margin: 8px 0 0 !important;
 }
 
-.uxt-hww .uxt-hww-trust-item + .uxt-hww-trust-item {
-    border-left: 1px solid var(--uxt-color-border);
-}
-
-.uxt-hww .uxt-hww-trust-item .uxt-h3-sm,
 .uxt-hww .uxt-hww-trust-item .uxt-p {
     margin: 0 !important;
 }
@@ -523,14 +611,8 @@
         margin-top: 32px;
     }
     .uxt-hww .uxt-hww-trust-grid {
-        grid-template-columns: 1fr;
-    }
-    .uxt-hww .uxt-hww-trust-item {
-        padding: 24px 0 32px;
-    }
-    .uxt-hww .uxt-hww-trust-item + .uxt-hww-trust-item {
-        border-left: 0;
-        border-top: 1px solid var(--uxt-color-border);
+        grid-template-columns: 1fr 1fr;
+        gap: 40px 32px;
     }
 }
 
@@ -552,13 +634,32 @@
         gap: 16px;
     }
     .uxt-hww .uxt-hww-report-card {
+        padding: 0 24px 24px;
+    }
+    .uxt-hww .uxt-hww-report-head {
+        margin: 0 -24px;
         padding: 24px;
     }
-    .uxt-hww .uxt-hww-report-step {
-        grid-template-columns: 40px 1fr;
+    .uxt-hww .uxt-hww-report-value:not(.is-before) .uxt-stat-num {
+        font-size: 56px !important;
+    }
+    .uxt-hww .uxt-hww-report-finding {
+        grid-template-columns: 1fr;
+        gap: 4px;
+    }
+    .uxt-hww .uxt-hww-trust-grid {
+        grid-template-columns: 1fr;
+        gap: 32px;
     }
     .uxt-hww .uxt-hww-report-values {
-        gap: 12px;
+        column-gap: 12px;
+    }
+    .uxt-hww .uxt-hww-report-meta {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+    .uxt-hww .uxt-hww-report-meta dd {
+        margin-bottom: 8px !important;
     }
     .uxt-hww .uxt-hww-report-arrow {
         width: 24px;

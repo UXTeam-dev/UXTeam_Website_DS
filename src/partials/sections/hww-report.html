@@ -2,10 +2,10 @@
   SECTION: How we report (new, How we work page). PART T, src/css/parts/part-t-how-we-work.css.
   Works inside <div class="uxt-home uxt-hww">. High weight: the page's proof.
   One Warm Glow band per page: this section is it on How we work.
-  Left: four numbered rows (what every report shows). Right: a report card led
-  by real numbers, as HTML text (never a screenshot or mockup, LLM.md 13.6).
+  Left: four rows with Phosphor icons (numbers are kept for the steps). Right: a sample
+  results report, labeled Illustrative, no client data (LLM.md 4.8), as HTML text.
   Closes with one centered Primary button.
-  Change only the text. Numbers must be approved proof (LLM.md 4.1).
+  Change only the text. Real client numbers need written approval (LLM.md 4).
 -->
 <!-- ================= 3. HOW WE REPORT ================= -->
   <div class="uxt-full uxt-section uxt-hww-report" id="reporting">
@@ -16,28 +16,28 @@
         <div>
           <ol class="uxt-hww-report-steps">
             <li class="uxt-hww-report-step">
-              <span class="uxt-accent">01</span>
+              <span class="uxt-hww-report-icon"><!-- @icon target size="32" --></span>
               <div>
                 <h3 class="uxt-h3-sm">The metric we agreed</h3>
                 <p class="uxt-p uxt-p-sm">One number tied to your goal, agreed before design starts.</p>
               </div>
             </li>
             <li class="uxt-hww-report-step">
-              <span class="uxt-accent">02</span>
+              <span class="uxt-hww-report-icon"><!-- @icon flag size="32" --></span>
               <div>
                 <h3 class="uxt-h3-sm">Where it started</h3>
                 <p class="uxt-p uxt-p-sm">The baseline from your own data, or set at launch for something new.</p>
               </div>
             </li>
             <li class="uxt-hww-report-step">
-              <span class="uxt-accent">03</span>
+              <span class="uxt-hww-report-icon"><!-- @icon flask size="32" --></span>
               <div>
                 <h3 class="uxt-h3-sm">How we tested</h3>
                 <p class="uxt-p uxt-p-sm">The method, how long we measured, and how much data it rests on.</p>
               </div>
             </li>
             <li class="uxt-hww-report-step">
-              <span class="uxt-accent">04</span>
+              <span class="uxt-hww-report-icon"><!-- @icon trend-up size="32" --></span>
               <div>
                 <h3 class="uxt-h3-sm">What changed</h3>
                 <p class="uxt-p uxt-p-sm">Absolute numbers, never only a percentage lift.</p>
@@ -47,47 +47,43 @@
           <p class="uxt-p uxt-p-sm uxt-hww-report-note">Audits end with a written report. Projects report against the agreed metric. Partnerships get a report every month.</p>
         </div>
 
-        <div class="uxt-hww-report-card">
-          <span class="uxt-accent uxt-accent-strong">From a real report &nbsp;·&nbsp; VORO, PropTech</span>
-
-          <div class="uxt-hww-report-metric">
-            <span class="uxt-label">Agent sign-ups</span>
-            <div class="uxt-hww-report-values">
-              <div class="uxt-hww-report-value is-before">
-                <p class="uxt-p uxt-p-xs">Baseline</p>
-                <p class="uxt-h2 uxt-stat-num">4.0%</p>
-              </div>
-              <svg class="uxt-hww-report-arrow" viewBox="0 0 40 24" fill="none" aria-hidden="true"><path d="M2 12h34M28 5l8 7-8 7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-              <div class="uxt-hww-report-value">
-                <p class="uxt-p uxt-p-xs">After the test</p>
-                <p class="uxt-h2 uxt-stat-num">5.4%</p>
-              </div>
-            </div>
-          </div>
-
-          <div class="uxt-hww-report-metric">
-            <span class="uxt-label">Onboarding completion</span>
-            <div class="uxt-hww-report-values">
-              <div class="uxt-hww-report-value is-before">
-                <p class="uxt-p uxt-p-xs">Baseline</p>
-                <p class="uxt-h2 uxt-stat-num">21%</p>
-              </div>
-              <svg class="uxt-hww-report-arrow" viewBox="0 0 40 24" fill="none" aria-hidden="true"><path d="M2 12h34M28 5l8 7-8 7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-              <div class="uxt-hww-report-value">
-                <p class="uxt-p uxt-p-xs">After the test</p>
-                <p class="uxt-h2 uxt-stat-num">30.7%</p>
-              </div>
-            </div>
+        <div class="uxt-hww-report-card" role="group" aria-label="Sample results report, illustrative">
+          <div class="uxt-hww-report-head">
+          <div class="uxt-hww-report-top">
+            <p class="uxt-h3-sm">Results report</p>
+            <span class="uxt-hww-tag">Illustrative</span>
           </div>
 
           <dl class="uxt-hww-report-meta">
-            <dt class="uxt-accent">Method</dt><dd class="uxt-p uxt-p-xs">A/B test on the homepage</dd>
-            <dt class="uxt-accent">Length</dt><dd class="uxt-p uxt-p-xs">4 weeks</dd>
-            <dt class="uxt-accent">Sample</dt><dd class="uxt-p uxt-p-xs">About 600K visitors per variant</dd>
+            <dt class="uxt-accent">Agreed metric</dt><dd class="uxt-p uxt-p-xs">Activation rate: new accounts that finish setup</dd>
+            <dt class="uxt-accent">Period</dt><dd class="uxt-p uxt-p-xs">4 weeks after launch</dd>
+            <dt class="uxt-accent">Method</dt><dd class="uxt-p uxt-p-xs">A/B test, about 2,000 new accounts per variant</dd>
+          </dl>
+          </div>
+
+          <div class="uxt-hww-report-metric">
+            <span class="uxt-label">Activation rate</span>
+            <div class="uxt-hww-report-values">
+              <div class="uxt-hww-report-value is-before">
+                <p class="uxt-p uxt-p-xs">Baseline</p>
+                <p class="uxt-h2 uxt-stat-num">31%</p>
+              </div>
+              <svg class="uxt-hww-report-arrow" viewBox="0 0 40 24" fill="none" aria-hidden="true"><path d="M2 12h34M28 5l8 7-8 7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <div class="uxt-hww-report-value">
+                <p class="uxt-p uxt-p-xs">After the test</p>
+                <p class="uxt-h2 uxt-stat-num">37%</p>
+              </div>
+            </div>
+            <p class="uxt-p uxt-p-sm uxt-hww-report-delta"><!-- @icon trend-up size="24" -->+6 points, a 19% relative lift</p>
+          </div>
+
+          <dl class="uxt-hww-report-findings">
+            <div class="uxt-hww-report-finding"><dt class="uxt-accent">What we changed</dt><dd class="uxt-p uxt-p-xs">A shorter setup checklist with one clear first task</dd></div>
+            <div class="uxt-hww-report-finding"><dt class="uxt-accent">What didn't work</dt><dd class="uxt-p uxt-p-xs">An in-app product tour: no measurable change</dd></div>
+            <div class="uxt-hww-report-finding"><dt class="uxt-accent">What's next</dt><dd class="uxt-p uxt-p-xs">Test the first week of onboarding emails</dd></div>
           </dl>
 
-          <p class="uxt-p uxt-p-xs">The work covered VORO's website and app. These numbers come from the homepage test.</p>
-          <p class="uxt-p uxt-p-xs uxt-hww-placeholder">[confirm with Chintan: VORO numbers approved for the How we work page]</p>
+          <p class="uxt-p uxt-p-xs uxt-hww-report-foot">An example of the format, not client data. Your report uses your own metric and numbers.</p>
         </div>
       </div>
 

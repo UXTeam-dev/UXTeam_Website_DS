@@ -861,7 +861,6 @@
     "partials/sections/approach-stats.html",
     "partials/sections/engage.html",
     "partials/sections/faq.html",
-    "partials/sections/hww-report.html",
     "partials/sections/hww-ways.html"
    ]
   },
@@ -3939,9 +3938,7 @@
     ".uxt-hww"
    ],
    "example": ".uxt-hww .uxt-hww-placeholder",
-   "usedIn": [
-    "partials/sections/hww-report.html"
-   ]
+   "usedIn": []
   },
   "uxt-hww-story": {
    "kind": "styled",
@@ -4181,6 +4178,20 @@
     "partials/sections/hww-report.html"
    ]
   },
+  "uxt-hww-report-icon": {
+   "kind": "styled",
+   "sources": [
+    "PART T (new)"
+   ],
+   "scope": ".uxt-hww",
+   "scopes": [
+    ".uxt-hww"
+   ],
+   "example": ".uxt-hww .uxt-hww-report-icon",
+   "usedIn": [
+    "partials/sections/hww-report.html"
+   ]
+  },
   "uxt-hww-report-note": {
    "kind": "styled",
    "sources": [
@@ -4209,6 +4220,20 @@
     "partials/sections/hww-report.html"
    ]
   },
+  "uxt-hww-report-head": {
+   "kind": "styled",
+   "sources": [
+    "PART T (new)"
+   ],
+   "scope": ".uxt-hww",
+   "scopes": [
+    ".uxt-hww"
+   ],
+   "example": ".uxt-hww .uxt-hww-report-head",
+   "usedIn": [
+    "partials/sections/hww-report.html"
+   ]
+  },
   "uxt-hww-report-metric": {
    "kind": "styled",
    "sources": [
@@ -4219,6 +4244,34 @@
     ".uxt-hww"
    ],
    "example": ".uxt-hww .uxt-hww-report-metric",
+   "usedIn": [
+    "partials/sections/hww-report.html"
+   ]
+  },
+  "uxt-hww-report-value": {
+   "kind": "styled",
+   "sources": [
+    "PART T (new)"
+   ],
+   "scope": ".uxt-hww",
+   "scopes": [
+    ".uxt-hww"
+   ],
+   "example": ".uxt-hww .uxt-hww-report-value:not(.is-before) .uxt-stat-num",
+   "usedIn": [
+    "partials/sections/hww-report.html"
+   ]
+  },
+  "is-before": {
+   "kind": "styled",
+   "sources": [
+    "PART T (new)"
+   ],
+   "scope": ".uxt-hww",
+   "scopes": [
+    ".uxt-hww"
+   ],
+   "example": ".uxt-hww .uxt-hww-report-value:not(.is-before) .uxt-stat-num",
    "usedIn": [
     "partials/sections/hww-report.html"
    ]
@@ -4237,34 +4290,6 @@
     "partials/sections/hww-report.html"
    ]
   },
-  "uxt-hww-report-value": {
-   "kind": "styled",
-   "sources": [
-    "PART T (new)"
-   ],
-   "scope": ".uxt-hww",
-   "scopes": [
-    ".uxt-hww"
-   ],
-   "example": ".uxt-hww .uxt-hww-report-value .uxt-p",
-   "usedIn": [
-    "partials/sections/hww-report.html"
-   ]
-  },
-  "is-before": {
-   "kind": "styled",
-   "sources": [
-    "PART T (new)"
-   ],
-   "scope": ".uxt-hww",
-   "scopes": [
-    ".uxt-hww"
-   ],
-   "example": ".uxt-hww .uxt-hww-report-value.is-before .uxt-stat-num",
-   "usedIn": [
-    "partials/sections/hww-report.html"
-   ]
-  },
   "uxt-hww-report-arrow": {
    "kind": "styled",
    "sources": [
@@ -4279,6 +4304,20 @@
     "partials/sections/hww-report.html"
    ]
   },
+  "uxt-hww-report-top": {
+   "kind": "styled",
+   "sources": [
+    "PART T (new)"
+   ],
+   "scope": ".uxt-hww",
+   "scopes": [
+    ".uxt-hww"
+   ],
+   "example": ".uxt-hww .uxt-hww-report-top",
+   "usedIn": [
+    "partials/sections/hww-report.html"
+   ]
+  },
   "uxt-hww-report-meta": {
    "kind": "styled",
    "sources": [
@@ -4289,6 +4328,62 @@
     ".uxt-hww"
    ],
    "example": ".uxt-hww .uxt-hww-report-meta",
+   "usedIn": [
+    "partials/sections/hww-report.html"
+   ]
+  },
+  "uxt-hww-report-delta": {
+   "kind": "styled",
+   "sources": [
+    "PART T (new)"
+   ],
+   "scope": ".uxt-hww",
+   "scopes": [
+    ".uxt-hww"
+   ],
+   "example": ".uxt-hww .uxt-hww-report-delta",
+   "usedIn": [
+    "partials/sections/hww-report.html"
+   ]
+  },
+  "uxt-hww-report-findings": {
+   "kind": "styled",
+   "sources": [
+    "PART T (new)"
+   ],
+   "scope": ".uxt-hww",
+   "scopes": [
+    ".uxt-hww"
+   ],
+   "example": ".uxt-hww .uxt-hww-report-findings",
+   "usedIn": [
+    "partials/sections/hww-report.html"
+   ]
+  },
+  "uxt-hww-report-finding": {
+   "kind": "styled",
+   "sources": [
+    "PART T (new)"
+   ],
+   "scope": ".uxt-hww",
+   "scopes": [
+    ".uxt-hww"
+   ],
+   "example": ".uxt-hww .uxt-hww-report-finding",
+   "usedIn": [
+    "partials/sections/hww-report.html"
+   ]
+  },
+  "uxt-hww-report-foot": {
+   "kind": "styled",
+   "sources": [
+    "PART T (new)"
+   ],
+   "scope": ".uxt-hww",
+   "scopes": [
+    ".uxt-hww"
+   ],
+   "example": ".uxt-hww .uxt-hww-report-foot",
    "usedIn": [
     "partials/sections/hww-report.html"
    ]
@@ -4402,6 +4497,7 @@
    ],
    "example": ".uxt-hww .uxt-hww-tag",
    "usedIn": [
+    "partials/sections/hww-report.html",
     "partials/sections/hww-ways.html"
    ]
   },
