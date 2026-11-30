@@ -836,6 +836,7 @@
    "scopes": [],
    "example": ".uxt-button-diagonal .uxt-button-arrow",
    "usedIn": [
+    "pages/contact.html",
     "pages/homepage.html",
     "pages/what-we-do.html",
     "partials/sections/insights.html"
@@ -6065,6 +6066,34 @@
     ".uxt-contact"
    ],
    "example": ".uxt-contact .uxt-contact-zone",
+   "usedIn": [
+    "pages/contact.html"
+   ]
+  },
+  "uxt-contact-zone-label": {
+   "kind": "styled",
+   "sources": [
+    "PART W (new)"
+   ],
+   "scope": ".uxt-contact",
+   "scopes": [
+    ".uxt-contact"
+   ],
+   "example": ".uxt-contact .uxt-contact-zone-label",
+   "usedIn": [
+    "pages/contact.html"
+   ]
+  },
+  "uxt-contact-zone-time": {
+   "kind": "styled",
+   "sources": [
+    "PART W (new)"
+   ],
+   "scope": ".uxt-contact",
+   "scopes": [
+    ".uxt-contact"
+   ],
+   "example": ".uxt-contact .uxt-contact-zone-time",
    "usedIn": [
     "pages/contact.html"
    ]

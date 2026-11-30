@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 3.2.3 · 30 Nov 2026
+
+Contact page, Where to find us: hovering a city name swaps the time zone line (for example "IST · UTC+5:30") for the office's local time with AM or PM ("10:42 AM"). The clock script writes the time every 5 seconds; without the script the time zone stays.
+
 ## 3.2.2 · 30 Nov 2026
 
 Contact page, Where to find us: "View on Map" uses the diagonal arrow (`uxt-button-diagonal`), as it opens Google Maps in a new tab; the "Locations" eyebrow line is sky blue on the dark band.

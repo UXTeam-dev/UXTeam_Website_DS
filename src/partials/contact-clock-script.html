@@ -3,7 +3,9 @@
   For each .uxt-contact-office[data-tz], turns the clock hands to the office's
   local time, updates the clock's label for screen readers, and writes the
   current UTC offset into .uxt-contact-zone-offset (so US Eastern shows
-  UTC-5 in winter and UTC-4 in summer). Updates every 15 seconds. Uses the
+  UTC-5 in winter and UTC-4 in summer). Also writes the local time with
+  AM or PM ("10:42 AM") into .uxt-contact-zone-time, which shows in place
+  of the time zone while a city name is hovered. Updates every 5 seconds. Uses the
   browser's own time zone data (Intl), no outside service.
   For the developers to confirm before it goes live.
 -->
@@ -36,12 +38,14 @@
         var city = face.getAttribute('aria-label').replace(/^Local time in ([^,:]+).*$/, '$1');
         var time = new Intl.DateTimeFormat('en-US', { timeZone: tz, hour: 'numeric', minute: '2-digit' }).format(now).toLowerCase();
         face.setAttribute('aria-label', 'Local time in ' + city + ': ' + time);
+        var clock = el.querySelector('.uxt-contact-zone-time');
+        if (clock) clock.textContent = time.toUpperCase();
         var off = offset(tz, now), slot = el.querySelector('.uxt-contact-zone-offset');
         if (off && slot) slot.textContent = off === 'UTC' ? 'UTC+0' : off;
       } catch (e) {}
     }
   }
   tick();
-  setInterval(tick, 15000);
+  setInterval(tick, 5000);
 })();
 </script>

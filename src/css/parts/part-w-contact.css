@@ -555,8 +555,34 @@
     color: var(--uxt-color-peach) !important;
 }
 
+/* Hover a city name: the zone line shows the office's local time
+   ("10:42 AM", written by contact-clock-script.html) in the same place */
+.uxt-contact .uxt-contact-zone {
+    display: grid;
+    justify-items: center;
+}
+
+.uxt-contact .uxt-contact-zone-label,
+.uxt-contact .uxt-contact-zone-time {
+    grid-area: 1 / 1;
+    transition: opacity 0.3s ease;
+}
+
+.uxt-contact .uxt-contact-zone-time {
+    opacity: 0;
+}
+
+.uxt-contact .uxt-contact-office:has(.uxt-h3:hover):has(.uxt-contact-zone-time:not(:empty)) .uxt-contact-zone-label {
+    opacity: 0;
+}
+
+.uxt-contact .uxt-contact-office:has(.uxt-h3:hover) .uxt-contact-zone-time {
+    opacity: 1;
+}
+
 .uxt-contact .uxt-contact-office .uxt-h3 {
     margin: 0 0 16px !important;
+    cursor: default;
 }
 
 .uxt-contact .uxt-contact-office-address {
@@ -810,7 +836,9 @@
         transition: none;
     }
     .uxt-contact .uxt-contact-route,
-    .uxt-contact .uxt-contact-social {
+    .uxt-contact .uxt-contact-social,
+    .uxt-contact .uxt-contact-zone-label,
+    .uxt-contact .uxt-contact-zone-time {
         transition: none;
     }
 }
