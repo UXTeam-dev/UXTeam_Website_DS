@@ -63,8 +63,9 @@
    FAQ. This part adds only what is new:
      1. At a glance: four Besley numerals with hairlines
      2. Three pillars: white cards with a drawn diagram on a Mist panel
-     3. On every engagement: three icon columns on Warm Glow
-     4. What our clients say: one featured quote and two quotes
+     3. Side by side: comparison table with the UXTeam column highlighted,
+        and a closing CTA band
+     4. What our clients say: one featured quote and two quotes, Warm Glow
    ===================================================================== */
 
 /* ---------- 1. At a glance ---------- */
@@ -262,54 +263,136 @@
     margin-top: 50px;
 }
 
-/* ---------- 3. On every engagement (Warm Glow, as the What we do why grid) ---------- */
-.uxt-choose .uxt-choose-promise {
-    background: radial-gradient(1376px 747px at 50% 100%, #ffecbc 0%, #edfdff 42.79%, #ffffff 100%);
-}
-
-.uxt-choose .uxt-choose-promise .uxt-heading .uxt-p {
+/* ---------- 3. Side by side: comparison table (LLM.md 13.8) ---------- */
+.uxt-choose .uxt-choose-compare-section .uxt-heading .uxt-p {
     max-width: 760px;
     margin: 6px 0 0 !important;
 }
 
-.uxt-choose .uxt-choose-promise-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    border-top: 1px solid var(--uxt-color-border);
-    border-bottom: 1px solid var(--uxt-color-border);
+.uxt-choose .uxt-choose-compare-wrap {
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
 }
 
-.uxt-choose .uxt-choose-promise-item {
+.uxt-choose .uxt-choose-compare-wrap:focus-visible {
+    outline: 2px solid var(--uxt-color-navy);
+    outline-offset: 4px;
+}
+
+.uxt-choose .uxt-choose-compare {
+    width: 100%;
+    min-width: 880px;
+    margin: 0 !important;
+    border: 0 !important;
+    border-collapse: separate !important;
+    border-spacing: 0;
+    table-layout: fixed;
+}
+
+.uxt-choose .uxt-choose-compare th,
+.uxt-choose .uxt-choose-compare td {
+    padding: 24px 24px !important;
+    border: 0 !important;
+    border-bottom: 1px solid var(--uxt-color-border) !important;
+    background: #ffffff;
+    text-align: left !important;
+    vertical-align: top;
+}
+
+.uxt-choose .uxt-choose-compare th:first-child {
+    width: 22%;
+    padding-left: 2px !important;
+}
+
+.uxt-choose .uxt-choose-compare thead th {
+    padding-top: 28px !important;
+    padding-bottom: 20px !important;
+    vertical-align: bottom;
+}
+
+.uxt-choose .uxt-choose-compare tbody tr:last-child th,
+.uxt-choose .uxt-choose-compare tbody tr:last-child td {
+    border-bottom: 0 !important;
+}
+
+.uxt-choose .uxt-choose-compare .uxt-p {
+    display: block;
+    margin: 0 !important;
+}
+
+/* The UXTeam column reads as one unit: tint, Steel stroke, radius 8 */
+.uxt-choose .uxt-choose-compare .uxt-choose-compare-us {
+    background: #edfdff;
+    border-left: 1px solid var(--uxt-color-border) !important;
+    border-right: 1px solid var(--uxt-color-border) !important;
+}
+
+.uxt-choose .uxt-choose-compare thead .uxt-choose-compare-us {
+    border-top: 1px solid var(--uxt-color-border) !important;
+    border-radius: 8px 8px 0 0;
+}
+
+.uxt-choose .uxt-choose-compare tbody tr:last-child .uxt-choose-compare-us {
+    border-bottom: 1px solid var(--uxt-color-border) !important;
+    border-radius: 0 0 8px 8px;
+}
+
+.uxt-choose .uxt-choose-compare .uxt-choose-compare-us .uxt-p {
+    font-weight: 500 !important;
+    color: var(--uxt-color-navy) !important;
+}
+
+.uxt-choose .uxt-choose-compare-cell {
     display: flex;
-    flex-direction: column;
     align-items: flex-start;
     gap: 10px;
-    padding: 40px 40px 44px;
 }
 
-.uxt-choose .uxt-choose-promise-item:first-child {
-    padding-left: 2px;
-}
-
-.uxt-choose .uxt-choose-promise-item + .uxt-choose-promise-item {
-    border-left: 1px solid var(--uxt-color-border);
-}
-
-.uxt-choose .uxt-choose-promise-icon {
-    width: 40px;
-    height: 40px;
-    margin-bottom: 6px;
+.uxt-choose .uxt-choose-compare-icon {
+    flex: 0 0 24px;
+    width: 24px;
+    height: 24px;
+    margin-top: 2px;
     color: var(--uxt-color-navy);
 }
 
-.uxt-choose .uxt-choose-promise-item .uxt-h3-sm,
-.uxt-choose .uxt-choose-promise-item .uxt-p {
+.uxt-choose .uxt-choose-compare-note {
+    margin: 20px 0 0 !important;
+    color: var(--uxt-color-border) !important;
+}
+
+/* Closing CTA band (LLM.md 13.9): Mist panel, button on the right */
+.uxt-choose .uxt-choose-band {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    margin-top: 64px;
+    padding: 40px 48px;
+    background: #f2f3f8;
+    border-radius: 8px;
+}
+
+.uxt-choose .uxt-choose-band-text {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    max-width: 720px;
+}
+
+.uxt-choose .uxt-choose-band .uxt-h3,
+.uxt-choose .uxt-choose-band .uxt-p {
     margin: 0 !important;
+}
+
+.uxt-choose .uxt-choose-band .uxt-button {
+    flex: 0 0 auto;
 }
 
 /* ---------- 4. What our clients say ---------- */
 .uxt-choose .uxt-choose-voices {
-    padding-bottom: 100px;
+    background: radial-gradient(1376px 747px at 50% 100%, #ffecbc 0%, #edfdff 42.79%, #ffffff 100%);
 }
 
 .uxt-choose .uxt-choose-quote-feature,
@@ -391,6 +474,12 @@
 }
 
 @media (max-width: 999px) {
+    .uxt-choose .uxt-choose-compare th:first-child {
+        position: sticky;
+        left: 0;
+        z-index: 1;
+        width: 150px;
+    }
     .uxt-choose .uxt-choose-fact-grid {
         grid-template-columns: repeat(2, 1fr);
     }
@@ -422,17 +511,6 @@
         font-size: 48px !important;
     }
 
-    .uxt-choose .uxt-choose-promise-grid {
-        grid-template-columns: 1fr;
-    }
-    .uxt-choose .uxt-choose-promise-item,
-    .uxt-choose .uxt-choose-promise-item:first-child {
-        padding: 32px 2px;
-    }
-    .uxt-choose .uxt-choose-promise-item + .uxt-choose-promise-item {
-        border-left: 0;
-        border-top: 1px solid var(--uxt-color-border);
-    }
 
     .uxt-choose .uxt-choose-quote-feature .uxt-choose-quote-text {
         font-size: 24px !important;
@@ -451,6 +529,18 @@
 }
 
 @media (max-width: 767px) {
+    .uxt-choose .uxt-choose-compare {
+        min-width: 760px;
+    }
+    .uxt-choose .uxt-choose-compare th:first-child {
+        width: 120px;
+    }
+    .uxt-choose .uxt-choose-band {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 24px;
+        padding: 32px 24px;
+    }
     .uxt-choose .uxt-choose-facts {
         padding-bottom: 40px;
     }

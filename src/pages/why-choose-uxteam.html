@@ -6,8 +6,8 @@
      Classes: docs/CLASS-REGISTRY.md. New classes for this page are in
      PART T (src/css/parts/part-t-choose.css), scoped to .uxt-choose.
      Sections: hero + logos (reused) · at a glance (new) · three pillars (new,
-     High) · on every engagement (new, Warm Glow) · outcomes (reused) ·
-     what clients say (new) · FAQ (reused component).
+     High) · how we work (reused) · side by side comparison + CTA band (new,
+     High) · what clients say (new, Warm Glow) · outcomes (reused) · FAQ.
      ============================================================ -->
 <div class="uxt-home uxt-choose">
 
@@ -221,35 +221,83 @@
     </div>
   </div>
 
-  <!-- ================= 4. ON EVERY ENGAGEMENT (Warm Glow) ================= -->
-  <div class="uxt-full uxt-section uxt-choose-promise">
-    <div class="uxt-container">
-      <!-- @include partials/elements/heading-intro.html sub="On every engagement" title="What you can hold us to" intro="Three commitments that don't change with the size of the project." -->
+  <!-- ================= 4. HOW WE WORK (approved section, reused whole) ================= -->
+  <!-- @include partials/sections/process.html -->
 
-      <div class="uxt-choose-promise-grid">
-        <div class="uxt-choose-promise-item">
-          <!-- @icon user-check size="40" class="uxt-choose-promise-icon" -->
-          <h3 class="uxt-h3-sm">Senior team only</h3>
-          <p class="uxt-p uxt-p-sm">The people you meet on the first call do the work. No juniors learning on your product.</p>
+  <!-- ================= 5. SIDE BY SIDE (High): comparison table + CTA band ================= -->
+  <div class="uxt-full uxt-section uxt-choose-compare-section">
+    <div class="uxt-container">
+      <!-- @include partials/elements/heading-intro.html sub="Side by side" title="UXTeam and the usual options" intro="How hiring us compares with a typical agency or a freelancer, on the things that decide the result." -->
+
+      <div class="uxt-choose-compare-wrap" role="region" aria-label="Comparison of UXTeam, a typical agency and freelancers" tabindex="0">
+        <table class="uxt-choose-compare">
+          <thead>
+            <tr>
+              <th scope="col"><span class="uxt-accent">What matters</span></th>
+              <th scope="col" class="uxt-choose-compare-us"><span class="uxt-h3-sm">UXTeam</span></th>
+              <th scope="col"><span class="uxt-accent">Typical agency</span></th>
+              <th scope="col"><span class="uxt-accent">Freelancers</span></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row"><span class="uxt-accent">Where the work starts</span></th>
+              <td class="uxt-choose-compare-us"><span class="uxt-choose-compare-cell"><!-- @icon check-circle size="24" class="uxt-choose-compare-icon" --><span class="uxt-p uxt-p-sm">One business metric, and an audit of what's blocking it</span></span></td>
+              <td><span class="uxt-p uxt-p-sm">A brief and a list of deliverables</span></td>
+              <td><span class="uxt-p uxt-p-sm">A task or a set of screens</span></td>
+            </tr>
+            <tr>
+              <th scope="row"><span class="uxt-accent">Who does the work</span></th>
+              <td class="uxt-choose-compare-us"><span class="uxt-choose-compare-cell"><!-- @icon check-circle size="24" class="uxt-choose-compare-icon" --><span class="uxt-p uxt-p-sm">Senior designers and strategists, from the first call</span></span></td>
+              <td><span class="uxt-p uxt-p-sm">Senior people pitch; the delivery team can vary</span></td>
+              <td><span class="uxt-p uxt-p-sm">One person, at the level you hire</span></td>
+            </tr>
+            <tr>
+              <th scope="row"><span class="uxt-accent">How AI is used</span></th>
+              <td class="uxt-choose-compare-us"><span class="uxt-choose-compare-cell"><!-- @icon check-circle size="24" class="uxt-choose-compare-icon" --><span class="uxt-p uxt-p-sm">It speeds first-pass analysis, drafts and audits. A person makes every call.</span></span></td>
+              <td><span class="uxt-p uxt-p-sm">Varies by agency and by project</span></td>
+              <td><span class="uxt-p uxt-p-sm">Depends on the individual</span></td>
+            </tr>
+            <tr>
+              <th scope="row"><span class="uxt-accent">Design and build</span></th>
+              <td class="uxt-choose-compare-us"><span class="uxt-choose-compare-cell"><!-- @icon check-circle size="24" class="uxt-choose-compare-icon" --><span class="uxt-p uxt-p-sm">One team, with in-house developers</span></span></td>
+              <td><span class="uxt-p uxt-p-sm">Often split across teams or partners</span></td>
+              <td><span class="uxt-p uxt-p-sm">Usually design only, or build only</span></td>
+            </tr>
+            <tr>
+              <th scope="row"><span class="uxt-accent">Time to first findings</span></th>
+              <td class="uxt-choose-compare-us"><span class="uxt-choose-compare-cell"><!-- @icon check-circle size="24" class="uxt-choose-compare-icon" --><span class="uxt-p uxt-p-sm">A UX audit report in about 3 days after analytics access</span></span></td>
+              <td><span class="uxt-p uxt-p-sm">A discovery phase first, often several weeks</span></td>
+              <td><span class="uxt-p uxt-p-sm">Depends on availability</span></td>
+            </tr>
+            <tr>
+              <th scope="row"><span class="uxt-accent">How you know it worked</span></th>
+              <td class="uxt-choose-compare-us"><span class="uxt-choose-compare-cell"><!-- @icon check-circle size="24" class="uxt-choose-compare-icon" --><span class="uxt-p uxt-p-sm">Reported against the metric agreed at the start</span></span></td>
+              <td><span class="uxt-p uxt-p-sm">Delivery against the brief</span></td>
+              <td><span class="uxt-p uxt-p-sm">Sign-off on the files</span></td>
+            </tr>
+            <tr>
+              <th scope="row"><span class="uxt-accent">Confidentiality and IP</span></th>
+              <td class="uxt-choose-compare-us"><span class="uxt-choose-compare-cell"><!-- @icon check-circle size="24" class="uxt-choose-compare-icon" --><span class="uxt-p uxt-p-sm">Mutual NDA, full IP ownership, your data used only for your project</span></span></td>
+              <td><span class="uxt-p uxt-p-sm">Set by each contract</span></td>
+              <td><span class="uxt-p uxt-p-sm">Set by each contract</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="uxt-p uxt-p-xs uxt-choose-compare-note">The agency and freelancer columns describe common setups, not any named company.</p>
+
+      <div class="uxt-choose-band">
+        <div class="uxt-choose-band-text">
+          <h3 class="uxt-h3">Not sure what's holding growth back?</h3>
+          <p class="uxt-p uxt-p-sm">Start with a UX audit. It's a fixed fee, quoted after one call, with a report in about 3 days after we get analytics access.</p>
         </div>
-        <div class="uxt-choose-promise-item">
-          <!-- @icon code size="40" class="uxt-choose-promise-icon" -->
-          <h3 class="uxt-h3-sm">Design and build together</h3>
-          <p class="uxt-p uxt-p-sm">Our in-house developers build what we design, so nothing is lost between design and code.</p>
-        </div>
-        <div class="uxt-choose-promise-item">
-          <!-- @icon target size="40" class="uxt-choose-promise-icon" -->
-          <h3 class="uxt-h3-sm">Metrics agreed upfront</h3>
-          <p class="uxt-p uxt-p-sm">We agree one metric before work starts, then report against it. We never promise a result.</p>
-        </div>
+        <!-- @include partials/elements/button.html type="primary" label="Start with an audit" href="#book-call" -->
       </div>
     </div>
   </div>
 
-  <!-- ================= 5. PROOF: CLIENT RESULTS (approved section, reused whole) ================= -->
-  <!-- @include partials/sections/outcomes.html -->
-
-  <!-- ================= 6. WHAT OUR CLIENTS SAY ================= -->
+  <!-- ================= 6. WHAT OUR CLIENTS SAY (Warm Glow) ================= -->
   <div class="uxt-full uxt-section uxt-choose-voices">
     <div class="uxt-container">
       <!-- @include partials/elements/heading.html sub="Client voices" title="What our clients say" -->
@@ -281,7 +329,10 @@
     </div>
   </div>
 
-  <!-- ================= 7. FAQ ================= -->
+  <!-- ================= 7. PROOF: CLIENT RESULTS (approved section, reused whole) ================= -->
+  <!-- @include partials/sections/outcomes.html -->
+
+  <!-- ================= 8. FAQ ================= -->
   <div class="uxt-full uxt-section uxt-faq">
     <div class="uxt-container">
       <!-- @include partials/elements/heading.html sub="FAQs" title="What we observe, think, and learn" -->

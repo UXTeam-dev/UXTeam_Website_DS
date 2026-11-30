@@ -58,7 +58,8 @@
     "PART B",
     "PART C",
     "PART M",
-    "PART R"
+    "PART R",
+    "PART T (new)"
    ],
    "scope": "global",
    "scopes": [],
@@ -596,7 +597,8 @@
     "PART F",
     "PART G",
     "PART P",
-    "PART R"
+    "PART R",
+    "PART T (new)"
    ],
    "scope": "global",
    "scopes": [],
@@ -4123,7 +4125,7 @@
     "pages/why-choose-uxteam.html"
    ]
   },
-  "uxt-choose-promise": {
+  "uxt-choose-compare-section": {
    "kind": "styled",
    "sources": [
     "PART T (new)"
@@ -4132,12 +4134,12 @@
    "scopes": [
     ".uxt-choose"
    ],
-   "example": ".uxt-choose .uxt-choose-promise",
+   "example": ".uxt-choose .uxt-choose-compare-section .uxt-heading .uxt-p",
    "usedIn": [
     "pages/why-choose-uxteam.html"
    ]
   },
-  "uxt-choose-promise-grid": {
+  "uxt-choose-compare-wrap": {
    "kind": "styled",
    "sources": [
     "PART T (new)"
@@ -4146,12 +4148,12 @@
    "scopes": [
     ".uxt-choose"
    ],
-   "example": ".uxt-choose .uxt-choose-promise-grid",
+   "example": ".uxt-choose .uxt-choose-compare-wrap",
    "usedIn": [
     "pages/why-choose-uxteam.html"
    ]
   },
-  "uxt-choose-promise-item": {
+  "uxt-choose-compare": {
    "kind": "styled",
    "sources": [
     "PART T (new)"
@@ -4160,12 +4162,12 @@
    "scopes": [
     ".uxt-choose"
    ],
-   "example": ".uxt-choose .uxt-choose-promise-item",
+   "example": ".uxt-choose .uxt-choose-compare",
    "usedIn": [
     "pages/why-choose-uxteam.html"
    ]
   },
-  "uxt-choose-promise-icon": {
+  "uxt-choose-compare-us": {
    "kind": "styled",
    "sources": [
     "PART T (new)"
@@ -4174,8 +4176,78 @@
    "scopes": [
     ".uxt-choose"
    ],
-   "example": ".uxt-choose .uxt-choose-promise-icon",
+   "example": ".uxt-choose .uxt-choose-compare .uxt-choose-compare-us",
+   "usedIn": [
+    "pages/why-choose-uxteam.html"
+   ]
+  },
+  "uxt-choose-compare-cell": {
+   "kind": "styled",
+   "sources": [
+    "PART T (new)"
+   ],
+   "scope": ".uxt-choose",
+   "scopes": [
+    ".uxt-choose"
+   ],
+   "example": ".uxt-choose .uxt-choose-compare-cell",
+   "usedIn": [
+    "pages/why-choose-uxteam.html"
+   ]
+  },
+  "uxt-choose-compare-icon": {
+   "kind": "styled",
+   "sources": [
+    "PART T (new)"
+   ],
+   "scope": ".uxt-choose",
+   "scopes": [
+    ".uxt-choose"
+   ],
+   "example": ".uxt-choose .uxt-choose-compare-icon",
    "usedIn": []
+  },
+  "uxt-choose-compare-note": {
+   "kind": "styled",
+   "sources": [
+    "PART T (new)"
+   ],
+   "scope": ".uxt-choose",
+   "scopes": [
+    ".uxt-choose"
+   ],
+   "example": ".uxt-choose .uxt-choose-compare-note",
+   "usedIn": [
+    "pages/why-choose-uxteam.html"
+   ]
+  },
+  "uxt-choose-band": {
+   "kind": "styled",
+   "sources": [
+    "PART T (new)"
+   ],
+   "scope": ".uxt-choose",
+   "scopes": [
+    ".uxt-choose"
+   ],
+   "example": ".uxt-choose .uxt-choose-band",
+   "usedIn": [
+    "pages/why-choose-uxteam.html"
+   ]
+  },
+  "uxt-choose-band-text": {
+   "kind": "styled",
+   "sources": [
+    "PART T (new)"
+   ],
+   "scope": ".uxt-choose",
+   "scopes": [
+    ".uxt-choose"
+   ],
+   "example": ".uxt-choose .uxt-choose-band-text",
+   "usedIn": [
+    "pages/why-choose-uxteam.html"
+   ]
   },
   "uxt-choose-voices": {
    "kind": "styled",

@@ -2,6 +2,16 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.0 · 30 Nov 2026
+
+Why choose UXTeam, second pass (section ideas taken from a competitor comparison page, rewritten for UXTeam in our own words and system):
+- **New High section "Side by side":** a comparison table (LLM.md 13.8) of UXTeam, a typical agency and freelancers on seven criteria, with the UXTeam column highlighted as one unit and a neutral footnote. On tablet and mobile it scrolls inside its own container with the first column pinned.
+- **New CTA band** (LLM.md 13.9) closing that section: "Not sure what's holding growth back?" with "Start with an audit".
+- **How we work** (approved process section) added, reused whole.
+- The three commitments row is folded into the table rows (who does the work, design and build, how you know it worked), so the same points are not said twice. The Warm Glow band moves to "What our clients say".
+- New order: hero, at a glance, three pillars, how we work, side by side, client quotes, outcomes, FAQ.
+- PART T updated (comparison table, CTA band; commitment styles removed). Bundle rebuilt.
+
 ## 2.1.0 · 30 Nov 2026
 
 **New page: Why choose UXTeam** (`src/pages/why-choose-uxteam.html`, wrapper `uxt-home uxt-choose`). Built in code from the system; no Figma frame yet. Copy written from LLM.md 2.5 to 2.7, the brand guide and the knowledge file; needs Chintan's sign off.
