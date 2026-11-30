@@ -4,6 +4,7 @@ Newest first. One entry per change that reaches GitHub. Name the Figma node when
 
 ## 2.7.0 · 30 Nov 2026
 
+- White label page: more space between its white sections, as asked (desktop 280 instead of 220, 1024 and below 220 instead of 180, phones 180 instead of 144, small phones 160 instead of 120). The space under the dark hero and above the booking card and footer keeps the site standard. PART U section 9 of `uxteam-site.css`; CSS only, the page HTML is unchanged. Homepage and What we do unaffected.
 - White label comparison table back to the approved demo look, as asked with a screenshot: row titles in Manrope SemiBold 16 Navy (`uxt-label`, was Besley), no border around the UXTeam column (Navy head, Mist column, radius 8). "What matters" stays in Besley. PART U of `uxteam-site.css` and the page markup (`th` class) changed: hand over both files.
 
 ## 2.6.0 · 26 Nov 2026

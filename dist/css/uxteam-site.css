@@ -9509,6 +9509,7 @@ body.uxt-insight-page .wpb_raw_code:has(.uxt-insight-article) {
      6. Ways to partner: four columns instead of three
      7. Centered closing button under a section
      8. Comparison table (as the approved White label demo)
+     9. More space between the white sections of this page
    ===================================================================== */
 
 /* ---------- 1. Hero trust line ---------- */
@@ -9934,6 +9935,64 @@ body.uxt-insight-page .wpb_raw_code:has(.uxt-insight-article) {
 
 .uxt-wl .uxt-wl-table tbody tr:last-child .uxt-wl-us {
     border-radius: 0 0 8px 8px;
+}
+
+/* ---------- 9. Space between the white sections ---------- */
+/* This page uses more space between its white sections than the site
+   standard (asked for: 280 between sections on desktop instead of 220).
+   Where a section meets a dark area (under the dark hero, and above the
+   booking card and footer) the standard space is kept. Standard values:
+   110 desktop, 90 at 1024, 72 at 767, 60 on small phones (PART B). */
+.uxt-wl .uxt-section:not(.uxt-hero) {
+    padding-top: 140px;
+    padding-bottom: 140px;
+}
+
+.uxt-wl .uxt-hero + .uxt-section {
+    padding-top: 110px;
+}
+
+.uxt-wl .uxt-section:not(.uxt-hero):last-child {
+    padding-bottom: 110px;
+}
+
+@media (max-width: 1024px) {
+    .uxt-wl .uxt-section:not(.uxt-hero) {
+        padding-top: 110px;
+        padding-bottom: 110px;
+    }
+    .uxt-wl .uxt-hero + .uxt-section {
+        padding-top: 90px;
+    }
+    .uxt-wl .uxt-section:not(.uxt-hero):last-child {
+        padding-bottom: 90px;
+    }
+}
+
+@media (max-width: 767px) {
+    .uxt-wl .uxt-section:not(.uxt-hero) {
+        padding-top: 90px;
+        padding-bottom: 90px;
+    }
+    .uxt-wl .uxt-hero + .uxt-section {
+        padding-top: 72px;
+    }
+    .uxt-wl .uxt-section:not(.uxt-hero):last-child {
+        padding-bottom: 72px;
+    }
+}
+
+@media (max-width: 450px) {
+    .uxt-wl .uxt-section:not(.uxt-hero) {
+        padding-top: 80px;
+        padding-bottom: 80px;
+    }
+    .uxt-wl .uxt-hero + .uxt-section {
+        padding-top: 60px;
+    }
+    .uxt-wl .uxt-section:not(.uxt-hero):last-child {
+        padding-bottom: 60px;
+    }
 }
 
 /* ---------- Responsive ---------- */

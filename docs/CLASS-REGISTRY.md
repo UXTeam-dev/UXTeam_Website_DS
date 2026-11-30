@@ -504,6 +504,7 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 | `uxt-hero` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, pages/white-label.html +2 |
 | `uxt-label` | anywhere | global/footer-global.html, pages/white-label.html, partials/sections/wl-compare.html |
 | `uxt-p` | anywhere | pages/homepage.html, pages/what-we-do.html, pages/white-label.html +20 |
+| `uxt-section` | anywhere | global/footer-global.html, pages/homepage.html, pages/what-we-do.html +18 |
 | `uxt-step-icon` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, pages/white-label.html +1 |
 | `uxt-wl` | anywhere | pages/white-label.html |
 | `uxt-wl-band` | inside `.uxt-wl` | pages/white-label.html, partials/sections/wl-services.html |
