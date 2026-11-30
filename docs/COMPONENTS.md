@@ -43,6 +43,17 @@ Icons: `<!-- @icon name size="32" class="uxt-…" -->` inlines a Phosphor Light 
 
 A section that works only inside `.uxt-wwd` or `.uxt-about` is used on another page only after its styles move to a shared PART (CSS-GUIDE 5.4).
 
+### Page sections (Why choose UXTeam, PART T, only inside `.uxt-choose`)
+
+Markup lives in `src/pages/why-choose-uxteam.html`. Copy from there; move the styles to a shared PART before using them on another page.
+
+| Section | Classes to know |
+|---|---|
+| At a glance: four Besley numerals with hairlines | `uxt-choose-facts`, `uxt-choose-fact-grid`, `uxt-choose-fact` (+ `uxt-stat-num`, `uxt-stat-text`) |
+| Pillar cards: text, arrow points, proof row, drawn diagram on a Mist panel | `uxt-choose-pillar`, `uxt-choose-pillar-title`, `uxt-choose-points`, `uxt-choose-proof`, `uxt-choose-diagram`, `uxt-choose-keys` |
+| Commitments on Warm Glow, three icon columns | `uxt-choose-promise`, `uxt-choose-promise-grid`, `uxt-choose-promise-item`, `uxt-choose-promise-icon` |
+| Client quotes: featured quote + two quotes | `uxt-choose-voices`, `uxt-choose-quote-feature`, `uxt-choose-quote-grid`, `uxt-choose-quote` |
+
 ## Global (`src/global/`)
 
 | File | What it is |

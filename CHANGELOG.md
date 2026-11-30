@@ -2,6 +2,14 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.1.0 · 30 Nov 2026
+
+**New page: Why choose UXTeam** (`src/pages/why-choose-uxteam.html`, wrapper `uxt-home uxt-choose`). Built in code from the system; no Figma frame yet. Copy written from LLM.md 2.5 to 2.7, the brand guide and the knowledge file; needs Chintan's sign off.
+
+- Sections: display hero + logo strip (reused), At a glance (four facts, new), three pillars as white cards with drawn SVG diagrams on Mist panels and a proof row each (new, High), On every engagement on Warm Glow (three commitments with Phosphor icons, new), Outcomes we've delivered (reused whole), What our clients say (one featured quote and two quotes, new), FAQ with written answers (reused component).
+- **PART T (new, scoped to `.uxt-choose`):** `src/css/parts/part-t-choose.css`, imported in `uxteam-site-additions.css`. Handover: `dist/css/uxteam-site-additions.css` (PART S and T).
+- `bundles/why-choose-uxteam.html`: one self-contained file (both stylesheets inlined) to open in a browser. Images still load from new.ux.team.
+
 ## 2.0.0 · 25 Nov 2026
 
 **The repo now uses the developers' class system (`uxt-`), the same CSS that runs on new.ux.team.** Pages built here paste into a Salient Raw HTML element as they are, with no `<style>` block to remove.

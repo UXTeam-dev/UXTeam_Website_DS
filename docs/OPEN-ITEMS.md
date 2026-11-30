@@ -12,6 +12,7 @@ Things that are placeholders, pending a decision, or waiting for a file. Remove 
 | Aeonik font files, or confirmation the theme path `/wp-content/themes/salient/fonts/Aeonik/` stays | Previews outside WordPress fall back to Manrope | Headings show in Manrope in previews |
 | What we do hero has no eyebrow above the H1 | LLM.md rule 20 (every hero has an eyebrow); `npm run check` warns on the developers' file | Raise with the developers; new pages must have one |
 | Insights pages end with the footer only | The booking card is global; switching it off for Insights is a WordPress setting | Pages keep the global booking card |
+| Agree PART T (Why choose UXTeam page, scoped to `.uxt-choose`) | New page sections: facts, pillar cards with diagrams, commitments, client quotes | In `dist/css/uxteam-site-additions.css`, not live yet |
 | Agree PART S (`uxt-placeholder`, `uxt-nowrap`) | The first new PART, global, for image placeholders and no-wrap spans | In `dist/css/uxteam-site-additions.css`, not live yet |
 
 ## Waiting for files
@@ -48,6 +49,9 @@ Each is built as a partial with a new PART the first time a page needs it (LLM.m
 - The eyebrow rule (LLM.md 8.4) does not apply to detail pages, whose body blocks and "Other success stories" / "Other insights" rows have no eyebrow in Figma. Confirm, or add eyebrows there too.
 
 ## Copy to review
+
+- Why choose UXTeam page: all copy written from the brand guide and knowledge file; needs Chintan's sign off. It reuses the outcomes section as approved, so the 3motionAI card shows there too (see placeholder copy above).
+
 
 "Synergy" and "solutions" appear in approved Figma copy on the Insights article and the Squaircle success story (old system pages). Confirm with Chintan whether to keep or change them before those pages are converted.
 

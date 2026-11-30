@@ -53,4 +53,433 @@
 .uxt-nowrap {
     white-space: nowrap;
 }
+/* =====================================================================
+   PART T | WHY CHOOSE UXTEAM PAGE  (Figma: not designed yet, built from
+   the system: approach grid, What we do capability card and why grid)
+   HTML: src/pages/why-choose-uxteam.html, wrapped in
+         <div class="uxt-home uxt-choose">
+   Scope: .uxt-choose
+   Reuses the homepage styles (Part C) for the hero, logos, outcomes and
+   FAQ. This part adds only what is new:
+     1. At a glance: four Besley numerals with hairlines
+     2. Three pillars: white cards with a drawn diagram on a Mist panel
+     3. On every engagement: three icon columns on Warm Glow
+     4. What our clients say: one featured quote and two quotes
+   ===================================================================== */
+
+/* ---------- 1. At a glance ---------- */
+.uxt-choose .uxt-choose-facts {
+    padding-bottom: 60px;
+}
+
+.uxt-choose .uxt-choose-fact-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    border-top: 1px solid var(--uxt-color-border);
+    border-bottom: 1px solid var(--uxt-color-border);
+}
+
+.uxt-choose .uxt-choose-fact {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 40px 32px 44px;
+    border-left: 1px solid var(--uxt-color-border);
+}
+
+.uxt-choose .uxt-choose-fact:first-child {
+    padding-left: 2px;
+    border-left: 0;
+}
+
+.uxt-choose .uxt-choose-fact .uxt-h2,
+.uxt-choose .uxt-choose-fact .uxt-h3-sm,
+.uxt-choose .uxt-choose-fact .uxt-p {
+    margin: 0 !important;
+}
+
+.uxt-choose .uxt-choose-fact .uxt-p {
+    margin-top: 8px !important;
+    max-width: 240px;
+}
+
+/* ---------- 2. Three pillars ---------- */
+.uxt-choose .uxt-choose-pillars {
+    padding-top: 60px;
+}
+
+.uxt-choose .uxt-choose-pillars .uxt-heading .uxt-p {
+    max-width: 760px;
+    margin: 6px 0 0 !important;
+}
+
+.uxt-choose .uxt-choose-pillar-list {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.uxt-choose .uxt-choose-pillar {
+    display: flex;
+    align-items: center;
+    gap: 48px;
+    padding: 40px 40px 40px 56px;
+    background: #ffffff;
+    border: 1px solid var(--uxt-color-border);
+    border-radius: 8px;
+    scroll-margin-top: 120px;
+}
+
+.uxt-choose .uxt-choose-pillar-text {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.uxt-choose .uxt-choose-pillar-title {
+    margin: 12px 0 16px !important;
+    font-size: 40px !important;
+    line-height: 1.2 !important;
+    color: var(--uxt-color-navy) !important;
+    text-wrap: balance;
+}
+
+.uxt-choose .uxt-choose-pillar-text > .uxt-p {
+    margin: 0 0 24px !important;
+    text-wrap: pretty;
+}
+
+.uxt-choose .uxt-choose-points {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin: 0 0 32px !important;
+    padding: 0 !important;
+    list-style: none !important;
+}
+
+.uxt-choose .uxt-choose-points li {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin: 0 !important;
+    padding: 0 !important;
+    list-style: none !important;
+}
+
+.uxt-choose .uxt-choose-bullet {
+    flex: 0 0 16px;
+    width: 16px;
+    height: 16px;
+    margin-top: 6px;
+    color: var(--uxt-color-body);
+}
+
+.uxt-choose .uxt-choose-points .uxt-p {
+    font-weight: 500 !important;
+}
+
+.uxt-choose .uxt-choose-proof {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    width: 100%;
+    padding-top: 24px;
+    border-top: 1px solid var(--uxt-color-border);
+}
+
+.uxt-choose .uxt-choose-proof .uxt-h3-sm,
+.uxt-choose .uxt-choose-proof .uxt-p {
+    margin: 0 !important;
+}
+
+.uxt-choose .uxt-choose-proof .uxt-p {
+    color: var(--uxt-color-border) !important;
+}
+
+/* Diagram panel: Mist, radius 8, drawing in Navy 1.5 with one G4 shape */
+.uxt-choose .uxt-choose-diagram {
+    flex: 0 0 auto;
+    width: 518px;
+    max-width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 24px;
+    padding: 40px 24px 32px;
+    box-sizing: border-box;
+    background: #f2f3f8;
+    border-radius: 8px;
+    color: var(--uxt-color-navy);
+}
+
+.uxt-choose .uxt-choose-diagram-art {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.uxt-choose .uxt-choose-fill-white {
+    fill: #ffffff;
+}
+
+.uxt-choose .uxt-choose-stop-start {
+    stop-color: #a9fbff;
+}
+
+.uxt-choose .uxt-choose-stop-end {
+    stop-color: #fedfba;
+}
+
+.uxt-choose .uxt-choose-keys {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px 24px;
+    margin: 0 !important;
+    padding: 0 !important;
+    list-style: none !important;
+    counter-reset: uxt-choose-key;
+}
+
+.uxt-choose .uxt-choose-keys li {
+    margin: 0 !important;
+    padding: 0 !important;
+    list-style: none !important;
+    counter-increment: uxt-choose-key;
+}
+
+.uxt-choose .uxt-choose-keys li::before {
+    content: counter(uxt-choose-key) ". ";
+    color: var(--uxt-color-border);
+}
+
+.uxt-choose .uxt-choose-center {
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+}
+
+/* ---------- 3. On every engagement (Warm Glow, as the What we do why grid) ---------- */
+.uxt-choose .uxt-choose-promise {
+    background: radial-gradient(1376px 747px at 50% 100%, #ffecbc 0%, #edfdff 42.79%, #ffffff 100%);
+}
+
+.uxt-choose .uxt-choose-promise .uxt-heading .uxt-p {
+    max-width: 760px;
+    margin: 6px 0 0 !important;
+}
+
+.uxt-choose .uxt-choose-promise-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    border-top: 1px solid var(--uxt-color-border);
+    border-bottom: 1px solid var(--uxt-color-border);
+}
+
+.uxt-choose .uxt-choose-promise-item {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 40px 40px 44px;
+}
+
+.uxt-choose .uxt-choose-promise-item:first-child {
+    padding-left: 2px;
+}
+
+.uxt-choose .uxt-choose-promise-item + .uxt-choose-promise-item {
+    border-left: 1px solid var(--uxt-color-border);
+}
+
+.uxt-choose .uxt-choose-promise-icon {
+    width: 40px;
+    height: 40px;
+    margin-bottom: 6px;
+    color: var(--uxt-color-navy);
+}
+
+.uxt-choose .uxt-choose-promise-item .uxt-h3-sm,
+.uxt-choose .uxt-choose-promise-item .uxt-p {
+    margin: 0 !important;
+}
+
+/* ---------- 4. What our clients say ---------- */
+.uxt-choose .uxt-choose-voices {
+    padding-bottom: 100px;
+}
+
+.uxt-choose .uxt-choose-quote-feature,
+.uxt-choose .uxt-choose-quote {
+    display: flex;
+    flex-direction: column;
+    margin: 0 !important;
+    padding: 0;
+}
+
+.uxt-choose .uxt-choose-quote-feature {
+    align-items: center;
+    max-width: 920px;
+    margin: 0 auto 64px !important;
+    text-align: center;
+    gap: 24px;
+}
+
+.uxt-choose .uxt-choose-quote-text {
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+    font-family: var(--uxt-font-besley) !important;
+    font-style: italic !important;
+    font-weight: 400 !important;
+    font-size: 22px !important;
+    line-height: 1.5 !important;
+    color: var(--uxt-color-heading) !important;
+    quotes: none;
+    text-wrap: pretty;
+}
+
+.uxt-choose .uxt-choose-quote-feature .uxt-choose-quote-text {
+    font-size: 28px !important;
+    line-height: 1.45 !important;
+    text-wrap: balance;
+}
+
+.uxt-choose .uxt-choose-quote-text::before,
+.uxt-choose .uxt-choose-quote-text::after {
+    content: none !important;
+}
+
+.uxt-choose .uxt-choose-quote-person {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.uxt-choose .uxt-choose-quote-person .uxt-accent {
+    color: var(--uxt-color-border) !important;
+}
+
+.uxt-choose .uxt-choose-quote-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    border-top: 1px solid var(--uxt-color-border);
+}
+
+.uxt-choose .uxt-choose-quote {
+    justify-content: space-between;
+    gap: 24px;
+    padding: 40px 48px 0;
+}
+
+.uxt-choose .uxt-choose-quote:first-child {
+    padding-left: 2px;
+}
+
+.uxt-choose .uxt-choose-quote + .uxt-choose-quote {
+    border-left: 1px solid var(--uxt-color-border);
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 1280px) {
+    .uxt-choose .uxt-choose-diagram {
+        width: 44%;
+    }
+}
+
+@media (max-width: 999px) {
+    .uxt-choose .uxt-choose-fact-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .uxt-choose .uxt-choose-fact:nth-child(odd) {
+        padding-left: 2px;
+        border-left: 0;
+    }
+    .uxt-choose .uxt-choose-fact:nth-child(n + 3) {
+        border-top: 1px solid var(--uxt-color-border);
+    }
+
+    .uxt-choose .uxt-choose-pillar {
+        flex-direction: column-reverse;
+        align-items: stretch;
+        gap: 32px;
+        padding: 32px;
+    }
+    .uxt-choose .uxt-choose-diagram {
+        width: 100%;
+    }
+    .uxt-choose .uxt-choose-diagram-art {
+        max-width: 480px;
+        margin: 0 auto;
+    }
+    .uxt-choose .uxt-choose-pillar-title {
+        font-size: 32px !important;
+    }
+    .uxt-choose .uxt-choose-fact .uxt-h2.uxt-stat-num {
+        font-size: 48px !important;
+    }
+
+    .uxt-choose .uxt-choose-promise-grid {
+        grid-template-columns: 1fr;
+    }
+    .uxt-choose .uxt-choose-promise-item,
+    .uxt-choose .uxt-choose-promise-item:first-child {
+        padding: 32px 2px;
+    }
+    .uxt-choose .uxt-choose-promise-item + .uxt-choose-promise-item {
+        border-left: 0;
+        border-top: 1px solid var(--uxt-color-border);
+    }
+
+    .uxt-choose .uxt-choose-quote-feature .uxt-choose-quote-text {
+        font-size: 24px !important;
+    }
+    .uxt-choose .uxt-choose-quote-grid {
+        grid-template-columns: 1fr;
+    }
+    .uxt-choose .uxt-choose-quote,
+    .uxt-choose .uxt-choose-quote:first-child {
+        padding: 32px 2px;
+    }
+    .uxt-choose .uxt-choose-quote + .uxt-choose-quote {
+        border-left: 0;
+        border-top: 1px solid var(--uxt-color-border);
+    }
+}
+
+@media (max-width: 767px) {
+    .uxt-choose .uxt-choose-facts {
+        padding-bottom: 40px;
+    }
+    .uxt-choose .uxt-choose-pillars {
+        padding-top: 40px;
+    }
+    .uxt-choose .uxt-choose-fact {
+        padding: 24px 16px 28px;
+    }
+    .uxt-choose .uxt-choose-fact .uxt-h2.uxt-stat-num {
+        font-size: 40px !important;
+    }
+    .uxt-choose .uxt-choose-pillar {
+        padding: 24px 20px;
+    }
+    .uxt-choose .uxt-choose-diagram {
+        padding: 24px 16px;
+    }
+    .uxt-choose .uxt-choose-pillar-title {
+        font-size: 26px !important;
+    }
+    .uxt-choose .uxt-choose-quote-feature {
+        margin-bottom: 40px !important;
+    }
+    .uxt-choose .uxt-choose-quote-feature .uxt-choose-quote-text {
+        font-size: 22px !important;
+    }
+    .uxt-choose .uxt-choose-quote-text {
+        font-size: 20px !important;
+    }
+}
 
