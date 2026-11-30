@@ -2,6 +2,11 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.10.0 · 30 Nov 2026
+
+- How we work, The story: the scroll-driven dot and focus outline are removed (back to static G4 dots and Steel card outlines). `uxt-hww-story-rail` and `uxt-hww-story-mover` are gone.
+- **Preview shell** (`scripts/build.mjs`, every preview page): the stand-in header now follows the approved header design (legacy `site-header`): Ink bar that continues into the dark hero, white UXTeam logo (`assets/logos/uxteam-logo-white.svg`, inlined), the site navigation (What We Do, UXAudit, Work, About, Insights, Contact) and the Glass "Book a Discovery Call" (short "Book a Call" on mobile). The yellow preview note strip is removed. Preview only: the live site keeps Salient's own header.
+
 ## 2.9.0 · 30 Nov 2026
 
 How we work, The story:

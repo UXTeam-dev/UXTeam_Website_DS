@@ -126,7 +126,7 @@
 .uxt-hww .uxt-hww-story-card {
     padding: 32px;
     background: #ffffff;
-    border: 1px solid #acb5c2;
+    border: 1px solid var(--uxt-color-border);
     border-radius: 8px;
 }
 
@@ -162,75 +162,6 @@
 
 .uxt-hww .uxt-hww-story-col dd {
     margin: 0 !important;
-}
-
-/* The moving dot: only where scroll-driven animations exist */
-.uxt-hww .uxt-hww-story-rail {
-    display: none;
-}
-
-@supports (animation-timeline: view()) {
-    /* .uxt-full clips with overflow: hidden, which makes the band its own
-       scroll box; clip keeps the clipping without that, so the page scroll
-       drives the timeline */
-    .uxt-hww .uxt-hww-story.uxt-full {
-        overflow: clip !important;
-    }
-    .uxt-hww .uxt-hww-story-step {
-        view-timeline: --uxt-hww-step block;
-        view-timeline-inset: 50% 50%;
-    }
-    /* Markers become quiet; the G4 dot is the one that moves */
-    .uxt-hww .uxt-hww-story-dot {
-        border-color: #acb5c2;
-        background: #ffffff;
-    }
-    .uxt-hww .uxt-hww-story-rail {
-        display: block;
-        position: absolute;
-        z-index: 2;
-        top: 8px;
-        bottom: -51px;
-        left: 358px;
-        width: 11px;
-        container-type: size;
-        pointer-events: none;
-    }
-    .uxt-hww .uxt-hww-story-step:last-child .uxt-hww-story-rail {
-        bottom: auto;
-        height: 11px;
-    }
-    .uxt-hww .uxt-hww-story-mover {
-        display: block;
-        width: 11px;
-        height: 11px;
-        box-sizing: border-box;
-        border: 1px solid var(--uxt-color-navy);
-        border-radius: 50%;
-        background: linear-gradient(135deg, #a9fbff 0%, #fedfba 100%);
-        animation: uxt-hww-travel linear both;
-        animation-timeline: --uxt-hww-step;
-        animation-range: cover 0% cover 100%;
-    }
-    /* The card in focus gets the Navy outline; the rest stay light grey */
-    .uxt-hww .uxt-hww-story-card {
-        animation: uxt-hww-focus linear none;
-        animation-timeline: --uxt-hww-step;
-        animation-range: cover 0% cover 100%;
-    }
-}
-
-/* Hidden until its step reaches the middle of the screen, then travels to
-   the next marker and stays there, so passed steps read as progress */
-@keyframes uxt-hww-travel {
-    0% { opacity: 0; transform: translateY(0); }
-    1% { opacity: 1; }
-    100% { opacity: 1; transform: translateY(calc(100cqh - 11px)); }
-}
-
-@keyframes uxt-hww-focus {
-    from { border-color: var(--uxt-color-navy); }
-    to { border-color: var(--uxt-color-navy); }
 }
 
 /* ---------- 3. How we report ---------- */
@@ -596,9 +527,6 @@
     .uxt-hww .uxt-hww-story-step:not(:last-child)::before {
         left: 323px;
     }
-    .uxt-hww .uxt-hww-story-rail {
-        left: 318px;
-    }
 }
 
 @media (max-width: 999px) {
@@ -622,9 +550,6 @@
     }
     .uxt-hww .uxt-hww-story-step:not(:last-child)::before {
         left: 5px;
-    }
-    .uxt-hww .uxt-hww-story-rail {
-        left: 0;
     }
     .uxt-hww .uxt-hww-report-steps {
         grid-template-columns: 1fr 1fr;
@@ -751,19 +676,5 @@
     .uxt-hww .uxt-hww-report-arrow {
         width: 24px;
         margin-bottom: 14px;
-    }
-}
-
-@media (prefers-reduced-motion: reduce) {
-    .uxt-hww .uxt-hww-story-mover,
-    .uxt-hww .uxt-hww-story-card {
-        animation: none;
-    }
-    .uxt-hww .uxt-hww-story-rail {
-        display: none;
-    }
-    .uxt-hww .uxt-hww-story-dot {
-        background: linear-gradient(135deg, #a9fbff 0%, #fedfba 100%);
-        border-color: var(--uxt-color-navy);
     }
 }

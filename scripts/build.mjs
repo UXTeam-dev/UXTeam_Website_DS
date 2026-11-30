@@ -88,15 +88,33 @@ function additions() {
 /* ---------- preview shell ---------- */
 const forPreview = (html) => html.replace(/(["'(])\/wp-content\//g, `$1${LIVE}/wp-content/`);
 
+const LOGO_WHITE = readFileSync(join(ROOT, 'assets', 'logos', 'uxteam-logo-white.svg'), 'utf8').trim();
+
+/* Stand-in for Salient's header, drawn from the approved design (legacy site-header:
+   Ink bar that continues into the dark hero, white logo, the site navigation, Glass CTA).
+   PREVIEW ONLY: the live site renders its own header. */
 const STANDIN_HEADER = `<!-- PREVIEW ONLY: stand-in for Salient's native header. Not part of the page. -->
-<header class="preview-header"><a href="#" class="preview-logo">UXTeam</a><nav><a href="#">What We Do</a><a href="#">Success Stories</a><a href="#">Insights</a><a href="#">About</a></nav></header>`;
+<header class="preview-header">
+  <a href="#" class="preview-logo" aria-label="UXTeam home">${LOGO_WHITE}</a>
+  <nav class="preview-nav" aria-label="Main">
+    <a href="#">What We Do<svg viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M14 8 9 13 4 8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a href="#">UXAudit</a><a href="#">Work<svg viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M14 8 9 13 4 8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a href="#">About<svg viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M14 8 9 13 4 8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a href="#">Insights</a><a href="#">Contact</a>
+  </nav>
+  <div class="uxt-home preview-cta">
+    <a href="#book-call" class="uxt-button uxt-button-glass"><span class="uxt-button-label"><span class="preview-cta-full">Book a Discovery Call</span><span class="preview-cta-short">Book a Call</span></span><span class="uxt-button-circle"><svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+  </div>
+</header>`;
 
 const STANDIN_CSS = `/* PREVIEW ONLY. Not part of uxteam-site.css. */
 body{margin:0}
-.preview-header{position:sticky;top:0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:18px 120px;background:#0a1b33;font:500 16px/1 'Manrope',sans-serif}
-.preview-header a{color:#fff;text-decoration:none;margin-left:28px}.preview-logo{margin-left:0!important;font-weight:600;font-size:20px}
-.preview-note{font:13px/1.4 'Manrope',sans-serif;background:#fedfba;color:#0a1b33;padding:8px 120px}
-@media (max-width:999px){.preview-header,.preview-note{padding-left:24px;padding-right:24px}.preview-header nav{display:none}}`;
+.preview-header{display:flex;align-items:center;justify-content:space-between;gap:32px;height:92px;padding:0 120px;box-sizing:border-box;background:#0d1315}
+.preview-logo{display:flex;flex:0 0 auto}.preview-logo svg{display:block;width:156px;height:auto}
+.preview-nav{display:flex;align-items:center;gap:32px;font:500 16px/1 'Manrope',sans-serif}
+.preview-nav a{display:inline-flex;align-items:center;gap:4px;color:#fff;text-decoration:none}
+.preview-nav a:hover{opacity:.8}.preview-nav svg{width:16px;height:16px}
+.preview-cta{flex:0 0 auto}.preview-cta-short{display:none}
+@media (max-width:1280px){.preview-header{padding:0 40px}.preview-nav{gap:22px}}
+@media (max-width:1024px){.preview-nav{display:none}}
+@media (max-width:767px){.preview-header{height:70px;padding:0 15px}.preview-logo svg{width:120px}.preview-cta-full{display:none}.preview-cta-short{display:inline}}`;
 
 const STANDIN_JS = `<!-- PREVIEW ONLY: stand-in FAQ toggle. The live site uses its own global script. -->
 <script>
@@ -132,7 +150,6 @@ function previewDoc(title, body, footer) {
 </head>
 <body>
 ${STANDIN_HEADER}
-<p class="preview-note">Preview. Images load from ${LIVE}. Aeonik shows only where it is installed. Header and FAQ script are stand-ins.</p>
 ${forPreview(body)}
 ${forPreview(footer)}
 ${STANDIN_JS}
