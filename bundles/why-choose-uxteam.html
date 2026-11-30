@@ -8164,7 +8164,7 @@ body .nectar-cta.ss-e2m-btn .link_text:focus-visible::after {
 
 .uxt-choose .uxt-choose-pillar-text > .uxt-p {
     max-width: 440px;
-    margin: 0 !important;
+    margin: 0 0 24px !important;
     text-wrap: pretty;
 }
 
@@ -8174,6 +8174,36 @@ body .nectar-cta.ss-e2m-btn .link_text:focus-visible::after {
 
 
 
+
+.uxt-choose .uxt-choose-points {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin: 0 !important;
+    padding: 0 !important;
+    list-style: none !important;
+}
+
+.uxt-choose .uxt-choose-points li {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin: 0 !important;
+    padding: 0 !important;
+    list-style: none !important;
+}
+
+.uxt-choose .uxt-choose-bullet {
+    flex: 0 0 16px;
+    width: 16px;
+    height: 16px;
+    margin-top: 6px;
+    color: var(--uxt-color-body);
+}
+
+.uxt-choose .uxt-choose-points .uxt-p {
+    font-weight: 500 !important;
+}
 
 /* Diagram panel: Mist, radius 8, drawing in Navy 1.5 with one G4 shape */
 .uxt-choose .uxt-choose-diagram {
@@ -8209,28 +8239,8 @@ body .nectar-cta.ss-e2m-btn .link_text:focus-visible::after {
     stop-color: #fedfba;
 }
 
-.uxt-choose .uxt-choose-keys {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 8px 24px;
-    margin: 0 !important;
-    padding: 0 !important;
-    list-style: none !important;
-    counter-reset: uxt-choose-key;
-}
 
-.uxt-choose .uxt-choose-keys li {
-    margin: 0 !important;
-    padding: 0 !important;
-    list-style: none !important;
-    counter-increment: uxt-choose-key;
-}
 
-.uxt-choose .uxt-choose-keys li::before {
-    content: counter(uxt-choose-key) ". ";
-    color: var(--uxt-color-border);
-}
 
 .uxt-choose .uxt-choose-center {
     display: flex;
@@ -8612,9 +8622,14 @@ body{margin:0}
         <!-- Pillar 1: AI and people -->
         <article class="uxt-choose-pillar" id="ai-and-people">
           <div class="uxt-choose-pillar-text">
-            <span class="uxt-accent uxt-accent-strong">01 &nbsp;·&nbsp; AI and people</span>
+            <span class="uxt-accent uxt-accent-strong">AI and people</span>
             <h3 class="uxt-h3 uxt-choose-pillar-title">AI speeds the work. People make the&nbsp;call.</h3>
             <p class="uxt-p">AI handles the first pass of research and drafts. Senior people make every decision.</p>
+            <ul class="uxt-choose-points">
+              <li><svg class="uxt-choose-bullet" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="uxt-p uxt-p-sm">AI drafts at volume</span></li>
+              <li><svg class="uxt-choose-bullet" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="uxt-p uxt-p-sm">People review every finding</span></li>
+              <li><svg class="uxt-choose-bullet" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="uxt-p uxt-p-sm">One clear recommendation</span></li>
+            </ul>
           </div>
           <div class="uxt-choose-diagram">
             <svg class="uxt-choose-diagram-art" viewBox="0 0 480 340" fill="none" role="img" aria-label="Diagram: many AI drafts pass through one human review and become one recommendation">
@@ -8644,20 +8659,21 @@ body{margin:0}
                 <path d="M392 170l11 11 21-22" stroke-width="2"/>
               </g>
             </svg>
-            <ol class="uxt-choose-keys">
-              <li class="uxt-accent">AI drafts</li>
-              <li class="uxt-accent">People review</li>
-              <li class="uxt-accent">One decision</li>
-            </ol>
           </div>
         </article>
 
         <!-- Pillar 2: Outcomes -->
         <article class="uxt-choose-pillar" id="outcomes-before-screens">
           <div class="uxt-choose-pillar-text">
-            <span class="uxt-accent uxt-accent-strong">02 &nbsp;·&nbsp; Outcomes</span>
+            <span class="uxt-accent uxt-accent-strong">Outcomes</span>
             <h3 class="uxt-h3 uxt-choose-pillar-title">Outcomes before&nbsp;screens.</h3>
             <p class="uxt-p">We agree the business metric first, then design toward it and report on it.</p>
+            <ul class="uxt-choose-points">
+              <li><svg class="uxt-choose-bullet" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="uxt-p uxt-p-sm">Agree the metric</span></li>
+              <li><svg class="uxt-choose-bullet" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="uxt-p uxt-p-sm">Diagnose what's blocking it</span></li>
+              <li><svg class="uxt-choose-bullet" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="uxt-p uxt-p-sm">Design and build toward it</span></li>
+              <li><svg class="uxt-choose-bullet" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="uxt-p uxt-p-sm">Report against it</span></li>
+            </ul>
           </div>
           <div class="uxt-choose-diagram">
             <svg class="uxt-choose-diagram-art" viewBox="0 0 480 340" fill="none" role="img" aria-label="Diagram: a loop that starts with the metric, then diagnosis, then design, then a report against the same metric">
@@ -8689,21 +8705,20 @@ body{margin:0}
                 <circle cx="148" cy="234" r="4" fill="currentColor"/>
               </g>
             </svg>
-            <ol class="uxt-choose-keys">
-              <li class="uxt-accent">Metric</li>
-              <li class="uxt-accent">Diagnose</li>
-              <li class="uxt-accent">Design</li>
-              <li class="uxt-accent">Report</li>
-            </ol>
           </div>
         </article>
 
         <!-- Pillar 3: Experience -->
         <article class="uxt-choose-pillar" id="senior-experts">
           <div class="uxt-choose-pillar-text">
-            <span class="uxt-accent uxt-accent-strong">03 &nbsp;·&nbsp; Experience</span>
+            <span class="uxt-accent uxt-accent-strong">Experience</span>
             <h3 class="uxt-h3 uxt-choose-pillar-title">Senior experts, led by 20+ years in&nbsp;design.</h3>
             <p class="uxt-p">Experienced B2B designers lead your project from the first call.</p>
+            <ul class="uxt-choose-points">
+              <li><svg class="uxt-choose-bullet" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="uxt-p uxt-p-sm">A founder with 20+ years in design</span></li>
+              <li><svg class="uxt-choose-bullet" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="uxt-p uxt-p-sm">A senior team, no juniors</span></li>
+              <li><svg class="uxt-choose-bullet" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="uxt-p uxt-p-sm">Working directly on your product</span></li>
+            </ul>
           </div>
           <div class="uxt-choose-diagram">
             <svg class="uxt-choose-diagram-art" viewBox="0 0 480 340" fill="none" role="img" aria-label="Diagram: one founder guides a small senior team that works directly on your product, with no junior layer">
@@ -8723,11 +8738,6 @@ body{margin:0}
                 <rect x="292" y="270" width="32" height="32" rx="4"/>
               </g>
             </svg>
-            <ol class="uxt-choose-keys">
-              <li class="uxt-accent">Founder</li>
-              <li class="uxt-accent">Senior team</li>
-              <li class="uxt-accent">Your product</li>
-            </ol>
           </div>
         </article>
 

@@ -93,7 +93,7 @@
 
 .uxt-choose .uxt-choose-pillar-text > .uxt-p {
     max-width: 440px;
-    margin: 0 !important;
+    margin: 0 0 24px !important;
     text-wrap: pretty;
 }
 
@@ -103,6 +103,36 @@
 
 
 
+
+.uxt-choose .uxt-choose-points {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin: 0 !important;
+    padding: 0 !important;
+    list-style: none !important;
+}
+
+.uxt-choose .uxt-choose-points li {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin: 0 !important;
+    padding: 0 !important;
+    list-style: none !important;
+}
+
+.uxt-choose .uxt-choose-bullet {
+    flex: 0 0 16px;
+    width: 16px;
+    height: 16px;
+    margin-top: 6px;
+    color: var(--uxt-color-body);
+}
+
+.uxt-choose .uxt-choose-points .uxt-p {
+    font-weight: 500 !important;
+}
 
 /* Diagram panel: Mist, radius 8, drawing in Navy 1.5 with one G4 shape */
 .uxt-choose .uxt-choose-diagram {
@@ -138,28 +168,8 @@
     stop-color: #fedfba;
 }
 
-.uxt-choose .uxt-choose-keys {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 8px 24px;
-    margin: 0 !important;
-    padding: 0 !important;
-    list-style: none !important;
-    counter-reset: uxt-choose-key;
-}
 
-.uxt-choose .uxt-choose-keys li {
-    margin: 0 !important;
-    padding: 0 !important;
-    list-style: none !important;
-    counter-increment: uxt-choose-key;
-}
 
-.uxt-choose .uxt-choose-keys li::before {
-    content: counter(uxt-choose-key) ". ";
-    color: var(--uxt-color-border);
-}
 
 .uxt-choose .uxt-choose-center {
     display: flex;

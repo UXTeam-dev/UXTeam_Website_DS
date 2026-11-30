@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.4.4 · 30 Nov 2026
+
+- Why choose UXTeam pillars: the labels under each diagram are now a short arrow list in the text column (three or four points per pillar); the diagrams carry no text. The 01, 02, 03 numbers are removed from the card labels.
+
 ## 2.4.3 · 30 Nov 2026
 
 - Why choose UXTeam pillars made minimal: proof rows removed, one clear line per pillar at body size, intro "Three things you get on every project, big or small." Proof styles removed from PART T.
