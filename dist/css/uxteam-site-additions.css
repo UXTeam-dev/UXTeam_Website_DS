@@ -633,9 +633,16 @@
     border-bottom-color: #0a1b33;
 }
 
+/* G4 Aqua to Peach on the label text (an accent on a short phrase, LLM.md 8.3) */
 .uxt-choose .uxt-choose-fit-good .uxt-choose-fit-head .uxt-accent {
-    color: var(--uxt-color-peach) !important;
+    display: inline-block;
+    align-self: flex-start;
     opacity: 1;
+    background: linear-gradient(90deg, #a9fbff 0%, #fedfba 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent !important;
+    -webkit-text-fill-color: transparent;
 }
 
 .uxt-choose .uxt-choose-fit-good .uxt-choose-fit-head .uxt-h3 {
