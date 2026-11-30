@@ -5552,6 +5552,20 @@
     "pages/contact.html"
    ]
   },
+  "uxt-contact-message-title": {
+   "kind": "styled",
+   "sources": [
+    "PART W (new)"
+   ],
+   "scope": ".uxt-contact",
+   "scopes": [
+    ".uxt-contact"
+   ],
+   "example": ".uxt-contact .uxt-contact-message-title",
+   "usedIn": [
+    "pages/contact.html"
+   ]
+  },
   "uxt-contact-message-form": {
    "kind": "styled",
    "sources": [
@@ -5618,6 +5632,34 @@
     ".uxt-contact"
    ],
    "example": ".uxt-contact .uxt-contact-panel",
+   "usedIn": [
+    "pages/contact.html"
+   ]
+  },
+  "uxt-contact-panel-head": {
+   "kind": "styled",
+   "sources": [
+    "PART W (new)"
+   ],
+   "scope": ".uxt-contact",
+   "scopes": [
+    ".uxt-contact"
+   ],
+   "example": ".uxt-contact .uxt-contact-panel-head",
+   "usedIn": [
+    "pages/contact.html"
+   ]
+  },
+  "uxt-contact-panel-row": {
+   "kind": "styled",
+   "sources": [
+    "PART W (new)"
+   ],
+   "scope": ".uxt-contact",
+   "scopes": [
+    ".uxt-contact"
+   ],
+   "example": ".uxt-contact .uxt-contact-panel-row",
    "usedIn": [
     "pages/contact.html"
    ]
@@ -5734,7 +5776,7 @@
     "pages/contact.html"
    ]
   },
-  "uxt-contact-facts": {
+  "uxt-contact-panel-note": {
    "kind": "styled",
    "sources": [
     "PART W (new)"
@@ -5743,35 +5785,7 @@
    "scopes": [
     ".uxt-contact"
    ],
-   "example": ".uxt-contact .uxt-contact-facts",
-   "usedIn": [
-    "pages/contact.html"
-   ]
-  },
-  "uxt-contact-fact-num": {
-   "kind": "styled",
-   "sources": [
-    "PART W (new)"
-   ],
-   "scope": ".uxt-contact",
-   "scopes": [
-    ".uxt-contact"
-   ],
-   "example": ".uxt-contact .uxt-contact-fact-num",
-   "usedIn": [
-    "pages/contact.html"
-   ]
-  },
-  "uxt-contact-fact-text": {
-   "kind": "styled",
-   "sources": [
-    "PART W (new)"
-   ],
-   "scope": ".uxt-contact",
-   "scopes": [
-    ".uxt-contact"
-   ],
-   "example": ".uxt-contact .uxt-contact-fact-text",
+   "example": ".uxt-contact .uxt-contact-panel-note",
    "usedIn": [
     "pages/contact.html"
    ]
@@ -5870,20 +5884,6 @@
     ".uxt-contact"
    ],
    "example": ".uxt-contact .uxt-contact-form-cal",
-   "usedIn": [
-    "pages/contact.html"
-   ]
-  },
-  "uxt-contact-form-note": {
-   "kind": "styled",
-   "sources": [
-    "PART W (new)"
-   ],
-   "scope": ".uxt-contact",
-   "scopes": [
-    ".uxt-contact"
-   ],
-   "example": ".uxt-contact .uxt-contact-form-note",
    "usedIn": [
     "pages/contact.html"
    ]

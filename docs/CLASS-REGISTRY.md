@@ -636,9 +636,6 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 | `uxt-contact-clock-tick-major` | inside `.uxt-contact` | pages/contact.html |
 | `uxt-contact-connect` | inside `.uxt-contact` | pages/contact.html |
 | `uxt-contact-connect-grid` | inside `.uxt-contact` | pages/contact.html |
-| `uxt-contact-fact-num` | inside `.uxt-contact` | pages/contact.html |
-| `uxt-contact-fact-text` | inside `.uxt-contact` | pages/contact.html |
-| `uxt-contact-facts` | inside `.uxt-contact` | pages/contact.html |
 | `uxt-contact-faq` | inside `.uxt-contact` | pages/contact.html |
 | `uxt-contact-field` | inside `.uxt-contact` | pages/contact.html |
 | `uxt-contact-find` | inside `.uxt-contact` | pages/contact.html |
@@ -646,7 +643,6 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 | `uxt-contact-form-cal` | inside `.uxt-contact` | pages/contact.html |
 | `uxt-contact-form-error` | inside `.uxt-contact` | pages/contact.html |
 | `uxt-contact-form-hp` | inside `.uxt-contact` | pages/contact.html |
-| `uxt-contact-form-note` | inside `.uxt-contact` | pages/contact.html |
 | `uxt-contact-form-success` | inside `.uxt-contact` | pages/contact.html |
 | `uxt-contact-form-success-icon` | inside `.uxt-contact` | pages/contact.html |
 | `uxt-contact-form-wrap` | inside `.uxt-contact` | pages/contact.html |
@@ -655,6 +651,7 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 | `uxt-contact-message` | inside `.uxt-contact` | pages/contact.html |
 | `uxt-contact-message-form` | inside `.uxt-contact` | pages/contact.html |
 | `uxt-contact-message-sent` | inside `.uxt-contact` | pages/contact.html |
+| `uxt-contact-message-title` | inside `.uxt-contact` | pages/contact.html |
 | `uxt-contact-name` | inside `.uxt-contact` | pages/contact.html |
 | `uxt-contact-office` | inside `.uxt-contact` | pages/contact.html |
 | `uxt-contact-office-address` | inside `.uxt-contact` | pages/contact.html |
@@ -662,9 +659,12 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 | `uxt-contact-panel` | inside `.uxt-contact` | pages/contact.html |
 | `uxt-contact-panel-body` | inside `.uxt-contact` | pages/contact.html |
 | `uxt-contact-panel-glow` | inside `.uxt-contact` | pages/contact.html |
+| `uxt-contact-panel-head` | inside `.uxt-contact` | pages/contact.html |
 | `uxt-contact-panel-info` | inside `.uxt-contact` | pages/contact.html |
+| `uxt-contact-panel-note` | inside `.uxt-contact` | pages/contact.html |
 | `uxt-contact-panel-person` | inside `.uxt-contact` | pages/contact.html |
 | `uxt-contact-panel-photo` | inside `.uxt-contact` | pages/contact.html |
+| `uxt-contact-panel-row` | inside `.uxt-contact` | pages/contact.html |
 | `uxt-contact-panel-thumb` | inside `.uxt-contact` | pages/contact.html |
 | `uxt-contact-role` | inside `.uxt-contact` | pages/contact.html |
 | `uxt-contact-route` | inside `.uxt-contact` | pages/contact.html |

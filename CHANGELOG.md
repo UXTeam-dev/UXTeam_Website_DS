@@ -2,6 +2,13 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 3.1.0 · 30 Nov 2026
+
+Contact page, on request:
+- **"Send us a message"** heading at the H3 size (30) instead of H2 (50).
+- **Book a discovery call card as the person's image:** the eyebrow (white line) and "Let's talk about what you're building." now sit inside the gradient card, then the founder photo, name and role, a line, the note "Tell us about your product, your website, or the experience you want to improve, and we'll recommend the right place to start." (16), the line and the form. The booking card's measurements (Part E and L): 188px text column, 59px gaps, 1204 x about 610. Facts and "30 minutes, no obligation" removed.
+- Fix: the message box is 140px tall again (the shared field height was overriding it).
+
 ## 3.0.0 · 30 Nov 2026
 
 **Contact page rebuilt from the person's wireframe "Contact UXTeam"** with the repo design system (`src/pages/contact.html`, wrapper `uxt-home uxt-contact`). Sections:

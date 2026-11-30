@@ -166,6 +166,10 @@
     margin-bottom: 32px;
 }
 
+.uxt-contact .uxt-contact-message-title {
+    color: var(--uxt-color-navy) !important;
+}
+
 .uxt-contact .uxt-contact-message-form {
     display: flex;
     flex-direction: column;
@@ -173,7 +177,8 @@
     margin: 0;
 }
 
-.uxt-contact .uxt-contact-field textarea {
+/* Message box: taller than the inputs (beats the shared field height) */
+.uxt-contact .uxt-contact-message-form .uxt-contact-field textarea {
     height: 140px !important;
     padding: 12px 16px !important;
     resize: vertical;
@@ -196,11 +201,12 @@
     padding: 120px 0;
 }
 
-/* Panel: 1204 x 473, 2px outside the grid like the booking card */
+/* Card: 1204 wide, 2px outside the grid like the booking card; heading
+   on top, then the founder photo, note and form in one row */
 .uxt-contact .uxt-contact-panel {
     position: relative;
     display: flex;
-    min-height: 473px;
+    flex-direction: column;
     margin: 0 -2px;
     overflow: hidden;
     background:
@@ -209,11 +215,24 @@
     border-radius: 8px;
 }
 
-/* Founder cutout: 425px column, photo frame starts 7px down */
+.uxt-contact .uxt-contact-panel-head {
+    position: relative;
+    z-index: 2;
+    margin: 0 !important;
+    padding: 64px 6.4% 0;
+}
+
+.uxt-contact .uxt-contact-panel-row {
+    display: flex;
+    flex: 1 1 auto;
+    min-height: 455px;
+}
+
+/* Founder cutout: 425px column, the photo sits on the bottom edge */
 .uxt-contact .uxt-contact-panel-photo {
     position: relative;
     flex: 0 0 425px;
-    margin-top: 7px;
+    margin-top: 24px;
     overflow: hidden;
 }
 
@@ -243,14 +262,14 @@
     justify-content: flex-end;
     gap: 59px;
     min-width: 0;
-    padding: 64px 77px 64px 12px;
+    padding: 32px 77px 56px 12px;
 }
 
 .uxt-contact .uxt-contact-panel-info {
     display: flex;
     flex: 0 0 188px;
     flex-direction: column;
-    gap: 21px;
+    gap: 24px;
     width: 188px;
 }
 
@@ -260,7 +279,7 @@
 }
 
 .uxt-contact .uxt-contact-panel-person {
-    padding-bottom: 21px;
+    padding-bottom: 24px;
     border-bottom: 1px solid var(--uxt-color-border);
 }
 
@@ -283,38 +302,9 @@
     color: var(--uxt-color-body) !important;
 }
 
-.uxt-contact .uxt-contact-facts {
-    display: flex;
-    flex-direction: column;
-    gap: 25px;
+.uxt-contact .uxt-contact-panel-note {
     margin: 0 !important;
-    padding: 0 !important;
-    list-style: none !important;
-}
-
-.uxt-contact .uxt-contact-facts li {
-    display: flex;
-    flex-direction: column;
-    margin: 0 !important;
-    padding: 0 !important;
-    list-style: none !important;
-    color: var(--uxt-color-body);
-}
-
-.uxt-contact .uxt-contact-fact-num {
-    font-family: var(--uxt-font-manrope) !important;
-    font-weight: 600 !important;
-    font-size: 20px !important;
-    line-height: 1.4 !important;
-    letter-spacing: -0.01em;
-}
-
-.uxt-contact .uxt-contact-fact-text {
-    font-family: var(--uxt-font-manrope) !important;
-    font-weight: 500 !important;
-    font-size: 16px !important;
-    line-height: 1.4 !important;
-    letter-spacing: -0.01em;
+    color: var(--uxt-color-body) !important;
 }
 
 /* Form: 383px column after a 340px line */
@@ -435,11 +425,6 @@
     margin: 0 !important;
     color: var(--uxt-color-navy) !important;
     text-decoration: underline;
-}
-
-.uxt-contact .uxt-contact-form-note {
-    margin: -4px 0 0 !important;
-    opacity: 0.8;
 }
 
 /* ---------- 5. Locations: Deep Navy band, offices with a live clock ---------- */
@@ -637,9 +622,16 @@
     }
     .uxt-contact .uxt-contact-panel {
         display: block;
-        min-height: 0;
         margin: 0;
         padding: 56px 40px;
+    }
+    .uxt-contact .uxt-contact-panel-head {
+        margin: 0 0 40px !important;
+        padding: 0;
+    }
+    .uxt-contact .uxt-contact-panel-row {
+        display: block;
+        min-height: 0;
     }
     .uxt-contact .uxt-contact-panel-photo {
         display: none;
@@ -679,13 +671,8 @@
         padding-bottom: 0;
         border-bottom: 0;
     }
-    .uxt-contact .uxt-contact-facts {
+    .uxt-contact .uxt-contact-panel-note {
         grid-column: 1 / -1;
-        flex-direction: row;
-        gap: 32px;
-    }
-    .uxt-contact .uxt-contact-facts li {
-        flex: 1 1 0;
     }
     .uxt-contact .uxt-contact-form-wrap {
         flex: none;
@@ -767,10 +754,8 @@
     .uxt-contact .uxt-contact-role {
         font-size: 16px !important;
     }
-    .uxt-contact .uxt-contact-facts {
-        flex-direction: column;
-        gap: 16px;
-        padding-top: 8px !important;
+    .uxt-contact .uxt-contact-panel-head {
+        margin-bottom: 32px !important;
     }
     .uxt-contact .uxt-contact-office {
         display: flex;
