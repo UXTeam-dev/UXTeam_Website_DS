@@ -240,11 +240,6 @@
     vertical-align: bottom;
 }
 
-.uxt-choose .uxt-choose-compare tbody tr:last-child th,
-.uxt-choose .uxt-choose-compare tbody tr:last-child td {
-    border-bottom: 0 !important;
-}
-
 .uxt-choose .uxt-choose-compare .uxt-p {
     display: block;
     margin: 0 !important;
@@ -262,9 +257,31 @@
     border-radius: 8px 8px 0 0;
 }
 
-.uxt-choose .uxt-choose-compare tbody tr:last-child .uxt-choose-compare-us {
+.uxt-choose .uxt-choose-compare tfoot td {
+    padding-top: 8px !important;
+    padding-bottom: 32px !important;
+    border-bottom: 0 !important;
+}
+
+.uxt-choose .uxt-choose-compare tfoot .uxt-choose-compare-us {
     border-bottom: 1px solid var(--uxt-color-border) !important;
     border-radius: 0 0 8px 8px;
+}
+
+/* UXTeam column leads: wider, Navy answers, a Besley line on what it means
+   for the client. The agency column stays quieter in Steel. */
+.uxt-choose .uxt-choose-compare thead .uxt-choose-compare-us {
+    width: 42%;
+}
+
+.uxt-choose .uxt-choose-compare .uxt-choose-compare-value {
+    display: block;
+    margin-top: 10px;
+    color: var(--uxt-color-navy) !important;
+}
+
+.uxt-choose .uxt-choose-compare td:not(.uxt-choose-compare-us) .uxt-p {
+    color: var(--uxt-color-border) !important;
 }
 
 .uxt-choose .uxt-choose-compare .uxt-choose-compare-us .uxt-p {
@@ -384,7 +401,8 @@
        Traditional agencies side by side. No sideways scroll. */
     .uxt-choose .uxt-choose-compare,
     .uxt-choose .uxt-choose-compare thead,
-    .uxt-choose .uxt-choose-compare tbody {
+    .uxt-choose .uxt-choose-compare tbody,
+    .uxt-choose .uxt-choose-compare tfoot {
         display: block;
         min-width: 0;
     }
@@ -396,7 +414,8 @@
     .uxt-choose .uxt-choose-compare td {
         padding: 16px 12px !important;
     }
-    .uxt-choose .uxt-choose-compare th:first-child {
+    .uxt-choose .uxt-choose-compare th:first-child,
+    .uxt-choose .uxt-choose-compare thead .uxt-choose-compare-us {
         position: static;
         width: auto;
     }
@@ -408,8 +427,21 @@
         padding: 24px 2px 8px !important;
         border-bottom: 0 !important;
     }
-    .uxt-choose .uxt-choose-compare tbody tr:last-child th {
-        padding-bottom: 8px !important;
+    .uxt-choose .uxt-choose-compare tfoot {
+        display: block;
+    }
+    .uxt-choose .uxt-choose-compare tfoot tr {
+        grid-template-columns: 1fr;
+    }
+    .uxt-choose .uxt-choose-compare .uxt-choose-compare-empty {
+        display: none;
+    }
+    .uxt-choose .uxt-choose-compare tfoot .uxt-choose-compare-us {
+        border-left: 0 !important;
+        border-right: 0 !important;
+        border-bottom: 0 !important;
+        background: transparent;
+        padding: 24px 2px 0 !important;
     }
     .uxt-choose .uxt-choose-pillar {
         padding: 24px 20px;

@@ -50,7 +50,7 @@ Markup lives in `src/pages/why-choose-uxteam.html`. Copy from there; move the st
 | Section | Classes to know |
 |---|---|
 | Pillar cards: label, title, one line, arrow points, drawn diagram on a Mist panel | `uxt-choose-pillar`, `uxt-choose-pillar-title`, `uxt-choose-points`, `uxt-choose-bullet`, `uxt-choose-diagram` |
-| Comparison table, UXTeam column highlighted, scrolls on small screens | `uxt-choose-compare-section`, `uxt-choose-compare-wrap`, `uxt-choose-compare`, `uxt-choose-compare-us` |
+| Comparison table, UXTeam column highlighted, scrolls on small screens | `uxt-choose-compare-section`, `uxt-choose-compare-wrap`, `uxt-choose-compare`, `uxt-choose-compare-us`, `uxt-choose-compare-value`, `uxt-choose-compare-empty` |
 | Good fit: two matching white cards with icon lists, Warm Glow | `uxt-choose-fit`, `uxt-choose-fit-grid`, `uxt-choose-fit-card`, `uxt-choose-fit-list`, `uxt-choose-fit-icon` |
 
 ## Global (`src/global/`)

@@ -8256,11 +8256,6 @@ body .nectar-cta.ss-e2m-btn .link_text:focus-visible::after {
     vertical-align: bottom;
 }
 
-.uxt-choose .uxt-choose-compare tbody tr:last-child th,
-.uxt-choose .uxt-choose-compare tbody tr:last-child td {
-    border-bottom: 0 !important;
-}
-
 .uxt-choose .uxt-choose-compare .uxt-p {
     display: block;
     margin: 0 !important;
@@ -8278,9 +8273,31 @@ body .nectar-cta.ss-e2m-btn .link_text:focus-visible::after {
     border-radius: 8px 8px 0 0;
 }
 
-.uxt-choose .uxt-choose-compare tbody tr:last-child .uxt-choose-compare-us {
+.uxt-choose .uxt-choose-compare tfoot td {
+    padding-top: 8px !important;
+    padding-bottom: 32px !important;
+    border-bottom: 0 !important;
+}
+
+.uxt-choose .uxt-choose-compare tfoot .uxt-choose-compare-us {
     border-bottom: 1px solid var(--uxt-color-border) !important;
     border-radius: 0 0 8px 8px;
+}
+
+/* UXTeam column leads: wider, Navy answers, a Besley line on what it means
+   for the client. The agency column stays quieter in Steel. */
+.uxt-choose .uxt-choose-compare thead .uxt-choose-compare-us {
+    width: 42%;
+}
+
+.uxt-choose .uxt-choose-compare .uxt-choose-compare-value {
+    display: block;
+    margin-top: 10px;
+    color: var(--uxt-color-navy) !important;
+}
+
+.uxt-choose .uxt-choose-compare td:not(.uxt-choose-compare-us) .uxt-p {
+    color: var(--uxt-color-border) !important;
 }
 
 .uxt-choose .uxt-choose-compare .uxt-choose-compare-us .uxt-p {
@@ -8400,7 +8417,8 @@ body .nectar-cta.ss-e2m-btn .link_text:focus-visible::after {
        Traditional agencies side by side. No sideways scroll. */
     .uxt-choose .uxt-choose-compare,
     .uxt-choose .uxt-choose-compare thead,
-    .uxt-choose .uxt-choose-compare tbody {
+    .uxt-choose .uxt-choose-compare tbody,
+    .uxt-choose .uxt-choose-compare tfoot {
         display: block;
         min-width: 0;
     }
@@ -8412,7 +8430,8 @@ body .nectar-cta.ss-e2m-btn .link_text:focus-visible::after {
     .uxt-choose .uxt-choose-compare td {
         padding: 16px 12px !important;
     }
-    .uxt-choose .uxt-choose-compare th:first-child {
+    .uxt-choose .uxt-choose-compare th:first-child,
+    .uxt-choose .uxt-choose-compare thead .uxt-choose-compare-us {
         position: static;
         width: auto;
     }
@@ -8424,8 +8443,21 @@ body .nectar-cta.ss-e2m-btn .link_text:focus-visible::after {
         padding: 24px 2px 8px !important;
         border-bottom: 0 !important;
     }
-    .uxt-choose .uxt-choose-compare tbody tr:last-child th {
-        padding-bottom: 8px !important;
+    .uxt-choose .uxt-choose-compare tfoot {
+        display: block;
+    }
+    .uxt-choose .uxt-choose-compare tfoot tr {
+        grid-template-columns: 1fr;
+    }
+    .uxt-choose .uxt-choose-compare .uxt-choose-compare-empty {
+        display: none;
+    }
+    .uxt-choose .uxt-choose-compare tfoot .uxt-choose-compare-us {
+        border-left: 0 !important;
+        border-right: 0 !important;
+        border-bottom: 0 !important;
+        background: transparent;
+        padding: 24px 2px 0 !important;
     }
     .uxt-choose .uxt-choose-pillar {
         padding: 24px 20px;
@@ -8458,8 +8490,8 @@ body{margin:0}
      sections, so they are not in this file.
      Classes: docs/CLASS-REGISTRY.md. New classes for this page are in
      PART T (src/css/parts/part-t-choose.css), scoped to .uxt-choose.
-     Sections: hero + logos · outcomes (reused) · three
-     pillars (new, High) · side by side comparison (new, High) · how we work
+     Sections: hero + logos · three pillars (new, High) · outcomes
+     (reused) · side by side comparison (new, High) · how we work
      (reused) · success stories (reused) · good fit (new, Warm Glow) · ways
      to work (reused) · FAQ.
      ============================================================ -->
@@ -8517,64 +8549,7 @@ body{margin:0}
         </div>
   </div>
 
-  <!-- ================= 2. PROOF: CLIENT RESULTS (approved section, reused whole) ================= -->
-  <!-- ================= 2. OUTCOMES ================= -->
-  <div class="uxt-full uxt-section uxt-outcomes">
-    <div class="uxt-container">
-      <div class="uxt-heading">
-        <p class="uxt-subheading underline-sky-blue">Measured results</p>
-        <h2 class="uxt-h2">Outcomes we've delivered</h2>
-      </div>
-
-      <div class="uxt-case-grid">
-        <div class="uxt-case-card uxt-case-green">
-          <div class="uxt-case-top">
-            <img class="uxt-case-logo" src="https://new.ux.team/wp-content/uploads/2026/10/3motionAI-homepage.svg" alt="3motionAI">
-            <span class="uxt-accent">HealthTech &nbsp;·&nbsp; AI motion analysis</span>
-          </div>
-          <h3 class="uxt-h3 uxt-case-title">Redesigned the website and app. The new homepage lifted agent sign-ups.</h3>
-          <div class="uxt-case-visual">
-            <img class="uxt-case-img" src="https://new.ux.team/wp-content/uploads/2026/10/Redesigned-the-website-and-app-img.webp" alt="3motionAI app screens">
-            <div class="uxt-case-stat">
-              <p class="uxt-h3 uxt-white uxt-case-metric">4.0%<span class="uxt-case-arrow"><img src="https://new.ux.team/wp-content/uploads/2026/10/after-launch-arrow-icon.svg" alt="to" width="32" height="32"></span>5.4%</p>
-              <p class="uxt-p uxt-white uxt-case-suffix">after launch</p>
-              <a href="#" class="uxt-button uxt-button-secondary uxt-button-dark">
-                <span class="uxt-button-label">Read Case</span>
-                <span class="uxt-button-circle">
-                  <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                  <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                </span>
-              </a>
-            </div>
-          </div>
-        </div>
-
-        <div class="uxt-case-card uxt-case-purple">
-          <div class="uxt-case-top">
-            <img class="uxt-case-logo" src="https://new.ux.team/wp-content/uploads/2026/10/voro-homepage.svg" alt="VORO">
-            <span class="uxt-accent">PropTech &nbsp;·&nbsp; Brokerage platform</span>
-          </div>
-          <h3 class="uxt-h3 uxt-case-title">Redesigned the website and app. The new homepage lifted agent sign-ups.</h3>
-          <div class="uxt-case-visual">
-            <img class="uxt-case-img" src="https://new.ux.team/wp-content/uploads/2026/10/Redesigned-the-website-and-app-img2.webp" alt="VORO website on a laptop">
-            <div class="uxt-case-stat">
-              <p class="uxt-h3 uxt-white uxt-case-metric">4.0%<span class="uxt-case-arrow"><img src="https://new.ux.team/wp-content/uploads/2026/10/after-launch-arrow-icon.svg" alt="to" width="32" height="32"></span>5.4%</p>
-              <p class="uxt-p uxt-white uxt-case-suffix">after launch</p>
-              <a href="#" class="uxt-button uxt-button-secondary uxt-button-dark">
-                <span class="uxt-button-label">Read Case</span>
-                <span class="uxt-button-circle">
-                  <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                  <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                </span>
-              </a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- ================= 3. THREE PILLARS (High) ================= -->
+  <!-- ================= 2. THREE PILLARS (High) ================= -->
   <div class="uxt-full uxt-section uxt-choose-pillars">
     <div class="uxt-container">
       <div class="uxt-heading">
@@ -8721,20 +8696,77 @@ body{margin:0}
     </div>
   </div>
 
+  <!-- ================= 3. PROOF: CLIENT RESULTS (approved section, reused whole) ================= -->
+  <!-- ================= 2. OUTCOMES ================= -->
+  <div class="uxt-full uxt-section uxt-outcomes">
+    <div class="uxt-container">
+      <div class="uxt-heading">
+        <p class="uxt-subheading underline-sky-blue">Measured results</p>
+        <h2 class="uxt-h2">Outcomes we've delivered</h2>
+      </div>
+
+      <div class="uxt-case-grid">
+        <div class="uxt-case-card uxt-case-green">
+          <div class="uxt-case-top">
+            <img class="uxt-case-logo" src="https://new.ux.team/wp-content/uploads/2026/10/3motionAI-homepage.svg" alt="3motionAI">
+            <span class="uxt-accent">HealthTech &nbsp;·&nbsp; AI motion analysis</span>
+          </div>
+          <h3 class="uxt-h3 uxt-case-title">Redesigned the website and app. The new homepage lifted agent sign-ups.</h3>
+          <div class="uxt-case-visual">
+            <img class="uxt-case-img" src="https://new.ux.team/wp-content/uploads/2026/10/Redesigned-the-website-and-app-img.webp" alt="3motionAI app screens">
+            <div class="uxt-case-stat">
+              <p class="uxt-h3 uxt-white uxt-case-metric">4.0%<span class="uxt-case-arrow"><img src="https://new.ux.team/wp-content/uploads/2026/10/after-launch-arrow-icon.svg" alt="to" width="32" height="32"></span>5.4%</p>
+              <p class="uxt-p uxt-white uxt-case-suffix">after launch</p>
+              <a href="#" class="uxt-button uxt-button-secondary uxt-button-dark">
+                <span class="uxt-button-label">Read Case</span>
+                <span class="uxt-button-circle">
+                  <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="uxt-case-card uxt-case-purple">
+          <div class="uxt-case-top">
+            <img class="uxt-case-logo" src="https://new.ux.team/wp-content/uploads/2026/10/voro-homepage.svg" alt="VORO">
+            <span class="uxt-accent">PropTech &nbsp;·&nbsp; Brokerage platform</span>
+          </div>
+          <h3 class="uxt-h3 uxt-case-title">Redesigned the website and app. The new homepage lifted agent sign-ups.</h3>
+          <div class="uxt-case-visual">
+            <img class="uxt-case-img" src="https://new.ux.team/wp-content/uploads/2026/10/Redesigned-the-website-and-app-img2.webp" alt="VORO website on a laptop">
+            <div class="uxt-case-stat">
+              <p class="uxt-h3 uxt-white uxt-case-metric">4.0%<span class="uxt-case-arrow"><img src="https://new.ux.team/wp-content/uploads/2026/10/after-launch-arrow-icon.svg" alt="to" width="32" height="32"></span>5.4%</p>
+              <p class="uxt-p uxt-white uxt-case-suffix">after launch</p>
+              <a href="#" class="uxt-button uxt-button-secondary uxt-button-dark">
+                <span class="uxt-button-label">Read Case</span>
+                <span class="uxt-button-circle">
+                  <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
   <!-- ================= 4. SIDE BY SIDE (High): comparison table ================= -->
   <div class="uxt-full uxt-section uxt-choose-compare-section">
     <div class="uxt-container">
       <div class="uxt-heading">
   <p class="uxt-subheading underline-sky-blue">How we compare</p>
-  <h2 class="uxt-h2">Where we work differently</h2>
-  <p class="uxt-p">How hiring us compares with a traditional agency, on the things that decide the result.</p>
+  <h2 class="uxt-h2">What changes with UXTeam</h2>
+  <p class="uxt-p">The difference shows up in what you get, not just in how we work.</p>
 </div>
 
       <div class="uxt-choose-compare-wrap" role="region" aria-label="Comparison of UXTeam and traditional agencies" tabindex="0">
         <table class="uxt-choose-compare">
           <thead>
             <tr>
-              <th scope="col"><span class="uxt-accent">What matters</span></th>
+              <th scope="col"><span class="uxt-accent">What matters to you</span></th>
               <th scope="col" class="uxt-choose-compare-us"><span class="uxt-h3-sm">UXTeam</span></th>
               <th scope="col"><span class="uxt-accent">Traditional agencies</span></th>
             </tr>
@@ -8742,25 +8774,45 @@ body{margin:0}
           <tbody>
             <tr>
               <th scope="row"><span class="uxt-accent">Where the work starts</span></th>
-              <td class="uxt-choose-compare-us"><span class="uxt-p uxt-p-sm">One business metric, and an audit of what's blocking it</span></td>
+              <td class="uxt-choose-compare-us"><span class="uxt-p uxt-p-sm">Your metric, and an audit of what's blocking it</span><span class="uxt-accent uxt-choose-compare-value">You fix what actually moves growth, first.</span></td>
               <td><span class="uxt-p uxt-p-sm">A brief and a list of deliverables</span></td>
             </tr>
             <tr>
               <th scope="row"><span class="uxt-accent">Who does the work</span></th>
-              <td class="uxt-choose-compare-us"><span class="uxt-p uxt-p-sm">Senior designers and strategists, from the first call</span></td>
-              <td><span class="uxt-p uxt-p-sm">Senior people pitch; the delivery team can vary</span></td>
+              <td class="uxt-choose-compare-us"><span class="uxt-p uxt-p-sm">Senior designers and strategists, from day one</span><span class="uxt-accent uxt-choose-compare-value">No learning curve on your product.</span></td>
+              <td><span class="uxt-p uxt-p-sm">Pitch and delivery teams can differ</span></td>
             </tr>
             <tr>
               <th scope="row"><span class="uxt-accent">Time to first findings</span></th>
-              <td class="uxt-choose-compare-us"><span class="uxt-p uxt-p-sm">A UX audit report in about 3 days after analytics access</span></td>
+              <td class="uxt-choose-compare-us"><span class="uxt-p uxt-p-sm">A UX audit report in about 3&nbsp;days</span><span class="uxt-accent uxt-choose-compare-value">You see the problems before you commit budget.</span></td>
               <td><span class="uxt-p uxt-p-sm">A discovery phase first, often several weeks</span></td>
             </tr>
             <tr>
+              <th scope="row"><span class="uxt-accent">What you walk away with</span></th>
+              <td class="uxt-choose-compare-us"><span class="uxt-p uxt-p-sm">A prioritized roadmap, plus the design and build</span><span class="uxt-accent uxt-choose-compare-value">Your team knows exactly what to do next.</span></td>
+              <td><span class="uxt-p uxt-p-sm">Design files and a handover</span></td>
+            </tr>
+            <tr>
               <th scope="row"><span class="uxt-accent">How you know it worked</span></th>
-              <td class="uxt-choose-compare-us"><span class="uxt-p uxt-p-sm">Reported against the metric agreed at the start</span></td>
+              <td class="uxt-choose-compare-us"><span class="uxt-p uxt-p-sm">Results reported against the agreed metric</span><span class="uxt-accent uxt-choose-compare-value">You can show the impact to your leadership.</span></td>
               <td><span class="uxt-p uxt-p-sm">Delivery against the brief</span></td>
             </tr>
           </tbody>
+          <tfoot>
+            <tr>
+              <td class="uxt-choose-compare-empty"></td>
+              <td class="uxt-choose-compare-us">
+                <a href="#book-call" class="uxt-button uxt-button-primary">
+  <span class="uxt-button-label">Book a Discovery Call</span>
+  <span class="uxt-button-circle">
+    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </span>
+</a>
+              </td>
+              <td class="uxt-choose-compare-empty"></td>
+            </tr>
+          </tfoot>
         </table>
       </div>
 
