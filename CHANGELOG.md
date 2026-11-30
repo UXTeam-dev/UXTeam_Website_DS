@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.12.0 · 30 Nov 2026
+
+- How we work, Impact: the two outcome cards are now exactly the homepage's (same titles, 4.0% to 5.4%, "after launch", images and links), at the person's request. Only the section header differs: "Impact", "What the work changed" and the intro line.
+
 ## 2.11.0 · 30 Nov 2026
 
 - How we work: new **Impact** section after How we report, the approved homepage outcome cards (`sections/outcomes.html`) reused whole, with copy in the page's voice: eyebrow "Impact", H2 "What the work changed", intro "Every result names the metric, where it started, and how we measured it." The VORO card keeps its approved numbers (4.0% to 5.4% agent sign-ups) with "4-week A/B test" as the measure. The 3motionAI card no longer repeats VORO's headline and numbers: its title describes the work and its result is a visible `[confirm]`. Top padding set to the standard section top on this page (PART T); the homepage keeps its 40px overlap.

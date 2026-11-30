@@ -27,7 +27,7 @@ Things that are placeholders, pending a decision, or waiting for a file. Remove 
 ## How we work page (`src/pages/how-we-work.html`), to confirm with Chintan
 
 Visible `[confirm …]` placeholders on the page. None may go live.
-- Impact section: VORO's numbers now appear on How we work (the brand guide lists case study, homepage and industry page as safe); the 3motionAI card needs an approved result, metric and period, or an anonymized version, or swap it for AgentSelect (+20 to 30% lead generation after launch, approved) once its logo and image are available.
+- Impact section: VORO's numbers now appear on How we work (the brand guide lists case study, homepage and industry page as safe); the 3motionAI card shows the homepage's copy as it is (the same headline and VORO's 4.0% to 5.4%), which is not its own result: it needs an approved result, metric and period, or an anonymized version, or swap it for AgentSelect (+20 to 30% lead generation after launch, approved) once its logo and image are available.
 - The sample results report is labeled Illustrative with made-up round numbers (no client data). Confirm Chintan is happy with an illustrative example here.
 - Whether a standalone audit fee counts toward a later project (FAQ).
 - New for builds from scratch: the project opens with market and user research instead of an audit (the brand guide says every project opens with a small audit).
