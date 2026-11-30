@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.4.8 · 30 Nov 2026
+
+- Why choose UXTeam comparison: eyebrow "UXTeam vs traditional agencies" replaced by "How we compare" (every section keeps an eyebrow); check icons removed from the UXTeam column, with their styles.
+
 ## 2.4.7 · 30 Nov 2026
 
 - Why choose UXTeam hero: H1 "Clear strategy. Solid design. On time." so strategy, quality and timeline all sit in the title.

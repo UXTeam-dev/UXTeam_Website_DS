@@ -257,19 +257,7 @@
     color: var(--uxt-color-navy) !important;
 }
 
-.uxt-choose .uxt-choose-compare-cell {
-    display: flex;
-    align-items: flex-start;
-    gap: 10px;
-}
 
-.uxt-choose .uxt-choose-compare-icon {
-    flex: 0 0 24px;
-    width: 24px;
-    height: 24px;
-    margin-top: 2px;
-    color: var(--uxt-color-navy);
-}
 
 
 /* ---------- 4. Our principles (Warm Glow): 3 x 2 grid with hairlines ---------- */
@@ -398,9 +386,6 @@
     }
     .uxt-choose .uxt-choose-compare tbody tr:last-child th {
         padding-bottom: 8px !important;
-    }
-    .uxt-choose .uxt-choose-compare-icon {
-        display: none;
     }
     .uxt-choose .uxt-choose-facts {
         padding-bottom: 40px;
