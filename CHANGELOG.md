@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.4.3 · 30 Nov 2026
+
+- Why choose UXTeam pillars made minimal: proof rows removed, one clear line per pillar at body size, intro "Three things you get on every project, big or small." Proof styles removed from PART T.
+
 ## 2.4.2 · 30 Nov 2026
 
 - Why choose UXTeam hero: H1 "Thought through. Built well. On time." with a sub that names strategy, quality, timelines and how the work runs.

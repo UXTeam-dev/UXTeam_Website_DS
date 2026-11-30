@@ -92,7 +92,8 @@
 }
 
 .uxt-choose .uxt-choose-pillar-text > .uxt-p {
-    margin: 0 0 24px !important;
+    max-width: 440px;
+    margin: 0 !important;
     text-wrap: pretty;
 }
 
@@ -100,23 +101,8 @@
 
 
 
-.uxt-choose .uxt-choose-proof {
-    display: flex;
-    flex-direction: column;
-    gap: 6px;
-    width: 100%;
-    padding-top: 24px;
-    border-top: 1px solid var(--uxt-color-border);
-}
 
-.uxt-choose .uxt-choose-proof .uxt-h3-sm,
-.uxt-choose .uxt-choose-proof .uxt-p {
-    margin: 0 !important;
-}
 
-.uxt-choose .uxt-choose-proof .uxt-p {
-    color: var(--uxt-color-border) !important;
-}
 
 /* Diagram panel: Mist, radius 8, drawing in Navy 1.5 with one G4 shape */
 .uxt-choose .uxt-choose-diagram {
