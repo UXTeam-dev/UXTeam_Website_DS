@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.8.3 · 30 Nov 2026
+
+- Why choose UXTeam fit section: the "Who we work best with" label on the dark head uses Peach (`--uxt-color-peach`, the system's highlight on Navy) instead of Aqua.
+
 ## 2.8.2 · 30 Nov 2026
 
 - Why choose UXTeam: the "VORO · 4-week homepage A/B test" line is removed from the Outcomes pillar graphic (and its style).
