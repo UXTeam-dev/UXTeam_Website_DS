@@ -453,7 +453,7 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 | `uxt-choose-bullet` | inside `.uxt-choose` | pages/why-choose-uxteam.html |
 | `uxt-choose-center` | inside `.uxt-choose` | pages/why-choose-uxteam.html |
 | `uxt-choose-compare` | inside `.uxt-choose` | pages/why-choose-uxteam.html |
-| `uxt-choose-compare-empty` | inside `.uxt-choose` | pages/why-choose-uxteam.html |
+| `uxt-choose-compare-logo` | inside `.uxt-choose` | not used yet |
 | `uxt-choose-compare-section` | inside `.uxt-choose` | pages/why-choose-uxteam.html |
 | `uxt-choose-compare-us` | inside `.uxt-choose` | pages/why-choose-uxteam.html |
 | `uxt-choose-compare-value` | inside `.uxt-choose` | pages/why-choose-uxteam.html |

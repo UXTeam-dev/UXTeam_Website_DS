@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.6.3 · 30 Nov 2026
+
+- Why choose UXTeam comparison: the UXTeam column header shows the UXTeam logo (white, inlined from the new `assets/icons/custom/uxteam-logo.svg`, made from `assets/logos/uxteam-logo-white.svg` with currentColor) instead of text; the Book a Discovery Call button under the column is removed.
+
 ## 2.6.2 · 30 Nov 2026
 
 - Why choose UXTeam comparison: UXTeam column restyled to the approved reference, a dark Ink to Navy header with the title in white and Mist body cells inside the Steel outline. No copy changes.

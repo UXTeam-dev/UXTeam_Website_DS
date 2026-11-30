@@ -202,13 +202,7 @@
     border-radius: 8px 8px 0 0;
 }
 
-.uxt-choose .uxt-choose-compare tfoot td {
-    padding-top: 8px !important;
-    padding-bottom: 32px !important;
-    border-bottom: 0 !important;
-}
-
-.uxt-choose .uxt-choose-compare tfoot .uxt-choose-compare-us {
+.uxt-choose .uxt-choose-compare tbody tr:last-child .uxt-choose-compare-us {
     border-bottom: 1px solid var(--uxt-color-border) !important;
     border-radius: 0 0 8px 8px;
 }
@@ -219,10 +213,11 @@
     border-color: #0a1b33 !important;
 }
 
-.uxt-choose .uxt-choose-compare thead .uxt-choose-compare-us .uxt-h3-sm {
-    font-size: 30px !important;
-    line-height: 1.2 !important;
-    color: #ffffff !important;
+.uxt-choose .uxt-choose-compare .uxt-choose-compare-logo {
+    display: block;
+    width: 132px !important;
+    height: 32px !important;
+    color: #ffffff;
 }
 
 /* UXTeam column leads: wider, Navy answers, a Besley line on what it means
@@ -404,12 +399,15 @@
     .uxt-choose .uxt-choose-fit-card .uxt-h3 {
         font-size: 26px !important;
     }
+    .uxt-choose .uxt-choose-compare .uxt-choose-compare-logo {
+        width: 104px !important;
+        height: 26px !important;
+    }
     /* Phone: each row becomes its label on top, then UXTeam and
        Traditional agencies side by side. No sideways scroll. */
     .uxt-choose .uxt-choose-compare,
     .uxt-choose .uxt-choose-compare thead,
-    .uxt-choose .uxt-choose-compare tbody,
-    .uxt-choose .uxt-choose-compare tfoot {
+    .uxt-choose .uxt-choose-compare tbody {
         display: block;
         min-width: 0;
     }
@@ -433,22 +431,6 @@
         grid-column: 1 / -1;
         padding: 24px 2px 8px !important;
         border-bottom: 0 !important;
-    }
-    .uxt-choose .uxt-choose-compare tfoot {
-        display: block;
-    }
-    .uxt-choose .uxt-choose-compare tfoot tr {
-        grid-template-columns: 1fr;
-    }
-    .uxt-choose .uxt-choose-compare .uxt-choose-compare-empty {
-        display: none;
-    }
-    .uxt-choose .uxt-choose-compare tfoot .uxt-choose-compare-us {
-        border-left: 0 !important;
-        border-right: 0 !important;
-        border-bottom: 0 !important;
-        background: transparent;
-        padding: 24px 2px 0 !important;
     }
     .uxt-choose .uxt-choose-pillar {
         padding: 24px 20px;
