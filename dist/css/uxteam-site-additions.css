@@ -568,7 +568,8 @@
     color: var(--uxt-color-peach) !important;
 }
 
-/* Hover a city name: the zone line shows the office's local time
+/* Hover an office (anywhere on it) or tab to its map link: the zone line
+   shows the office's local time
    ("10:42 AM", written by contact-clock-script.html) in the same place */
 .uxt-contact .uxt-contact-zone {
     display: grid;
@@ -585,11 +586,13 @@
     opacity: 0;
 }
 
-.uxt-contact .uxt-contact-office:has(.uxt-h3:hover):has(.uxt-contact-zone-time:not(:empty)) .uxt-contact-zone-label {
+.uxt-contact .uxt-contact-office:hover:has(.uxt-contact-zone-time:not(:empty)) .uxt-contact-zone-label,
+.uxt-contact .uxt-contact-office:focus-within:has(.uxt-contact-zone-time:not(:empty)) .uxt-contact-zone-label {
     opacity: 0;
 }
 
-.uxt-contact .uxt-contact-office:has(.uxt-h3:hover) .uxt-contact-zone-time {
+.uxt-contact .uxt-contact-office:hover .uxt-contact-zone-time,
+.uxt-contact .uxt-contact-office:focus-within .uxt-contact-zone-time {
     opacity: 1;
 }
 
