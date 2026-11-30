@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.4.2 · 30 Nov 2026
+
+- Why choose UXTeam hero: H1 "Thought through. Built well. On time." with a sub that names strategy, quality, timelines and how the work runs.
+
 ## 2.4.1 · 30 Nov 2026
 
 - Why choose UXTeam: less generic titles. Hero H1 "Design you can defend" (eyebrow "Why choose UXTeam", sub about evidence, a senior person and a metric). Section headings: "We've been doing this a while" (at a glance), "What you're really hiring" (pillars), "Your project, treated like ours" (principles), "Where we work differently" with eyebrow "UXTeam vs traditional agencies" (comparison). Approved section headings unchanged.
