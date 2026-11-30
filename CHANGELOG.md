@@ -4,7 +4,7 @@ Newest first. One entry per change that reaches GitHub. Name the Figma node when
 
 ## 2.8.3 · 30 Nov 2026
 
-- Why choose UXTeam fit section: the "Who we work best with" label on the dark head uses Peach (`--uxt-color-peach`, the system's highlight on Navy) instead of Aqua.
+- Why choose UXTeam fit section: the "Who we work best with" label on the dark head uses Peach (`--uxt-color-peach`, the system's highlight on Navy) instead of Aqua, at full opacity (Part C dims every `uxt-accent` to 0.7, which muddied it on the dark head).
 
 ## 2.8.2 · 30 Nov 2026
 
