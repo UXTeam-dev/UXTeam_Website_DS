@@ -63,7 +63,7 @@
    process, stories, ways to work and FAQ. This part adds only what is new:
      1. Three pillars: white cards with a drawn diagram on a Mist panel
      2. Side by side: comparison table with the UXTeam column highlighted
-     3. Good fit: a tinted card for the good fit, a quiet note for the poor fit
+     3. Good fit: two equal cards, the good fit highlighted like the UXTeam column
    ===================================================================== */
 
 /* ---------- 1. Three pillars ---------- */
@@ -299,8 +299,9 @@
 
 
 
-/* ---------- 3. Good fit: the good fit leads as a tinted card (same tint as
-   the UXTeam column), the poor fit is a quiet note beside it ---------- */
+/* ---------- 3. Good fit: two equal cards, same structure. The good fit is
+   highlighted like the UXTeam column in the comparison table: a dark Ink to
+   Navy head with white text and a Mist body. ---------- */
 .uxt-choose .uxt-choose-fit .uxt-heading .uxt-p {
     max-width: 760px;
     margin: 6px 0 0 !important;
@@ -308,98 +309,96 @@
 
 .uxt-choose .uxt-choose-fit-grid {
     display: grid;
-    grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
-    gap: 64px;
-    align-items: center;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px;
+    align-items: stretch;
 }
 
 .uxt-choose .uxt-choose-fit-card {
     display: flex;
     flex-direction: column;
-    align-items: flex-start;
-    gap: 16px;
-    padding: 48px 56px 56px;
-    background: #edfdff;
+    overflow: hidden;
+    background: #ffffff;
     border: 1px solid var(--uxt-color-border);
     border-radius: 8px;
 }
 
-.uxt-choose .uxt-choose-fit-card .uxt-h3 {
-    margin: 0 0 16px !important;
-    font-size: 40px !important;
-    color: var(--uxt-color-navy) !important;
+.uxt-choose .uxt-choose-fit-head {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 32px 40px 28px;
+    border-bottom: 1px solid var(--uxt-color-border);
+}
+
+.uxt-choose .uxt-choose-fit-head .uxt-accent,
+.uxt-choose .uxt-choose-fit-head .uxt-h3 {
+    margin: 0 !important;
+}
+
+.uxt-choose .uxt-choose-fit-head .uxt-accent {
+    color: var(--uxt-color-border) !important;
 }
 
 .uxt-choose .uxt-choose-fit-list {
     display: flex;
     flex-direction: column;
-    width: 100%;
+    flex: 1;
     margin: 0 !important;
-    padding: 0 !important;
+    padding: 8px 40px 16px !important;
     list-style: none !important;
 }
 
 .uxt-choose .uxt-choose-fit-list li {
     display: flex;
     align-items: flex-start;
-    gap: 16px;
+    gap: 14px;
     margin: 0 !important;
-    padding: 18px 0 !important;
+    padding: 20px 0 !important;
     list-style: none !important;
-    border-top: 1px solid var(--uxt-color-border);
 }
 
-.uxt-choose .uxt-choose-fit-list li:last-child {
-    border-bottom: 1px solid var(--uxt-color-border);
+.uxt-choose .uxt-choose-fit-list li + li {
+    border-top: 1px solid var(--uxt-color-border);
 }
 
 .uxt-choose .uxt-choose-fit-list .uxt-p {
     margin: 0 !important;
 }
 
-.uxt-choose .uxt-choose-fit-card .uxt-choose-fit-list .uxt-p {
+.uxt-choose .uxt-choose-fit-icon {
+    flex: 0 0 24px;
+    width: 24px;
+    height: 24px;
+    margin-top: 2px;
+    color: var(--uxt-color-border);
+}
+
+/* Highlight: the good fit */
+.uxt-choose .uxt-choose-fit-good {
+    background: #f2f3f8;
+}
+
+.uxt-choose .uxt-choose-fit-good .uxt-choose-fit-head {
+    background: linear-gradient(180deg, #0d1315 0%, #0a1b33 100%);
+    border-bottom-color: #0a1b33;
+}
+
+.uxt-choose .uxt-choose-fit-good .uxt-choose-fit-head .uxt-accent {
+    color: #a9fbff !important;
+}
+
+.uxt-choose .uxt-choose-fit-good .uxt-choose-fit-head .uxt-h3 {
+    color: #ffffff !important;
+}
+
+.uxt-choose .uxt-choose-fit-good .uxt-choose-fit-list .uxt-p {
     font-weight: 500 !important;
     color: var(--uxt-color-navy) !important;
 }
 
-.uxt-choose .uxt-choose-fit-card .uxt-choose-fit-icon {
-    flex: 0 0 28px;
-    width: 28px;
-    height: 28px;
-    margin-top: 1px;
+.uxt-choose .uxt-choose-fit-good .uxt-choose-fit-icon {
     color: var(--uxt-color-navy);
-}
-
-.uxt-choose .uxt-choose-fit-card .uxt-button {
-    margin-top: 24px;
-}
-
-/* The poor fit: no card, Steel text, smaller */
-.uxt-choose .uxt-choose-fit-note {
-    display: flex;
-    flex-direction: column;
-    gap: 16px;
-}
-
-.uxt-choose .uxt-choose-fit-note .uxt-h3-sm {
-    margin: 0 !important;
-}
-
-.uxt-choose .uxt-choose-fit-note .uxt-choose-fit-list li {
-    gap: 12px;
-    padding: 14px 0 !important;
-}
-
-.uxt-choose .uxt-choose-fit-note .uxt-p,
-.uxt-choose .uxt-choose-fit-note .uxt-choose-fit-icon {
-    color: var(--uxt-color-border) !important;
-}
-
-.uxt-choose .uxt-choose-fit-note .uxt-choose-fit-icon {
-    flex: 0 0 20px;
-    width: 20px;
-    height: 20px;
-    margin-top: 4px;
 }
 
 /* ---------- Responsive ---------- */
@@ -412,13 +411,7 @@
 @media (max-width: 999px) {
     .uxt-choose .uxt-choose-fit-grid {
         grid-template-columns: 1fr;
-        gap: 40px;
-    }
-    .uxt-choose .uxt-choose-fit-card {
-        padding: 40px;
-    }
-    .uxt-choose .uxt-choose-fit-card .uxt-h3 {
-        font-size: 32px !important;
+        gap: 20px;
     }
     .uxt-choose .uxt-choose-compare th:first-child {
         position: sticky;
@@ -448,11 +441,11 @@
 }
 
 @media (max-width: 767px) {
-    .uxt-choose .uxt-choose-fit-card {
-        padding: 28px 20px 32px;
+    .uxt-choose .uxt-choose-fit-head {
+        padding: 24px 20px 20px;
     }
-    .uxt-choose .uxt-choose-fit-card .uxt-h3 {
-        font-size: 26px !important;
+    .uxt-choose .uxt-choose-fit-list {
+        padding: 4px 20px 8px !important;
     }
     .uxt-choose .uxt-choose-compare .uxt-choose-compare-logo {
         width: 104px !important;

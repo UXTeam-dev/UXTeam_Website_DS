@@ -81,8 +81,7 @@
    "sources": [
     "PART B",
     "PART M",
-    "PART R",
-    "PART T (new)"
+    "PART R"
    ],
    "scope": "global",
    "scopes": [],
@@ -90,7 +89,6 @@
    "usedIn": [
     "pages/homepage.html",
     "pages/what-we-do.html",
-    "pages/why-choose-uxteam.html",
     "partials/elements/faq-item-open.html",
     "partials/elements/faq-item.html",
     "partials/sections/capabilities.html",
@@ -156,7 +154,8 @@
     "PART C",
     "PART D",
     "PART M",
-    "PART R"
+    "PART R",
+    "PART T (new)"
    ],
    "scope": "global",
    "scopes": [],
@@ -592,8 +591,7 @@
     "PART F",
     "PART G",
     "PART P",
-    "PART R",
-    "PART T (new)"
+    "PART R"
    ],
    "scope": "global",
    "scopes": [],
@@ -4171,6 +4169,20 @@
     "pages/why-choose-uxteam.html"
    ]
   },
+  "uxt-choose-fit-head": {
+   "kind": "styled",
+   "sources": [
+    "PART T (new)"
+   ],
+   "scope": ".uxt-choose",
+   "scopes": [
+    ".uxt-choose"
+   ],
+   "example": ".uxt-choose .uxt-choose-fit-head",
+   "usedIn": [
+    "pages/why-choose-uxteam.html"
+   ]
+  },
   "uxt-choose-fit-list": {
    "kind": "styled",
    "sources": [
@@ -4194,10 +4206,10 @@
    "scopes": [
     ".uxt-choose"
    ],
-   "example": ".uxt-choose .uxt-choose-fit-card .uxt-choose-fit-icon",
+   "example": ".uxt-choose .uxt-choose-fit-icon",
    "usedIn": []
   },
-  "uxt-choose-fit-note": {
+  "uxt-choose-fit-good": {
    "kind": "styled",
    "sources": [
     "PART T (new)"
@@ -4206,7 +4218,7 @@
    "scopes": [
     ".uxt-choose"
    ],
-   "example": ".uxt-choose .uxt-choose-fit-note",
+   "example": ".uxt-choose .uxt-choose-fit-good",
    "usedIn": [
     "pages/why-choose-uxteam.html"
    ]

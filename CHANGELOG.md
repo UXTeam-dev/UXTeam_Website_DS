@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.6.4 · 30 Nov 2026
+
+- Why choose UXTeam fit section: two equal cards with the same structure (label, title, hairline list). The good fit is highlighted like the UXTeam column in the comparison table (dark Ink to Navy head, white title, Mist body, Navy points); the poor fit stays white with Steel icons. The button in the card is removed so both cards match.
+
 ## 2.6.3 · 30 Nov 2026
 
 - Why choose UXTeam comparison: the UXTeam column header shows the UXTeam logo (white, inlined from the new `assets/icons/custom/uxteam-logo.svg`, made from `assets/logos/uxteam-logo-white.svg` with currentColor) instead of text; the Book a Discovery Call button under the column is removed.
