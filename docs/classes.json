@@ -473,7 +473,8 @@
   "uxt-section": {
    "kind": "styled",
    "sources": [
-    "PART B"
+    "PART B",
+    "PART T (new)"
    ],
    "scope": "global",
    "scopes": [],
@@ -4126,6 +4127,34 @@
     ".uxt-hww"
    ],
    "example": ".uxt-hww .uxt-hww-story-col.is-get",
+   "usedIn": [
+    "partials/sections/hww-story.html"
+   ]
+  },
+  "uxt-hww-story-rail": {
+   "kind": "styled",
+   "sources": [
+    "PART T (new)"
+   ],
+   "scope": ".uxt-hww",
+   "scopes": [
+    ".uxt-hww"
+   ],
+   "example": ".uxt-hww .uxt-hww-story-rail",
+   "usedIn": [
+    "partials/sections/hww-story.html"
+   ]
+  },
+  "uxt-hww-story-mover": {
+   "kind": "styled",
+   "sources": [
+    "PART T (new)"
+   ],
+   "scope": ".uxt-hww",
+   "scopes": [
+    ".uxt-hww"
+   ],
+   "example": ".uxt-hww .uxt-hww-story-mover",
    "usedIn": [
     "partials/sections/hww-story.html"
    ]

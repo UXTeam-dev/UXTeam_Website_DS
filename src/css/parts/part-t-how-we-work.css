@@ -50,6 +50,11 @@
 }
 
 /* ---------- 2. The story ---------- */
+/* Bottom padding matches the top of the Services band that follows (Part C) */
+.uxt-hww .uxt-hww-story.uxt-section {
+    padding-bottom: 164px !important;
+}
+
 .uxt-hww .uxt-hww-story-list {
     display: flex;
     flex-direction: column;
@@ -110,7 +115,8 @@
 .uxt-hww .uxt-hww-story-num {
     font-size: 24px !important;
     line-height: 1.3 !important;
-    color: var(--uxt-color-border) !important;
+    color: var(--uxt-color-navy) !important;
+    opacity: 1;
 }
 
 .uxt-hww .uxt-hww-story-title .uxt-h3-sm {
@@ -120,7 +126,7 @@
 .uxt-hww .uxt-hww-story-card {
     padding: 32px;
     background: #ffffff;
-    border: 1px solid var(--uxt-color-border);
+    border: 1px solid #acb5c2;
     border-radius: 8px;
 }
 
@@ -141,19 +147,12 @@
 }
 
 .uxt-hww .uxt-hww-story-col.is-get {
-    padding: 14px 16px 16px;
     border-top: 2px solid var(--uxt-color-navy);
-    border-radius: 0 0 6px 6px;
-    background: #f2f3f8;
 }
 
-.uxt-hww .uxt-hww-story-col.is-get dt,
-.uxt-hww .uxt-hww-story-col.is-get dd {
+.uxt-hww .uxt-hww-story-col.is-get dt {
     color: var(--uxt-color-navy) !important;
-}
-
-.uxt-hww .uxt-hww-story-col.is-get dd {
-    font-weight: 600 !important;
+    opacity: 1;
 }
 
 .uxt-hww .uxt-hww-story-col dt {
@@ -163,6 +162,75 @@
 
 .uxt-hww .uxt-hww-story-col dd {
     margin: 0 !important;
+}
+
+/* The moving dot: only where scroll-driven animations exist */
+.uxt-hww .uxt-hww-story-rail {
+    display: none;
+}
+
+@supports (animation-timeline: view()) {
+    /* .uxt-full clips with overflow: hidden, which makes the band its own
+       scroll box; clip keeps the clipping without that, so the page scroll
+       drives the timeline */
+    .uxt-hww .uxt-hww-story.uxt-full {
+        overflow: clip !important;
+    }
+    .uxt-hww .uxt-hww-story-step {
+        view-timeline: --uxt-hww-step block;
+        view-timeline-inset: 50% 50%;
+    }
+    /* Markers become quiet; the G4 dot is the one that moves */
+    .uxt-hww .uxt-hww-story-dot {
+        border-color: #acb5c2;
+        background: #ffffff;
+    }
+    .uxt-hww .uxt-hww-story-rail {
+        display: block;
+        position: absolute;
+        z-index: 2;
+        top: 8px;
+        bottom: -51px;
+        left: 358px;
+        width: 11px;
+        container-type: size;
+        pointer-events: none;
+    }
+    .uxt-hww .uxt-hww-story-step:last-child .uxt-hww-story-rail {
+        bottom: auto;
+        height: 11px;
+    }
+    .uxt-hww .uxt-hww-story-mover {
+        display: block;
+        width: 11px;
+        height: 11px;
+        box-sizing: border-box;
+        border: 1px solid var(--uxt-color-navy);
+        border-radius: 50%;
+        background: linear-gradient(135deg, #a9fbff 0%, #fedfba 100%);
+        animation: uxt-hww-travel linear both;
+        animation-timeline: --uxt-hww-step;
+        animation-range: cover 0% cover 100%;
+    }
+    /* The card in focus gets the Navy outline; the rest stay light grey */
+    .uxt-hww .uxt-hww-story-card {
+        animation: uxt-hww-focus linear none;
+        animation-timeline: --uxt-hww-step;
+        animation-range: cover 0% cover 100%;
+    }
+}
+
+/* Hidden until its step reaches the middle of the screen, then travels to
+   the next marker and stays there, so passed steps read as progress */
+@keyframes uxt-hww-travel {
+    0% { opacity: 0; transform: translateY(0); }
+    1% { opacity: 1; }
+    100% { opacity: 1; transform: translateY(calc(100cqh - 11px)); }
+}
+
+@keyframes uxt-hww-focus {
+    from { border-color: var(--uxt-color-navy); }
+    to { border-color: var(--uxt-color-navy); }
 }
 
 /* ---------- 3. How we report ---------- */
@@ -515,12 +583,21 @@
 }
 
 /* ---------- Responsive ---------- */
+@media (max-width: 1024px) {
+    .uxt-hww .uxt-hww-story.uxt-section {
+        padding-bottom: 120px !important;
+    }
+}
+
 @media (max-width: 1280px) {
     .uxt-hww .uxt-hww-story-step {
         grid-template-columns: 300px 48px 1fr;
     }
     .uxt-hww .uxt-hww-story-step:not(:last-child)::before {
         left: 323px;
+    }
+    .uxt-hww .uxt-hww-story-rail {
+        left: 318px;
     }
 }
 
@@ -545,6 +622,9 @@
     }
     .uxt-hww .uxt-hww-story-step:not(:last-child)::before {
         left: 5px;
+    }
+    .uxt-hww .uxt-hww-story-rail {
+        left: 0;
     }
     .uxt-hww .uxt-hww-report-steps {
         grid-template-columns: 1fr 1fr;
@@ -627,6 +707,9 @@
     .uxt-hww .uxt-hww-story-card {
         padding: 24px;
     }
+    .uxt-hww .uxt-hww-story.uxt-section {
+        padding-bottom: 80px !important;
+    }
     .uxt-hww .uxt-hww-story-label,
     .uxt-hww .uxt-hww-story-num {
         font-size: 22px !important;
@@ -668,5 +751,19 @@
     .uxt-hww .uxt-hww-report-arrow {
         width: 24px;
         margin-bottom: 14px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .uxt-hww .uxt-hww-story-mover,
+    .uxt-hww .uxt-hww-story-card {
+        animation: none;
+    }
+    .uxt-hww .uxt-hww-story-rail {
+        display: none;
+    }
+    .uxt-hww .uxt-hww-story-dot {
+        background: linear-gradient(135deg, #a9fbff 0%, #fedfba 100%);
+        border-color: var(--uxt-color-navy);
     }
 }

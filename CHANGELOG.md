@@ -2,6 +2,14 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.9.0 · 30 Nov 2026
+
+How we work, The story:
+- Bottom padding matches the top of the Services band that follows (164 desktop, 120 at 1024, 80 on mobile).
+- Step numbers are Navy, like the step names.
+- "You get": only its label and the 2px rule above it are darker; the Mist background and bold answer are removed.
+- **Scroll:** pure CSS scroll-driven animations (`animation-timeline: view()`, no script). As each step reaches the middle of the screen, a G4 dot travels down the line to the next marker and stays there; the card in focus gets a Navy outline, the rest stay Stroke Soft (#acb5c2). Browsers without support, and reduced motion, show the static timeline. The band uses `overflow: clip` so the page scroll drives the timeline.
+
 ## 2.8.0 · 30 Nov 2026
 
 How we work:

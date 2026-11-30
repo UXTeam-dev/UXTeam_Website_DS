@@ -87,6 +87,9 @@ body{margin:0}
   Discover (audit if the product exists, research if it is new), Define, Design,
   Build, Measure, each with what we do, what you give and what you get.
   Written for any B2B engagement (product, platform, website), not one channel.
+  Scroll: where CSS scroll-driven animations are supported, a G4 dot travels down
+  the line to the next step and the card in focus gets a Navy outline (pure CSS,
+  no script; static timeline elsewhere and with reduced motion).
   Left: number (small), step name (Besley label), headline. Middle: a quiet
   timeline (Steel hairline, one G4 dot per step, never a CTA circle).
   Right: a white card, radius 8, Steel border. "You get" carries the Navy rule.
@@ -109,6 +112,7 @@ body{margin:0}
             <h3 class="uxt-h3-sm">We find out what's really <span class="uxt-nowrap">in the way.</span></h3>
           </div>
           <span class="uxt-hww-story-dot" aria-hidden="true"></span>
+          <span class="uxt-hww-story-rail" aria-hidden="true"><span class="uxt-hww-story-mover"></span></span>
           <div class="uxt-hww-story-card">
             <p class="uxt-p uxt-p-sm">If your product or platform already exists, we start with a UX audit of what's there. If you're building from scratch, we start with market and user research.</p>
             <dl class="uxt-hww-story-split">
@@ -124,6 +128,7 @@ body{margin:0}
             <h3 class="uxt-h3-sm">We agree what success <span class="uxt-nowrap">looks like.</span></h3>
           </div>
           <span class="uxt-hww-story-dot" aria-hidden="true"></span>
+          <span class="uxt-hww-story-rail" aria-hidden="true"><span class="uxt-hww-story-mover"></span></span>
           <div class="uxt-hww-story-card">
             <p class="uxt-p uxt-p-sm">We turn the findings into priorities and agree one metric with you, in writing, before design starts.</p>
             <dl class="uxt-hww-story-split">
@@ -139,6 +144,7 @@ body{margin:0}
             <h3 class="uxt-h3-sm">We design for the people who use it.</h3>
           </div>
           <span class="uxt-hww-story-dot" aria-hidden="true"></span>
+          <span class="uxt-hww-story-rail" aria-hidden="true"><span class="uxt-hww-story-mover"></span></span>
           <div class="uxt-hww-story-card">
             <p class="uxt-p uxt-p-sm">Flows, screens and content shaped around how your users, buyers or teams make decisions, reviewed with you at every step.</p>
             <dl class="uxt-hww-story-split">
@@ -154,6 +160,7 @@ body{margin:0}
             <h3 class="uxt-h3-sm">We design and build together.</h3>
           </div>
           <span class="uxt-hww-story-dot" aria-hidden="true"></span>
+          <span class="uxt-hww-story-rail" aria-hidden="true"><span class="uxt-hww-story-mover"></span></span>
           <div class="uxt-hww-story-card">
             <p class="uxt-p uxt-p-sm">One team, so nothing waits on a long handover. Our in-house developers build in Webflow or WordPress, or we hand off to your developers with clean files.</p>
             <dl class="uxt-hww-story-split">
@@ -169,6 +176,7 @@ body{margin:0}
             <h3 class="uxt-h3-sm">We measure, report, and keep refining.</h3>
           </div>
           <span class="uxt-hww-story-dot" aria-hidden="true"></span>
+          <span class="uxt-hww-story-rail" aria-hidden="true"><span class="uxt-hww-story-mover"></span></span>
           <div class="uxt-hww-story-card">
             <p class="uxt-p uxt-p-sm">We track the agreed metric after launch, test changes where it makes sense, and report honestly, including what didn't work.</p>
             <dl class="uxt-hww-story-split">
