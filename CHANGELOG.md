@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.4.6 · 30 Nov 2026
+
+- Why choose UXTeam hero: H1 "Design done right, delivered on time" (no "B2B design").
+
 ## 2.4.5 · 30 Nov 2026
 
 - Why choose UXTeam hero: clearer H1 "B2B design, done right and on time" (strategy, quality, timelines and process stay in the sub).
