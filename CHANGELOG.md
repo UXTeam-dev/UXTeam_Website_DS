@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.4.0 · 30 Nov 2026
+
+- How we work: the approved services section (`sections/services.html`, Deep Navy) added whole after The story, so readers see which services the five steps apply to. It is the page's one Deep Navy band. Its "Learn More" links stay `#` (open item).
+
 ## 2.3.0 · 30 Nov 2026
 
 How we work, written for every B2B prospect (product, platform or website, existing or new):
