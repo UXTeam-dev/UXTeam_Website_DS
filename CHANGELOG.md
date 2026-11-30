@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.8.2 · 30 Nov 2026
+
+- Why choose UXTeam: the "VORO · 4-week homepage A/B test" line is removed from the Outcomes pillar graphic (and its style).
+
 ## 2.8.1 · 30 Nov 2026
 
 - Why choose UXTeam order: hero, three reasons, how we work, measured results, how we compare, is it a fit, client voices (success stories), ways to work, FAQ, then the booking card.
