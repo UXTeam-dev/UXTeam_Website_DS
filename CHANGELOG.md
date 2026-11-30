@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.4.5 · 30 Nov 2026
+
+- Why choose UXTeam hero: clearer H1 "B2B design, done right and on time" (strategy, quality, timelines and process stay in the sub).
+
 ## 2.4.4 · 30 Nov 2026
 
 - Why choose UXTeam pillars: the labels under each diagram are now a short arrow list in the text column (three or four points per pillar); the diagrams carry no text. The 01, 02, 03 numbers are removed from the card labels.
