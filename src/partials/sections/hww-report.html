@@ -2,67 +2,55 @@
   SECTION: How we report (new, How we work page). PART T, src/css/parts/part-t-how-we-work.css.
   Works inside <div class="uxt-home uxt-hww">. High weight: the page's proof.
   One Warm Glow band per page: this section is it on How we work.
-  Left: four rows with Phosphor icons (numbers are kept for the steps). Right: a sample
-  results report, labeled Illustrative, no client data (LLM.md 4.8), as HTML text.
-  Closes with one centered Primary button.
+  Top: four columns with Phosphor icons, what every report shows (numbers are kept
+  for the steps). Below: a landscape KPI report card, labeled Illustrative, no client
+  data (LLM.md 4.8), as HTML text: a Mist header strip (title, agreed metric, period,
+  method), then the result beside the findings. Closes with one centered Primary.
   Change only the text. Real client numbers need written approval (LLM.md 4).
 -->
-<!-- ================= 3. HOW WE REPORT ================= -->
+<!-- ================= 4. HOW WE REPORT ================= -->
   <div class="uxt-full uxt-section uxt-hww-report" id="reporting">
     <div class="uxt-container">
       <!-- @include partials/elements/heading-intro.html sub="How we report" title="One metric, reported honestly" intro="We agree the metric before anyone opens a design file. Every report shows it the same way." -->
 
-      <div class="uxt-hww-report-grid">
-        <div>
-          <ol class="uxt-hww-report-steps">
-            <li class="uxt-hww-report-step">
-              <span class="uxt-hww-report-icon"><!-- @icon target size="32" --></span>
-              <div>
-                <h3 class="uxt-h3-sm">The metric we agreed</h3>
-                <p class="uxt-p uxt-p-sm">One number tied to your goal, agreed before design starts.</p>
-              </div>
-            </li>
-            <li class="uxt-hww-report-step">
-              <span class="uxt-hww-report-icon"><!-- @icon flag size="32" --></span>
-              <div>
-                <h3 class="uxt-h3-sm">Where it started</h3>
-                <p class="uxt-p uxt-p-sm">The baseline from your own data, or set at launch for something new.</p>
-              </div>
-            </li>
-            <li class="uxt-hww-report-step">
-              <span class="uxt-hww-report-icon"><!-- @icon flask size="32" --></span>
-              <div>
-                <h3 class="uxt-h3-sm">How we tested</h3>
-                <p class="uxt-p uxt-p-sm">The method, how long we measured, and how much data it rests on.</p>
-              </div>
-            </li>
-            <li class="uxt-hww-report-step">
-              <span class="uxt-hww-report-icon"><!-- @icon trend-up size="32" --></span>
-              <div>
-                <h3 class="uxt-h3-sm">What changed</h3>
-                <p class="uxt-p uxt-p-sm">Absolute numbers, never only a percentage lift.</p>
-              </div>
-            </li>
-          </ol>
-          <p class="uxt-p uxt-p-sm uxt-hww-report-note">Audits end with a written report. Projects report against the agreed metric. Partnerships get a report every month.</p>
-        </div>
+      <ol class="uxt-hww-report-steps">
+        <li class="uxt-hww-report-step">
+          <span class="uxt-hww-report-icon"><!-- @icon target size="32" --></span>
+          <h3 class="uxt-h3-sm">The metric we agree</h3>
+          <p class="uxt-p uxt-p-sm">One number tied to your goal, agreed before design starts.</p>
+        </li>
+        <li class="uxt-hww-report-step">
+          <span class="uxt-hww-report-icon"><!-- @icon flag size="32" --></span>
+          <h3 class="uxt-h3-sm">Where it starts</h3>
+          <p class="uxt-p uxt-p-sm">The baseline from your own data, or set at launch for something new.</p>
+        </li>
+        <li class="uxt-hww-report-step">
+          <span class="uxt-hww-report-icon"><!-- @icon flask size="32" --></span>
+          <h3 class="uxt-h3-sm">How we test</h3>
+          <p class="uxt-p uxt-p-sm">The method, how long we measure, and how much data it rests on.</p>
+        </li>
+        <li class="uxt-hww-report-step">
+          <span class="uxt-hww-report-icon"><!-- @icon trend-up size="32" --></span>
+          <h3 class="uxt-h3-sm">What changes</h3>
+          <p class="uxt-p uxt-p-sm">Absolute numbers, never only a percentage lift.</p>
+        </li>
+      </ol>
 
-        <div class="uxt-hww-report-card" role="group" aria-label="Sample results report, illustrative">
-          <div class="uxt-hww-report-head">
+      <div class="uxt-hww-report-card" role="group" aria-label="Sample KPI report, illustrative">
+        <div class="uxt-hww-report-head">
           <div class="uxt-hww-report-top">
-            <p class="uxt-h3-sm">Results report</p>
+            <p class="uxt-h3-sm">KPI report</p>
             <span class="uxt-hww-tag">Illustrative</span>
           </div>
-
           <dl class="uxt-hww-report-meta">
-            <dt class="uxt-accent">Agreed metric</dt><dd class="uxt-p uxt-p-xs">Activation rate: new accounts that finish setup</dd>
-            <dt class="uxt-accent">Period</dt><dd class="uxt-p uxt-p-xs">4 weeks after launch</dd>
-            <dt class="uxt-accent">Method</dt><dd class="uxt-p uxt-p-xs">A/B test, about 2,000 new accounts per variant</dd>
+            <div><dt class="uxt-accent">Agreed metric</dt><dd class="uxt-p uxt-p-xs">Activation rate</dd></div>
+            <div><dt class="uxt-accent">Period</dt><dd class="uxt-p uxt-p-xs">4 weeks after launch</dd></div>
+            <div><dt class="uxt-accent">Method</dt><dd class="uxt-p uxt-p-xs">A/B test, about 2,000 accounts per variant</dd></div>
           </dl>
-          </div>
+        </div>
 
+        <div class="uxt-hww-report-body">
           <div class="uxt-hww-report-metric">
-            <span class="uxt-label">Activation rate</span>
             <div class="uxt-hww-report-values">
               <div class="uxt-hww-report-value is-before">
                 <p class="uxt-p uxt-p-xs">Baseline</p>
@@ -82,9 +70,9 @@
             <div class="uxt-hww-report-finding"><dt class="uxt-accent">What didn't work</dt><dd class="uxt-p uxt-p-xs">An in-app product tour: no measurable change</dd></div>
             <div class="uxt-hww-report-finding"><dt class="uxt-accent">What's next</dt><dd class="uxt-p uxt-p-xs">Test the first week of onboarding emails</dd></div>
           </dl>
-
-          <p class="uxt-p uxt-p-xs uxt-hww-report-foot">An example of the format, not client data. Your report uses your own metric and numbers.</p>
         </div>
+
+        <p class="uxt-p uxt-p-xs uxt-hww-report-foot">An example of the format, not client data. Audits end with a written report, projects report against the metric, and partnerships report monthly.</p>
       </div>
 
       <div class="uxt-hww-center">

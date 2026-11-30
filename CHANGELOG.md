@@ -2,6 +2,12 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.6.0 · 30 Nov 2026
+
+How we work:
+- **How we report**, reorganized: the four points sit side by side above the report (present tense: The metric we agree, Where it starts, How we test, What changes). The report is a landscape **KPI report** card with a Mist header strip (title, Illustrative, agreed metric, period, method), the result beside the findings, and a one-line footer.
+- **Three ways to work:** the Audit column is highlighted at the person's request (Mist panel, Navy outline, radius 8; LLM.md 12.6 asks for equal treatment, overridden). The Partnership line now reads "Ongoing design by strategy". Per-column actions are replaced by one centered Primary. Pricing notes removed.
+
 ## 2.5.0 · 30 Nov 2026
 
 How we work:

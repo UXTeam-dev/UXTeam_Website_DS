@@ -149,15 +149,13 @@
    "kind": "styled",
    "sources": [
     "PART B",
-    "PART E",
-    "PART T (new)"
+    "PART E"
    ],
    "scope": "global",
    "scopes": [],
    "example": ".uxt-label",
    "usedIn": [
-    "global/footer-global.html",
-    "partials/sections/hww-report.html"
+    "global/footer-global.html"
    ]
   },
   "uxt-accent": {
@@ -640,7 +638,6 @@
     "partials/sections/capabilities.html",
     "partials/sections/engage.html",
     "partials/sections/hero.html",
-    "partials/sections/hww-ways.html",
     "partials/sections/industries.html",
     "partials/sections/insights.html",
     "partials/sections/outcomes.html",
@@ -666,7 +663,6 @@
     "partials/sections/capabilities.html",
     "partials/sections/engage.html",
     "partials/sections/hero.html",
-    "partials/sections/hww-ways.html",
     "partials/sections/outcomes.html",
     "partials/sections/services.html",
     "partials/sections/stories.html"
@@ -706,7 +702,6 @@
     "partials/sections/capabilities.html",
     "partials/sections/engage.html",
     "partials/sections/hero.html",
-    "partials/sections/hww-ways.html",
     "partials/sections/industries.html",
     "partials/sections/insights.html",
     "partials/sections/outcomes.html",
@@ -733,7 +728,6 @@
     "partials/sections/capabilities.html",
     "partials/sections/engage.html",
     "partials/sections/hero.html",
-    "partials/sections/hww-ways.html",
     "partials/sections/industries.html",
     "partials/sections/insights.html",
     "partials/sections/outcomes.html",
@@ -796,7 +790,6 @@
     "pages/what-we-do.html",
     "partials/sections/capabilities.html",
     "partials/sections/engage.html",
-    "partials/sections/hww-ways.html",
     "partials/sections/outcomes.html",
     "partials/sections/stories.html"
    ]
@@ -3925,7 +3918,8 @@
    ],
    "example": ".uxt-hww .uxt-hww-center",
    "usedIn": [
-    "partials/sections/hww-report.html"
+    "partials/sections/hww-report.html",
+    "partials/sections/hww-ways.html"
    ]
   },
   "uxt-hww-placeholder": {
@@ -4136,20 +4130,6 @@
     "partials/sections/hww-story.html"
    ]
   },
-  "uxt-hww-report-grid": {
-   "kind": "styled",
-   "sources": [
-    "PART T (new)"
-   ],
-   "scope": ".uxt-hww",
-   "scopes": [
-    ".uxt-hww"
-   ],
-   "example": ".uxt-hww .uxt-hww-report-grid",
-   "usedIn": [
-    "partials/sections/hww-report.html"
-   ]
-  },
   "uxt-hww-report-steps": {
    "kind": "styled",
    "sources": [
@@ -4192,20 +4172,6 @@
     "partials/sections/hww-report.html"
    ]
   },
-  "uxt-hww-report-note": {
-   "kind": "styled",
-   "sources": [
-    "PART T (new)"
-   ],
-   "scope": ".uxt-hww",
-   "scopes": [
-    ".uxt-hww"
-   ],
-   "example": ".uxt-hww .uxt-hww-report-note",
-   "usedIn": [
-    "partials/sections/hww-report.html"
-   ]
-  },
   "uxt-hww-report-card": {
    "kind": "styled",
    "sources": [
@@ -4234,76 +4200,6 @@
     "partials/sections/hww-report.html"
    ]
   },
-  "uxt-hww-report-metric": {
-   "kind": "styled",
-   "sources": [
-    "PART T (new)"
-   ],
-   "scope": ".uxt-hww",
-   "scopes": [
-    ".uxt-hww"
-   ],
-   "example": ".uxt-hww .uxt-hww-report-metric",
-   "usedIn": [
-    "partials/sections/hww-report.html"
-   ]
-  },
-  "uxt-hww-report-value": {
-   "kind": "styled",
-   "sources": [
-    "PART T (new)"
-   ],
-   "scope": ".uxt-hww",
-   "scopes": [
-    ".uxt-hww"
-   ],
-   "example": ".uxt-hww .uxt-hww-report-value:not(.is-before) .uxt-stat-num",
-   "usedIn": [
-    "partials/sections/hww-report.html"
-   ]
-  },
-  "is-before": {
-   "kind": "styled",
-   "sources": [
-    "PART T (new)"
-   ],
-   "scope": ".uxt-hww",
-   "scopes": [
-    ".uxt-hww"
-   ],
-   "example": ".uxt-hww .uxt-hww-report-value:not(.is-before) .uxt-stat-num",
-   "usedIn": [
-    "partials/sections/hww-report.html"
-   ]
-  },
-  "uxt-hww-report-values": {
-   "kind": "styled",
-   "sources": [
-    "PART T (new)"
-   ],
-   "scope": ".uxt-hww",
-   "scopes": [
-    ".uxt-hww"
-   ],
-   "example": ".uxt-hww .uxt-hww-report-values",
-   "usedIn": [
-    "partials/sections/hww-report.html"
-   ]
-  },
-  "uxt-hww-report-arrow": {
-   "kind": "styled",
-   "sources": [
-    "PART T (new)"
-   ],
-   "scope": ".uxt-hww",
-   "scopes": [
-    ".uxt-hww"
-   ],
-   "example": ".uxt-hww .uxt-hww-report-arrow",
-   "usedIn": [
-    "partials/sections/hww-report.html"
-   ]
-  },
   "uxt-hww-report-top": {
    "kind": "styled",
    "sources": [
@@ -4328,6 +4224,90 @@
     ".uxt-hww"
    ],
    "example": ".uxt-hww .uxt-hww-report-meta",
+   "usedIn": [
+    "partials/sections/hww-report.html"
+   ]
+  },
+  "uxt-hww-report-body": {
+   "kind": "styled",
+   "sources": [
+    "PART T (new)"
+   ],
+   "scope": ".uxt-hww",
+   "scopes": [
+    ".uxt-hww"
+   ],
+   "example": ".uxt-hww .uxt-hww-report-body",
+   "usedIn": [
+    "partials/sections/hww-report.html"
+   ]
+  },
+  "uxt-hww-report-metric": {
+   "kind": "styled",
+   "sources": [
+    "PART T (new)"
+   ],
+   "scope": ".uxt-hww",
+   "scopes": [
+    ".uxt-hww"
+   ],
+   "example": ".uxt-hww .uxt-hww-report-metric",
+   "usedIn": [
+    "partials/sections/hww-report.html"
+   ]
+  },
+  "uxt-hww-report-values": {
+   "kind": "styled",
+   "sources": [
+    "PART T (new)"
+   ],
+   "scope": ".uxt-hww",
+   "scopes": [
+    ".uxt-hww"
+   ],
+   "example": ".uxt-hww .uxt-hww-report-values",
+   "usedIn": [
+    "partials/sections/hww-report.html"
+   ]
+  },
+  "uxt-hww-report-value": {
+   "kind": "styled",
+   "sources": [
+    "PART T (new)"
+   ],
+   "scope": ".uxt-hww",
+   "scopes": [
+    ".uxt-hww"
+   ],
+   "example": ".uxt-hww .uxt-hww-report-value",
+   "usedIn": [
+    "partials/sections/hww-report.html"
+   ]
+  },
+  "is-before": {
+   "kind": "styled",
+   "sources": [
+    "PART T (new)"
+   ],
+   "scope": ".uxt-hww",
+   "scopes": [
+    ".uxt-hww"
+   ],
+   "example": ".uxt-hww .uxt-hww-report-value.is-before > *",
+   "usedIn": [
+    "partials/sections/hww-report.html"
+   ]
+  },
+  "uxt-hww-report-arrow": {
+   "kind": "styled",
+   "sources": [
+    "PART T (new)"
+   ],
+   "scope": ".uxt-hww",
+   "scopes": [
+    ".uxt-hww"
+   ],
+   "example": ".uxt-hww .uxt-hww-report-arrow",
    "usedIn": [
     "partials/sections/hww-report.html"
    ]
@@ -4458,7 +4438,7 @@
     "partials/sections/hww-ways.html"
    ]
   },
-  "uxt-hww-way-cta": {
+  "is-featured": {
    "kind": "styled",
    "sources": [
     "PART T (new)"
@@ -4467,7 +4447,7 @@
    "scopes": [
     ".uxt-hww"
    ],
-   "example": ".uxt-hww .uxt-hww-way-cta",
+   "example": ".uxt-hww .uxt-hww-way.is-featured",
    "usedIn": [
     "partials/sections/hww-ways.html"
    ]
@@ -4481,7 +4461,7 @@
    "scopes": [
     ".uxt-hww"
    ],
-   "example": ".uxt-hww .uxt-hww-way-head",
+   "example": ".uxt-hww .uxt-hww-way .uxt-hww-way-head",
    "usedIn": [
     "partials/sections/hww-ways.html"
    ]
@@ -4498,20 +4478,6 @@
    "example": ".uxt-hww .uxt-hww-tag",
    "usedIn": [
     "partials/sections/hww-report.html",
-    "partials/sections/hww-ways.html"
-   ]
-  },
-  "uxt-hww-ways-note": {
-   "kind": "styled",
-   "sources": [
-    "PART T (new)"
-   ],
-   "scope": ".uxt-hww",
-   "scopes": [
-    ".uxt-hww"
-   ],
-   "example": ".uxt-hww .uxt-hww-ways-note",
-   "usedIn": [
     "partials/sections/hww-ways.html"
    ]
   },
