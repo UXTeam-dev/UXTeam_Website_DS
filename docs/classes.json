@@ -66,6 +66,7 @@
    "example": ".uxt-h3",
    "usedIn": [
     "pages/homepage.html",
+    "pages/how-we-work.html",
     "pages/what-we-do.html",
     "partials/sections/approach-stats.html",
     "partials/sections/capabilities.html",
@@ -633,6 +634,7 @@
    "usedIn": [
     "global/footer-global.html",
     "pages/homepage.html",
+    "pages/how-we-work.html",
     "pages/what-we-do.html",
     "partials/elements/button-icon.html",
     "partials/elements/button-in-card.html",
@@ -659,6 +661,7 @@
    "usedIn": [
     "global/footer-global.html",
     "pages/homepage.html",
+    "pages/how-we-work.html",
     "pages/what-we-do.html",
     "partials/elements/button-in-card.html",
     "partials/elements/button.html",
@@ -697,6 +700,7 @@
    "usedIn": [
     "global/footer-global.html",
     "pages/homepage.html",
+    "pages/how-we-work.html",
     "pages/what-we-do.html",
     "partials/elements/button-icon.html",
     "partials/elements/button-in-card.html",
@@ -723,6 +727,7 @@
    "usedIn": [
     "global/footer-global.html",
     "pages/homepage.html",
+    "pages/how-we-work.html",
     "pages/what-we-do.html",
     "partials/elements/button-icon.html",
     "partials/elements/button-in-card.html",
@@ -773,6 +778,7 @@
    "example": ".uxt-button-primary.uxt-button-dark",
    "usedIn": [
     "pages/homepage.html",
+    "pages/how-we-work.html",
     "pages/what-we-do.html",
     "partials/sections/hero.html",
     "partials/sections/outcomes.html"
@@ -789,6 +795,7 @@
    "example": ".uxt-button-secondary",
    "usedIn": [
     "pages/homepage.html",
+    "pages/how-we-work.html",
     "pages/what-we-do.html",
     "partials/sections/capabilities.html",
     "partials/sections/engage.html",
@@ -1001,15 +1008,18 @@
   "uxt-outcomes": {
    "kind": "styled",
    "sources": [
-    "PART C"
+    "PART C",
+    "PART T (new)"
    ],
    "scope": ".uxt-home",
    "scopes": [
-    ".uxt-home"
+    ".uxt-home",
+    ".uxt-hww"
    ],
    "example": ".uxt-home .uxt-outcomes",
    "usedIn": [
     "pages/homepage.html",
+    "pages/how-we-work.html",
     "pages/what-we-do.html",
     "partials/sections/outcomes.html"
    ]
@@ -1026,6 +1036,7 @@
    "example": ".uxt-home .uxt-case-grid",
    "usedIn": [
     "pages/homepage.html",
+    "pages/how-we-work.html",
     "pages/what-we-do.html",
     "partials/sections/outcomes.html"
    ]
@@ -1042,6 +1053,7 @@
    "example": ".uxt-home .uxt-case-card",
    "usedIn": [
     "pages/homepage.html",
+    "pages/how-we-work.html",
     "pages/what-we-do.html",
     "partials/sections/outcomes.html"
    ]
@@ -1058,6 +1070,7 @@
    "example": ".uxt-home .uxt-case-top",
    "usedIn": [
     "pages/homepage.html",
+    "pages/how-we-work.html",
     "pages/what-we-do.html",
     "partials/sections/outcomes.html"
    ]
@@ -1074,6 +1087,7 @@
    "example": ".uxt-home .uxt-case-logo",
    "usedIn": [
     "pages/homepage.html",
+    "pages/how-we-work.html",
     "pages/what-we-do.html",
     "partials/sections/outcomes.html"
    ]
@@ -1090,6 +1104,7 @@
    "example": ".uxt-home .uxt-case-title",
    "usedIn": [
     "pages/homepage.html",
+    "pages/how-we-work.html",
     "pages/what-we-do.html",
     "partials/sections/outcomes.html"
    ]
@@ -1106,6 +1121,7 @@
    "example": ".uxt-home .uxt-case-visual",
    "usedIn": [
     "pages/homepage.html",
+    "pages/how-we-work.html",
     "pages/what-we-do.html",
     "partials/sections/outcomes.html"
    ]
@@ -1122,6 +1138,7 @@
    "example": ".uxt-home .uxt-case-green .uxt-case-visual",
    "usedIn": [
     "pages/homepage.html",
+    "pages/how-we-work.html",
     "pages/what-we-do.html",
     "partials/sections/outcomes.html"
    ]
@@ -1138,6 +1155,7 @@
    "example": ".uxt-home .uxt-case-purple .uxt-case-visual",
    "usedIn": [
     "pages/homepage.html",
+    "pages/how-we-work.html",
     "pages/what-we-do.html",
     "partials/sections/outcomes.html"
    ]
@@ -1154,6 +1172,7 @@
    "example": ".uxt-home .uxt-case-img",
    "usedIn": [
     "pages/homepage.html",
+    "pages/how-we-work.html",
     "pages/what-we-do.html",
     "partials/sections/outcomes.html"
    ]
@@ -1170,6 +1189,7 @@
    "example": ".uxt-home .uxt-case-stat",
    "usedIn": [
     "pages/homepage.html",
+    "pages/how-we-work.html",
     "pages/what-we-do.html",
     "partials/sections/outcomes.html"
    ]
@@ -1187,6 +1207,7 @@
    "example": ".uxt-home .uxt-case-arrow",
    "usedIn": [
     "pages/homepage.html",
+    "pages/how-we-work.html",
     "pages/what-we-do.html",
     "partials/sections/outcomes.html"
    ]
@@ -1203,6 +1224,7 @@
    "example": ".uxt-home .uxt-case-metric",
    "usedIn": [
     "pages/homepage.html",
+    "pages/how-we-work.html",
     "pages/what-we-do.html",
     "partials/sections/outcomes.html"
    ]
@@ -1219,6 +1241,7 @@
    "example": ".uxt-home .uxt-case-suffix",
    "usedIn": [
     "pages/homepage.html",
+    "pages/how-we-work.html",
     "pages/what-we-do.html",
     "partials/sections/outcomes.html"
    ]

@@ -354,6 +354,13 @@
     color: var(--uxt-color-border) !important;
 }
 
+/* ---------- Impact (approved outcome cards) ---------- */
+/* On the homepage the cards overlap the hero fade (40px top); here they follow
+   a band, so they get the standard section top */
+.uxt-hww .uxt-outcomes.uxt-section {
+    padding-top: 110px;
+}
+
 /* ---------- 4. Three ways to work ---------- */
 /* Rows line up across the label column and the three ways (subgrid) */
 .uxt-hww .uxt-hww-ways-grid {

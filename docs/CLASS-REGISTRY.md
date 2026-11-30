@@ -22,16 +22,16 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 | `uxt-arrow-white` | anywhere | not used yet |
 | `uxt-btn` | anywhere | not used yet |
 | `uxt-btn-navy` | anywhere | not used yet |
-| `uxt-button` | anywhere | global/footer-global.html, pages/homepage.html, pages/what-we-do.html +11 |
-| `uxt-button-arrow` | anywhere | global/footer-global.html, pages/homepage.html, pages/what-we-do.html +11 |
-| `uxt-button-circle` | anywhere | global/footer-global.html, pages/homepage.html, pages/what-we-do.html +11 |
-| `uxt-button-dark` | anywhere | pages/homepage.html, pages/what-we-do.html, partials/sections/hero.html +1 |
+| `uxt-button` | anywhere | global/footer-global.html, pages/homepage.html, pages/how-we-work.html +12 |
+| `uxt-button-arrow` | anywhere | global/footer-global.html, pages/homepage.html, pages/how-we-work.html +12 |
+| `uxt-button-circle` | anywhere | global/footer-global.html, pages/homepage.html, pages/how-we-work.html +12 |
+| `uxt-button-dark` | anywhere | pages/homepage.html, pages/how-we-work.html, pages/what-we-do.html +2 |
 | `uxt-button-diagonal` | anywhere | pages/homepage.html, pages/what-we-do.html, partials/sections/insights.html |
 | `uxt-button-glass` | anywhere | not used yet |
 | `uxt-button-icon` | anywhere | pages/homepage.html, pages/what-we-do.html, partials/elements/button-icon.html +2 |
-| `uxt-button-label` | anywhere | global/footer-global.html, pages/homepage.html, pages/what-we-do.html +8 |
+| `uxt-button-label` | anywhere | global/footer-global.html, pages/homepage.html, pages/how-we-work.html +9 |
 | `uxt-button-primary` | anywhere | global/footer-global.html, pages/homepage.html, pages/what-we-do.html +2 |
-| `uxt-button-secondary` | anywhere | pages/homepage.html, pages/what-we-do.html, partials/sections/capabilities.html +3 |
+| `uxt-button-secondary` | anywhere | pages/homepage.html, pages/how-we-work.html, pages/what-we-do.html +4 |
 | `uxt-button-subtle` | anywhere | pages/homepage.html, partials/sections/services.html |
 | `uxt-button-trigger` | anywhere | pages/homepage.html, pages/what-we-do.html, partials/sections/industries.html +2 |
 | `uxt-container` | anywhere | global/footer-global.html, pages/homepage.html, pages/how-we-work.html +18 |
@@ -39,7 +39,7 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 | `uxt-full` | anywhere | global/footer-global.html, pages/homepage.html, pages/how-we-work.html +18 |
 | `uxt-h1` | anywhere | pages/homepage.html, pages/how-we-work.html, pages/what-we-do.html +2 |
 | `uxt-h2` | anywhere | global/footer-global.html, pages/homepage.html, pages/how-we-work.html +15 |
-| `uxt-h3` | anywhere | pages/homepage.html, pages/what-we-do.html, partials/sections/approach-stats.html +8 |
+| `uxt-h3` | anywhere | pages/homepage.html, pages/how-we-work.html, pages/what-we-do.html +9 |
 | `uxt-h3-sm` | anywhere | pages/homepage.html, pages/how-we-work.html, pages/what-we-do.html +9 |
 | `uxt-heading` | anywhere | global/footer-global.html, pages/homepage.html, pages/how-we-work.html +14 |
 | `uxt-home` | anywhere | pages/homepage.html, pages/how-we-work.html, pages/what-we-do.html +1 |
@@ -66,20 +66,20 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 | `uxt-approach` | anywhere | pages/homepage.html, partials/sections/approach-stats.html |
 | `uxt-approach-grid` | inside `.uxt-home` | pages/homepage.html, partials/sections/approach-stats.html |
 | `uxt-approach-item` | inside `.uxt-home` | pages/homepage.html, partials/sections/approach-stats.html |
-| `uxt-button` | anywhere | global/footer-global.html, pages/homepage.html, pages/what-we-do.html +11 |
-| `uxt-case-arrow` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/outcomes.html |
-| `uxt-case-card` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/outcomes.html |
-| `uxt-case-green` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/outcomes.html |
-| `uxt-case-grid` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/outcomes.html |
-| `uxt-case-img` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/outcomes.html |
-| `uxt-case-logo` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/outcomes.html |
-| `uxt-case-metric` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/outcomes.html |
-| `uxt-case-purple` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/outcomes.html |
-| `uxt-case-stat` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/outcomes.html |
-| `uxt-case-suffix` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/outcomes.html |
-| `uxt-case-title` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/outcomes.html |
-| `uxt-case-top` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/outcomes.html |
-| `uxt-case-visual` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/outcomes.html |
+| `uxt-button` | anywhere | global/footer-global.html, pages/homepage.html, pages/how-we-work.html +12 |
+| `uxt-case-arrow` | inside `.uxt-home` | pages/homepage.html, pages/how-we-work.html, pages/what-we-do.html +1 |
+| `uxt-case-card` | inside `.uxt-home` | pages/homepage.html, pages/how-we-work.html, pages/what-we-do.html +1 |
+| `uxt-case-green` | inside `.uxt-home` | pages/homepage.html, pages/how-we-work.html, pages/what-we-do.html +1 |
+| `uxt-case-grid` | inside `.uxt-home` | pages/homepage.html, pages/how-we-work.html, pages/what-we-do.html +1 |
+| `uxt-case-img` | inside `.uxt-home` | pages/homepage.html, pages/how-we-work.html, pages/what-we-do.html +1 |
+| `uxt-case-logo` | inside `.uxt-home` | pages/homepage.html, pages/how-we-work.html, pages/what-we-do.html +1 |
+| `uxt-case-metric` | inside `.uxt-home` | pages/homepage.html, pages/how-we-work.html, pages/what-we-do.html +1 |
+| `uxt-case-purple` | inside `.uxt-home` | pages/homepage.html, pages/how-we-work.html, pages/what-we-do.html +1 |
+| `uxt-case-stat` | inside `.uxt-home` | pages/homepage.html, pages/how-we-work.html, pages/what-we-do.html +1 |
+| `uxt-case-suffix` | inside `.uxt-home` | pages/homepage.html, pages/how-we-work.html, pages/what-we-do.html +1 |
+| `uxt-case-title` | inside `.uxt-home` | pages/homepage.html, pages/how-we-work.html, pages/what-we-do.html +1 |
+| `uxt-case-top` | inside `.uxt-home` | pages/homepage.html, pages/how-we-work.html, pages/what-we-do.html +1 |
+| `uxt-case-visual` | inside `.uxt-home` | pages/homepage.html, pages/how-we-work.html, pages/what-we-do.html +1 |
 | `uxt-dot` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/insights.html |
 | `uxt-engage` | inside `.uxt-home` | pages/homepage.html, partials/sections/engage.html |
 | `uxt-engage-grid` | inside `.uxt-home` | pages/homepage.html, partials/sections/engage.html |
@@ -92,7 +92,7 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 | `uxt-faq-list` | inside `.uxt-home` | pages/homepage.html, pages/how-we-work.html, pages/what-we-do.html +1 |
 | `uxt-h1` | anywhere | pages/homepage.html, pages/how-we-work.html, pages/what-we-do.html +2 |
 | `uxt-h2` | anywhere | global/footer-global.html, pages/homepage.html, pages/how-we-work.html +15 |
-| `uxt-h3` | anywhere | pages/homepage.html, pages/what-we-do.html, partials/sections/approach-stats.html +8 |
+| `uxt-h3` | anywhere | pages/homepage.html, pages/how-we-work.html, pages/what-we-do.html +9 |
 | `uxt-heading` | anywhere | global/footer-global.html, pages/homepage.html, pages/how-we-work.html +14 |
 | `uxt-hero` | inside `.uxt-home` | pages/homepage.html, pages/how-we-work.html, pages/what-we-do.html +2 |
 | `uxt-hero-content` | inside `.uxt-home` | pages/homepage.html, pages/how-we-work.html, pages/what-we-do.html +2 |
@@ -118,7 +118,7 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 | `uxt-logos-list` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/hero.html +1 |
 | `uxt-logos-title` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/hero.html +1 |
 | `uxt-logos-track` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/hero.html +1 |
-| `uxt-outcomes` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/outcomes.html |
+| `uxt-outcomes` | inside `.uxt-home` | pages/homepage.html, pages/how-we-work.html, pages/what-we-do.html +1 |
 | `uxt-p` | anywhere | pages/homepage.html, pages/how-we-work.html, pages/what-we-do.html +20 |
 | `uxt-play` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/stories.html |
 | `uxt-process` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/process.html |
@@ -181,7 +181,7 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 | `cta-bottom-right` | inside `.uxt-cta` | global/footer-global.html |
 | `cta-top` | inside `.uxt-cta` | global/footer-global.html |
 | `is-invalid` | inside `.uxt-cta-form` | not used yet |
-| `uxt-button` | anywhere | global/footer-global.html, pages/homepage.html, pages/what-we-do.html +11 |
+| `uxt-button` | anywhere | global/footer-global.html, pages/homepage.html, pages/how-we-work.html +12 |
 | `uxt-cta` | anywhere | global/footer-global.html |
 | `uxt-cta-body` | anywhere | global/footer-global.html |
 | `uxt-cta-box` | anywhere | global/footer-global.html |
@@ -209,8 +209,8 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 
 | Class | Works | Used in |
 |---|---|---|
-| `uxt-button` | anywhere | global/footer-global.html, pages/homepage.html, pages/what-we-do.html +11 |
-| `uxt-case-arrow` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/outcomes.html |
+| `uxt-button` | anywhere | global/footer-global.html, pages/homepage.html, pages/how-we-work.html +12 |
+| `uxt-case-arrow` | inside `.uxt-home` | pages/homepage.html, pages/how-we-work.html, pages/what-we-do.html +1 |
 | `uxt-eyebrow` | anywhere | not used yet |
 | `uxt-faq-icon` | inside `.uxt-home` | pages/homepage.html, pages/how-we-work.html, pages/what-we-do.html +3 |
 | `uxt-faq-item` | inside `.uxt-home` | pages/homepage.html, pages/how-we-work.html, pages/what-we-do.html +3 |
@@ -228,10 +228,10 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 | Class | Works | Used in |
 |---|---|---|
 | `is-expanded` | inside `.uxt-home` | pages/homepage.html, pages/how-we-work.html, pages/what-we-do.html +2 |
-| `uxt-button` | anywhere | global/footer-global.html, pages/homepage.html, pages/what-we-do.html +11 |
-| `uxt-button-arrow` | anywhere | global/footer-global.html, pages/homepage.html, pages/what-we-do.html +11 |
-| `uxt-button-label` | anywhere | global/footer-global.html, pages/homepage.html, pages/what-we-do.html +8 |
-| `uxt-button-secondary` | anywhere | pages/homepage.html, pages/what-we-do.html, partials/sections/capabilities.html +3 |
+| `uxt-button` | anywhere | global/footer-global.html, pages/homepage.html, pages/how-we-work.html +12 |
+| `uxt-button-arrow` | anywhere | global/footer-global.html, pages/homepage.html, pages/how-we-work.html +12 |
+| `uxt-button-label` | anywhere | global/footer-global.html, pages/homepage.html, pages/how-we-work.html +9 |
+| `uxt-button-secondary` | anywhere | pages/homepage.html, pages/how-we-work.html, pages/what-we-do.html +4 |
 | `uxt-faq-icon` | inside `.uxt-home` | pages/homepage.html, pages/how-we-work.html, pages/what-we-do.html +3 |
 | `uxt-faq-item` | inside `.uxt-home` | pages/homepage.html, pages/how-we-work.html, pages/what-we-do.html +3 |
 | `uxt-home` | anywhere | pages/homepage.html, pages/how-we-work.html, pages/what-we-do.html +1 |
@@ -300,7 +300,7 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 | `uxt-cap-title` | inside `.uxt-wwd` | pages/what-we-do.html, partials/sections/capabilities.html |
 | `uxt-cap-visual` | inside `.uxt-wwd` | pages/what-we-do.html, partials/sections/capabilities.html |
 | `uxt-full` | anywhere | global/footer-global.html, pages/homepage.html, pages/how-we-work.html +18 |
-| `uxt-h3` | anywhere | pages/homepage.html, pages/what-we-do.html, partials/sections/approach-stats.html +8 |
+| `uxt-h3` | anywhere | pages/homepage.html, pages/how-we-work.html, pages/what-we-do.html +9 |
 | `uxt-h3-sm` | anywhere | pages/homepage.html, pages/how-we-work.html, pages/what-we-do.html +9 |
 | `uxt-heading` | anywhere | global/footer-global.html, pages/homepage.html, pages/how-we-work.html +14 |
 | `uxt-p` | anywhere | pages/homepage.html, pages/how-we-work.html, pages/what-we-do.html +20 |
@@ -341,7 +341,7 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 | `uxt-ai-img` | inside `.uxt-wwd` | pages/what-we-do.html, partials/sections/capabilities.html |
 | `uxt-ai-item` | inside `.uxt-wwd` | pages/what-we-do.html, partials/sections/capabilities.html |
 | `uxt-ai-title` | inside `.uxt-wwd` | pages/what-we-do.html, partials/sections/capabilities.html |
-| `uxt-button` | anywhere | global/footer-global.html, pages/homepage.html, pages/what-we-do.html +11 |
+| `uxt-button` | anywhere | global/footer-global.html, pages/homepage.html, pages/how-we-work.html +12 |
 | `uxt-cap-ai` | inside `.uxt-wwd` | pages/what-we-do.html, partials/sections/capabilities.html |
 | `uxt-cap-anchor` | inside `.uxt-wwd` | pages/what-we-do.html, partials/sections/capabilities.html |
 | `uxt-cap-card` | inside `.uxt-wwd` | pages/what-we-do.html, partials/sections/capabilities.html |
@@ -416,14 +416,14 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 | `uxt-about-team-photo` | inside `.uxt-about` | not used yet |
 | `uxt-about-team-sub` | inside `.uxt-about` | not used yet |
 | `uxt-accent` | anywhere | global/footer-global.html, pages/homepage.html, pages/how-we-work.html +13 |
-| `uxt-button` | anywhere | global/footer-global.html, pages/homepage.html, pages/what-we-do.html +11 |
+| `uxt-button` | anywhere | global/footer-global.html, pages/homepage.html, pages/how-we-work.html +12 |
 | `uxt-faq-item` | inside `.uxt-home` | pages/homepage.html, pages/how-we-work.html, pages/what-we-do.html +3 |
 | `uxt-faq-list` | inside `.uxt-home` | pages/homepage.html, pages/how-we-work.html, pages/what-we-do.html +1 |
 | `uxt-faq-panel` | inside `.uxt-home` | pages/homepage.html, pages/how-we-work.html, pages/what-we-do.html +3 |
 | `uxt-faq-question` | inside `.uxt-home` | pages/homepage.html, pages/how-we-work.html, pages/what-we-do.html +3 |
 | `uxt-h1` | anywhere | pages/homepage.html, pages/how-we-work.html, pages/what-we-do.html +2 |
 | `uxt-h2` | anywhere | global/footer-global.html, pages/homepage.html, pages/how-we-work.html +15 |
-| `uxt-h3` | anywhere | pages/homepage.html, pages/what-we-do.html, partials/sections/approach-stats.html +8 |
+| `uxt-h3` | anywhere | pages/homepage.html, pages/how-we-work.html, pages/what-we-do.html +9 |
 | `uxt-h3-sm` | anywhere | pages/homepage.html, pages/how-we-work.html, pages/what-we-do.html +9 |
 | `uxt-heading` | anywhere | global/footer-global.html, pages/homepage.html, pages/how-we-work.html +14 |
 | `uxt-p` | anywhere | pages/homepage.html, pages/how-we-work.html, pages/what-we-do.html +20 |
@@ -452,7 +452,7 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 | `is-featured` | inside `.uxt-hww` | partials/sections/hww-ways.html |
 | `is-get` | inside `.uxt-hww` | partials/sections/hww-story.html |
 | `uxt-accent` | anywhere | global/footer-global.html, pages/homepage.html, pages/how-we-work.html +13 |
-| `uxt-h3` | anywhere | pages/homepage.html, pages/what-we-do.html, partials/sections/approach-stats.html +8 |
+| `uxt-h3` | anywhere | pages/homepage.html, pages/how-we-work.html, pages/what-we-do.html +9 |
 | `uxt-h3-sm` | anywhere | pages/homepage.html, pages/how-we-work.html, pages/what-we-do.html +9 |
 | `uxt-heading` | anywhere | global/footer-global.html, pages/homepage.html, pages/how-we-work.html +14 |
 | `uxt-hww` | anywhere | pages/how-we-work.html |
@@ -498,6 +498,7 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 | `uxt-hww-ways` | inside `.uxt-hww` | partials/sections/hww-ways.html |
 | `uxt-hww-ways-grid` | inside `.uxt-hww` | partials/sections/hww-ways.html |
 | `uxt-hww-ways-labels` | inside `.uxt-hww` | partials/sections/hww-ways.html |
+| `uxt-outcomes` | inside `.uxt-home` | pages/homepage.html, pages/how-we-work.html, pages/what-we-do.html +1 |
 | `uxt-p` | anywhere | pages/homepage.html, pages/how-we-work.html, pages/what-we-do.html +20 |
 | `uxt-section` | anywhere | global/footer-global.html, pages/homepage.html, pages/how-we-work.html +18 |
 | `uxt-stat-num` | anywhere | pages/homepage.html, partials/sections/approach-stats.html, partials/sections/hww-report.html |
