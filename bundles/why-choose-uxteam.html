@@ -8079,10 +8079,8 @@ body .nectar-cta.ss-e2m-btn .link_text:focus-visible::after {
    FAQ. This part adds only what is new:
      1. At a glance: four Besley numerals with hairlines
      2. Three pillars: white cards with a drawn diagram on a Mist panel
-     3. Side by side: comparison table with the UXTeam column highlighted,
-        and a closing CTA band
-     4. What our clients say: one featured quote and two quotes, Warm Glow
-     5. Reasons to choose UXTeam: numbered list beside a proof panel
+     3. Our principles: six icon points on Warm Glow
+     4. Side by side: comparison table with the UXTeam column highlighted
    ===================================================================== */
 
 /* ---------- 1. At a glance ---------- */
@@ -8169,35 +8167,9 @@ body .nectar-cta.ss-e2m-btn .link_text:focus-visible::after {
     text-wrap: pretty;
 }
 
-.uxt-choose .uxt-choose-points {
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
-    margin: 0 0 32px !important;
-    padding: 0 !important;
-    list-style: none !important;
-}
 
-.uxt-choose .uxt-choose-points li {
-    display: flex;
-    align-items: flex-start;
-    gap: 10px;
-    margin: 0 !important;
-    padding: 0 !important;
-    list-style: none !important;
-}
 
-.uxt-choose .uxt-choose-bullet {
-    flex: 0 0 16px;
-    width: 16px;
-    height: 16px;
-    margin-top: 6px;
-    color: var(--uxt-color-body);
-}
 
-.uxt-choose .uxt-choose-points .uxt-p {
-    font-weight: 500 !important;
-}
 
 .uxt-choose .uxt-choose-proof {
     display: flex;
@@ -8374,194 +8346,42 @@ body .nectar-cta.ss-e2m-btn .link_text:focus-visible::after {
     color: var(--uxt-color-navy);
 }
 
-.uxt-choose .uxt-choose-compare-note {
-    margin: 20px 0 0 !important;
-    color: var(--uxt-color-border) !important;
-}
 
-/* Closing CTA band (LLM.md 13.9): Mist panel, button on the right */
-.uxt-choose .uxt-choose-band {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 40px;
-    margin-top: 64px;
-    padding: 40px 48px;
-    background: #f2f3f8;
-    border-radius: 8px;
-}
-
-.uxt-choose .uxt-choose-band-text {
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
-    max-width: 720px;
-}
-
-.uxt-choose .uxt-choose-band .uxt-h3,
-.uxt-choose .uxt-choose-band .uxt-p {
-    margin: 0 !important;
-}
-
-.uxt-choose .uxt-choose-band .uxt-button {
-    flex: 0 0 auto;
-}
-
-/* ---------- 4. What our clients say ---------- */
-.uxt-choose .uxt-choose-voices {
+/* ---------- 4. Our principles (Warm Glow): 3 x 2 grid with hairlines ---------- */
+.uxt-choose .uxt-choose-principles {
     background: radial-gradient(1376px 747px at 50% 100%, #ffecbc 0%, #edfdff 42.79%, #ffffff 100%);
 }
 
-.uxt-choose .uxt-choose-quote-feature,
-.uxt-choose .uxt-choose-quote {
-    display: flex;
-    flex-direction: column;
-    margin: 0 !important;
-    padding: 0;
-}
-
-.uxt-choose .uxt-choose-quote-feature {
-    align-items: center;
-    max-width: 920px;
-    margin: 0 auto 64px !important;
-    text-align: center;
-    gap: 24px;
-}
-
-.uxt-choose .uxt-choose-quote-text {
-    margin: 0 !important;
-    padding: 0 !important;
-    border: 0 !important;
-    font-family: var(--uxt-font-besley) !important;
-    font-style: italic !important;
-    font-weight: 400 !important;
-    font-size: 22px !important;
-    line-height: 1.5 !important;
-    color: var(--uxt-color-heading) !important;
-    quotes: none;
-    text-wrap: pretty;
-}
-
-.uxt-choose .uxt-choose-quote-feature .uxt-choose-quote-text {
-    font-size: 28px !important;
-    line-height: 1.45 !important;
-    text-wrap: balance;
-}
-
-.uxt-choose .uxt-choose-quote-text::before,
-.uxt-choose .uxt-choose-quote-text::after {
-    content: none !important;
-}
-
-.uxt-choose .uxt-choose-quote-person {
-    display: flex;
-    flex-direction: column;
-    gap: 2px;
-}
-
-.uxt-choose .uxt-choose-quote-person .uxt-accent {
-    color: var(--uxt-color-border) !important;
-}
-
-.uxt-choose .uxt-choose-quote-grid {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    border-top: 1px solid var(--uxt-color-border);
-}
-
-.uxt-choose .uxt-choose-quote {
-    justify-content: space-between;
-    gap: 24px;
-    padding: 40px 48px 0;
-}
-
-.uxt-choose .uxt-choose-quote:first-child {
-    padding-left: 2px;
-}
-
-.uxt-choose .uxt-choose-quote + .uxt-choose-quote {
-    border-left: 1px solid var(--uxt-color-border);
-}
-
-/* ---------- 5. Reasons to choose UXTeam: numbered list + proof panel ---------- */
-.uxt-choose .uxt-choose-reasons .uxt-heading .uxt-p {
+.uxt-choose .uxt-choose-principles .uxt-heading .uxt-p {
     max-width: 760px;
     margin: 6px 0 0 !important;
 }
 
-.uxt-choose .uxt-choose-reasons-grid {
+.uxt-choose .uxt-choose-principle-grid {
     display: grid;
-    grid-template-columns: minmax(0, 1fr) 380px;
-    gap: 64px;
-    align-items: start;
+    grid-template-columns: repeat(3, 1fr);
+    column-gap: 40px;
 }
 
-.uxt-choose .uxt-choose-reasons-list {
-    display: flex;
-    flex-direction: column;
-    margin: 0 !important;
-    padding: 0 !important;
-    list-style: none !important;
-    border-top: 1px solid var(--uxt-color-border);
-}
-
-.uxt-choose .uxt-choose-reason {
-    display: grid;
-    grid-template-columns: 64px minmax(0, 1fr);
-    gap: 16px;
-    margin: 0 !important;
-    padding: 28px 2px !important;
-    list-style: none !important;
-    border-bottom: 1px solid var(--uxt-color-border);
-}
-
-.uxt-choose .uxt-choose-reason-num {
-    padding-top: 4px;
-    color: var(--uxt-color-border) !important;
-}
-
-.uxt-choose .uxt-choose-reason-text {
-    display: flex;
-    flex-direction: column;
-    gap: 6px;
-}
-
-.uxt-choose .uxt-choose-reason-text .uxt-h3-sm,
-.uxt-choose .uxt-choose-reason-text .uxt-p {
-    margin: 0 !important;
-}
-
-/* Proof panel: white card, Steel border, sticks beside the list on desktop */
-.uxt-choose .uxt-choose-reasons-proof {
-    position: sticky;
-    top: 120px;
+.uxt-choose .uxt-choose-principle {
     display: flex;
     flex-direction: column;
     align-items: flex-start;
-    gap: 8px;
-    padding: 40px;
-    background: #ffffff;
-    border: 1px solid var(--uxt-color-border);
-    border-radius: 8px;
+    gap: 10px;
+    padding: 32px 2px 40px;
+    border-top: 1px solid var(--uxt-color-border);
 }
 
-.uxt-choose .uxt-choose-reasons-proof .uxt-h2.uxt-stat-num {
-    margin: 8px 0 0 !important;
-    font-size: 48px !important;
-    white-space: nowrap;
+.uxt-choose .uxt-choose-principle-icon {
+    width: 32px;
+    height: 32px;
+    margin-bottom: 6px;
+    color: var(--uxt-color-navy);
 }
 
-.uxt-choose .uxt-choose-reasons-proof .uxt-h3-sm,
-.uxt-choose .uxt-choose-reasons-proof .uxt-p {
+.uxt-choose .uxt-choose-principle .uxt-h3-sm,
+.uxt-choose .uxt-choose-principle .uxt-p {
     margin: 0 !important;
-}
-
-.uxt-choose .uxt-choose-reasons-proof .uxt-p {
-    color: var(--uxt-color-border) !important;
-}
-
-.uxt-choose .uxt-choose-reasons-proof .uxt-button {
-    margin-top: 24px;
 }
 
 /* ---------- Responsive ---------- */
@@ -8572,12 +8392,9 @@ body .nectar-cta.ss-e2m-btn .link_text:focus-visible::after {
 }
 
 @media (max-width: 999px) {
-    .uxt-choose .uxt-choose-reasons-grid {
-        grid-template-columns: 1fr;
-        gap: 40px;
-    }
-    .uxt-choose .uxt-choose-reasons-proof {
-        position: static;
+    .uxt-choose .uxt-choose-principle-grid {
+        grid-template-columns: repeat(2, 1fr);
+        column-gap: 32px;
     }
     .uxt-choose .uxt-choose-compare th:first-child {
         position: sticky;
@@ -8617,33 +8434,14 @@ body .nectar-cta.ss-e2m-btn .link_text:focus-visible::after {
     }
 
 
-    .uxt-choose .uxt-choose-quote-feature .uxt-choose-quote-text {
-        font-size: 24px !important;
-    }
-    .uxt-choose .uxt-choose-quote-grid {
-        grid-template-columns: 1fr;
-    }
-    .uxt-choose .uxt-choose-quote,
-    .uxt-choose .uxt-choose-quote:first-child {
-        padding: 32px 2px;
-    }
-    .uxt-choose .uxt-choose-quote + .uxt-choose-quote {
-        border-left: 0;
-        border-top: 1px solid var(--uxt-color-border);
-    }
 }
 
 @media (max-width: 767px) {
-    .uxt-choose .uxt-choose-reason {
-        grid-template-columns: 40px minmax(0, 1fr);
-        gap: 8px;
-        padding: 24px 2px !important;
+    .uxt-choose .uxt-choose-principle-grid {
+        grid-template-columns: 1fr;
     }
-    .uxt-choose .uxt-choose-reasons-proof {
-        padding: 32px 24px;
-    }
-    .uxt-choose .uxt-choose-reasons-proof .uxt-h2.uxt-stat-num {
-        font-size: 40px !important;
+    .uxt-choose .uxt-choose-principle {
+        padding: 24px 2px 28px;
     }
     /* Phone: each row becomes its label on top, then UXTeam and
        Traditional agencies side by side. No sideways scroll. */
@@ -8679,12 +8477,6 @@ body .nectar-cta.ss-e2m-btn .link_text:focus-visible::after {
     .uxt-choose .uxt-choose-compare-icon {
         display: none;
     }
-    .uxt-choose .uxt-choose-band {
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 24px;
-        padding: 32px 24px;
-    }
     .uxt-choose .uxt-choose-facts {
         padding-bottom: 40px;
     }
@@ -8705,15 +8497,6 @@ body .nectar-cta.ss-e2m-btn .link_text:focus-visible::after {
     }
     .uxt-choose .uxt-choose-pillar-title {
         font-size: 26px !important;
-    }
-    .uxt-choose .uxt-choose-quote-feature {
-        margin-bottom: 40px !important;
-    }
-    .uxt-choose .uxt-choose-quote-feature .uxt-choose-quote-text {
-        font-size: 22px !important;
-    }
-    .uxt-choose .uxt-choose-quote-text {
-        font-size: 20px !important;
     }
 }
 
@@ -8738,9 +8521,9 @@ body{margin:0}
      Classes: docs/CLASS-REGISTRY.md. New classes for this page are in
      PART T (src/css/parts/part-t-choose.css), scoped to .uxt-choose.
      Sections: hero + logos (reused) · at a glance (new) · three pillars (new,
-     High) · how we work (reused) · side by side comparison + CTA band (new,
-     High) · what clients say (new, Warm Glow) · outcomes (reused) · reasons to choose
-     UXTeam (new) · FAQ.
+     High) · our principles (new, Warm Glow) · side by side comparison (new,
+     High) · how we work (reused) · outcomes (reused) · success stories
+     (reused) · FAQ.
      ============================================================ -->
 <div class="uxt-home uxt-choose">
 
@@ -8834,7 +8617,7 @@ body{margin:0}
     <div class="uxt-container">
       <div class="uxt-heading">
   <p class="uxt-subheading underline-sky-blue">Three reasons</p>
-  <h2 class="uxt-h2">Three things that set us apart</h2>
+  <h2 class="uxt-h2">Three things that set&nbsp;us&nbsp;apart</h2>
   <p class="uxt-p">Each one is true on every engagement, and each comes with proof.</p>
 </div>
 
@@ -8845,16 +8628,11 @@ body{margin:0}
           <div class="uxt-choose-pillar-text">
             <span class="uxt-accent uxt-accent-strong">01 &nbsp;·&nbsp; AI and people</span>
             <h3 class="uxt-h3 uxt-choose-pillar-title">AI speeds the work. People make the&nbsp;call.</h3>
-            <p class="uxt-p uxt-p-sm">AI handles first-pass analysis, drafts and audits. Our people frame the problem and own the recommendation. We use AI. We don't outsource the decision.</p>
-            <ul class="uxt-choose-points">
-              <li><svg class="uxt-choose-bullet" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="uxt-p uxt-p-sm">AI reviews analytics, runs first-pass audits and drafts variations at volume</span></li>
-              <li><svg class="uxt-choose-bullet" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="uxt-p uxt-p-sm">A senior designer checks every finding before it reaches you</span></li>
-              <li><svg class="uxt-choose-bullet" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="uxt-p uxt-p-sm">You get faster answers, not generic AI output</span></li>
-            </ul>
+            <p class="uxt-p uxt-p-sm">AI handles the first pass. Our people make every decision.</p>
             <div class="uxt-choose-proof">
               <span class="uxt-accent">Proof</span>
               <p class="uxt-h3-sm">A UX audit report in about 3&nbsp;days</p>
-              <p class="uxt-p uxt-p-xs">From the day we get access to your analytics</p>
+              <p class="uxt-p uxt-p-xs">After we get analytics access</p>
             </div>
           </div>
           <div class="uxt-choose-diagram">
@@ -8898,15 +8676,10 @@ body{margin:0}
           <div class="uxt-choose-pillar-text">
             <span class="uxt-accent uxt-accent-strong">02 &nbsp;·&nbsp; Outcomes</span>
             <h3 class="uxt-h3 uxt-choose-pillar-title">Outcomes before&nbsp;screens.</h3>
-            <p class="uxt-p uxt-p-sm">We agree the business metric first, diagnose what is blocking it, then design toward it and report against it.</p>
-            <ul class="uxt-choose-points">
-              <li><svg class="uxt-choose-bullet" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="uxt-p uxt-p-sm">One metric agreed before anyone opens a design file</span></li>
-              <li><svg class="uxt-choose-bullet" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="uxt-p uxt-p-sm">An audit first, so decisions rest on evidence, not taste</span></li>
-              <li><svg class="uxt-choose-bullet" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="uxt-p uxt-p-sm">Changes tested and reported against that metric, honestly</span></li>
-            </ul>
+            <p class="uxt-p uxt-p-sm">We agree the metric first, then design toward it and report against it.</p>
             <div class="uxt-choose-proof">
               <span class="uxt-accent">Proof</span>
-              <p class="uxt-h3-sm">VORO agent sign-ups rose from 4.0% to&nbsp;5.4%</p>
+              <p class="uxt-h3-sm">VORO sign-ups: 4.0% to&nbsp;5.4%</p>
               <p class="uxt-p uxt-p-xs">4-week homepage A/B test, about 600K visitors per variant</p>
             </div>
           </div>
@@ -8941,7 +8714,7 @@ body{margin:0}
               </g>
             </svg>
             <ol class="uxt-choose-keys">
-              <li class="uxt-accent">Agree the metric</li>
+              <li class="uxt-accent">Metric</li>
               <li class="uxt-accent">Diagnose</li>
               <li class="uxt-accent">Design</li>
               <li class="uxt-accent">Report</li>
@@ -8954,16 +8727,11 @@ body{margin:0}
           <div class="uxt-choose-pillar-text">
             <span class="uxt-accent uxt-accent-strong">03 &nbsp;·&nbsp; Experience</span>
             <h3 class="uxt-h3 uxt-choose-pillar-title">Senior experts, led by 20+ years in&nbsp;design.</h3>
-            <p class="uxt-p uxt-p-sm">Experienced B2B designers and strategists lead the work, guided by a founder with 20+ years in design, so you get judgment from day one.</p>
-            <ul class="uxt-choose-points">
-              <li><svg class="uxt-choose-bullet" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="uxt-p uxt-p-sm">Strategists and designers who know how B2B buyers decide</span></li>
-              <li><svg class="uxt-choose-bullet" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="uxt-p uxt-p-sm">Work across SaaS and AI, FinTech and insurance, real estate and events</span></li>
-              <li><svg class="uxt-choose-bullet" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="uxt-p uxt-p-sm">Clear opinions on what to fix first, and why</span></li>
-            </ul>
+            <p class="uxt-p uxt-p-sm">Experienced B2B designers lead the work, so you get judgment from day one.</p>
             <div class="uxt-choose-proof">
               <span class="uxt-accent">Proof</span>
-              <p class="uxt-h3-sm">&ldquo;They approached projects with strong research and strategic product thinking rather than just visual design execution.&rdquo;</p>
-              <p class="uxt-p uxt-p-xs">Hussain Fakhruddin, Group CTO, Alfred Holdings</p>
+              <p class="uxt-h3-sm">&ldquo;UXTeam has been our design team from day&nbsp;one.&rdquo;</p>
+              <p class="uxt-p uxt-p-xs">Vishal Rana, Co-Founder, Qwary</p>
             </div>
           </div>
           <div class="uxt-choose-diagram">
@@ -9006,51 +8774,51 @@ body{margin:0}
     </div>
   </div>
 
-  <!-- ================= 4. HOW WE WORK (approved section, reused whole) ================= -->
-  <!-- ================= 6. HOW WE WORK ================= -->
-  <div class="uxt-full uxt-section uxt-process">
+  <!-- ================= 4. OUR PRINCIPLES (Warm Glow) ================= -->
+  <div class="uxt-full uxt-section uxt-choose-principles">
     <div class="uxt-container">
       <div class="uxt-heading">
-        <p class="uxt-subheading underline-sky-blue">How we work</p>
-        <h2 class="uxt-h2">From first audit to final result</h2>
-      </div>
+  <p class="uxt-subheading underline-sky-blue">Our principles</p>
+  <h2 class="uxt-h2">How we treat every project</h2>
+  <p class="uxt-p">We care about the work, and these principles guide it on every engagement.</p>
+</div>
 
-      <div class="uxt-steps">
-        <div class="uxt-step">
-          <div class="uxt-step-icon"><img src="https://new.ux.team/wp-content/uploads/2026/10/Audit.svg" alt="Audit icon" width="64" height="64"></div>
-          <span class="uxt-accent">1.&nbsp; Audit</span>
-          <h3 class="uxt-h3">We walk your product as your buyers do.</h3>
-          <p class="uxt-p">A UX audit first, to find what's really holding growth back.</p>
+      <div class="uxt-choose-principle-grid">
+        <div class="uxt-choose-principle">
+          <svg class="uxt-choose-principle-icon" width="32" height="32" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M178,42c-21,0-39.26,9.47-50,25.34C117.26,51.47,99,42,78,42a60.07,60.07,0,0,0-60,60c0,29.2,18.2,59.59,54.1,90.31a334.68,334.68,0,0,0,53.06,37,6,6,0,0,0,5.68,0,334.68,334.68,0,0,0,53.06-37C219.8,161.59,238,131.2,238,102A60.07,60.07,0,0,0,178,42ZM128,217.11C111.59,207.64,30,157.72,30,102A48.05,48.05,0,0,1,78,54c20.28,0,37.31,10.83,44.45,28.27a6,6,0,0,0,11.1,0C140.69,64.83,157.72,54,178,54a48.05,48.05,0,0,1,48,48C226,157.72,144.41,207.64,128,217.11Z"/></svg>
+          <h3 class="uxt-h3-sm">We treat it as our own</h3>
+          <p class="uxt-p uxt-p-sm">Your project gets our full attention and care, whatever its size.</p>
         </div>
-        <div class="uxt-step">
-          <div class="uxt-step-icon"><img src="https://new.ux.team/wp-content/uploads/2026/10/Evidence.svg" alt="Evidence icon" width="64" height="64"></div>
-          <span class="uxt-accent">2.&nbsp; Evidence</span>
-          <h3 class="uxt-h3">We check it against your data.</h3>
-          <p class="uxt-p">Analytics, behavior data, and category research. One agreed metric.</p>
+        <div class="uxt-choose-principle">
+          <svg class="uxt-choose-principle-icon" width="32" height="32" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M230,208a6,6,0,0,1-6,6H32a6,6,0,0,1-6-6V48a6,6,0,0,1,12,0V161.52l53.76-53.76a6,6,0,0,1,8.48,0L128,135.51,185.52,78H160a6,6,0,0,1,0-12h40a6,6,0,0,1,6,6v40a6,6,0,0,1-12,0V86.48l-61.76,61.76a6,6,0,0,1-8.48,0L96,120.49l-58,58V202H224A6,6,0,0,1,230,208Z"/></svg>
+          <h3 class="uxt-h3-sm">Business-focused decisions</h3>
+          <p class="uxt-p uxt-p-sm">Every change ties back to your goal. If it doesn't, we question it first.</p>
         </div>
-        <div class="uxt-step">
-          <div class="uxt-step-icon"><img src="https://new.ux.team/wp-content/uploads/2026/10/Journey.svg" alt="Journey icon" width="64" height="64"></div>
-          <span class="uxt-accent">3.&nbsp; Journey</span>
-          <h3 class="uxt-h3">We redesign the path around their questions.</h3>
-          <p class="uxt-p">Story, routes, and content built around how your buyers decide.</p>
+        <div class="uxt-choose-principle">
+          <svg class="uxt-choose-principle-icon" width="32" height="32" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M166,112a6,6,0,0,1-6,6H96a6,6,0,0,1,0-12h64A6,6,0,0,1,166,112Zm-6,26H96a6,6,0,0,0,0,12h64a6,6,0,0,0,0-12Zm70-10A102,102,0,0,1,79.31,217.65L44.44,229.27a14,14,0,0,1-17.71-17.71l11.62-34.87A102,102,0,1,1,230,128Zm-12,0A90,90,0,1,0,50.08,173.06a6,6,0,0,1,.5,4.91L38.12,215.35a2,2,0,0,0,2.53,2.53L78,205.42a6.2,6.2,0,0,1,1.9-.31,6.09,6.09,0,0,1,3,.81A90,90,0,0,0,218,128Z"/></svg>
+          <h3 class="uxt-h3-sm">We tell you the truth</h3>
+          <p class="uxt-p uxt-p-sm">Plain answers, even when they're not what you hoped to hear.</p>
         </div>
-        <div class="uxt-step">
-          <div class="uxt-step-icon"><img src="https://new.ux.team/wp-content/uploads/2026/10/Build.svg" alt="Build icon" width="64" height="64"></div>
-          <span class="uxt-accent">4.&nbsp; Build</span>
-          <h3 class="uxt-h3">We design and build together.</h3>
-          <p class="uxt-p">One team, so nothing waits on a long handover.</p>
+        <div class="uxt-choose-principle">
+          <svg class="uxt-choose-principle-icon" width="32" height="32" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M245.48,125.57c-.34-.78-8.66-19.23-27.24-37.81C201,70.54,171.38,50,128,50S55,70.54,37.76,87.76c-18.58,18.58-26.9,37-27.24,37.81a6,6,0,0,0,0,4.88c.34.77,8.66,19.22,27.24,37.8C55,185.47,84.62,206,128,206s73-20.53,90.24-37.75c18.58-18.58,26.9-37,27.24-37.8A6,6,0,0,0,245.48,125.57ZM128,194c-31.38,0-58.78-11.42-81.45-33.93A134.77,134.77,0,0,1,22.69,128,134.56,134.56,0,0,1,46.55,95.94C69.22,73.42,96.62,62,128,62s58.78,11.42,81.45,33.94A134.56,134.56,0,0,1,233.31,128C226.94,140.21,195,194,128,194Zm0-112a46,46,0,1,0,46,46A46.06,46.06,0,0,0,128,82Zm0,80a34,34,0,1,1,34-34A34,34,0,0,1,128,162Z"/></svg>
+          <h3 class="uxt-h3-sm">No surprises</h3>
+          <p class="uxt-p uxt-p-sm">Clear updates and next steps, so you always know where things stand.</p>
         </div>
-        <div class="uxt-step">
-          <div class="uxt-step-icon"><img src="https://new.ux.team/wp-content/uploads/2026/10/Proof.svg" alt="Proof icon" width="64" height="64"></div>
-          <span class="uxt-accent">5.&nbsp; Proof</span>
-          <h3 class="uxt-h3">We test, measure, and keep refining.</h3>
-          <p class="uxt-p">A/B tests against the metric we agreed at the start.</p>
+        <div class="uxt-choose-principle">
+          <svg class="uxt-choose-principle-icon" width="32" height="32" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M128,26A102,102,0,1,0,230,128,102.12,102.12,0,0,0,128,26Zm0,192a90,90,0,1,1,90-90A90.1,90.1,0,0,1,128,218Zm62-90a6,6,0,0,1-6,6H128a6,6,0,0,1-6-6V72a6,6,0,0,1,12,0v50h50A6,6,0,0,1,190,128Z"/></svg>
+          <h3 class="uxt-h3-sm">We respect your time</h3>
+          <p class="uxt-p uxt-p-sm">Timelines you can plan around, and we hold them.</p>
+        </div>
+        <div class="uxt-choose-principle">
+          <svg class="uxt-choose-principle-icon" width="32" height="32" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M208,82H174V56a46,46,0,0,0-92,0V82H48A14,14,0,0,0,34,96V208a14,14,0,0,0,14,14H208a14,14,0,0,0,14-14V96A14,14,0,0,0,208,82ZM94,56a34,34,0,0,1,68,0V82H94ZM210,208a2,2,0,0,1-2,2H48a2,2,0,0,1-2-2V96a2,2,0,0,1,2-2H208a2,2,0,0,1,2,2Zm-82-94a26,26,0,0,0-6,51.29V184a6,6,0,0,0,12,0V165.29A26,26,0,0,0,128,114Zm0,40a14,14,0,1,1,14-14A14,14,0,0,1,128,154Z"/></svg>
+          <h3 class="uxt-h3-sm">Your work stays yours</h3>
+          <p class="uxt-p uxt-p-sm">Mutual NDA and full IP ownership on every engagement.</p>
         </div>
       </div>
     </div>
   </div>
 
-  <!-- ================= 5. SIDE BY SIDE (High): comparison table + CTA band ================= -->
+  <!-- ================= 5. SIDE BY SIDE (High): comparison table ================= -->
   <div class="uxt-full uxt-section uxt-choose-compare-section">
     <div class="uxt-container">
       <div class="uxt-heading">
@@ -9107,55 +8875,50 @@ body{margin:0}
           </tbody>
         </table>
       </div>
-      <p class="uxt-p uxt-p-xs uxt-choose-compare-note">The traditional agencies column describes common setups, not any named company.</p>
 
-      <div class="uxt-choose-band">
-        <div class="uxt-choose-band-text">
-          <h3 class="uxt-h3">Not sure what's holding growth back?</h3>
-          <p class="uxt-p uxt-p-sm">Start with a UX audit. It's a fixed fee, quoted after one call, with a report in about 3 days after we get analytics access.</p>
-        </div>
-        <a href="#book-call" class="uxt-button uxt-button-primary">
-  <span class="uxt-button-label">Start with an audit</span>
-  <span class="uxt-button-circle">
-    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-  </span>
-</a>
-      </div>
     </div>
   </div>
 
-  <!-- ================= 6. WHAT OUR CLIENTS SAY (Warm Glow) ================= -->
-  <div class="uxt-full uxt-section uxt-choose-voices">
+  <!-- ================= 6. HOW WE WORK (approved section, reused whole) ================= -->
+  <!-- ================= 6. HOW WE WORK ================= -->
+  <div class="uxt-full uxt-section uxt-process">
     <div class="uxt-container">
       <div class="uxt-heading">
-  <p class="uxt-subheading underline-sky-blue">Client voices</p>
-  <h2 class="uxt-h2">What our clients say</h2>
-</div>
+        <p class="uxt-subheading underline-sky-blue">How we work</p>
+        <h2 class="uxt-h2">From first audit to final result</h2>
+      </div>
 
-      <figure class="uxt-choose-quote-feature">
-        <blockquote class="uxt-choose-quote-text">&ldquo;UXTeam has been our design team from day one. If you want senior design talent that thinks like a partner and not a vendor, this is the team to work with.&rdquo;</blockquote>
-        <figcaption class="uxt-choose-quote-person">
-          <span class="uxt-label">Vishal Rana</span>
-          <span class="uxt-accent">Co-Founder, Qwary &nbsp;·&nbsp; AI SaaS, USA</span>
-        </figcaption>
-      </figure>
-
-      <div class="uxt-choose-quote-grid">
-        <figure class="uxt-choose-quote">
-          <blockquote class="uxt-choose-quote-text">&ldquo;UXTeam understands the commercial aspect of business. They communicate efficiently, deliver on time, maintain consistency in quality, and help us move from ideation to activation much faster.&rdquo;</blockquote>
-          <figcaption class="uxt-choose-quote-person">
-            <span class="uxt-label">Karim Belcaid</span>
-            <span class="uxt-accent">COO, AgentSelect &nbsp;·&nbsp; Real estate, Australia</span>
-          </figcaption>
-        </figure>
-        <figure class="uxt-choose-quote">
-          <blockquote class="uxt-choose-quote-text">&ldquo;UXTeam are extremely reliable partners who deliver high-quality design in a very short amount of time. We will continue to use them in the future for this type of work.&rdquo;</blockquote>
-          <figcaption class="uxt-choose-quote-person">
-            <span class="uxt-label">Michael Harbolt</span>
-            <span class="uxt-accent">CMO, HighMatch &nbsp;·&nbsp; HR tech, USA</span>
-          </figcaption>
-        </figure>
+      <div class="uxt-steps">
+        <div class="uxt-step">
+          <div class="uxt-step-icon"><img src="https://new.ux.team/wp-content/uploads/2026/10/Audit.svg" alt="Audit icon" width="64" height="64"></div>
+          <span class="uxt-accent">1.&nbsp; Audit</span>
+          <h3 class="uxt-h3">We walk your product as your buyers do.</h3>
+          <p class="uxt-p">A UX audit first, to find what's really holding growth back.</p>
+        </div>
+        <div class="uxt-step">
+          <div class="uxt-step-icon"><img src="https://new.ux.team/wp-content/uploads/2026/10/Evidence.svg" alt="Evidence icon" width="64" height="64"></div>
+          <span class="uxt-accent">2.&nbsp; Evidence</span>
+          <h3 class="uxt-h3">We check it against your data.</h3>
+          <p class="uxt-p">Analytics, behavior data, and category research. One agreed metric.</p>
+        </div>
+        <div class="uxt-step">
+          <div class="uxt-step-icon"><img src="https://new.ux.team/wp-content/uploads/2026/10/Journey.svg" alt="Journey icon" width="64" height="64"></div>
+          <span class="uxt-accent">3.&nbsp; Journey</span>
+          <h3 class="uxt-h3">We redesign the path around their questions.</h3>
+          <p class="uxt-p">Story, routes, and content built around how your buyers decide.</p>
+        </div>
+        <div class="uxt-step">
+          <div class="uxt-step-icon"><img src="https://new.ux.team/wp-content/uploads/2026/10/Build.svg" alt="Build icon" width="64" height="64"></div>
+          <span class="uxt-accent">4.&nbsp; Build</span>
+          <h3 class="uxt-h3">We design and build together.</h3>
+          <p class="uxt-p">One team, so nothing waits on a long handover.</p>
+        </div>
+        <div class="uxt-step">
+          <div class="uxt-step-icon"><img src="https://new.ux.team/wp-content/uploads/2026/10/Proof.svg" alt="Proof icon" width="64" height="64"></div>
+          <span class="uxt-accent">5.&nbsp; Proof</span>
+          <h3 class="uxt-h3">We test, measure, and keep refining.</h3>
+          <p class="uxt-p">A/B tests against the metric we agreed at the start.</p>
+        </div>
       </div>
     </div>
   </div>
@@ -9217,67 +8980,79 @@ body{margin:0}
     </div>
   </div>
 
-  <!-- ================= 8. REASONS TO CHOOSE UXTEAM (Medium) ================= -->
-  <div class="uxt-full uxt-section uxt-choose-reasons">
+  <!-- ================= 8. SUCCESS STORIES (approved section, reused whole) ================= -->
+  <!-- ================= 3. STORIES ================= -->
+  <div class="uxt-full uxt-section uxt-stories">
     <div class="uxt-container">
       <div class="uxt-heading">
-  <p class="uxt-subheading underline-sky-blue">Reasons to choose UXTeam</p>
-  <h2 class="uxt-h2">Five reasons teams choose us</h2>
-  <p class="uxt-p">The short version, for anyone who skipped to the end.</p>
-</div>
+        <p class="uxt-subheading underline-sky-blue">Agency owners voices</p>
+        <h2 class="uxt-h2">The partnerships behind the results</h2>
+      </div>
 
-      <div class="uxt-choose-reasons-grid">
-        <ol class="uxt-choose-reasons-list">
-          <li class="uxt-choose-reason">
-            <span class="uxt-accent uxt-choose-reason-num">01</span>
-            <div class="uxt-choose-reason-text">
-              <h3 class="uxt-h3-sm">Built for B2B buying</h3>
-              <p class="uxt-p uxt-p-sm">We design for how B2B buyers decide: demos, trials, buying committees and long sales cycles.</p>
-            </div>
-          </li>
-          <li class="uxt-choose-reason">
-            <span class="uxt-accent uxt-choose-reason-num">02</span>
-            <div class="uxt-choose-reason-text">
-              <h3 class="uxt-h3-sm">Clarity before you commit</h3>
-              <p class="uxt-p uxt-p-sm">Start with a fixed-fee UX audit, quoted after one call. You see what's wrong before you pay for the fix.</p>
-            </div>
-          </li>
-          <li class="uxt-choose-reason">
-            <span class="uxt-accent uxt-choose-reason-num">03</span>
-            <div class="uxt-choose-reason-text">
-              <h3 class="uxt-h3-sm">One team, from audit to launch</h3>
-              <p class="uxt-p uxt-p-sm">Strategy, design and build stay with one team, so nothing is lost between the decision and the code.</p>
-            </div>
-          </li>
-          <li class="uxt-choose-reason">
-            <span class="uxt-accent uxt-choose-reason-num">04</span>
-            <div class="uxt-choose-reason-text">
-              <h3 class="uxt-h3-sm">Honest about results</h3>
-              <p class="uxt-p uxt-p-sm">We report against the metric we agreed, including when a change doesn't move it. No guarantees, no spin.</p>
-            </div>
-          </li>
-          <li class="uxt-choose-reason">
-            <span class="uxt-accent uxt-choose-reason-num">05</span>
-            <div class="uxt-choose-reason-text">
-              <h3 class="uxt-h3-sm">A partner, not a vendor</h3>
-              <p class="uxt-p uxt-p-sm">Clients describe us as part of their team. We work inside your tools and alongside your people.</p>
-            </div>
-          </li>
-        </ol>
+      <div class="uxt-story-feature">
+        <div class="uxt-story-video">
+          <img src="https://new.ux.team/wp-content/uploads/2026/10/Brent-Weaver-CEO-Founder-img1.webp" alt="Brent Weaver">
+          <div class="uxt-story-person">
+            <p class="uxt-h3 uxt-white">Brent Weaver</p>
+            <span class="uxt-accent uxt-white">CEO</span>
+          </div>
+          <a href="https://new.ux.team/wp-content/uploads/2026/10/E2M-Brent-Weaver-CEO-Founder.mp4" class="uxt-play" aria-label="Play video">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l13-7.5z"/></svg>
+          </a>
+        </div>
+        <a href="/success-story/transforming-brand-identity-into-a-high-performance-website-experience/" class="uxt-story-body uxt-button-trigger uxt-story-link" aria-label="Read story">
+          <div class="uxt-story-top">
+            <img class="uxt-story-logo" src="https://new.ux.team/wp-content/uploads/2026/10/e2m-homepage.svg" alt="E2M">
+            <span class="uxt-accent uxt-text-right">Digital Agency<br>USA · India</span>
+          </div>
+          <h3 class="uxt-h3 uxt-story-title">Transforming a Strong Brand Identity into a High-Performance Website Experience</h3>
+          <span class="uxt-button uxt-button-secondary" aria-hidden="true">
+            <span class="uxt-button-label">Read Story</span>
+            <span class="uxt-button-circle">
+              <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+          </span>
+        </a>
+      </div>
 
-        <aside class="uxt-choose-reasons-proof" aria-label="Result">
-          <span class="uxt-accent">Measured after launch</span>
-          <p class="uxt-h2 uxt-stat-num">+20 to 30%</p>
-          <p class="uxt-h3-sm">More leads for AgentSelect</p>
-          <p class="uxt-p uxt-p-xs">Real estate platform, Australia. Lead generation after the new landing pages and site structure launched.</p>
-          <a href="#book-call" class="uxt-button uxt-button-primary">
-  <span class="uxt-button-label">Book a Discovery Call</span>
-  <span class="uxt-button-circle">
-    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-  </span>
-</a>
-        </aside>
+      <div class="uxt-story-grid">
+        <a href="/success-story/premium-ux-strategy-partnership-for-a-digital-product-studio/" class="uxt-story-card uxt-story-link" aria-label="Read story">
+          <img class="uxt-story-card-logo" src="https://new.ux.team/wp-content/uploads/2026/10/sqc-homepage.svg" alt="SQC">
+          <h3 class="uxt-h3">Premium UX Strategy Partnership for a Digital Product Studio</h3>
+          <span class="uxt-accent">AI Transformation Studio<br>USA · India</span>
+          <span class="uxt-button uxt-button-secondary" aria-hidden="true">
+            <span class="uxt-button-label">Read Story</span>
+            <span class="uxt-button-circle">
+              <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+          </span>
+        </a>
+        <a href="/success-story/helping-a-digital-transformation-company-scale-design-delivery/" class="uxt-story-card uxt-story-link" aria-label="Read story">
+          <img class="uxt-story-card-logo uxt-logo-wide" src="https://new.ux.team/wp-content/uploads/2026/10/section-homepage.svg" alt="Section">
+          <h3 class="uxt-h3">Helping a digital transformation company scale design delivery</h3>
+          <span class="uxt-accent">Digital Experience Agency<br>Singapore</span>
+          <span class="uxt-button uxt-button-secondary" aria-hidden="true">
+            <span class="uxt-button-label">Read Story</span>
+            <span class="uxt-button-circle">
+              <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+          </span>
+        </a>
+        <a href="/success-story/helping-a-creative-agency-scale-design-delivery-through-ux-ui-partnership/" class="uxt-story-card uxt-story-link" aria-label="Read story">
+          <img class="uxt-story-card-logo" src="https://new.ux.team/wp-content/uploads/2026/10/rbbi-homepage.svg" alt="RBBi">
+          <h3 class="uxt-h3">Helping a Creative Agency Scale Design Delivery Through UX/UI Partnership</h3>
+          <span class="uxt-accent">Digital Experience Agency<br>Dubai</span>
+          <span class="uxt-button uxt-button-secondary" aria-hidden="true">
+            <span class="uxt-button-label">Read Story</span>
+            <span class="uxt-button-circle">
+              <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+          </span>
+        </a>
       </div>
     </div>
   </div>

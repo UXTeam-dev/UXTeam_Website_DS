@@ -8,10 +8,8 @@
    FAQ. This part adds only what is new:
      1. At a glance: four Besley numerals with hairlines
      2. Three pillars: white cards with a drawn diagram on a Mist panel
-     3. Side by side: comparison table with the UXTeam column highlighted,
-        and a closing CTA band
-     4. What our clients say: one featured quote and two quotes, Warm Glow
-     5. Reasons to choose UXTeam: numbered list beside a proof panel
+     3. Our principles: six icon points on Warm Glow
+     4. Side by side: comparison table with the UXTeam column highlighted
    ===================================================================== */
 
 /* ---------- 1. At a glance ---------- */
@@ -98,35 +96,9 @@
     text-wrap: pretty;
 }
 
-.uxt-choose .uxt-choose-points {
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
-    margin: 0 0 32px !important;
-    padding: 0 !important;
-    list-style: none !important;
-}
 
-.uxt-choose .uxt-choose-points li {
-    display: flex;
-    align-items: flex-start;
-    gap: 10px;
-    margin: 0 !important;
-    padding: 0 !important;
-    list-style: none !important;
-}
 
-.uxt-choose .uxt-choose-bullet {
-    flex: 0 0 16px;
-    width: 16px;
-    height: 16px;
-    margin-top: 6px;
-    color: var(--uxt-color-body);
-}
 
-.uxt-choose .uxt-choose-points .uxt-p {
-    font-weight: 500 !important;
-}
 
 .uxt-choose .uxt-choose-proof {
     display: flex;
@@ -303,194 +275,42 @@
     color: var(--uxt-color-navy);
 }
 
-.uxt-choose .uxt-choose-compare-note {
-    margin: 20px 0 0 !important;
-    color: var(--uxt-color-border) !important;
-}
 
-/* Closing CTA band (LLM.md 13.9): Mist panel, button on the right */
-.uxt-choose .uxt-choose-band {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 40px;
-    margin-top: 64px;
-    padding: 40px 48px;
-    background: #f2f3f8;
-    border-radius: 8px;
-}
-
-.uxt-choose .uxt-choose-band-text {
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
-    max-width: 720px;
-}
-
-.uxt-choose .uxt-choose-band .uxt-h3,
-.uxt-choose .uxt-choose-band .uxt-p {
-    margin: 0 !important;
-}
-
-.uxt-choose .uxt-choose-band .uxt-button {
-    flex: 0 0 auto;
-}
-
-/* ---------- 4. What our clients say ---------- */
-.uxt-choose .uxt-choose-voices {
+/* ---------- 4. Our principles (Warm Glow): 3 x 2 grid with hairlines ---------- */
+.uxt-choose .uxt-choose-principles {
     background: radial-gradient(1376px 747px at 50% 100%, #ffecbc 0%, #edfdff 42.79%, #ffffff 100%);
 }
 
-.uxt-choose .uxt-choose-quote-feature,
-.uxt-choose .uxt-choose-quote {
-    display: flex;
-    flex-direction: column;
-    margin: 0 !important;
-    padding: 0;
-}
-
-.uxt-choose .uxt-choose-quote-feature {
-    align-items: center;
-    max-width: 920px;
-    margin: 0 auto 64px !important;
-    text-align: center;
-    gap: 24px;
-}
-
-.uxt-choose .uxt-choose-quote-text {
-    margin: 0 !important;
-    padding: 0 !important;
-    border: 0 !important;
-    font-family: var(--uxt-font-besley) !important;
-    font-style: italic !important;
-    font-weight: 400 !important;
-    font-size: 22px !important;
-    line-height: 1.5 !important;
-    color: var(--uxt-color-heading) !important;
-    quotes: none;
-    text-wrap: pretty;
-}
-
-.uxt-choose .uxt-choose-quote-feature .uxt-choose-quote-text {
-    font-size: 28px !important;
-    line-height: 1.45 !important;
-    text-wrap: balance;
-}
-
-.uxt-choose .uxt-choose-quote-text::before,
-.uxt-choose .uxt-choose-quote-text::after {
-    content: none !important;
-}
-
-.uxt-choose .uxt-choose-quote-person {
-    display: flex;
-    flex-direction: column;
-    gap: 2px;
-}
-
-.uxt-choose .uxt-choose-quote-person .uxt-accent {
-    color: var(--uxt-color-border) !important;
-}
-
-.uxt-choose .uxt-choose-quote-grid {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    border-top: 1px solid var(--uxt-color-border);
-}
-
-.uxt-choose .uxt-choose-quote {
-    justify-content: space-between;
-    gap: 24px;
-    padding: 40px 48px 0;
-}
-
-.uxt-choose .uxt-choose-quote:first-child {
-    padding-left: 2px;
-}
-
-.uxt-choose .uxt-choose-quote + .uxt-choose-quote {
-    border-left: 1px solid var(--uxt-color-border);
-}
-
-/* ---------- 5. Reasons to choose UXTeam: numbered list + proof panel ---------- */
-.uxt-choose .uxt-choose-reasons .uxt-heading .uxt-p {
+.uxt-choose .uxt-choose-principles .uxt-heading .uxt-p {
     max-width: 760px;
     margin: 6px 0 0 !important;
 }
 
-.uxt-choose .uxt-choose-reasons-grid {
+.uxt-choose .uxt-choose-principle-grid {
     display: grid;
-    grid-template-columns: minmax(0, 1fr) 380px;
-    gap: 64px;
-    align-items: start;
+    grid-template-columns: repeat(3, 1fr);
+    column-gap: 40px;
 }
 
-.uxt-choose .uxt-choose-reasons-list {
-    display: flex;
-    flex-direction: column;
-    margin: 0 !important;
-    padding: 0 !important;
-    list-style: none !important;
-    border-top: 1px solid var(--uxt-color-border);
-}
-
-.uxt-choose .uxt-choose-reason {
-    display: grid;
-    grid-template-columns: 64px minmax(0, 1fr);
-    gap: 16px;
-    margin: 0 !important;
-    padding: 28px 2px !important;
-    list-style: none !important;
-    border-bottom: 1px solid var(--uxt-color-border);
-}
-
-.uxt-choose .uxt-choose-reason-num {
-    padding-top: 4px;
-    color: var(--uxt-color-border) !important;
-}
-
-.uxt-choose .uxt-choose-reason-text {
-    display: flex;
-    flex-direction: column;
-    gap: 6px;
-}
-
-.uxt-choose .uxt-choose-reason-text .uxt-h3-sm,
-.uxt-choose .uxt-choose-reason-text .uxt-p {
-    margin: 0 !important;
-}
-
-/* Proof panel: white card, Steel border, sticks beside the list on desktop */
-.uxt-choose .uxt-choose-reasons-proof {
-    position: sticky;
-    top: 120px;
+.uxt-choose .uxt-choose-principle {
     display: flex;
     flex-direction: column;
     align-items: flex-start;
-    gap: 8px;
-    padding: 40px;
-    background: #ffffff;
-    border: 1px solid var(--uxt-color-border);
-    border-radius: 8px;
+    gap: 10px;
+    padding: 32px 2px 40px;
+    border-top: 1px solid var(--uxt-color-border);
 }
 
-.uxt-choose .uxt-choose-reasons-proof .uxt-h2.uxt-stat-num {
-    margin: 8px 0 0 !important;
-    font-size: 48px !important;
-    white-space: nowrap;
+.uxt-choose .uxt-choose-principle-icon {
+    width: 32px;
+    height: 32px;
+    margin-bottom: 6px;
+    color: var(--uxt-color-navy);
 }
 
-.uxt-choose .uxt-choose-reasons-proof .uxt-h3-sm,
-.uxt-choose .uxt-choose-reasons-proof .uxt-p {
+.uxt-choose .uxt-choose-principle .uxt-h3-sm,
+.uxt-choose .uxt-choose-principle .uxt-p {
     margin: 0 !important;
-}
-
-.uxt-choose .uxt-choose-reasons-proof .uxt-p {
-    color: var(--uxt-color-border) !important;
-}
-
-.uxt-choose .uxt-choose-reasons-proof .uxt-button {
-    margin-top: 24px;
 }
 
 /* ---------- Responsive ---------- */
@@ -501,12 +321,9 @@
 }
 
 @media (max-width: 999px) {
-    .uxt-choose .uxt-choose-reasons-grid {
-        grid-template-columns: 1fr;
-        gap: 40px;
-    }
-    .uxt-choose .uxt-choose-reasons-proof {
-        position: static;
+    .uxt-choose .uxt-choose-principle-grid {
+        grid-template-columns: repeat(2, 1fr);
+        column-gap: 32px;
     }
     .uxt-choose .uxt-choose-compare th:first-child {
         position: sticky;
@@ -546,33 +363,14 @@
     }
 
 
-    .uxt-choose .uxt-choose-quote-feature .uxt-choose-quote-text {
-        font-size: 24px !important;
-    }
-    .uxt-choose .uxt-choose-quote-grid {
-        grid-template-columns: 1fr;
-    }
-    .uxt-choose .uxt-choose-quote,
-    .uxt-choose .uxt-choose-quote:first-child {
-        padding: 32px 2px;
-    }
-    .uxt-choose .uxt-choose-quote + .uxt-choose-quote {
-        border-left: 0;
-        border-top: 1px solid var(--uxt-color-border);
-    }
 }
 
 @media (max-width: 767px) {
-    .uxt-choose .uxt-choose-reason {
-        grid-template-columns: 40px minmax(0, 1fr);
-        gap: 8px;
-        padding: 24px 2px !important;
+    .uxt-choose .uxt-choose-principle-grid {
+        grid-template-columns: 1fr;
     }
-    .uxt-choose .uxt-choose-reasons-proof {
-        padding: 32px 24px;
-    }
-    .uxt-choose .uxt-choose-reasons-proof .uxt-h2.uxt-stat-num {
-        font-size: 40px !important;
+    .uxt-choose .uxt-choose-principle {
+        padding: 24px 2px 28px;
     }
     /* Phone: each row becomes its label on top, then UXTeam and
        Traditional agencies side by side. No sideways scroll. */
@@ -608,12 +406,6 @@
     .uxt-choose .uxt-choose-compare-icon {
         display: none;
     }
-    .uxt-choose .uxt-choose-band {
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 24px;
-        padding: 32px 24px;
-    }
     .uxt-choose .uxt-choose-facts {
         padding-bottom: 40px;
     }
@@ -634,14 +426,5 @@
     }
     .uxt-choose .uxt-choose-pillar-title {
         font-size: 26px !important;
-    }
-    .uxt-choose .uxt-choose-quote-feature {
-        margin-bottom: 40px !important;
-    }
-    .uxt-choose .uxt-choose-quote-feature .uxt-choose-quote-text {
-        font-size: 22px !important;
-    }
-    .uxt-choose .uxt-choose-quote-text {
-        font-size: 20px !important;
     }
 }

@@ -2,6 +2,15 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.4.0 · 30 Nov 2026
+
+Why choose UXTeam, from review:
+- **Three pillars simplified:** one short line each and a short proof; the point lists are gone. Pillar 3 proof is now the approved Qwary quote.
+- **New section "Our principles" (Warm Glow):** six icon points on how we treat every project (we treat it as our own, business-focused decisions, we tell you the truth, no surprises, we respect your time, your work stays yours).
+- **Success stories added:** the approved featured video story and three story cards, reused whole, after the outcomes.
+- **Removed:** the comparison table footnote, the audit CTA band, the client quotes section and the Reasons to choose UXTeam section (and their PART T styles).
+- New order: hero, at a glance, three pillars, our principles, side by side, how we work, outcomes, success stories, FAQ.
+
 ## 2.3.1 · 30 Nov 2026
 
 - Why choose UXTeam hero: H1 is now "Why B2B teams choose UXTeam" with the eyebrow "Judgment you can measure" (the old line could read as a price argument; "Measured results" left a lone word on phones). The sub now gives the reasons to choose UXTeam instead of describing the studio. The pillars heading becomes "Three things that set us apart" so it does not repeat the H1.
