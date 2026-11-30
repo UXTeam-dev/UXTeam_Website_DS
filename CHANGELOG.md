@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 3.1.2 · 30 Nov 2026
+
+Contact page, Send us a message: placeholders as in the booking form ("John Anderson", "johna@agencywebsite.com"), and "Tell us a little about your product and what you'd like to improve." in the message box.
+
 ## 3.1.1 · 30 Nov 2026
 
 Contact page FAQ, "How fast will you reply?": "Usually within one business day. If you book a discovery call, you pick a time straight away, so there's no wait at all." (replaces the wireframe's pending note; in line with the live site's 24 hours).
