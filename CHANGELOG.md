@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.5.1 · 30 Nov 2026
+
+- Why choose UXTeam hero: facts line under the CTA removed (and its PART T style).
+
 ## 2.5.0 · 30 Nov 2026
 
 Why choose UXTeam, storytelling review applied (approved sections from other pages reused whole and unchanged):

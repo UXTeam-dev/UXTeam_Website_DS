@@ -828,13 +828,11 @@
    "kind": "styled",
    "sources": [
     "PART C",
-    "PART F",
-    "PART T (new)"
+    "PART F"
    ],
    "scope": ".uxt-home",
    "scopes": [
-    ".uxt-home",
-    ".uxt-choose"
+    ".uxt-home"
    ],
    "example": ".uxt-home .uxt-hero",
    "usedIn": [
@@ -3860,21 +3858,7 @@
    ],
    "scope": "global",
    "scopes": [],
-   "example": ".uxt-choose .uxt-hero .uxt-choose-hero-facts",
-   "usedIn": [
-    "pages/why-choose-uxteam.html"
-   ]
-  },
-  "uxt-choose-hero-facts": {
-   "kind": "styled",
-   "sources": [
-    "PART T (new)"
-   ],
-   "scope": ".uxt-choose",
-   "scopes": [
-    ".uxt-choose"
-   ],
-   "example": ".uxt-choose .uxt-hero .uxt-choose-hero-facts",
+   "example": ".uxt-choose .uxt-choose-pillars .uxt-heading .uxt-p",
    "usedIn": [
     "pages/why-choose-uxteam.html"
    ]
