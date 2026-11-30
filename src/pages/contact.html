@@ -1,34 +1,127 @@
 <!-- ============================================================
-     UXTEAM: CONTACT PAGE  (Figma "Contact Us · Design v2 (as built)", 2802:19872)
+     UXTEAM: CONTACT PAGE  (wireframe "Contact UXTeam", 30 Nov 2026,
+     built with the repo design system)
      Paste into one Salient "Raw HTML" element (page body only).
-     Figma: "Contact Us · Design v2 (as built)" (2802:19872).
      The header and footer come from Salient and the footer global
-     section. This page has its own form in the hero and its own closing
-     card, so the "Book a Discovery Call" card of the footer global
-     section is switched off on this page (as on Insights).
-     Header: "Transparent Header Navigation Color: Dark" (light hero).
-     CSS: uxteam-site.css (Part B, homepage How we work steps and
-     FAQ accordion) and PART W (src/css/parts/part-w-contact.css).
-     Script: the contact form script at the end (same behaviour as the
-     booking card form: WordPress, then Calendly).
-     What happens next: the homepage How we work layout with three steps
-     and their own icons (inline SVG, also in assets/icons/process:
-     review, call, proposal).
+     section. This page has its own booking section, so the "Book a
+     Discovery Call" card of the footer global section is switched off on
+     this page (as on Insights).
+     Classes: uxteam-site.css (Part B, homepage hero, buttons, FAQ
+     accordion) and PART W (src/css/parts/part-w-contact.css).
+     Scripts at the end: the booking form, the message form and the
+     office clocks.
      ============================================================ -->
 <div class="uxt-home uxt-contact">
 
-  <!-- ================= 1. HERO: intro, then the founder and form panel ================= -->
+  <!-- ================= 1. HERO ================= -->
   <div class="uxt-full uxt-section uxt-hero uxt-contact-hero">
     <div class="uxt-container">
       <div class="uxt-hero-content">
-        <p class="uxt-subheading underline-sky-blue uxt-white">Book a discovery call</p>
-        <h1 class="uxt-h1 uxt-white">Skip the layers,<br> talk to <span class="uxt-nowrap">the founder.</span></h1>
+        <p class="uxt-subheading underline-sky-blue uxt-white">Contact</p>
+        <h1 class="uxt-h1 uxt-white">What's <span class="uxt-nowrap">holding your</span> <span class="uxt-nowrap">growth back?</span></h1>
+        <p class="uxt-p uxt-p-lg uxt-white">Tell us where you're stuck and we'll point you to the right person.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= 2. ROUTES: four cards over the hero fade ================= -->
+  <div class="uxt-full uxt-section uxt-contact-routes">
+    <div class="uxt-container">
+      <div class="uxt-contact-route-grid">
+        <a href="#contact-form" class="uxt-contact-route uxt-button-trigger">
+          <span class="uxt-accent uxt-contact-route-num">01</span>
+          <span class="uxt-h3 uxt-contact-route-title">New project or <span class="uxt-nowrap">UX audit</span></span>
+          <p class="uxt-p uxt-p-sm">Start with a discovery call with the founder.</p>
+          <span class="uxt-button uxt-button-secondary" aria-hidden="true"><span class="uxt-button-label">Book a Discovery Call</span><span class="uxt-button-circle"><svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span>
+        </a>
+        <a href="#contact-form" class="uxt-contact-route uxt-button-trigger">
+          <span class="uxt-accent uxt-contact-route-num">02</span>
+          <span class="uxt-h3 uxt-contact-route-title">Agency or white label partner</span>
+          <p class="uxt-p uxt-p-sm">Book a call and mention it. We keep it confidential.</p>
+          <span class="uxt-button uxt-button-secondary" aria-hidden="true"><span class="uxt-button-label">Book a Discovery Call</span><span class="uxt-button-circle"><svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span>
+        </a>
+        <a href="mailto:connect@ux.team" class="uxt-contact-route uxt-button-trigger">
+          <span class="uxt-accent uxt-contact-route-num">03</span>
+          <span class="uxt-h3 uxt-contact-route-title">Press, speaking, partnerships</span>
+          <p class="uxt-p uxt-p-sm">Interviews, events and collaboration ideas.</p>
+          <span class="uxt-button uxt-button-secondary" aria-hidden="true"><span class="uxt-button-label">connect@ux.team</span><span class="uxt-button-circle"><svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span>
+        </a>
+        <a href="mailto:careers@ux.team" class="uxt-contact-route uxt-button-trigger">
+          <span class="uxt-accent uxt-contact-route-num">04</span>
+          <span class="uxt-h3 uxt-contact-route-title">Careers</span>
+          <p class="uxt-p uxt-p-sm">Send your portfolio and a short note.</p>
+          <span class="uxt-button uxt-button-secondary" aria-hidden="true"><span class="uxt-button-label">careers@ux.team</span><span class="uxt-button-circle"><svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= 3. CONNECT: follow UXTeam and send a message (Warm Glow) ================= -->
+  <div class="uxt-full uxt-section uxt-contact-connect">
+    <div class="uxt-container">
+      <div class="uxt-contact-connect-grid">
+        <div>
+          <div class="uxt-contact-head">
+            <p class="uxt-subheading underline-sky-blue">Connect with us</p>
+            <h2 class="uxt-h2">Follow UXTeam</h2>
+          </div>
+          <div class="uxt-contact-social-list">
+            <a href="https://in.linkedin.com/company/uxteam" class="uxt-contact-social uxt-button-trigger" target="_blank" rel="noopener">
+              <span class="uxt-contact-social-text">
+                <span class="uxt-accent">LinkedIn</span>
+                <span class="uxt-h3-sm">UXTeam on LinkedIn</span>
+                <span class="uxt-p uxt-p-xs">Insights and updates for B2B product and growth teams.</span>
+              </span>
+              <span class="uxt-button uxt-button-icon" aria-hidden="true"><span class="uxt-button-circle"><svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span>
+            </a>
+            <a href="https://www.instagram.com/uxteam_studio/" class="uxt-contact-social uxt-button-trigger" target="_blank" rel="noopener">
+              <span class="uxt-contact-social-text">
+                <span class="uxt-accent">Instagram</span>
+                <span class="uxt-h3-sm">UXTeam on Instagram</span>
+                <span class="uxt-p uxt-p-xs">A look inside how the studio designs and works.</span>
+              </span>
+              <span class="uxt-button uxt-button-icon" aria-hidden="true"><span class="uxt-button-circle"><svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span>
+            </a>
+          </div>
+        </div>
+
+        <div class="uxt-contact-message">
+          <div class="uxt-contact-head">
+            <p class="uxt-subheading underline-sky-blue">Not ready for a call?</p>
+            <h2 class="uxt-h2">Send us a message</h2>
+          </div>
+          <div>
+            <form class="uxt-contact-message-form" id="uxt-contact-message-form" novalidate aria-label="Send us a message">
+              <label class="uxt-contact-field"><span class="uxt-label">Full name</span><input type="text" name="full_name" autocomplete="name" maxlength="100"></label>
+              <label class="uxt-contact-field"><span class="uxt-label">Work email*</span><input type="email" name="work_email" autocomplete="email" maxlength="150" required></label>
+              <label class="uxt-contact-field"><span class="uxt-label">Message</span><textarea name="message" rows="5" maxlength="2000"></textarea></label>
+              <!-- Spam trap, keep it hidden -->
+              <input type="text" name="uxt_hp" class="uxt-contact-form-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+              <p class="uxt-contact-form-error" role="alert" aria-live="polite"></p>
+              <button type="submit" class="uxt-button uxt-button-primary"><span class="uxt-button-label">Send Message</span><span class="uxt-button-circle"><svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+            </form>
+            <div class="uxt-contact-message-sent" hidden>
+              <svg class="uxt-contact-form-success-icon" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="24" fill="#0d1315"/><path d="M15 24.5l6 6 12-13" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <p class="uxt-label" role="status">Thanks, your message is on its way.<br>We'll get back to you soon.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= 4. BOOK A DISCOVERY CALL: founder and form ================= -->
+  <div class="uxt-full uxt-section uxt-contact-book">
+    <div class="uxt-container">
+      <div class="uxt-heading">
+        <p class="uxt-subheading underline-sky-blue">Book a discovery call</p>
+        <h2 class="uxt-h2">Skip the layers, talk to the founder</h2>
       </div>
 
       <div class="uxt-contact-panel" id="contact-form">
         <div class="uxt-contact-panel-photo">
-          <img src="/wp-content/uploads/2026/10/chintan_bhatt_founder_uxteam-web.webp" alt="Chintan Bhatt, Founder of UXTeam" width="535" height="802">
-          <img class="uxt-contact-panel-glow" src="/wp-content/uploads/2026/10/chintan_bhatt_founder_uxteam-web.webp" alt="" aria-hidden="true" width="535" height="802">
+          <img src="/wp-content/uploads/2026/10/chintan_bhatt_founder_uxteam-web.webp" alt="Chintan Bhatt, Founder of UXTeam" width="535" height="802" loading="lazy">
+          <img class="uxt-contact-panel-glow" src="/wp-content/uploads/2026/10/chintan_bhatt_founder_uxteam-web.webp" alt="" aria-hidden="true" width="535" height="802" loading="lazy">
         </div>
 
         <div class="uxt-contact-panel-body">
@@ -40,8 +133,8 @@
             </div>
             <ul class="uxt-contact-facts">
               <li><span class="uxt-contact-fact-num">8+ years</span><span class="uxt-contact-fact-text">inside agency delivery</span></li>
-              <li><span class="uxt-contact-fact-num">50+ agency</span><span class="uxt-contact-fact-text">partnerships, US, UAE, UK</span></li>
-              <li><span class="uxt-contact-fact-num">1 partnership</span><span class="uxt-contact-fact-text">Strategy and execution</span></li>
+              <li><span class="uxt-contact-fact-num">3 locations</span><span class="uxt-contact-fact-text">India, UAE, USA</span></li>
+              <li><span class="uxt-contact-fact-num">Clients in 5 regions</span><span class="uxt-contact-fact-text">USA, Canada, Middle East, Southeast Asia, Australia</span></li>
             </ul>
           </div>
 
@@ -60,6 +153,7 @@
                 <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
               </span>
               </button>
+              <p class="uxt-p uxt-p-xs uxt-contact-form-note">30 minutes, no obligation</p>
             </form>
 
             <div class="uxt-contact-form-success" hidden>
@@ -80,123 +174,12 @@
     </div>
   </div>
 
-  <!-- ================= 2. WHAT HAPPENS NEXT (How we work layout, three steps) ================= -->
-  <div class="uxt-full uxt-section uxt-process uxt-contact-next">
-    <div class="uxt-container">
-      <div class="uxt-heading">
-        <p class="uxt-subheading underline-sky-blue">What happens next</p>
-        <h2 class="uxt-h2">How we'll move forward together</h2>
-      </div>
-
-      <div class="uxt-steps">
-        <div class="uxt-step">
-          <div class="uxt-step-icon"><svg class="uxt-contact-step-icon" width="64" height="64" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none"><rect x="10.75" y="6.75" width="32.5" height="44.5" rx="5" stroke="#0A1B33" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M18.75 17.75H35.25M18.75 25.75H35.25M18.75 33.75H27.25" stroke="#0A1B33" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="41" cy="41" r="10.25" fill="url(#greview0)" stroke="#0A1B33" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M48.5 48.5L56.25 56.25" stroke="#0A1B33" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><defs><linearGradient id="greview0" x1="30.75" y1="30.75" x2="51.25" y2="51.25" gradientUnits="userSpaceOnUse"><stop stop-color="#A9FBFF"/><stop offset="1" stop-color="#FEDFBA"/></linearGradient></defs></svg></div>
-          <span class="uxt-accent">1.&nbsp; Review</span>
-          <h3 class="uxt-h3">Review and qualification</h3>
-          <p class="uxt-p">We'll align on your project goals, scope, and timeline to ensure we're fully synchronized.</p>
-        </div>
-        <div class="uxt-step">
-          <div class="uxt-step-icon"><svg class="uxt-contact-step-icon" width="64" height="64" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none"><path d="M12.75 9.75H35.25C38.0114 9.75 40.25 11.9886 40.25 14.75V29.25C40.25 32.0114 38.0114 34.25 35.25 34.25H18.75L10.75 40.25V34.25C8.54 33.6 7.75 31.9 7.75 29.25V14.75C7.75 11.9886 9.98858 9.75 12.75 9.75Z" stroke="#0A1B33" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M28.75 25.75H51.25C54.0114 25.75 56.25 27.9886 56.25 30.75V44.25C56.25 46.9 55.46 48.6 53.25 49.25V55.25L45.25 49.25H28.75C25.9886 49.25 23.75 47.0114 23.75 44.25V30.75C23.75 27.9886 25.9886 25.75 28.75 25.75Z" fill="url(#gcall0)" stroke="#0A1B33" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M33.75 37.75H46.25" stroke="#0A1B33" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><defs><linearGradient id="gcall0" x1="23.75" y1="25.75" x2="56.25" y2="55.25" gradientUnits="userSpaceOnUse"><stop stop-color="#A9FBFF"/><stop offset="1" stop-color="#FEDFBA"/></linearGradient></defs></svg></div>
-          <span class="uxt-accent">2.&nbsp; Call</span>
-          <h3 class="uxt-h3">Strategy alignment call</h3>
-          <p class="uxt-p">If we're aligned, we'll schedule a call to discuss priorities and outline the execution framework.</p>
-        </div>
-        <div class="uxt-step">
-          <div class="uxt-step-icon"><svg class="uxt-contact-step-icon" width="64" height="64" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none"><path d="M14.75 6.75H38.25L49.25 17.75V52.25C49.25 55.0114 47.0114 57.25 44.25 57.25H14.75C11.9886 57.25 9.75 55.0114 9.75 52.25V11.75C9.75 8.98858 11.9886 6.75 14.75 6.75Z" stroke="#0A1B33" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M38.25 6.75V17.75H49.25" stroke="#0A1B33" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><rect x="16.75" y="24.75" width="25.5" height="9.5" rx="2.5" fill="url(#gproposal0)" stroke="#0A1B33" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M16.75 41.75H42.25M16.75 48.75H32.25" stroke="#0A1B33" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><defs><linearGradient id="gproposal0" x1="16.75" y1="24.75" x2="42.25" y2="34.25" gradientUnits="userSpaceOnUse"><stop stop-color="#A9FBFF"/><stop offset="1" stop-color="#FEDFBA"/></linearGradient></defs></svg></div>
-          <span class="uxt-accent">3.&nbsp; Proposal</span>
-          <h3 class="uxt-h3">Structured proposal</h3>
-          <p class="uxt-p">Based on our discussion, we'll provide a clear proposal outlining the next steps, timeline, and deliverables.</p>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- ================= 3. CONTACT DETAILS: email, phone, booking =================
-       Layout: the homepage approach columns (uxt-approach-grid), without the
-       section gradient, plus one link in each column. -->
-  <div class="uxt-full uxt-section uxt-contact-direct">
-    <div class="uxt-container">
-      <div class="uxt-heading">
-        <p class="uxt-subheading underline-sky-blue">Contact details</p>
-        <h2 class="uxt-h2">Prefer to reach us directly?</h2>
-      </div>
-
-      <div class="uxt-approach-grid">
-        <div class="uxt-approach-item uxt-contact-detail">
-          <span class="uxt-accent uxt-accent-strong">Email</span>
-          <h3 class="uxt-h3">connect@ux.team</h3>
-          <p class="uxt-p uxt-contact-detail-note">Send a brief, a link or a question.</p>
-          <a href="mailto:connect@ux.team" class="uxt-button uxt-button-secondary">
-            <span class="uxt-button-label">Send an Email</span>
-            <span class="uxt-button-circle">
-                <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-              </span>
-          </a>
-        </div>
-        <div class="uxt-approach-item uxt-contact-detail">
-          <span class="uxt-accent uxt-accent-strong">Phone</span>
-          <h3 class="uxt-h3"><span class="uxt-nowrap">+91 8200578710</span></h3>
-          <p class="uxt-p uxt-contact-detail-note">Talk to the team directly.</p>
-          <a href="tel:+918200578710" class="uxt-button uxt-button-secondary">
-            <span class="uxt-button-label">Call Now</span>
-            <span class="uxt-button-circle">
-                <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-              </span>
-          </a>
-        </div>
-        <div class="uxt-approach-item uxt-contact-detail">
-          <span class="uxt-accent uxt-accent-strong">Book a call</span>
-          <h3 class="uxt-h3">Calendly</h3>
-          <p class="uxt-p uxt-contact-detail-note">Pick a time that suits you with our founder.</p>
-          <a href="https://calendly.com/chintanuxteam" class="uxt-button uxt-button-secondary" target="_blank" rel="noopener">
-            <span class="uxt-button-label">Book a Discovery Call</span>
-            <span class="uxt-button-circle">
-                <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-              </span>
-          </a>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- ================= 4. OUR CLIENTS ================= -->
-  <div class="uxt-full uxt-section uxt-contact-clients">
-    <div class="uxt-container">
-      <div class="uxt-heading">
-        <p class="uxt-subheading underline-sky-blue">Our clients</p>
-        <h2 class="uxt-h2">Trusted by B2B teams worldwide</h2>
-        <p class="uxt-p uxt-p-sm">We work with product, growth and marketing teams in the USA, Canada, the UAE and wider Middle East, Southeast Asia, and Australia.</p>
-      </div>
-
-      <div class="uxt-contact-logos">
-          <div class="uxt-contact-logo"><img src="/wp-content/uploads/2026/10/homepage_banner_logo01_2x.webp" alt="SLAPS" width="187" height="80" loading="lazy"></div>
-          <div class="uxt-contact-logo"><img src="/wp-content/uploads/2026/10/homepage_banner_logo02_2x.webp" alt="RBBi" width="187" height="80" loading="lazy"></div>
-          <div class="uxt-contact-logo"><img src="/wp-content/uploads/2026/10/homepage_banner_logo03_2x.webp" alt="Section" width="187" height="80" loading="lazy"></div>
-          <div class="uxt-contact-logo"><img src="/wp-content/uploads/2026/10/homepage_banner_logo04_2x.webp" alt="DXB Live" width="187" height="80" loading="lazy"></div>
-          <div class="uxt-contact-logo"><img src="/wp-content/uploads/2026/10/homepage_banner_logo05_2x.webp" alt="FWD" width="187" height="80" loading="lazy"></div>
-          <div class="uxt-contact-logo"><img src="/wp-content/uploads/2026/10/homepage_banner_logo06_2x.webp" alt="Trescon" width="187" height="80" loading="lazy"></div>
-          <div class="uxt-contact-logo"><img src="/wp-content/uploads/2026/10/homepage_banner_logo07_2x.webp" alt="The Squaircle" width="187" height="80" loading="lazy"></div>
-          <div class="uxt-contact-logo"><img src="/wp-content/uploads/2026/10/homepage_banner_logo08_2x.webp" alt="Terrapinn" width="187" height="80" loading="lazy"></div>
-          <div class="uxt-contact-logo"><img src="/wp-content/uploads/2026/10/homepage_banner_logo09_2x.webp" alt="E2M" width="187" height="80" loading="lazy"></div>
-          <div class="uxt-contact-logo"><img src="/wp-content/uploads/2026/10/homepage_banner_logo10_2x.webp" alt="Alta DX" width="187" height="80" loading="lazy"></div>
-          <div class="uxt-contact-logo"><img src="/wp-content/uploads/2026/10/homepage_banner_logo11_2x.webp" alt="Atomic North" width="187" height="80" loading="lazy"></div>
-          <div class="uxt-contact-logo"><img class="uxt-contact-logo-voro" src="/wp-content/uploads/2026/11/voro-wordmark.svg" alt="VORO" width="104" height="25" loading="lazy"></div>
-      </div>
-    </div>
-  </div>
-
-  <!-- ================= 5. WHERE TO FIND US: offices with a live clock =================
-       Each office shows its local time on an analogue clock, its time zone
-       and address. contact-clock-script.html turns the hands and keeps the
-       UTC offset right through daylight saving. -->
+  <!-- ================= 5. LOCATIONS: offices with a live clock (Deep Navy) ================= -->
   <div class="uxt-full uxt-section uxt-contact-find">
     <div class="uxt-container">
       <div class="uxt-heading">
-        <p class="uxt-subheading underline-sky-blue">Contact information</p>
-        <h2 class="uxt-h2">Where to find us</h2>
+        <p class="uxt-subheading underline-white uxt-white">Locations</p>
+        <h2 class="uxt-h2 uxt-white">Where to find us</h2>
       </div>
 
       <div class="uxt-contact-offices">
@@ -209,8 +192,9 @@
             <circle class="uxt-contact-clock-pin" cx="50" cy="50" r="2.2"/>
           </svg>
           <p class="uxt-contact-zone"><span>IST</span> · <span class="uxt-contact-zone-offset">UTC+5:30</span></p>
-          <h3 class="uxt-h3">Ahmedabad</h3>
-          <address class="uxt-p uxt-p-sm uxt-contact-office-address"><span class="uxt-nowrap">B-1304,</span> <span class="uxt-nowrap">Sankalp Iconic Tower,</span> <span class="uxt-nowrap">Ambli Road,</span><br> <span class="uxt-nowrap">Sanidhya,</span> <span class="uxt-nowrap">Ahmedabad 380054,</span> <span class="uxt-nowrap">India</span></address>
+          <h3 class="uxt-h3 uxt-white">Ahmedabad</h3>
+          <address class="uxt-p uxt-p-sm uxt-white uxt-contact-office-address">B-1304, Sankalp Iconic Tower,<br>Ambli Road, Sanidhya,<br>Ahmedabad 380054,<br>India</address>
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=B-1304%2C+Sankalp+Iconic+Tower%2C+Ambli+Road%2C+Sanidhya%2C+Ahmedabad+380054%2C+India" class="uxt-button uxt-button-secondary uxt-button-dark" target="_blank" rel="noopener"><span class="uxt-button-label">View on Map</span><span class="uxt-button-circle"><svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
         </div>
         <div class="uxt-contact-office" data-tz="Asia/Dubai">
           <svg class="uxt-contact-clock-face" viewBox="0 0 100 100" role="img" aria-label="Local time in Dubai">
@@ -221,8 +205,9 @@
             <circle class="uxt-contact-clock-pin" cx="50" cy="50" r="2.2"/>
           </svg>
           <p class="uxt-contact-zone"><span>GST</span> · <span class="uxt-contact-zone-offset">UTC+4</span></p>
-          <h3 class="uxt-h3">Dubai</h3>
-          <address class="uxt-p uxt-p-sm uxt-contact-office-address"><span class="uxt-nowrap">3206, The One Tower,</span> <span class="uxt-nowrap">Barsha Heights,</span><br> <span class="uxt-nowrap">Sheikh Zayed Road,</span> <span class="uxt-nowrap">Dubai, UAE</span></address>
+          <h3 class="uxt-h3 uxt-white">Dubai</h3>
+          <address class="uxt-p uxt-p-sm uxt-white uxt-contact-office-address">3206, The One Tower,<br>Barsha Heights,<br>Sheikh Zayed Road,<br>Dubai, UAE</address>
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=3206%2C+The+One+Tower%2C+Barsha+Heights%2C+Sheikh+Zayed+Road%2C+Dubai%2C+UAE" class="uxt-button uxt-button-secondary uxt-button-dark" target="_blank" rel="noopener"><span class="uxt-button-label">View on Map</span><span class="uxt-button-circle"><svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
         </div>
         <div class="uxt-contact-office" data-tz="America/New_York">
           <svg class="uxt-contact-clock-face" viewBox="0 0 100 100" role="img" aria-label="Local time in New Jersey">
@@ -233,8 +218,9 @@
             <circle class="uxt-contact-clock-pin" cx="50" cy="50" r="2.2"/>
           </svg>
           <p class="uxt-contact-zone"><span>ET</span> · <span class="uxt-contact-zone-offset">UTC-5</span></p>
-          <h3 class="uxt-h3">New Jersey</h3>
-          <address class="uxt-p uxt-p-sm uxt-contact-office-address"><span class="uxt-nowrap">101 Edison Glen Terrace,</span><br> <span class="uxt-nowrap">Edison,</span> <span class="uxt-nowrap">New Jersey 08837,</span> <span class="uxt-nowrap">USA</span></address>
+          <h3 class="uxt-h3 uxt-white">New Jersey</h3>
+          <address class="uxt-p uxt-p-sm uxt-white uxt-contact-office-address">101 Edison Glen Terrace,<br>Edison,<br>New Jersey 08837,<br>USA</address>
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=101+Edison+Glen+Terrace%2C+Edison%2C+New+Jersey+08837%2C+USA" class="uxt-button uxt-button-secondary uxt-button-dark" target="_blank" rel="noopener"><span class="uxt-button-label">View on Map</span><span class="uxt-button-circle"><svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
         </div>
       </div>
     </div>
@@ -245,42 +231,20 @@
     <div class="uxt-container">
       <div class="uxt-heading">
         <p class="uxt-subheading underline-sky-blue">FAQs</p>
-        <h2 class="uxt-h2">Questions before you book</h2>
+        <h2 class="uxt-h2">Before you write to us</h2>
       </div>
 
       <div class="uxt-faq-list">
-            <!-- @include partials/elements/faq-item-open.html n="1" q="Is the discovery call free?" a="Yes. It's a working conversation about your problem, with no pitch deck and no obligation after it." -->
-            <!-- @include partials/elements/faq-item-open.html n="2" q="Do I need a brief before we talk?" a="No. A link to your site or product is enough. If you have analytics or past research, bring it, but it's not required." -->
-            <!-- @include partials/elements/faq-item-open.html n="3" q="What does it cost?" a="Most teams start with a UX audit. It's a fixed fee, quoted after one call, so you know the cost before you commit." -->
-            <!-- @include partials/elements/faq-item-open.html n="4" q="Will you sign an NDA?" a="Yes. We sign a mutual NDA on request before you share anything. You own all the work, and your data is used only for the project." -->
-            <!-- @include partials/elements/faq-item-open.html n="5" q="How soon can you start?" a="It depends on scope. Audits usually start as soon as we have analytics access, and we'll give you a real start date on the call." -->
-            <!-- @include partials/elements/faq-item-open.html n="6" q="Do you work with teams in my time zone?" a="We have offices in India, the UAE and the USA, and work with teams across North America, the Middle East, Southeast Asia and Australia." -->
-            <!-- @include partials/elements/faq-item-open.html n="7" q="Can agencies book this call too?" a="Yes. If you're an agency looking for a white label partner, mention it in the form and we'll keep the conversation confidential." -->
-      </div>
-    </div>
-  </div>
-
-  <!-- ================= 7. CLOSING CALL TO ACTION ================= -->
-  <div class="uxt-full uxt-section uxt-contact-closing">
-    <div class="uxt-container">
-      <div class="uxt-contact-closing-card">
-        <div class="uxt-heading">
-          <p class="uxt-subheading underline-sky-blue">Book a discovery call</p>
-          <h2 class="uxt-h2">Ready when you are</h2>
-          <p class="uxt-p uxt-p-sm">Three quick fields and a time that suits you. That's all it takes to start.</p>
-        </div>
-        <a href="#contact-form" class="uxt-button uxt-button-primary">
-          <span class="uxt-button-label">Book a Discovery Call</span>
-          <span class="uxt-button-circle">
-            <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          </span>
-        </a>
+            <!-- @include partials/elements/faq-item-open.html n="1" q="How fast will you reply?" a="[Pending: add a response time you can commit to.]" -->
+            <!-- @include partials/elements/faq-item-open.html n="2" q="Will you sign an NDA?" a="Yes. We sign a mutual NDA on request before you share anything. You own all the work, and your data is used only for the project." -->
+            <!-- @include partials/elements/faq-item-open.html n="3" q="Do you work with teams in my time zone?" a="We have locations in India, the UAE and the USA, and work with teams across North America, the Middle East, Southeast Asia and Australia." -->
+            <!-- @include partials/elements/faq-item-open.html n="4" q="Can agencies reach out too?" a="Yes. If you're an agency looking for a white label partner, tell us and we'll keep the conversation confidential." -->
       </div>
     </div>
   </div>
 
   <!-- @include partials/contact-form-script.html -->
+  <!-- @include partials/contact-message-script.html -->
   <!-- @include partials/contact-clock-script.html -->
 
 </div>

@@ -1,0 +1,51 @@
+<!--
+  SCRIPT: Contact page message form (src/pages/contact.html, "Send us a
+  message"). Same pattern as the booking form script: checks the work email,
+  posts to WordPress (admin-ajax, action uxt_contact_message) and shows the
+  thank you message. The developers add the uxt_contact_message handler
+  (name, work email, message) before it goes live.
+-->
+<script>
+/* Contact page message form ("Send us a message"). Sends to WordPress
+   (action uxt_contact_message) and shows the thank you message */
+(function () {
+  var form = document.getElementById('uxt-contact-message-form');
+  if (!form) return;
+  var wrap = form.parentNode;
+  var success = wrap.querySelector('.uxt-contact-message-sent');
+  var error = form.querySelector('.uxt-contact-form-error');
+  var button = form.querySelector('button[type="submit"]');
+  var label = button.querySelector('.uxt-button-label');
+  var email = form.elements.work_email;
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    error.textContent = '';
+    email.classList.remove('is-invalid');
+    var value = email.value.trim();
+    if (!value || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value)) {
+      email.classList.add('is-invalid');
+      error.textContent = 'Please enter a valid work email.';
+      email.focus();
+      return;
+    }
+    var data = new FormData(form);
+    data.append('action', 'uxt_contact_message');
+    button.disabled = true;
+    label.textContent = 'Sending...';
+    fetch('/wp-admin/admin-ajax.php', { method: 'POST', body: data, credentials: 'same-origin' })
+      .then(function (r) { return r.json(); })
+      .then(function (res) {
+        if (res && res.success) {
+          form.reset();
+          form.hidden = true;
+          success.hidden = false;
+        } else {
+          error.textContent = (res && res.data && res.data.message) || 'Something went wrong. Please try again.';
+        }
+      })
+      .catch(function () { error.textContent = 'Something went wrong. Please try again.'; })
+      .then(function () { button.disabled = false; label.textContent = 'Send Message'; });
+  });
+})();
+</script>

@@ -2,6 +2,22 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 3.0.0 · 30 Nov 2026
+
+**Contact page rebuilt from the person's wireframe "Contact UXTeam"** with the repo design system (`src/pages/contact.html`, wrapper `uxt-home uxt-contact`). Sections:
+1. **Hero:** the homepage dark hero; eyebrow "Contact", H1 "What's holding your growth back?", intro line.
+2. **Routes:** four white cards (radius 8, Steel line, no shadow) rising 130px into the hero fade, each a link with the Arrow Glide hover: New project or UX audit and Agency or white label partner (to the booking form), Press, speaking, partnerships (`connect@ux.team`), Careers (`careers@ux.team`).
+3. **Connect (Warm Glow band):** Follow UXTeam (LinkedIn and Instagram rows with the round arrow) beside a "Send us a message" card (full name, work email, message, Send Message).
+4. **Book a discovery call:** "Skip the layers, talk to the founder" with the founder panel (booking card look), facts from the wireframe (8+ years, 3 locations, clients in 5 regions), the booking form and "30 minutes, no obligation".
+5. **Locations (Deep Navy band):** "Where to find us", three cards with a peach line (as the service cards on that band): live analogue clock, zone and UTC offset, city, address, View on Map.
+6. **FAQ:** "Before you write to us", four questions, one column, open.
+- The wireframe's grey and black bands became the system's Warm Glow and Deep Navy bands (one each); shadows became Steel lines; its buttons and arrows became Arrow Glide buttons.
+- Removed from the page: What happens next, Contact details, Our clients and the closing card (not in the wireframe). PART W rewritten. The step icons `assets/icons/process/review|call|proposal.svg` stay in the repo, unused.
+- New script `src/partials/contact-message-script.html` (message form, WordPress action `uxt_contact_message`).
+- To confirm: the first FAQ answer is still "[Pending: …]" as in the wireframe; `careers@ux.team` is new.
+
+Handover: `dist/wordpress/contact.html`, `dist/css/uxteam-site-additions.css` (PART W).
+
 ## 2.7.1 · 27 Nov 2026
 
 Contact page: Success stories section removed, with its PART W styles (card logos, card sizes, the Warm Glow on that section). Order now: hero, What happens next, Contact details, Our clients, Where to find us, FAQ, closing card. The DX Factor logo and link open items are gone with it.

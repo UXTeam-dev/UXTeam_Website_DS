@@ -14,6 +14,7 @@ Things that are placeholders, pending a decision, or waiting for a file. Remove 
 | Insights pages end with the footer only | The booking card is global; switching it off for Insights is a WordPress setting | Pages keep the global booking card |
 | Contact page: switch off the footer global booking card | The Contact design (Figma 2771:18393) has its own form in the hero and its own closing card, then the footer | Pages keep the global booking card |
 | Contact page form script (`src/partials/contact-form-script.html`) | The booking card script with only its selectors changed, for the hero form; posts to the same `uxt_discovery_call` action, then Calendly | Not live until the developers add it |
+| Contact page message form (`src/partials/contact-message-script.html`) | "Send us a message" posts to a new WordPress action `uxt_contact_message` (full name, work email, message); the handler and where messages go are for the developers | The form shows an error until the handler exists |
 | Contact page clock script (`src/partials/contact-clock-script.html`) | Turns the office clock hands in Where to find us and keeps the UTC offsets right | Without it the clocks show 12:00 and the offsets as written |
 | Contact page header button | With the booking card off, the header's Book a Discovery Call (`#book-call`) needs to point to the hero form (`#contact-form`) on this page | Header link set by the developers |
 | Agree PART W (Contact page) | New PART for `src/pages/contact.html` | In `dist/css/uxteam-site-additions.css`, not live yet |
@@ -22,7 +23,6 @@ Things that are placeholders, pending a decision, or waiting for a file. Remove 
 
 | Item | Where it goes | Until then |
 |---|---|---|
-| Upload `assets/logos/clients/voro-wordmark.svg` to `/wp-content/uploads/2026/11/` (or point to the file the About page already uses) | Contact page logo grid (VORO) | The path in `src/pages/contact.html` assumes 2026/11 |
 | Contact page step icons `assets/icons/process/review.svg`, `call.svg`, `proposal.svg` | Inline SVG in the page; upload them only if the developers prefer `<img>` as in the homepage How we work | Inline SVG works as it is |
 | Featured story video (Brent Weaver, E2M) | The featured story in `src/partials/sections/stories.html` (the developers' markup) | The play button shows the still only |
 | Calendly booking link | The booking form in the footer global section (developers) | As on the live site |
@@ -30,6 +30,8 @@ Things that are placeholders, pending a decision, or waiting for a file. Remove 
 | Real links for cards | `href` on cards and buttons | Links point to `#` |
 
 ## Placeholder copy (as in Figma)
+
+- Contact page FAQ: "How fast will you reply?" answer is "[Pending: add a response time you can commit to.]" (wireframe). Confirm `careers@ux.team` exists before going live.
 
 
 
