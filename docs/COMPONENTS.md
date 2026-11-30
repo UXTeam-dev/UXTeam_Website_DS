@@ -52,6 +52,7 @@ Markup lives in `src/pages/why-choose-uxteam.html`. Copy from there; move the st
 | At a glance: four Besley numerals with hairlines | `uxt-choose-facts`, `uxt-choose-fact-grid`, `uxt-choose-fact` (+ `uxt-stat-num`, `uxt-stat-text`) |
 | Pillar cards: text, arrow points, proof row, drawn diagram on a Mist panel | `uxt-choose-pillar`, `uxt-choose-pillar-title`, `uxt-choose-points`, `uxt-choose-proof`, `uxt-choose-diagram`, `uxt-choose-keys` |
 | Comparison table, UXTeam column highlighted, scrolls on small screens | `uxt-choose-compare-section`, `uxt-choose-compare-wrap`, `uxt-choose-compare`, `uxt-choose-compare-us`, `uxt-choose-compare-cell`, `uxt-choose-compare-icon`, `uxt-choose-compare-note` |
+| Reasons: numbered list beside a sticky proof panel | `uxt-choose-reasons`, `uxt-choose-reasons-grid`, `uxt-choose-reasons-list`, `uxt-choose-reason`, `uxt-choose-reason-num`, `uxt-choose-reason-text`, `uxt-choose-reasons-proof` |
 | CTA band (LLM.md 13.9): Mist panel, H3, one line, Primary button right | `uxt-choose-band`, `uxt-choose-band-text` |
 | Client quotes: featured quote + two quotes | `uxt-choose-voices`, `uxt-choose-quote-feature`, `uxt-choose-quote-grid`, `uxt-choose-quote` |
 

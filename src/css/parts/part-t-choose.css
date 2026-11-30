@@ -11,6 +11,7 @@
      3. Side by side: comparison table with the UXTeam column highlighted,
         and a closing CTA band
      4. What our clients say: one featured quote and two quotes, Warm Glow
+     5. Reasons to choose UXTeam: numbered list beside a proof panel
    ===================================================================== */
 
 /* ---------- 1. At a glance ---------- */
@@ -411,6 +412,87 @@
     border-left: 1px solid var(--uxt-color-border);
 }
 
+/* ---------- 5. Reasons to choose UXTeam: numbered list + proof panel ---------- */
+.uxt-choose .uxt-choose-reasons .uxt-heading .uxt-p {
+    max-width: 760px;
+    margin: 6px 0 0 !important;
+}
+
+.uxt-choose .uxt-choose-reasons-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 380px;
+    gap: 64px;
+    align-items: start;
+}
+
+.uxt-choose .uxt-choose-reasons-list {
+    display: flex;
+    flex-direction: column;
+    margin: 0 !important;
+    padding: 0 !important;
+    list-style: none !important;
+    border-top: 1px solid var(--uxt-color-border);
+}
+
+.uxt-choose .uxt-choose-reason {
+    display: grid;
+    grid-template-columns: 64px minmax(0, 1fr);
+    gap: 16px;
+    margin: 0 !important;
+    padding: 28px 2px !important;
+    list-style: none !important;
+    border-bottom: 1px solid var(--uxt-color-border);
+}
+
+.uxt-choose .uxt-choose-reason-num {
+    padding-top: 4px;
+    color: var(--uxt-color-border) !important;
+}
+
+.uxt-choose .uxt-choose-reason-text {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.uxt-choose .uxt-choose-reason-text .uxt-h3-sm,
+.uxt-choose .uxt-choose-reason-text .uxt-p {
+    margin: 0 !important;
+}
+
+/* Proof panel: white card, Steel border, sticks beside the list on desktop */
+.uxt-choose .uxt-choose-reasons-proof {
+    position: sticky;
+    top: 120px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    padding: 40px;
+    background: #ffffff;
+    border: 1px solid var(--uxt-color-border);
+    border-radius: 8px;
+}
+
+.uxt-choose .uxt-choose-reasons-proof .uxt-h2.uxt-stat-num {
+    margin: 8px 0 0 !important;
+    font-size: 48px !important;
+    white-space: nowrap;
+}
+
+.uxt-choose .uxt-choose-reasons-proof .uxt-h3-sm,
+.uxt-choose .uxt-choose-reasons-proof .uxt-p {
+    margin: 0 !important;
+}
+
+.uxt-choose .uxt-choose-reasons-proof .uxt-p {
+    color: var(--uxt-color-border) !important;
+}
+
+.uxt-choose .uxt-choose-reasons-proof .uxt-button {
+    margin-top: 24px;
+}
+
 /* ---------- Responsive ---------- */
 @media (max-width: 1280px) {
     .uxt-choose .uxt-choose-diagram {
@@ -419,6 +501,13 @@
 }
 
 @media (max-width: 999px) {
+    .uxt-choose .uxt-choose-reasons-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+    .uxt-choose .uxt-choose-reasons-proof {
+        position: static;
+    }
     .uxt-choose .uxt-choose-compare th:first-child {
         position: sticky;
         left: 0;
@@ -474,6 +563,17 @@
 }
 
 @media (max-width: 767px) {
+    .uxt-choose .uxt-choose-reason {
+        grid-template-columns: 40px minmax(0, 1fr);
+        gap: 8px;
+        padding: 24px 2px !important;
+    }
+    .uxt-choose .uxt-choose-reasons-proof {
+        padding: 32px 24px;
+    }
+    .uxt-choose .uxt-choose-reasons-proof .uxt-h2.uxt-stat-num {
+        font-size: 40px !important;
+    }
     /* Phone: each row becomes its label on top, then UXTeam and
        Traditional agencies side by side. No sideways scroll. */
     .uxt-choose .uxt-choose-compare,

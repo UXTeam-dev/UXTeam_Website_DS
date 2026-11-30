@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.3.0 · 30 Nov 2026
+
+- Why choose UXTeam: new section "Reasons to choose UXTeam" before the FAQ. Five numbered reasons with hairlines (built for B2B buying, clarity before you commit, one team from audit to launch, honest about results, a partner not a vendor) beside a sticky proof panel with the approved AgentSelect result (+20 to 30% lead generation, measured after launch) and the page's closing Book a Discovery Call. Stacks on tablet and mobile. PART T updated.
+
 ## 2.2.1 · 30 Nov 2026
 
 - Why choose UXTeam comparison table now has two columns: UXTeam and Traditional agencies (freelancers column removed). On phones each row stacks: label on top, the two answers side by side. Heading "UXTeam and traditional agencies"; intro, note and table label updated.
