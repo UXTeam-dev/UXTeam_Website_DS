@@ -12,6 +12,7 @@ Things that are placeholders, pending a decision, or waiting for a file. Remove 
 | Aeonik font files, or confirmation the theme path `/wp-content/themes/salient/fonts/Aeonik/` stays | Previews outside WordPress fall back to Manrope | Headings show in Manrope in previews |
 | What we do hero has no eyebrow above the H1 | LLM.md rule 20 (every hero has an eyebrow); `npm run check` warns on the developers' file | Raise with the developers; new pages must have one |
 | Insights pages end with the footer only | The booking card is global; switching it off for Insights is a WordPress setting | Pages keep the global booking card |
+| FAQ: one question open at a time (opening one closes any other open one) | Requested for How we work; the preview stand-in already does it | The live FAQ keeps its current behaviour |
 | Agree PART S (`uxt-placeholder`, `uxt-nowrap`) | The first new PART, global, for image placeholders and no-wrap spans | In `dist/css/uxteam-site-additions.css`, not live yet |
 
 ## Waiting for files

@@ -312,6 +312,7 @@ body{margin:0}
       </ol>
 
       <div class="uxt-hww-report-card" role="group" aria-label="Sample KPI report, illustrative">
+        <svg class="uxt-hww-report-frame" aria-hidden="true" focusable="false"><rect x="0" y="0" width="100%" height="100%" rx="8" ry="8"/></svg>
         <div class="uxt-hww-report-head">
           <div class="uxt-hww-report-top">
             <p class="uxt-h3-sm">KPI report</p>
@@ -353,8 +354,7 @@ body{margin:0}
   Replaces the approved ways to work columns and the terms table on this page,
   at the person's request. One minimal comparison: a label column and three
   columns. The Audit column is highlighted at the person's request (is-featured:
-  a Mist panel with a Navy outline, radius 8, never a gradient), and carries
-  "Start here". Rows line up across columns with CSS subgrid; Navy rule under
+  a Mist panel with a Navy outline, radius 8, never a gradient), Rows line up across columns with CSS subgrid; Navy rule under
   the headers, Steel hairlines between rows. One centered Primary under the grid.
   Each column is its own <dl>, so below 1000px it becomes one card per way with
   its labels shown.
@@ -381,12 +381,12 @@ body{margin:0}
           <div class="uxt-hww-way is-featured">
             <div class="uxt-hww-way-head">
               <span class="uxt-accent uxt-accent-strong">Clarity before you commit</span>
-              <h3 class="uxt-h3">Audit<span class="uxt-hww-tag">Start here</span></h3>
+              <h3 class="uxt-h3">Start with an audit</h3>
             </div>
             <dl class="uxt-hww-way-rows">
               <div class="uxt-hww-way-row"><dt class="uxt-accent">Best for</dt><dd class="uxt-p uxt-p-sm">Teams unsure what's holding growth back</dd></div>
               <div class="uxt-hww-way-row"><dt class="uxt-accent">Length</dt><dd class="uxt-p uxt-p-sm">A report in about 3 days after analytics access</dd></div>
-              <div class="uxt-hww-way-row"><dt class="uxt-accent">Minimum term</dt><dd class="uxt-p uxt-p-sm">None</dd></div>
+              <div class="uxt-hww-way-row"><dt class="uxt-accent">Minimum term</dt><dd class="uxt-p uxt-p-sm">None, one audit report as the deliverable</dd></div>
               <div class="uxt-hww-way-row"><dt class="uxt-accent">What we need</dt><dd class="uxt-p uxt-p-sm">Access to your product and analytics</dd></div>
               <div class="uxt-hww-way-row"><dt class="uxt-accent">Pricing</dt><dd class="uxt-p uxt-p-sm">Fixed fee, quoted after one call</dd></div>
               <div class="uxt-hww-way-row"><dt class="uxt-accent">Reporting</dt><dd class="uxt-p uxt-p-sm">A written report with prioritized fixes</dd></div>
@@ -769,6 +769,14 @@ document.querySelectorAll('.uxt-faq-question').forEach(function (b) {
   b.addEventListener('click', function () {
     var item = b.closest('.uxt-faq-item'), panel = document.getElementById(b.getAttribute('aria-controls'));
     var open = b.getAttribute('aria-expanded') === 'true';
+    /* One open at a time: opening a question closes any other open one */
+    if (!open) document.querySelectorAll('.uxt-faq-question[aria-expanded="true"]').forEach(function (o) {
+      if (o === b) return;
+      o.setAttribute('aria-expanded', 'false');
+      o.closest('.uxt-faq-item').classList.remove('is-expanded');
+      var op = document.getElementById(o.getAttribute('aria-controls'));
+      if (op) op.setAttribute('inert', '');
+    });
     b.setAttribute('aria-expanded', String(!open));
     item.classList.toggle('is-expanded', !open);
     if (panel) { if (open) panel.setAttribute('inert', ''); else panel.removeAttribute('inert'); }

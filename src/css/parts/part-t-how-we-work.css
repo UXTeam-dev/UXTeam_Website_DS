@@ -206,14 +206,31 @@
 
 /* The KPI report: landscape, the section's focal point */
 .uxt-hww .uxt-hww-report-card {
+    position: relative;
     background: #ffffff;
-    /* Dashed: reads as a sample, not a real client report */
-    border: 1px dashed var(--uxt-color-navy);
     border-radius: 8px;
-    overflow: hidden;
+}
+
+/* Dashed outline drawn in SVG (longer, even dashes than CSS dashed),
+   so the card reads as a sample, not a real client report */
+.uxt-hww .uxt-hww-report-frame {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    overflow: visible;
+    pointer-events: none;
+}
+
+.uxt-hww .uxt-hww-report-frame rect {
+    fill: none;
+    stroke: var(--uxt-color-navy);
+    stroke-width: 1;
+    stroke-dasharray: 10 6;
 }
 
 .uxt-hww .uxt-hww-report-head {
+    border-radius: 8px 8px 0 0;
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -371,6 +388,7 @@
 /* The highlighted column (Audit): a Mist panel with a Navy outline, radius 8 */
 .uxt-hww .uxt-hww-way.is-featured {
     background: #f2f3f8;
+    border: 1px solid #acb5c2;
     border-radius: 8px;
     overflow: hidden;
 }
@@ -580,9 +598,6 @@
     }
     .uxt-hww .uxt-hww-way .uxt-hww-way-head {
         padding: 0 0 16px;
-    }
-    .uxt-hww .uxt-hww-way.is-featured {
-        border-color: transparent;
     }
     .uxt-hww .uxt-hww-way.is-featured .uxt-hww-way-head {
         margin: -24px -24px 8px;

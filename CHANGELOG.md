@@ -2,6 +2,13 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.8.0 · 30 Nov 2026
+
+How we work:
+- **Three ways to work:** the Audit column gets a light Stroke Soft (#acb5c2) outline; its title is now "Start with an audit" and the "Start here" tag is removed; its minimum term reads "None, one audit report as the deliverable".
+- **KPI report:** the dashed outline is now an inline SVG frame (`uxt-hww-report-frame`, dashes 10 / 6) instead of CSS `dashed`, which drew very short dashes.
+- **FAQ, one open at a time:** the preview's stand-in FAQ script (`scripts/build.mjs`) now closes any open question when another opens, at the person's request. The live site uses the developers' global FAQ script: the same behaviour is requested from them in `docs/OPEN-ITEMS.md`.
+
 ## 2.7.0 · 30 Nov 2026
 
 How we work:

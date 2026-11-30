@@ -826,6 +826,14 @@ document.querySelectorAll('.uxt-faq-question').forEach(function (b) {
   b.addEventListener('click', function () {
     var item = b.closest('.uxt-faq-item'), panel = document.getElementById(b.getAttribute('aria-controls'));
     var open = b.getAttribute('aria-expanded') === 'true';
+    /* One open at a time: opening a question closes any other open one */
+    if (!open) document.querySelectorAll('.uxt-faq-question[aria-expanded="true"]').forEach(function (o) {
+      if (o === b) return;
+      o.setAttribute('aria-expanded', 'false');
+      o.closest('.uxt-faq-item').classList.remove('is-expanded');
+      var op = document.getElementById(o.getAttribute('aria-controls'));
+      if (op) op.setAttribute('inert', '');
+    });
     b.setAttribute('aria-expanded', String(!open));
     item.classList.toggle('is-expanded', !open);
     if (panel) { if (open) panel.setAttribute('inert', ''); else panel.removeAttribute('inert'); }
