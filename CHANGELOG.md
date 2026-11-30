@@ -4,7 +4,7 @@ Newest first. One entry per change that reaches GitHub. Name the Figma node when
 
 ## 3.2.6 · 30 Nov 2026
 
-Contact page hero: eyebrow reads "Contact Us" (was "Contact").
+Contact page hero: eyebrow reads "Contact Us" (was "Contact"). The check (`scripts/check.mjs`) and BRAND-GUIDE now allow "Contact Us" as an eyebrow label only; it is still an error on buttons and in running copy.
 
 ## 3.2.5 · 30 Nov 2026
 

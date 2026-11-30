@@ -174,7 +174,10 @@ function checkPage(file, html, { starter = false } = {}) {
   // 1.9 copy
   const text = textOf(raw);
   if (/[—–]/.test(text)) r.error(`copy has an em or en dash. Use a comma, a period or rewrite (CLAUDE.md house style).`);
-  const lower = text.toLowerCase();
+  // "Contact Us" is allowed only as an eyebrow label (the Contact page hero),
+  // never on a button or in running copy (BRAND-GUIDE, calls to action)
+  const eyebrowCopy = /<p class="uxt-subheading[^"]*">\s*contact us\s*<\/p>/gi;
+  const lower = textOf(raw.replace(eyebrowCopy, '')).toLowerCase();
   for (const c of ['contact us', 'get a quote']) if (lower.includes(c)) r.error(`"${c}" in copy. The main CTA is "Book a Discovery Call".`);
   if (!starter && /\[(confirm|placeholder|todo|image)/i.test(text)) r.warn(`has [confirm …] or [Image: …] placeholders still to fill. List them in docs/OPEN-ITEMS.md.`);
 }

@@ -197,7 +197,7 @@ UXTeam sounds like a senior colleague who tells you the truth plainly: warm, per
 - Headings are short and often in the first person ("Outcomes we've delivered", "We use AI. We don't outsource the decision.").
 - No em dashes anywhere in copy.
 - American spelling.
-- Calls to action: "Book a Discovery Call" is the main one, and "Start with an audit" belongs to the audit. Never "Contact us" or "Get a quote".
+- Calls to action: "Book a Discovery Call" is the main one, and "Start with an audit" belongs to the audit. Never "Contact us" or "Get a quote". The one exception is the "Contact Us" eyebrow over the Contact page hero title, which names the page and is not a call to action.
 
 ---
 
