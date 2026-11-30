@@ -8079,7 +8079,7 @@ body .nectar-cta.ss-e2m-btn .link_text:focus-visible::after {
    process, stories, ways to work and FAQ. This part adds only what is new:
      1. Three pillars: white cards with a drawn diagram on a Mist panel
      2. Side by side: comparison table with the UXTeam column highlighted
-     3. Good fit: two matching white cards on Warm Glow
+     3. Good fit: a tinted card for the good fit, a quiet note for the poor fit
    ===================================================================== */
 
 /* ---------- 1. Three pillars ---------- */
@@ -8308,11 +8308,8 @@ body .nectar-cta.ss-e2m-btn .link_text:focus-visible::after {
 
 
 
-/* ---------- 3. Good fit (Warm Glow): two matching white cards ---------- */
-.uxt-choose .uxt-choose-fit {
-    background: radial-gradient(1376px 747px at 50% 100%, #ffecbc 0%, #edfdff 42.79%, #ffffff 100%);
-}
-
+/* ---------- 3. Good fit: the good fit leads as a tinted card (same tint as
+   the UXTeam column), the poor fit is a quiet note beside it ---------- */
 .uxt-choose .uxt-choose-fit .uxt-heading .uxt-p {
     max-width: 760px;
     margin: 6px 0 0 !important;
@@ -8320,30 +8317,32 @@ body .nectar-cta.ss-e2m-btn .link_text:focus-visible::after {
 
 .uxt-choose .uxt-choose-fit-grid {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 30px;
+    grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+    gap: 64px;
+    align-items: center;
 }
 
 .uxt-choose .uxt-choose-fit-card {
     display: flex;
     flex-direction: column;
-    gap: 24px;
-    padding: 40px;
-    background: #ffffff;
+    align-items: flex-start;
+    gap: 16px;
+    padding: 48px 56px 56px;
+    background: #edfdff;
     border: 1px solid var(--uxt-color-border);
     border-radius: 8px;
 }
 
-.uxt-choose .uxt-choose-fit-card .uxt-h3-sm {
-    margin: 0 !important;
-    padding-bottom: 20px;
-    border-bottom: 1px solid var(--uxt-color-border);
+.uxt-choose .uxt-choose-fit-card .uxt-h3 {
+    margin: 0 0 16px !important;
+    font-size: 40px !important;
+    color: var(--uxt-color-navy) !important;
 }
 
 .uxt-choose .uxt-choose-fit-list {
     display: flex;
     flex-direction: column;
-    gap: 16px;
+    width: 100%;
     margin: 0 !important;
     padding: 0 !important;
     list-style: none !important;
@@ -8352,22 +8351,64 @@ body .nectar-cta.ss-e2m-btn .link_text:focus-visible::after {
 .uxt-choose .uxt-choose-fit-list li {
     display: flex;
     align-items: flex-start;
-    gap: 12px;
+    gap: 16px;
     margin: 0 !important;
-    padding: 0 !important;
+    padding: 18px 0 !important;
     list-style: none !important;
+    border-top: 1px solid var(--uxt-color-border);
 }
 
-.uxt-choose .uxt-choose-fit-icon {
-    flex: 0 0 24px;
-    width: 24px;
-    height: 24px;
-    margin-top: 2px;
-    color: var(--uxt-color-navy);
+.uxt-choose .uxt-choose-fit-list li:last-child {
+    border-bottom: 1px solid var(--uxt-color-border);
 }
 
 .uxt-choose .uxt-choose-fit-list .uxt-p {
     margin: 0 !important;
+}
+
+.uxt-choose .uxt-choose-fit-card .uxt-choose-fit-list .uxt-p {
+    font-weight: 500 !important;
+    color: var(--uxt-color-navy) !important;
+}
+
+.uxt-choose .uxt-choose-fit-card .uxt-choose-fit-icon {
+    flex: 0 0 28px;
+    width: 28px;
+    height: 28px;
+    margin-top: 1px;
+    color: var(--uxt-color-navy);
+}
+
+.uxt-choose .uxt-choose-fit-card .uxt-button {
+    margin-top: 24px;
+}
+
+/* The poor fit: no card, Steel text, smaller */
+.uxt-choose .uxt-choose-fit-note {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.uxt-choose .uxt-choose-fit-note .uxt-h3-sm {
+    margin: 0 !important;
+}
+
+.uxt-choose .uxt-choose-fit-note .uxt-choose-fit-list li {
+    gap: 12px;
+    padding: 14px 0 !important;
+}
+
+.uxt-choose .uxt-choose-fit-note .uxt-p,
+.uxt-choose .uxt-choose-fit-note .uxt-choose-fit-icon {
+    color: var(--uxt-color-border) !important;
+}
+
+.uxt-choose .uxt-choose-fit-note .uxt-choose-fit-icon {
+    flex: 0 0 20px;
+    width: 20px;
+    height: 20px;
+    margin-top: 4px;
 }
 
 /* ---------- Responsive ---------- */
@@ -8380,7 +8421,13 @@ body .nectar-cta.ss-e2m-btn .link_text:focus-visible::after {
 @media (max-width: 999px) {
     .uxt-choose .uxt-choose-fit-grid {
         grid-template-columns: 1fr;
-        gap: 20px;
+        gap: 40px;
+    }
+    .uxt-choose .uxt-choose-fit-card {
+        padding: 40px;
+    }
+    .uxt-choose .uxt-choose-fit-card .uxt-h3 {
+        font-size: 32px !important;
     }
     .uxt-choose .uxt-choose-compare th:first-child {
         position: sticky;
@@ -8411,7 +8458,10 @@ body .nectar-cta.ss-e2m-btn .link_text:focus-visible::after {
 
 @media (max-width: 767px) {
     .uxt-choose .uxt-choose-fit-card {
-        padding: 28px 24px;
+        padding: 28px 20px 32px;
+    }
+    .uxt-choose .uxt-choose-fit-card .uxt-h3 {
+        font-size: 26px !important;
     }
     /* Phone: each row becomes its label on top, then UXTeam and
        Traditional agencies side by side. No sideways scroll. */
@@ -8940,51 +8990,59 @@ body{margin:0}
     </div>
   </div>
 
-  <!-- ================= 7. GOOD FIT (Warm Glow) ================= -->
+  <!-- ================= 7. GOOD FIT ================= -->
   <div class="uxt-full uxt-section uxt-choose-fit">
     <div class="uxt-container">
       <div class="uxt-heading">
   <p class="uxt-subheading underline-sky-blue">Is it a fit?</p>
-  <h2 class="uxt-h2">Who we work best&nbsp;with</h2>
+  <h2 class="uxt-h2">Is UXTeam right for&nbsp;you?</h2>
   <p class="uxt-p">We'd rather tell you now than three months into a project.</p>
 </div>
 
       <div class="uxt-choose-fit-grid">
         <div class="uxt-choose-fit-card">
-          <h3 class="uxt-h3-sm">A good fit if</h3>
+          <span class="uxt-accent uxt-accent-strong">Who we work best with</span>
+          <h3 class="uxt-h3">We're a great fit if</h3>
           <ul class="uxt-choose-fit-list">
             <li>
-              <svg class="uxt-choose-fit-icon" width="24" height="24" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M172.24,99.76a6,6,0,0,1,0,8.48l-56,56a6,6,0,0,1-8.48,0l-24-24a6,6,0,0,1,8.48-8.48L112,151.51l51.76-51.75A6,6,0,0,1,172.24,99.76ZM230,128A102,102,0,1,1,128,26,102.12,102.12,0,0,1,230,128Zm-12,0a90,90,0,1,0-90,90A90.1,90.1,0,0,0,218,128Z"/></svg>
-              <span class="uxt-p uxt-p-sm">You have real revenue at stake and want a clear diagnosis first</span>
+              <svg class="uxt-choose-fit-icon" width="28" height="28" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M172.24,99.76a6,6,0,0,1,0,8.48l-56,56a6,6,0,0,1-8.48,0l-24-24a6,6,0,0,1,8.48-8.48L112,151.51l51.76-51.75A6,6,0,0,1,172.24,99.76ZM230,128A102,102,0,1,1,128,26,102.12,102.12,0,0,1,230,128Zm-12,0a90,90,0,1,0-90,90A90.1,90.1,0,0,0,218,128Z"/></svg>
+              <span class="uxt-p">You have real revenue at stake and want a clear diagnosis first</span>
             </li>
             <li>
-              <svg class="uxt-choose-fit-icon" width="24" height="24" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M172.24,99.76a6,6,0,0,1,0,8.48l-56,56a6,6,0,0,1-8.48,0l-24-24a6,6,0,0,1,8.48-8.48L112,151.51l51.76-51.75A6,6,0,0,1,172.24,99.76ZM230,128A102,102,0,1,1,128,26,102.12,102.12,0,0,1,230,128Zm-12,0a90,90,0,1,0-90,90A90.1,90.1,0,0,0,218,128Z"/></svg>
-              <span class="uxt-p uxt-p-sm">You want every design decision tied to a business goal</span>
+              <svg class="uxt-choose-fit-icon" width="28" height="28" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M172.24,99.76a6,6,0,0,1,0,8.48l-56,56a6,6,0,0,1-8.48,0l-24-24a6,6,0,0,1,8.48-8.48L112,151.51l51.76-51.75A6,6,0,0,1,172.24,99.76ZM230,128A102,102,0,1,1,128,26,102.12,102.12,0,0,1,230,128Zm-12,0a90,90,0,1,0-90,90A90.1,90.1,0,0,0,218,128Z"/></svg>
+              <span class="uxt-p">You want every design decision tied to a business goal</span>
             </li>
             <li>
-              <svg class="uxt-choose-fit-icon" width="24" height="24" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M172.24,99.76a6,6,0,0,1,0,8.48l-56,56a6,6,0,0,1-8.48,0l-24-24a6,6,0,0,1,8.48-8.48L112,151.51l51.76-51.75A6,6,0,0,1,172.24,99.76ZM230,128A102,102,0,1,1,128,26,102.12,102.12,0,0,1,230,128Zm-12,0a90,90,0,1,0-90,90A90.1,90.1,0,0,0,218,128Z"/></svg>
-              <span class="uxt-p uxt-p-sm">You want straight answers, even when they're uncomfortable</span>
+              <svg class="uxt-choose-fit-icon" width="28" height="28" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M172.24,99.76a6,6,0,0,1,0,8.48l-56,56a6,6,0,0,1-8.48,0l-24-24a6,6,0,0,1,8.48-8.48L112,151.51l51.76-51.75A6,6,0,0,1,172.24,99.76ZM230,128A102,102,0,1,1,128,26,102.12,102.12,0,0,1,230,128Zm-12,0a90,90,0,1,0-90,90A90.1,90.1,0,0,0,218,128Z"/></svg>
+              <span class="uxt-p">You want straight answers, even when they're uncomfortable</span>
             </li>
             <li>
-              <svg class="uxt-choose-fit-icon" width="24" height="24" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M172.24,99.76a6,6,0,0,1,0,8.48l-56,56a6,6,0,0,1-8.48,0l-24-24a6,6,0,0,1,8.48-8.48L112,151.51l51.76-51.75A6,6,0,0,1,172.24,99.76ZM230,128A102,102,0,1,1,128,26,102.12,102.12,0,0,1,230,128Zm-12,0a90,90,0,1,0-90,90A90.1,90.1,0,0,0,218,128Z"/></svg>
-              <span class="uxt-p uxt-p-sm">You want a senior team, clear updates and timelines you can plan around</span>
+              <svg class="uxt-choose-fit-icon" width="28" height="28" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M172.24,99.76a6,6,0,0,1,0,8.48l-56,56a6,6,0,0,1-8.48,0l-24-24a6,6,0,0,1,8.48-8.48L112,151.51l51.76-51.75A6,6,0,0,1,172.24,99.76ZM230,128A102,102,0,1,1,128,26,102.12,102.12,0,0,1,230,128Zm-12,0a90,90,0,1,0-90,90A90.1,90.1,0,0,0,218,128Z"/></svg>
+              <span class="uxt-p">You want a senior team, clear updates and timelines you can plan around</span>
             </li>
           </ul>
+          <a href="#book-call" class="uxt-button uxt-button-primary">
+  <span class="uxt-button-label">Book a Discovery Call</span>
+  <span class="uxt-button-circle">
+    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </span>
+</a>
         </div>
-        <div class="uxt-choose-fit-card">
-          <h3 class="uxt-h3-sm">Not the right fit if</h3>
+        <div class="uxt-choose-fit-note">
+          <h3 class="uxt-h3-sm">Probably not the right fit if</h3>
           <ul class="uxt-choose-fit-list">
             <li>
-              <svg class="uxt-choose-fit-icon" width="24" height="24" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M174,128a6,6,0,0,1-6,6H88a6,6,0,0,1,0-12h80A6,6,0,0,1,174,128Zm56,0A102,102,0,1,1,128,26,102.12,102.12,0,0,1,230,128Zm-12,0a90,90,0,1,0-90,90A90.1,90.1,0,0,0,218,128Z"/></svg>
+              <svg class="uxt-choose-fit-icon" width="20" height="20" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M174,128a6,6,0,0,1-6,6H88a6,6,0,0,1,0-12h80A6,6,0,0,1,174,128Zm56,0A102,102,0,1,1,128,26,102.12,102.12,0,0,1,230,128Zm-12,0a90,90,0,1,0-90,90A90.1,90.1,0,0,0,218,128Z"/></svg>
               <span class="uxt-p uxt-p-sm">You already have strong UX and strategy in-house and only need extra hands</span>
             </li>
             <li>
-              <svg class="uxt-choose-fit-icon" width="24" height="24" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M174,128a6,6,0,0,1-6,6H88a6,6,0,0,1,0-12h80A6,6,0,0,1,174,128Zm56,0A102,102,0,1,1,128,26,102.12,102.12,0,0,1,230,128Zm-12,0a90,90,0,1,0-90,90A90.1,90.1,0,0,0,218,128Z"/></svg>
+              <svg class="uxt-choose-fit-icon" width="20" height="20" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M174,128a6,6,0,0,1-6,6H88a6,6,0,0,1,0-12h80A6,6,0,0,1,174,128Zm56,0A102,102,0,1,1,128,26,102.12,102.12,0,0,1,230,128Zm-12,0a90,90,0,1,0-90,90A90.1,90.1,0,0,0,218,128Z"/></svg>
               <span class="uxt-p uxt-p-sm">You're comparing build-only quotes on price alone</span>
             </li>
             <li>
-              <svg class="uxt-choose-fit-icon" width="24" height="24" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M174,128a6,6,0,0,1-6,6H88a6,6,0,0,1,0-12h80A6,6,0,0,1,174,128Zm56,0A102,102,0,1,1,128,26,102.12,102.12,0,0,1,230,128Zm-12,0a90,90,0,1,0-90,90A90.1,90.1,0,0,0,218,128Z"/></svg>
-              <span class="uxt-p uxt-p-sm">You need a one-off deliverable with no goal behind it</span>
+              <svg class="uxt-choose-fit-icon" width="20" height="20" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M174,128a6,6,0,0,1-6,6H88a6,6,0,0,1,0-12h80A6,6,0,0,1,174,128Zm56,0A102,102,0,1,1,128,26,102.12,102.12,0,0,1,230,128Zm-12,0a90,90,0,1,0-90,90A90.1,90.1,0,0,0,218,128Z"/></svg>
+              <span class="uxt-p uxt-p-sm">You need a one-off task with no goal behind it</span>
             </li>
           </ul>
         </div>

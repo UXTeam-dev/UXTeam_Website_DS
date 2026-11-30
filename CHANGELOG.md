@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.6.1 · 30 Nov 2026
+
+- Why choose UXTeam fit section polished: heading "Is UXTeam right for you?"; the good fit leads as a tinted card (same tint as the UXTeam column) with larger points, hairlines and a Book a Discovery Call button; the poor fit is a quieter note beside it in Steel. The section is on white now (no Warm Glow).
+
 ## 2.6.0 · 30 Nov 2026
 
 - Why choose UXTeam comparison leans on UXTeam's value: heading "What changes with UXTeam"; five rows (where the work starts, who does the work, time to first findings, what you walk away with, how you know it worked); each UXTeam answer has a Besley "what it means for you" line; the UXTeam column is wider and ends with a Book a Discovery Call button; the agency column is set quieter in Steel.

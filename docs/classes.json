@@ -56,7 +56,8 @@
     "PART B",
     "PART C",
     "PART M",
-    "PART R"
+    "PART R",
+    "PART T (new)"
    ],
    "scope": "global",
    "scopes": [],
@@ -591,7 +592,8 @@
     "PART F",
     "PART G",
     "PART P",
-    "PART R"
+    "PART R",
+    "PART T (new)"
    ],
    "scope": "global",
    "scopes": [],
@@ -4124,7 +4126,7 @@
    "scopes": [
     ".uxt-choose"
    ],
-   "example": ".uxt-choose .uxt-choose-fit",
+   "example": ".uxt-choose .uxt-choose-fit .uxt-heading .uxt-p",
    "usedIn": [
     "pages/why-choose-uxteam.html"
    ]
@@ -4180,8 +4182,22 @@
    "scopes": [
     ".uxt-choose"
    ],
-   "example": ".uxt-choose .uxt-choose-fit-icon",
+   "example": ".uxt-choose .uxt-choose-fit-card .uxt-choose-fit-icon",
    "usedIn": []
+  },
+  "uxt-choose-fit-note": {
+   "kind": "styled",
+   "sources": [
+    "PART T (new)"
+   ],
+   "scope": ".uxt-choose",
+   "scopes": [
+    ".uxt-choose"
+   ],
+   "example": ".uxt-choose .uxt-choose-fit-note",
+   "usedIn": [
+    "pages/why-choose-uxteam.html"
+   ]
   },
   "uxt-choose-compare-empty": {
    "kind": "styled",
