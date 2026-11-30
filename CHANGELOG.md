@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 3.1.1 · 30 Nov 2026
+
+Contact page FAQ, "How fast will you reply?": "Usually within one business day. If you book a discovery call, you pick a time straight away, so there's no wait at all." (replaces the wireframe's pending note; in line with the live site's 24 hours).
+
 ## 3.1.0 · 30 Nov 2026
 
 Contact page, on request:
