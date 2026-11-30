@@ -1,0 +1,104 @@
+<!--
+  SECTION: Three ways to work with us (new, How we work page).
+  Replaces the approved ways to work columns and the terms table on this page,
+  at the person's request. One minimal comparison: a label column and three
+  equal columns (Audit carries "Start here" as a label, not a different treatment,
+  LLM.md 12.6). Rows line up across columns with CSS subgrid; Navy rule under
+  the headers, Steel hairlines between rows, one Secondary action per column.
+  Each column is its own <dl>, so on mobile it becomes one card per way with
+  its labels shown. Closing row: pricing notes.
+  PART T, works inside <div class="uxt-home uxt-hww">. Change only the text.
+-->
+<!-- ================= 4. THREE WAYS TO WORK ================= -->
+  <div class="uxt-full uxt-section uxt-hww-ways" id="ways-to-work">
+    <div class="uxt-container">
+      <!-- @include partials/elements/heading.html sub="Engagements" title="Three ways to work with us" -->
+
+      <div class="uxt-hww-ways-grid">
+          <div class="uxt-hww-ways-labels" aria-hidden="true">
+            <div></div>
+            <div><span class="uxt-accent">Best for</span></div>
+            <div><span class="uxt-accent">Length</span></div>
+            <div><span class="uxt-accent">Minimum term</span></div>
+            <div><span class="uxt-accent">What we need</span></div>
+            <div><span class="uxt-accent">Pricing</span></div>
+            <div><span class="uxt-accent">Reporting</span></div>
+            <div></div>
+          </div>
+          <div class="uxt-hww-way">
+            <div class="uxt-hww-way-head">
+              <span class="uxt-accent uxt-accent-strong">Clarity before you commit</span>
+              <h3 class="uxt-h3">Audit<span class="uxt-hww-tag">Start here</span></h3>
+            </div>
+            <dl class="uxt-hww-way-rows">
+              <div class="uxt-hww-way-row"><dt class="uxt-accent">Best for</dt><dd class="uxt-p uxt-p-sm">Teams unsure what's holding growth back</dd></div>
+              <div class="uxt-hww-way-row"><dt class="uxt-accent">Length</dt><dd class="uxt-p uxt-p-sm">A report in about 3 days after analytics access</dd></div>
+              <div class="uxt-hww-way-row"><dt class="uxt-accent">Minimum term</dt><dd class="uxt-p uxt-p-sm">None</dd></div>
+              <div class="uxt-hww-way-row"><dt class="uxt-accent">What we need</dt><dd class="uxt-p uxt-p-sm">Access to your analytics and product</dd></div>
+              <div class="uxt-hww-way-row"><dt class="uxt-accent">Pricing</dt><dd class="uxt-p uxt-p-sm">Fixed fee, quoted after one call</dd></div>
+              <div class="uxt-hww-way-row"><dt class="uxt-accent">Reporting</dt><dd class="uxt-p uxt-p-sm">A written report with prioritized fixes</dd></div>
+            </dl>
+            <div class="uxt-hww-way-cta">
+              <a href="#" class="uxt-button uxt-button-secondary">
+              <span class="uxt-button-label">Start with an audit</span>
+              <span class="uxt-button-circle">
+                <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              </a>
+            </div>
+          </div>
+          <div class="uxt-hww-way">
+            <div class="uxt-hww-way-head">
+              <span class="uxt-accent uxt-accent-strong">A defined piece of work</span>
+              <h3 class="uxt-h3">Project</h3>
+            </div>
+            <dl class="uxt-hww-way-rows">
+              <div class="uxt-hww-way-row"><dt class="uxt-accent">Best for</dt><dd class="uxt-p uxt-p-sm">A clear goal and scope: a redesign, a launch or a build</dd></div>
+              <div class="uxt-hww-way-row"><dt class="uxt-accent">Length</dt><dd class="uxt-p uxt-p-sm">Varies by scope, agreed before we start</dd></div>
+              <div class="uxt-hww-way-row"><dt class="uxt-accent">Minimum term</dt><dd class="uxt-p uxt-p-sm">None, one defined scope</dd></div>
+              <div class="uxt-hww-way-row"><dt class="uxt-accent">What we need</dt><dd class="uxt-p uxt-p-sm">Analytics access and one <span class="uxt-nowrap">decision-maker</span></dd></div>
+              <div class="uxt-hww-way-row"><dt class="uxt-accent">Pricing</dt><dd class="uxt-p uxt-p-sm">Quoted on scope, after the opening audit</dd></div>
+              <div class="uxt-hww-way-row"><dt class="uxt-accent">Reporting</dt><dd class="uxt-p uxt-p-sm">Results reported against the agreed metric</dd></div>
+            </dl>
+            <div class="uxt-hww-way-cta">
+              <a href="#book-call" class="uxt-button uxt-button-secondary">
+              <span class="uxt-button-label">Book a Discovery Call</span>
+              <span class="uxt-button-circle">
+                <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              </a>
+            </div>
+          </div>
+          <div class="uxt-hww-way">
+            <div class="uxt-hww-way-head">
+              <span class="uxt-accent uxt-accent-strong">Ongoing design, backed by strategy</span>
+              <h3 class="uxt-h3">Partnership</h3>
+            </div>
+            <dl class="uxt-hww-way-rows">
+              <div class="uxt-hww-way-row"><dt class="uxt-accent">Best for</dt><dd class="uxt-p uxt-p-sm">Teams that need senior design and testing every month</dd></div>
+              <div class="uxt-hww-way-row"><dt class="uxt-accent">Length</dt><dd class="uxt-p uxt-p-sm">Ongoing, month by month</dd></div>
+              <div class="uxt-hww-way-row"><dt class="uxt-accent">Minimum term</dt><dd class="uxt-p uxt-p-sm">Depends on the service, agreed on the first call</dd></div>
+              <div class="uxt-hww-way-row"><dt class="uxt-accent">What we need</dt><dd class="uxt-p uxt-p-sm">Analytics access and a monthly priority call</dd></div>
+              <div class="uxt-hww-way-row"><dt class="uxt-accent">Pricing</dt><dd class="uxt-p uxt-p-sm">Monthly fee, quoted after one call</dd></div>
+              <div class="uxt-hww-way-row"><dt class="uxt-accent">Reporting</dt><dd class="uxt-p uxt-p-sm">A monthly report against the metric</dd></div>
+            </dl>
+            <div class="uxt-hww-way-cta">
+              <a href="#book-call" class="uxt-button uxt-button-secondary">
+              <span class="uxt-button-label">Book a Discovery Call</span>
+              <span class="uxt-button-circle">
+                <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              </a>
+            </div>
+          </div>
+      </div>
+
+      <div class="uxt-hww-ways-note" id="pricing">
+        <p class="uxt-accent">Pricing notes</p>
+        <p class="uxt-p uxt-p-sm">No hourly packages and no published prices. No outcome-based pricing either: we agree a metric and report against it, but we never sell a guaranteed result.</p>
+      </div>
+    </div>
+  </div>

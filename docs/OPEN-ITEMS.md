@@ -27,13 +27,10 @@ Things that are placeholders, pending a decision, or waiting for a file. Remove 
 
 Visible `[confirm …]` placeholders on the page. None may go live.
 - VORO numbers on this page (the brand guide lists case study, homepage and industry page only). Fallback: label the report card "Illustrative" with no client data.
-- How often clients get a report.
-- "One decision-maker" as a requirement.
-- Audit minimum term ("None. One audit, one report").
-- How partnerships are priced, and how a partnership starts.
-- Whether a standalone audit fee counts toward a later project.
-- What we say when the agreed metric does not move.
-- Ways to work labels: this page uses Audit, Project, Partnership (brand guide). The homepage section still says "Fixed-Cost Project" and "Retainership": raise with the developers.
+- Whether a standalone audit fee counts toward a later project (FAQ).
+- New facts from the supplied section copy, to sign off: projects have no minimum term; partnerships run month by month on a monthly fee with a monthly priority call and a monthly report; the metric is agreed in writing; the standalone UXAudit "goes deeper" than the project audit.
+- This page replaces the approved process and ways to work sections with "The story" and "Three ways to work with us", at the person's request. Labels: Audit, Project, Partnership. The homepage still says "Fixed-Cost Project" and "Retainership": raise with the developers.
+- "Start with an audit" links to `#` until the UXAudit page exists.
 - The What we do FAQ ("How do you price?") mentions "team extension", which reads as a fourth way to work.
 - PART T (`part-t-how-we-work.css`) to agree with the developers. The page has no Figma design yet.
 
@@ -49,7 +46,7 @@ Each is built as a partial with a new PART the first time a page needs it (LLM.m
 
 - Listing, case study, article and light heroes; the detail page kit (TOC rail, content blocks, related row); filter chips.
 - From the Figma Graphics board (`2638:6786`): service row with scene, mini scene row, numbers band, topic tiles, icon tiles. Old versions in `legacy/src/demos/ux-audit.html`.
-- A CTA band for mid-page prompts with an action (LLM.md 13.9). The comparison table (LLM.md 13.8) is built for How we work (`hww-terms.html`), scoped to `.uxt-hww` until a second page needs it.
+- A CTA band for mid-page prompts with an action (LLM.md 13.9). A comparison grid for the ways to work is built for How we work (`hww-ways.html`), scoped to `.uxt-hww` until a second page needs it.
 - Pages from the old system still to convert: Success Stories listing and detail, Insights listing and article, About (waiting for the developers' markup), the UX Audit demo, the B2B SaaS and AI industry page.
 
 ## Images

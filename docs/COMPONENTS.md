@@ -40,9 +40,10 @@ Icons: `<!-- @icon name size="32" class="uxt-…" -->` inlines a Phosphor Light 
 | `faq.html` | FAQ, two columns | `.uxt-home` | `uxt-faq-col`, `uxt-faq-item` (use `elements/faq-item.html`) |
 | `capabilities.html` | Sticky tabs + stacked capability cards | `.uxt-wwd` only | `uxt-cap-tab`, `uxt-cap-card`. Needs `capabilities-script.html` once at the end of the page |
 | `why.html` | Why choose UXTeam, four icon columns | `.uxt-wwd` only | `uxt-why-item`, `uxt-why-icon` |
+| `hww-story.html` | The story: five steps on a quiet timeline, each with a white card (intro, We do, You give, You get) (PART T) | `.uxt-hww` only | `uxt-hww-story-step`, `uxt-hww-story-label`, `uxt-hww-story-card`, `uxt-hww-story-col` (+ `is-get`) |
 | `hww-report.html` | How we report: numbered rows + a number-led report card, on Warm Glow, closing Primary (PART T) | `.uxt-hww` only | `uxt-hww-report-step`, `uxt-hww-report-card`, `uxt-hww-report-value` (+ `is-before`), `uxt-hww-center` |
-| `hww-needs.html` | Expectations row: four columns, 56px tint icon tile, title, one or two lines; closing NDA and IP row (PART T) | `.uxt-hww` only | `uxt-hww-needs-item`, `uxt-hww-needs-icon`, `uxt-hww-promise` |
-| `hww-terms.html` | Comparison table for the three ways to work, pricing notes row; scrolls on mobile with fixed row labels (PART T) | `.uxt-hww` only | `uxt-hww-table`, `uxt-hww-terms-note` |
+| `hww-ways.html` | Three ways to work: label column + three equal columns aligned with subgrid, one Secondary action each, pricing notes row; one card per way below 1000px (PART T) | `.uxt-hww` only | `uxt-hww-ways-grid`, `uxt-hww-way`, `uxt-hww-way-row`, `uxt-hww-tag` |
+| `hww-trust.html` | NDA and IP: expectations row, three columns, 56px tint icon tiles (PART T) | `.uxt-hww` only | `uxt-hww-trust-item`, `uxt-hww-trust-icon` |
 
 A section that works only inside `.uxt-wwd` or `.uxt-about` is used on another page only after its styles move to a shared PART (CSS-GUIDE 5.4).
 

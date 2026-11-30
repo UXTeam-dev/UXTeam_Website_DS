@@ -2,6 +2,15 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.0 · 30 Nov 2026
+
+How we work, reworked from the person's two section designs:
+- **New order:** hero; The story (What happens at each step); How we report; Three ways to work with us; NDA and IP; FAQ.
+- **The story** (`hww-story.html`, new): five steps on a timeline, each with a card (intro, We do, You give, You get). Step numbers smaller (Besley 16, Steel), step names larger (Besley 24), headlines unchanged. Replaces the approved process section on this page.
+- **Three ways to work with us** (`hww-ways.html`, new): a minimal comparison grid (label column + three equal columns lined up with subgrid, Navy rule under the headers, Steel hairlines, "Start here" as a small label instead of a pill, one Secondary action per column, pricing notes row). One card per way below 1000px. Replaces the approved ways to work section and the terms table.
+- **NDA and IP** (`hww-trust.html`, new) replaces What we need from you, now covered by "You give" and the "What we need" row.
+- Removed `hww-terms.html` and `hww-needs.html`. PART T rewritten; registry regenerated. FAQ and report cadence updated to the supplied terms. OPEN-ITEMS and COMPONENTS updated.
+
 ## 2.1.0 · 30 Nov 2026
 
 **New page: How we work** (`src/pages/how-we-work.html`, wrapper `uxt-home uxt-hww`). Job: show the process and the terms so booking a call feels low-risk. Main action: Book a Discovery Call.

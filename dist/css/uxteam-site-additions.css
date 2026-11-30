@@ -57,15 +57,16 @@
    PART T | HOW WE WORK PAGE  (Figma: not designed yet, built from the rules in LLM.md 13.8, 13.10 and the expectations row 2638:22316)
    HTML: src/pages/how-we-work.html, wrapped in
          <div class="uxt-home uxt-hww">
-         Sections: src/partials/sections/hww-report.html,
-         hww-needs.html, hww-terms.html
+         Sections: src/partials/sections/hww-story.html, hww-report.html,
+         hww-ways.html, hww-trust.html
    Scope: .uxt-hww
-   Reuses the homepage styles (hero, logos, steps, ways to work, FAQ,
-   Part C). This part adds only what is new on this page:
-     1. Section intro line under the H2
-     2. How we report (Warm Glow band, numbered rows, report card)
-     3. What we need from you (expectations row, NDA and IP row)
-     4. The terms (comparison table, pricing notes row)
+   Reuses the homepage styles (hero, logos, FAQ, Part C). This part adds
+   only what is new on this page:
+     1. Shared: section intro line, centered action, placeholders
+     2. The story (step timeline with do, give, get cards)
+     3. How we report (Warm Glow band, numbered rows, report card)
+     4. Three ways to work (comparison grid, pricing notes row)
+     5. NDA and IP (expectations row)
    ===================================================================== */
 
 /* ---------- 1. Shared on this page ---------- */
@@ -90,13 +91,117 @@
 }
 
 /* Anchored sections (linked from other pages) clear the header */
+.uxt-hww .uxt-hww-story,
 .uxt-hww .uxt-hww-report,
-.uxt-hww .uxt-hww-needs,
-.uxt-hww .uxt-hww-terms {
+.uxt-hww .uxt-hww-ways,
+.uxt-hww .uxt-hww-trust {
     scroll-margin-top: 90px;
 }
 
-/* ---------- 2. How we report ---------- */
+/* ---------- 2. The story ---------- */
+.uxt-hww .uxt-hww-story-list {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.uxt-hww .uxt-hww-story-step {
+    position: relative;
+    display: grid;
+    grid-template-columns: 340px 48px 1fr;
+    align-items: start;
+}
+
+/* Timeline: a Steel hairline through the dots, ending at the last step */
+.uxt-hww .uxt-hww-story-step:not(:last-child)::before {
+    content: "";
+    position: absolute;
+    top: 14px;
+    bottom: -46px;
+    left: 363px;
+    width: 1px;
+    background: var(--uxt-color-border);
+    opacity: 0.5;
+}
+
+.uxt-hww .uxt-hww-story-dot {
+    position: relative;
+    z-index: 1;
+    justify-self: center;
+    width: 11px;
+    height: 11px;
+    margin-top: 8px;
+    border: 1px solid var(--uxt-color-navy);
+    border-radius: 50%;
+    background: linear-gradient(135deg, #a9fbff 0%, #fedfba 100%);
+}
+
+.uxt-hww .uxt-hww-story-title {
+    padding-right: 24px;
+}
+
+.uxt-hww .uxt-hww-story-label {
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+    margin: 0 0 12px !important;
+    font-family: var(--uxt-font-besley) !important;
+    font-weight: 500 !important;
+    font-size: 24px !important;
+    line-height: 1.3 !important;
+    letter-spacing: -0.01em !important;
+    color: var(--uxt-color-navy) !important;
+}
+
+.uxt-hww .uxt-hww-story-num {
+    font-size: 16px !important;
+    color: var(--uxt-color-border) !important;
+}
+
+.uxt-hww .uxt-hww-story-title .uxt-h3-sm {
+    margin: 0 !important;
+}
+
+.uxt-hww .uxt-hww-story-card {
+    padding: 32px;
+    background: #ffffff;
+    border: 1px solid var(--uxt-color-border);
+    border-radius: 8px;
+}
+
+.uxt-hww .uxt-hww-story-card > .uxt-p {
+    margin: 0 !important;
+}
+
+.uxt-hww .uxt-hww-story-split {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    margin: 24px 0 0;
+}
+
+.uxt-hww .uxt-hww-story-col {
+    padding-top: 16px;
+    border-top: 1px solid var(--uxt-color-border);
+}
+
+.uxt-hww .uxt-hww-story-col.is-get {
+    border-top-color: var(--uxt-color-navy);
+}
+
+.uxt-hww .uxt-hww-story-col dt {
+    display: block;
+    margin-bottom: 4px;
+}
+
+.uxt-hww .uxt-hww-story-col dd {
+    margin: 0 !important;
+}
+
+/* ---------- 3. How we report ---------- */
 .uxt-hww .uxt-hww-report {
     background: radial-gradient(1376px 747px at 50% 100%, #ffecbc 0%, #edfdff 42.79%, #ffffff 100%);
 }
@@ -196,15 +301,114 @@
     margin: 0;
 }
 
-/* ---------- 3. What we need from you ---------- */
-.uxt-hww .uxt-hww-needs-grid {
+/* ---------- 4. Three ways to work ---------- */
+/* Rows line up across the label column and the three ways (subgrid) */
+.uxt-hww .uxt-hww-ways-grid {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: 200px repeat(3, minmax(0, 1fr));
+    grid-template-rows: repeat(8, auto);
+}
+
+.uxt-hww .uxt-hww-ways-labels,
+.uxt-hww .uxt-hww-way {
+    display: grid;
+    grid-row: 1 / span 8;
+    grid-template-rows: subgrid;
+}
+
+.uxt-hww .uxt-hww-way-rows {
+    display: contents;
+}
+
+.uxt-hww .uxt-hww-ways-labels > div,
+.uxt-hww .uxt-hww-way-row,
+.uxt-hww .uxt-hww-way-cta {
+    padding: 20px 32px 20px 0;
+    border-top: 1px solid var(--uxt-color-border);
+}
+
+/* The header row: a Navy rule under the three titles */
+.uxt-hww .uxt-hww-ways-labels > div:first-child {
+    padding: 0;
+    border-top: 0;
+    border-bottom: 1px solid var(--uxt-color-navy);
+}
+
+.uxt-hww .uxt-hww-ways-labels > div:nth-child(2),
+.uxt-hww .uxt-hww-way-row:first-child {
+    border-top: 0;
+}
+
+.uxt-hww .uxt-hww-way-head {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    gap: 4px;
+    padding: 0 32px 24px 0;
+    border-bottom: 1px solid var(--uxt-color-navy);
+}
+
+.uxt-hww .uxt-hww-way-head .uxt-h3 {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 0 !important;
+}
+
+/* "Start here": a label, not a button (no pill, no fill) */
+.uxt-hww .uxt-hww-tag {
+    padding: 2px 8px;
+    border: 1px solid var(--uxt-color-border);
+    border-radius: 4px;
+    font-family: var(--uxt-font-besley);
+    font-weight: 500;
+    font-size: 13px;
+    line-height: 1.6;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--uxt-color-navy);
+}
+
+.uxt-hww .uxt-hww-way-row dt {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+}
+
+.uxt-hww .uxt-hww-way-row dd {
+    margin: 0 !important;
+}
+
+.uxt-hww .uxt-hww-way-cta {
+    padding-top: 24px;
+}
+
+.uxt-hww .uxt-hww-ways-note {
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    margin-top: 48px;
+    padding: 24px 0;
     border-top: 1px solid var(--uxt-color-border);
     border-bottom: 1px solid var(--uxt-color-border);
 }
 
-.uxt-hww .uxt-hww-needs-item {
+.uxt-hww .uxt-hww-ways-note .uxt-p {
+    margin: 0 !important;
+}
+
+/* ---------- 5. NDA and IP ---------- */
+.uxt-hww .uxt-hww-trust-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    border-top: 1px solid var(--uxt-color-border);
+    border-bottom: 1px solid var(--uxt-color-border);
+}
+
+.uxt-hww .uxt-hww-trust-item {
     display: flex;
     flex-direction: column;
     align-items: flex-start;
@@ -212,20 +416,20 @@
     padding: 32px 32px 40px;
 }
 
-.uxt-hww .uxt-hww-needs-item:first-child {
+.uxt-hww .uxt-hww-trust-item:first-child {
     padding-left: 0;
 }
 
-.uxt-hww .uxt-hww-needs-item + .uxt-hww-needs-item {
+.uxt-hww .uxt-hww-trust-item + .uxt-hww-trust-item {
     border-left: 1px solid var(--uxt-color-border);
 }
 
-.uxt-hww .uxt-hww-needs-item .uxt-h3-sm,
-.uxt-hww .uxt-hww-needs-item .uxt-p {
+.uxt-hww .uxt-hww-trust-item .uxt-h3-sm,
+.uxt-hww .uxt-hww-trust-item .uxt-p {
     margin: 0 !important;
 }
 
-.uxt-hww .uxt-hww-needs-icon {
+.uxt-hww .uxt-hww-trust-icon {
     display: flex;
     align-items: center;
     justify-content: center;
@@ -237,109 +441,96 @@
     color: var(--uxt-color-navy);
 }
 
-.uxt-hww .uxt-hww-promise {
-    display: flex;
-    align-items: center;
-    gap: 32px;
-    padding: 32px 0;
-    border-bottom: 1px solid var(--uxt-color-border);
-    scroll-margin-top: 120px;
-}
-
-.uxt-hww .uxt-hww-promise-title {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    flex: 0 0 auto;
-    color: var(--uxt-color-navy);
-}
-
-.uxt-hww .uxt-hww-promise-list {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px 32px;
-    margin: 0;
-    padding: 0;
-    list-style: none;
-}
-
-.uxt-hww .uxt-hww-promise-list .uxt-p {
-    margin: 0 !important;
-}
-
-/* ---------- 4. The terms ---------- */
-.uxt-hww .uxt-hww-table-scroll {
-    overflow-x: auto;
-}
-
-.uxt-hww .uxt-hww-table {
-    width: 100%;
-    border-collapse: collapse;
-    font-variant-numeric: tabular-nums;
-}
-
-.uxt-hww .uxt-hww-table th,
-.uxt-hww .uxt-hww-table td {
-    padding: 24px 24px 24px 0;
-    text-align: left;
-    vertical-align: top;
-    border-bottom: 1px solid var(--uxt-color-border);
-}
-
-.uxt-hww .uxt-hww-table thead th {
-    padding-top: 0;
-    vertical-align: bottom;
-}
-
-.uxt-hww .uxt-hww-table thead th .uxt-h3-sm {
-    display: block;
-    margin: 0 !important;
-}
-
-.uxt-hww .uxt-hww-table thead th .uxt-accent {
-    display: block;
-    margin-bottom: 4px;
-}
-
-.uxt-hww .uxt-hww-table tbody th {
-    width: 22%;
-}
-
-.uxt-hww .uxt-hww-table td .uxt-p {
-    margin: 0 !important;
-}
-
-.uxt-hww .uxt-hww-terms-note {
-    display: grid;
-    grid-template-columns: 22% 1fr;
-    padding: 24px 0;
-    border-bottom: 1px solid var(--uxt-color-border);
-}
-
-.uxt-hww .uxt-hww-terms-note .uxt-p {
-    margin: 0 !important;
-}
-
 /* ---------- Responsive ---------- */
+@media (max-width: 1280px) {
+    .uxt-hww .uxt-hww-story-step {
+        grid-template-columns: 300px 48px 1fr;
+    }
+    .uxt-hww .uxt-hww-story-step:not(:last-child)::before {
+        left: 323px;
+    }
+}
+
 @media (max-width: 999px) {
+    /* Story: timeline on the left, title above the card */
+    .uxt-hww .uxt-hww-story-step {
+        grid-template-columns: 32px 1fr;
+        row-gap: 16px;
+    }
+    .uxt-hww .uxt-hww-story-dot {
+        grid-column: 1;
+        grid-row: 1;
+        justify-self: start;
+    }
+    .uxt-hww .uxt-hww-story-title,
+    .uxt-hww .uxt-hww-story-card {
+        grid-column: 2;
+    }
+    .uxt-hww .uxt-hww-story-title {
+        grid-row: 1;
+        padding-right: 0;
+    }
+    .uxt-hww .uxt-hww-story-step:not(:last-child)::before {
+        left: 5px;
+    }
     .uxt-hww .uxt-hww-report-grid {
         grid-template-columns: 1fr;
         gap: 48px;
     }
-    .uxt-hww .uxt-hww-needs-grid {
-        grid-template-columns: 1fr 1fr;
-    }
-    .uxt-hww .uxt-hww-needs-item:nth-child(3) {
-        padding-left: 0;
-        border-left: 0;
-    }
-    .uxt-hww .uxt-hww-needs-item:nth-child(n+3) {
-        border-top: 1px solid var(--uxt-color-border);
-    }
-    .uxt-hww .uxt-hww-promise {
+    /* Ways: one card per way, its own labels shown */
+    .uxt-hww .uxt-hww-ways-grid {
+        display: flex;
         flex-direction: column;
-        align-items: flex-start;
-        gap: 16px;
+        gap: 24px;
+    }
+    .uxt-hww .uxt-hww-ways-labels {
+        display: none;
+    }
+    .uxt-hww .uxt-hww-way {
+        display: block;
+        padding: 24px;
+        border: 1px solid var(--uxt-color-border);
+        border-radius: 8px;
+    }
+    .uxt-hww .uxt-hww-way-rows {
+        display: block;
+        margin: 0;
+    }
+    .uxt-hww .uxt-hww-way-head {
+        padding: 0 0 16px;
+    }
+    .uxt-hww .uxt-hww-way-row {
+        padding: 16px 0;
+    }
+    .uxt-hww .uxt-hww-way-row:first-child {
+        border-top: 0;
+    }
+    .uxt-hww .uxt-hww-way-row dt {
+        position: static;
+        width: auto;
+        height: auto;
+        overflow: visible;
+        clip: auto;
+        display: block;
+        margin-bottom: 4px;
+    }
+    .uxt-hww .uxt-hww-way-cta {
+        padding: 16px 0 0;
+    }
+    .uxt-hww .uxt-hww-ways-note {
+        grid-template-columns: 1fr;
+        gap: 8px;
+        margin-top: 32px;
+    }
+    .uxt-hww .uxt-hww-trust-grid {
+        grid-template-columns: 1fr;
+    }
+    .uxt-hww .uxt-hww-trust-item {
+        padding: 24px 0 32px;
+    }
+    .uxt-hww .uxt-hww-trust-item + .uxt-hww-trust-item {
+        border-left: 0;
+        border-top: 1px solid var(--uxt-color-border);
     }
 }
 
@@ -349,6 +540,16 @@
     }
     .uxt-hww .uxt-hww-center {
         margin-top: 40px;
+    }
+    .uxt-hww .uxt-hww-story-card {
+        padding: 24px;
+    }
+    .uxt-hww .uxt-hww-story-label {
+        font-size: 22px !important;
+    }
+    .uxt-hww .uxt-hww-story-split {
+        grid-template-columns: 1fr;
+        gap: 16px;
     }
     .uxt-hww .uxt-hww-report-card {
         padding: 24px;
@@ -362,37 +563,6 @@
     .uxt-hww .uxt-hww-report-arrow {
         width: 24px;
         margin-bottom: 16px;
-    }
-    .uxt-hww .uxt-hww-needs-grid {
-        grid-template-columns: 1fr;
-    }
-    .uxt-hww .uxt-hww-needs-item,
-    .uxt-hww .uxt-hww-needs-item:nth-child(3) {
-        padding: 24px 0 32px;
-        border-left: 0;
-    }
-    .uxt-hww .uxt-hww-needs-item + .uxt-hww-needs-item {
-        border-left: 0;
-        border-top: 1px solid var(--uxt-color-border);
-    }
-    .uxt-hww .uxt-hww-promise-list {
-        flex-direction: column;
-    }
-    /* Table: scrolls inside its own box, the row labels stay fixed */
-    .uxt-hww .uxt-hww-table {
-        min-width: 640px;
-    }
-    .uxt-hww .uxt-hww-table tbody th,
-    .uxt-hww .uxt-hww-table thead th:first-child {
-        position: sticky;
-        left: 0;
-        z-index: 1;
-        width: 120px;
-        background: #ffffff;
-    }
-    .uxt-hww .uxt-hww-terms-note {
-        grid-template-columns: 1fr;
-        gap: 8px;
     }
 }
 
