@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 3.2.5 · 30 Nov 2026
+
+Contact page hero: taller dark gradient at the same hero height. The homepage stops move down (navy at 38%, slate at 68%, cream at 96%, white at 100%), so the dark reaches further behind the route cards.
+
 ## 3.2.4 · 30 Nov 2026
 
 Contact page, Where to find us: the local time now shows when hovering anywhere on an office (clock, zone, city, address, link), not only the city name, and when its View on Map link has keyboard focus.

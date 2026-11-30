@@ -31,6 +31,13 @@
     padding: 100px 0 210px;
 }
 
+/* Taller dark fade, same hero height: the homepage gradient's stops move
+   down so the navy reaches further and turns white at the very bottom
+   (homepage: 29.47%, 55.85%, 90.38%, 97.26%) */
+.uxt-contact .uxt-hero.uxt-contact-hero {
+    background: linear-gradient(180deg, #0d1315 0%, rgba(10, 27, 51, 0.9) 38%, #5c6d85 68%, #fffdf7 96%, #ffffff 100%);
+}
+
 .uxt-contact .uxt-contact-hero .uxt-subheading {
     margin-bottom: 24px !important;
 }
