@@ -40,6 +40,9 @@ Icons: `<!-- @icon name size="32" class="uxt-…" -->` inlines a Phosphor Light 
 | `faq.html` | FAQ, two columns | `.uxt-home` | `uxt-faq-col`, `uxt-faq-item` (use `elements/faq-item.html`) |
 | `capabilities.html` | Sticky tabs + stacked capability cards | `.uxt-wwd` only | `uxt-cap-tab`, `uxt-cap-card`. Needs `capabilities-script.html` once at the end of the page |
 | `why.html` | Why choose UXTeam, four icon columns | `.uxt-wwd` only | `uxt-why-item`, `uxt-why-icon` |
+| `hww-report.html` | How we report: numbered rows + a number-led report card, on Warm Glow, closing Primary (PART T) | `.uxt-hww` only | `uxt-hww-report-step`, `uxt-hww-report-card`, `uxt-hww-report-value` (+ `is-before`), `uxt-hww-center` |
+| `hww-needs.html` | Expectations row: four columns, 56px tint icon tile, title, one or two lines; closing NDA and IP row (PART T) | `.uxt-hww` only | `uxt-hww-needs-item`, `uxt-hww-needs-icon`, `uxt-hww-promise` |
+| `hww-terms.html` | Comparison table for the three ways to work, pricing notes row; scrolls on mobile with fixed row labels (PART T) | `.uxt-hww` only | `uxt-hww-table`, `uxt-hww-terms-note` |
 
 A section that works only inside `.uxt-wwd` or `.uxt-about` is used on another page only after its styles move to a shared PART (CSS-GUIDE 5.4).
 
@@ -55,4 +58,4 @@ A section that works only inside `.uxt-wwd` or `.uxt-about` is used on another p
 
 ## Not built as uxt- yet
 
-Listing, case study, article and light heroes, the detail page kit, numbers band, expectations row, topic tiles, service row with scene, mini scenes, filter chips. Their designs and the old markup are in `legacy/` (old field list: `legacy/docs/COMPONENTS.md`). Each is built as a partial with a new PART the first time a page needs it (LLM.md section 14).
+Listing, case study, article and light heroes, the detail page kit, numbers band, topic tiles, service row with scene, mini scenes, filter chips. Their designs and the old markup are in `legacy/` (old field list: `legacy/docs/COMPONENTS.md`). Each is built as a partial with a new PART the first time a page needs it (LLM.md section 14).

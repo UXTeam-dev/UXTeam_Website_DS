@@ -1,0 +1,342 @@
+/* =====================================================================
+   PART T | HOW WE WORK PAGE  (Figma: not designed yet, built from the rules in LLM.md 13.8, 13.10 and the expectations row 2638:22316)
+   HTML: src/pages/how-we-work.html, wrapped in
+         <div class="uxt-home uxt-hww">
+         Sections: src/partials/sections/hww-report.html,
+         hww-needs.html, hww-terms.html
+   Scope: .uxt-hww
+   Reuses the homepage styles (hero, logos, steps, ways to work, FAQ,
+   Part C). This part adds only what is new on this page:
+     1. Section intro line under the H2
+     2. How we report (Warm Glow band, numbered rows, report card)
+     3. What we need from you (expectations row, NDA and IP row)
+     4. The terms (comparison table, pricing notes row)
+   ===================================================================== */
+
+/* ---------- 1. Shared on this page ---------- */
+.uxt-hww .uxt-heading {
+    margin-bottom: 64px;
+}
+
+.uxt-hww .uxt-heading > .uxt-p {
+    max-width: 760px;
+    text-wrap: balance;
+    margin: 6px auto 0 !important;
+}
+
+.uxt-hww .uxt-hww-center {
+    display: flex;
+    justify-content: center;
+    margin-top: 64px;
+}
+
+.uxt-hww .uxt-hww-placeholder {
+    color: var(--uxt-color-border) !important;
+}
+
+/* Anchored sections (linked from other pages) clear the header */
+.uxt-hww .uxt-hww-report,
+.uxt-hww .uxt-hww-needs,
+.uxt-hww .uxt-hww-terms {
+    scroll-margin-top: 90px;
+}
+
+/* ---------- 2. How we report ---------- */
+.uxt-hww .uxt-hww-report {
+    background: radial-gradient(1376px 747px at 50% 100%, #ffecbc 0%, #edfdff 42.79%, #ffffff 100%);
+}
+
+.uxt-hww .uxt-hww-report-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    align-items: start;
+}
+
+.uxt-hww .uxt-hww-report-steps {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    border-top: 1px solid var(--uxt-color-border);
+}
+
+.uxt-hww .uxt-hww-report-step {
+    display: grid;
+    grid-template-columns: 64px 1fr;
+    gap: 16px;
+    padding: 24px 0;
+    border-bottom: 1px solid var(--uxt-color-border);
+}
+
+.uxt-hww .uxt-hww-report-step .uxt-h3-sm {
+    margin: 0 0 8px !important;
+}
+
+.uxt-hww .uxt-hww-report-step .uxt-p {
+    margin: 0 !important;
+}
+
+.uxt-hww .uxt-hww-report-note {
+    margin: 20px 0 0 !important;
+}
+
+.uxt-hww .uxt-hww-report-card {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    padding: 40px;
+    background: #ffffff;
+    border: 1px solid var(--uxt-color-border);
+    border-radius: 8px;
+}
+
+.uxt-hww .uxt-hww-report-metric {
+    padding-top: 24px;
+    border-top: 1px solid var(--uxt-color-border);
+}
+
+.uxt-hww .uxt-hww-report-metric .uxt-label {
+    display: block;
+    margin-bottom: 12px;
+    color: var(--uxt-color-body);
+}
+
+.uxt-hww .uxt-hww-report-values {
+    display: flex;
+    align-items: flex-end;
+    gap: 24px;
+}
+
+.uxt-hww .uxt-hww-report-value .uxt-p {
+    margin: 0 !important;
+}
+
+.uxt-hww .uxt-hww-report-value .uxt-stat-num {
+    margin: 0 !important;
+}
+
+.uxt-hww .uxt-hww-report-value.is-before .uxt-stat-num {
+    opacity: 0.55;
+}
+
+.uxt-hww .uxt-hww-report-arrow {
+    flex: 0 0 auto;
+    width: 40px;
+    height: 24px;
+    margin-bottom: 24px;
+    color: var(--uxt-color-border);
+}
+
+.uxt-hww .uxt-hww-report-meta {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 8px 24px;
+    margin: 0;
+    padding-top: 24px;
+    border-top: 1px solid var(--uxt-color-border);
+}
+
+.uxt-hww .uxt-hww-report-meta dt,
+.uxt-hww .uxt-hww-report-meta dd {
+    margin: 0;
+}
+
+/* ---------- 3. What we need from you ---------- */
+.uxt-hww .uxt-hww-needs-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    border-top: 1px solid var(--uxt-color-border);
+    border-bottom: 1px solid var(--uxt-color-border);
+}
+
+.uxt-hww .uxt-hww-needs-item {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+    padding: 32px 32px 40px;
+}
+
+.uxt-hww .uxt-hww-needs-item:first-child {
+    padding-left: 0;
+}
+
+.uxt-hww .uxt-hww-needs-item + .uxt-hww-needs-item {
+    border-left: 1px solid var(--uxt-color-border);
+}
+
+.uxt-hww .uxt-hww-needs-item .uxt-h3-sm,
+.uxt-hww .uxt-hww-needs-item .uxt-p {
+    margin: 0 !important;
+}
+
+.uxt-hww .uxt-hww-needs-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 56px;
+    height: 56px;
+    border-radius: 8px;
+    /* G6 icon tint, made from the G4 pair (Aqua, Peach) in the palette */
+    background: linear-gradient(135deg, rgba(169, 251, 255, 0.75) 0%, rgba(254, 223, 186, 0.75) 100%);
+    color: var(--uxt-color-navy);
+}
+
+.uxt-hww .uxt-hww-promise {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+    padding: 32px 0;
+    border-bottom: 1px solid var(--uxt-color-border);
+    scroll-margin-top: 120px;
+}
+
+.uxt-hww .uxt-hww-promise-title {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex: 0 0 auto;
+    color: var(--uxt-color-navy);
+}
+
+.uxt-hww .uxt-hww-promise-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 32px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.uxt-hww .uxt-hww-promise-list .uxt-p {
+    margin: 0 !important;
+}
+
+/* ---------- 4. The terms ---------- */
+.uxt-hww .uxt-hww-table-scroll {
+    overflow-x: auto;
+}
+
+.uxt-hww .uxt-hww-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-variant-numeric: tabular-nums;
+}
+
+.uxt-hww .uxt-hww-table th,
+.uxt-hww .uxt-hww-table td {
+    padding: 24px 24px 24px 0;
+    text-align: left;
+    vertical-align: top;
+    border-bottom: 1px solid var(--uxt-color-border);
+}
+
+.uxt-hww .uxt-hww-table thead th {
+    padding-top: 0;
+    vertical-align: bottom;
+}
+
+.uxt-hww .uxt-hww-table thead th .uxt-h3-sm {
+    display: block;
+    margin: 0 !important;
+}
+
+.uxt-hww .uxt-hww-table thead th .uxt-accent {
+    display: block;
+    margin-bottom: 4px;
+}
+
+.uxt-hww .uxt-hww-table tbody th {
+    width: 22%;
+}
+
+.uxt-hww .uxt-hww-table td .uxt-p {
+    margin: 0 !important;
+}
+
+.uxt-hww .uxt-hww-terms-note {
+    display: grid;
+    grid-template-columns: 22% 1fr;
+    padding: 24px 0;
+    border-bottom: 1px solid var(--uxt-color-border);
+}
+
+.uxt-hww .uxt-hww-terms-note .uxt-p {
+    margin: 0 !important;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 999px) {
+    .uxt-hww .uxt-hww-report-grid {
+        grid-template-columns: 1fr;
+        gap: 48px;
+    }
+    .uxt-hww .uxt-hww-needs-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+    .uxt-hww .uxt-hww-needs-item:nth-child(3) {
+        padding-left: 0;
+        border-left: 0;
+    }
+    .uxt-hww .uxt-hww-needs-item:nth-child(n+3) {
+        border-top: 1px solid var(--uxt-color-border);
+    }
+    .uxt-hww .uxt-hww-promise {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+    }
+}
+
+@media (max-width: 767px) {
+    .uxt-hww .uxt-heading {
+        margin-bottom: 40px;
+    }
+    .uxt-hww .uxt-hww-center {
+        margin-top: 40px;
+    }
+    .uxt-hww .uxt-hww-report-card {
+        padding: 24px;
+    }
+    .uxt-hww .uxt-hww-report-step {
+        grid-template-columns: 40px 1fr;
+    }
+    .uxt-hww .uxt-hww-report-values {
+        gap: 12px;
+    }
+    .uxt-hww .uxt-hww-report-arrow {
+        width: 24px;
+        margin-bottom: 16px;
+    }
+    .uxt-hww .uxt-hww-needs-grid {
+        grid-template-columns: 1fr;
+    }
+    .uxt-hww .uxt-hww-needs-item,
+    .uxt-hww .uxt-hww-needs-item:nth-child(3) {
+        padding: 24px 0 32px;
+        border-left: 0;
+    }
+    .uxt-hww .uxt-hww-needs-item + .uxt-hww-needs-item {
+        border-left: 0;
+        border-top: 1px solid var(--uxt-color-border);
+    }
+    .uxt-hww .uxt-hww-promise-list {
+        flex-direction: column;
+    }
+    /* Table: scrolls inside its own box, the row labels stay fixed */
+    .uxt-hww .uxt-hww-table {
+        min-width: 640px;
+    }
+    .uxt-hww .uxt-hww-table tbody th,
+    .uxt-hww .uxt-hww-table thead th:first-child {
+        position: sticky;
+        left: 0;
+        z-index: 1;
+        width: 120px;
+        background: #ffffff;
+    }
+    .uxt-hww .uxt-hww-terms-note {
+        grid-template-columns: 1fr;
+        gap: 8px;
+    }
+}

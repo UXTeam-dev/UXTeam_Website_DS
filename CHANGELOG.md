@@ -2,6 +2,16 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.1.0 · 30 Nov 2026
+
+**New page: How we work** (`src/pages/how-we-work.html`, wrapper `uxt-home uxt-hww`). Job: show the process and the terms so booking a call feels low-risk. Main action: Book a Discovery Call.
+- Sections: display hero + logo strip; Our process (approved steps, unchanged); How we report (new, High, Warm Glow, VORO numbers as a report card); What we need from you with an NDA and IP row (new, expectations row); Ways to work (approved section, labels Audit, Project, Partnership per the brand guide); The terms (new comparison table: length, minimum term, pricing, how it starts, pricing notes); FAQ (approved heading and two groups, new answers).
+- New partials: `sections/hww-report.html`, `hww-needs.html`, `hww-terms.html`. Anchors for links from other pages: `#process`, `#reporting`, `#what-we-need`, `#nda-ip`, `#ways-to-work`, `#terms`, `#faq`.
+- **PART T (new, scope `.uxt-hww`):** `src/css/parts/part-t-how-we-work.css`, imported in `uxteam-site-additions.css`. Registry regenerated.
+- Open items for Chintan (VORO use on this page, report cadence, partnership terms and pricing, audit fee credit) listed in `docs/OPEN-ITEMS.md`. COMPONENTS updated.
+
+Handover: `dist/wordpress/how-we-work.html` and `dist/css/uxteam-site-additions.css` (PART S and PART T). Not for publishing until the `[confirm …]` placeholders are resolved.
+
 ## 2.0.0 · 25 Nov 2026
 
 **The repo now uses the developers' class system (`uxt-`), the same CSS that runs on new.ux.team.** Pages built here paste into a Salient Raw HTML element as they are, with no `<style>` block to remove.

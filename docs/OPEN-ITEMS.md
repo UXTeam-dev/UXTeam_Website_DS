@@ -23,6 +23,20 @@ Things that are placeholders, pending a decision, or waiting for a file. Remove 
 | LinkedIn URLs for people | Story and author links | Links point to `#` |
 | Real links for cards | `href` on cards and buttons | Links point to `#` |
 
+## How we work page (`src/pages/how-we-work.html`), to confirm with Chintan
+
+Visible `[confirm …]` placeholders on the page. None may go live.
+- VORO numbers on this page (the brand guide lists case study, homepage and industry page only). Fallback: label the report card "Illustrative" with no client data.
+- How often clients get a report.
+- "One decision-maker" as a requirement.
+- Audit minimum term ("None. One audit, one report").
+- How partnerships are priced, and how a partnership starts.
+- Whether a standalone audit fee counts toward a later project.
+- What we say when the agreed metric does not move.
+- Ways to work labels: this page uses Audit, Project, Partnership (brand guide). The homepage section still says "Fixed-Cost Project" and "Retainership": raise with the developers.
+- The What we do FAQ ("How do you price?") mentions "team extension", which reads as a fourth way to work.
+- PART T (`part-t-how-we-work.css`) to agree with the developers. The page has no Figma design yet.
+
 ## Placeholder copy (as in Figma)
 
 - FAQ answers: only "Can you share results and client work?" (homepage) and "What is UXTeam?" (About) have answers. The rest show the Figma placeholder "Add answer here."
@@ -34,8 +48,8 @@ Things that are placeholders, pending a decision, or waiting for a file. Remove 
 Each is built as a partial with a new PART the first time a page needs it (LLM.md section 14, CSS-GUIDE section 5). Their designs live in Figma and in `legacy/` (the old ux- system).
 
 - Listing, case study, article and light heroes; the detail page kit (TOC rail, content blocks, related row); filter chips.
-- From the Figma Graphics board (`2638:6786`): service row with scene, mini scene row, expectations row, numbers band, topic tiles, icon tiles. Old versions in `legacy/src/demos/ux-audit.html`.
-- A CTA band for mid-page prompts with an action (LLM.md 13.9) and a comparison table section (LLM.md 13.8).
+- From the Figma Graphics board (`2638:6786`): service row with scene, mini scene row, numbers band, topic tiles, icon tiles. Old versions in `legacy/src/demos/ux-audit.html`.
+- A CTA band for mid-page prompts with an action (LLM.md 13.9). The comparison table (LLM.md 13.8) is built for How we work (`hww-terms.html`), scoped to `.uxt-hww` until a second page needs it.
 - Pages from the old system still to convert: Success Stories listing and detail, Insights listing and article, About (waiting for the developers' markup), the UX Audit demo, the B2B SaaS and AI industry page.
 
 ## Images
