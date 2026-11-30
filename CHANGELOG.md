@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 3.2.2 · 30 Nov 2026
+
+Contact page, Where to find us: "View on Map" uses the diagonal arrow (`uxt-button-diagonal`), as it opens Google Maps in a new tab; the "Locations" eyebrow line is sky blue on the dark band.
+
 ## 3.2.1 · 30 Nov 2026
 
 Contact page, Other ways to talk to us: 24px (was 32px) between "Write to us" and the form card, and between "Reach us on social" and the social cards.
