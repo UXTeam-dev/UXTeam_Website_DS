@@ -2,6 +2,13 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.3.0 · 30 Nov 2026
+
+How we work, written for every B2B prospect (product, platform or website, existing or new):
+- Hero eyebrow "How We Work"; sub covers improving a product or building something new.
+- The story: Audit and Evidence merged into **Discover** (UX audit if the product exists, market and user research if it is new). Steps are now Discover, Define, Design, Build, Measure, with copy that no longer assumes ecommerce, web traffic or buyers only. New intro line.
+- Report rows, ways to work cells ("audit or research", product and data access) and FAQ generalized; new FAQ "Can you help if we're building from scratch?".
+
 ## 2.2.0 · 30 Nov 2026
 
 How we work, reworked from the person's two section designs:

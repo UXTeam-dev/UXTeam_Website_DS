@@ -28,6 +28,7 @@ Things that are placeholders, pending a decision, or waiting for a file. Remove 
 Visible `[confirm …]` placeholders on the page. None may go live.
 - VORO numbers on this page (the brand guide lists case study, homepage and industry page only). Fallback: label the report card "Illustrative" with no client data.
 - Whether a standalone audit fee counts toward a later project (FAQ).
+- New for builds from scratch: the project opens with market and user research instead of an audit (the brand guide says every project opens with a small audit).
 - New facts from the supplied section copy, to sign off: projects have no minimum term; partnerships run month by month on a monthly fee with a monthly priority call and a monthly report; the metric is agreed in writing; the standalone UXAudit "goes deeper" than the project audit.
 - This page replaces the approved process and ways to work sections with "The story" and "Three ways to work with us", at the person's request. Labels: Audit, Project, Partnership. The homepage still says "Fixed-Cost Project" and "Retainership": raise with the developers.
 - "Start with an audit" links to `#` until the UXAudit page exists.
