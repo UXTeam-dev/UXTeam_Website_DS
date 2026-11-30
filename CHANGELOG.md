@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.12.1 · 30 Nov 2026
+
+- How we work, Impact: heading back to the approved "Outcomes we've delivered"; the intro line is removed (the cards say "after launch", not how each result was measured). The eyebrow stays "Impact".
+
 ## 2.12.0 · 30 Nov 2026
 
 - How we work, Impact: the two outcome cards are now exactly the homepage's (same titles, 4.0% to 5.4%, "after launch", images and links), at the person's request. Only the section header differs: "Impact", "What the work changed" and the intro line.
