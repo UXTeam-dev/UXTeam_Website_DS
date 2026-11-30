@@ -165,7 +165,8 @@
     "PART C",
     "PART D",
     "PART M",
-    "PART R"
+    "PART R",
+    "PART T (new)"
    ],
    "scope": "global",
    "scopes": [],
@@ -3902,7 +3903,7 @@
    ],
    "scope": "global",
    "scopes": [],
-   "example": ".uxt-hww .uxt-heading",
+   "example": ".uxt-hww",
    "usedIn": [
     "pages/how-we-work.html"
    ]
@@ -3918,7 +3919,6 @@
    ],
    "example": ".uxt-hww .uxt-hww-center",
    "usedIn": [
-    "partials/sections/hww-report.html",
     "partials/sections/hww-ways.html"
    ]
   },
@@ -4214,7 +4214,7 @@
     "partials/sections/hww-report.html"
    ]
   },
-  "uxt-hww-report-meta": {
+  "uxt-hww-report-sub": {
    "kind": "styled",
    "sources": [
     "PART T (new)"
@@ -4223,7 +4223,7 @@
    "scopes": [
     ".uxt-hww"
    ],
-   "example": ".uxt-hww .uxt-hww-report-meta",
+   "example": ".uxt-hww .uxt-hww-report-sub",
    "usedIn": [
     "partials/sections/hww-report.html"
    ]
@@ -4461,7 +4461,7 @@
    "scopes": [
     ".uxt-hww"
    ],
-   "example": ".uxt-hww .uxt-hww-way .uxt-hww-way-head",
+   "example": ".uxt-hww .uxt-hww-way.is-featured .uxt-hww-way-head",
    "usedIn": [
     "partials/sections/hww-ways.html"
    ]
@@ -4475,7 +4475,7 @@
    "scopes": [
     ".uxt-hww"
    ],
-   "example": ".uxt-hww .uxt-hww-tag",
+   "example": ".uxt-hww .uxt-hww-way.is-featured .uxt-hww-way-head .uxt-hww-tag",
    "usedIn": [
     "partials/sections/hww-report.html",
     "partials/sections/hww-ways.html"

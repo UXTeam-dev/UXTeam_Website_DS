@@ -451,11 +451,12 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 | `is-before` | inside `.uxt-hww` | partials/sections/hww-report.html |
 | `is-featured` | inside `.uxt-hww` | partials/sections/hww-ways.html |
 | `is-get` | inside `.uxt-hww` | partials/sections/hww-story.html |
+| `uxt-accent` | anywhere | global/footer-global.html, pages/homepage.html, pages/how-we-work.html +13 |
 | `uxt-h3` | anywhere | pages/homepage.html, pages/what-we-do.html, partials/sections/approach-stats.html +8 |
 | `uxt-h3-sm` | anywhere | pages/homepage.html, pages/how-we-work.html, pages/what-we-do.html +9 |
 | `uxt-heading` | anywhere | global/footer-global.html, pages/homepage.html, pages/how-we-work.html +14 |
 | `uxt-hww` | anywhere | pages/how-we-work.html |
-| `uxt-hww-center` | inside `.uxt-hww` | partials/sections/hww-report.html, partials/sections/hww-ways.html |
+| `uxt-hww-center` | inside `.uxt-hww` | partials/sections/hww-ways.html |
 | `uxt-hww-placeholder` | inside `.uxt-hww` | not used yet |
 | `uxt-hww-report` | inside `.uxt-hww` | partials/sections/hww-report.html |
 | `uxt-hww-report-arrow` | inside `.uxt-hww` | partials/sections/hww-report.html |
@@ -467,10 +468,10 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 | `uxt-hww-report-foot` | inside `.uxt-hww` | partials/sections/hww-report.html |
 | `uxt-hww-report-head` | inside `.uxt-hww` | partials/sections/hww-report.html |
 | `uxt-hww-report-icon` | inside `.uxt-hww` | partials/sections/hww-report.html |
-| `uxt-hww-report-meta` | inside `.uxt-hww` | partials/sections/hww-report.html |
 | `uxt-hww-report-metric` | inside `.uxt-hww` | partials/sections/hww-report.html |
 | `uxt-hww-report-step` | inside `.uxt-hww` | partials/sections/hww-report.html |
 | `uxt-hww-report-steps` | inside `.uxt-hww` | partials/sections/hww-report.html |
+| `uxt-hww-report-sub` | inside `.uxt-hww` | partials/sections/hww-report.html |
 | `uxt-hww-report-top` | inside `.uxt-hww` | partials/sections/hww-report.html |
 | `uxt-hww-report-value` | inside `.uxt-hww` | partials/sections/hww-report.html |
 | `uxt-hww-report-values` | inside `.uxt-hww` | partials/sections/hww-report.html |

@@ -70,6 +70,12 @@
    ===================================================================== */
 
 /* ---------- 1. Shared on this page ---------- */
+/* Result green: the outcome card's green pair (Part C, #1dac78 and #063d3f)
+   mixed so text passes 4.5:1 on white. #1dac78 alone is 2.9:1. */
+.uxt-hww {
+    --uxt-hww-green: color-mix(in srgb, #1dac78 62%, #063d3f);
+}
+
 .uxt-hww .uxt-heading {
     margin-bottom: 64px;
 }
@@ -157,7 +163,8 @@
 }
 
 .uxt-hww .uxt-hww-story-num {
-    font-size: 16px !important;
+    font-size: 24px !important;
+    line-height: 1.3 !important;
     color: var(--uxt-color-border) !important;
 }
 
@@ -189,7 +196,19 @@
 }
 
 .uxt-hww .uxt-hww-story-col.is-get {
-    border-top-color: var(--uxt-color-navy);
+    padding: 14px 16px 16px;
+    border-top: 2px solid var(--uxt-color-navy);
+    border-radius: 0 0 6px 6px;
+    background: #f2f3f8;
+}
+
+.uxt-hww .uxt-hww-story-col.is-get dt,
+.uxt-hww .uxt-hww-story-col.is-get dd {
+    color: var(--uxt-color-navy) !important;
+}
+
+.uxt-hww .uxt-hww-story-col.is-get dd {
+    font-weight: 600 !important;
 }
 
 .uxt-hww .uxt-hww-story-col dt {
@@ -219,13 +238,19 @@
 .uxt-hww .uxt-hww-report-step {
     display: flex;
     flex-direction: column;
-    gap: 12px;
-    padding-top: 24px;
-    border-top: 1px solid var(--uxt-color-border);
+    align-items: flex-start;
+    gap: 16px;
 }
 
 .uxt-hww .uxt-hww-report-icon {
     display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 56px;
+    height: 56px;
+    border-radius: 8px;
+    /* G6 icon tint, made from the G4 pair (Aqua, Peach) in the palette */
+    background: linear-gradient(135deg, rgba(169, 251, 255, 0.75) 0%, rgba(254, 223, 186, 0.75) 100%);
     color: var(--uxt-color-navy);
 }
 
@@ -237,7 +262,8 @@
 /* The KPI report: landscape, the section's focal point */
 .uxt-hww .uxt-hww-report-card {
     background: #ffffff;
-    border: 1px solid var(--uxt-color-navy);
+    /* Dashed: reads as a sample, not a real client report */
+    border: 1px dashed var(--uxt-color-navy);
     border-radius: 8px;
     overflow: hidden;
 }
@@ -263,19 +289,9 @@
     margin: 0 !important;
 }
 
-.uxt-hww .uxt-hww-report-meta {
-    display: flex;
-    gap: 32px;
-    margin: 0;
-}
-
-.uxt-hww .uxt-hww-report-meta dt {
-    font-size: 15px !important;
-    line-height: 1.4 !important;
-}
-
-.uxt-hww .uxt-hww-report-meta dd {
+.uxt-hww .uxt-hww-report-sub {
     margin: 0 !important;
+    text-align: right;
 }
 
 .uxt-hww .uxt-hww-report-body {
@@ -329,6 +345,7 @@
 .uxt-hww .uxt-hww-report-value:not(.is-before) .uxt-stat-num {
     font-size: 72px !important;
     line-height: 1.1 !important;
+    color: var(--uxt-hww-green) !important;
 }
 
 .uxt-hww .uxt-hww-report-arrow {
@@ -346,7 +363,7 @@
     gap: 8px;
     margin: 8px 0 0 !important;
     font-weight: 600 !important;
-    color: var(--uxt-color-navy) !important;
+    color: var(--uxt-hww-green) !important;
 }
 
 .uxt-hww .uxt-hww-report-findings {
@@ -409,8 +426,24 @@
 /* The highlighted column (Audit): a Mist panel with a Navy outline, radius 8 */
 .uxt-hww .uxt-hww-way.is-featured {
     background: #f2f3f8;
-    border: 1px solid var(--uxt-color-navy);
     border-radius: 8px;
+    overflow: hidden;
+}
+
+/* Its header is the dark Deep Navy gradient, with white text */
+.uxt-hww .uxt-hww-way.is-featured .uxt-hww-way-head {
+    background: linear-gradient(180deg, #0d1315 0%, rgba(10, 27, 51, 0.9) 98.24%);
+    border-bottom: 0;
+}
+
+.uxt-hww .uxt-hww-way.is-featured .uxt-hww-way-head .uxt-accent,
+.uxt-hww .uxt-hww-way.is-featured .uxt-hww-way-head .uxt-h3 {
+    color: #ffffff !important;
+}
+
+.uxt-hww .uxt-hww-way.is-featured .uxt-hww-way-head .uxt-hww-tag {
+    border-color: rgba(255, 255, 255, 0.6);
+    color: #ffffff;
 }
 
 /* Every way column gets the same inner spacing, so text never meets the outline */
@@ -496,8 +529,6 @@
     flex-direction: column;
     align-items: flex-start;
     gap: 16px;
-    padding-top: 28px;
-    border-top: 1px solid var(--uxt-color-border);
 }
 
 .uxt-hww .uxt-hww-trust-item .uxt-h3-sm {
@@ -602,9 +633,15 @@
         display: block;
         margin-bottom: 4px;
     }
-    .uxt-hww .uxt-hww-way .uxt-hww-way-head,
-    .uxt-hww .uxt-hww-way.is-featured .uxt-hww-way-head {
+    .uxt-hww .uxt-hww-way .uxt-hww-way-head {
         padding: 0 0 16px;
+    }
+    .uxt-hww .uxt-hww-way.is-featured {
+        border-color: transparent;
+    }
+    .uxt-hww .uxt-hww-way.is-featured .uxt-hww-way-head {
+        margin: -24px -24px 8px;
+        padding: 24px;
     }
     .uxt-hww .uxt-hww-way .uxt-hww-way-row {
         padding-left: 0;
@@ -630,7 +667,8 @@
     .uxt-hww .uxt-hww-story-card {
         padding: 24px;
     }
-    .uxt-hww .uxt-hww-story-label {
+    .uxt-hww .uxt-hww-story-label,
+    .uxt-hww .uxt-hww-story-num {
         font-size: 22px !important;
     }
     .uxt-hww .uxt-hww-story-split {
@@ -664,9 +702,8 @@
     .uxt-hww .uxt-hww-report-values {
         column-gap: 12px;
     }
-    .uxt-hww .uxt-hww-report-meta {
-        flex-direction: column;
-        gap: 8px;
+    .uxt-hww .uxt-hww-report-sub {
+        text-align: left;
     }
     .uxt-hww .uxt-hww-report-arrow {
         width: 24px;

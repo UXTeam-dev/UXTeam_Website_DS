@@ -2,6 +2,14 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.7.0 · 30 Nov 2026
+
+How we work:
+- **The story:** step numbers now match the step name size (Besley 24); "You get" is highlighted (Mist panel, 2px Navy rule, Navy semibold text).
+- **How we report:** the four points have tint icon tiles and no top hairlines; the KPI report has a dashed outline (reads as a sample), a single plain subline instead of three facts, and the result and lift in green. The green is the outcome card's pair (#1dac78 with #063d3f) mixed with `color-mix` to pass 4.5:1 on white. The section's button is removed.
+- **Three ways to work:** the Audit column follows the supplied design: a Deep Navy gradient header with white text, a Mist body, no outline.
+- **How we treat every engagement:** top hairlines removed.
+
 ## 2.6.0 · 30 Nov 2026
 
 How we work:
