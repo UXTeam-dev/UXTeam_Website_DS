@@ -5483,7 +5483,7 @@
     "pages/contact.html"
    ]
   },
-  "uxt-contact-connect-grid": {
+  "uxt-contact-desk": {
    "kind": "styled",
    "sources": [
     "PART W (new)"
@@ -5492,12 +5492,12 @@
    "scopes": [
     ".uxt-contact"
    ],
-   "example": ".uxt-contact .uxt-contact-connect-grid",
+   "example": ".uxt-contact .uxt-contact-desk",
    "usedIn": [
     "pages/contact.html"
    ]
   },
-  "uxt-contact-connect-col": {
+  "uxt-contact-desk-form": {
    "kind": "styled",
    "sources": [
     "PART W (new)"
@@ -5506,12 +5506,12 @@
    "scopes": [
     ".uxt-contact"
    ],
-   "example": ".uxt-contact .uxt-contact-connect-col",
+   "example": ".uxt-contact .uxt-contact-desk-form",
    "usedIn": [
     "pages/contact.html"
    ]
   },
-  "uxt-contact-connect-title": {
+  "uxt-contact-desk-direct": {
    "kind": "styled",
    "sources": [
     "PART W (new)"
@@ -5520,12 +5520,12 @@
    "scopes": [
     ".uxt-contact"
    ],
-   "example": ".uxt-contact .uxt-contact-connect-title",
+   "example": ".uxt-contact .uxt-contact-desk-direct",
    "usedIn": [
     "pages/contact.html"
    ]
   },
-  "uxt-contact-connect-title-next": {
+  "uxt-contact-desk-title": {
    "kind": "styled",
    "sources": [
     "PART W (new)"
@@ -5534,12 +5534,12 @@
    "scopes": [
     ".uxt-contact"
    ],
-   "example": ".uxt-contact .uxt-contact-connect-title-next",
+   "example": ".uxt-contact .uxt-contact-desk-title",
    "usedIn": [
     "pages/contact.html"
    ]
   },
-  "uxt-contact-social-list": {
+  "uxt-contact-desk-intro": {
    "kind": "styled",
    "sources": [
     "PART W (new)"
@@ -5548,12 +5548,12 @@
    "scopes": [
     ".uxt-contact"
    ],
-   "example": ".uxt-contact .uxt-contact-social-list",
+   "example": ".uxt-contact .uxt-contact-desk-intro",
    "usedIn": [
     "pages/contact.html"
    ]
   },
-  "uxt-contact-social": {
+  "uxt-contact-field-row": {
    "kind": "styled",
    "sources": [
     "PART W (new)"
@@ -5562,12 +5562,12 @@
    "scopes": [
     ".uxt-contact"
    ],
-   "example": ".uxt-contact .uxt-contact-social",
+   "example": ".uxt-contact .uxt-contact-field-row",
    "usedIn": [
     "pages/contact.html"
    ]
   },
-  "uxt-contact-email": {
+  "uxt-contact-desk-actions": {
    "kind": "styled",
    "sources": [
     "PART W (new)"
@@ -5576,12 +5576,12 @@
    "scopes": [
     ".uxt-contact"
    ],
-   "example": ".uxt-contact .uxt-contact-email",
+   "example": ".uxt-contact .uxt-contact-desk-actions",
    "usedIn": [
     "pages/contact.html"
    ]
   },
-  "uxt-contact-social-icon": {
+  "uxt-contact-desk-note": {
    "kind": "styled",
    "sources": [
     "PART W (new)"
@@ -5590,12 +5590,12 @@
    "scopes": [
     ".uxt-contact"
    ],
-   "example": ".uxt-contact .uxt-contact-social-icon",
+   "example": ".uxt-contact .uxt-contact-desk-note",
    "usedIn": [
     "pages/contact.html"
    ]
   },
-  "uxt-contact-social-text": {
+  "uxt-contact-channels": {
    "kind": "styled",
    "sources": [
     "PART W (new)"
@@ -5604,12 +5604,12 @@
    "scopes": [
     ".uxt-contact"
    ],
-   "example": ".uxt-contact .uxt-contact-social-text",
+   "example": ".uxt-contact .uxt-contact-channels",
    "usedIn": [
     "pages/contact.html"
    ]
   },
-  "uxt-contact-message": {
+  "uxt-contact-channel": {
    "kind": "styled",
    "sources": [
     "PART W (new)"
@@ -5618,7 +5618,49 @@
    "scopes": [
     ".uxt-contact"
    ],
-   "example": ".uxt-contact .uxt-contact-message",
+   "example": ".uxt-contact .uxt-contact-channel",
+   "usedIn": [
+    "pages/contact.html"
+   ]
+  },
+  "uxt-contact-channel-icon": {
+   "kind": "styled",
+   "sources": [
+    "PART W (new)"
+   ],
+   "scope": ".uxt-contact",
+   "scopes": [
+    ".uxt-contact"
+   ],
+   "example": ".uxt-contact .uxt-contact-channel-icon",
+   "usedIn": [
+    "pages/contact.html"
+   ]
+  },
+  "uxt-contact-channel-text": {
+   "kind": "styled",
+   "sources": [
+    "PART W (new)"
+   ],
+   "scope": ".uxt-contact",
+   "scopes": [
+    ".uxt-contact"
+   ],
+   "example": ".uxt-contact .uxt-contact-channel-text",
+   "usedIn": [
+    "pages/contact.html"
+   ]
+  },
+  "uxt-contact-channel-label": {
+   "kind": "styled",
+   "sources": [
+    "PART W (new)"
+   ],
+   "scope": ".uxt-contact",
+   "scopes": [
+    ".uxt-contact"
+   ],
+   "example": ".uxt-contact .uxt-contact-channel-label",
    "usedIn": [
     "pages/contact.html"
    ]

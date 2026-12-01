@@ -124,7 +124,7 @@
     margin-top: 12px;
 }
 
-/* ---------- 3. Connect: write to us and reach us on social (white) ---------- */
+/* ---------- 3. Connect: one contact desk (form + direct channels) ---------- */
 .uxt-contact .uxt-contact-connect {
     padding: 80px 0;
     background: #ffffff;
@@ -134,72 +134,102 @@
     margin-bottom: 64px;
 }
 
-/* Two halves: 613px form column and the social column, 56px apart. Both
-   columns stretch so the last card on the right ends level with the form */
-.uxt-contact .uxt-contact-connect-grid {
+/* The desk: one white card, Steel line, radius 8. The form takes the wider
+   side; the channels sit on a Mist soft panel (LLM.md 8.2). The section's
+   one accent is the 4px Aqua to Peach rule along its top (G4) */
+.uxt-contact .uxt-contact-desk {
+    position: relative;
     display: grid;
-    grid-template-columns: minmax(0, 613fr) minmax(0, 531fr);
-    gap: 56px;
-    align-items: stretch;
-}
-
-.uxt-contact .uxt-contact-connect-col {
-    display: flex;
-    flex-direction: column;
-    gap: 24px;
-    min-width: 0;
-}
-
-.uxt-contact .uxt-contact-connect-title {
-    margin: 0 !important;
-    color: var(--uxt-color-navy) !important;
-}
-
-/* Second title in the column (Prefer email?) sits 48px under the cards */
-.uxt-contact .uxt-contact-connect-title-next {
-    margin-top: 24px !important;
-}
-
-/* Social: one Steel lined card, rows split by a hairline */
-.uxt-contact .uxt-contact-social-list {
-    display: flex;
-    flex-direction: column;
+    grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
     overflow: hidden;
     background: #ffffff;
     border: 1px solid var(--uxt-color-border);
+    border-top: 0;
     border-radius: 8px;
 }
 
-.uxt-contact .uxt-contact-social {
-    display: flex;
-    align-items: center;
-    gap: 20px;
-    padding: 28px;
-    background: #ffffff;
-    text-decoration: none;
-    transition: background-color 0.3s ease;
+.uxt-contact .uxt-contact-desk::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1;
+    height: 4px;
+    background: linear-gradient(93deg, #a9fbff 1.41%, #fedfba 99.08%);
 }
 
-.uxt-contact .uxt-contact-social + .uxt-contact-social {
+.uxt-contact .uxt-contact-desk-form {
+    padding: 60px 56px 56px;
+}
+
+.uxt-contact .uxt-contact-desk-direct {
+    display: flex;
+    flex-direction: column;
+    padding: 60px 48px 48px;
+    background: #f2f3f8;
+    border-left: 1px solid rgba(111, 118, 128, 0.35);
+}
+
+.uxt-contact .uxt-contact-desk-title {
+    margin: 0 0 8px !important;
+    color: var(--uxt-color-navy) !important;
+}
+
+.uxt-contact .uxt-contact-desk-intro {
+    margin: 0 0 36px !important;
+}
+
+/* Full name and work email side by side */
+.uxt-contact .uxt-contact-field-row {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+/* Send button with the reply time beside it */
+.uxt-contact .uxt-contact-desk-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 16px 24px;
+    margin-top: 8px;
+}
+
+.uxt-contact .uxt-contact-desk-note {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    margin: 0 !important;
+}
+
+.uxt-contact .uxt-contact-desk-note svg {
+    flex: none;
+    width: 20px;
+    height: 20px;
+    margin-top: 3px;
+    color: var(--uxt-color-border);
+}
+
+/* Channels: hairline rows on the Mist panel */
+.uxt-contact .uxt-contact-channels {
+    display: flex;
+    flex-direction: column;
     border-top: 1px solid rgba(111, 118, 128, 0.35);
 }
 
-/* Email: a card of its own that fills the rest of the column */
-.uxt-contact .uxt-contact-email {
-    flex: 1 1 auto;
-    border: 1px solid var(--uxt-color-border);
-    border-radius: 8px;
-    transition: border-color 0.3s ease;
-}
-
-.uxt-contact .uxt-contact-email:hover,
-.uxt-contact .uxt-contact-email:focus-visible {
-    border-color: var(--uxt-color-navy);
+.uxt-contact .uxt-contact-channel {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 24px 0;
+    border-bottom: 1px solid rgba(111, 118, 128, 0.35);
+    text-decoration: none;
 }
 
 /* Footer style icon: 40px circle, Ink line, 20px logo; fills Navy with a
    white logo while its row is hovered */
-.uxt-contact .uxt-contact-social-icon {
+.uxt-contact .uxt-contact-channel-icon {
     display: flex;
     flex: 0 0 40px;
     align-items: center;
@@ -213,62 +243,38 @@
     transition: background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease;
 }
 
-.uxt-contact .uxt-contact-social:hover .uxt-contact-social-icon,
-.uxt-contact .uxt-contact-social:focus-visible .uxt-contact-social-icon {
+.uxt-contact .uxt-contact-channel:hover .uxt-contact-channel-icon,
+.uxt-contact .uxt-contact-channel:focus-visible .uxt-contact-channel-icon {
     color: #ffffff;
     background: var(--uxt-color-navy);
     border-color: var(--uxt-color-navy);
 }
 
-.uxt-contact .uxt-contact-social-icon svg {
+.uxt-contact .uxt-contact-channel-icon svg {
     display: block;
     width: 20px;
     height: 20px;
 }
 
-.uxt-contact .uxt-contact-social-text {
+.uxt-contact .uxt-contact-channel-text {
     display: flex;
     flex: 1 1 auto;
     flex-direction: column;
-    gap: 4px;
     min-width: 0;
 }
 
-.uxt-contact .uxt-contact-social-text .uxt-h3-sm {
+/* Channel name over the address, in Steel */
+.uxt-contact .uxt-contact-channel-label {
+    color: var(--uxt-color-border) !important;
+}
+
+.uxt-contact .uxt-contact-channel-text .uxt-h3-sm {
     color: var(--uxt-color-navy) !important;
     overflow-wrap: anywhere;
 }
 
-.uxt-contact .uxt-contact-social-text .uxt-p {
-    margin: 0 !important;
-}
-
-.uxt-contact .uxt-contact-social .uxt-button {
+.uxt-contact .uxt-contact-channel .uxt-button {
     flex: none;
-}
-
-/* Message form card: white, Steel line, radius 8, padding 48, with the
-   section's one accent, a 4px Aqua to Peach line along the top (G4, as the
-   line over the homepage FAQ list) */
-.uxt-contact .uxt-contact-message {
-    position: relative;
-    flex: 1 1 auto;
-    overflow: hidden;
-    padding: 52px 48px 48px;
-    background: #ffffff;
-    border: 1px solid var(--uxt-color-border);
-    border-top: 0;
-    border-radius: 8px;
-}
-
-.uxt-contact .uxt-contact-message::before {
-    content: '';
-    position: absolute;
-    top: 0;
-    left: 0;
-    right: 0;
-    height: 4px;
-    background: linear-gradient(93deg, #a9fbff 1.41%, #fedfba 99.08%);
 }
 
 .uxt-contact .uxt-contact-message-form {
@@ -285,10 +291,9 @@
     resize: vertical;
 }
 
-/* 8px over the 16px gap (beats the 25px of button.uxt-button-primary) */
+/* The actions row sets the space (beats the 25px of button.uxt-button-primary) */
 .uxt-contact .uxt-contact-message-form .uxt-button {
-    align-self: flex-start;
-    margin-top: 8px !important;
+    margin-top: 0 !important;
 }
 
 .uxt-contact .uxt-contact-message-sent {
@@ -704,8 +709,11 @@
         max-width: 443px;
         padding-left: 36px;
     }
-    .uxt-contact .uxt-contact-connect-grid {
-        gap: 48px;
+    .uxt-contact .uxt-contact-desk-form {
+        padding: 56px 40px 48px;
+    }
+    .uxt-contact .uxt-contact-desk-direct {
+        padding: 56px 36px 40px;
     }
 }
 
@@ -744,9 +752,12 @@
         padding: 28px;
         gap: 20px;
     }
-    .uxt-contact .uxt-contact-connect-grid {
+    .uxt-contact .uxt-contact-desk {
         grid-template-columns: 1fr;
-        gap: 56px;
+    }
+    .uxt-contact .uxt-contact-desk-direct {
+        border-left: 0;
+        border-top: 1px solid rgba(111, 118, 128, 0.35);
     }
     .uxt-contact .uxt-contact-panel {
         display: block;
@@ -847,12 +858,19 @@
     .uxt-contact .uxt-heading {
         margin-bottom: 36px;
     }
-    .uxt-contact .uxt-contact-social {
-        gap: 16px;
-        padding: 20px;
+    .uxt-contact .uxt-contact-field-row {
+        grid-template-columns: 1fr;
     }
-    .uxt-contact .uxt-contact-message {
-        padding: 36px 20px 32px;
+    .uxt-contact .uxt-contact-channel {
+        gap: 16px;
+        padding: 20px 0;
+    }
+    .uxt-contact .uxt-contact-desk-form,
+    .uxt-contact .uxt-contact-desk-direct {
+        padding: 40px 20px 32px;
+    }
+    .uxt-contact .uxt-contact-desk-intro {
+        margin-bottom: 28px !important;
     }
     .uxt-contact .uxt-contact-panel {
         padding: 40px 20px;
@@ -893,8 +911,7 @@
         transition: none;
     }
     .uxt-contact .uxt-contact-route,
-    .uxt-contact .uxt-contact-social,
-    .uxt-contact .uxt-contact-social-icon,
+    .uxt-contact .uxt-contact-channel-icon,
     .uxt-contact .uxt-contact-zone-label,
     .uxt-contact .uxt-contact-zone-time {
         transition: none;

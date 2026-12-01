@@ -2,6 +2,14 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 3.4.0 · 1 Dec 2026
+
+Contact page, Other ways to talk to us: redesigned as one "contact desk" for clearer choices (replaces the two columns of separate cards from 3.3.0).
+- One white card (Steel line, radius 8) with the section's one accent, a 4px Aqua to Peach rule along its top (G4).
+- Write to us (wider side): short intro, Full name and Work email side by side, then Message; the reply time ("We usually reply within one business day.", clock icon) sits beside Send Message.
+- Reach us directly (Mist #F2F3F8 soft panel): Email, LinkedIn and Instagram as hairline rows, each labelled with the channel name in Steel over the address. Footer style circle icons fill Navy on hover; LinkedIn and Instagram use the diagonal arrow as they open a new tab. Instagram shows as @uxteam_studio.
+- Tablet and mobile: the panel stacks under the form; on mobile the two fields stack.
+
 ## 3.3.0 · 1 Dec 2026
 
 Contact page, Other ways to talk to us: visual polish within the brand rules (docs/GRAPHICS.md: no shadows, no gradient filled cards, one G4 accent).
