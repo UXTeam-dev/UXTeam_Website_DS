@@ -3,9 +3,11 @@
   Works inside <div class="uxt-home uxt-hww">. High weight: the page's proof.
   One Warm Glow band per page: this section is it on How we work.
   Top: four columns with Phosphor icons, what every report shows (numbers are kept
-  for the steps). Below: a landscape KPI report card, labeled Illustrative, no client
-  data (LLM.md 4.8), as HTML text: a Mist header strip (title, Illustrative, the metric and period), then the result beside the findings. Dashed outline marks it as a sample.
-  No action in this section.
+  for the steps). Below: four example KPI cards, one per core industry (B2B SaaS
+  and AI, FinTech and insurance, real estate platforms, event platforms), all
+  visible (no tabs: answers stay on the page). Each card: industry, metric,
+  baseline to result (result in green), the change in points, what changed and
+  how it was measured. Labeled Illustrative, no client data (LLM.md 4.8).
   Change only the text. Real client numbers need written approval (LLM.md 4).
 -->
 <!-- ================= 4. HOW WE REPORT ================= -->
@@ -36,40 +38,40 @@
         </li>
       </ol>
 
-      <div class="uxt-hww-report-card" role="group" aria-label="Sample KPI report, illustrative">
-        <svg class="uxt-hww-report-frame" aria-hidden="true" focusable="false"><rect x="0" y="0" width="100%" height="100%" rx="8" ry="8"/></svg>
-        <div class="uxt-hww-report-head">
-          <div class="uxt-hww-report-top">
-            <p class="uxt-h3-sm">KPI report</p>
-            <span class="uxt-hww-tag">Illustrative</span>
-          </div>
-          <p class="uxt-p uxt-p-sm uxt-hww-report-sub">Agreed metric: activation rate, tracked for 4 weeks after launch</p>
-        </div>
-
-        <div class="uxt-hww-report-body">
-          <div class="uxt-hww-report-metric">
-            <div class="uxt-hww-report-values">
-              <div class="uxt-hww-report-value is-before">
-                <p class="uxt-p uxt-p-xs">Baseline</p>
-                <p class="uxt-h2 uxt-stat-num">31%</p>
-              </div>
-              <svg class="uxt-hww-report-arrow" viewBox="0 0 40 24" fill="none" aria-hidden="true"><path d="M2 12h34M28 5l8 7-8 7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-              <div class="uxt-hww-report-value">
-                <p class="uxt-p uxt-p-xs">After the test</p>
-                <p class="uxt-h2 uxt-stat-num">37%</p>
-              </div>
-            </div>
-            <p class="uxt-p uxt-p-sm uxt-hww-report-delta"><!-- @icon trend-up size="24" -->+6 points, a 19% relative lift</p>
-          </div>
-
-          <dl class="uxt-hww-report-findings">
-            <div class="uxt-hww-report-finding"><dt class="uxt-accent">What we changed</dt><dd class="uxt-p uxt-p-xs">A shorter setup checklist with one clear first task</dd></div>
-            <div class="uxt-hww-report-finding"><dt class="uxt-accent">What didn't work</dt><dd class="uxt-p uxt-p-xs">An in-app product tour: no measurable change</dd></div>
-            <div class="uxt-hww-report-finding"><dt class="uxt-accent">What's next</dt><dd class="uxt-p uxt-p-xs">Test the first week of onboarding emails</dd></div>
-          </dl>
-        </div>
-
-        <p class="uxt-p uxt-p-xs uxt-hww-report-foot">An example of the format, not client data. Audits end with a written report, projects report against the metric, and partnerships report monthly.</p>
+      <div class="uxt-hww-kpi-head">
+        <p class="uxt-h3-sm">What a report looks like</p>
+        <span class="uxt-hww-tag">Illustrative</span>
       </div>
+      <ul class="uxt-hww-kpi-grid">
+        <li class="uxt-hww-kpi">
+          <span class="uxt-accent uxt-accent-strong">B2B SaaS and AI</span>
+          <h3 class="uxt-h3-sm">Trial to paid conversion</h3>
+          <p class="uxt-hww-kpi-values" role="img" aria-label="From 9% to 12%"><span class="uxt-hww-kpi-before">9%</span><svg class="uxt-hww-kpi-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12h15M14 6l6 6-6 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="uxt-hww-kpi-after">12%</span></p>
+          <p class="uxt-p uxt-p-xs uxt-hww-kpi-delta">+3 points</p>
+          <p class="uxt-p uxt-p-xs uxt-hww-kpi-meta">Simpler onboarding<br>6-week A/B test</p>
+        </li>
+        <li class="uxt-hww-kpi">
+          <span class="uxt-accent uxt-accent-strong">FinTech and insurance</span>
+          <h3 class="uxt-h3-sm">Quote form completion</h3>
+          <p class="uxt-hww-kpi-values" role="img" aria-label="From 38% to 46%"><span class="uxt-hww-kpi-before">38%</span><svg class="uxt-hww-kpi-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12h15M14 6l6 6-6 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="uxt-hww-kpi-after">46%</span></p>
+          <p class="uxt-p uxt-p-xs uxt-hww-kpi-delta">+8 points</p>
+          <p class="uxt-p uxt-p-xs uxt-hww-kpi-meta">Shorter quote flow<br>4-week A/B test</p>
+        </li>
+        <li class="uxt-hww-kpi">
+          <span class="uxt-accent uxt-accent-strong">Real estate platforms</span>
+          <h3 class="uxt-h3-sm">Lead form submissions</h3>
+          <p class="uxt-hww-kpi-values" role="img" aria-label="From 2.1% to 2.7%"><span class="uxt-hww-kpi-before">2.1%</span><svg class="uxt-hww-kpi-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12h15M14 6l6 6-6 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="uxt-hww-kpi-after">2.7%</span></p>
+          <p class="uxt-p uxt-p-xs uxt-hww-kpi-delta">+0.6 points</p>
+          <p class="uxt-p uxt-p-xs uxt-hww-kpi-meta">Clearer listing pages<br>4 weeks after launch</p>
+        </li>
+        <li class="uxt-hww-kpi">
+          <span class="uxt-accent uxt-accent-strong">Event platforms</span>
+          <h3 class="uxt-h3-sm">Ticket checkout completion</h3>
+          <p class="uxt-hww-kpi-values" role="img" aria-label="From 54% to 63%"><span class="uxt-hww-kpi-before">54%</span><svg class="uxt-hww-kpi-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12h15M14 6l6 6-6 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="uxt-hww-kpi-after">63%</span></p>
+          <p class="uxt-p uxt-p-xs uxt-hww-kpi-delta">+9 points</p>
+          <p class="uxt-p uxt-p-xs uxt-hww-kpi-meta">Two-step checkout<br>3-week A/B test</p>
+        </li>
+      </ul>
+      <p class="uxt-p uxt-p-xs uxt-hww-kpi-note">Examples of the format, not client data. Your report uses your own metric and numbers.</p>
     </div>
   </div>

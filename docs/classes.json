@@ -42,7 +42,6 @@
     "partials/sections/capabilities.html",
     "partials/sections/engage.html",
     "partials/sections/faq.html",
-    "partials/sections/hww-report.html",
     "partials/sections/industries.html",
     "partials/sections/insights.html",
     "partials/sections/outcomes.html",
@@ -863,6 +862,7 @@
     "partials/sections/approach-stats.html",
     "partials/sections/engage.html",
     "partials/sections/faq.html",
+    "partials/sections/hww-report.html",
     "partials/sections/hww-ways.html"
    ]
   },
@@ -1543,16 +1543,14 @@
    "kind": "styled",
    "sources": [
     "PART C",
-    "PART R",
-    "PART T (new)"
+    "PART R"
    ],
    "scope": "global",
    "scopes": [],
    "example": ".uxt-home .uxt-stat-num",
    "usedIn": [
     "pages/homepage.html",
-    "partials/sections/approach-stats.html",
-    "partials/sections/hww-report.html"
+    "partials/sections/approach-stats.html"
    ]
   },
   "uxt-stat-text": {
@@ -4056,34 +4054,6 @@
     "partials/sections/hww-story.html"
    ]
   },
-  "uxt-hww-story-icon": {
-   "kind": "styled",
-   "sources": [
-    "PART T (new)"
-   ],
-   "scope": ".uxt-hww",
-   "scopes": [
-    ".uxt-hww"
-   ],
-   "example": ".uxt-hww .uxt-hww-story-icon",
-   "usedIn": [
-    "partials/sections/hww-story.html"
-   ]
-  },
-  "uxt-hww-story-card": {
-   "kind": "styled",
-   "sources": [
-    "PART T (new)"
-   ],
-   "scope": ".uxt-hww",
-   "scopes": [
-    ".uxt-hww"
-   ],
-   "example": ".uxt-hww .uxt-hww-story-step:hover .uxt-hww-story-card",
-   "usedIn": [
-    "partials/sections/hww-story.html"
-   ]
-  },
   "uxt-hww-story-title": {
    "kind": "styled",
    "sources": [
@@ -4122,6 +4092,20 @@
     ".uxt-hww"
    ],
    "example": ".uxt-hww .uxt-hww-story-num",
+   "usedIn": [
+    "partials/sections/hww-story.html"
+   ]
+  },
+  "uxt-hww-story-card": {
+   "kind": "styled",
+   "sources": [
+    "PART T (new)"
+   ],
+   "scope": ".uxt-hww",
+   "scopes": [
+    ".uxt-hww"
+   ],
+   "example": ".uxt-hww .uxt-hww-story-card",
    "usedIn": [
     "partials/sections/hww-story.html"
    ]
@@ -4210,7 +4194,7 @@
     "partials/sections/hww-report.html"
    ]
   },
-  "uxt-hww-report-card": {
+  "uxt-hww-kpi-head": {
    "kind": "styled",
    "sources": [
     "PART T (new)"
@@ -4219,12 +4203,12 @@
    "scopes": [
     ".uxt-hww"
    ],
-   "example": ".uxt-hww .uxt-hww-report-card",
+   "example": ".uxt-hww .uxt-hww-kpi-head",
    "usedIn": [
     "partials/sections/hww-report.html"
    ]
   },
-  "uxt-hww-report-frame": {
+  "uxt-hww-kpi-grid": {
    "kind": "styled",
    "sources": [
     "PART T (new)"
@@ -4233,12 +4217,12 @@
    "scopes": [
     ".uxt-hww"
    ],
-   "example": ".uxt-hww .uxt-hww-report-frame",
+   "example": ".uxt-hww .uxt-hww-kpi-grid",
    "usedIn": [
     "partials/sections/hww-report.html"
    ]
   },
-  "uxt-hww-report-head": {
+  "uxt-hww-kpi": {
    "kind": "styled",
    "sources": [
     "PART T (new)"
@@ -4247,12 +4231,12 @@
    "scopes": [
     ".uxt-hww"
    ],
-   "example": ".uxt-hww .uxt-hww-report-head",
+   "example": ".uxt-hww .uxt-hww-kpi",
    "usedIn": [
     "partials/sections/hww-report.html"
    ]
   },
-  "uxt-hww-report-top": {
+  "uxt-hww-kpi-values": {
    "kind": "styled",
    "sources": [
     "PART T (new)"
@@ -4261,12 +4245,12 @@
    "scopes": [
     ".uxt-hww"
    ],
-   "example": ".uxt-hww .uxt-hww-report-top",
+   "example": ".uxt-hww .uxt-hww-kpi-values",
    "usedIn": [
     "partials/sections/hww-report.html"
    ]
   },
-  "uxt-hww-report-sub": {
+  "uxt-hww-kpi-before": {
    "kind": "styled",
    "sources": [
     "PART T (new)"
@@ -4275,12 +4259,12 @@
    "scopes": [
     ".uxt-hww"
    ],
-   "example": ".uxt-hww .uxt-hww-report-sub",
+   "example": ".uxt-hww .uxt-hww-kpi-before",
    "usedIn": [
     "partials/sections/hww-report.html"
    ]
   },
-  "uxt-hww-report-body": {
+  "uxt-hww-kpi-after": {
    "kind": "styled",
    "sources": [
     "PART T (new)"
@@ -4289,12 +4273,12 @@
    "scopes": [
     ".uxt-hww"
    ],
-   "example": ".uxt-hww .uxt-hww-report-body",
+   "example": ".uxt-hww .uxt-hww-kpi-after",
    "usedIn": [
     "partials/sections/hww-report.html"
    ]
   },
-  "uxt-hww-report-metric": {
+  "uxt-hww-kpi-arrow": {
    "kind": "styled",
    "sources": [
     "PART T (new)"
@@ -4303,12 +4287,12 @@
    "scopes": [
     ".uxt-hww"
    ],
-   "example": ".uxt-hww .uxt-hww-report-metric",
+   "example": ".uxt-hww .uxt-hww-kpi-arrow",
    "usedIn": [
     "partials/sections/hww-report.html"
    ]
   },
-  "uxt-hww-report-values": {
+  "uxt-hww-kpi-delta": {
    "kind": "styled",
    "sources": [
     "PART T (new)"
@@ -4317,12 +4301,12 @@
    "scopes": [
     ".uxt-hww"
    ],
-   "example": ".uxt-hww .uxt-hww-report-values",
+   "example": ".uxt-hww .uxt-hww-kpi-delta",
    "usedIn": [
     "partials/sections/hww-report.html"
    ]
   },
-  "uxt-hww-report-value": {
+  "uxt-hww-kpi-meta": {
    "kind": "styled",
    "sources": [
     "PART T (new)"
@@ -4331,12 +4315,12 @@
    "scopes": [
     ".uxt-hww"
    ],
-   "example": ".uxt-hww .uxt-hww-report-value",
+   "example": ".uxt-hww .uxt-hww-kpi-meta",
    "usedIn": [
     "partials/sections/hww-report.html"
    ]
   },
-  "is-before": {
+  "uxt-hww-kpi-note": {
    "kind": "styled",
    "sources": [
     "PART T (new)"
@@ -4345,77 +4329,7 @@
    "scopes": [
     ".uxt-hww"
    ],
-   "example": ".uxt-hww .uxt-hww-report-value.is-before > *",
-   "usedIn": [
-    "partials/sections/hww-report.html"
-   ]
-  },
-  "uxt-hww-report-arrow": {
-   "kind": "styled",
-   "sources": [
-    "PART T (new)"
-   ],
-   "scope": ".uxt-hww",
-   "scopes": [
-    ".uxt-hww"
-   ],
-   "example": ".uxt-hww .uxt-hww-report-arrow",
-   "usedIn": [
-    "partials/sections/hww-report.html"
-   ]
-  },
-  "uxt-hww-report-delta": {
-   "kind": "styled",
-   "sources": [
-    "PART T (new)"
-   ],
-   "scope": ".uxt-hww",
-   "scopes": [
-    ".uxt-hww"
-   ],
-   "example": ".uxt-hww .uxt-hww-report-delta",
-   "usedIn": [
-    "partials/sections/hww-report.html"
-   ]
-  },
-  "uxt-hww-report-findings": {
-   "kind": "styled",
-   "sources": [
-    "PART T (new)"
-   ],
-   "scope": ".uxt-hww",
-   "scopes": [
-    ".uxt-hww"
-   ],
-   "example": ".uxt-hww .uxt-hww-report-findings",
-   "usedIn": [
-    "partials/sections/hww-report.html"
-   ]
-  },
-  "uxt-hww-report-finding": {
-   "kind": "styled",
-   "sources": [
-    "PART T (new)"
-   ],
-   "scope": ".uxt-hww",
-   "scopes": [
-    ".uxt-hww"
-   ],
-   "example": ".uxt-hww .uxt-hww-report-finding",
-   "usedIn": [
-    "partials/sections/hww-report.html"
-   ]
-  },
-  "uxt-hww-report-foot": {
-   "kind": "styled",
-   "sources": [
-    "PART T (new)"
-   ],
-   "scope": ".uxt-hww",
-   "scopes": [
-    ".uxt-hww"
-   ],
-   "example": ".uxt-hww .uxt-hww-report-foot",
+   "example": ".uxt-hww .uxt-hww-kpi-note",
    "usedIn": [
     "partials/sections/hww-report.html"
    ]
