@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 3.4.4 · 1 Dec 2026
+
+Contact page, Follow us on: the channel names "LinkedIn" and "Instagram" are darker, in the body colour Charcoal #081219 (were Steel #6F7680).
+
 ## 3.4.3 · 1 Dec 2026
 
 Contact page: the reply time line ("We usually reply within one business day.") is removed from beside Send Message. FAQ, How fast will you reply?: "book a discovery call" links to the booking form (#contact-form), in Slate #5C6D85 at the text's own weight with no underline, Navy on hover. Where to find us: office clocks a bit smaller (desktop 160px, was 200; tablet 140, was 160; mobile 150, was 180).
