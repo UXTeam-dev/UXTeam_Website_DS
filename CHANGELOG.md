@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.21.0 · 1 Dec 2026
+
+- How we work, How we report: the "KPI reports by industry" cards are removed; the two approved homepage outcome cards (`sections/outcomes.html`, unchanged markup) now sit there, under the four points. The separate Impact section is removed so the cards are not shown twice. Their client band is a gradient on the Warm Glow band, accepted at the person's request. PART T: KPI and Impact rules removed, 64px above the cards.
+
 ## 2.20.2 · 1 Dec 2026
 
 - How we work, How we report: "Example reports" renamed "KPI reports by industry" (the Illustrative tag stays); note shortened to "Illustrative numbers, not client data. Your report tracks your own metric."; the baseline percentage is Besley Medium (500), the result stays Bold.

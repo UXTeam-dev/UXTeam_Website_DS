@@ -267,113 +267,9 @@
     margin: 0 !important;
 }
 
-/* Example KPI reports: four small cards, one per industry, all visible.
-   One level each: industry, metric, result, change, how it was measured */
-.uxt-hww .uxt-hww-kpi-head {
-    display: flex;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 8px 12px;
-    margin: 64px 0 20px;
-}
-
-.uxt-hww .uxt-hww-kpi-head .uxt-accent {
-    margin: 0 !important;
-}
-
-.uxt-hww .uxt-hww-kpi-grid {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 24px;
-    margin: 0;
-    padding: 0;
-    list-style: none;
-}
-
-/* Each card spans five rows of the grid (subgrid), so industry, metric,
-   result, change and footer line up across the cards even when one wraps */
-.uxt-hww .uxt-hww-kpi {
-    display: grid;
-    grid-row: span 5;
-    grid-template-rows: subgrid;
-    row-gap: 0;
-    align-content: start;
-    padding: 28px 32px;
-    background: #ffffff;
-    border: 1px solid var(--uxt-color-border);
-    border-radius: 8px;
-}
-
-.uxt-hww .uxt-hww-kpi-industry {
-    font-size: 20px !important;
-    line-height: 1.3 !important;
-    color: var(--uxt-color-navy) !important;
-    opacity: 1;
-}
-
-.uxt-hww .uxt-hww-kpi-metric {
-    margin: 6px 0 0 !important;
-    color: var(--uxt-color-body) !important;
-}
-
-.uxt-hww .uxt-hww-kpi-result {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    margin: 20px 0 6px !important;
-    font-family: var(--uxt-font-besley) !important;
-    font-weight: 700 !important;
-    font-size: 44px !important;
-    line-height: 1 !important;
-    letter-spacing: -0.02em !important;
-    font-variant-numeric: tabular-nums;
-}
-
-/* Baseline and result at one size; colour tells them apart */
-.uxt-hww .uxt-hww-kpi-before {
-    font-weight: 500;
-    color: var(--uxt-color-border);
-}
-
-.uxt-hww .uxt-hww-kpi-after {
-    color: var(--uxt-hww-green);
-}
-
-.uxt-hww .uxt-hww-kpi-arrow {
-    flex: 0 0 auto;
-    width: 24px;
-    height: 24px;
-    color: var(--uxt-color-border);
-}
-
-.uxt-hww .uxt-hww-kpi-change {
-    margin: 0 !important;
-    color: var(--uxt-color-border) !important;
-}
-
-.uxt-hww .uxt-hww-kpi-delta {
-    font-weight: 600;
-    color: var(--uxt-hww-green);
-}
-
-.uxt-hww .uxt-hww-kpi-meta {
-    align-self: end;
-    margin: 24px 0 0 !important;
-    padding-top: 20px !important;
-    border-top: 1px solid #acb5c2;
-    color: var(--uxt-color-body) !important;
-}
-
-.uxt-hww .uxt-hww-kpi-note {
-    margin: 0 0 0 auto !important;
-    color: var(--uxt-color-border) !important;
-}
-
-/* ---------- Impact (approved outcome cards) ---------- */
-/* On the homepage the cards overlap the hero fade (40px top); here they follow
-   a band, so they get the standard section top */
-.uxt-hww .uxt-outcomes.uxt-section {
-    padding-top: 110px;
+/* The approved outcome cards under the four points */
+.uxt-hww .uxt-hww-report .uxt-case-grid {
+    margin-top: 64px;
 }
 
 /* ---------- 4. Three ways to work ---------- */
@@ -582,27 +478,6 @@
         grid-template-columns: 1fr 1fr;
         gap: 32px;
     }
-    .uxt-hww .uxt-hww-kpi-grid {
-        gap: 16px;
-    }
-    .uxt-hww .uxt-hww-kpi {
-        padding: 20px;
-    }
-    .uxt-hww .uxt-hww-kpi-industry {
-        font-size: 18px !important;
-    }
-    .uxt-hww .uxt-hww-kpi-result {
-        gap: 6px;
-        font-size: 30px !important;
-    }
-    .uxt-hww .uxt-hww-kpi-arrow {
-        width: 18px;
-        height: 18px;
-    }
-    .uxt-hww .uxt-hww-kpi-note {
-        flex-basis: 100%;
-        margin: 0 !important;
-    }
     /* Ways: one card per way, its own labels shown */
     .uxt-hww .uxt-hww-ways-grid {
         display: flex;
@@ -691,17 +566,6 @@
     .uxt-hww .uxt-hww-report-steps {
         grid-template-columns: 1fr;
         gap: 24px;
-    }
-    .uxt-hww .uxt-hww-kpi-grid {
-        grid-template-columns: 1fr;
-        gap: 16px;
-    }
-    .uxt-hww .uxt-hww-kpi {
-        padding: 24px;
-    }
-    .uxt-hww .uxt-hww-kpi-result {
-        gap: 10px;
-        font-size: 40px !important;
     }
     .uxt-hww .uxt-hww-trust-grid {
         grid-template-columns: 1fr;
