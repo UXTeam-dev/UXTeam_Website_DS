@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.19.0 · 1 Dec 2026
+
+- How we work, The story: "You get" lightened from Deep Navy to a soft Peach tint (rgba of #FEDFBA, the warm end of G4) with a Navy label, so the five cards read lighter and less repetitive.
+
 ## 2.18.0 · 1 Dec 2026
 
 - How we work, The story: "You get" is now a full-height Deep Navy panel (the Audit column header's gradient) with white text and an Aqua label, replacing the light green tint.
