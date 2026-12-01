@@ -14,6 +14,18 @@ Things that are placeholders, pending a decision, or waiting for a file. Remove 
 | Insights pages end with the footer only | The booking card is global; switching it off for Insights is a WordPress setting | Pages keep the global booking card |
 | Agree PART S (`uxt-placeholder`, `uxt-nowrap`) | The first new PART, global, for image placeholders and no-wrap spans | In `dist/css/uxteam-site-additions.css`, not live yet |
 
+## Careers page (`src/pages/careers.html`)
+
+| Item | Until then |
+|---|---|
+| Careers email address (old site showed `hr@` on the old domain) | `hr@ux.team` with a visible [confirm email]; role rows and the button use `mailto:hr@ux.team` |
+| Sanjana Muley's current role (old site: Content Designer) and permission to reuse both team quotes | Role marked [confirm role]; Vishal Kumar shown as UX Lead, as on About |
+| Open roles still current, and whether each gets its own job page | Rows open an email with the role in the subject |
+| Four team photos for "UXTeam in motion" (the old career page has them) | Labeled image boxes |
+| Principle 06 "Own the outcome" is new (from the Accountability value); principle 05 had no title on the old page ("Stay pragmatic") | Shown; confirm with Chintan |
+| Salient header in light mode for this page, as on About | Developer setting in WordPress |
+| The booking card ("Book a Discovery Call") is global, so it also shows on Careers | Decide whether Careers should end with the footer only, like Insights |
+
 ## Waiting for files
 
 | Item | Where it goes | Until then |

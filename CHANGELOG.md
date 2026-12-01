@@ -2,6 +2,14 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.1.0 · 1 Dec 2026
+
+Careers page, redesigned from the old career page in the uxt- system:
+- New page `src/pages/careers.html` (wrapper `uxt-home uxt-careers`): light hero with stats (as the About hero, so the Salient header stays in its light mode), How we learn and grow together (three icon columns), Open roles (Deep Navy band, three role rows that are links with the Arrow Glide icon), Our culture (values line and two team quotes), Principles we believe in (Warm Glow, beliefs grid), UXTeam in motion (photo mosaic of labeled image boxes), Insights (homepage section as it is).
+- New PART V `src/css/parts/part-v-careers.css`, scoped to `.uxt-careers`. Letter V because T, U and X are used by pages on other branches.
+
+Handover: `dist/wordpress/careers.html` and PART V in `dist/css/uxteam-site-additions.css`. In WordPress, set this page's Salient header to the same light mode as About. Placeholders are listed in `docs/OPEN-ITEMS.md`.
+
 ## 2.0.0 · 25 Nov 2026
 
 **The repo now uses the developers' class system (`uxt-`), the same CSS that runs on new.ux.team.** Pages built here paste into a Salient Raw HTML element as they are, with no `<style>` block to remove.

@@ -1,0 +1,426 @@
+/* =====================================================================
+   PART V | CAREERS PAGE  (no Figma frame yet; built from the About page,
+   Figma "About Us - Light" 2516:14841, and the old career page)
+   HTML: src/pages/careers.html, wrapped in
+         <div class="uxt-home uxt-careers">
+   Scope: .uxt-careers
+   Reuses the homepage styles (Part C) for the stats row and the insight
+   cards. This part only adds what is new on this page:
+     1. Light hero, the same look as the About hero (Part R), so the
+        Salient header stays in its light mode on this page as on About.
+     2. How we grow: three columns, hairline on top, soft tint icon tile.
+     3. Open roles: one Deep Navy band, rows with a Peach stroke like the
+        homepage service cards (Part C), the whole row is a link.
+     4. Culture: a values line and two team quotes in white cards.
+     5. Principles: Warm Glow band with the About beliefs grid (Part R).
+     6. UXTeam in motion: photo mosaic of labeled image boxes (Part S).
+   Letter V: S is the shared part on main; T, U and X are taken by pages
+   on other branches.
+   ===================================================================== */
+
+/* ---------- Shared on this page ---------- */
+.uxt-careers .uxt-heading {
+    margin-bottom: 60px;
+}
+
+.uxt-careers .uxt-h2:not(.uxt-white):not(.uxt-stat-num) {
+    color: var(--uxt-color-navy) !important;
+}
+
+.uxt-careers .uxt-heading > .uxt-p {
+    max-width: 760px;
+    margin: 6px auto 0 !important;
+}
+
+.uxt-careers .uxt-careers-center {
+    display: flex;
+    justify-content: center;
+    margin-top: 60px;
+}
+
+/* ---------- 1. Hero (light, as the About hero) ---------- */
+.uxt-careers .uxt-careers-hero {
+    padding: 100px 0 120px;
+    background: radial-gradient(95.5% 100% at 50% 0%, rgba(255, 236, 188, 0.5) 0%, #edfdff 58.4%, #ffffff 100%);
+}
+
+.uxt-careers .uxt-careers-hero-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+    padding-bottom: 160px;
+    text-align: center;
+}
+
+.uxt-careers .uxt-careers-hero-content .uxt-h1 {
+    max-width: 1000px;
+    color: var(--uxt-color-body) !important;
+}
+
+.uxt-careers .uxt-careers-hero-content .uxt-p {
+    max-width: 720px;
+}
+
+.uxt-careers .uxt-careers-hero-content .uxt-button {
+    margin-top: 8px;
+}
+
+.uxt-careers .uxt-stats {
+    margin-top: 0;
+    padding: 0;
+}
+
+/* ---------- 2. How we grow ---------- */
+.uxt-careers .uxt-careers-grow-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 30px;
+}
+
+.uxt-careers .uxt-careers-grow-item {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+    padding-top: 32px;
+    border-top: 1px solid var(--uxt-color-border);
+}
+
+.uxt-careers .uxt-careers-grow-item .uxt-h3-sm {
+    margin-top: 8px !important;
+    color: var(--uxt-color-navy) !important;
+}
+
+/* Soft tint tile, 56 x 56, Navy line icon (docs/GRAPHICS.md 4.1) */
+.uxt-careers .uxt-careers-tile {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 56px;
+    height: 56px;
+    border-radius: 8px;
+    background: linear-gradient(135deg, rgba(169, 251, 255, 0.55) 0%, rgba(254, 223, 186, 0.55) 100%);
+    color: var(--uxt-color-navy);
+}
+
+/* ---------- 3. Open roles (Deep Navy band) ---------- */
+.uxt-careers .uxt-careers-roles {
+    padding: 164px 0 167px;
+    background: linear-gradient(180deg, #0d1315 0%, rgba(10, 27, 51, 0.9) 98.24%);
+}
+
+.uxt-careers .uxt-careers-roles .uxt-heading > .uxt-p {
+    color: #e4f0ff !important;
+}
+
+.uxt-careers .uxt-careers-role-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    max-width: 1025px;
+    margin: 0 auto;
+    padding: 0;
+    list-style: none;
+}
+
+.uxt-careers .uxt-careers-role-list > li {
+    margin: 0 !important;
+    padding: 0 !important;
+    list-style: none !important;
+}
+
+/* Row: number, title and experience, arrow. Peach stroke, no fill,
+   the service card hover fill (Part C) */
+.uxt-careers .uxt-careers-role {
+    display: grid;
+    grid-template-columns: 56px minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 24px;
+    padding: 32px 40px;
+    border: 1px solid var(--uxt-color-peach);
+    border-radius: 8px;
+    text-decoration: none !important;
+    transition: background 0.3s ease;
+}
+
+.uxt-careers .uxt-careers-role:hover,
+.uxt-careers .uxt-careers-role:focus-visible {
+    background: linear-gradient(110deg, rgba(77, 100, 129, 0.3) 1%, rgba(14, 21, 24, 0) 98%);
+}
+
+.uxt-careers .uxt-careers-role-num {
+    color: var(--uxt-color-peach) !important;
+    opacity: 1;
+}
+
+.uxt-careers .uxt-careers-role-text {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.uxt-careers .uxt-careers-role-meta {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 0 !important;
+    color: #e4f0ff !important;
+}
+
+.uxt-careers .uxt-careers-role-icon {
+    flex-shrink: 0;
+    color: #acb5c2;
+}
+
+.uxt-careers .uxt-careers-roles-note {
+    max-width: 640px;
+    margin: 48px auto 0 !important;
+    text-align: center;
+}
+
+.uxt-careers .uxt-careers-roles .uxt-careers-center {
+    margin-top: 32px;
+}
+
+/* ---------- 4. Culture ---------- */
+.uxt-careers .uxt-careers-values {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px 0;
+    margin: 0 0 60px;
+    padding: 0;
+}
+
+.uxt-careers .uxt-careers-values li {
+    position: relative;
+    margin: 0 !important;
+    padding: 0 24px !important;
+    list-style: none !important;
+    color: var(--uxt-color-navy) !important;
+}
+
+.uxt-careers .uxt-careers-values li + li::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 0;
+    width: 1px;
+    height: 20px;
+    background: var(--uxt-color-border);
+    transform: translateY(-50%);
+}
+
+.uxt-careers .uxt-careers-quote-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px;
+}
+
+.uxt-careers .uxt-careers-quote-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 32px;
+    margin: 0;
+    padding: 40px 40px 32px;
+    background: #ffffff;
+    border: 1px solid var(--uxt-color-border);
+    border-radius: 8px;
+}
+
+/* Team quote: Besley Italic (the quote style), sized for a card */
+.uxt-careers .uxt-careers-quote {
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+    background: none !important;
+    quotes: none;
+    font-family: var(--uxt-font-besley) !important;
+    font-style: italic !important;
+    font-weight: 400 !important;
+    font-size: 22px !important;
+    line-height: 1.6 !important;
+    letter-spacing: 0 !important;
+    color: var(--uxt-color-navy) !important;
+}
+
+.uxt-careers .uxt-careers-quote::before,
+.uxt-careers .uxt-careers-quote::after {
+    content: none !important;
+    display: none !important;
+}
+
+.uxt-careers .uxt-careers-quote-person {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    padding-top: 24px;
+    border-top: 1px solid var(--uxt-color-border);
+}
+
+.uxt-careers .uxt-careers-quote-person .uxt-label {
+    color: var(--uxt-color-navy) !important;
+}
+
+/* ---------- 5. Principles (Warm Glow, About beliefs grid) ---------- */
+.uxt-careers .uxt-careers-principles {
+    background: radial-gradient(95.5% 100% at 50% 100%, #ffecbc 0%, #edfdff 42.8%, #ffffff 100%);
+}
+
+.uxt-careers .uxt-careers-principle-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    border-top: 1px solid var(--uxt-color-border);
+}
+
+.uxt-careers .uxt-careers-principle {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 18px;
+    padding: 32px 32px 40px;
+    border-bottom: 1px solid var(--uxt-color-border);
+}
+
+.uxt-careers .uxt-careers-principle:nth-child(3n + 1) {
+    padding-left: 0;
+}
+
+.uxt-careers .uxt-careers-principle:not(:nth-child(3n + 1)) {
+    border-left: 1px solid var(--uxt-color-border);
+}
+
+.uxt-careers .uxt-careers-principle .uxt-h3 {
+    color: var(--uxt-color-navy) !important;
+}
+
+/* ---------- 6. UXTeam in motion (photo mosaic) ---------- */
+.uxt-careers .uxt-careers-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-rows: 300px 300px;
+    gap: 16px;
+}
+
+.uxt-careers .uxt-careers-shot:nth-child(1) {
+    grid-column: 1 / span 2;
+}
+
+.uxt-careers .uxt-careers-shot:nth-child(2) {
+    grid-column: 3;
+    grid-row: 1 / span 2;
+}
+
+/* The image box (Part S) fills its mosaic cell instead of its 3:2 ratio */
+.uxt-careers .uxt-careers-shot > div {
+    height: 100%;
+    aspect-ratio: auto;
+}
+
+/* ---------- Tablet ---------- */
+@media (max-width: 999px) {
+    .uxt-careers .uxt-careers-hero {
+        padding: 72px 0 90px;
+    }
+    .uxt-careers .uxt-careers-hero-content {
+        padding-bottom: 100px;
+    }
+    .uxt-careers .uxt-careers-grow-grid {
+        gap: 24px;
+    }
+    .uxt-careers .uxt-careers-roles {
+        padding: 120px 0;
+    }
+    .uxt-careers .uxt-careers-role {
+        padding: 28px 32px;
+    }
+    .uxt-careers .uxt-careers-quote-card {
+        padding: 32px;
+    }
+    .uxt-careers .uxt-careers-quote {
+        font-size: 20px !important;
+    }
+    .uxt-careers .uxt-careers-principle-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .uxt-careers .uxt-careers-principle:nth-child(n) {
+        padding-left: 24px;
+        border-left: 1px solid var(--uxt-color-border);
+    }
+    .uxt-careers .uxt-careers-principle:nth-child(2n + 1) {
+        padding-left: 0;
+        border-left: 0;
+    }
+    .uxt-careers .uxt-careers-gallery {
+        grid-template-rows: 220px 220px;
+    }
+}
+
+/* ---------- Mobile ---------- */
+@media (max-width: 767px) {
+    .uxt-careers .uxt-heading {
+        margin-bottom: 40px;
+    }
+    .uxt-careers .uxt-careers-hero {
+        padding: 60px 0 72px;
+    }
+    .uxt-careers .uxt-careers-hero-content {
+        padding-bottom: 64px;
+    }
+    .uxt-careers .uxt-careers-grow-grid,
+    .uxt-careers .uxt-careers-quote-grid {
+        grid-template-columns: 1fr;
+        gap: 32px;
+    }
+    .uxt-careers .uxt-careers-roles {
+        padding: 80px 0;
+    }
+    .uxt-careers .uxt-careers-role {
+        grid-template-columns: minmax(0, 1fr) auto;
+        gap: 16px;
+        padding: 24px 20px;
+    }
+    .uxt-careers .uxt-careers-role-num {
+        grid-column: 1 / -1;
+    }
+    .uxt-careers .uxt-careers-values {
+        margin-bottom: 40px;
+    }
+    .uxt-careers .uxt-careers-values {
+        gap: 8px 20px;
+    }
+    .uxt-careers .uxt-careers-values li {
+        padding: 0 !important;
+    }
+    .uxt-careers .uxt-careers-values li + li::before {
+        content: none;
+    }
+    .uxt-careers .uxt-careers-quote-card {
+        padding: 24px 20px;
+    }
+    .uxt-careers .uxt-careers-quote {
+        font-size: 18px !important;
+    }
+    .uxt-careers .uxt-careers-principle-grid {
+        grid-template-columns: 1fr;
+    }
+    .uxt-careers .uxt-careers-principle:nth-child(n) {
+        padding: 28px 0 32px;
+        border-left: 0;
+    }
+    .uxt-careers .uxt-careers-gallery {
+        grid-template-columns: 1fr;
+        grid-template-rows: none;
+    }
+    .uxt-careers .uxt-careers-shot:nth-child(n) {
+        grid-column: auto;
+        grid-row: auto;
+    }
+    .uxt-careers .uxt-careers-shot > div {
+        height: auto;
+        aspect-ratio: 3 / 2;
+    }
+}

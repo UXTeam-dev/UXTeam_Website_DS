@@ -1,0 +1,196 @@
+<!-- ============================================================
+     UXTEAM: CAREERS PAGE  (no Figma frame yet; follows the About page,
+     Figma "About Us - Light" 2516:14841, and the old career page)
+     Paste into one Salient "Raw HTML" element (page body only).
+     Header, "Book a Discovery Call" and footer come from the global
+     sections, so they are not in this file.
+     Header: set the Salient header on this page to the same light mode
+     as the About page (dark logo and nav on the light hero).
+     CSS: uxteam-site.css (homepage Part C for stats and insight cards)
+     + PART V (src/css/parts/part-v-careers.css).
+     ============================================================ -->
+<div class="uxt-home uxt-careers">
+
+  <!-- ================= 1. HERO (light, as on About) ================= -->
+  <div class="uxt-full uxt-section uxt-careers-hero">
+    <div class="uxt-container">
+      <div class="uxt-careers-hero-content">
+        <p class="uxt-subheading underline-sky-blue">Careers at UXTeam</p>
+        <h1 class="uxt-h1">Grow with a team that thinks before&nbsp;it&nbsp;designs</h1>
+        <p class="uxt-p uxt-p-lg">We're a UX-led design studio for B2B teams in India, the UAE and the USA. Join people who ask hard questions, keep learning and own their&nbsp;work.</p>
+        <!-- @include partials/elements/button.html type="primary" label="See Open Roles" href="#open-roles" -->
+      </div>
+
+      <div class="uxt-stats">
+        <div class="uxt-stat-item"><p class="uxt-h2 uxt-stat-num">8+</p><p class="uxt-h3 uxt-stat-text">Years in Business</p></div>
+        <div class="uxt-stat-item"><p class="uxt-h2 uxt-stat-num">450+</p><p class="uxt-h3 uxt-stat-text">Projects Designed</p></div>
+        <div class="uxt-stat-item"><p class="uxt-h2 uxt-stat-num">3</p><p class="uxt-h3 uxt-stat-text">Countries, One Team</p></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= 2. HOW WE GROW ================= -->
+  <div class="uxt-full uxt-section">
+    <div class="uxt-container">
+      <!-- @include partials/elements/heading-intro.html sub="Life at UXTeam" title="How we learn and grow&nbsp;together" intro="Three habits that keep the team curious, connected and sharp." -->
+
+      <div class="uxt-careers-grow-grid">
+        <div class="uxt-careers-grow-item">
+          <span class="uxt-careers-tile"><!-- @icon chalkboard-teacher size="32" --></span>
+          <h3 class="uxt-h3-sm">Industry sessions</h3>
+          <p class="uxt-p uxt-p-sm">Regular sessions with industry experts, so we stay current on UX and UI, find new ideas and pick up new skills.</p>
+        </div>
+        <div class="uxt-careers-grow-item">
+          <span class="uxt-careers-tile"><!-- @icon confetti size="32" --></span>
+          <h3 class="uxt-h3-sm">Recreation sessions</h3>
+          <p class="uxt-p uxt-p-sm">Time together away from the work, for a healthy work-life balance and friendships that last.</p>
+        </div>
+        <div class="uxt-careers-grow-item">
+          <span class="uxt-careers-tile"><!-- @icon graduation-cap size="32" --></span>
+          <h3 class="uxt-h3-sm">Training sessions</h3>
+          <p class="uxt-p uxt-p-sm">Hands-on training that builds skills across the team and a stronger design community.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= 3. OPEN ROLES (Deep Navy) ================= -->
+  <div class="uxt-full uxt-section uxt-careers-roles" id="open-roles">
+    <div class="uxt-container">
+      <!-- @include partials/elements/heading-intro.html sub="Open roles" title="Find your place on the&nbsp;team" intro="We hire for curiosity and care as much as skill. Pick a role and send us your portfolio." underline="white" white="uxt-white" -->
+
+      <ul class="uxt-careers-role-list">
+        <li>
+          <a href="mailto:hr@ux.team?subject=Application%3A%20UX%2FUI%20Design%20Intern" class="uxt-careers-role uxt-button-trigger">
+            <span class="uxt-accent uxt-careers-role-num">01</span>
+            <div class="uxt-careers-role-text">
+              <h3 class="uxt-h3 uxt-white">UX/UI Design Intern</h3>
+              <span class="uxt-p uxt-p-sm uxt-careers-role-meta"><!-- @icon briefcase size="24" class="uxt-careers-role-icon" -->Fresher</span>
+            </div>
+            <!-- @include partials/elements/button-icon.html mod="uxt-button-dark" -->
+          </a>
+        </li>
+        <li>
+          <a href="mailto:hr@ux.team?subject=Application%3A%20UX%2FUI%20Designer" class="uxt-careers-role uxt-button-trigger">
+            <span class="uxt-accent uxt-careers-role-num">02</span>
+            <div class="uxt-careers-role-text">
+              <h3 class="uxt-h3 uxt-white">UX/UI Designer</h3>
+              <span class="uxt-p uxt-p-sm uxt-careers-role-meta"><!-- @icon briefcase size="24" class="uxt-careers-role-icon" -->1 to 3 years of experience</span>
+            </div>
+            <!-- @include partials/elements/button-icon.html mod="uxt-button-dark" -->
+          </a>
+        </li>
+        <li>
+          <a href="mailto:hr@ux.team?subject=Application%3A%20Content%20Marketer" class="uxt-careers-role uxt-button-trigger">
+            <span class="uxt-accent uxt-careers-role-num">03</span>
+            <div class="uxt-careers-role-text">
+              <h3 class="uxt-h3 uxt-white">Content Marketer</h3>
+              <span class="uxt-p uxt-p-sm uxt-careers-role-meta"><!-- @icon briefcase size="24" class="uxt-careers-role-icon" -->1 to 3 years of experience</span>
+            </div>
+            <!-- @include partials/elements/button-icon.html mod="uxt-button-dark" -->
+          </a>
+        </li>
+      </ul>
+
+      <p class="uxt-p uxt-white uxt-careers-roles-note">Don't see your role? Send your resume and portfolio to hr@ux.team [confirm email] and tell us what you'd like to work on.</p>
+      <div class="uxt-careers-center">
+        <!-- @include partials/elements/button.html type="primary" mod="uxt-button-dark" label="Email Your Portfolio" href="mailto:hr@ux.team?subject=Portfolio" -->
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= 4. CULTURE ================= -->
+  <div class="uxt-full uxt-section">
+    <div class="uxt-container">
+      <!-- @include partials/elements/heading-intro.html sub="Our culture" title="People who love the work, and each&nbsp;other" intro="Customers will never love a company until the people inside it love it first." -->
+
+      <ul class="uxt-careers-values" aria-label="Our values">
+        <li class="uxt-accent">Creativity first</li>
+        <li class="uxt-accent">Respect</li>
+        <li class="uxt-accent">Trust</li>
+        <li class="uxt-accent">Transparency</li>
+        <li class="uxt-accent">Strong work ethic</li>
+        <li class="uxt-accent">Team player</li>
+        <li class="uxt-accent">Accountability</li>
+      </ul>
+
+      <div class="uxt-careers-quote-grid">
+        <figure class="uxt-careers-quote-card">
+          <blockquote class="uxt-careers-quote">&ldquo;UXTeam offers great personal and professional growth opportunities, and has a supportive and friendly work environment.&rdquo;</blockquote>
+          <figcaption class="uxt-careers-quote-person">
+            <span class="uxt-label">Vishal Kumar</span>
+            <span class="uxt-accent">UX Lead</span>
+          </figcaption>
+        </figure>
+        <figure class="uxt-careers-quote-card">
+          <blockquote class="uxt-careers-quote">&ldquo;A positive work environment is what one needs to learn and evolve professionally and UXTeam offers that. What I love about UXTeam is the people I work with and the sense of accomplishment I get after working each day.&rdquo;</blockquote>
+          <figcaption class="uxt-careers-quote-person">
+            <span class="uxt-label">Sanjana Muley</span>
+            <span class="uxt-accent">Content Designer [confirm role]</span>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= 5. PRINCIPLES (Warm Glow) ================= -->
+  <div class="uxt-full uxt-section uxt-careers-principles">
+    <div class="uxt-container">
+      <!-- @include partials/elements/heading-intro.html sub="What we value" title="Principles we believe in" intro="How we work with each other, and with the people we design for." -->
+
+      <div class="uxt-careers-principle-grid">
+        <div class="uxt-careers-principle">
+          <span class="uxt-accent">01</span>
+          <h3 class="uxt-h3">Lifelong learning</h3>
+          <p class="uxt-p uxt-p-sm">Learning feeds creativity and proactive thinking. The hunger to learn is what keeps us growing.</p>
+        </div>
+        <div class="uxt-careers-principle">
+          <span class="uxt-accent">02</span>
+          <h3 class="uxt-h3">Don't stop questioning</h3>
+          <p class="uxt-p uxt-p-sm">Curiosity drives new ideas. Read between the lines, because there's always more than meets the eye.</p>
+        </div>
+        <div class="uxt-careers-principle">
+          <span class="uxt-accent">03</span>
+          <h3 class="uxt-h3">High adaptability</h3>
+          <p class="uxt-p uxt-p-sm">Change is a chance to learn, create and grow. Staying open to new ideas opens new perspectives.</p>
+        </div>
+        <div class="uxt-careers-principle">
+          <span class="uxt-accent">04</span>
+          <h3 class="uxt-h3">Empathize deeply</h3>
+          <p class="uxt-p uxt-p-sm">Understanding other perspectives builds better experiences and relationships, and helps businesses grow.</p>
+        </div>
+        <div class="uxt-careers-principle">
+          <span class="uxt-accent">05</span>
+          <h3 class="uxt-h3">Stay pragmatic</h3>
+          <p class="uxt-p uxt-p-sm">Find practical answers to real problems. Design experiences that help businesses and improve people's lives.</p>
+        </div>
+        <div class="uxt-careers-principle">
+          <span class="uxt-accent">06</span>
+          <h3 class="uxt-h3">Own the outcome</h3>
+          <p class="uxt-p uxt-p-sm">Take responsibility from the first sketch to the final result, and speak up early when something needs to change.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= 6. UXTEAM IN MOTION ================= -->
+  <div class="uxt-full uxt-section">
+    <div class="uxt-container">
+      <!-- @include partials/elements/heading-intro.html sub="UXTeam in motion" title="Growing, learning and celebrating together" intro="A few moments from the studio, our outings and the days we stop to celebrate." -->
+
+      <div class="uxt-careers-gallery">
+        <div class="uxt-careers-shot"><!-- @include partials/elements/placeholder.html label="Team photo, wide: anniversary celebration on the rooftop" --></div>
+        <div class="uxt-careers-shot"><!-- @include partials/elements/placeholder.html label="Team photo, tall: team outing by the pool" --></div>
+        <div class="uxt-careers-shot"><!-- @include partials/elements/placeholder.html label="Team photo: festival celebration in the office" --></div>
+        <div class="uxt-careers-shot"><!-- @include partials/elements/placeholder.html label="Team photo: game night in the studio" --></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= 7. INSIGHTS (homepage section, as it is) ================= -->
+  <!-- @include partials/sections/insights.html -->
+
+  <!-- Book a Discovery Call and the footer come from the footer global section
+       (src/global/footer-global.html). -->
+
+</div>
