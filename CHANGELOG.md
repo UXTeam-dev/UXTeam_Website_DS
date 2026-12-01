@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.18.0 · 1 Dec 2026
+
+- How we work, The story: "You get" is now a full-height Deep Navy panel (the Audit column header's gradient) with white text and an Aqua label, replacing the light green tint.
+
 ## 2.17.0 · 1 Dec 2026
 
 - How we work, The story: "You get" is its own full-height panel at the end of each card's strip, in a light tint of the result green (`color-mix`, 9% green on white), no border; We do and You give stay on Mist. On mobile it is the tinted last row.

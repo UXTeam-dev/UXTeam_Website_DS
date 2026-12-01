@@ -199,10 +199,14 @@
     padding: 24px 28px 26px 32px;
 }
 
-/* "You get", the outcome: its own full-height panel at the end of the strip,
-   a light tint of the result green, no border */
+/* "You get", the outcome: its own full-height Deep Navy panel at the end of
+   the strip (the gradient of the Audit column header), white text, Aqua label */
 .uxt-hww .uxt-hww-story-col.is-get {
-    background: color-mix(in srgb, var(--uxt-hww-green) 9%, #ffffff);
+    background: linear-gradient(180deg, #0d1315 0%, rgba(10, 27, 51, 0.9) 98.24%);
+}
+
+.uxt-hww .uxt-hww-story-col.is-get dd {
+    color: #ffffff !important;
 }
 
 /* Labels: We do and You give in Navy; You get, the outcome, in the result green */
@@ -214,7 +218,7 @@
 }
 
 .uxt-hww .uxt-hww-story-col.is-get dt {
-    color: var(--uxt-hww-green) !important;
+    color: #a9fbff !important;
 }
 
 .uxt-hww .uxt-hww-story-col dd {
