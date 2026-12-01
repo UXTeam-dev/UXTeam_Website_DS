@@ -149,6 +149,7 @@
    Sky eyebrow lines), Navy label */
 .uxt-hww .uxt-hww-story-col.is-get {
     background: rgba(169, 251, 255, 0.32);
+    border-left: 1px solid #acb5c2;
 }
 
 /* Labels: We do and You give in Navy; You get, the outcome, in the result green */
@@ -623,6 +624,10 @@
     }
     .uxt-hww .uxt-hww-story-col {
         padding: 18px 20px 20px;
+    }
+    .uxt-hww .uxt-hww-story-col.is-get {
+        border-left: 0;
+        border-top: 1px solid #acb5c2;
     }
     .uxt-hww .uxt-hww-story-card > .uxt-p {
         padding: 24px 20px 20px !important;

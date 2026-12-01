@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.20.1 · 1 Dec 2026
+
+- How we work, The story: a light Stroke Soft (#acb5c2) line on the left of the "You get" panel (on top of it on mobile, where the parts stack).
+
 ## 2.20.0 · 1 Dec 2026
 
 - How we work, The story: the Peach "You get" panel is undone; it is now a light Aqua tint (rgba of #A9FBFF, the cool start of G4, matching the timeline dots and Sky eyebrow lines) with a Navy label.
