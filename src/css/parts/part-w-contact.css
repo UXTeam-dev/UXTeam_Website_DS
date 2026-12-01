@@ -675,10 +675,10 @@
     padding-bottom: 8px;
 }
 
-/* Link inside an answer: Navy, same weight as the text, no underline;
+/* Link inside an answer: Navy, Manrope Medium (500), no underline;
    Slate on hover */
 .uxt-contact .uxt-contact-faq .uxt-contact-faq-link {
-    font-weight: inherit;
+    font-weight: 500 !important;
     color: var(--uxt-color-navy) !important;
     text-decoration: none !important;
     transition: color 0.3s ease;
