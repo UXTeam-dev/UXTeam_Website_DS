@@ -2,6 +2,14 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.15.0 · 1 Dec 2026
+
+How we work:
+- **The story strip:** no "You get" tile and no label icons. We do and You give labels are Navy; You get is the result green; more space between each label and its text.
+- **Example reports:** three cards (Event platforms removed); the note sits under the "Example reports" label, above the cards; industry names are larger (Besley 20) and Navy; more space between the footer rule and its text. Rows line up across cards with CSS subgrid, so a wrapped industry name never pushes one card's numbers out of line; three across down to mobile.
+- **How we report:** bottom padding matches the Services band that follows (164, 120 at 1024, 80 on mobile).
+- **Three ways to work:** the Audit eyebrow is white, like the title.
+
 ## 2.14.0 · 1 Dec 2026
 
 How we work:
