@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.20.0 · 1 Dec 2026
+
+- How we work, The story: the Peach "You get" panel is undone; it is now a light Aqua tint (rgba of #A9FBFF, the cool start of G4, matching the timeline dots and Sky eyebrow lines) with a Navy label.
+
 ## 2.19.0 · 1 Dec 2026
 
 - How we work, The story: "You get" lightened from Deep Navy to a soft Peach tint (rgba of #FEDFBA, the warm end of G4) with a Navy label, so the five cards read lighter and less repetitive.
