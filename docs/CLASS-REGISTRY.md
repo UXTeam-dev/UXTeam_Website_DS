@@ -40,7 +40,7 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 | `uxt-h1` | anywhere | pages/homepage.html, pages/what-we-do.html, pages/why-choose-uxteam.html +2 |
 | `uxt-h2` | anywhere | global/footer-global.html, pages/homepage.html, pages/what-we-do.html +13 |
 | `uxt-h3` | anywhere | pages/homepage.html, pages/what-we-do.html, pages/why-choose-uxteam.html +8 |
-| `uxt-h3-sm` | anywhere | pages/homepage.html, pages/what-we-do.html, partials/elements/faq-item-open.html +5 |
+| `uxt-h3-sm` | anywhere | pages/homepage.html, pages/what-we-do.html, pages/why-choose-uxteam.html +6 |
 | `uxt-heading` | anywhere | global/footer-global.html, pages/homepage.html, pages/what-we-do.html +13 |
 | `uxt-home` | anywhere | pages/homepage.html, pages/what-we-do.html, pages/why-choose-uxteam.html +1 |
 | `uxt-label` | anywhere | global/footer-global.html |
@@ -301,7 +301,7 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 | `uxt-cap-visual` | inside `.uxt-wwd` | pages/what-we-do.html, partials/sections/capabilities.html |
 | `uxt-full` | anywhere | global/footer-global.html, pages/homepage.html, pages/what-we-do.html +14 |
 | `uxt-h3` | anywhere | pages/homepage.html, pages/what-we-do.html, pages/why-choose-uxteam.html +8 |
-| `uxt-h3-sm` | anywhere | pages/homepage.html, pages/what-we-do.html, partials/elements/faq-item-open.html +5 |
+| `uxt-h3-sm` | anywhere | pages/homepage.html, pages/what-we-do.html, pages/why-choose-uxteam.html +6 |
 | `uxt-heading` | anywhere | global/footer-global.html, pages/homepage.html, pages/what-we-do.html +13 |
 | `uxt-p` | anywhere | pages/homepage.html, pages/what-we-do.html, pages/why-choose-uxteam.html +16 |
 | `uxt-why-grid` | inside `.uxt-wwd` | pages/what-we-do.html, partials/sections/why.html |
@@ -424,7 +424,7 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 | `uxt-h1` | anywhere | pages/homepage.html, pages/what-we-do.html, pages/why-choose-uxteam.html +2 |
 | `uxt-h2` | anywhere | global/footer-global.html, pages/homepage.html, pages/what-we-do.html +13 |
 | `uxt-h3` | anywhere | pages/homepage.html, pages/what-we-do.html, pages/why-choose-uxteam.html +8 |
-| `uxt-h3-sm` | anywhere | pages/homepage.html, pages/what-we-do.html, partials/elements/faq-item-open.html +5 |
+| `uxt-h3-sm` | anywhere | pages/homepage.html, pages/what-we-do.html, pages/why-choose-uxteam.html +6 |
 | `uxt-heading` | anywhere | global/footer-global.html, pages/homepage.html, pages/what-we-do.html +13 |
 | `uxt-p` | anywhere | pages/homepage.html, pages/what-we-do.html, pages/why-choose-uxteam.html +16 |
 | `uxt-stat-num` | anywhere | pages/homepage.html, partials/sections/approach-stats.html |
@@ -503,6 +503,7 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 | `uxt-choose-team-out` | inside `.uxt-choose` | pages/why-choose-uxteam.html |
 | `uxt-choose-team-title` | inside `.uxt-choose` | pages/why-choose-uxteam.html |
 | `uxt-h3` | anywhere | pages/homepage.html, pages/what-we-do.html, pages/why-choose-uxteam.html +8 |
+| `uxt-h3-sm` | anywhere | pages/homepage.html, pages/what-we-do.html, pages/why-choose-uxteam.html +6 |
 | `uxt-heading` | anywhere | global/footer-global.html, pages/homepage.html, pages/what-we-do.html +13 |
 | `uxt-p` | anywhere | pages/homepage.html, pages/what-we-do.html, pages/why-choose-uxteam.html +16 |
 

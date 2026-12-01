@@ -2,6 +2,11 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.8.6 · 1 Dec 2026
+
+- Why choose UXTeam comparison: the "What matters to you" header is removed; "Traditional agencies" is set in Aeonik (uxt-h3-sm) in the heading colour, and its cells use the dark body colour, as on the ways-to-work table reference.
+- Fit section: "Who we work best with" is white on the dark head; "Who we may not suit" is in the heading colour. "We're not the right fit if" adds four points after the one-off task: large engineering builds, pixel production with no room for UX input, budgets or timelines that only allow templates, and agencies looking for low-cost white-label production.
+
 ## 2.8.5 · 1 Dec 2026
 
 - Why choose UXTeam order: hero, three reasons, how we work, how we compare, measured results, is it a fit, client voices, ways to work, FAQ, booking card.
