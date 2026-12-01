@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.17.0 · 1 Dec 2026
+
+- How we work, The story: "You get" is its own full-height panel at the end of each card's strip, in a light tint of the result green (`color-mix`, 9% green on white), no border; We do and You give stay on Mist. On mobile it is the tinted last row.
+
 ## 2.16.0 · 1 Dec 2026
 
 - How we work, Example reports: the note sits on the right of the "Example reports" row (under it on tablet and mobile); each card shows baseline → result at one size (Besley 44, 30 on tablet, 40 on mobile), baseline in Steel and result in green, with the change in points below; the footer under the divider is now body colour at the same weight.
