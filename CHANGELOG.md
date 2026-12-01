@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.8.8 · 1 Dec 2026
+
+- Why choose UXTeam, Experience pillar copy (from the person): "Senior-led works, held to a global standard"; "Experienced designers lead every project, and it shows in the work."; points: senior leads on every project; sharper first drafts, fewer rounds; built for users in any industry, any demography. Pillar points use round bullets instead of arrows.
+
 ## 2.8.7 · 1 Dec 2026
 
 - Why choose UXTeam fit section: removed "You already have strong UX and strategy in-house and only need extra hands" and "You're comparing build-only quotes on price alone" from the not-a-fit list (five points remain).
