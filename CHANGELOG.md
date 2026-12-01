@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 3.4.2 · 1 Dec 2026
+
+Contact page, contact desk, built as Figma "02 Connect · G1 · Warm Glow band" with the glow off (2925:18181): the Email row is removed from Follow us on (LinkedIn and Instagram only), intro "Insights, updates and a look inside the studio.", columns 686 and 512 as in Figma. connect@ux.team stays on the Press, speaking, partnerships card in the hero.
+
 ## 3.4.1 · 1 Dec 2026
 
 Contact page, contact desk: the channel panel is titled "Follow us on" (was "Reach us directly"), intro "Insights, updates and a look inside the studio, or write to us directly." Five design variations of this section are in Figma for the client to choose from: "Contact Us · Connect · Follow us on · 5 variations (1 Dec 2026)" (2924:836) on the Contact Us page.
