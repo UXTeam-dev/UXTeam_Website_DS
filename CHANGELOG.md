@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 3.4.5 · 1 Dec 2026
+
+Contact page hero cards: the email links read "Email at connect@ux.team" and "Email at careers@ux.team" (were "Email …").
+
 ## 3.4.4 · 1 Dec 2026
 
 Contact page, Follow us on: the channel names "LinkedIn" and "Instagram" are darker, in the body colour Charcoal #081219 (were Steel #6F7680).
