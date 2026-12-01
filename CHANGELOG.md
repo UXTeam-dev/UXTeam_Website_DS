@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 3.4.6 · 1 Dec 2026
+
+Contact page FAQ: the "book a discovery call" link is Navy #0A1B33 at the text's own weight, no underline (was Slate); Slate on hover.
+
 ## 3.4.5 · 1 Dec 2026
 
 Contact page hero cards: the email links read "Email at connect@ux.team" and "Email at careers@ux.team" (were "Email …").

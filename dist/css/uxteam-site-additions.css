@@ -688,18 +688,18 @@
     padding-bottom: 8px;
 }
 
-/* Link inside an answer: Slate, same weight as the text, no underline;
-   Navy on hover (Slate on white passes AA) */
+/* Link inside an answer: Navy, same weight as the text, no underline;
+   Slate on hover */
 .uxt-contact .uxt-contact-faq .uxt-contact-faq-link {
     font-weight: inherit;
-    color: #5c6d85 !important;
+    color: var(--uxt-color-navy) !important;
     text-decoration: none !important;
     transition: color 0.3s ease;
 }
 
 .uxt-contact .uxt-contact-faq .uxt-contact-faq-link:hover,
 .uxt-contact .uxt-contact-faq .uxt-contact-faq-link:focus-visible {
-    color: var(--uxt-color-navy) !important;
+    color: #5c6d85 !important;
 }
 
 .uxt-contact .uxt-contact-faq .uxt-faq-question .uxt-h3-sm {
