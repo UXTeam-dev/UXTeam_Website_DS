@@ -266,8 +266,9 @@
 .uxt-hww .uxt-hww-kpi-head {
     display: flex;
     align-items: center;
-    gap: 12px;
-    margin: 64px 0 8px;
+    flex-wrap: wrap;
+    gap: 8px 12px;
+    margin: 64px 0 20px;
 }
 
 .uxt-hww .uxt-hww-kpi-head .uxt-accent {
@@ -310,14 +311,32 @@
 }
 
 .uxt-hww .uxt-hww-kpi-result {
-    margin: 20px 0 4px !important;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 20px 0 6px !important;
     font-family: var(--uxt-font-besley) !important;
     font-weight: 700 !important;
-    font-size: 48px !important;
+    font-size: 44px !important;
     line-height: 1 !important;
     letter-spacing: -0.02em !important;
     font-variant-numeric: tabular-nums;
-    color: var(--uxt-hww-green) !important;
+}
+
+/* Baseline and result at one size; colour tells them apart */
+.uxt-hww .uxt-hww-kpi-before {
+    color: var(--uxt-color-border);
+}
+
+.uxt-hww .uxt-hww-kpi-after {
+    color: var(--uxt-hww-green);
+}
+
+.uxt-hww .uxt-hww-kpi-arrow {
+    flex: 0 0 auto;
+    width: 24px;
+    height: 24px;
+    color: var(--uxt-color-border);
 }
 
 .uxt-hww .uxt-hww-kpi-change {
@@ -335,11 +354,11 @@
     margin: 24px 0 0 !important;
     padding-top: 20px !important;
     border-top: 1px solid #acb5c2;
-    color: var(--uxt-color-border) !important;
+    color: var(--uxt-color-body) !important;
 }
 
 .uxt-hww .uxt-hww-kpi-note {
-    margin: 0 0 24px !important;
+    margin: 0 0 0 auto !important;
     color: var(--uxt-color-border) !important;
 }
 
@@ -565,6 +584,18 @@
     .uxt-hww .uxt-hww-kpi-industry {
         font-size: 18px !important;
     }
+    .uxt-hww .uxt-hww-kpi-result {
+        gap: 6px;
+        font-size: 30px !important;
+    }
+    .uxt-hww .uxt-hww-kpi-arrow {
+        width: 18px;
+        height: 18px;
+    }
+    .uxt-hww .uxt-hww-kpi-note {
+        flex-basis: 100%;
+        margin: 0 !important;
+    }
     /* Ways: one card per way, its own labels shown */
     .uxt-hww .uxt-hww-ways-grid {
         display: flex;
@@ -655,6 +686,10 @@
     }
     .uxt-hww .uxt-hww-kpi {
         padding: 24px;
+    }
+    .uxt-hww .uxt-hww-kpi-result {
+        gap: 10px;
+        font-size: 40px !important;
     }
     .uxt-hww .uxt-hww-trust-grid {
         grid-template-columns: 1fr;

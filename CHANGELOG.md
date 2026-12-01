@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.16.0 · 1 Dec 2026
+
+- How we work, Example reports: the note sits on the right of the "Example reports" row (under it on tablet and mobile); each card shows baseline → result at one size (Besley 44, 30 on tablet, 40 on mobile), baseline in Steel and result in green, with the change in points below; the footer under the divider is now body colour at the same weight.
+
 ## 2.15.0 · 1 Dec 2026
 
 How we work:
