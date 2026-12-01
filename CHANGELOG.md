@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.20.2 · 1 Dec 2026
+
+- How we work, How we report: "Example reports" renamed "KPI reports by industry" (the Illustrative tag stays); note shortened to "Illustrative numbers, not client data. Your report tracks your own metric."; the baseline percentage is Besley Medium (500), the result stays Bold.
+
 ## 2.20.1 · 1 Dec 2026
 
 - How we work, The story: a light Stroke Soft (#acb5c2) line on the left of the "You get" panel (on top of it on mobile, where the parts stack).
