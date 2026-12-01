@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 3.4.3 · 1 Dec 2026
+
+Contact page: the reply time line ("We usually reply within one business day.") is removed from beside Send Message. FAQ, How fast will you reply?: "book a discovery call" links to the booking form (#contact-form), in Slate #5C6D85 at the text's own weight with no underline, Navy on hover. Where to find us: office clocks a bit smaller (desktop 160px, was 200; tablet 140, was 160; mobile 150, was 180).
+
 ## 3.4.2 · 1 Dec 2026
 
 Contact page, contact desk, built as Figma "02 Connect · G1 · Warm Glow band" with the glow off (2925:18181): the Email row is removed from Follow us on (LinkedIn and Instagram only), intro "Insights, updates and a look inside the studio.", columns 686 and 512 as in Figma. connect@ux.team stays on the Press, speaking, partnerships card in the hero.

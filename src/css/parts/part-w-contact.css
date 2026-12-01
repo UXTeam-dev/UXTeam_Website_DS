@@ -187,28 +187,13 @@
     gap: 16px;
 }
 
-/* Send button with the reply time beside it */
+/* Send button row */
 .uxt-contact .uxt-contact-desk-actions {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
     gap: 16px 24px;
     margin-top: 8px;
-}
-
-.uxt-contact .uxt-contact-desk-note {
-    display: flex;
-    align-items: flex-start;
-    gap: 8px;
-    margin: 0 !important;
-}
-
-.uxt-contact .uxt-contact-desk-note svg {
-    flex: none;
-    width: 20px;
-    height: 20px;
-    margin-top: 3px;
-    color: var(--uxt-color-border);
 }
 
 /* Channels: hairline rows on the Mist panel */
@@ -558,8 +543,8 @@
 /* Analogue clock on dark: white rim and hands, white marks at 12, 3, 6, 9 */
 .uxt-contact .uxt-contact-clock-face {
     display: block;
-    width: 200px;
-    height: 200px;
+    width: 160px;
+    height: 160px;
     margin-bottom: 32px;
     color: #ffffff;
 }
@@ -690,6 +675,20 @@
     padding-bottom: 8px;
 }
 
+/* Link inside an answer: Slate, same weight as the text, no underline;
+   Navy on hover (Slate on white passes AA) */
+.uxt-contact .uxt-contact-faq .uxt-contact-faq-link {
+    font-weight: inherit;
+    color: #5c6d85 !important;
+    text-decoration: none !important;
+    transition: color 0.3s ease;
+}
+
+.uxt-contact .uxt-contact-faq .uxt-contact-faq-link:hover,
+.uxt-contact .uxt-contact-faq .uxt-contact-faq-link:focus-visible {
+    color: var(--uxt-color-navy) !important;
+}
+
 .uxt-contact .uxt-contact-faq .uxt-faq-question .uxt-h3-sm {
     color: var(--uxt-color-navy) !important;
 }
@@ -741,8 +740,8 @@
         gap: 20px;
     }
     .uxt-contact .uxt-contact-clock-face {
-        width: 160px;
-        height: 160px;
+        width: 140px;
+        height: 140px;
     }
 }
 
@@ -900,8 +899,8 @@
         gap: 56px;
     }
     .uxt-contact .uxt-contact-clock-face {
-        width: 180px;
-        height: 180px;
+        width: 150px;
+        height: 150px;
         margin-bottom: 28px;
     }
 }

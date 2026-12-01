@@ -5581,20 +5581,6 @@
     "pages/contact.html"
    ]
   },
-  "uxt-contact-desk-note": {
-   "kind": "styled",
-   "sources": [
-    "PART W (new)"
-   ],
-   "scope": ".uxt-contact",
-   "scopes": [
-    ".uxt-contact"
-   ],
-   "example": ".uxt-contact .uxt-contact-desk-note",
-   "usedIn": [
-    "pages/contact.html"
-   ]
-  },
   "uxt-contact-channels": {
    "kind": "styled",
    "sources": [
@@ -6196,6 +6182,18 @@
    "usedIn": [
     "pages/contact.html"
    ]
+  },
+  "uxt-contact-faq-link": {
+   "kind": "styled",
+   "sources": [
+    "PART W (new)"
+   ],
+   "scope": ".uxt-contact",
+   "scopes": [
+    ".uxt-contact"
+   ],
+   "example": ".uxt-contact .uxt-contact-faq .uxt-contact-faq-link",
+   "usedIn": []
   },
   "uxt-insights": {
    "kind": "hook",

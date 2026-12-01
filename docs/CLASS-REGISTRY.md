@@ -645,9 +645,9 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 | `uxt-contact-desk-direct` | inside `.uxt-contact` | pages/contact.html |
 | `uxt-contact-desk-form` | inside `.uxt-contact` | pages/contact.html |
 | `uxt-contact-desk-intro` | inside `.uxt-contact` | pages/contact.html |
-| `uxt-contact-desk-note` | inside `.uxt-contact` | pages/contact.html |
 | `uxt-contact-desk-title` | inside `.uxt-contact` | pages/contact.html |
 | `uxt-contact-faq` | inside `.uxt-contact` | pages/contact.html |
+| `uxt-contact-faq-link` | inside `.uxt-contact` | not used yet |
 | `uxt-contact-field` | inside `.uxt-contact` | pages/contact.html |
 | `uxt-contact-field-row` | inside `.uxt-contact` | pages/contact.html |
 | `uxt-contact-find` | inside `.uxt-contact` | pages/contact.html |
