@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.8.5 · 1 Dec 2026
+
+- Why choose UXTeam order: hero, three reasons, how we work, how we compare, measured results, is it a fit, client voices, ways to work, FAQ, booking card.
+
 ## 2.8.4 · 30 Nov 2026
 
 - Why choose UXTeam fit section: the "Who we work best with" label is now G4 gradient text (Aqua to Peach) on the dark head.
