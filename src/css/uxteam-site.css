@@ -1471,6 +1471,9 @@ body #header-outer[data-lhe='default'] #top nav .sf-menu > .current-menu-ancesto
 ===================================================== */
 
 /* Success Story post type CSS */
+.success-story-scrolling-tab-main-section {
+    padding-top: 0px !important;
+}
 .success-story-template-default ul.controls {
     display: none !important;
 }
@@ -1490,8 +1493,12 @@ body #header-outer[data-lhe='default'] #top nav .sf-menu > .current-menu-ancesto
     padding: 0px !important;
 }
 
+.success-story-template-default .first-section {
+    padding-bottom: 180px !important;
+}
+
 .success-story-template-default .first-section .row-bg.viewport-desktop.using-bg-color {
-    background: linear-gradient(180deg, #0d1315 0%, rgba(10, 27, 51, 0.9) 33.06%, #5c6d85 64.23%, #fff 90.38%, #fff 97.25%);
+    background: linear-gradient(180deg, #0D1315 0%, rgba(10, 27, 51, 0.90) 33.06%, #5C6D85 64.23%, #FFFFFF 90.38%, #FFFFFF 97.25%) !important;
 }
 
 .success-story-template-default h1.ss-hero-title {
@@ -1966,6 +1973,7 @@ body #header-outer[data-lhe='default'] #top nav .sf-menu > .current-menu-ancesto
     /* Spacer that holds the dropdown's place while it sticks under the header,
        so the page does not jump. (Fixed November 2026: the stray words
        'Scroll css tab' in this selector stopped the rule from working.) */
+       
     .success-story-scrolling-tab-main-section .success-story-dropdown-placeholder {
         display: block;
         width: 100%;
@@ -3329,8 +3337,8 @@ button.uxt-button.uxt-button-primary {
 
 /* Secondary Subtle (dark only): soft circle that turns white on hover */
 .uxt-button-subtle .uxt-button-circle {
-    background: rgba(255, 255, 255, 0.3);
-    color: #ffffff;
+    background: #FFFFFF;
+    color: #0A1B33;
 }
 
 .uxt-button-subtle:hover .uxt-button-circle,
@@ -3803,7 +3811,9 @@ button.uxt-button.uxt-button-primary {
 .uxt-home .uxt-text-right {
     text-align: right;
 }
-
+.uxt-story-feature span.uxt-accent.uxt-text-right {
+    text-align: left;
+}
 .uxt-home .uxt-story-title {
     max-width: 469px;
     margin: 37px 0 38px !important;
@@ -4563,6 +4573,9 @@ p.uxt-h2.uxt-stat-num {
         gap: 50px;
     }
 
+    .success-story-template-default .first-section {
+        padding-bottom: 150px !important;
+    }
     /* Book a call, tablet: photo beside the facts, form below */
 }
 
@@ -4824,7 +4837,7 @@ p.uxt-h2.uxt-stat-num {
 }
 
 .uxt-cta {
-    padding-top: 70px;
+    padding-top: 20px;
 }
 
 /* Desktop layout, same as Figma (1204 x 610 card)
@@ -5215,6 +5228,21 @@ p.uxt-h2.uxt-stat-num {
     }
     .uxt-cta-form input {
         border-color: var(--uxt-color-border) !important;
+    }
+    .uxt-home-counter .uxt-stats {
+            flex-wrap: nowrap !important;
+    }
+    .uxt-home-counter p.uxt-h2.uxt-stat-num {
+        color: #0A1B33 !important;
+        font-family: Besley !important;
+        font-size: 44px !important;
+        font-style: normal !important;
+        font-weight: 700 !important;
+        line-height: 120% !important;
+        letter-spacing: -1.2px !important;
+    }
+    .uxt-home-counter .uxt-h3 {
+            font-size: 24px !important;
     }
 }
 
@@ -10295,7 +10323,7 @@ body #header-outer[data-has-menu][data-format].transparent.dark-slide #menu-head
     }
 
     .success-story-template-default .first-section .row-bg.viewport-desktop.using-bg-color {
-        background: linear-gradient(180deg, #0d1315 0%, rgba(10, 27, 51, 0.9) 33.06%, #5c6d85 calc(100% - 140px), #ffffff 100%) !important;
+        background: linear-gradient(180deg, #0D1315 0%, rgba(10, 27, 51, 0.90) 33.06%, #5C6D85 64.23%, #FFFFFF 95.38%, #FFFFFF 98.25%) !important;
     }
 }
 
@@ -11027,5 +11055,523 @@ body.single-our-work .post-area {
     }
     .uxt-work-archive .uxt-work-archive-body .uxt-h3 {
         font-size: 22px !important;
+    }
+}
+
+/* =====================================================================
+   PART W  |  BOOK A DISCOVERY CALL PAGE + POPUP  (Dec 2026, dummy content)
+   Page: /book-a-discovery-call/, one Raw HTML block (page.html),
+         wrapped in <div class="uxt-home uxt-bdc">.
+   Popup: Code Snippets > "UXTeam | Book a Discovery Call popup".
+     .uxt-bdc-modal        the popup on every other page (desktop, tablet)
+     .uxt-bdc-in-modal     the page's call details + form, copied into the
+                           popup from a hidden <template> (no hero, logos,
+                           FAQ, header or footer)
+   Text, buttons, container, FAQ and the hero reuse Parts B, C and T.
+   Paste this block at the very end of the Custom CSS.
+   ===================================================================== */
+
+/* The site wide "Book a Discovery Call" section above the footer is not
+   needed on this page (the page is the booking form) */
+body:has(.uxt-bdc) #book-call {
+    display: none !important;
+}
+
+/* ---------- 1. Hero (homepage hero look, Part C) ---------- */
+.uxt-bdc .uxt-bdc-hero {
+    padding-bottom: 120px;
+}
+
+.uxt-bdc .uxt-bdc-title {
+    max-width: 980px;
+    margin-top: 0 !important;
+}
+
+.uxt-bdc .uxt-bdc-accent {
+    background: linear-gradient(98.4deg, #a9fbff 1.41%, #fedfba 99.08%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+}
+
+.uxt-bdc .uxt-hero .uxt-p {
+    margin-bottom: 0 !important;
+}
+
+/* ---------- 2. Call details + form ---------- */
+.uxt-bdc .uxt-bdc-main {
+    padding: 40px 0 110px;
+    background: #ffffff;
+}
+
+/* Short heading, only inside the popup */
+.uxt-bdc .uxt-bdc-embed-head {
+    display: none;
+}
+
+.uxt-bdc .uxt-bdc-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 520px;
+    gap: 80px;
+    align-items: start;
+}
+
+.uxt-bdc .uxt-bdc-info {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+
+/* Founder */
+.uxt-bdc .uxt-bdc-founder {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.uxt-bdc .uxt-bdc-founder-photo {
+    flex: 0 0 88px;
+    width: 88px;
+    padding: 6px;
+}
+
+.uxt-bdc .uxt-bdc-founder-photo .uxt-placeholder-label {
+    font-size: 12px !important;
+    line-height: 1.3 !important;
+}
+
+.uxt-bdc .uxt-bdc-founder-name,
+.uxt-bdc .uxt-bdc-founder-role {
+    margin: 0 !important;
+    padding: 0 !important;
+    font-family: var(--uxt-font-besley) !important;
+    line-height: 1.4 !important;
+    color: var(--uxt-color-heading) !important;
+}
+
+.uxt-bdc .uxt-bdc-founder-name {
+    font-size: 22px !important;
+    font-weight: 500 !important;
+}
+
+.uxt-bdc .uxt-bdc-founder-role {
+    font-size: 18px !important;
+    font-weight: 400 !important;
+}
+
+.uxt-bdc .uxt-bdc-info-title {
+    color: var(--uxt-color-navy) !important;
+}
+
+/* Steps */
+.uxt-bdc .uxt-bdc-steps {
+    margin: 0 !important;
+    padding: 0 !important;
+    list-style: none !important;
+    border-top: 1px solid var(--uxt-color-border);
+}
+
+.uxt-bdc .uxt-bdc-step {
+    display: flex;
+    gap: 24px;
+    margin: 0 !important;
+    padding: 24px 0 !important;
+    list-style: none !important;
+    border-bottom: 1px solid var(--uxt-color-border);
+}
+
+.uxt-bdc .uxt-bdc-step-num {
+    flex: 0 0 32px;
+    opacity: 0.7;
+}
+
+.uxt-bdc .uxt-bdc-step .uxt-h3-sm {
+    margin-bottom: 4px !important;
+    color: var(--uxt-color-navy) !important;
+}
+
+/* Facts */
+.uxt-bdc .uxt-bdc-facts {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+    margin: 0 !important;
+    padding: 0 !important;
+    list-style: none !important;
+}
+
+.uxt-bdc .uxt-bdc-facts li {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    margin: 0 !important;
+    padding: 0 !important;
+    list-style: none !important;
+}
+
+.uxt-bdc .uxt-bdc-facts .uxt-label {
+    font-size: 20px !important;
+    line-height: 1.4 !important;
+    color: var(--uxt-color-navy) !important;
+}
+
+/* Form card */
+.uxt-bdc .uxt-bdc-form-card {
+    padding: 40px;
+    background: #ffffff;
+    border: 1px solid var(--uxt-color-border);
+    border-radius: 8px;
+    scroll-margin-top: 120px;
+}
+
+.uxt-bdc .uxt-bdc-form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin: 0;
+}
+
+.uxt-bdc .uxt-bdc-form[hidden],
+.uxt-bdc .uxt-bdc-success[hidden] {
+    display: none !important;
+}
+
+.uxt-bdc .uxt-bdc-form-title {
+    margin-bottom: 8px !important;
+    color: var(--uxt-color-navy) !important;
+}
+
+.uxt-bdc .uxt-bdc-form label {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin: 0;
+}
+
+.uxt-bdc .uxt-bdc-form input,
+.uxt-bdc .uxt-bdc-form textarea {
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 16px !important;
+    font-family: var(--uxt-font-manrope) !important;
+    font-size: 16px !important;
+    color: var(--uxt-color-heading) !important;
+    background: #ffffff !important;
+    border: 1px solid rgba(111, 118, 128, 0.6) !important;
+    border-radius: 4px !important;
+    box-shadow: none !important;
+    outline: none;
+    -webkit-appearance: none;
+    box-sizing: border-box;
+}
+
+.uxt-bdc .uxt-bdc-form input {
+    height: 50px !important;
+}
+
+.uxt-bdc .uxt-bdc-form textarea {
+    min-height: 110px !important;
+    padding: 14px 16px !important;
+    line-height: 1.5 !important;
+    resize: vertical;
+}
+
+.uxt-bdc .uxt-bdc-form input:focus,
+.uxt-bdc .uxt-bdc-form textarea:focus {
+    border-color: var(--uxt-color-navy) !important;
+}
+
+.uxt-bdc .uxt-bdc-form input::placeholder,
+.uxt-bdc .uxt-bdc-form textarea::placeholder {
+    color: var(--uxt-color-heading);
+    opacity: 0.5;
+}
+
+.uxt-bdc .uxt-bdc-form input.is-invalid {
+    border-color: #c62828 !important;
+}
+
+.uxt-bdc .uxt-bdc-error {
+    margin: 0 !important;
+    padding: 0 !important;
+    font-family: var(--uxt-font-manrope) !important;
+    font-size: 14px !important;
+    line-height: 1.4 !important;
+    color: #c62828 !important;
+}
+
+.uxt-bdc .uxt-bdc-error:empty {
+    display: none;
+}
+
+.uxt-bdc .uxt-bdc-form .uxt-button {
+    align-self: flex-start;
+    margin-top: 8px !important;
+}
+
+.uxt-bdc .uxt-bdc-note {
+    margin: 0 !important;
+    color: var(--uxt-color-border) !important;
+}
+
+.uxt-bdc .uxt-bdc-success {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 24px 0;
+    text-align: center;
+}
+
+/* ---------- 3. Client logos ---------- */
+.uxt-bdc .uxt-bdc-logos {
+    padding: 0 0 110px;
+}
+
+.uxt-bdc .uxt-bdc-logos .uxt-heading {
+    margin-bottom: 32px;
+}
+
+.uxt-bdc .uxt-bdc-logo-grid {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 16px;
+}
+
+/* ---------- 4. FAQ (homepage accordion look, Part C) ---------- */
+.uxt-bdc .uxt-bdc-faq {
+    padding-top: 0;
+}
+
+.uxt-bdc .uxt-bdc-faq .uxt-heading {
+    margin-bottom: 48px;
+}
+
+.uxt-bdc .uxt-bdc-faq .uxt-faq-list {
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.uxt-bdc .uxt-bdc-faq .uxt-faq-item .uxt-p {
+    margin-top: -6px !important;
+}
+
+/* ---------- 5. The popup (desktop and tablet, every other page) ---------- */
+html.uxt-bdc-lock,
+html.uxt-bdc-lock body {
+    overflow: hidden !important;
+}
+
+.uxt-bdc-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 1000000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 32px;
+    visibility: hidden;
+    opacity: 0;
+    transition: opacity 0.25s ease, visibility 0s linear 0.25s;
+}
+
+.uxt-bdc-modal.is-open {
+    visibility: visible;
+    opacity: 1;
+    transition: opacity 0.25s ease, visibility 0s;
+}
+
+.uxt-bdc-modal-backdrop {
+    position: absolute;
+    inset: 0;
+    background: rgba(8, 18, 25, 0.7);
+    -webkit-backdrop-filter: blur(4px);
+    backdrop-filter: blur(4px);
+    cursor: pointer;
+}
+
+/* Panel grows with its content and scrolls inside when the screen is short */
+.uxt-bdc-modal-panel {
+    position: relative;
+    width: 100%;
+    max-width: 1100px;
+    max-height: 100%;
+    overflow-x: hidden;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    background: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 24px 80px rgba(8, 18, 25, 0.35);
+    transform: translateY(16px);
+    transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.uxt-bdc-modal.is-open .uxt-bdc-modal-panel {
+    transform: none;
+}
+
+.uxt-bdc-modal-close {
+    position: sticky;
+    top: 16px;
+    z-index: 2;
+    float: right;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    margin: 16px 16px -56px 0 !important;
+    padding: 0 !important;
+    color: #ffffff !important;
+    background: var(--uxt-color-navy) !important;
+    border: 0 !important;
+    border-radius: 50% !important;
+    box-shadow: none !important;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+.uxt-bdc-modal-close:hover {
+    transform: rotate(90deg);
+}
+
+.uxt-bdc-modal-close:focus-visible {
+    outline: 2px solid #1678a1;
+    outline-offset: 3px;
+}
+
+.uxt-bdc-modal-close svg {
+    width: 20px;
+    height: 20px;
+}
+
+/* ---------- 6. The call details + form inside the popup ---------- */
+/* The section is full width on the page; in the popup it fits the panel */
+.uxt-bdc-in-modal .uxt-full {
+    width: auto !important;
+    max-width: none !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+}
+
+.uxt-bdc.uxt-bdc-in-modal .uxt-bdc-main {
+    padding: 48px 0;
+}
+
+.uxt-bdc.uxt-bdc-in-modal .uxt-container {
+    padding-left: 48px !important;
+    padding-right: 48px !important;
+}
+
+.uxt-bdc.uxt-bdc-in-modal .uxt-bdc-embed-head {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 40px;
+    padding-right: 48px;
+}
+
+.uxt-bdc.uxt-bdc-in-modal .uxt-bdc-embed-head .uxt-h2 {
+    color: var(--uxt-color-navy) !important;
+}
+
+.uxt-bdc.uxt-bdc-in-modal .uxt-bdc-grid {
+    grid-template-columns: minmax(0, 1fr) 460px;
+    gap: 56px;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 1280px) {
+    .uxt-bdc .uxt-bdc-grid {
+        grid-template-columns: minmax(0, 1fr) 460px;
+        gap: 56px;
+    }
+}
+
+@media (max-width: 999px) {
+    .uxt-bdc-modal {
+        padding: 16px;
+    }
+    .uxt-bdc .uxt-bdc-hero {
+        padding-bottom: 90px;
+    }
+    .uxt-bdc .uxt-bdc-grid,
+    .uxt-bdc.uxt-bdc-in-modal .uxt-bdc-grid {
+        grid-template-columns: 1fr;
+        gap: 48px;
+    }
+    .uxt-bdc .uxt-bdc-main {
+        padding: 24px 0 90px;
+    }
+    .uxt-bdc .uxt-bdc-logos {
+        padding-bottom: 90px;
+    }
+    .uxt-bdc .uxt-bdc-logo-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+    .uxt-bdc.uxt-bdc-in-modal .uxt-bdc-main {
+        padding: 40px 0;
+    }
+    .uxt-bdc.uxt-bdc-in-modal .uxt-container {
+        padding-left: 32px !important;
+        padding-right: 32px !important;
+    }
+}
+
+@media (max-width: 767px) {
+    .uxt-bdc .uxt-bdc-hero {
+        padding-bottom: 64px;
+    }
+    .uxt-bdc .uxt-bdc-main {
+        padding: 16px 0 72px;
+    }
+    .uxt-bdc .uxt-bdc-info {
+        gap: 24px;
+    }
+    .uxt-bdc .uxt-bdc-step {
+        gap: 16px;
+        padding: 20px 0 !important;
+    }
+    .uxt-bdc .uxt-bdc-facts {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+    .uxt-bdc .uxt-bdc-form-card {
+        padding: 24px 20px;
+        scroll-margin-top: 90px;
+    }
+    .uxt-bdc .uxt-bdc-form .uxt-button {
+        align-self: stretch;
+        justify-content: space-between;
+    }
+    .uxt-bdc .uxt-bdc-logos {
+        padding-bottom: 72px;
+    }
+    .uxt-bdc .uxt-bdc-logo-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+    .uxt-bdc .uxt-bdc-faq .uxt-heading {
+        margin-bottom: 36px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .uxt-bdc-modal,
+    .uxt-bdc-modal-panel,
+    .uxt-bdc-modal-close {
+        transition: none !important;
+    }
+}
+
+
+@media (min-width: 650px) and (max-width: 767px) {
+    
+    .uxt-home .uxt-industry-list {
+        grid-template-columns: repeat(2, 1fr) !important;
+    }
+    .uxt-home .uxt-insight-grid {
+        grid-template-columns: repeat(2, 1fr) !important;
     }
 }

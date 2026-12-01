@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 3.5.0 · 1 Dec 2026
+
+Synced the developers' new CSS ("UX_Team_Global_CSS_2", received 1 Dec 2026) into `src/css/uxteam-site.css` and updated its fingerprint. It adds their PART W (Book a Discovery Call page and popup, `.uxt-bdc`) and small fixes (Success Story spacing and hero gradient, Secondary Subtle circle, booking card top padding, homepage counters on mobile). None of it changes the Contact page. Because PART W is now theirs, the Contact page part is renamed PART X (`src/css/parts/part-x-contact.css`). Handover: their file with PART X added at the end.
+
 ## 3.4.7 · 1 Dec 2026
 
 Contact page FAQ: the "book a discovery call" link is Medium weight (500), still Navy with no underline.

@@ -17,7 +17,7 @@ Things that are placeholders, pending a decision, or waiting for a file. Remove 
 | Contact page message form (`src/partials/contact-message-script.html`) | "Send us a message" posts to a new WordPress action `uxt_contact_message` (full name, work email, message); the handler and where messages go are for the developers | The form shows an error until the handler exists |
 | Contact page clock script (`src/partials/contact-clock-script.html`) | Turns the office clock hands in Where to find us and keeps the UTC offsets right | Without it the clocks show 12:00 and the offsets as written |
 | Contact page header button | With the booking card off, the header's Book a Discovery Call (`#book-call`) needs to point to the hero form (`#contact-form`) on this page | Header link set by the developers |
-| Agree PART W (Contact page) | New PART for `src/pages/contact.html` | In `dist/css/uxteam-site-additions.css`, not live yet |
+| Agree PART X (Contact page) | New PART for `src/pages/contact.html` | In `dist/css/uxteam-site-additions.css`, not live yet |
 
 ## Waiting for files
 
