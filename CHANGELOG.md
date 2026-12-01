@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.8.7 · 1 Dec 2026
+
+- Why choose UXTeam fit section: removed "You already have strong UX and strategy in-house and only need extra hands" and "You're comparing build-only quotes on price alone" from the not-a-fit list (five points remain).
+
 ## 2.8.6 · 1 Dec 2026
 
 - Why choose UXTeam comparison: the "What matters to you" header is removed; "Traditional agencies" is set in Aeonik (uxt-h3-sm) in the heading colour, and its cells use the dark body colour, as on the ways-to-work table reference.
