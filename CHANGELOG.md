@@ -2,6 +2,13 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.13.0 · 1 Dec 2026
+
+- How we work, The story, a livelier but still calm treatment:
+  - Each step carries the approved 64px process icon (`assets/icons/process`, inline SVG, same order as the homepage process: audit, evidence, journey, build, proof); 56px on mobile.
+  - The timeline is a 2px G4 line (Aqua to Peach) between larger markers (14px, Navy ring, G4 fill, white gap), set level with the icons.
+  - Hover or keyboard focus on a step: the card outline turns Navy, the icon lifts 4px and the marker grows (300ms ease-out, CSS only, off with reduced motion). Nothing moves on scroll.
+
 ## 2.12.1 · 30 Nov 2026
 
 - How we work, Impact: heading back to the approved "Outcomes we've delivered"; the intro line is removed (the cards say "after launch", not how each result was measured). The eyebrow stays "Impact".
