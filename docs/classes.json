@@ -865,7 +865,8 @@
    "sources": [
     "PART C",
     "PART F",
-    "PART U"
+    "PART U",
+    "PART W (new)"
    ],
    "scope": "global",
    "scopes": [],
@@ -5524,6 +5525,20 @@
     "pages/contact.html"
    ]
   },
+  "uxt-contact-connect-title-next": {
+   "kind": "styled",
+   "sources": [
+    "PART W (new)"
+   ],
+   "scope": ".uxt-contact",
+   "scopes": [
+    ".uxt-contact"
+   ],
+   "example": ".uxt-contact .uxt-contact-connect-title-next",
+   "usedIn": [
+    "pages/contact.html"
+   ]
+  },
   "uxt-contact-social-list": {
    "kind": "styled",
    "sources": [
@@ -5548,6 +5563,20 @@
     ".uxt-contact"
    ],
    "example": ".uxt-contact .uxt-contact-social",
+   "usedIn": [
+    "pages/contact.html"
+   ]
+  },
+  "uxt-contact-email": {
+   "kind": "styled",
+   "sources": [
+    "PART W (new)"
+   ],
+   "scope": ".uxt-contact",
+   "scopes": [
+    ".uxt-contact"
+   ],
+   "example": ".uxt-contact .uxt-contact-email",
    "usedIn": [
     "pages/contact.html"
    ]

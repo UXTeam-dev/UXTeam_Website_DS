@@ -147,12 +147,13 @@
     margin-bottom: 64px;
 }
 
-/* Two halves: 613px form column and the social column, 56px apart */
+/* Two halves: 613px form column and the social column, 56px apart. Both
+   columns stretch so the last card on the right ends level with the form */
 .uxt-contact .uxt-contact-connect-grid {
     display: grid;
     grid-template-columns: minmax(0, 613fr) minmax(0, 531fr);
     gap: 56px;
-    align-items: start;
+    align-items: stretch;
 }
 
 .uxt-contact .uxt-contact-connect-col {
@@ -167,10 +168,19 @@
     color: var(--uxt-color-navy) !important;
 }
 
-/* Social: two cards stacked, each with its own Steel line */
+/* Second title in the column (Prefer email?) sits 48px under the cards */
+.uxt-contact .uxt-contact-connect-title-next {
+    margin-top: 24px !important;
+}
+
+/* Social: one Steel lined card, rows split by a hairline */
 .uxt-contact .uxt-contact-social-list {
     display: flex;
     flex-direction: column;
+    overflow: hidden;
+    background: #ffffff;
+    border: 1px solid var(--uxt-color-border);
+    border-radius: 8px;
 }
 
 .uxt-contact .uxt-contact-social {
@@ -179,18 +189,29 @@
     gap: 20px;
     padding: 28px;
     background: #ffffff;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+}
+
+.uxt-contact .uxt-contact-social + .uxt-contact-social {
+    border-top: 1px solid rgba(111, 118, 128, 0.35);
+}
+
+/* Email: a card of its own that fills the rest of the column */
+.uxt-contact .uxt-contact-email {
+    flex: 1 1 auto;
     border: 1px solid var(--uxt-color-border);
     border-radius: 8px;
-    text-decoration: none;
     transition: border-color 0.3s ease;
 }
 
-.uxt-contact .uxt-contact-social:hover,
-.uxt-contact .uxt-contact-social:focus-visible {
+.uxt-contact .uxt-contact-email:hover,
+.uxt-contact .uxt-contact-email:focus-visible {
     border-color: var(--uxt-color-navy);
 }
 
-/* Footer style icon: 40px circle, Ink line, 20px logo */
+/* Footer style icon: 40px circle, Ink line, 20px logo; fills Navy with a
+   white logo while its row is hovered */
 .uxt-contact .uxt-contact-social-icon {
     display: flex;
     flex: 0 0 40px;
@@ -199,8 +220,17 @@
     width: 40px;
     height: 40px;
     color: #0d1315;
+    background: #ffffff;
     border: 1px solid #0d1315;
     border-radius: 100px;
+    transition: background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease;
+}
+
+.uxt-contact .uxt-contact-social:hover .uxt-contact-social-icon,
+.uxt-contact .uxt-contact-social:focus-visible .uxt-contact-social-icon {
+    color: #ffffff;
+    background: var(--uxt-color-navy);
+    border-color: var(--uxt-color-navy);
 }
 
 .uxt-contact .uxt-contact-social-icon svg {
@@ -219,6 +249,7 @@
 
 .uxt-contact .uxt-contact-social-text .uxt-h3-sm {
     color: var(--uxt-color-navy) !important;
+    overflow-wrap: anywhere;
 }
 
 .uxt-contact .uxt-contact-social-text .uxt-p {
@@ -229,12 +260,28 @@
     flex: none;
 }
 
-/* Message form card: white, Steel line, radius 8, padding 48 */
+/* Message form card: white, Steel line, radius 8, padding 48, with the
+   section's one accent, a 4px Aqua to Peach line along the top (G4, as the
+   line over the homepage FAQ list) */
 .uxt-contact .uxt-contact-message {
-    padding: 48px;
+    position: relative;
+    flex: 1 1 auto;
+    overflow: hidden;
+    padding: 52px 48px 48px;
     background: #ffffff;
     border: 1px solid var(--uxt-color-border);
+    border-top: 0;
     border-radius: 8px;
+}
+
+.uxt-contact .uxt-contact-message::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: linear-gradient(93deg, #a9fbff 1.41%, #fedfba 99.08%);
 }
 
 .uxt-contact .uxt-contact-message-form {
@@ -818,7 +865,7 @@
         padding: 20px;
     }
     .uxt-contact .uxt-contact-message {
-        padding: 32px 20px;
+        padding: 36px 20px 32px;
     }
     .uxt-contact .uxt-contact-panel {
         padding: 40px 20px;
@@ -860,6 +907,7 @@
     }
     .uxt-contact .uxt-contact-route,
     .uxt-contact .uxt-contact-social,
+    .uxt-contact .uxt-contact-social-icon,
     .uxt-contact .uxt-contact-zone-label,
     .uxt-contact .uxt-contact-zone-time {
         transition: none;

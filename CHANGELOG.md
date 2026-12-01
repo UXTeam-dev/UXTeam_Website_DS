@@ -2,6 +2,13 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 3.3.0 · 1 Dec 2026
+
+Contact page, Other ways to talk to us: visual polish within the brand rules (docs/GRAPHICS.md: no shadows, no gradient filled cards, one G4 accent).
+- Write to us: the form card carries the section's one accent, a 4px Aqua to Peach line along its top edge (G4, as over the homepage FAQ list).
+- Reach us on social: LinkedIn and Instagram now share one card, split by a hairline (was two cards with a doubled line). The footer style circle fills Navy with a white logo while its row is hovered.
+- New "Prefer email?" card under the social card (connect@ux.team, "Write to us directly. We usually reply within one business day."), same row style; it fills the column so both columns end level.
+
 ## 3.2.6 · 30 Nov 2026
 
 Contact page hero: eyebrow reads "Contact Us" (was "Contact"). The check (`scripts/check.mjs`) and BRAND-GUIDE now allow "Contact Us" as an eyebrow label only; it is still an error on buttons and in running copy.

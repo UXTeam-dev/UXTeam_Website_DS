@@ -31,7 +31,7 @@ Things that are placeholders, pending a decision, or waiting for a file. Remove 
 
 ## Placeholder copy (as in Figma)
 
-- Contact page: confirm `careers@ux.team` exists, and that "usually within one business day" (FAQ, How fast will you reply?) is a reply time the team can keep.
+- Contact page: confirm `careers@ux.team` exists, and that "usually within one business day" (FAQ, How fast will you reply?, and the Prefer email? card) is a reply time the team can keep.
 
 
 
