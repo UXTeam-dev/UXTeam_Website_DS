@@ -43,7 +43,7 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 | `uxt-h3-sm` | anywhere | pages/homepage.html, pages/how-we-work.html, pages/what-we-do.html +9 |
 | `uxt-heading` | anywhere | global/footer-global.html, pages/homepage.html, pages/how-we-work.html +14 |
 | `uxt-home` | anywhere | pages/homepage.html, pages/how-we-work.html, pages/what-we-do.html +1 |
-| `uxt-label` | anywhere | global/footer-global.html |
+| `uxt-label` | anywhere | global/footer-global.html, partials/sections/hww-report.html |
 | `uxt-link` | anywhere | not used yet |
 | `uxt-link-navy` | anywhere | not used yet |
 | `uxt-p` | anywhere | pages/homepage.html, pages/how-we-work.html, pages/what-we-do.html +20 |
@@ -202,7 +202,7 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 | `uxt-cta-success` | anywhere | global/footer-global.html |
 | `uxt-cta-success-icon` | anywhere | global/footer-global.html |
 | `uxt-h2` | anywhere | global/footer-global.html, pages/homepage.html, pages/how-we-work.html +14 |
-| `uxt-label` | anywhere | global/footer-global.html |
+| `uxt-label` | anywhere | global/footer-global.html, partials/sections/hww-report.html |
 | `uxt-p` | anywhere | pages/homepage.html, pages/how-we-work.html, pages/what-we-do.html +20 |
 
 ## PART F: October 2026 enhancements. Original styles kept unchanged.
@@ -457,15 +457,15 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 | `uxt-hww` | anywhere | pages/how-we-work.html |
 | `uxt-hww-center` | inside `.uxt-hww` | partials/sections/hww-ways.html |
 | `uxt-hww-kpi` | inside `.uxt-hww` | partials/sections/hww-report.html |
-| `uxt-hww-kpi-after` | inside `.uxt-hww` | partials/sections/hww-report.html |
-| `uxt-hww-kpi-arrow` | inside `.uxt-hww` | partials/sections/hww-report.html |
-| `uxt-hww-kpi-before` | inside `.uxt-hww` | partials/sections/hww-report.html |
+| `uxt-hww-kpi-change` | inside `.uxt-hww` | partials/sections/hww-report.html |
 | `uxt-hww-kpi-delta` | inside `.uxt-hww` | partials/sections/hww-report.html |
 | `uxt-hww-kpi-grid` | inside `.uxt-hww` | partials/sections/hww-report.html |
 | `uxt-hww-kpi-head` | inside `.uxt-hww` | partials/sections/hww-report.html |
+| `uxt-hww-kpi-industry` | inside `.uxt-hww` | partials/sections/hww-report.html |
 | `uxt-hww-kpi-meta` | inside `.uxt-hww` | partials/sections/hww-report.html |
+| `uxt-hww-kpi-metric` | inside `.uxt-hww` | partials/sections/hww-report.html |
 | `uxt-hww-kpi-note` | inside `.uxt-hww` | partials/sections/hww-report.html |
-| `uxt-hww-kpi-values` | inside `.uxt-hww` | partials/sections/hww-report.html |
+| `uxt-hww-kpi-result` | inside `.uxt-hww` | partials/sections/hww-report.html |
 | `uxt-hww-placeholder` | inside `.uxt-hww` | not used yet |
 | `uxt-hww-report` | inside `.uxt-hww` | partials/sections/hww-report.html |
 | `uxt-hww-report-icon` | inside `.uxt-hww` | partials/sections/hww-report.html |

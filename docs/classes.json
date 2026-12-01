@@ -155,7 +155,8 @@
    "scopes": [],
    "example": ".uxt-label",
    "usedIn": [
-    "global/footer-global.html"
+    "global/footer-global.html",
+    "partials/sections/hww-report.html"
    ]
   },
   "uxt-accent": {
@@ -4236,7 +4237,7 @@
     "partials/sections/hww-report.html"
    ]
   },
-  "uxt-hww-kpi-values": {
+  "uxt-hww-kpi-industry": {
    "kind": "styled",
    "sources": [
     "PART T (new)"
@@ -4245,12 +4246,12 @@
    "scopes": [
     ".uxt-hww"
    ],
-   "example": ".uxt-hww .uxt-hww-kpi-values",
+   "example": ".uxt-hww .uxt-hww-kpi-industry",
    "usedIn": [
     "partials/sections/hww-report.html"
    ]
   },
-  "uxt-hww-kpi-before": {
+  "uxt-hww-kpi-metric": {
    "kind": "styled",
    "sources": [
     "PART T (new)"
@@ -4259,12 +4260,12 @@
    "scopes": [
     ".uxt-hww"
    ],
-   "example": ".uxt-hww .uxt-hww-kpi-before",
+   "example": ".uxt-hww .uxt-hww-kpi-metric",
    "usedIn": [
     "partials/sections/hww-report.html"
    ]
   },
-  "uxt-hww-kpi-after": {
+  "uxt-hww-kpi-result": {
    "kind": "styled",
    "sources": [
     "PART T (new)"
@@ -4273,12 +4274,12 @@
    "scopes": [
     ".uxt-hww"
    ],
-   "example": ".uxt-hww .uxt-hww-kpi-after",
+   "example": ".uxt-hww .uxt-hww-kpi-result",
    "usedIn": [
     "partials/sections/hww-report.html"
    ]
   },
-  "uxt-hww-kpi-arrow": {
+  "uxt-hww-kpi-change": {
    "kind": "styled",
    "sources": [
     "PART T (new)"
@@ -4287,7 +4288,7 @@
    "scopes": [
     ".uxt-hww"
    ],
-   "example": ".uxt-hww .uxt-hww-kpi-arrow",
+   "example": ".uxt-hww .uxt-hww-kpi-change",
    "usedIn": [
     "partials/sections/hww-report.html"
    ]

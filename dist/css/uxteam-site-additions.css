@@ -105,10 +105,6 @@
 }
 
 /* ---------- 2. The story ---------- */
-/* Bottom padding matches the top of the Services band that follows (Part C) */
-.uxt-hww .uxt-hww-story.uxt-section {
-    padding-bottom: 164px !important;
-}
 
 .uxt-hww .uxt-hww-story-list {
     display: flex;
@@ -179,40 +175,53 @@
 }
 
 .uxt-hww .uxt-hww-story-card {
-    padding: 32px;
     background: #ffffff;
     border: 1px solid var(--uxt-color-border);
     border-radius: 8px;
+    overflow: hidden;
 }
 
 .uxt-hww .uxt-hww-story-card > .uxt-p {
     margin: 0 !important;
+    padding: 28px 32px 24px !important;
 }
 
+/* Footer strip: what we do, what you give, what you get */
 .uxt-hww .uxt-hww-story-split {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    gap: 24px;
-    margin: 24px 0 0;
+    gap: 12px;
+    margin: 0;
+    padding: 16px;
+    background: #f2f3f8;
+    border-top: 1px solid #acb5c2;
 }
 
 .uxt-hww .uxt-hww-story-col {
-    padding-top: 16px;
-    border-top: 1px solid var(--uxt-color-border);
+    padding: 12px 16px 14px;
 }
 
+/* "You get" is the outcome: a white tile on the strip, Navy label */
 .uxt-hww .uxt-hww-story-col.is-get {
-    border-top: 2px solid var(--uxt-color-navy);
+    background: #ffffff;
+    border: 1px solid #acb5c2;
+    border-radius: 6px;
+}
+
+.uxt-hww .uxt-hww-story-col dt {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 6px;
+}
+
+.uxt-hww .uxt-hww-story-col dt svg {
+    flex: 0 0 auto;
 }
 
 .uxt-hww .uxt-hww-story-col.is-get dt {
     color: var(--uxt-color-navy) !important;
     opacity: 1;
-}
-
-.uxt-hww .uxt-hww-story-col dt {
-    display: block;
-    margin-bottom: 4px;
 }
 
 .uxt-hww .uxt-hww-story-col dd {
@@ -258,15 +267,16 @@
     margin: 0 !important;
 }
 
-/* Example KPI reports: four small cards, one per industry, all visible */
+/* Example KPI reports: four small cards, one per industry, all visible.
+   One level each: industry, metric, result, change, how it was measured */
 .uxt-hww .uxt-hww-kpi-head {
     display: flex;
     align-items: center;
-    gap: 16px;
-    margin-bottom: 24px;
+    gap: 12px;
+    margin: 64px 0 20px;
 }
 
-.uxt-hww .uxt-hww-kpi-head .uxt-h3-sm {
+.uxt-hww .uxt-hww-kpi-head .uxt-accent {
     margin: 0 !important;
 }
 
@@ -282,63 +292,53 @@
 .uxt-hww .uxt-hww-kpi {
     display: flex;
     flex-direction: column;
-    gap: 8px;
     padding: 24px;
     background: #ffffff;
     border: 1px solid var(--uxt-color-border);
     border-radius: 8px;
 }
 
-.uxt-hww .uxt-hww-kpi .uxt-h3-sm {
-    margin: 0 0 8px !important;
+.uxt-hww .uxt-hww-kpi-industry {
+    font-size: 16px !important;
+    color: var(--uxt-color-border) !important;
+    opacity: 1;
 }
 
-/* Baseline small and grey, result large and green: read left to right */
-.uxt-hww .uxt-hww-kpi-values {
-    display: flex;
-    align-items: baseline;
-    gap: 12px;
-    margin: 8px 0 0 !important;
+.uxt-hww .uxt-hww-kpi-metric {
+    margin: 4px 0 0 !important;
+    color: var(--uxt-color-navy) !important;
+}
+
+.uxt-hww .uxt-hww-kpi-result {
+    margin: 20px 0 4px !important;
     font-family: var(--uxt-font-besley) !important;
     font-weight: 700 !important;
+    font-size: 48px !important;
     line-height: 1 !important;
+    letter-spacing: -0.02em !important;
     font-variant-numeric: tabular-nums;
-}
-
-.uxt-hww .uxt-hww-kpi-before {
-    font-size: 28px;
-    color: var(--uxt-color-border);
-}
-
-.uxt-hww .uxt-hww-kpi-after {
-    font-size: 48px;
-    letter-spacing: -0.02em;
-    color: var(--uxt-hww-green);
-}
-
-.uxt-hww .uxt-hww-kpi-arrow {
-    flex: 0 0 auto;
-    align-self: center;
-    width: 20px;
-    height: 20px;
-    color: var(--uxt-color-border);
-}
-
-.uxt-hww .uxt-hww-kpi-delta {
-    margin: 0 !important;
-    font-weight: 600 !important;
     color: var(--uxt-hww-green) !important;
 }
 
+.uxt-hww .uxt-hww-kpi-change {
+    margin: 0 !important;
+    color: var(--uxt-color-border) !important;
+}
+
+.uxt-hww .uxt-hww-kpi-delta {
+    font-weight: 600;
+    color: var(--uxt-hww-green);
+}
+
 .uxt-hww .uxt-hww-kpi-meta {
-    margin: auto 0 0 !important;
-    padding-top: 16px;
-    border-top: 1px solid var(--uxt-color-border);
+    margin: 20px 0 0 !important;
+    padding-top: 14px;
+    border-top: 1px solid #acb5c2;
     color: var(--uxt-color-border) !important;
 }
 
 .uxt-hww .uxt-hww-kpi-note {
-    margin: 20px 0 0 !important;
+    margin: 16px 0 0 !important;
     color: var(--uxt-color-border) !important;
 }
 
@@ -393,9 +393,14 @@
     border-bottom: 0;
 }
 
-.uxt-hww .uxt-hww-way.is-featured .uxt-hww-way-head .uxt-accent,
 .uxt-hww .uxt-hww-way.is-featured .uxt-hww-way-head .uxt-h3 {
     color: #ffffff !important;
+}
+
+/* Aqua: the palette's label colour on Navy (LLM.md 8.2) */
+.uxt-hww .uxt-hww-way.is-featured .uxt-hww-way-head .uxt-accent {
+    color: #a9fbff !important;
+    opacity: 1;
 }
 
 .uxt-hww .uxt-hww-way.is-featured .uxt-hww-way-head .uxt-hww-tag {
@@ -509,11 +514,6 @@
 }
 
 /* ---------- Responsive ---------- */
-@media (max-width: 1024px) {
-    .uxt-hww .uxt-hww-story.uxt-section {
-        padding-bottom: 120px !important;
-    }
-}
 
 @media (max-width: 1280px) {
     .uxt-hww .uxt-hww-story-step {
@@ -618,19 +618,17 @@
     .uxt-hww .uxt-hww-center {
         margin-top: 40px;
     }
-    .uxt-hww .uxt-hww-story-card {
-        padding: 24px;
-    }
-    .uxt-hww .uxt-hww-story.uxt-section {
-        padding-bottom: 80px !important;
-    }
     .uxt-hww .uxt-hww-story-label,
     .uxt-hww .uxt-hww-story-num {
         font-size: 22px !important;
     }
     .uxt-hww .uxt-hww-story-split {
         grid-template-columns: 1fr;
-        gap: 16px;
+        gap: 8px;
+        padding: 12px;
+    }
+    .uxt-hww .uxt-hww-story-card > .uxt-p {
+        padding: 24px 20px 20px !important;
     }
     .uxt-hww .uxt-hww-report-steps {
         grid-template-columns: 1fr;

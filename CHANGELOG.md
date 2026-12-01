@@ -2,6 +2,14 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.14.0 · 1 Dec 2026
+
+How we work:
+- **Order:** Services now follows How we report (hero, The story, How we report, Services, Impact, Three ways to work, What to expect, FAQ). The story's 164px bottom padding (matched to Services) is removed now that How we report follows it.
+- **The story cards:** the intro sits on white; We do, You give and You get sit on a Mist footer strip, each label with a 20px Phosphor icon (wrench, handshake, seal-check). "You get" is a white tile with a Stroke Soft border and a Navy label.
+- **Example reports:** rebalanced to one level per line: industry (Besley 16, Steel), metric (label, Navy), the result (Besley 48, green), the change and baseline on one line, then what changed and how it was measured. The "What a report looks like" heading is now a quieter "Example reports" label with the Illustrative tag. The arrow and the separate baseline number are gone.
+- **Three ways to work:** the Audit eyebrow ("Clarity before you commit") is Aqua, the palette's label colour on Navy.
+
 ## 2.13.0 · 1 Dec 2026
 
 - How we work, The story: the process icons, G4 timeline and hover states are reverted at the person's request (back to 2.12.1).
