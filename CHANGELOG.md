@@ -2,13 +2,9 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
-## 2.21.1 · 1 Dec 2026
+## 2.22.0 · 2 Dec 2026
 
-- How we work, How we report: 100px between the four points and the outcome cards (64 at 1024 and below).
-
-## 2.21.0 · 1 Dec 2026
-
-- How we work, How we report: the "KPI reports by industry" cards are removed; the two approved homepage outcome cards (`sections/outcomes.html`, unchanged markup) now sit there, under the four points. The separate Impact section is removed so the cards are not shown twice. Their client band is a gradient on the Warm Glow band, accepted at the person's request. PART T: KPI and Impact rules removed, 64px above the cards.
+- How we work: back to the "KPI reports by industry" cards in How we report (as in 2.20.2), and the separate Impact section with the two approved outcome cards returns after Services. The 100px gap from 2.21.1 now sits between the four points and the KPI cards (64 at 1024 and below). Reverts 2.21.0 and 2.21.1.
 
 ## 2.20.2 · 1 Dec 2026
 

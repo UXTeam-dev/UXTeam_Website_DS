@@ -171,9 +171,12 @@
   Works inside <div class="uxt-home uxt-hww">. High weight: the page's proof.
   One Warm Glow band per page: this section is it on How we work.
   Top: four columns with Phosphor icons, what every report shows (numbers are kept
-  for the steps). Below: the two approved homepage outcome cards, exactly as in
-  sections/outcomes.html (at the person's request; their client band is a gradient
-  on the Warm Glow band, accepted). Change only the text. Real client numbers need written approval (LLM.md 4).
+  for the steps). Below: three example KPI cards, one per core industry (B2B SaaS
+  and AI, FinTech and insurance, real estate platforms), all
+  visible (no tabs: answers stay on the page). Each card, one level each:
+  industry (Besley, Navy), metric (label), baseline to result at one size
+  (baseline Steel, result green), the change in points, then what changed and how it was measured (Steel). Labeled Illustrative, no client data (LLM.md 4.8).
+  Change only the text. Real client numbers need written approval (LLM.md 4).
 -->
 <!-- ================= 4. HOW WE REPORT ================= -->
   <div class="uxt-full uxt-section uxt-hww-report" id="reporting">
@@ -207,52 +210,34 @@
         </li>
       </ol>
 
-      <!-- The approved homepage outcome cards (sections/outcomes.html), exactly as they are -->
-      <div class="uxt-case-grid">
-        <div class="uxt-case-card uxt-case-green">
-          <div class="uxt-case-top">
-            <img class="uxt-case-logo" src="/wp-content/uploads/2026/10/3motionAI-homepage.svg" alt="3motionAI">
-            <span class="uxt-accent">HealthTech &nbsp;·&nbsp; AI motion analysis</span>
-          </div>
-          <h3 class="uxt-h3 uxt-case-title">Redesigned the website and app. The new homepage lifted agent sign-ups.</h3>
-          <div class="uxt-case-visual">
-            <img class="uxt-case-img" src="/wp-content/uploads/2026/10/Redesigned-the-website-and-app-img.webp" alt="3motionAI app screens">
-            <div class="uxt-case-stat">
-              <p class="uxt-h3 uxt-white uxt-case-metric">4.0%<span class="uxt-case-arrow"><img src="https://new.ux.team/wp-content/uploads/2026/10/after-launch-arrow-icon.svg" alt="to" width="32" height="32"></span>5.4%</p>
-              <p class="uxt-p uxt-white uxt-case-suffix">after launch</p>
-              <a href="#" class="uxt-button uxt-button-secondary uxt-button-dark">
-                <span class="uxt-button-label">Read Case</span>
-                <span class="uxt-button-circle">
-                  <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                  <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                </span>
-              </a>
-            </div>
-          </div>
-        </div>
-
-        <div class="uxt-case-card uxt-case-purple">
-          <div class="uxt-case-top">
-            <img class="uxt-case-logo" src="/wp-content/uploads/2026/10/voro-homepage.svg" alt="VORO">
-            <span class="uxt-accent">PropTech &nbsp;·&nbsp; Brokerage platform</span>
-          </div>
-          <h3 class="uxt-h3 uxt-case-title">Redesigned the website and app. The new homepage lifted agent sign-ups.</h3>
-          <div class="uxt-case-visual">
-            <img class="uxt-case-img" src="/wp-content/uploads/2026/10/Redesigned-the-website-and-app-img2.webp" alt="VORO website on a laptop">
-            <div class="uxt-case-stat">
-              <p class="uxt-h3 uxt-white uxt-case-metric">4.0%<span class="uxt-case-arrow"><img src="https://new.ux.team/wp-content/uploads/2026/10/after-launch-arrow-icon.svg" alt="to" width="32" height="32"></span>5.4%</p>
-              <p class="uxt-p uxt-white uxt-case-suffix">after launch</p>
-              <a href="#" class="uxt-button uxt-button-secondary uxt-button-dark">
-                <span class="uxt-button-label">Read Case</span>
-                <span class="uxt-button-circle">
-                  <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                  <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                </span>
-              </a>
-            </div>
-          </div>
-        </div>
+      <div class="uxt-hww-kpi-head">
+        <p class="uxt-accent uxt-accent-strong">KPI reports by industry</p>
+        <span class="uxt-hww-tag">Illustrative</span>
+        <p class="uxt-p uxt-p-xs uxt-hww-kpi-note">Illustrative numbers, not client data. Your report tracks your own metric.</p>
       </div>
+      <ul class="uxt-hww-kpi-grid">
+        <li class="uxt-hww-kpi">
+          <span class="uxt-accent uxt-hww-kpi-industry">B2B SaaS and AI</span>
+          <p class="uxt-label uxt-hww-kpi-metric">Trial to paid conversion</p>
+          <p class="uxt-hww-kpi-result" role="img" aria-label="From 9% to 12%"><span class="uxt-hww-kpi-before">9%</span><svg class="uxt-hww-kpi-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12h15M14 6l6 6-6 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="uxt-hww-kpi-after">12%</span></p>
+          <p class="uxt-p uxt-p-xs uxt-hww-kpi-change"><span class="uxt-hww-kpi-delta">+3 points</span></p>
+          <p class="uxt-p uxt-p-xs uxt-hww-kpi-meta">Simpler onboarding<br>6-week A/B test</p>
+        </li>
+        <li class="uxt-hww-kpi">
+          <span class="uxt-accent uxt-hww-kpi-industry">FinTech and insurance</span>
+          <p class="uxt-label uxt-hww-kpi-metric">Quote form completion</p>
+          <p class="uxt-hww-kpi-result" role="img" aria-label="From 38% to 46%"><span class="uxt-hww-kpi-before">38%</span><svg class="uxt-hww-kpi-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12h15M14 6l6 6-6 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="uxt-hww-kpi-after">46%</span></p>
+          <p class="uxt-p uxt-p-xs uxt-hww-kpi-change"><span class="uxt-hww-kpi-delta">+8 points</span></p>
+          <p class="uxt-p uxt-p-xs uxt-hww-kpi-meta">Shorter quote flow<br>4-week A/B test</p>
+        </li>
+        <li class="uxt-hww-kpi">
+          <span class="uxt-accent uxt-hww-kpi-industry">Real estate platforms</span>
+          <p class="uxt-label uxt-hww-kpi-metric">Lead form submissions</p>
+          <p class="uxt-hww-kpi-result" role="img" aria-label="From 2.1% to 2.7%"><span class="uxt-hww-kpi-before">2.1%</span><svg class="uxt-hww-kpi-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12h15M14 6l6 6-6 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="uxt-hww-kpi-after">2.7%</span></p>
+          <p class="uxt-p uxt-p-xs uxt-hww-kpi-change"><span class="uxt-hww-kpi-delta">+0.6 points</span></p>
+          <p class="uxt-p uxt-p-xs uxt-hww-kpi-meta">Clearer listing pages<br>4 weeks after launch</p>
+        </li>
+      </ul>
     </div>
   </div>
 
@@ -336,6 +321,62 @@
             <div class="uxt-service-card">
               <h3 class="uxt-h3 uxt-white">Design systems</h3>
               <p class="uxt-p uxt-white">One system for every team shipping your product.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= 5. IMPACT (approved outcome cards, exactly as on the homepage) ================= -->
+  <div class="uxt-full uxt-section uxt-outcomes" id="impact">
+    <div class="uxt-container">
+      <div class="uxt-heading">
+        <p class="uxt-subheading underline-sky-blue">Impact</p>
+        <h2 class="uxt-h2">Outcomes we've delivered</h2>
+      </div>
+
+      <div class="uxt-case-grid">
+        <div class="uxt-case-card uxt-case-green">
+          <div class="uxt-case-top">
+            <img class="uxt-case-logo" src="/wp-content/uploads/2026/10/3motionAI-homepage.svg" alt="3motionAI">
+            <span class="uxt-accent">HealthTech &nbsp;·&nbsp; AI motion analysis</span>
+          </div>
+          <h3 class="uxt-h3 uxt-case-title">Redesigned the website and app. The new homepage lifted agent sign-ups.</h3>
+          <div class="uxt-case-visual">
+            <img class="uxt-case-img" src="/wp-content/uploads/2026/10/Redesigned-the-website-and-app-img.webp" alt="3motionAI app screens">
+            <div class="uxt-case-stat">
+              <p class="uxt-h3 uxt-white uxt-case-metric">4.0%<span class="uxt-case-arrow"><img src="https://new.ux.team/wp-content/uploads/2026/10/after-launch-arrow-icon.svg" alt="to" width="32" height="32"></span>5.4%</p>
+              <p class="uxt-p uxt-white uxt-case-suffix">after launch</p>
+              <a href="#" class="uxt-button uxt-button-secondary uxt-button-dark">
+                <span class="uxt-button-label">Read Case</span>
+                <span class="uxt-button-circle">
+                  <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="uxt-case-card uxt-case-purple">
+          <div class="uxt-case-top">
+            <img class="uxt-case-logo" src="/wp-content/uploads/2026/10/voro-homepage.svg" alt="VORO">
+            <span class="uxt-accent">PropTech &nbsp;·&nbsp; Brokerage platform</span>
+          </div>
+          <h3 class="uxt-h3 uxt-case-title">Redesigned the website and app. The new homepage lifted agent sign-ups.</h3>
+          <div class="uxt-case-visual">
+            <img class="uxt-case-img" src="/wp-content/uploads/2026/10/Redesigned-the-website-and-app-img2.webp" alt="VORO website on a laptop">
+            <div class="uxt-case-stat">
+              <p class="uxt-h3 uxt-white uxt-case-metric">4.0%<span class="uxt-case-arrow"><img src="https://new.ux.team/wp-content/uploads/2026/10/after-launch-arrow-icon.svg" alt="to" width="32" height="32"></span>5.4%</p>
+              <p class="uxt-p uxt-white uxt-case-suffix">after launch</p>
+              <a href="#" class="uxt-button uxt-button-secondary uxt-button-dark">
+                <span class="uxt-button-label">Read Case</span>
+                <span class="uxt-button-circle">
+                  <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </span>
+              </a>
             </div>
           </div>
         </div>

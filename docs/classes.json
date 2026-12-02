@@ -65,11 +65,11 @@
    "example": ".uxt-h3",
    "usedIn": [
     "pages/homepage.html",
+    "pages/how-we-work.html",
     "pages/what-we-do.html",
     "partials/sections/approach-stats.html",
     "partials/sections/capabilities.html",
     "partials/sections/engage.html",
-    "partials/sections/hww-report.html",
     "partials/sections/hww-ways.html",
     "partials/sections/industries.html",
     "partials/sections/outcomes.html",
@@ -155,7 +155,8 @@
    "scopes": [],
    "example": ".uxt-label",
    "usedIn": [
-    "global/footer-global.html"
+    "global/footer-global.html",
+    "partials/sections/hww-report.html"
    ]
   },
   "uxt-accent": {
@@ -300,6 +301,7 @@
     "pages/what-we-do.html",
     "partials/elements/placeholder.html",
     "partials/sections/capabilities.html",
+    "partials/sections/hww-report.html",
     "partials/sections/hww-story.html"
    ]
   },
@@ -358,7 +360,6 @@
     "pages/how-we-work.html",
     "pages/what-we-do.html",
     "partials/sections/hero.html",
-    "partials/sections/hww-report.html",
     "partials/sections/outcomes.html",
     "partials/sections/services.html",
     "partials/sections/stories.html",
@@ -633,6 +634,7 @@
    "usedIn": [
     "global/footer-global.html",
     "pages/homepage.html",
+    "pages/how-we-work.html",
     "pages/what-we-do.html",
     "partials/elements/button-icon.html",
     "partials/elements/button-in-card.html",
@@ -640,7 +642,6 @@
     "partials/sections/capabilities.html",
     "partials/sections/engage.html",
     "partials/sections/hero.html",
-    "partials/sections/hww-report.html",
     "partials/sections/industries.html",
     "partials/sections/insights.html",
     "partials/sections/outcomes.html",
@@ -660,13 +661,13 @@
    "usedIn": [
     "global/footer-global.html",
     "pages/homepage.html",
+    "pages/how-we-work.html",
     "pages/what-we-do.html",
     "partials/elements/button-in-card.html",
     "partials/elements/button.html",
     "partials/sections/capabilities.html",
     "partials/sections/engage.html",
     "partials/sections/hero.html",
-    "partials/sections/hww-report.html",
     "partials/sections/outcomes.html",
     "partials/sections/services.html",
     "partials/sections/stories.html"
@@ -699,6 +700,7 @@
    "usedIn": [
     "global/footer-global.html",
     "pages/homepage.html",
+    "pages/how-we-work.html",
     "pages/what-we-do.html",
     "partials/elements/button-icon.html",
     "partials/elements/button-in-card.html",
@@ -706,7 +708,6 @@
     "partials/sections/capabilities.html",
     "partials/sections/engage.html",
     "partials/sections/hero.html",
-    "partials/sections/hww-report.html",
     "partials/sections/industries.html",
     "partials/sections/insights.html",
     "partials/sections/outcomes.html",
@@ -726,6 +727,7 @@
    "usedIn": [
     "global/footer-global.html",
     "pages/homepage.html",
+    "pages/how-we-work.html",
     "pages/what-we-do.html",
     "partials/elements/button-icon.html",
     "partials/elements/button-in-card.html",
@@ -733,7 +735,6 @@
     "partials/sections/capabilities.html",
     "partials/sections/engage.html",
     "partials/sections/hero.html",
-    "partials/sections/hww-report.html",
     "partials/sections/industries.html",
     "partials/sections/insights.html",
     "partials/sections/outcomes.html",
@@ -777,9 +778,9 @@
    "example": ".uxt-button-primary.uxt-button-dark",
    "usedIn": [
     "pages/homepage.html",
+    "pages/how-we-work.html",
     "pages/what-we-do.html",
     "partials/sections/hero.html",
-    "partials/sections/hww-report.html",
     "partials/sections/outcomes.html"
    ]
   },
@@ -794,10 +795,10 @@
    "example": ".uxt-button-secondary",
    "usedIn": [
     "pages/homepage.html",
+    "pages/how-we-work.html",
     "pages/what-we-do.html",
     "partials/sections/capabilities.html",
     "partials/sections/engage.html",
-    "partials/sections/hww-report.html",
     "partials/sections/outcomes.html",
     "partials/sections/stories.html"
    ]
@@ -862,6 +863,7 @@
     "partials/sections/approach-stats.html",
     "partials/sections/engage.html",
     "partials/sections/faq.html",
+    "partials/sections/hww-report.html",
     "partials/sections/hww-ways.html"
    ]
   },
@@ -1007,22 +1009,6 @@
   "uxt-outcomes": {
    "kind": "styled",
    "sources": [
-    "PART C"
-   ],
-   "scope": ".uxt-home",
-   "scopes": [
-    ".uxt-home"
-   ],
-   "example": ".uxt-home .uxt-outcomes",
-   "usedIn": [
-    "pages/homepage.html",
-    "pages/what-we-do.html",
-    "partials/sections/outcomes.html"
-   ]
-  },
-  "uxt-case-grid": {
-   "kind": "styled",
-   "sources": [
     "PART C",
     "PART T (new)"
    ],
@@ -1031,11 +1017,28 @@
     ".uxt-home",
     ".uxt-hww"
    ],
+   "example": ".uxt-home .uxt-outcomes",
+   "usedIn": [
+    "pages/homepage.html",
+    "pages/how-we-work.html",
+    "pages/what-we-do.html",
+    "partials/sections/outcomes.html"
+   ]
+  },
+  "uxt-case-grid": {
+   "kind": "styled",
+   "sources": [
+    "PART C"
+   ],
+   "scope": ".uxt-home",
+   "scopes": [
+    ".uxt-home"
+   ],
    "example": ".uxt-home .uxt-case-grid",
    "usedIn": [
     "pages/homepage.html",
+    "pages/how-we-work.html",
     "pages/what-we-do.html",
-    "partials/sections/hww-report.html",
     "partials/sections/outcomes.html"
    ]
   },
@@ -1051,8 +1054,8 @@
    "example": ".uxt-home .uxt-case-card",
    "usedIn": [
     "pages/homepage.html",
+    "pages/how-we-work.html",
     "pages/what-we-do.html",
-    "partials/sections/hww-report.html",
     "partials/sections/outcomes.html"
    ]
   },
@@ -1068,8 +1071,8 @@
    "example": ".uxt-home .uxt-case-top",
    "usedIn": [
     "pages/homepage.html",
+    "pages/how-we-work.html",
     "pages/what-we-do.html",
-    "partials/sections/hww-report.html",
     "partials/sections/outcomes.html"
    ]
   },
@@ -1085,8 +1088,8 @@
    "example": ".uxt-home .uxt-case-logo",
    "usedIn": [
     "pages/homepage.html",
+    "pages/how-we-work.html",
     "pages/what-we-do.html",
-    "partials/sections/hww-report.html",
     "partials/sections/outcomes.html"
    ]
   },
@@ -1102,8 +1105,8 @@
    "example": ".uxt-home .uxt-case-title",
    "usedIn": [
     "pages/homepage.html",
+    "pages/how-we-work.html",
     "pages/what-we-do.html",
-    "partials/sections/hww-report.html",
     "partials/sections/outcomes.html"
    ]
   },
@@ -1119,8 +1122,8 @@
    "example": ".uxt-home .uxt-case-visual",
    "usedIn": [
     "pages/homepage.html",
+    "pages/how-we-work.html",
     "pages/what-we-do.html",
-    "partials/sections/hww-report.html",
     "partials/sections/outcomes.html"
    ]
   },
@@ -1136,8 +1139,8 @@
    "example": ".uxt-home .uxt-case-green .uxt-case-visual",
    "usedIn": [
     "pages/homepage.html",
+    "pages/how-we-work.html",
     "pages/what-we-do.html",
-    "partials/sections/hww-report.html",
     "partials/sections/outcomes.html"
    ]
   },
@@ -1153,8 +1156,8 @@
    "example": ".uxt-home .uxt-case-purple .uxt-case-visual",
    "usedIn": [
     "pages/homepage.html",
+    "pages/how-we-work.html",
     "pages/what-we-do.html",
-    "partials/sections/hww-report.html",
     "partials/sections/outcomes.html"
    ]
   },
@@ -1170,8 +1173,8 @@
    "example": ".uxt-home .uxt-case-img",
    "usedIn": [
     "pages/homepage.html",
+    "pages/how-we-work.html",
     "pages/what-we-do.html",
-    "partials/sections/hww-report.html",
     "partials/sections/outcomes.html"
    ]
   },
@@ -1187,8 +1190,8 @@
    "example": ".uxt-home .uxt-case-stat",
    "usedIn": [
     "pages/homepage.html",
+    "pages/how-we-work.html",
     "pages/what-we-do.html",
-    "partials/sections/hww-report.html",
     "partials/sections/outcomes.html"
    ]
   },
@@ -1205,8 +1208,8 @@
    "example": ".uxt-home .uxt-case-arrow",
    "usedIn": [
     "pages/homepage.html",
+    "pages/how-we-work.html",
     "pages/what-we-do.html",
-    "partials/sections/hww-report.html",
     "partials/sections/outcomes.html"
    ]
   },
@@ -1222,8 +1225,8 @@
    "example": ".uxt-home .uxt-case-metric",
    "usedIn": [
     "pages/homepage.html",
+    "pages/how-we-work.html",
     "pages/what-we-do.html",
-    "partials/sections/hww-report.html",
     "partials/sections/outcomes.html"
    ]
   },
@@ -1239,8 +1242,8 @@
    "example": ".uxt-home .uxt-case-suffix",
    "usedIn": [
     "pages/homepage.html",
+    "pages/how-we-work.html",
     "pages/what-we-do.html",
-    "partials/sections/hww-report.html",
     "partials/sections/outcomes.html"
    ]
   },
@@ -4192,6 +4195,188 @@
     "partials/sections/hww-report.html"
    ]
   },
+  "uxt-hww-kpi-head": {
+   "kind": "styled",
+   "sources": [
+    "PART T (new)"
+   ],
+   "scope": ".uxt-hww",
+   "scopes": [
+    ".uxt-hww"
+   ],
+   "example": ".uxt-hww .uxt-hww-kpi-head",
+   "usedIn": [
+    "partials/sections/hww-report.html"
+   ]
+  },
+  "uxt-hww-kpi-grid": {
+   "kind": "styled",
+   "sources": [
+    "PART T (new)"
+   ],
+   "scope": ".uxt-hww",
+   "scopes": [
+    ".uxt-hww"
+   ],
+   "example": ".uxt-hww .uxt-hww-kpi-grid",
+   "usedIn": [
+    "partials/sections/hww-report.html"
+   ]
+  },
+  "uxt-hww-kpi": {
+   "kind": "styled",
+   "sources": [
+    "PART T (new)"
+   ],
+   "scope": ".uxt-hww",
+   "scopes": [
+    ".uxt-hww"
+   ],
+   "example": ".uxt-hww .uxt-hww-kpi",
+   "usedIn": [
+    "partials/sections/hww-report.html"
+   ]
+  },
+  "uxt-hww-kpi-industry": {
+   "kind": "styled",
+   "sources": [
+    "PART T (new)"
+   ],
+   "scope": ".uxt-hww",
+   "scopes": [
+    ".uxt-hww"
+   ],
+   "example": ".uxt-hww .uxt-hww-kpi-industry",
+   "usedIn": [
+    "partials/sections/hww-report.html"
+   ]
+  },
+  "uxt-hww-kpi-metric": {
+   "kind": "styled",
+   "sources": [
+    "PART T (new)"
+   ],
+   "scope": ".uxt-hww",
+   "scopes": [
+    ".uxt-hww"
+   ],
+   "example": ".uxt-hww .uxt-hww-kpi-metric",
+   "usedIn": [
+    "partials/sections/hww-report.html"
+   ]
+  },
+  "uxt-hww-kpi-result": {
+   "kind": "styled",
+   "sources": [
+    "PART T (new)"
+   ],
+   "scope": ".uxt-hww",
+   "scopes": [
+    ".uxt-hww"
+   ],
+   "example": ".uxt-hww .uxt-hww-kpi-result",
+   "usedIn": [
+    "partials/sections/hww-report.html"
+   ]
+  },
+  "uxt-hww-kpi-before": {
+   "kind": "styled",
+   "sources": [
+    "PART T (new)"
+   ],
+   "scope": ".uxt-hww",
+   "scopes": [
+    ".uxt-hww"
+   ],
+   "example": ".uxt-hww .uxt-hww-kpi-before",
+   "usedIn": [
+    "partials/sections/hww-report.html"
+   ]
+  },
+  "uxt-hww-kpi-after": {
+   "kind": "styled",
+   "sources": [
+    "PART T (new)"
+   ],
+   "scope": ".uxt-hww",
+   "scopes": [
+    ".uxt-hww"
+   ],
+   "example": ".uxt-hww .uxt-hww-kpi-after",
+   "usedIn": [
+    "partials/sections/hww-report.html"
+   ]
+  },
+  "uxt-hww-kpi-arrow": {
+   "kind": "styled",
+   "sources": [
+    "PART T (new)"
+   ],
+   "scope": ".uxt-hww",
+   "scopes": [
+    ".uxt-hww"
+   ],
+   "example": ".uxt-hww .uxt-hww-kpi-arrow",
+   "usedIn": [
+    "partials/sections/hww-report.html"
+   ]
+  },
+  "uxt-hww-kpi-change": {
+   "kind": "styled",
+   "sources": [
+    "PART T (new)"
+   ],
+   "scope": ".uxt-hww",
+   "scopes": [
+    ".uxt-hww"
+   ],
+   "example": ".uxt-hww .uxt-hww-kpi-change",
+   "usedIn": [
+    "partials/sections/hww-report.html"
+   ]
+  },
+  "uxt-hww-kpi-delta": {
+   "kind": "styled",
+   "sources": [
+    "PART T (new)"
+   ],
+   "scope": ".uxt-hww",
+   "scopes": [
+    ".uxt-hww"
+   ],
+   "example": ".uxt-hww .uxt-hww-kpi-delta",
+   "usedIn": [
+    "partials/sections/hww-report.html"
+   ]
+  },
+  "uxt-hww-kpi-meta": {
+   "kind": "styled",
+   "sources": [
+    "PART T (new)"
+   ],
+   "scope": ".uxt-hww",
+   "scopes": [
+    ".uxt-hww"
+   ],
+   "example": ".uxt-hww .uxt-hww-kpi-meta",
+   "usedIn": [
+    "partials/sections/hww-report.html"
+   ]
+  },
+  "uxt-hww-kpi-note": {
+   "kind": "styled",
+   "sources": [
+    "PART T (new)"
+   ],
+   "scope": ".uxt-hww",
+   "scopes": [
+    ".uxt-hww"
+   ],
+   "example": ".uxt-hww .uxt-hww-kpi-note",
+   "usedIn": [
+    "partials/sections/hww-report.html"
+   ]
+  },
   "uxt-hww-ways-grid": {
    "kind": "styled",
    "sources": [
@@ -4300,7 +4485,9 @@
     ".uxt-hww"
    ],
    "example": ".uxt-hww .uxt-hww-way.is-featured .uxt-hww-way-head .uxt-hww-tag",
-   "usedIn": []
+   "usedIn": [
+    "partials/sections/hww-report.html"
+   ]
   },
   "uxt-hww-trust-grid": {
    "kind": "styled",
