@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 3.6.1 · 2 Dec 2026
+
+Contact page, Where to find us: addresses written line by line as supplied, without line end commas: "B-1304, Sankalp Iconic Tower / Ambli Road, Sanidhya / Ahmedabad, Gujarat 380054, India", "3206, The One Tower / Barsha Heights, Sheikh Zayed Road / Dubai, UAE", "101 Edison Glen Terrace / Edison, NJ 08837 / USA".
+
 ## 3.6.0 · 2 Dec 2026
 
 Contact page, contact desk: built as Figma "Contact desk" (2984:19365). No Aqua to Peach line on top; both columns start 48px down (were 60). Follow us on is an Ink panel (#0D1315, Steel line on its left) with white title and intro, and the team photo at its foot fading up into the panel. LinkedIn and Instagram rows show only the handle (white, H3 Small) with a 36px Aqua to Peach icon tile (Navy logo) and the dark icon button with the diagonal arrow; one Steel hairline between them, no line above. Tablet and mobile: the photo sits under the channels, edge to edge. The photo needs uploading to WordPress (docs/OPEN-ITEMS.md).
