@@ -4,6 +4,7 @@ Newest first. One entry per change that reaches GitHub. Name the Figma node when
 
 ## 2.10.0 · 2 Dec 2026
 
+- White label service cards: the "Under your brand" label and line removed from all seven cards, as asked; its CSS (`uxt-wl-fit`) removed from PART U. HTML and CSS changed.
 White label page, as asked:
 - "Why agencies choose UXTeam" redesigned: Deep Navy band with a number-led statement (50+ agency partners, Besley numeral in peach, one line, the dark Primary button) beside six reason cards with the homepage service card stroke and glass icon tiles. New partial `wl-why`.
 - "Agencies that scaled with us" is the approved success story section (featured E2M video story and three story cards) with one closing button "Read Partnership Stories". The anonymized story rows and `wl-stories` were removed.
