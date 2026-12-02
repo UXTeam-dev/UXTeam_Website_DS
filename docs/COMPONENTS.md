@@ -41,11 +41,13 @@ Icons: `<!-- @icon name size="32" class="uxt-…" -->` inlines a Phosphor Light 
 | `capabilities.html` | Sticky tabs + stacked capability cards | `.uxt-wwd` only | `uxt-cap-tab`, `uxt-cap-card`. Needs `capabilities-script.html` once at the end of the page |
 | `why.html` | Why choose UXTeam, four icon columns | `.uxt-wwd` only | `uxt-why-item`, `uxt-why-icon` |
 | `wl-fixes.html` | Problem and fix rows: problem (H3 small + line), quiet Steel arrow, fix (56px tint icon tile + line). Mobile: fix under its problem | `.uxt-wl` only (PART U) | `uxt-wl-fix-row`, `uxt-wl-fix-problem`, `uxt-wl-fix-answer`, `uxt-wl-icon-tile` |
-| `wl-services.html` | Service cards (title, intro, list label, arrow list, Where it fits, optional link, 518 square visual) + CTA band (LLM.md 13.9) | `.uxt-wl` only (PART U) | `uxt-wl-service-card`, `uxt-wl-points`, `uxt-wl-fit`, `uxt-wl-band` |
-| `wl-win.html` | Three icon columns on the Warm Glow band | `.uxt-wl` only (PART U) | `uxt-wl-win-grid`, `uxt-wl-win-item` |
+| `wl-services.html` | Seven service cards with an index bar of links that sticks to the top; cards stack on desktop (CSS only). Each card: title, intro, list label, arrow list, Where it fits, a 518 square drawn scene (`partials/graphics/wl-scene-*.html`). Closes with the CTA band | `.uxt-wl` only (PART U) | `uxt-wl-tabs`, `uxt-wl-tab`, `uxt-wl-service-card`, `uxt-wl-points`, `uxt-wl-band` |
+| `wl-stories.html` | Anonymized partnership stories: three cards, Besley meta (agency type, place), title, one line, a published quote with the role only | `.uxt-wl` only (PART U) | `uxt-wl-story`, `uxt-wl-story-quote` |
+| `wl-team.html` | Who you'll work with: three role columns with tint icon tiles, then the approved stats row | `.uxt-wl` only (PART U) | `uxt-wl-team-grid`, `uxt-wl-team-item`, `uxt-stats` |
+| `wl-trust.html` | Confidentiality on the Deep Navy band: four columns, white icons on glass tiles | `.uxt-wl` only (PART U) | `uxt-wl-trust`, `uxt-wl-trust-item`, `uxt-wl-icon-dark` |
 | `wl-compare.html` | Comparison table (LLM.md 13.8), UXTeam column highlighted, scrolls on mobile with the first column fixed | `.uxt-wl` only (PART U) | `uxt-wl-table`, `uxt-wl-us` |
 
-The White label page also reuses `process.html` with its own five steps and curated 64px icons (`assets/icons/custom/wl-*.svg`, placed with `@icon … set="custom" size="64" class="uxt-wl-step-svg"`), `engage.html` as four columns, and `uxt-wl-center` for a centered closing button.
+The White label page also reuses `process.html` with its own five steps and curated 64px icons (`assets/icons/custom/wl-*.svg`, placed with `@icon … set="custom" size="64" class="uxt-wl-step-svg"`), `engage.html` with three ways to partner, and `uxt-wl-center` for a centered closing button.
 
 A section that works only inside `.uxt-wwd` or `.uxt-about` is used on another page only after its styles move to a shared PART (CSS-GUIDE 5.4).
 

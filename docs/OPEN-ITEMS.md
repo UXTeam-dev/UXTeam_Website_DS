@@ -19,19 +19,15 @@ Things that are placeholders, pending a decision, or waiting for a file. Remove 
 
 | Item | Where | Until then |
 |---|---|---|
-| Typical start time for a new partnership | Fix row 2, comparison table (Time to start), FAQ "How fast can you start?" | Visible `[confirm X] days` |
-| Design only, or design and build? | FAQ "Do you build websites, or design only?" | Visible `[confirm with Chintan: …]` at the end of the answer |
-| Review of every comparison table cell | Comparison table (draft positioning in the page copy) | Shown as written in the copy; not final |
-| White label UX audit sample report | "See a Sample Report" link in the UX audits card | `href="#"` |
-| Agency partner count: copy says [75]+, approved fact is 50+ | Hero trust line | "The design team behind 50+ agencies." |
-| Agency partner logos that agreed to be shown, and their label | Under the hero | The standard trusted-by marquee and label, unchanged (LLM.md 12.5) |
-| Testimonials 1 and 2 and the partnership story card (placeholders in the copy) | Partnership stories | Not on the page; the approved stories section (E2M video, Squaircle, Section, RBBI) carries the proof |
-| Four ways to partner vs the three ways to work rule | Ways to partner | Built as four, as the copy says (agency channel); confirm |
-| Three service visuals, 518 x 518 | Service cards | Drawn illustrative scenes (`partials/graphics/wl-scene-*.html`); swap for approved work samples if wanted |
-| Five process icons `wl-*.svg` to upload, or keep inline | Process | Inlined SVG in the page body |
-| Links: `/how-we-work/`, `/success-story/` | Closing buttons | As written; confirm the URLs |
-| Install the CSS sync (GitHub key, Actions on, plugin in WordPress) | So CSS changed in WordPress reaches the repo automatically: docs/WORDPRESS-CSS-SYNC.md | Developers send the CSS back by hand |
-| Put the updated `uxteam-site.css` live (PART T shared helpers and PART U White label are merged into it) | Salient > Custom CSS: replace the whole file | Until then the White label page's new sections are unstyled |
+| Typical start time for a new partnership | Why agencies choose us (row 2), comparison table (Time to start), FAQ "How fast can you start?" | Visible `[confirm X] days` |
+| Design only, or design and build? | FAQ "Do you build websites, or design only?" | Visible `[confirm with Chintan: …]` |
+| Confirm the research offer (interviews and moderated usability tests; does UXTeam recruit participants?) | Service card "UX research and usability testing" | Written as plan, run, report; no recruiting promised |
+| Confirm "a design lead for your account" on every partnership | Who you'll work with | As written |
+| Anonymized stories: the three agencies are happy with the description, and quotes credited to a role only | Partnership stories (RBBI, Section, DXB Live, from published quotes) | As written |
+| Review of every comparison table cell | Comparison table | Draft positioning, neutral wording |
+| Audexa named as "our AI tool" | UX audits card | As written |
+| Links to confirm: "See Engagement Terms and Pricing" (`/how-we-work/`) | Ways to partner | As written |
+| Ask the developers to run their capabilities script on `.uxt-wl` too | Services index bar: marks the active service while scrolling, and keeps sticking where Salient hides overflow | The bar is plain links; sticking is CSS only |
 
 ## Waiting for files
 

@@ -2,6 +2,14 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.8.0 · 2 Dec 2026
+
+**White label page rebuilt from the new brief.** Order: hero ("Your design team, under your name") and logo strip; why agencies choose us (six problem and fix rows, pre-sales folded in); seven white label services (index bar and stacking cards, What we do style); partnership stories (anonymized); how the partnership works (process); ways to partner (per project, retainer, embedded team); who you'll work with (roles and stats); confidentiality (NDA, IP, your branding) on the page's Deep Navy band; comparison (UXTeam, hiring in-house, freelancers); agency FAQ. The booking card is the global one.
+- Removed: the pre-sales Warm Glow band (now a row in "why"), the confidentiality note in the process (now its own section), the four-way partner grid, the generalist agency column.
+- Four new drawn scenes: research and usability testing, CRO, design systems, AI and agent UX (`partials/graphics/wl-scene-*.html`).
+- PART U rewritten: index bar and sticky stacking cards (CSS only), story cards, team columns, Deep Navy band, spacing kept (more between white sections, standard next to the hero, the Deep Navy band and the booking card). New partials `wl-stories`, `wl-team`, `wl-trust`; `wl-win` removed. Page HTML and CSS both changed.
+- OPEN-ITEMS: new items to confirm (research offer, design lead, anonymized stories, script request).
+
 ## 2.7.0 · 30 Nov 2026
 
 - White label page: more space between its white sections, as asked (desktop 280 instead of 220, 1024 and below 220 instead of 180, phones 180 instead of 144, small phones 160 instead of 120). The space under the dark hero and above the booking card and footer keeps the site standard. PART U section 9 of `uxteam-site.css`; CSS only, the page HTML is unchanged. Homepage and What we do unaffected.
