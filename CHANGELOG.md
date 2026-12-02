@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.24.1 · 2 Dec 2026
+
+- How we work, The story: step numbers larger (Besley 24, 20 on mobile) and full Navy.
+
 ## 2.24.0 · 2 Dec 2026
 
 - How we work, The story, step cards rebuilt from Figma 3061:1125 ("The story · 08 · Numbered timeline"): the description, then We do and You give side by side with 32px Mist icon tiles (Phosphor Light 20: users-three, chats-circle) split by a Steel divider, then a full-width G6 tint "You get" strip (Aqua to Peach, white tile, package icon) built like the other two (tile, label, text under it). Left: the step number now sits above the step name (Besley 16), and the name is larger (Besley 28, 24 on mobile). The timeline keeps its small dot.
