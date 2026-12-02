@@ -9822,13 +9822,15 @@ body.uxt-insight-page .wpb_raw_code:has(.uxt-insight-article) {
     opacity: 0.8;
 }
 
-/* Closing row: the proof (approved 50+ agency partners) beside the button,
-   so the section reads reasons, then proof, then the action */
+/* Closing row: the proof (approved 50+ agency partners) on one line at the
+   left, the button at the right end, so the section reads reasons, then
+   proof, then the action */
 .uxt-wl .uxt-wl-why-close {
     display: flex;
+    flex-wrap: wrap;
     align-items: center;
-    justify-content: center;
-    gap: 40px;
+    justify-content: space-between;
+    gap: 24px 40px;
     margin-top: 64px;
 }
 
@@ -9850,6 +9852,7 @@ body.uxt-insight-page .wpb_raw_code:has(.uxt-insight-article) {
 
 .uxt-wl .uxt-wl-why-proof .uxt-accent {
     text-align: left;
+    white-space: nowrap;
     opacity: 0.85;
 }
 
@@ -10181,8 +10184,12 @@ body.uxt-insight-page .wpb_raw_code:has(.uxt-insight-article) {
     }
     .uxt-wl .uxt-wl-why-close {
         flex-direction: column;
+        align-items: flex-start;
         gap: 24px;
         margin-top: 40px;
+    }
+    .uxt-wl .uxt-wl-why-proof .uxt-accent {
+        white-space: normal;
     }
     .uxt-wl .uxt-wl-why-num {
         font-size: 40px !important;
