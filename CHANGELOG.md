@@ -4,6 +4,7 @@ Newest first. One entry per change that reaches GitHub. Name the Figma node when
 
 ## 2.10.0 · 2 Dec 2026
 
+- "Why agencies choose UXTeam": the 50+ agency partners stat added back as quiet proof in the closing row (Besley numeral 48, peach, beside a Besley line and the button), so the section reads reasons, proof, action. HTML and CSS changed.
 - "Why agencies choose UXTeam" eyebrow: sky-blue underline with white text (as the homepage's dark band), was a white underline. HTML only.
 - "Why agencies choose UXTeam" made calmer, as asked: the large 50+ numeral and the stroked cards removed; centered heading with one intro line, six reasons on a 3 x 2 grid split by soft white hairlines (small white line icons, no boxes or tiles), one dark Primary button. Still the page's Deep Navy band. The dark icon tile variant removed. HTML and CSS changed.
 - Start time without a number, as decided: comparison cell "Once the NDA and scope are agreed"; Why card "A senior team, ready when you are" / "Work starts once the NDA and scope are agreed: no months of recruiting first."; FAQ "As soon as the NDA is signed and the scope is agreed. We confirm a start date on the discovery call." HTML only; the CSS is unchanged.
