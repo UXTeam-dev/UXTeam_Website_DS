@@ -4,6 +4,7 @@ Newest first. One entry per change that reaches GitHub. Name the Figma node when
 
 ## 2.10.0 · 2 Dec 2026
 
+- Why section closing row: the line beside 50+ in Aeonik Regular 20 (18 on phones), new class `uxt-wl-why-label`; the numeral stays Besley. HTML and CSS changed.
 - Why section closing row: the 50+ line on one line at the left, the button at the right end (wraps below on narrow tablets, stacks on phones). HTML and CSS changed.
 - "Why agencies choose UXTeam": the 50+ agency partners stat added back as quiet proof in the closing row (Besley numeral 48, peach, beside a Besley line and the button), so the section reads reasons, proof, action. HTML and CSS changed.
 - "Why agencies choose UXTeam" eyebrow: sky-blue underline with white text (as the homepage's dark band), was a white underline. HTML only.

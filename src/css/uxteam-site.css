@@ -9850,7 +9850,12 @@ body.uxt-insight-page .wpb_raw_code:has(.uxt-insight-article) {
     color: var(--uxt-color-peach) !important;
 }
 
-.uxt-wl .uxt-wl-why-proof .uxt-accent {
+.uxt-wl .uxt-wl-why-label {
+    font-family: var(--uxt-font-aeonik) !important;
+    font-weight: 400 !important;
+    font-size: 20px !important;
+    line-height: 1.4 !important;
+    color: #ffffff !important;
     text-align: left;
     white-space: nowrap;
     opacity: 0.85;
@@ -10188,7 +10193,8 @@ body.uxt-insight-page .wpb_raw_code:has(.uxt-insight-article) {
         gap: 24px;
         margin-top: 40px;
     }
-    .uxt-wl .uxt-wl-why-proof .uxt-accent {
+    .uxt-wl .uxt-wl-why-label {
+        font-size: 18px !important;
         white-space: normal;
     }
     .uxt-wl .uxt-wl-why-num {

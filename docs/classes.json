@@ -188,8 +188,7 @@
     "partials/sections/process.html",
     "partials/sections/stories.html",
     "partials/sections/wl-compare.html",
-    "partials/sections/wl-services.html",
-    "partials/sections/wl-why.html"
+    "partials/sections/wl-services.html"
    ]
   },
   "uxt-subheading": {
@@ -4763,6 +4762,21 @@
     ".uxt-wl"
    ],
    "example": ".uxt-wl .uxt-wl-why-num",
+   "usedIn": [
+    "pages/white-label.html",
+    "partials/sections/wl-why.html"
+   ]
+  },
+  "uxt-wl-why-label": {
+   "kind": "styled",
+   "sources": [
+    "PART U"
+   ],
+   "scope": ".uxt-wl",
+   "scopes": [
+    ".uxt-wl"
+   ],
+   "example": ".uxt-wl .uxt-wl-why-label",
    "usedIn": [
     "pages/white-label.html",
     "partials/sections/wl-why.html"
