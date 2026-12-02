@@ -19,11 +19,10 @@ Things that are placeholders, pending a decision, or waiting for a file. Remove 
 
 | Item | Where | Until then |
 |---|---|---|
-| Typical start time for a new partnership | Why agencies choose us ("A senior team in [confirm X] days"), comparison table (Time to start), FAQ "How fast can you start?" | Visible `[confirm X] days` |
+| Typical start time for a new partnership | Why agencies choose UXTeam (card "A senior team in [confirm X] days"), comparison table (Time to start), FAQ "How fast can you start?" | Visible `[confirm X] days` |
 | Design only, or design and build? | FAQ "Do you build websites, or design only?" | Visible `[confirm with Chintan: …]` |
 | Confirm the research offer (interviews and moderated usability tests; does UXTeam recruit participants?) | Service card "UX research and usability testing" | Written as plan, run, report; no recruiting promised |
 | Confirm "one senior lead owns your account" on every partnership, and "timelines agreed up front and kept" | Who you'll work with; Why agencies choose UXTeam | As written |
-| Anonymized stories: the three agencies are happy with the description, and quotes credited to a role only | Partnership stories (RBBI, Section, DXB Live, from published quotes) | As written |
 | Review of every comparison table cell | Comparison table | Draft positioning, neutral wording |
 | Ask the developers to run their capabilities script on `.uxt-wl` too | Services index bar: marks the active service while scrolling, and keeps sticking where Salient hides overflow | The bar is plain links; sticking is CSS only |
 

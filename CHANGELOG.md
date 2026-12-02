@@ -2,6 +2,17 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.10.0 · 2 Dec 2026
+
+White label page, as asked:
+- "Why agencies choose UXTeam" redesigned: Deep Navy band with a number-led statement (50+ agency partners, Besley numeral in peach, one line, the dark Primary button) beside six reason cards with the homepage service card stroke and glass icon tiles. New partial `wl-why`.
+- "Agencies that scaled with us" is the approved success story section (featured E2M video story and three story cards) with one closing button "Read Partnership Stories". The anonymized story rows and `wl-stories` were removed.
+- Confidentiality: the scene removed (`wl-scene-brand` deleted); the four commitments sit side by side in the What we do icon columns.
+- Comparison: no line under the last row, the highlighted UXTeam column included.
+- FAQ title: "Questions agencies ask before partnering".
+- Order: hero, services, why (Deep Navy), stories, process, ways to partner, who you'll work with (Warm Glow), comparison, confidentiality, FAQ.
+- PART U and the page HTML both changed.
+
 ## 2.9.0 · 2 Dec 2026
 
 **White label page reworked to follow the do's and don'ts, with stronger sections.**

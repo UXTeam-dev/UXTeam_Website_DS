@@ -9499,16 +9499,16 @@ body.uxt-insight-page .wpb_raw_code:has(.uxt-insight-article) {
    HTML: white-label.html (page body for one Raw HTML element), wrapped in
          <div class="uxt-home uxt-wl">
    Scope: .uxt-wl
-   Reuses the homepage sections whole (Part C): hero, logos, services band
-   (Deep Navy, "Why agencies choose UXTeam"), process, approach and stats
-   (Warm Glow, "Who you'll work with"), engage, FAQ. This part adds only
-   what is new:
-     1. Hero trust line and the 56px icon tile
+   Reuses the homepage sections whole (Part C): hero, logos, stories,
+   process, engage, approach and stats (Warm Glow, "Who you'll work with"),
+   FAQ. This part adds only what is new:
+     1. Hero trust line and the 56px icon tile (light and dark)
      2. Seven service cards: index bar of links that sticks to the top,
         cards that stack on desktop (CSS only), drawn scenes, CTA band
-     3. Partnership stories: quote-led rows split by hairlines
+     3. Why agencies choose UXTeam on the Deep Navy band: number-led
+        statement beside six reason cards; centered closing button
      4. Process: 64px inline icons
-     5. Confidentiality: drawn scene beside four commitments
+     5. Confidentiality: four commitments side by side
      6. Comparison table (as the approved White label demo)
      7. Space between sections (more between white sections, standard
         next to the dark hero, the Deep Navy band and the booking card)
@@ -9774,81 +9774,96 @@ body.uxt-insight-page .wpb_raw_code:has(.uxt-insight-article) {
     flex: 0 0 auto;
 }
 
-/* ---------- 3. Partnership stories: quote-led rows ---------- */
-/* No logos or names (white label work is confidential). Each story is one
-   row split by hairlines: who and what (left), the need and what we did
-   (middle), their published words (right, Besley Italic). */
-.uxt-wl .uxt-wl-stories .uxt-heading {
-    margin-bottom: 50px;
+/* ---------- 3. Why agencies choose UXTeam (Deep Navy band) ---------- */
+/* The page's one Deep Navy band (LLM.md 10). Left: a number-led statement
+   (Besley numeral, the approved 50+ agency partners). Right: six reason
+   cards with the homepage service card stroke (1px peach, radius 8, soft
+   highlight on hover), no fill. */
+.uxt-wl .uxt-wl-why {
+    background: linear-gradient(180deg, #0d1315 0%, rgba(10, 27, 51, 0.9) 98.24%);
 }
 
-.uxt-wl .uxt-wl-story-list {
-    border-top: 1px solid var(--uxt-color-border);
+.uxt-wl .uxt-wl-why .uxt-heading {
+    margin-bottom: 64px;
 }
 
-.uxt-wl .uxt-wl-story {
+.uxt-wl .uxt-wl-why-split {
     display: grid;
-    grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr) minmax(0, 1.2fr);
-    gap: 48px;
-    padding: 48px 0;
-    border-bottom: 1px solid var(--uxt-color-border);
+    grid-template-columns: 340px minmax(0, 1fr);
+    gap: 64px;
+    align-items: start;
 }
 
-.uxt-wl .uxt-wl-story-who {
+.uxt-wl .uxt-wl-why-lead {
     display: flex;
     flex-direction: column;
+    align-items: flex-start;
     gap: 12px;
+    position: sticky;
+    top: 120px;
 }
 
-.uxt-wl .uxt-wl-story-who .uxt-accent {
-    opacity: 1;
-}
-
-.uxt-wl .uxt-wl-story-who .uxt-h3-sm {
-    margin: 0 !important;
-    color: var(--uxt-color-navy) !important;
-}
-
-.uxt-wl .uxt-wl-story-facts {
-    display: flex;
-    flex-direction: column;
-    gap: 16px;
-    margin: 0 !important;
-}
-
-.uxt-wl .uxt-wl-story-facts dt {
-    margin: 0 0 4px !important;
-    opacity: 1;
-}
-
-.uxt-wl .uxt-wl-story-facts dd {
-    margin: 0 !important;
-}
-
-.uxt-wl .uxt-wl-story-quote {
-    margin: 0 !important;
-    padding: 0 0 0 32px !important;
-    border: 0 !important;
-    border-left: 4px solid transparent !important;
-    border-image: linear-gradient(180deg, #a9fbff 0%, #fedfba 100%) 1 !important;
-    background: none !important;
-}
-
-/* Quote: Besley Italic (the type table's quote style, one step smaller) */
-.uxt-wl .uxt-wl-story-quote .uxt-wl-quote-text {
+.uxt-wl .uxt-wl-why-num {
     margin: 0 !important;
     font-family: var(--uxt-font-besley) !important;
-    font-style: italic !important;
-    font-weight: 400 !important;
-    font-size: 22px !important;
-    line-height: 1.45 !important;
-    color: var(--uxt-color-navy) !important;
+    font-weight: 700 !important;
+    font-size: 120px !important;
+    line-height: 1 !important;
+    letter-spacing: -0.02em !important;
+    color: var(--uxt-color-peach) !important;
 }
 
-.uxt-wl .uxt-wl-story-quote .uxt-accent {
-    display: block;
-    margin-top: 16px !important;
-    font-style: normal !important;
+.uxt-wl .uxt-wl-why-lead .uxt-h3,
+.uxt-wl .uxt-wl-why-lead .uxt-p {
+    margin: 0 !important;
+}
+
+.uxt-wl .uxt-wl-why-lead .uxt-p {
+    margin-bottom: 20px !important;
+    opacity: 0.85;
+}
+
+.uxt-wl .uxt-wl-why-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.uxt-wl .uxt-wl-why-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+    padding: 32px;
+    border: 1px solid var(--uxt-color-peach);
+    border-radius: 8px;
+    transition: background 0.3s ease;
+}
+
+.uxt-wl .uxt-wl-why-card:hover {
+    background: linear-gradient(110deg, rgba(77, 100, 129, 0.3) 1%, rgba(14, 21, 24, 0) 98%);
+}
+
+.uxt-wl .uxt-wl-why-card .uxt-h3-sm,
+.uxt-wl .uxt-wl-why-card .uxt-p {
+    margin: 0 !important;
+}
+
+.uxt-wl .uxt-wl-why-card .uxt-p {
+    opacity: 0.85;
+}
+
+.uxt-wl .uxt-wl-icon-tile.uxt-wl-icon-dark {
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: #ffffff;
+}
+
+/* Centered closing button under a section */
+.uxt-wl .uxt-wl-center {
+    display: flex;
+    justify-content: center;
+    margin-top: 64px;
 }
 
 /* ---------- 4. Process: inline icons ---------- */
@@ -9860,37 +9875,34 @@ body.uxt-insight-page .wpb_raw_code:has(.uxt-insight-article) {
     height: 64px;
 }
 
-/* ---------- 5. Confidentiality: scene beside four commitments ---------- */
+/* ---------- 5. Confidentiality: four commitments side by side ---------- */
+/* The What we do icon columns (PART M "why" grid): hairlines above and
+   below, a hairline between columns, tint icon tile, title, one line. */
 .uxt-wl .uxt-wl-trust .uxt-heading {
     margin-bottom: 60px;
 }
 
-.uxt-wl .uxt-wl-trust-split {
+.uxt-wl .uxt-wl-trust-grid {
     display: grid;
-    grid-template-columns: 518px minmax(0, 1fr);
-    align-items: center;
-    gap: 80px;
-}
-
-.uxt-wl .uxt-wl-trust-list {
-    margin: 0 !important;
-    padding: 0 !important;
-    list-style: none;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
     border-top: 1px solid var(--uxt-color-border);
-}
-
-.uxt-wl .uxt-wl-trust-item {
-    display: grid;
-    grid-template-columns: 56px minmax(0, 1fr);
-    column-gap: 24px;
-    row-gap: 6px;
-    margin: 0 !important;
-    padding: 28px 0 !important;
     border-bottom: 1px solid var(--uxt-color-border);
 }
 
-.uxt-wl .uxt-wl-trust-item .uxt-wl-icon-tile {
-    grid-row: span 2;
+.uxt-wl .uxt-wl-trust-item {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+    padding: 40px 32px;
+}
+
+.uxt-wl .uxt-wl-trust-item:first-child {
+    padding-left: 0;
+}
+
+.uxt-wl .uxt-wl-trust-item + .uxt-wl-trust-item {
+    border-left: 1px solid var(--uxt-color-border);
 }
 
 .uxt-wl .uxt-wl-trust-item .uxt-h3-sm {
@@ -10002,12 +10014,18 @@ body.uxt-insight-page .wpb_raw_code:has(.uxt-insight-article) {
     border-radius: 0 0 8px 8px;
 }
 
+/* No line under the last row, the highlighted column included */
+.uxt-wl .uxt-wl-table tbody tr:last-child th,
+.uxt-wl .uxt-wl-table tbody tr:last-child td {
+    border-bottom: 0 !important;
+}
+
 /* ---------- 7. Space between sections ---------- */
 /* More space between this page's white sections than the site standard
    (asked for: 280 between sections on desktop instead of 220). Next to a
    dark area (the dark hero, the Deep Navy band, the booking card and
-   footer) the standard space is kept, and the Deep Navy band keeps its own
-   homepage padding. Standard values: 110 desktop, 90 at 1024, 72 at 767,
+   footer) the standard space is kept, and the Deep Navy band keeps the
+   homepage band padding. Standard values: 110 desktop, 90 at 1024, 72 at 767,
    60 on small phones (PART B). */
 .uxt-wl .uxt-section:not(.uxt-hero) {
     padding-top: 140px;
@@ -10015,16 +10033,16 @@ body.uxt-insight-page .wpb_raw_code:has(.uxt-insight-article) {
 }
 
 .uxt-wl .uxt-hero + .uxt-section,
-.uxt-wl .uxt-services + .uxt-section {
+.uxt-wl .uxt-wl-why + .uxt-section {
     padding-top: 110px;
 }
 
 .uxt-wl .uxt-section:not(.uxt-hero):last-child,
-.uxt-wl .uxt-section:has(+ .uxt-services) {
+.uxt-wl .uxt-section:has(+ .uxt-wl-why) {
     padding-bottom: 110px;
 }
 
-.uxt-wl .uxt-section.uxt-services:not(.uxt-hero) {
+.uxt-wl .uxt-section.uxt-wl-why:not(.uxt-hero) {
     padding-top: 164px;
     padding-bottom: 167px;
 }
@@ -10035,14 +10053,14 @@ body.uxt-insight-page .wpb_raw_code:has(.uxt-insight-article) {
         padding-bottom: 110px;
     }
     .uxt-wl .uxt-hero + .uxt-section,
-    .uxt-wl .uxt-services + .uxt-section {
+    .uxt-wl .uxt-wl-why + .uxt-section {
         padding-top: 90px;
     }
     .uxt-wl .uxt-section:not(.uxt-hero):last-child,
-    .uxt-wl .uxt-section:has(+ .uxt-services) {
+    .uxt-wl .uxt-section:has(+ .uxt-wl-why) {
         padding-bottom: 90px;
     }
-    .uxt-wl .uxt-section.uxt-services:not(.uxt-hero) {
+    .uxt-wl .uxt-section.uxt-wl-why:not(.uxt-hero) {
         padding-top: 120px;
         padding-bottom: 120px;
     }
@@ -10054,14 +10072,14 @@ body.uxt-insight-page .wpb_raw_code:has(.uxt-insight-article) {
         padding-bottom: 90px;
     }
     .uxt-wl .uxt-hero + .uxt-section,
-    .uxt-wl .uxt-services + .uxt-section {
+    .uxt-wl .uxt-wl-why + .uxt-section {
         padding-top: 72px;
     }
     .uxt-wl .uxt-section:not(.uxt-hero):last-child,
-    .uxt-wl .uxt-section:has(+ .uxt-services) {
+    .uxt-wl .uxt-section:has(+ .uxt-wl-why) {
         padding-bottom: 72px;
     }
-    .uxt-wl .uxt-section.uxt-services:not(.uxt-hero) {
+    .uxt-wl .uxt-section.uxt-wl-why:not(.uxt-hero) {
         padding-top: 80px;
         padding-bottom: 80px;
     }
@@ -10073,11 +10091,11 @@ body.uxt-insight-page .wpb_raw_code:has(.uxt-insight-article) {
         padding-bottom: 80px;
     }
     .uxt-wl .uxt-hero + .uxt-section,
-    .uxt-wl .uxt-services + .uxt-section {
+    .uxt-wl .uxt-wl-why + .uxt-section {
         padding-top: 60px;
     }
     .uxt-wl .uxt-section:not(.uxt-hero):last-child,
-    .uxt-wl .uxt-section:has(+ .uxt-services) {
+    .uxt-wl .uxt-section:has(+ .uxt-wl-why) {
         padding-bottom: 60px;
     }
 }
@@ -10087,9 +10105,9 @@ body.uxt-insight-page .wpb_raw_code:has(.uxt-insight-article) {
     .uxt-wl .uxt-wl-service-visual {
         width: 44%;
     }
-    .uxt-wl .uxt-wl-trust-split {
-        grid-template-columns: 44% minmax(0, 1fr);
-        gap: 56px;
+    .uxt-wl .uxt-wl-why-split {
+        grid-template-columns: 280px minmax(0, 1fr);
+        gap: 48px;
     }
 }
 
@@ -10109,21 +10127,28 @@ body.uxt-insight-page .wpb_raw_code:has(.uxt-insight-article) {
         gap: 28px;
         padding: 20px 0 !important;
     }
-    .uxt-wl .uxt-wl-story {
-        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-        gap: 32px 40px;
-    }
-    .uxt-wl .uxt-wl-story-quote {
-        grid-column: 1 / -1;
-    }
-    .uxt-wl .uxt-wl-trust-split {
+    .uxt-wl .uxt-wl-why-split {
         grid-template-columns: 1fr;
         gap: 48px;
     }
-    .uxt-wl .uxt-wl-trust-visual {
-        width: 100%;
-        max-width: 518px;
-        margin: 0 auto;
+    .uxt-wl .uxt-wl-why-lead {
+        position: static;
+    }
+    .uxt-wl .uxt-wl-why-num {
+        font-size: 96px !important;
+    }
+    .uxt-wl .uxt-wl-trust-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .uxt-wl .uxt-wl-trust-item {
+        padding: 32px 24px;
+    }
+    .uxt-wl .uxt-wl-trust-item:nth-child(odd) {
+        padding-left: 0;
+        border-left: 0;
+    }
+    .uxt-wl .uxt-wl-trust-item:nth-child(n+3) {
+        border-top: 1px solid var(--uxt-color-border);
     }
 }
 
@@ -10155,20 +10180,30 @@ body.uxt-insight-page .wpb_raw_code:has(.uxt-insight-article) {
         width: 32px;
         height: 32px;
     }
-    .uxt-wl .uxt-wl-story {
+    .uxt-wl .uxt-wl-why-grid {
         grid-template-columns: 1fr;
-        gap: 24px;
-        padding: 36px 0;
+        gap: 16px;
     }
-    .uxt-wl .uxt-wl-story-quote {
-        padding-left: 20px !important;
+    .uxt-wl .uxt-wl-why-card {
+        padding: 24px;
     }
-    .uxt-wl .uxt-wl-story-quote .uxt-wl-quote-text {
-        font-size: 19px !important;
+    .uxt-wl .uxt-wl-why-num {
+        font-size: 72px !important;
     }
-    .uxt-wl .uxt-wl-trust-item {
-        column-gap: 16px;
-        padding: 24px 0 !important;
+    .uxt-wl .uxt-wl-trust-grid {
+        grid-template-columns: 1fr;
+    }
+    .uxt-wl .uxt-wl-trust-item,
+    .uxt-wl .uxt-wl-trust-item:first-child,
+    .uxt-wl .uxt-wl-trust-item:nth-child(odd) {
+        padding: 32px 0;
+    }
+    .uxt-wl .uxt-wl-trust-item + .uxt-wl-trust-item {
+        border-left: 0;
+        border-top: 1px solid var(--uxt-color-border);
+    }
+    .uxt-wl .uxt-wl-center {
+        margin-top: 40px;
     }
     /* Table: narrower, still scrolls inside its box */
     .uxt-wl .uxt-wl-table {
