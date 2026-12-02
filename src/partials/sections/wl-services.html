@@ -1,14 +1,14 @@
 <!--
-  SECTION: Seven service cards with an index bar of links that sticks to the top; on desktop the cards stack (CSS only). Each card: title, intro, list label, arrow list, optional aside, Where it fits, a 518 square drawn scene. Closes with the CTA band (LLM.md 13.9).
+  SECTION: Seven service cards with an index bar of links that sticks to the top; on desktop the cards stack (CSS only). Each card: title, intro, "What your client gets" list, "Under your brand" line, a 518 square drawn scene. Closes with the CTA band (LLM.md 13.9).
   First used on the White label page (src/pages/white-label.html). PART U of
   uxteam-site.css, only inside <div class="uxt-home uxt-wl">.
   Use: copy this block and change only the text, links, icons and graphics.
   To use it on another page, move its styles to a shared PART first (docs/CSS-GUIDE.md 5.4).
 -->
-  <!-- ================= 3. WHITE LABEL SERVICES (index bar + seven cards + CTA band) ================= -->
+  <!-- ================= 2. WHITE LABEL SERVICES (index bar + seven cards + CTA band) ================= -->
   <div class="uxt-full uxt-section uxt-wl-services" id="services">
     <div class="uxt-container">
-      <!-- @include partials/elements/heading-intro.html sub="White label services" title="Seven services, all under your brand" intro="Pick where you want to start. Each one is delivered as your team, in your tools." -->
+      <!-- @include partials/elements/heading-intro.html sub="White label services" title="Seven services you can sell as your own" intro="Pick where you want to start. Each one is delivered as your team, in your tools." -->
 
       <nav class="uxt-wl-tabs" aria-label="White label services">
         <ul class="uxt-wl-tab-list">
@@ -27,18 +27,18 @@
           <div class="uxt-wl-service-text">
             <div class="uxt-wl-service-main">
               <h3 class="uxt-h3 uxt-wl-service-title">White label UX design</h3>
-              <p class="uxt-p uxt-p-sm">Product and app design for the SaaS platforms, dashboards, and mobile apps your clients are building. Grounded in how real users move through a product, so it holds up after launch.</p>
-              <span class="uxt-accent uxt-accent-strong">What's included</span>
+              <p class="uxt-p uxt-p-sm">Take on product and app work without hiring a product team. We design the flows and screens your client's users rely on, and your team presents them as its own.</p>
+              <span class="uxt-accent uxt-accent-strong">What your client gets</span>
               <ul class="uxt-wl-points">
                   <li><svg class="uxt-wl-bullet" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="uxt-p">User flows and wireframes</span></li>
                   <li><svg class="uxt-wl-bullet" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="uxt-p">UI design for web and mobile apps</span></li>
-                  <li><svg class="uxt-wl-bullet" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="uxt-p">Interactive prototypes</span></li>
+                  <li><svg class="uxt-wl-bullet" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="uxt-p">Clickable prototypes for client reviews</span></li>
                   <li><svg class="uxt-wl-bullet" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="uxt-p">Developer handoff and design QA</span></li>
               </ul>
             </div>
             <div class="uxt-wl-fit">
-              <span class="uxt-accent">Where it fits</span>
-              <p class="uxt-p uxt-p-sm">Development and product agencies building software for clients, and agencies adding product design to their offer.</p>
+              <span class="uxt-accent">Under your brand</span>
+              <p class="uxt-p uxt-p-sm">Design files in your Figma workspace, named and organized your way.</p>
             </div>
           </div>
           <div class="uxt-wl-service-visual">
@@ -49,19 +49,18 @@
           <div class="uxt-wl-service-text">
             <div class="uxt-wl-service-main">
               <h3 class="uxt-h3 uxt-wl-service-title">White label UX audits</h3>
-              <p class="uxt-p uxt-p-sm">A clear, credible read on what's holding a client's product or website back. The report carries your brand, with a prioritized plan your team can sell and deliver.</p>
-              <span class="uxt-accent uxt-accent-strong">What your clients get</span>
+              <p class="uxt-p uxt-p-sm">Sell an audit as a paid first step with new clients. We find what's holding their product or website back; you deliver the report and the plan.</p>
+              <span class="uxt-accent uxt-accent-strong">What your client gets</span>
               <ul class="uxt-wl-points">
-                  <li><svg class="uxt-wl-bullet" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="uxt-p">UX and conversion audit report, branded as yours</span></li>
-                  <li><svg class="uxt-wl-bullet" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="uxt-p">Prioritized improvement roadmap</span></li>
-                  <li><svg class="uxt-wl-bullet" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="uxt-p">Key friction-point analysis</span></li>
-                  <li><svg class="uxt-wl-bullet" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="uxt-p">Walkthrough support for your client presentation</span></li>
+                  <li><svg class="uxt-wl-bullet" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="uxt-p">A UX and conversion audit report</span></li>
+                  <li><svg class="uxt-wl-bullet" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="uxt-p">A prioritized roadmap they can approve</span></li>
+                  <li><svg class="uxt-wl-bullet" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="uxt-p">Friction points backed by evidence</span></li>
+                  <li><svg class="uxt-wl-bullet" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="uxt-p">A walkthrough your team leads</span></li>
               </ul>
-                <p class="uxt-p uxt-p-xs uxt-wl-service-aside">Audexa, our AI tool, helps us move fast; the judgment stays human.</p>
             </div>
             <div class="uxt-wl-fit">
-              <span class="uxt-accent">Where it fits</span>
-              <p class="uxt-p uxt-p-sm">Agencies that want a paid entry offer for new clients, or a clear way to scope a redesign before quoting it.</p>
+              <span class="uxt-accent">Under your brand</span>
+              <p class="uxt-p uxt-p-sm">The report is on your template, with your logo, and we prepare you for the walkthrough.</p>
             </div>
           </div>
           <div class="uxt-wl-service-visual">
@@ -72,18 +71,18 @@
           <div class="uxt-wl-service-text">
             <div class="uxt-wl-service-main">
               <h3 class="uxt-h3 uxt-wl-service-title">White label UX research and usability testing</h3>
-              <p class="uxt-p uxt-p-sm">Evidence your clients can act on. We plan and run interviews and usability tests, then turn what we see into findings and design decisions, under your name.</p>
-              <span class="uxt-accent uxt-accent-strong">What's included</span>
+              <p class="uxt-p uxt-p-sm">Give clients evidence instead of opinions. We plan and run interviews and usability tests; your team shares what we found and what to do next.</p>
+              <span class="uxt-accent uxt-accent-strong">What your client gets</span>
               <ul class="uxt-wl-points">
                   <li><svg class="uxt-wl-bullet" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="uxt-p">Research and test plans</span></li>
                   <li><svg class="uxt-wl-bullet" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="uxt-p">User interviews and moderated usability tests</span></li>
-                  <li><svg class="uxt-wl-bullet" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="uxt-p">Findings report, branded as yours</span></li>
-                  <li><svg class="uxt-wl-bullet" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="uxt-p">Recommendations your team can design from</span></li>
+                  <li><svg class="uxt-wl-bullet" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="uxt-p">A findings report with clear priorities</span></li>
+                  <li><svg class="uxt-wl-bullet" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="uxt-p">Recommendations the design can act on</span></li>
               </ul>
             </div>
             <div class="uxt-wl-fit">
-              <span class="uxt-accent">Where it fits</span>
-              <p class="uxt-p uxt-p-sm">Agencies that need evidence before a redesign, or want to test designs before launch.</p>
+              <span class="uxt-accent">Under your brand</span>
+              <p class="uxt-p uxt-p-sm">Sessions run as your team, and findings arrive in your format.</p>
             </div>
           </div>
           <div class="uxt-wl-service-visual">
@@ -94,18 +93,18 @@
           <div class="uxt-wl-service-text">
             <div class="uxt-wl-service-main">
               <h3 class="uxt-h3 uxt-wl-service-title">White label website and landing page design</h3>
-              <p class="uxt-p uxt-p-sm">Websites and landing pages your clients will love and your developers can build without guesswork. Designed around the action each page needs to drive.</p>
-              <span class="uxt-accent uxt-accent-strong">What's included</span>
+              <p class="uxt-p uxt-p-sm">Sell websites and landing pages without a design bottleneck. Each page is designed around the action it needs to drive, and ready for your developers.</p>
+              <span class="uxt-accent uxt-accent-strong">What your client gets</span>
               <ul class="uxt-wl-points">
                   <li><svg class="uxt-wl-bullet" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="uxt-p">Marketing website design and redesigns</span></li>
-                  <li><svg class="uxt-wl-bullet" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="uxt-p">Landing pages and campaign pages</span></li>
-                  <li><svg class="uxt-wl-bullet" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="uxt-p">Responsive, developer-ready, CMS-ready files</span></li>
-                  <li><svg class="uxt-wl-bullet" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="uxt-p">Ready for Webflow, WordPress, or your stack</span></li>
+                  <li><svg class="uxt-wl-bullet" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="uxt-p">Landing pages for campaigns and launches</span></li>
+                  <li><svg class="uxt-wl-bullet" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="uxt-p">Responsive, CMS-ready designs</span></li>
+                  <li><svg class="uxt-wl-bullet" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="uxt-p">Build-ready files for Webflow, WordPress, or your stack</span></li>
               </ul>
             </div>
             <div class="uxt-wl-fit">
-              <span class="uxt-accent">Where it fits</span>
-              <p class="uxt-p uxt-p-sm">Marketing, SEO, and PPC agencies that sell websites and landing pages, and development shops that need design before the build.</p>
+              <span class="uxt-accent">Under your brand</span>
+              <p class="uxt-p uxt-p-sm">Your developers get organized files; your client only ever sees your team.</p>
             </div>
           </div>
           <div class="uxt-wl-service-visual">
@@ -116,18 +115,18 @@
           <div class="uxt-wl-service-text">
             <div class="uxt-wl-service-main">
               <h3 class="uxt-h3 uxt-wl-service-title">White label conversion optimization (CRO)</h3>
-              <p class="uxt-p uxt-p-sm">More leads and sign-ups from the traffic your clients already have. We find where the funnel leaks, design the fix, and test it against one agreed metric.</p>
-              <span class="uxt-accent uxt-accent-strong">What's included</span>
+              <p class="uxt-p uxt-p-sm">Add conversion work to your retainers. We find where the client's funnel leaks, design the fix, and test it against one agreed metric.</p>
+              <span class="uxt-accent uxt-accent-strong">What your client gets</span>
               <ul class="uxt-wl-points">
                   <li><svg class="uxt-wl-bullet" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="uxt-p">Funnel and drop-off analysis</span></li>
-                  <li><svg class="uxt-wl-bullet" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="uxt-p">Test hypotheses and design variations</span></li>
-                  <li><svg class="uxt-wl-bullet" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="uxt-p">A/B test design and setup support</span></li>
-                  <li><svg class="uxt-wl-bullet" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="uxt-p">Results reporting your team can share</span></li>
+                  <li><svg class="uxt-wl-bullet" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="uxt-p">Test ideas ranked by expected impact</span></li>
+                  <li><svg class="uxt-wl-bullet" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="uxt-p">Design variations ready to A/B test</span></li>
+                  <li><svg class="uxt-wl-bullet" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="uxt-p">Results your team reports each month</span></li>
               </ul>
             </div>
             <div class="uxt-wl-fit">
-              <span class="uxt-accent">Where it fits</span>
-              <p class="uxt-p uxt-p-sm">Performance and PPC agencies, and retainers where results are reviewed every month.</p>
+              <span class="uxt-accent">Under your brand</span>
+              <p class="uxt-p uxt-p-sm">Reporting comes in your format, ready for the monthly client review.</p>
             </div>
           </div>
           <div class="uxt-wl-service-visual">
@@ -138,18 +137,18 @@
           <div class="uxt-wl-service-text">
             <div class="uxt-wl-service-main">
               <h3 class="uxt-h3 uxt-wl-service-title">White label design systems</h3>
-              <p class="uxt-p uxt-p-sm">One system of components and rules, so every screen your clients ship stays consistent and their developers build faster.</p>
-              <span class="uxt-accent uxt-accent-strong">What's included</span>
+              <p class="uxt-p uxt-p-sm">Help clients ship consistent products faster. We build a design system their designers and developers can actually maintain after you hand it over.</p>
+              <span class="uxt-accent uxt-accent-strong">What your client gets</span>
               <ul class="uxt-wl-points">
-                  <li><svg class="uxt-wl-bullet" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="uxt-p">UI audit of existing screens</span></li>
-                  <li><svg class="uxt-wl-bullet" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="uxt-p">Component library in Figma</span></li>
-                  <li><svg class="uxt-wl-bullet" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="uxt-p">Design tokens, guidelines, and documentation</span></li>
-                  <li><svg class="uxt-wl-bullet" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="uxt-p">Developer handoff and support</span></li>
+                  <li><svg class="uxt-wl-bullet" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="uxt-p">An audit of existing screens</span></li>
+                  <li><svg class="uxt-wl-bullet" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="uxt-p">A component library in Figma</span></li>
+                  <li><svg class="uxt-wl-bullet" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="uxt-p">Tokens, guidelines, and documentation</span></li>
+                  <li><svg class="uxt-wl-bullet" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="uxt-p">Handoff to their developers</span></li>
               </ul>
             </div>
             <div class="uxt-wl-fit">
-              <span class="uxt-accent">Where it fits</span>
-              <p class="uxt-p uxt-p-sm">Agencies supporting a client product across several teams or releases.</p>
+              <span class="uxt-accent">Under your brand</span>
+              <p class="uxt-p uxt-p-sm">Built in your or your client's Figma, documented under your name.</p>
             </div>
           </div>
           <div class="uxt-wl-service-visual">
@@ -160,18 +159,18 @@
           <div class="uxt-wl-service-text">
             <div class="uxt-wl-service-main">
               <h3 class="uxt-h3 uxt-wl-service-title">White label AI product and agent UX</h3>
-              <p class="uxt-p uxt-p-sm">Design for AI features and agents: how they ask, act, explain, and recover, so your clients' users trust what the product does.</p>
-              <span class="uxt-accent uxt-accent-strong">What's included</span>
+              <p class="uxt-p uxt-p-sm">Say yes to AI projects with confidence. We design how AI features and agents ask, act, explain, and recover, so your client's users trust them.</p>
+              <span class="uxt-accent uxt-accent-strong">What your client gets</span>
               <ul class="uxt-wl-points">
-                  <li><svg class="uxt-wl-bullet" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="uxt-p">AI agent and copilot experience</span></li>
-                  <li><svg class="uxt-wl-bullet" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="uxt-p">Conversational and prompt interface design</span></li>
+                  <li><svg class="uxt-wl-bullet" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="uxt-p">AI agent and copilot flows</span></li>
+                  <li><svg class="uxt-wl-bullet" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="uxt-p">Conversational and prompt interfaces</span></li>
                   <li><svg class="uxt-wl-bullet" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="uxt-p">Trust, transparency, and human review</span></li>
                   <li><svg class="uxt-wl-bullet" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="uxt-p">Onboarding to AI features</span></li>
               </ul>
             </div>
             <div class="uxt-wl-fit">
-              <span class="uxt-accent">Where it fits</span>
-              <p class="uxt-p uxt-p-sm">Agencies building AI products or adding AI features for their clients.</p>
+              <span class="uxt-accent">Under your brand</span>
+              <p class="uxt-p uxt-p-sm">Your team leads the client conversation; we stay behind the work.</p>
             </div>
           </div>
           <div class="uxt-wl-service-visual">

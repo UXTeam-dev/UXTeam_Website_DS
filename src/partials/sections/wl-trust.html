@@ -1,36 +1,41 @@
 <!--
-  SECTION: Confidentiality on the Deep Navy band: four columns split by soft white hairlines, white icon on a glass tile, title, one line. The page's one dark band.
+  SECTION: Confidentiality: a drawn scene (wl-scene-brand) beside four commitments as hairline rows with tint icon tiles.
   First used on the White label page (src/pages/white-label.html). PART U of
   uxteam-site.css, only inside <div class="uxt-home uxt-wl">.
   Use: copy this block and change only the text, links, icons and graphics.
   To use it on another page, move its styles to a shared PART first (docs/CSS-GUIDE.md 5.4).
 -->
-  <!-- ================= 8. CONFIDENTIALITY (the page's Deep Navy band) ================= -->
+  <!-- ================= 8. CONFIDENTIALITY (drawn scene beside four commitments) ================= -->
   <div class="uxt-full uxt-section uxt-wl-trust">
     <div class="uxt-container">
-      <!-- @include partials/elements/heading-intro.html sub="Confidentiality" title="Your clients only ever see you" intro="The same terms on every engagement: NDA, IP, and your branding." underline="white" white="uxt-white" -->
+      <!-- @include partials/elements/heading-intro.html sub="Confidentiality" title="Your clients only ever see you" intro="The same terms on every engagement: NDA, IP, and your branding." -->
 
-      <div class="uxt-wl-trust-grid">
-        <div class="uxt-wl-trust-item">
-          <span class="uxt-wl-icon-tile uxt-wl-icon-dark"><!-- @icon signature size="32" --></span>
-          <h3 class="uxt-h3-sm uxt-white">A mutual NDA first</h3>
-          <p class="uxt-p uxt-p-sm uxt-white">We sign before you share any client work, and use client data only for the project.</p>
+      <div class="uxt-wl-trust-split">
+        <div class="uxt-wl-trust-visual">
+          <!-- @include partials/graphics/wl-scene-brand.html -->
         </div>
-        <div class="uxt-wl-trust-item">
-          <span class="uxt-wl-icon-tile uxt-wl-icon-dark"><!-- @icon tag size="32" --></span>
-          <h3 class="uxt-h3-sm uxt-white">Your brand on everything</h3>
-          <p class="uxt-p uxt-p-sm uxt-white">Files, decks, and reports carry your agency's name. Ours never appears.</p>
-        </div>
-        <div class="uxt-wl-trust-item">
-          <span class="uxt-wl-icon-tile uxt-wl-icon-dark"><!-- @icon certificate size="32" --></span>
-          <h3 class="uxt-h3-sm uxt-white">Full IP ownership</h3>
-          <p class="uxt-p uxt-p-sm uxt-white">Everything we design belongs to you and your client.</p>
-        </div>
-        <div class="uxt-wl-trust-item">
-          <span class="uxt-wl-icon-tile uxt-wl-icon-dark"><!-- @icon eye-slash size="32" --></span>
-          <h3 class="uxt-h3-sm uxt-white">We never contact your clients</h3>
-          <p class="uxt-p uxt-p-sm uxt-white">We join client calls only when you ask, as part of your team.</p>
-        </div>
+        <ul class="uxt-wl-trust-list">
+          <li class="uxt-wl-trust-item">
+            <span class="uxt-wl-icon-tile"><!-- @icon signature size="32" --></span>
+            <h3 class="uxt-h3-sm">A mutual NDA first</h3>
+            <p class="uxt-p uxt-p-sm">We sign before you share any client work, and use client data only for the project.</p>
+          </li>
+          <li class="uxt-wl-trust-item">
+            <span class="uxt-wl-icon-tile"><!-- @icon tag size="32" --></span>
+            <h3 class="uxt-h3-sm">Your brand on everything</h3>
+            <p class="uxt-p uxt-p-sm">Files, decks, and reports carry your agency's name. Ours never appears.</p>
+          </li>
+          <li class="uxt-wl-trust-item">
+            <span class="uxt-wl-icon-tile"><!-- @icon certificate size="32" --></span>
+            <h3 class="uxt-h3-sm">Full IP ownership</h3>
+            <p class="uxt-p uxt-p-sm">Everything we design belongs to you and your client.</p>
+          </li>
+          <li class="uxt-wl-trust-item">
+            <span class="uxt-wl-icon-tile"><!-- @icon eye-slash size="32" --></span>
+            <h3 class="uxt-h3-sm">We never contact your clients</h3>
+            <p class="uxt-p uxt-p-sm">We join client calls only when you ask, as part of your team.</p>
+          </li>
+        </ul>
       </div>
     </div>
   </div>

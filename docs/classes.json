@@ -48,8 +48,7 @@
     "partials/sections/process.html",
     "partials/sections/services.html",
     "partials/sections/stories.html",
-    "partials/sections/why.html",
-    "partials/sections/wl-team.html"
+    "partials/sections/why.html"
    ]
   },
   "uxt-h3": {
@@ -76,8 +75,7 @@
     "partials/sections/process.html",
     "partials/sections/services.html",
     "partials/sections/stories.html",
-    "partials/sections/wl-services.html",
-    "partials/sections/wl-team.html"
+    "partials/sections/wl-services.html"
    ]
   },
   "uxt-h3-sm": {
@@ -101,9 +99,7 @@
     "partials/sections/faq.html",
     "partials/sections/insights.html",
     "partials/sections/why.html",
-    "partials/sections/wl-fixes.html",
     "partials/sections/wl-stories.html",
-    "partials/sections/wl-team.html",
     "partials/sections/wl-trust.html"
    ]
   },
@@ -142,10 +138,8 @@
     "partials/sections/services.html",
     "partials/sections/why.html",
     "partials/sections/wl-compare.html",
-    "partials/sections/wl-fixes.html",
     "partials/sections/wl-services.html",
     "partials/sections/wl-stories.html",
-    "partials/sections/wl-team.html",
     "partials/sections/wl-trust.html",
     "starters/page.html"
    ]
@@ -194,7 +188,6 @@
     "partials/sections/process.html",
     "partials/sections/stories.html",
     "partials/sections/wl-compare.html",
-    "partials/sections/wl-fixes.html",
     "partials/sections/wl-services.html",
     "partials/sections/wl-stories.html"
    ]
@@ -291,7 +284,6 @@
     "partials/sections/hero.html",
     "partials/sections/industries.html",
     "partials/sections/logos.html",
-    "partials/sections/wl-fixes.html",
     "partials/sections/wl-services.html",
     "partials/sections/wl-stories.html",
     "partials/sections/wl-trust.html"
@@ -310,8 +302,7 @@
     "pages/white-label.html",
     "partials/elements/placeholder.html",
     "partials/sections/capabilities.html",
-    "partials/sections/wl-compare.html",
-    "partials/sections/wl-services.html"
+    "partials/sections/wl-compare.html"
    ]
   },
   "underline-sky-blue": {
@@ -372,7 +363,6 @@
     "partials/sections/outcomes.html",
     "partials/sections/services.html",
     "partials/sections/stories.html",
-    "partials/sections/wl-trust.html",
     "starters/page.html"
    ]
   },
@@ -414,10 +404,8 @@
     "partials/sections/stories.html",
     "partials/sections/why.html",
     "partials/sections/wl-compare.html",
-    "partials/sections/wl-fixes.html",
     "partials/sections/wl-services.html",
     "partials/sections/wl-stories.html",
-    "partials/sections/wl-team.html",
     "partials/sections/wl-trust.html",
     "starters/page.html"
    ]
@@ -468,10 +456,8 @@
     "partials/sections/stories.html",
     "partials/sections/why.html",
     "partials/sections/wl-compare.html",
-    "partials/sections/wl-fixes.html",
     "partials/sections/wl-services.html",
     "partials/sections/wl-stories.html",
-    "partials/sections/wl-team.html",
     "partials/sections/wl-trust.html",
     "starters/page.html"
    ]
@@ -513,10 +499,8 @@
     "partials/sections/stories.html",
     "partials/sections/why.html",
     "partials/sections/wl-compare.html",
-    "partials/sections/wl-fixes.html",
     "partials/sections/wl-services.html",
     "partials/sections/wl-stories.html",
-    "partials/sections/wl-team.html",
     "partials/sections/wl-trust.html",
     "starters/page.html"
    ]
@@ -875,8 +859,8 @@
     "partials/sections/approach-stats.html",
     "partials/sections/engage.html",
     "partials/sections/faq.html",
-    "partials/sections/wl-fixes.html",
-    "partials/sections/wl-services.html"
+    "partials/sections/wl-services.html",
+    "partials/sections/wl-stories.html"
    ]
   },
   "uxt-hero": {
@@ -1473,6 +1457,7 @@
    "example": ".uxt-home .uxt-approach",
    "usedIn": [
     "pages/homepage.html",
+    "pages/white-label.html",
     "partials/sections/approach-stats.html"
    ]
   },
@@ -1488,6 +1473,7 @@
    "example": ".uxt-home .uxt-approach-grid",
    "usedIn": [
     "pages/homepage.html",
+    "pages/white-label.html",
     "partials/sections/approach-stats.html"
    ]
   },
@@ -1503,6 +1489,7 @@
    "example": ".uxt-home .uxt-approach-item",
    "usedIn": [
     "pages/homepage.html",
+    "pages/white-label.html",
     "partials/sections/approach-stats.html"
    ]
   },
@@ -1510,21 +1497,18 @@
    "kind": "styled",
    "sources": [
     "PART C",
-    "PART R",
-    "PART U"
+    "PART R"
    ],
    "scope": ".uxt-home",
    "scopes": [
     ".uxt-home",
-    ".uxt-wl",
     ".uxt-about"
    ],
    "example": ".uxt-home .uxt-stats",
    "usedIn": [
     "pages/homepage.html",
     "pages/white-label.html",
-    "partials/sections/approach-stats.html",
-    "partials/sections/wl-team.html"
+    "partials/sections/approach-stats.html"
    ]
   },
   "uxt-stat-item": {
@@ -1540,8 +1524,7 @@
    "usedIn": [
     "pages/homepage.html",
     "pages/white-label.html",
-    "partials/sections/approach-stats.html",
-    "partials/sections/wl-team.html"
+    "partials/sections/approach-stats.html"
    ]
   },
   "uxt-stat-num": {
@@ -1556,8 +1539,7 @@
    "usedIn": [
     "pages/homepage.html",
     "pages/white-label.html",
-    "partials/sections/approach-stats.html",
-    "partials/sections/wl-team.html"
+    "partials/sections/approach-stats.html"
    ]
   },
   "uxt-stat-text": {
@@ -1573,22 +1555,24 @@
    "usedIn": [
     "pages/homepage.html",
     "pages/white-label.html",
-    "partials/sections/approach-stats.html",
-    "partials/sections/wl-team.html"
+    "partials/sections/approach-stats.html"
    ]
   },
   "uxt-services": {
    "kind": "styled",
    "sources": [
-    "PART C"
+    "PART C",
+    "PART U"
    ],
    "scope": ".uxt-home",
    "scopes": [
+    ".uxt-wl",
     ".uxt-home"
    ],
    "example": ".uxt-home .uxt-services",
    "usedIn": [
     "pages/homepage.html",
+    "pages/white-label.html",
     "partials/sections/services.html"
    ]
   },
@@ -1604,6 +1588,7 @@
    "example": ".uxt-home .uxt-service-groups",
    "usedIn": [
     "pages/homepage.html",
+    "pages/white-label.html",
     "partials/sections/services.html"
    ]
   },
@@ -1619,6 +1604,7 @@
    "example": ".uxt-home .uxt-service-row",
    "usedIn": [
     "pages/homepage.html",
+    "pages/white-label.html",
     "partials/sections/services.html"
    ]
   },
@@ -1634,6 +1620,7 @@
    "example": ".uxt-home .uxt-service-question",
    "usedIn": [
     "pages/homepage.html",
+    "pages/white-label.html",
     "partials/sections/services.html"
    ]
   },
@@ -1649,6 +1636,7 @@
    "example": ".uxt-home .uxt-service-stack",
    "usedIn": [
     "pages/homepage.html",
+    "pages/white-label.html",
     "partials/sections/services.html"
    ]
   },
@@ -1664,6 +1652,7 @@
    "example": ".uxt-home .uxt-service-card",
    "usedIn": [
     "pages/homepage.html",
+    "pages/white-label.html",
     "partials/sections/services.html"
    ]
   },
@@ -4407,111 +4396,6 @@
     "pages/white-label.html"
    ]
   },
-  "uxt-wl-fixes": {
-   "kind": "styled",
-   "sources": [
-    "PART U"
-   ],
-   "scope": ".uxt-wl",
-   "scopes": [
-    ".uxt-wl"
-   ],
-   "example": ".uxt-wl .uxt-wl-fixes .uxt-heading",
-   "usedIn": [
-    "pages/white-label.html",
-    "partials/sections/wl-fixes.html"
-   ]
-  },
-  "uxt-wl-fix-head": {
-   "kind": "styled",
-   "sources": [
-    "PART U"
-   ],
-   "scope": ".uxt-wl",
-   "scopes": [
-    ".uxt-wl"
-   ],
-   "example": ".uxt-wl .uxt-wl-fix-head",
-   "usedIn": [
-    "pages/white-label.html",
-    "partials/sections/wl-fixes.html"
-   ]
-  },
-  "uxt-wl-fix-row": {
-   "kind": "styled",
-   "sources": [
-    "PART U"
-   ],
-   "scope": ".uxt-wl",
-   "scopes": [
-    ".uxt-wl"
-   ],
-   "example": ".uxt-wl .uxt-wl-fix-row",
-   "usedIn": [
-    "pages/white-label.html",
-    "partials/sections/wl-fixes.html"
-   ]
-  },
-  "uxt-wl-fix-list": {
-   "kind": "styled",
-   "sources": [
-    "PART U"
-   ],
-   "scope": ".uxt-wl",
-   "scopes": [
-    ".uxt-wl"
-   ],
-   "example": ".uxt-wl .uxt-wl-fix-list",
-   "usedIn": [
-    "pages/white-label.html",
-    "partials/sections/wl-fixes.html"
-   ]
-  },
-  "uxt-wl-fix-problem": {
-   "kind": "styled",
-   "sources": [
-    "PART U"
-   ],
-   "scope": ".uxt-wl",
-   "scopes": [
-    ".uxt-wl"
-   ],
-   "example": ".uxt-wl .uxt-wl-fix-problem .uxt-h3-sm",
-   "usedIn": [
-    "pages/white-label.html",
-    "partials/sections/wl-fixes.html"
-   ]
-  },
-  "uxt-wl-fix-arrow": {
-   "kind": "styled",
-   "sources": [
-    "PART U"
-   ],
-   "scope": ".uxt-wl",
-   "scopes": [
-    ".uxt-wl"
-   ],
-   "example": ".uxt-wl .uxt-wl-fix-arrow",
-   "usedIn": [
-    "pages/white-label.html",
-    "partials/sections/wl-fixes.html"
-   ]
-  },
-  "uxt-wl-fix-answer": {
-   "kind": "styled",
-   "sources": [
-    "PART U"
-   ],
-   "scope": ".uxt-wl",
-   "scopes": [
-    ".uxt-wl"
-   ],
-   "example": ".uxt-wl .uxt-wl-fix-answer",
-   "usedIn": [
-    "pages/white-label.html",
-    "partials/sections/wl-fixes.html"
-   ]
-  },
   "uxt-wl-icon-tile": {
    "kind": "styled",
    "sources": [
@@ -4524,8 +4408,6 @@
    "example": ".uxt-wl .uxt-wl-icon-tile",
    "usedIn": [
     "pages/white-label.html",
-    "partials/sections/wl-fixes.html",
-    "partials/sections/wl-team.html",
     "partials/sections/wl-trust.html"
    ]
   },
@@ -4659,10 +4541,7 @@
     ".uxt-wl"
    ],
    "example": ".uxt-wl .uxt-wl-service-main > .uxt-p.uxt-wl-service-aside",
-   "usedIn": [
-    "pages/white-label.html",
-    "partials/sections/wl-services.html"
-   ]
+   "usedIn": []
   },
   "uxt-wl-fit": {
    "kind": "styled",
@@ -4707,6 +4586,7 @@
    "usedIn": [
     "partials/graphics/wl-scene-ai.html",
     "partials/graphics/wl-scene-audit.html",
+    "partials/graphics/wl-scene-brand.html",
     "partials/graphics/wl-scene-cro.html",
     "partials/graphics/wl-scene-design-systems.html",
     "partials/graphics/wl-scene-research.html",
@@ -4804,7 +4684,7 @@
     "partials/sections/wl-stories.html"
    ]
   },
-  "uxt-wl-story-grid": {
+  "uxt-wl-story-list": {
    "kind": "styled",
    "sources": [
     "PART U"
@@ -4813,7 +4693,7 @@
    "scopes": [
     ".uxt-wl"
    ],
-   "example": ".uxt-wl .uxt-wl-story-grid",
+   "example": ".uxt-wl .uxt-wl-story-list",
    "usedIn": [
     "pages/white-label.html",
     "partials/sections/wl-stories.html"
@@ -4829,6 +4709,36 @@
     ".uxt-wl"
    ],
    "example": ".uxt-wl .uxt-wl-story",
+   "usedIn": [
+    "pages/white-label.html",
+    "partials/sections/wl-stories.html"
+   ]
+  },
+  "uxt-wl-story-who": {
+   "kind": "styled",
+   "sources": [
+    "PART U"
+   ],
+   "scope": ".uxt-wl",
+   "scopes": [
+    ".uxt-wl"
+   ],
+   "example": ".uxt-wl .uxt-wl-story-who",
+   "usedIn": [
+    "pages/white-label.html",
+    "partials/sections/wl-stories.html"
+   ]
+  },
+  "uxt-wl-story-facts": {
+   "kind": "styled",
+   "sources": [
+    "PART U"
+   ],
+   "scope": ".uxt-wl",
+   "scopes": [
+    ".uxt-wl"
+   ],
+   "example": ".uxt-wl .uxt-wl-story-facts",
    "usedIn": [
     "pages/white-label.html",
     "partials/sections/wl-stories.html"
@@ -4876,51 +4786,6 @@
    "example": ".uxt-wl .uxt-step-icon .uxt-wl-step-svg",
    "usedIn": []
   },
-  "uxt-wl-team-grid": {
-   "kind": "styled",
-   "sources": [
-    "PART U"
-   ],
-   "scope": ".uxt-wl",
-   "scopes": [
-    ".uxt-wl"
-   ],
-   "example": ".uxt-wl .uxt-wl-team-grid",
-   "usedIn": [
-    "pages/white-label.html",
-    "partials/sections/wl-team.html"
-   ]
-  },
-  "uxt-wl-team-item": {
-   "kind": "styled",
-   "sources": [
-    "PART U"
-   ],
-   "scope": ".uxt-wl",
-   "scopes": [
-    ".uxt-wl"
-   ],
-   "example": ".uxt-wl .uxt-wl-team-item",
-   "usedIn": [
-    "pages/white-label.html",
-    "partials/sections/wl-team.html"
-   ]
-  },
-  "uxt-wl-team": {
-   "kind": "styled",
-   "sources": [
-    "PART U"
-   ],
-   "scope": ".uxt-wl",
-   "scopes": [
-    ".uxt-wl"
-   ],
-   "example": ".uxt-wl .uxt-wl-team .uxt-stats",
-   "usedIn": [
-    "pages/white-label.html",
-    "partials/sections/wl-team.html"
-   ]
-  },
   "uxt-wl-trust": {
    "kind": "styled",
    "sources": [
@@ -4930,13 +4795,13 @@
    "scopes": [
     ".uxt-wl"
    ],
-   "example": ".uxt-wl .uxt-section.uxt-wl-trust:not(.uxt-hero)",
+   "example": ".uxt-wl .uxt-wl-trust .uxt-heading",
    "usedIn": [
     "pages/white-label.html",
     "partials/sections/wl-trust.html"
    ]
   },
-  "uxt-wl-trust-grid": {
+  "uxt-wl-trust-split": {
    "kind": "styled",
    "sources": [
     "PART U"
@@ -4945,7 +4810,22 @@
    "scopes": [
     ".uxt-wl"
    ],
-   "example": ".uxt-wl .uxt-wl-trust-grid",
+   "example": ".uxt-wl .uxt-wl-trust-split",
+   "usedIn": [
+    "pages/white-label.html",
+    "partials/sections/wl-trust.html"
+   ]
+  },
+  "uxt-wl-trust-list": {
+   "kind": "styled",
+   "sources": [
+    "PART U"
+   ],
+   "scope": ".uxt-wl",
+   "scopes": [
+    ".uxt-wl"
+   ],
+   "example": ".uxt-wl .uxt-wl-trust-list",
    "usedIn": [
     "pages/white-label.html",
     "partials/sections/wl-trust.html"
@@ -4964,35 +4844,6 @@
    "usedIn": [
     "pages/white-label.html",
     "partials/sections/wl-trust.html"
-   ]
-  },
-  "uxt-wl-icon-dark": {
-   "kind": "styled",
-   "sources": [
-    "PART U"
-   ],
-   "scope": ".uxt-wl",
-   "scopes": [
-    ".uxt-wl"
-   ],
-   "example": ".uxt-wl .uxt-wl-icon-tile.uxt-wl-icon-dark",
-   "usedIn": [
-    "pages/white-label.html",
-    "partials/sections/wl-trust.html"
-   ]
-  },
-  "uxt-wl-center": {
-   "kind": "styled",
-   "sources": [
-    "PART U"
-   ],
-   "scope": ".uxt-wl",
-   "scopes": [
-    ".uxt-wl"
-   ],
-   "example": ".uxt-wl .uxt-wl-center",
-   "usedIn": [
-    "pages/white-label.html"
    ]
   },
   "uxt-wl-compare": {
@@ -5083,6 +4934,21 @@
    "usedIn": [
     "pages/white-label.html",
     "partials/sections/wl-compare.html"
+   ]
+  },
+  "uxt-wl-trust-visual": {
+   "kind": "styled",
+   "sources": [
+    "PART U"
+   ],
+   "scope": ".uxt-wl",
+   "scopes": [
+    ".uxt-wl"
+   ],
+   "example": ".uxt-wl .uxt-wl-trust-visual",
+   "usedIn": [
+    "pages/white-label.html",
+    "partials/sections/wl-trust.html"
    ]
   },
   "uxt-insights": {

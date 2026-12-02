@@ -2,6 +2,18 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.9.0 · 2 Dec 2026
+
+**White label page reworked to follow the do's and don'ts, with stronger sections.**
+- "Why agencies choose UXTeam" was paired rows whose two sides did not match (LLM.md 13.4) and six rows of text in one block (12.7). It is now the approved homepage services band on Deep Navy, grouped by the agency's question (three questions, two gradient stroke cards each), after the services (never straight under the dark hero, 13.1).
+- "Who you'll work with" is now the approved homepage approach and stats section on Warm Glow.
+- Ways to partner: the approved engage section whole again, with its buttons (12.5).
+- Partnership stories: quote-led rows split by hairlines (need, what we did, quote) instead of plain cards.
+- Confidentiality: a new drawn scene (`wl-scene-brand`: NDA signed, your brand on every deliverable, what the client sees) beside four commitments, on white.
+- Service cards rewritten for agencies: what you can sell, "What your client gets", "Under your brand".
+- Order: hero, services, why (Deep Navy), stories, process, who (Warm Glow), confidentiality, ways to partner, comparison, FAQ. No two neighbouring sections share a layout.
+- PART U rewritten (fix rows, story cards, team columns and the navy confidentiality columns removed; story rows and confidentiality split added; spacing now recognises the Deep Navy band). Partials `wl-fixes` and `wl-team` removed. Page HTML and CSS both changed.
+
 ## 2.8.0 · 2 Dec 2026
 
 **White label page rebuilt from the new brief.** Order: hero ("Your design team, under your name") and logo strip; why agencies choose us (six problem and fix rows, pre-sales folded in); seven white label services (index bar and stacking cards, What we do style); partnership stories (anonymized); how the partnership works (process); ways to partner (per project, retainer, embedded team); who you'll work with (roles and stats); confidentiality (NDA, IP, your branding) on the page's Deep Navy band; comparison (UXTeam, hiring in-house, freelancers); agency FAQ. The booking card is the global one.
