@@ -16,6 +16,7 @@ Things that are placeholders, pending a decision, or waiting for a file. Remove 
 | Contact page form script (`src/partials/contact-form-script.html`) | The booking card script with only its selectors changed, for the hero form; posts to the same `uxt_discovery_call` action, then Calendly | Not live until the developers add it |
 | Contact page message form (`src/partials/contact-message-script.html`) | "Send us a message" posts to a new WordPress action `uxt_contact_message` (full name, work email, message); the handler and where messages go are for the developers | The form shows an error until the handler exists |
 | Contact page clock script (`src/partials/contact-clock-script.html`) | Turns the office clock hands in Where to find us and keeps the UTC offsets right | Without it the clocks show 12:00 and the offsets as written |
+| Contact page team photo | Upload the team photo (repo: `assets/images/about/team-photo.webp`, about 1400px wide is enough) to `/wp-content/uploads/2026/12/uxteam-team-photo-contact.webp`, or change the `src` in the Follow us on panel to wherever it is uploaded | The panel shows no photo |
 | Contact page header button | With the booking card off, the header's Book a Discovery Call (`#book-call`) needs to point to the hero form (`#contact-form`) on this page | Header link set by the developers |
 | Agree PART X (Contact page) | New PART for `src/pages/contact.html` | In `dist/css/uxteam-site-additions.css`, not live yet |
 

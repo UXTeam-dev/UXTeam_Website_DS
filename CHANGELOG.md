@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 3.6.0 · 2 Dec 2026
+
+Contact page, contact desk: built as Figma "Contact desk" (2984:19365). No Aqua to Peach line on top; both columns start 48px down (were 60). Follow us on is an Ink panel (#0D1315, Steel line on its left) with white title and intro, and the team photo at its foot fading up into the panel. LinkedIn and Instagram rows show only the handle (white, H3 Small) with a 36px Aqua to Peach icon tile (Navy logo) and the dark icon button with the diagonal arrow; one Steel hairline between them, no line above. Tablet and mobile: the photo sits under the channels, edge to edge. The photo needs uploading to WordPress (docs/OPEN-ITEMS.md).
+
 ## 3.5.0 · 1 Dec 2026
 
 Synced the developers' new CSS ("UX_Team_Global_CSS_2", received 1 Dec 2026) into `src/css/uxteam-site.css` and updated its fingerprint. It adds their PART W (Book a Discovery Call page and popup, `.uxt-bdc`) and small fixes (Success Story spacing and hero gradient, Secondary Subtle circle, booking card top padding, homepage counters on mobile). None of it changes the Contact page. Because PART W is now theirs, the Contact page part is renamed PART X (`src/css/parts/part-x-contact.css`). Handover: their file with PART X added at the end.

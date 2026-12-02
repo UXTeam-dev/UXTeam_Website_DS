@@ -147,9 +147,9 @@
     margin-bottom: 64px;
 }
 
-/* The desk: one white card, Steel line, radius 8. The form takes the wider
-   side; the channels sit on a Mist soft panel (LLM.md 8.2). The section's
-   one accent is the 4px Aqua to Peach rule along its top (G4) */
+/* The desk: one card, Steel line, radius 8. The form takes the wider
+   white side; Follow us on is a dark Ink panel with the team photo fading
+   in at its foot (Figma "Contact desk", 2984:19365) */
 .uxt-contact .uxt-contact-desk {
     position: relative;
     display: grid;
@@ -157,31 +157,11 @@
     overflow: hidden;
     background: #ffffff;
     border: 1px solid var(--uxt-color-border);
-    border-top: 0;
     border-radius: 8px;
 }
 
-.uxt-contact .uxt-contact-desk::before {
-    content: '';
-    position: absolute;
-    top: 0;
-    left: 0;
-    right: 0;
-    z-index: 1;
-    height: 4px;
-    background: linear-gradient(93deg, #a9fbff 1.41%, #fedfba 99.08%);
-}
-
 .uxt-contact .uxt-contact-desk-form {
-    padding: 60px 56px 56px;
-}
-
-.uxt-contact .uxt-contact-desk-direct {
-    display: flex;
-    flex-direction: column;
-    padding: 60px 48px 48px;
-    background: #f2f3f8;
-    border-left: 1px solid rgba(111, 118, 128, 0.35);
+    padding: 48px 56px 56px;
 }
 
 .uxt-contact .uxt-contact-desk-title {
@@ -209,11 +189,59 @@
     margin-top: 8px;
 }
 
-/* Channels: hairline rows on the Mist panel */
+/* Follow us on: Ink panel, white text, Steel line on its left */
+.uxt-contact .uxt-contact-desk-direct {
+    position: relative;
+    overflow: hidden;
+    padding: 48px 48px 0;
+    background: var(--uxt-color-heading);
+    border-left: 1px solid var(--uxt-color-border);
+}
+
+.uxt-contact .uxt-contact-desk-direct .uxt-contact-desk-title {
+    color: #ffffff !important;
+}
+
+.uxt-contact .uxt-contact-desk-direct .uxt-contact-desk-intro {
+    margin-bottom: 32px !important;
+}
+
+/* Team photo: 358px tall, bottom aligned, 24px wider than the panel on the
+   left; the overlay fades its top into the Ink panel */
+.uxt-contact .uxt-contact-desk-photo {
+    position: absolute;
+    left: -24px;
+    bottom: -19px;
+    z-index: 0;
+    width: calc(100% + 46px) !important;
+    max-width: none !important;
+    height: 358px !important;
+    margin: 0 !important;
+    object-fit: cover;
+    object-position: center bottom;
+}
+
+.uxt-contact .uxt-contact-desk-direct::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 171px;
+    z-index: 1;
+    height: 170px;
+    background: linear-gradient(180deg, #0d1315 12.5%, rgba(13, 19, 21, 0.95) 42.3%, rgba(13, 21, 26, 0) 100%);
+    pointer-events: none;
+}
+
+.uxt-contact .uxt-contact-desk-direct-inner {
+    position: relative;
+    z-index: 2;
+}
+
+/* Channels: two rows split by a Steel hairline */
 .uxt-contact .uxt-contact-channels {
     display: flex;
     flex-direction: column;
-    border-top: 1px solid rgba(111, 118, 128, 0.35);
 }
 
 .uxt-contact .uxt-contact-channel {
@@ -221,53 +249,46 @@
     align-items: center;
     gap: 20px;
     padding: 24px 0;
-    border-bottom: 1px solid rgba(111, 118, 128, 0.35);
     text-decoration: none;
 }
 
-/* Footer style icon: 40px circle, Ink line, 20px logo; fills Navy with a
-   white logo while its row is hovered */
-.uxt-contact .uxt-contact-channel-icon {
-    display: flex;
-    flex: 0 0 40px;
-    align-items: center;
-    justify-content: center;
-    width: 40px;
-    height: 40px;
-    color: #0d1315;
-    background: #ffffff;
-    border: 1px solid #0d1315;
-    border-radius: 100px;
-    transition: background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease;
+.uxt-contact .uxt-contact-channel:first-child {
+    padding-top: 0;
+    border-bottom: 1px solid var(--uxt-color-border);
 }
 
-.uxt-contact .uxt-contact-channel:hover .uxt-contact-channel-icon,
-.uxt-contact .uxt-contact-channel:focus-visible .uxt-contact-channel-icon {
-    color: #ffffff;
-    background: var(--uxt-color-navy);
-    border-color: var(--uxt-color-navy);
+.uxt-contact .uxt-contact-channel:last-child {
+    padding-bottom: 0;
+}
+
+/* 36px Aqua to Peach tile with a Navy logo, as the hero route cards */
+.uxt-contact .uxt-contact-channel-icon {
+    display: flex;
+    flex: 0 0 36px;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    color: var(--uxt-color-navy);
+    background: linear-gradient(135deg, #a9fbff 14.644%, #fedfba 85.356%);
+    border-radius: 4.5px;
 }
 
 .uxt-contact .uxt-contact-channel-icon svg {
     display: block;
-    width: 20px;
-    height: 20px;
+    width: 21.6px;
+    height: 21.6px;
 }
 
-.uxt-contact .uxt-contact-channel-text {
-    display: flex;
+.uxt-contact .uxt-contact-channel-icon-ig svg {
+    width: 18px;
+    height: 18px;
+}
+
+.uxt-contact .uxt-contact-channel .uxt-h3-sm {
     flex: 1 1 auto;
-    flex-direction: column;
     min-width: 0;
-}
-
-/* Channel name over the address, in the body colour (Charcoal) */
-.uxt-contact .uxt-contact-channel-label {
-    color: var(--uxt-color-body) !important;
-}
-
-.uxt-contact .uxt-contact-channel-text .uxt-h3-sm {
-    color: var(--uxt-color-navy) !important;
+    color: #ffffff !important;
     overflow-wrap: anywhere;
 }
 
@@ -722,10 +743,10 @@
         padding-left: 36px;
     }
     .uxt-contact .uxt-contact-desk-form {
-        padding: 56px 40px 48px;
+        padding: 48px 40px;
     }
     .uxt-contact .uxt-contact-desk-direct {
-        padding: 56px 36px 40px;
+        padding: 48px 36px 0;
     }
 }
 
@@ -767,9 +788,27 @@
     .uxt-contact .uxt-contact-desk {
         grid-template-columns: 1fr;
     }
+    /* Stacked: the photo sits under the channels, edge to edge */
     .uxt-contact .uxt-contact-desk-direct {
+        display: flex;
+        flex-direction: column;
         border-left: 0;
-        border-top: 1px solid rgba(111, 118, 128, 0.35);
+        border-top: 1px solid var(--uxt-color-border);
+    }
+    .uxt-contact .uxt-contact-desk-photo {
+        position: relative;
+        left: auto;
+        bottom: auto;
+        order: 2;
+        display: block;
+        width: calc(100% + 72px) !important;
+        height: 320px !important;
+        margin: -24px -36px 0 !important;
+        object-position: center 62%;
+    }
+    .uxt-contact .uxt-contact-desk-direct::after {
+        bottom: 180px;
+        height: 140px;
     }
     .uxt-contact .uxt-contact-panel {
         display: block;
@@ -877,9 +916,20 @@
         gap: 16px;
         padding: 20px 0;
     }
-    .uxt-contact .uxt-contact-desk-form,
-    .uxt-contact .uxt-contact-desk-direct {
+    .uxt-contact .uxt-contact-desk-form {
         padding: 40px 20px 32px;
+    }
+    .uxt-contact .uxt-contact-desk-direct {
+        padding: 40px 20px 0;
+    }
+    .uxt-contact .uxt-contact-desk-photo {
+        width: calc(100% + 40px) !important;
+        height: 260px !important;
+        margin: -16px -20px 0 !important;
+    }
+    .uxt-contact .uxt-contact-desk-direct::after {
+        bottom: 140px;
+        height: 120px;
     }
     .uxt-contact .uxt-contact-desk-intro {
         margin-bottom: 28px !important;
@@ -923,7 +973,6 @@
         transition: none;
     }
     .uxt-contact .uxt-contact-route,
-    .uxt-contact .uxt-contact-channel-icon,
     .uxt-contact .uxt-contact-zone-label,
     .uxt-contact .uxt-contact-zone-time {
         transition: none;
