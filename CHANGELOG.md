@@ -4,6 +4,7 @@ Newest first. One entry per change that reaches GitHub. Name the Figma node when
 
 ## 2.10.0 · 2 Dec 2026
 
+- "Why agencies choose UXTeam" made calmer, as asked: the large 50+ numeral and the stroked cards removed; centered heading with one intro line, six reasons on a 3 x 2 grid split by soft white hairlines (small white line icons, no boxes or tiles), one dark Primary button. Still the page's Deep Navy band. The dark icon tile variant removed. HTML and CSS changed.
 - Start time without a number, as decided: comparison cell "Once the NDA and scope are agreed"; Why card "A senior team, ready when you are" / "Work starts once the NDA and scope are agreed: no months of recruiting first."; FAQ "As soon as the NDA is signed and the scope is agreed. We confirm a start date on the discovery call." HTML only; the CSS is unchanged.
 - White label service cards: the "Under your brand" label and line removed from all seven cards, as asked; its CSS (`uxt-wl-fit`) removed from PART U. HTML and CSS changed.
 White label page, as asked:

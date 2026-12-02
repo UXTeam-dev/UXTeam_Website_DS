@@ -9502,11 +9502,11 @@ body.uxt-insight-page .wpb_raw_code:has(.uxt-insight-article) {
    Reuses the homepage sections whole (Part C): hero, logos, stories,
    process, engage, approach and stats (Warm Glow, "Who you'll work with"),
    FAQ. This part adds only what is new:
-     1. Hero trust line and the 56px icon tile (light and dark)
+     1. Hero trust line and the 56px icon tile
      2. Seven service cards: index bar of links that sticks to the top,
         cards that stack on desktop (CSS only), drawn scenes, CTA band
-     3. Why agencies choose UXTeam on the Deep Navy band: number-led
-        statement beside six reason cards; centered closing button
+     3. Why agencies choose UXTeam on the Deep Navy band: six reasons on
+        a hairline grid; centered closing button
      4. Process: 64px inline icons
      5. Confidentiality: four commitments side by side
      6. Comparison table (as the approved White label demo)
@@ -9761,10 +9761,10 @@ body.uxt-insight-page .wpb_raw_code:has(.uxt-insight-article) {
 }
 
 /* ---------- 3. Why agencies choose UXTeam (Deep Navy band) ---------- */
-/* The page's one Deep Navy band (LLM.md 10). Left: a number-led statement
-   (Besley numeral, the approved 50+ agency partners). Right: six reason
-   cards with the homepage service card stroke (1px peach, radius 8, soft
-   highlight on hover), no fill. */
+/* The page's one Deep Navy band (LLM.md 10), kept calm: centered heading
+   and one intro line, six reasons on a 3 x 2 grid split by soft white
+   hairlines (no boxes), a small white line icon above each title, one
+   dark Primary button. */
 .uxt-wl .uxt-wl-why {
     background: linear-gradient(180deg, #0d1315 0%, rgba(10, 27, 51, 0.9) 98.24%);
 }
@@ -9773,76 +9773,52 @@ body.uxt-insight-page .wpb_raw_code:has(.uxt-insight-article) {
     margin-bottom: 64px;
 }
 
-.uxt-wl .uxt-wl-why-split {
-    display: grid;
-    grid-template-columns: 340px minmax(0, 1fr);
-    gap: 64px;
-    align-items: start;
-}
-
-.uxt-wl .uxt-wl-why-lead {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 12px;
-    position: sticky;
-    top: 120px;
-}
-
-.uxt-wl .uxt-wl-why-num {
-    margin: 0 !important;
-    font-family: var(--uxt-font-besley) !important;
-    font-weight: 700 !important;
-    font-size: 120px !important;
-    line-height: 1 !important;
-    letter-spacing: -0.02em !important;
-    color: var(--uxt-color-peach) !important;
-}
-
-.uxt-wl .uxt-wl-why-lead .uxt-h3,
-.uxt-wl .uxt-wl-why-lead .uxt-p {
-    margin: 0 !important;
-}
-
-.uxt-wl .uxt-wl-why-lead .uxt-p {
-    margin-bottom: 20px !important;
+.uxt-wl .uxt-wl-why .uxt-heading .uxt-p {
     opacity: 0.85;
 }
 
 .uxt-wl .uxt-wl-why-grid {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 24px;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    border-top: 1px solid rgba(255, 255, 255, 0.16);
 }
 
-.uxt-wl .uxt-wl-why-card {
+.uxt-wl .uxt-wl-why-item {
     display: flex;
     flex-direction: column;
     align-items: flex-start;
-    gap: 14px;
-    padding: 32px;
-    border: 1px solid var(--uxt-color-peach);
-    border-radius: 8px;
-    transition: background 0.3s ease;
+    gap: 12px;
+    padding: 40px 32px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.16);
 }
 
-.uxt-wl .uxt-wl-why-card:hover {
-    background: linear-gradient(110deg, rgba(77, 100, 129, 0.3) 1%, rgba(14, 21, 24, 0) 98%);
+.uxt-wl .uxt-wl-why-item:nth-child(3n + 1) {
+    padding-left: 0;
 }
 
-.uxt-wl .uxt-wl-why-card .uxt-h3-sm,
-.uxt-wl .uxt-wl-why-card .uxt-p {
+.uxt-wl .uxt-wl-why-item:nth-child(3n) {
+    padding-right: 0;
+}
+
+.uxt-wl .uxt-wl-why-item:not(:nth-child(3n + 1)) {
+    border-left: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.uxt-wl .uxt-wl-why-icon {
+    width: 28px;
+    height: 28px;
+    margin-bottom: 8px;
+    color: #ffffff;
+    opacity: 0.9;
+}
+
+.uxt-wl .uxt-wl-why-item .uxt-h3-sm,
+.uxt-wl .uxt-wl-why-item .uxt-p {
     margin: 0 !important;
 }
 
-.uxt-wl .uxt-wl-why-card .uxt-p {
-    opacity: 0.85;
-}
-
-.uxt-wl .uxt-wl-icon-tile.uxt-wl-icon-dark {
-    background: rgba(255, 255, 255, 0.08);
-    border: 1px solid rgba(255, 255, 255, 0.2);
-    color: #ffffff;
+.uxt-wl .uxt-wl-why-item .uxt-p {
+    opacity: 0.8;
 }
 
 /* Centered closing button under a section */
@@ -10091,10 +10067,6 @@ body.uxt-insight-page .wpb_raw_code:has(.uxt-insight-article) {
     .uxt-wl .uxt-wl-service-visual {
         width: 44%;
     }
-    .uxt-wl .uxt-wl-why-split {
-        grid-template-columns: 280px minmax(0, 1fr);
-        gap: 48px;
-    }
 }
 
 @media (max-width: 1024px) {
@@ -10113,15 +10085,21 @@ body.uxt-insight-page .wpb_raw_code:has(.uxt-insight-article) {
         gap: 28px;
         padding: 20px 0 !important;
     }
-    .uxt-wl .uxt-wl-why-split {
-        grid-template-columns: 1fr;
-        gap: 48px;
+    .uxt-wl .uxt-wl-why-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
     }
-    .uxt-wl .uxt-wl-why-lead {
-        position: static;
+    .uxt-wl .uxt-wl-why-item,
+    .uxt-wl .uxt-wl-why-item:nth-child(3n + 1),
+    .uxt-wl .uxt-wl-why-item:nth-child(3n) {
+        padding: 32px 24px;
+        border-left: 0;
     }
-    .uxt-wl .uxt-wl-why-num {
-        font-size: 96px !important;
+    .uxt-wl .uxt-wl-why-item:nth-child(odd) {
+        padding-left: 0;
+    }
+    .uxt-wl .uxt-wl-why-item:nth-child(even) {
+        padding-right: 0;
+        border-left: 1px solid rgba(255, 255, 255, 0.16);
     }
     .uxt-wl .uxt-wl-trust-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -10168,13 +10146,12 @@ body.uxt-insight-page .wpb_raw_code:has(.uxt-insight-article) {
     }
     .uxt-wl .uxt-wl-why-grid {
         grid-template-columns: 1fr;
-        gap: 16px;
     }
-    .uxt-wl .uxt-wl-why-card {
-        padding: 24px;
-    }
-    .uxt-wl .uxt-wl-why-num {
-        font-size: 72px !important;
+    .uxt-wl .uxt-wl-why-item,
+    .uxt-wl .uxt-wl-why-item:nth-child(odd),
+    .uxt-wl .uxt-wl-why-item:nth-child(even) {
+        padding: 28px 0;
+        border-left: 0;
     }
     .uxt-wl .uxt-wl-trust-grid {
         grid-template-columns: 1fr;
