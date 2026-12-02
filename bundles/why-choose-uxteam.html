@@ -8516,27 +8516,29 @@ body .nectar-cta.ss-e2m-btn .link_text:focus-visible::after {
     margin: 0 !important;
 }
 
-/* The UXTeam column reads as one unit: tint, Steel stroke, radius 8 */
+/* The UXTeam column reads as one unit: Mist tint, radius 8, no stroke */
 .uxt-choose .uxt-choose-compare .uxt-choose-compare-us {
     background: #f2f3f8;
-    border-left: 1px solid var(--uxt-color-border) !important;
-    border-right: 1px solid var(--uxt-color-border) !important;
 }
 
 .uxt-choose .uxt-choose-compare thead .uxt-choose-compare-us {
-    border-top: 1px solid var(--uxt-color-border) !important;
     border-radius: 8px 8px 0 0;
 }
 
 .uxt-choose .uxt-choose-compare tbody tr:last-child .uxt-choose-compare-us {
-    border-bottom: 1px solid var(--uxt-color-border) !important;
     border-radius: 0 0 8px 8px;
+}
+
+/* No rule under the last row */
+.uxt-choose .uxt-choose-compare tbody tr:last-child th,
+.uxt-choose .uxt-choose-compare tbody tr:last-child td {
+    border-bottom: 0 !important;
 }
 
 /* UXTeam column header: dark Ink to Navy, white title */
 .uxt-choose .uxt-choose-compare thead th.uxt-choose-compare-us {
     background: linear-gradient(180deg, #0d1315 0%, #0a1b33 100%);
-    border-color: #0a1b33 !important;
+    border-bottom-color: #0a1b33 !important;
 }
 
 .uxt-choose .uxt-choose-compare .uxt-choose-compare-logo {
@@ -9191,10 +9193,6 @@ body{margin:0}
             <li>
               <svg class="uxt-choose-fit-icon" width="24" height="24" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M174,128a6,6,0,0,1-6,6H88a6,6,0,0,1,0-12h80A6,6,0,0,1,174,128Zm56,0A102,102,0,1,1,128,26,102.12,102.12,0,0,1,230,128Zm-12,0a90,90,0,1,0-90,90A90.1,90.1,0,0,0,218,128Z"/></svg>
               <span class="uxt-p uxt-p-sm">Your budget or timeline only allows templates, not real discovery</span>
-            </li>
-            <li>
-              <svg class="uxt-choose-fit-icon" width="24" height="24" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M174,128a6,6,0,0,1-6,6H88a6,6,0,0,1,0-12h80A6,6,0,0,1,174,128Zm56,0A102,102,0,1,1,128,26,102.12,102.12,0,0,1,230,128Zm-12,0a90,90,0,1,0-90,90A90.1,90.1,0,0,0,218,128Z"/></svg>
-              <span class="uxt-p uxt-p-sm">You're an agency looking for low-cost white-label production rather than UX thinking and quality</span>
             </li>
           </ul>
         </div>

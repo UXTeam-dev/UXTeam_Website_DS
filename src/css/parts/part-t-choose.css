@@ -445,27 +445,29 @@
     margin: 0 !important;
 }
 
-/* The UXTeam column reads as one unit: tint, Steel stroke, radius 8 */
+/* The UXTeam column reads as one unit: Mist tint, radius 8, no stroke */
 .uxt-choose .uxt-choose-compare .uxt-choose-compare-us {
     background: #f2f3f8;
-    border-left: 1px solid var(--uxt-color-border) !important;
-    border-right: 1px solid var(--uxt-color-border) !important;
 }
 
 .uxt-choose .uxt-choose-compare thead .uxt-choose-compare-us {
-    border-top: 1px solid var(--uxt-color-border) !important;
     border-radius: 8px 8px 0 0;
 }
 
 .uxt-choose .uxt-choose-compare tbody tr:last-child .uxt-choose-compare-us {
-    border-bottom: 1px solid var(--uxt-color-border) !important;
     border-radius: 0 0 8px 8px;
+}
+
+/* No rule under the last row */
+.uxt-choose .uxt-choose-compare tbody tr:last-child th,
+.uxt-choose .uxt-choose-compare tbody tr:last-child td {
+    border-bottom: 0 !important;
 }
 
 /* UXTeam column header: dark Ink to Navy, white title */
 .uxt-choose .uxt-choose-compare thead th.uxt-choose-compare-us {
     background: linear-gradient(180deg, #0d1315 0%, #0a1b33 100%);
-    border-color: #0a1b33 !important;
+    border-bottom-color: #0a1b33 !important;
 }
 
 .uxt-choose .uxt-choose-compare .uxt-choose-compare-logo {

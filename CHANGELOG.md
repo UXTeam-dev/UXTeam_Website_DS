@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.8.9 · 2 Dec 2026
+
+- Why choose UXTeam comparison: the UXTeam column loses its Steel stroke (Mist fill, dark header and radius stay) and the rule under the last row is gone. Fit section: removed "You're an agency looking for low-cost white-label production rather than UX thinking and quality" (four not-a-fit points remain).
+
 ## 2.8.8 · 1 Dec 2026
 
 - Why choose UXTeam, Experience pillar copy (from the person): "Senior-led works, held to a global standard"; "Experienced designers lead every project, and it shows in the work."; points: senior leads on every project; sharper first drafts, fewer rounds; built for users in any industry, any demography. Pillar points use round bullets instead of arrows.
