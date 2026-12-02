@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.25.0 · 2 Dec 2026
+
+- How we work, KPI reports by industry: Real estate platforms replaced by eCommerce (checkout completion, 62% → 68%, +6 points, fewer checkout steps, 4-week A/B test); order is now eCommerce, FinTech and insurance, B2B SaaS and AI. Illustrative numbers, as before.
+
 ## 2.24.1 · 2 Dec 2026
 
 - How we work, The story: step numbers larger (Besley 24, 20 on mobile) and full Navy.
