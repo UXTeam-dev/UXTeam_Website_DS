@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.23.0 · 2 Dec 2026
+
+- How we work: the approved success stories section (`sections/stories.html`: featured video story and three story cards, "The partnerships behind the results") added whole after Impact, so the proof sits together before Three ways to work.
+
 ## 2.22.0 · 2 Dec 2026
 
 - How we work: back to the "KPI reports by industry" cards in How we report (as in 2.20.2), and the separate Impact section with the two approved outcome cards returns after Services. The 100px gap from 2.21.1 now sits between the four points and the KPI cards (64 at 1024 and below). Reverts 2.21.0 and 2.21.1.
