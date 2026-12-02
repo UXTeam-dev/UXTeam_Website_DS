@@ -4069,20 +4069,6 @@
     "partials/sections/hww-story.html"
    ]
   },
-  "uxt-hww-story-label": {
-   "kind": "styled",
-   "sources": [
-    "PART T (new)"
-   ],
-   "scope": ".uxt-hww",
-   "scopes": [
-    ".uxt-hww"
-   ],
-   "example": ".uxt-hww .uxt-hww-story-label",
-   "usedIn": [
-    "partials/sections/hww-story.html"
-   ]
-  },
   "uxt-hww-story-num": {
    "kind": "styled",
    "sources": [
@@ -4097,6 +4083,20 @@
     "partials/sections/hww-story.html"
    ]
   },
+  "uxt-hww-story-label": {
+   "kind": "styled",
+   "sources": [
+    "PART T (new)"
+   ],
+   "scope": ".uxt-hww",
+   "scopes": [
+    ".uxt-hww"
+   ],
+   "example": ".uxt-hww .uxt-hww-story-label",
+   "usedIn": [
+    "partials/sections/hww-story.html"
+   ]
+  },
   "uxt-hww-story-card": {
    "kind": "styled",
    "sources": [
@@ -4107,6 +4107,20 @@
     ".uxt-hww"
    ],
    "example": ".uxt-hww .uxt-hww-story-card",
+   "usedIn": [
+    "partials/sections/hww-story.html"
+   ]
+  },
+  "uxt-hww-story-summary": {
+   "kind": "styled",
+   "sources": [
+    "PART T (new)"
+   ],
+   "scope": ".uxt-hww",
+   "scopes": [
+    ".uxt-hww"
+   ],
+   "example": ".uxt-hww .uxt-hww-story-summary",
    "usedIn": [
     "partials/sections/hww-story.html"
    ]
@@ -4139,7 +4153,7 @@
     "partials/sections/hww-story.html"
    ]
   },
-  "is-get": {
+  "uxt-hww-story-icon": {
    "kind": "styled",
    "sources": [
     "PART T (new)"
@@ -4148,7 +4162,35 @@
    "scopes": [
     ".uxt-hww"
    ],
-   "example": ".uxt-hww .uxt-hww-story-col.is-get",
+   "example": ".uxt-hww .uxt-hww-story-icon",
+   "usedIn": [
+    "partials/sections/hww-story.html"
+   ]
+  },
+  "uxt-hww-story-key": {
+   "kind": "styled",
+   "sources": [
+    "PART T (new)"
+   ],
+   "scope": ".uxt-hww",
+   "scopes": [
+    ".uxt-hww"
+   ],
+   "example": ".uxt-hww .uxt-hww-story-key",
+   "usedIn": [
+    "partials/sections/hww-story.html"
+   ]
+  },
+  "uxt-hww-story-get": {
+   "kind": "styled",
+   "sources": [
+    "PART T (new)"
+   ],
+   "scope": ".uxt-hww",
+   "scopes": [
+    ".uxt-hww"
+   ],
+   "example": ".uxt-hww .uxt-hww-story-get .uxt-p",
    "usedIn": [
     "partials/sections/hww-story.html"
    ]

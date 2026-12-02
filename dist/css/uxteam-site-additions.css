@@ -150,30 +150,31 @@
     padding-right: 24px;
 }
 
+.uxt-hww .uxt-hww-story-num {
+    display: block;
+    margin: 0 0 4px !important;
+    font-size: 16px !important;
+    line-height: 1.4 !important;
+    color: var(--uxt-color-navy) !important;
+    opacity: 0.7;
+    font-variant-numeric: tabular-nums;
+}
+
 .uxt-hww .uxt-hww-story-label {
-    display: flex;
-    align-items: baseline;
-    gap: 12px;
-    margin: 0 0 12px !important;
+    margin: 0 0 10px !important;
     font-family: var(--uxt-font-besley) !important;
     font-weight: 500 !important;
-    font-size: 24px !important;
+    font-size: 28px !important;
     line-height: 1.3 !important;
     letter-spacing: -0.01em !important;
     color: var(--uxt-color-navy) !important;
-}
-
-.uxt-hww .uxt-hww-story-num {
-    font-size: 24px !important;
-    line-height: 1.3 !important;
-    color: var(--uxt-color-navy) !important;
-    opacity: 1;
 }
 
 .uxt-hww .uxt-hww-story-title .uxt-h3-sm {
     margin: 0 !important;
 }
 
+/* Step card (Figma 3061:1141) */
 .uxt-hww .uxt-hww-story-card {
     background: #ffffff;
     border: 1px solid var(--uxt-color-border);
@@ -181,46 +182,85 @@
     overflow: hidden;
 }
 
-.uxt-hww .uxt-hww-story-card > .uxt-p {
-    margin: 0 !important;
-    padding: 28px 32px 24px !important;
+.uxt-hww .uxt-hww-story-summary {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    padding: 24px;
 }
 
-/* Footer strip: what we do, what you give, what you get */
+.uxt-hww .uxt-hww-story-summary > .uxt-p {
+    margin: 0 !important;
+}
+
+/* We do | You give, split by a Steel divider */
 .uxt-hww .uxt-hww-story-split {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    margin: 0;
-    background: #f2f3f8;
-    border-top: 1px solid #acb5c2;
+    grid-template-columns: 1fr 1fr;
 }
 
 .uxt-hww .uxt-hww-story-col {
-    padding: 24px 28px 26px 32px;
+    display: grid;
+    grid-template-columns: 32px 1fr;
+    grid-template-rows: auto auto;
+    column-gap: 12px;
+    row-gap: 4px;
+    align-content: start;
+    padding-right: 24px;
 }
 
-/* "You get", the outcome: its own full-height panel at the end of the strip,
-   a light Aqua tint (the cool start of G4, as in the timeline dots and the
-   Sky eyebrow lines), Navy label */
-.uxt-hww .uxt-hww-story-col.is-get {
-    background: rgba(169, 251, 255, 0.32);
-    border-left: 1px solid #acb5c2;
+.uxt-hww .uxt-hww-story-col + .uxt-hww-story-col {
+    padding: 0 0 0 24px;
+    border-left: 1px solid var(--uxt-color-border);
 }
 
-/* Labels: We do and You give in Navy; You get, the outcome, in the result green */
-.uxt-hww .uxt-hww-story-col dt {
-    display: block;
-    margin-bottom: 10px;
+.uxt-hww .uxt-hww-story-icon {
+    grid-row: 1 / span 2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    background: #f2f3f8;
+    color: var(--uxt-color-navy);
+}
+
+.uxt-hww .uxt-hww-story-key {
+    margin: 0 !important;
+    line-height: 32px !important;
     color: var(--uxt-color-navy) !important;
     opacity: 1;
 }
 
-.uxt-hww .uxt-hww-story-col.is-get dt {
-    color: var(--uxt-color-navy) !important;
+.uxt-hww .uxt-hww-story-col .uxt-p,
+.uxt-hww .uxt-hww-story-get .uxt-p {
+    margin: 0 !important;
+    color: var(--uxt-color-body) !important;
 }
 
-.uxt-hww .uxt-hww-story-col dd {
-    margin: 0 !important;
+.uxt-hww .uxt-hww-story-col .uxt-p {
+    grid-column: 2;
+}
+
+/* You get: the G6 tint strip (Aqua to Peach), built like We do and You give
+   (icon tile, label, text under the label), so it lines up with them */
+.uxt-hww .uxt-hww-story-get {
+    display: grid;
+    grid-template-columns: 32px 1fr;
+    grid-template-rows: auto auto;
+    column-gap: 12px;
+    row-gap: 4px;
+    padding: 18px 24px 20px;
+    background: linear-gradient(90deg, rgb(185, 249, 252) 0%, rgb(255, 238, 217) 100%);
+}
+
+.uxt-hww .uxt-hww-story-get .uxt-hww-story-icon {
+    background: #ffffff;
+}
+
+.uxt-hww .uxt-hww-story-get .uxt-p {
+    grid-column: 2;
 }
 
 /* ---------- 3. How we report ---------- */
@@ -674,22 +714,28 @@
     .uxt-hww .uxt-hww-center {
         margin-top: 40px;
     }
-    .uxt-hww .uxt-hww-story-label,
-    .uxt-hww .uxt-hww-story-num {
-        font-size: 22px !important;
+    .uxt-hww .uxt-hww-story-label {
+        font-size: 24px !important;
+    }
+    .uxt-hww .uxt-hww-story-summary {
+        padding: 20px;
+        gap: 20px;
     }
     .uxt-hww .uxt-hww-story-split {
         grid-template-columns: 1fr;
+        row-gap: 16px;
     }
-    .uxt-hww .uxt-hww-story-col {
-        padding: 18px 20px 20px;
-    }
-    .uxt-hww .uxt-hww-story-col.is-get {
+    .uxt-hww .uxt-hww-story-col,
+    .uxt-hww .uxt-hww-story-col + .uxt-hww-story-col {
+        padding: 0;
         border-left: 0;
-        border-top: 1px solid #acb5c2;
     }
-    .uxt-hww .uxt-hww-story-card > .uxt-p {
-        padding: 24px 20px 20px !important;
+    .uxt-hww .uxt-hww-story-col + .uxt-hww-story-col {
+        padding-top: 16px;
+        border-top: 1px solid var(--uxt-color-border);
+    }
+    .uxt-hww .uxt-hww-story-get {
+        padding: 16px 20px 18px;
     }
     .uxt-hww .uxt-hww-report-steps {
         grid-template-columns: 1fr;
