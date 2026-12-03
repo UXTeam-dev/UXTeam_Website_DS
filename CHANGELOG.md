@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.26.2 · 3 Dec 2026
+
+- How we work, KPI reports by industry: card order is now B2B SaaS and AI, eCommerce, FinTech and insurance.
+
 ## 2.26.1 · 3 Dec 2026
 
 - How we work, KPI cards: the baseline number is white and the result and change are a light mint green (#5EE6A8, written as rgb), outside the palette at the person's request, so they read clearly on Navy.
