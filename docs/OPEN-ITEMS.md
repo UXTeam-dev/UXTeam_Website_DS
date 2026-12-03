@@ -25,7 +25,8 @@ Things that are placeholders, pending a decision, or waiting for a file. Remove 
 
 ## Placeholder copy (as in Figma)
 
-- FAQ answers: only "Can you share results and client work?" (homepage) and "What is UXTeam?" (About) have answers. The rest show the Figma placeholder "Add answer here."
+- FAQ answers: only "Can you share results and client work?" (homepage) and "What is UXTeam?" (About) have answers. The rest show the Figma placeholder "Add answer here." Draft answers for the 10 homepage questions, plus a fix for the off-topic answer, are in `docs/copy/homepage-industries-faq.md`, waiting for sign-off.
+- Homepage industries: all four cards share one unfinished line and "21 Projects". Draft lines are in `docs/copy/homepage-industries-faq.md`; per-industry project counts still need confirming.
 - Homepage outcomes: both cards carry the same headline and numbers in Figma, and the 3motionAI name is still waiting for approval.
 - Article "Mapping User Flows" reuses the landing page audit image in Figma; the Google Analytics screen capture is still to come.
 
