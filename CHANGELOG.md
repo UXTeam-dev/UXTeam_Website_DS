@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.26.1 · 3 Dec 2026
+
+- How we work, KPI cards: the baseline number is white and the result and change are a light mint green (#5EE6A8, written as rgb), outside the palette at the person's request, so they read clearly on Navy.
+
 ## 2.26.0 · 3 Dec 2026
 
 - How we work, KPI reports by industry: the cards use the Deep Navy gradient (the Audit header's) with white text; result and change in the outcome card green #1dac78, baseline and arrow in Stroke Soft, a white 20% divider. A gradient card on the Warm Glow band, at the person's request.

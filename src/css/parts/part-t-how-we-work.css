@@ -355,8 +355,7 @@
 }
 
 /* KPI cards on the dark Deep Navy gradient (the Audit header's), white text.
-   The result and the change use the outcome card green #1dac78, which reads
-   on Navy. A gradient card on the Warm Glow band, at the person's request. */
+   The baseline is white; the result and the change use a light mint green. A gradient card on the Warm Glow band, at the person's request. */
 .uxt-hww .uxt-hww-kpi {
     background: linear-gradient(180deg, #0d1315 0%, rgba(10, 27, 51, 0.9) 98.24%);
     border-color: transparent;
@@ -373,15 +372,20 @@
     opacity: 0.85;
 }
 
-.uxt-hww .uxt-hww-kpi-before,
+.uxt-hww .uxt-hww-kpi-before {
+    color: #ffffff !important;
+}
+
 .uxt-hww .uxt-hww-kpi-arrow,
 .uxt-hww .uxt-hww-kpi-change {
     color: #acb5c2 !important;
 }
 
+/* A lighter mint green (#5EE6A8) so the result stands out on Navy. Outside the
+   palette, at the person's request; written as rgb() for that reason. */
 .uxt-hww .uxt-hww-kpi-after,
 .uxt-hww .uxt-hww-kpi-delta {
-    color: #1dac78 !important;
+    color: rgb(94, 230, 168) !important;
 }
 
 .uxt-hww .uxt-hww-kpi-meta {
