@@ -8,15 +8,25 @@
 <link rel="stylesheet" href="../css/uxteam-site-additions.css">
 <style>/* PREVIEW ONLY. Not part of uxteam-site.css. */
 body{margin:0}
-.preview-header{display:flex;align-items:center;justify-content:space-between;gap:32px;height:92px;padding:0 120px;box-sizing:border-box;background:#0d1315}
-.preview-logo{display:flex;flex:0 0 auto}.preview-logo svg{display:block;width:156px;height:auto}
-.preview-nav{display:flex;align-items:center;gap:32px;font:500 16px/1 'Manrope',sans-serif}
-.preview-nav a{display:inline-flex;align-items:center;gap:4px;color:#fff;text-decoration:none}
-.preview-nav a:hover{opacity:.8}.preview-nav svg{width:16px;height:16px}
+.preview-header{position:relative;z-index:50;display:flex;align-items:center;justify-content:space-between;gap:32px;height:92px;padding:0 max(120px, calc((100% - 1200px) / 2));box-sizing:border-box;background:#0d1315}
+.preview-logo{display:flex;flex:0 0 auto}.preview-logo svg{display:block;width:124px;height:auto}
+.preview-nav{display:flex;align-items:center;gap:40px;margin-left:auto;margin-right:48px}
+.preview-nav a,.preview-menu-toggle{display:inline-flex;align-items:center;gap:6px;padding:0;border:0;background:none;color:#fff;text-decoration:none;cursor:pointer;font:500 17px/1.2 var(--uxt-font-aeonik,'Manrope'),sans-serif;letter-spacing:-0.01em}
+.preview-nav > a:hover,.preview-menu:hover .preview-menu-toggle,.preview-menu:focus-within .preview-menu-toggle{color:#a5ecff}
+.preview-menu-toggle svg{width:15px;height:15px;transition:transform 200ms ease-out}
+.preview-menu:hover .preview-menu-toggle svg,.preview-menu:focus-within .preview-menu-toggle svg{transform:rotate(180deg)}
+.preview-menu{position:relative}
+.preview-menu::after{content:"";position:absolute;left:0;right:0;top:100%;height:28px}
+.preview-menu-list{position:absolute;top:calc(100% + 28px);left:-20px;min-width:280px;margin:0;padding:0 24px;list-style:none;background:#fff;border-radius:6px;opacity:0;visibility:hidden;transform:translateY(-6px);transition:opacity 200ms ease-out,transform 200ms ease-out,visibility 0s 200ms}
+.preview-menu:hover .preview-menu-list,.preview-menu:focus-within .preview-menu-list{opacity:1;visibility:visible;transform:none;transition:opacity 200ms ease-out,transform 200ms ease-out}
+.preview-menu-list li + li{border-top:1px solid #acb5c2}
+.preview-menu-list a{display:block;padding:24px 0;color:#0a1b33;font:600 18px/1.3 var(--uxt-font-aeonik,'Manrope'),sans-serif}
+.preview-menu-list a:hover{color:#5c6d85}
 .preview-cta{flex:0 0 auto}.preview-cta-short{display:none}
-@media (max-width:1280px){.preview-header{padding:0 40px}.preview-nav{gap:22px}}
+@media (prefers-reduced-motion:reduce){.preview-menu-list,.preview-menu-toggle svg{transition:none}}
+@media (max-width:1280px){.preview-header{padding:0 40px}.preview-nav{gap:24px;margin-right:24px}}
 @media (max-width:1024px){.preview-nav{display:none}}
-@media (max-width:767px){.preview-header{height:70px;padding:0 15px}.preview-logo svg{width:120px}.preview-cta-full{display:none}.preview-cta-short{display:inline}}</style>
+@media (max-width:767px){.preview-header{height:70px;padding:0 15px}.preview-logo svg{width:110px}.preview-cta-full{display:none}.preview-cta-short{display:inline}}</style>
 </head>
 <body>
 <!-- PREVIEW ONLY: stand-in for Salient's native header. Not part of the page. -->
@@ -26,7 +36,19 @@ body{margin:0}
   <rect x="0" y="33.97" width="22.007" height="4.03" fill="#919C9F"/>
 </svg></a>
   <nav class="preview-nav" aria-label="Main">
-    <a href="#">What We Do<svg viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M14 8 9 13 4 8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a href="#">UXAudit</a><a href="#">Work<svg viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M14 8 9 13 4 8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a href="#">About<svg viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M14 8 9 13 4 8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a href="#">Insights</a><a href="#">Contact</a>
+    <a href="#">What We Do</a>
+    <a href="#">White Label</a>
+    <a href="#">Success Stories</a>
+    <div class="preview-menu">
+      <button type="button" class="preview-menu-toggle" aria-haspopup="true">Company<svg viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M14 7 9 12 4 7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <ul class="preview-menu-list">
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Contact Us</a></li>
+        <li><a href="#" aria-current="page">How We Work</a></li>
+        <li><a href="#">Why Choose UXTeam</a></li>
+      </ul>
+    </div>
+    <a href="#">Insights</a>
   </nav>
   <div class="uxt-home preview-cta">
     <a href="#book-call" class="uxt-button uxt-button-glass"><span class="uxt-button-label"><span class="preview-cta-full">Book a Discovery Call</span><span class="preview-cta-short">Book a Call</span></span><span class="uxt-button-circle"><svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>

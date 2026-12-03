@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.27.0 · 3 Dec 2026
+
+- **Preview shell** (`scripts/build.mjs`, every preview page): the stand-in header now matches the latest live header: What We Do, White Label, Success Stories, Company (dropdown: About Us, Contact Us, How We Work, Why Choose UXTeam), Insights, and the Glass "Book a Discovery Call". The Company menu opens on hover and keyboard focus (CSS only), a white panel with Stroke Soft dividers; the label turns Sky while open. The header content sits in the 1200 container on wide screens. Preview only: the live site renders its own Salient header. Note: LLM.md non-negotiable 3 still lists the older navigation (What We Do, UXAudit, Work, About, Insights, Contact).
+
 ## 2.26.2 · 3 Dec 2026
 
 - How we work, KPI reports by industry: card order is now B2B SaaS and AI, eCommerce, FinTech and insurance.
