@@ -20,7 +20,7 @@ Fonts, colours, spacing and the button never change. Only the composition can be
 ## Add a section or element
 
 1. Write the markup in `src/partials/sections/<name>.html` (or `elements/<name>.html`). Start it with a doc comment: what it is, where it works (which wrapper), its fields as `{{key|default}}`. Use registry classes wherever they fit.
-2. If it needs new styles, add a PART of ours at the end of `src/css/uxteam-site.css` (next letter, now V), or extend the page's existing PART (CSS-GUIDE 5.2):
+2. If it needs new styles, add a PART of ours at the end of `src/css/uxteam-site.css` (next label, now AA), or extend the page's existing PART (CSS-GUIDE 5.2):
 
    ```css
    /* =====================================================================

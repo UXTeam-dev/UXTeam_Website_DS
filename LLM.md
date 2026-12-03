@@ -211,7 +211,7 @@ skills/                    uxteam-page-strategy and uxteam-creative-review, for 
 reference/                 Screenshots of the approved pages (pages/), every graphic on the Figma Graphics board (graphics/), approved live references (README.md)
 assets/                    fonts, icons (SVG, Phosphor and custom), graphics (SVG), images, logos
 
-src/css/uxteam-site.css    The live Custom CSS: the developers' PARTs A to S (never changed here), then ours (T shared helpers, U White label, next V). New CSS goes here directly (fingerprinted; npm run css:accept after a change)
+src/css/uxteam-site.css    The live Custom CSS: the developers' PARTs (A to S, then their T Global sections, U Transparent header, V to Z, X2, X3; never changed here) and ours (T Shared helpers, U White label). Next new PART: AA. New CSS goes here directly (fingerprinted; npm run css:accept after a change)
 src/css/parts/             Empty. Only for a part the developers ask to receive separately
 src/css/hooks.json         Classes needed by markup or scripts that have no CSS
 src/pages/                 Page bodies. homepage.html and what-we-do.html are the developers' files (never edited)

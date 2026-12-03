@@ -157,8 +157,8 @@ Add CSS only when no existing class can carry the design. Then write it exactly 
 ### 5.2 Where the CSS goes: straight into `uxteam-site.css`
 
 - **A change to an existing page** (for example the White label page): edit that page's own PART in `src/css/uxteam-site.css` (PART U for White label). No separate file, no later merge.
-- **A new page or section:** add a new PART at the **end** of `src/css/uxteam-site.css`. Letters continue after the last one, which is now **U**, so the next is **V**.
-- **Never change the developers' PARTs (A to S).** To adjust one of their sections on one page, override it in our page's PART, scoped to that page (5.4).
+- **A new page or section:** add a new PART at the **end** of `src/css/uxteam-site.css`. The developers have used every letter up to Z (and T, U twice, plus X2 and X3), so the next PART is **AA**, then AB. Our own PARTs are T (Shared helpers) and U (White label): the ones with a `Scope:` line written here.
+- **Never change the developers' PARTs (A to S, and their T Global sections, U Transparent header, V to Z, X2, X3).** To adjust one of their sections on one page, override it in our page's PART, scoped to that page (5.4).
 - `npm run check` lints every PART of ours inside the file (the ones with a `Scope:` line): naming, scope, colours, fonts, breakpoints.
 - `src/css/parts/` and `uxteam-site-additions.css` stay empty. They are only for a part the developers ask to receive separately.
 

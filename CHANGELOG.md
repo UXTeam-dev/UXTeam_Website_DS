@@ -2,6 +2,14 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.12.0 · 3 Dec 2026
+
+**Universal CSS updated from the developers' "Global CSS 3", with the current White label CSS.**
+- Took their whole file as it is: small edits in their PARTs A, B, C, E and S (for example the booking card's space above it 70 to 20px, the ways to work section 26px shorter, a counter style), and their new PARTs T Global sections, U Transparent header on every page and post, V Our work, W Book a Discovery Call page and popup, X Contact, Y How we work, Z Why choose UXTeam, X2 Contact booking section, X3 Site updates 2 Dec.
+- Their file carried an old copy of our PART U (White label, before all the 2 Dec changes). Replaced it with the current one; everything else is theirs, unchanged. Our PART T (Shared helpers) was already identical.
+- Checked: the White label page, homepage and What we do with the old and new CSS at 1440, 768 and 375. The only differences are the developers' two global edits above, on every page.
+- `npm run check`: reads PART labels written `PART T  |  …` and `PART X2 | …`, so each PART is linted on its own (only ours, with a `Scope:` line). Next new PART label: AA (CLAUDE.md, LLM.md, CSS-GUIDE, HOW-TO-ADD, README, parts README).
+
 ## 2.11.0 · 3 Dec 2026
 
 - White label hero: the trust line "The design team behind 50+ agencies." removed, as asked (50+ stays in the Why section and the stats). Its CSS (`uxt-wl-hero-trust`) removed.

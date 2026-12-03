@@ -199,10 +199,10 @@ function checkPart(file) {
 /* Our own PARTs inside uxteam-site.css (the ones with a "Scope:" line in their
    header) get the same checks as a part file (docs/CSS-GUIDE.md 5). */
 function checkSiteParts() {
-  const starts = [...site.matchAll(/\/\* =+\s*\n {3}PART ([A-Z]{1,2}) \| /g)].map((m) => ({ i: m.index, letter: m[1] }));
+  const starts = [...site.matchAll(/\/\* =+\s*\n {3}PART ([A-Z]{1,2}\d*)(?: \d+)?\s+\|\s/g)].map((m) => ({ i: m.index, letter: m[1] }));
   starts.forEach((s, n) => {
     const block = site.slice(s.i, n + 1 < starts.length ? starts[n + 1].i : site.length);
-    const head = block.match(/^\/\* =+\s*\n\s*PART [A-Z]{1,2} \| [^\n]+\n([\s\S]*?)=+ \*\//);
+    const head = block.match(/^\/\* =+\s*\n\s*PART [A-Z]{1,2}\d*(?: \d+)?\s+\|\s+[^\n]+\n([\s\S]*?)=+ \*\//);
     if (!head || !/Scope:/i.test(head[1])) return; // the developers' parts
     const rest = site.slice(0, s.i) + site.slice(s.i + block.length);
     const others = new Set([...rest.replace(/\/\*[\s\S]*?\*\//g, '').replace(/url\([^)]*\)/g, '').matchAll(/\.(-?[a-zA-Z_][\w-]*)/g)].map((m) => m[1]));

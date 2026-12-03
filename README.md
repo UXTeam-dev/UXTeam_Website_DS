@@ -30,7 +30,7 @@ npm run dev       # build, check, then serve
 | Page body | one Raw HTML element | `src/pages/<page>.html` → `dist/wordpress/<page>.html` |
 | Booking card and footer | footer global section | `src/global/footer-global.html` |
 | CSS | Salient > Custom CSS (PART A to R) | `src/css/uxteam-site.css`, a byte for byte copy |
-| New CSS | a PART of ours in the same file (now T and U; next V) | `src/css/uxteam-site.css` → `dist/css/uxteam-site.css` |
+| New CSS | a PART of ours in the same file (ours are T and U; next AA) | `src/css/uxteam-site.css` → `dist/css/uxteam-site.css` |
 
 ## Folders
 
