@@ -18,7 +18,6 @@ Things that are placeholders, pending a decision, or waiting for a file. Remove 
 | Contact page clock script (`src/partials/contact-clock-script.html`) | Turns the office clock hands in Where to find us and keeps the UTC offsets right | Without it the clocks show 12:00 and the offsets as written |
 | Contact page team photo | Upload the tuned team photo (repo: `assets/images/contact/team-photo-contact.webp`, already cropped and darkened as in Figma) to `/wp-content/uploads/2026/12/uxteam-team-photo-contact.webp`, or change the `src` in the Follow us on panel to wherever it is uploaded | The panel shows no photo |
 | Contact page header button | With the booking card off, the header's Book a Discovery Call (`#book-call`) needs to point to the hero form (`#contact-form`) on this page | Header link set by the developers |
-| Agree PART X (Contact page) | New PART for `src/pages/contact.html` | In `dist/css/uxteam-site-additions.css`, not live yet |
 
 ## Waiting for files
 

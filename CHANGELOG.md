@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 3.7.0 · 3 Dec 2026
+
+Synced the developers' new CSS (`uxteam-site.css`, received 3 Dec 2026). It now carries the Contact page as PART X, plus their PART Y (How we work), PART Z (Why choose UXTeam), X2 (Contact booking section built from the footer CTA markup, footer CTA hidden on Contact) and X3 (site updates of 2 Dec). Their PART X was the 3.5.0 version, so it is replaced with the current one (dark Follow us on panel with the tuned team photo, office addresses, FAQ link); every other line of their file is unchanged. As PART X is now in `uxteam-site.css`, `src/css/parts/part-x-contact.css` is removed (CSS-GUIDE section 8). Handover: the updated `uxteam-site.css`.
+
 ## 3.6.2 · 3 Dec 2026
 
 Contact page, Follow us on: team photo as fine tuned in Figma "Contact desk" (3069:25720). New file `assets/images/contact/team-photo-contact.webp` (1132 x 726), cropped and darkened as in Figma (crop of the About team photo, exposure -0.23 matched to Figma's render). Photo 566 x 363, 33px past the panel on the left and 23px below it; the top fade is 135px; a new 10% Ink layer covers the lower 256px.
