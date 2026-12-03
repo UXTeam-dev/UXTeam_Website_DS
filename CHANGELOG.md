@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.13.0 · 3 Dec 2026
+
+- Universal CSS updated to the file sent on 3 Dec: the only change is the developers' PART Y (How we work page, now from Figma 3061:1125, about 220 lines more, scoped to `.uxt-hww`). Every other PART, including our T (Shared helpers) and U (White label), is identical to the repo. Checked: White label, homepage and What we do pixel-identical before and after at 1440, 768 and 375. The White label HTML is unchanged.
+
 ## 2.12.0 · 3 Dec 2026
 
 **Universal CSS updated from the developers' "Global CSS 3", with the current White label CSS.**

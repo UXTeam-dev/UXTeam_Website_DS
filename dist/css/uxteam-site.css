@@ -12754,7 +12754,7 @@ html.uxt-bdc-lock body {
 
 
 /* =====================================================================
-   PART Y | HOW WE WORK PAGE  (Figma: no frame yet; added 1 Dec 2026)
+   PART Y | HOW WE WORK PAGE  (Figma 3061:1125 for The story; updated 3 Dec 2026)
    HTML: src/pages/how-we-work.html, wrapped in
          <div class="uxt-home uxt-hww">
          Sections: src/partials/sections/hww-story.html, hww-report.html,
@@ -12850,30 +12850,31 @@ html.uxt-bdc-lock body {
     padding-right: 24px;
 }
 
-.uxt-hww .uxt-hww-story-label {
-    display: flex;
-    align-items: baseline;
-    gap: 12px;
-    margin: 0 0 12px !important;
-    font-family: var(--uxt-font-besley) !important;
-    font-weight: 500 !important;
-    font-size: 24px !important;
-    line-height: 1.3 !important;
-    letter-spacing: -0.01em !important;
-    color: var(--uxt-color-navy) !important;
-}
-
 .uxt-hww .uxt-hww-story-num {
+    display: block;
+    margin: 0 0 2px !important;
     font-size: 24px !important;
     line-height: 1.3 !important;
     color: var(--uxt-color-navy) !important;
     opacity: 1;
+    font-variant-numeric: tabular-nums;
+}
+
+.uxt-hww .uxt-hww-story-label {
+    margin: 0 0 10px !important;
+    font-family: var(--uxt-font-besley) !important;
+    font-weight: 500 !important;
+    font-size: 28px !important;
+    line-height: 1.3 !important;
+    letter-spacing: -0.01em !important;
+    color: var(--uxt-color-navy) !important;
 }
 
 .uxt-hww .uxt-hww-story-title .uxt-h3-sm {
     margin: 0 !important;
 }
 
+/* Step card (Figma 3061:1141) */
 .uxt-hww .uxt-hww-story-card {
     background: #ffffff;
     border: 1px solid var(--uxt-color-border);
@@ -12881,46 +12882,85 @@ html.uxt-bdc-lock body {
     overflow: hidden;
 }
 
-.uxt-hww .uxt-hww-story-card > .uxt-p {
-    margin: 0 !important;
-    padding: 28px 32px 24px !important;
+.uxt-hww .uxt-hww-story-summary {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    padding: 24px;
 }
 
-/* Footer strip: what we do, what you give, what you get */
+.uxt-hww .uxt-hww-story-summary > .uxt-p {
+    margin: 0 !important;
+}
+
+/* We do | You give, split by a Steel divider */
 .uxt-hww .uxt-hww-story-split {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    margin: 0;
-    background: #f2f3f8;
-    border-top: 1px solid #acb5c2;
+    grid-template-columns: 1fr 1fr;
 }
 
 .uxt-hww .uxt-hww-story-col {
-    padding: 24px 28px 26px 32px;
+    display: grid;
+    grid-template-columns: 32px 1fr;
+    grid-template-rows: auto auto;
+    column-gap: 12px;
+    row-gap: 4px;
+    align-content: start;
+    padding-right: 24px;
 }
 
-/* "You get", the outcome: its own full-height panel at the end of the strip,
-   a light Aqua tint (the cool start of G4, as in the timeline dots and the
-   Sky eyebrow lines), Navy label */
-.uxt-hww .uxt-hww-story-col.is-get {
-    background: rgba(169, 251, 255, 0.32);
-    border-left: 1px solid #acb5c2;
+.uxt-hww .uxt-hww-story-col + .uxt-hww-story-col {
+    padding: 0 0 0 24px;
+    border-left: 1px solid var(--uxt-color-border);
 }
 
-/* Labels: We do and You give in Navy; You get, the outcome, in the result green */
-.uxt-hww .uxt-hww-story-col dt {
-    display: block;
-    margin-bottom: 10px;
+.uxt-hww .uxt-hww-story-icon {
+    grid-row: 1 / span 2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    background: #f2f3f8;
+    color: var(--uxt-color-navy);
+}
+
+.uxt-hww .uxt-hww-story-key {
+    margin: 0 !important;
+    line-height: 32px !important;
     color: var(--uxt-color-navy) !important;
     opacity: 1;
 }
 
-.uxt-hww .uxt-hww-story-col.is-get dt {
-    color: var(--uxt-color-navy) !important;
+.uxt-hww .uxt-hww-story-col .uxt-p,
+.uxt-hww .uxt-hww-story-get .uxt-p {
+    margin: 0 !important;
+    color: var(--uxt-color-body) !important;
 }
 
-.uxt-hww .uxt-hww-story-col dd {
-    margin: 0 !important;
+.uxt-hww .uxt-hww-story-col .uxt-p {
+    grid-column: 2;
+}
+
+/* You get: the G6 tint strip (Aqua to Peach), built like We do and You give
+   (icon tile, label, text under the label), so it lines up with them */
+.uxt-hww .uxt-hww-story-get {
+    display: grid;
+    grid-template-columns: 32px 1fr;
+    grid-template-rows: auto auto;
+    column-gap: 12px;
+    row-gap: 4px;
+    padding: 18px 24px 20px;
+    background: linear-gradient(90deg, rgb(185, 249, 252) 0%, rgb(255, 238, 217) 100%);
+}
+
+.uxt-hww .uxt-hww-story-get .uxt-hww-story-icon {
+    background: #ffffff;
+}
+
+.uxt-hww .uxt-hww-story-get .uxt-p {
+    grid-column: 2;
 }
 
 /* ---------- 3. How we report ---------- */
@@ -12967,9 +13007,151 @@ html.uxt-bdc-lock body {
     margin: 0 !important;
 }
 
-/* The approved outcome cards under the four points */
-.uxt-hww .uxt-hww-report .uxt-case-grid {
-    margin-top: 100px;
+/* Example KPI reports: four small cards, one per industry, all visible.
+   One level each: industry, metric, result, change, how it was measured */
+.uxt-hww .uxt-hww-kpi-head {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px 12px;
+    margin: 100px 0 20px;
+}
+
+.uxt-hww .uxt-hww-kpi-head .uxt-accent {
+    margin: 0 !important;
+}
+
+.uxt-hww .uxt-hww-kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+/* Each card spans five rows of the grid (subgrid), so industry, metric,
+   result, change and footer line up across the cards even when one wraps */
+.uxt-hww .uxt-hww-kpi {
+    display: grid;
+    grid-row: span 5;
+    grid-template-rows: subgrid;
+    row-gap: 0;
+    align-content: start;
+    padding: 28px 32px;
+    background: #ffffff;
+    border: 1px solid var(--uxt-color-border);
+    border-radius: 8px;
+}
+
+.uxt-hww .uxt-hww-kpi-industry {
+    font-size: 20px !important;
+    line-height: 1.3 !important;
+    color: var(--uxt-color-navy) !important;
+    opacity: 1;
+}
+
+.uxt-hww .uxt-hww-kpi-metric {
+    margin: 6px 0 0 !important;
+    color: var(--uxt-color-body) !important;
+}
+
+.uxt-hww .uxt-hww-kpi-result {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 20px 0 6px !important;
+    font-family: var(--uxt-font-besley) !important;
+    font-weight: 700 !important;
+    font-size: 44px !important;
+    line-height: 1 !important;
+    letter-spacing: -0.02em !important;
+    font-variant-numeric: tabular-nums;
+}
+
+/* Baseline and result at one size; colour tells them apart */
+.uxt-hww .uxt-hww-kpi-before {
+    font-weight: 500;
+    color: var(--uxt-color-border);
+}
+
+.uxt-hww .uxt-hww-kpi-after {
+    color: var(--uxt-hww-green);
+}
+
+.uxt-hww .uxt-hww-kpi-arrow {
+    flex: 0 0 auto;
+    width: 24px;
+    height: 24px;
+    color: var(--uxt-color-border);
+}
+
+.uxt-hww .uxt-hww-kpi-change {
+    margin: 0 !important;
+    color: var(--uxt-color-border) !important;
+}
+
+.uxt-hww .uxt-hww-kpi-delta {
+    font-weight: 600;
+    color: var(--uxt-hww-green);
+}
+
+.uxt-hww .uxt-hww-kpi-meta {
+    align-self: end;
+    margin: 24px 0 0 !important;
+    padding-top: 20px !important;
+    border-top: 1px solid #acb5c2;
+    color: var(--uxt-color-body) !important;
+}
+
+.uxt-hww .uxt-hww-kpi-note {
+    margin: 0 0 0 auto !important;
+    color: var(--uxt-color-border) !important;
+}
+
+/* KPI cards on the dark Deep Navy gradient (the Audit header's), white text.
+   The baseline is white; the result and the change use a light mint green. A gradient card on the Warm Glow band, at the person's request. */
+.uxt-hww .uxt-hww-kpi {
+    background: linear-gradient(180deg, #0d1315 0%, rgba(10, 27, 51, 0.9) 98.24%);
+    border-color: transparent;
+}
+
+.uxt-hww .uxt-hww-kpi-industry,
+.uxt-hww .uxt-hww-kpi-metric,
+.uxt-hww .uxt-hww-kpi-meta {
+    color: #ffffff !important;
+}
+
+.uxt-hww .uxt-hww-kpi-metric,
+.uxt-hww .uxt-hww-kpi-meta {
+    opacity: 0.85;
+}
+
+.uxt-hww .uxt-hww-kpi-before {
+    color: #ffffff !important;
+}
+
+.uxt-hww .uxt-hww-kpi-arrow,
+.uxt-hww .uxt-hww-kpi-change {
+    color: #acb5c2 !important;
+}
+
+/* A lighter mint green (#5EE6A8) so the result stands out on Navy. Outside the
+   palette, at the person's request; written as rgb() for that reason. */
+.uxt-hww .uxt-hww-kpi-after,
+.uxt-hww .uxt-hww-kpi-delta {
+    color: rgb(94, 230, 168) !important;
+}
+
+.uxt-hww .uxt-hww-kpi-meta {
+    border-top-color: rgba(255, 255, 255, 0.2);
+}
+
+/* ---------- Impact (approved outcome cards) ---------- */
+/* On the homepage the cards overlap the hero fade (40px top); here they follow
+   a band, so they get the standard section top */
+.uxt-hww .uxt-outcomes.uxt-section {
+    padding-top: 110px;
 }
 
 /* ---------- 4. Three ways to work ---------- */
@@ -12997,15 +13179,9 @@ html.uxt-bdc-lock body {
     border-top: 1px solid var(--uxt-color-border);
 }
 
-.uxt-hww .uxt-hww-ways-labels > div:last-child,
-.uxt-hww .uxt-hww-way-row:last-child {
-    border-bottom: 1px solid var(--uxt-color-border);
-}
-
 /* The highlighted column (Audit): a Mist panel with a Navy outline, radius 8 */
 .uxt-hww .uxt-hww-way.is-featured {
     background: #f2f3f8;
-    border: 1px solid #acb5c2;
     border-radius: 8px;
     overflow: hidden;
 }
@@ -13140,7 +13316,7 @@ html.uxt-bdc-lock body {
     .uxt-hww .uxt-hww-report.uxt-section {
         padding-bottom: 120px !important;
     }
-    .uxt-hww .uxt-hww-report .uxt-case-grid {
+    .uxt-hww .uxt-hww-kpi-head {
         margin-top: 64px;
     }
 }
@@ -13180,6 +13356,27 @@ html.uxt-bdc-lock body {
     .uxt-hww .uxt-hww-report-steps {
         grid-template-columns: 1fr 1fr;
         gap: 32px;
+    }
+    .uxt-hww .uxt-hww-kpi-grid {
+        gap: 16px;
+    }
+    .uxt-hww .uxt-hww-kpi {
+        padding: 20px;
+    }
+    .uxt-hww .uxt-hww-kpi-industry {
+        font-size: 18px !important;
+    }
+    .uxt-hww .uxt-hww-kpi-result {
+        gap: 6px;
+        font-size: 30px !important;
+    }
+    .uxt-hww .uxt-hww-kpi-arrow {
+        width: 18px;
+        height: 18px;
+    }
+    .uxt-hww .uxt-hww-kpi-note {
+        flex-basis: 100%;
+        margin: 0 !important;
     }
     /* Ways: one card per way, its own labels shown */
     .uxt-hww .uxt-hww-ways-grid {
@@ -13221,6 +13418,9 @@ html.uxt-bdc-lock body {
     .uxt-hww .uxt-hww-way .uxt-hww-way-head {
         padding: 0 0 16px;
     }
+    .uxt-hww .uxt-hww-way.is-featured {
+        border-color: transparent;
+    }
     .uxt-hww .uxt-hww-way.is-featured .uxt-hww-way-head {
         margin: -24px -24px 8px;
         padding: 24px;
@@ -13249,32 +13449,53 @@ html.uxt-bdc-lock body {
     .uxt-hww .uxt-hww-center {
         margin-top: 40px;
     }
-    .uxt-hww .uxt-hww-story-label,
+    .uxt-hww .uxt-hww-story-label {
+        font-size: 24px !important;
+    }
     .uxt-hww .uxt-hww-story-num {
-        font-size: 22px !important;
+        font-size: 20px !important;
+    }
+    .uxt-hww .uxt-hww-story-summary {
+        padding: 20px;
+        gap: 20px;
     }
     .uxt-hww .uxt-hww-story-split {
         grid-template-columns: 1fr;
+        row-gap: 16px;
     }
-    .uxt-hww .uxt-hww-story-col {
-        padding: 18px 20px 20px;
-    }
-    .uxt-hww .uxt-hww-story-col.is-get {
+    .uxt-hww .uxt-hww-story-col,
+    .uxt-hww .uxt-hww-story-col + .uxt-hww-story-col {
+        padding: 0;
         border-left: 0;
-        border-top: 1px solid #acb5c2;
     }
-    .uxt-hww .uxt-hww-story-card > .uxt-p {
-        padding: 24px 20px 20px !important;
+    .uxt-hww .uxt-hww-story-col + .uxt-hww-story-col {
+        padding-top: 16px;
+        border-top: 1px solid var(--uxt-color-border);
+    }
+    .uxt-hww .uxt-hww-story-get {
+        padding: 16px 20px 18px;
     }
     .uxt-hww .uxt-hww-report-steps {
         grid-template-columns: 1fr;
         gap: 24px;
+    }
+    .uxt-hww .uxt-hww-kpi-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+    .uxt-hww .uxt-hww-kpi {
+        padding: 24px;
+    }
+    .uxt-hww .uxt-hww-kpi-result {
+        gap: 10px;
+        font-size: 40px !important;
     }
     .uxt-hww .uxt-hww-trust-grid {
         grid-template-columns: 1fr;
         gap: 32px;
     }
 }
+
 
 /* =====================================================================
    PART Z | WHY CHOOSE UXTEAM PAGE  (Figma "Why Choose UXTeam" 2931:18390;

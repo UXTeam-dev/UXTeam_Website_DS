@@ -1049,11 +1049,13 @@
   "uxt-outcomes": {
    "kind": "styled",
    "sources": [
-    "PART C"
+    "PART C",
+    "PART Y"
    ],
    "scope": ".uxt-home",
    "scopes": [
-    ".uxt-home"
+    ".uxt-home",
+    ".uxt-hww"
    ],
    "example": ".uxt-home .uxt-outcomes",
    "usedIn": [
@@ -1065,13 +1067,11 @@
   "uxt-case-grid": {
    "kind": "styled",
    "sources": [
-    "PART C",
-    "PART Y"
+    "PART C"
    ],
    "scope": ".uxt-home",
    "scopes": [
-    ".uxt-home",
-    ".uxt-hww"
+    ".uxt-home"
    ],
    "example": ".uxt-home .uxt-case-grid",
    "usedIn": [
@@ -6847,18 +6847,6 @@
    "example": ".uxt-hww .uxt-hww-story-title",
    "usedIn": []
   },
-  "uxt-hww-story-label": {
-   "kind": "styled",
-   "sources": [
-    "PART Y"
-   ],
-   "scope": ".uxt-hww",
-   "scopes": [
-    ".uxt-hww"
-   ],
-   "example": ".uxt-hww .uxt-hww-story-label",
-   "usedIn": []
-  },
   "uxt-hww-story-num": {
    "kind": "styled",
    "sources": [
@@ -6871,6 +6859,18 @@
    "example": ".uxt-hww .uxt-hww-story-num",
    "usedIn": []
   },
+  "uxt-hww-story-label": {
+   "kind": "styled",
+   "sources": [
+    "PART Y"
+   ],
+   "scope": ".uxt-hww",
+   "scopes": [
+    ".uxt-hww"
+   ],
+   "example": ".uxt-hww .uxt-hww-story-label",
+   "usedIn": []
+  },
   "uxt-hww-story-card": {
    "kind": "styled",
    "sources": [
@@ -6881,6 +6881,18 @@
     ".uxt-hww"
    ],
    "example": ".uxt-hww .uxt-hww-story-card",
+   "usedIn": []
+  },
+  "uxt-hww-story-summary": {
+   "kind": "styled",
+   "sources": [
+    "PART Y"
+   ],
+   "scope": ".uxt-hww",
+   "scopes": [
+    ".uxt-hww"
+   ],
+   "example": ".uxt-hww .uxt-hww-story-summary",
    "usedIn": []
   },
   "uxt-hww-story-split": {
@@ -6907,7 +6919,7 @@
    "example": ".uxt-hww .uxt-hww-story-col",
    "usedIn": []
   },
-  "is-get": {
+  "uxt-hww-story-icon": {
    "kind": "styled",
    "sources": [
     "PART Y"
@@ -6916,7 +6928,31 @@
    "scopes": [
     ".uxt-hww"
    ],
-   "example": ".uxt-hww .uxt-hww-story-col.is-get",
+   "example": ".uxt-hww .uxt-hww-story-icon",
+   "usedIn": []
+  },
+  "uxt-hww-story-key": {
+   "kind": "styled",
+   "sources": [
+    "PART Y"
+   ],
+   "scope": ".uxt-hww",
+   "scopes": [
+    ".uxt-hww"
+   ],
+   "example": ".uxt-hww .uxt-hww-story-key",
+   "usedIn": []
+  },
+  "uxt-hww-story-get": {
+   "kind": "styled",
+   "sources": [
+    "PART Y"
+   ],
+   "scope": ".uxt-hww",
+   "scopes": [
+    ".uxt-hww"
+   ],
+   "example": ".uxt-hww .uxt-hww-story-get .uxt-p",
    "usedIn": []
   },
   "uxt-hww-report-steps": {
@@ -6953,6 +6989,162 @@
     ".uxt-hww"
    ],
    "example": ".uxt-hww .uxt-hww-report-icon",
+   "usedIn": []
+  },
+  "uxt-hww-kpi-head": {
+   "kind": "styled",
+   "sources": [
+    "PART Y"
+   ],
+   "scope": ".uxt-hww",
+   "scopes": [
+    ".uxt-hww"
+   ],
+   "example": ".uxt-hww .uxt-hww-kpi-head",
+   "usedIn": []
+  },
+  "uxt-hww-kpi-grid": {
+   "kind": "styled",
+   "sources": [
+    "PART Y"
+   ],
+   "scope": ".uxt-hww",
+   "scopes": [
+    ".uxt-hww"
+   ],
+   "example": ".uxt-hww .uxt-hww-kpi-grid",
+   "usedIn": []
+  },
+  "uxt-hww-kpi": {
+   "kind": "styled",
+   "sources": [
+    "PART Y"
+   ],
+   "scope": ".uxt-hww",
+   "scopes": [
+    ".uxt-hww"
+   ],
+   "example": ".uxt-hww .uxt-hww-kpi",
+   "usedIn": []
+  },
+  "uxt-hww-kpi-industry": {
+   "kind": "styled",
+   "sources": [
+    "PART Y"
+   ],
+   "scope": ".uxt-hww",
+   "scopes": [
+    ".uxt-hww"
+   ],
+   "example": ".uxt-hww .uxt-hww-kpi-industry",
+   "usedIn": []
+  },
+  "uxt-hww-kpi-metric": {
+   "kind": "styled",
+   "sources": [
+    "PART Y"
+   ],
+   "scope": ".uxt-hww",
+   "scopes": [
+    ".uxt-hww"
+   ],
+   "example": ".uxt-hww .uxt-hww-kpi-metric",
+   "usedIn": []
+  },
+  "uxt-hww-kpi-result": {
+   "kind": "styled",
+   "sources": [
+    "PART Y"
+   ],
+   "scope": ".uxt-hww",
+   "scopes": [
+    ".uxt-hww"
+   ],
+   "example": ".uxt-hww .uxt-hww-kpi-result",
+   "usedIn": []
+  },
+  "uxt-hww-kpi-before": {
+   "kind": "styled",
+   "sources": [
+    "PART Y"
+   ],
+   "scope": ".uxt-hww",
+   "scopes": [
+    ".uxt-hww"
+   ],
+   "example": ".uxt-hww .uxt-hww-kpi-before",
+   "usedIn": []
+  },
+  "uxt-hww-kpi-after": {
+   "kind": "styled",
+   "sources": [
+    "PART Y"
+   ],
+   "scope": ".uxt-hww",
+   "scopes": [
+    ".uxt-hww"
+   ],
+   "example": ".uxt-hww .uxt-hww-kpi-after",
+   "usedIn": []
+  },
+  "uxt-hww-kpi-arrow": {
+   "kind": "styled",
+   "sources": [
+    "PART Y"
+   ],
+   "scope": ".uxt-hww",
+   "scopes": [
+    ".uxt-hww"
+   ],
+   "example": ".uxt-hww .uxt-hww-kpi-arrow",
+   "usedIn": []
+  },
+  "uxt-hww-kpi-change": {
+   "kind": "styled",
+   "sources": [
+    "PART Y"
+   ],
+   "scope": ".uxt-hww",
+   "scopes": [
+    ".uxt-hww"
+   ],
+   "example": ".uxt-hww .uxt-hww-kpi-change",
+   "usedIn": []
+  },
+  "uxt-hww-kpi-delta": {
+   "kind": "styled",
+   "sources": [
+    "PART Y"
+   ],
+   "scope": ".uxt-hww",
+   "scopes": [
+    ".uxt-hww"
+   ],
+   "example": ".uxt-hww .uxt-hww-kpi-delta",
+   "usedIn": []
+  },
+  "uxt-hww-kpi-meta": {
+   "kind": "styled",
+   "sources": [
+    "PART Y"
+   ],
+   "scope": ".uxt-hww",
+   "scopes": [
+    ".uxt-hww"
+   ],
+   "example": ".uxt-hww .uxt-hww-kpi-meta",
+   "usedIn": []
+  },
+  "uxt-hww-kpi-note": {
+   "kind": "styled",
+   "sources": [
+    "PART Y"
+   ],
+   "scope": ".uxt-hww",
+   "scopes": [
+    ".uxt-hww"
+   ],
+   "example": ".uxt-hww .uxt-hww-kpi-note",
    "usedIn": []
   },
   "uxt-hww-ways-grid": {
