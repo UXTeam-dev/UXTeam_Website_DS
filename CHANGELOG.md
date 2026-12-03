@@ -2,6 +2,11 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.11.0 · 3 Dec 2026
+
+- White label hero: the trust line "The design team behind 50+ agencies." removed, as asked (50+ stays in the Why section and the stats). Its CSS (`uxt-wl-hero-trust`) removed.
+- White label comparison: "What matters" removed; the top-left corner is an empty cell that stays pinned with the row titles on small screens. HTML and CSS changed.
+
 ## 2.10.0 · 2 Dec 2026
 
 - Why section closing row: the line beside 50+ in Aeonik Regular 20 (18 on phones), new class `uxt-wl-why-label`; the numeral stays Besley. HTML and CSS changed.

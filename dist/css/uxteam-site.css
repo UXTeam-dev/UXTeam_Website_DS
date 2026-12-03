@@ -9502,7 +9502,7 @@ body.uxt-insight-page .wpb_raw_code:has(.uxt-insight-article) {
    Reuses the homepage sections whole (Part C): hero, logos, stories,
    process, engage, approach and stats (Warm Glow, "Who you'll work with"),
    FAQ. This part adds only what is new:
-     1. Hero trust line and the 56px icon tile
+     1. The 56px icon tile
      2. Seven service cards: index bar of links that sticks to the top,
         cards that stack on desktop (CSS only), drawn scenes, CTA band
      3. Why agencies choose UXTeam on the Deep Navy band: six reasons on
@@ -9515,12 +9515,7 @@ body.uxt-insight-page .wpb_raw_code:has(.uxt-insight-article) {
         next to the dark hero, the Deep Navy band and the booking card)
    ===================================================================== */
 
-/* ---------- 1. Hero trust line and icon tile ---------- */
-.uxt-wl .uxt-hero .uxt-p.uxt-wl-hero-trust {
-    margin: 24px auto 0 !important;
-    opacity: 0.8;
-}
-
+/* ---------- 1. Icon tile ---------- */
 /* 56px tint tile with a 32px Phosphor Light icon (GRAPHICS.md 4.1) */
 .uxt-wl .uxt-wl-icon-tile {
     flex: 0 0 56px;
@@ -9920,8 +9915,8 @@ body.uxt-insight-page .wpb_raw_code:has(.uxt-insight-article) {
 /* As the approved White label demo: hairline rows, column heads in Aeonik
    Medium 20 Navy, cells Manrope 16 Charcoal. The UXTeam column is the
    highlight: Navy head with white text, Mist column, Navy medium text.
-   "What matters" in Besley; row titles (first column) in Manrope SemiBold
-   16 Navy (uxt-label). The table scrolls sideways
+   The top-left corner is left empty; row titles (first column) in Manrope
+   SemiBold 16 Navy (uxt-label). The table scrolls sideways
    inside its own box below 1000px, with the row titles pinned on the left. */
 .uxt-wl .uxt-wl-compare .uxt-heading {
     margin-bottom: 60px;
@@ -9979,8 +9974,9 @@ body.uxt-insight-page .wpb_raw_code:has(.uxt-insight-article) {
     color: var(--uxt-color-navy) !important;
 }
 
-/* First column: "What matters" (Besley) and the row titles, pinned */
-.uxt-wl .uxt-wl-table th:first-child {
+/* First column: the empty corner cell and the row titles, pinned */
+.uxt-wl .uxt-wl-table th:first-child,
+.uxt-wl .uxt-wl-table thead td:first-child {
     position: sticky;
     left: 0;
     z-index: 1;
