@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 3.7.2 · 3 Dec 2026
+
+Previews: the stand-in header uses the new site navigation: What We Do, White Label, Success Stories, Company (About Us, Contact Us, How We Work, Why Choose UXTeam), Insights, and the Book a Discovery Call button (Glass). The shareable Contact preview shows Company in Sky as the current section, with its dropdown on hover. The live header is Salient's and is not part of this repo.
+
 ## 3.7.1 · 3 Dec 2026 (check open)
 
 Contact page: the booking section (#contact-form) and its script are now the developers' live versions, copied from the live Contact page as they are (footer CTA markup, uxt-cta-*, styled by their PART X2), so pasting the page body does not change the live booking section. The footer booking card stays hidden on Contact (PART X2), so the page ends with the FAQ and the footer. Open: `npm run check` reports one error, because rule 1.3 does not allow the booking card classes in a page; waiting for a decision on an exception for this one section.
