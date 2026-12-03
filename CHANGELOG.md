@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 3.6.2 · 3 Dec 2026
+
+Contact page, Follow us on: team photo as fine tuned in Figma "Contact desk" (3069:25720). New file `assets/images/contact/team-photo-contact.webp` (1132 x 726), cropped and darkened as in Figma (crop of the About team photo, exposure -0.23 matched to Figma's render). Photo 566 x 363, 33px past the panel on the left and 23px below it; the top fade is 135px; a new 10% Ink layer covers the lower 256px.
+
 ## 3.6.1 · 2 Dec 2026
 
 Contact page, Where to find us: addresses written line by line as supplied, without line end commas: "B-1304, Sankalp Iconic Tower / Ambli Road, Sanidhya / Ahmedabad, Gujarat 380054, India", "3206, The One Tower / Barsha Heights, Sheikh Zayed Road / Dubai, UAE", "101 Edison Glen Terrace / Edison, NJ 08837 / USA".

@@ -206,16 +206,18 @@
     margin-bottom: 32px !important;
 }
 
-/* Team photo: 358px tall, bottom aligned, 24px wider than the panel on the
-   left; the overlay fades its top into the Ink panel */
+/* Team photo (Figma 3069:25720): the file is already cropped and darkened
+   as in Figma (assets/images/contact/team-photo-contact.webp, 1132 x 726);
+   566 x 363, 33px past the panel on the left, 23px below it. A fade turns
+   its top into the Ink panel and a 10% Ink layer sits over the lower half */
 .uxt-contact .uxt-contact-desk-photo {
     position: absolute;
-    left: -24px;
-    bottom: -19px;
+    left: -33px;
+    bottom: -23px;
     z-index: 0;
-    width: calc(100% + 46px) !important;
+    width: calc(100% + 54px) !important;
     max-width: none !important;
-    height: 358px !important;
+    height: 363px !important;
     margin: 0 !important;
     object-fit: cover;
     object-position: center bottom;
@@ -226,10 +228,22 @@
     position: absolute;
     left: 0;
     right: 0;
-    bottom: 171px;
+    bottom: 206px;
     z-index: 1;
-    height: 170px;
+    height: 135px;
     background: linear-gradient(180deg, #0d1315 12.5%, rgba(13, 19, 21, 0.95) 42.3%, rgba(13, 21, 26, 0) 100%);
+    pointer-events: none;
+}
+
+.uxt-contact .uxt-contact-desk-direct::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 1;
+    height: 256px;
+    background: rgba(13, 19, 21, 0.1);
     pointer-events: none;
 }
 
