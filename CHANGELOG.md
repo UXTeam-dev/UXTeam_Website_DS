@@ -2,9 +2,13 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.27.1 · 3 Dec 2026
+
+- Docs: LLM.md non-negotiable 3 and section 16.5 now list the current site navigation (What We Do, White Label, Success Stories, Company with About Us, Contact Us, How We Work and Why Choose UXTeam, Insights, Book a Discovery Call), with how the Company menu behaves. OPEN-ITEMS: the old "nav will change later" and "dropdowns not designed" notes replaced.
+
 ## 2.27.0 · 3 Dec 2026
 
-- **Preview shell** (`scripts/build.mjs`, every preview page): the stand-in header now matches the latest live header: What We Do, White Label, Success Stories, Company (dropdown: About Us, Contact Us, How We Work, Why Choose UXTeam), Insights, and the Glass "Book a Discovery Call". The Company menu opens on hover and keyboard focus (CSS only), a white panel with Stroke Soft dividers; the label turns Sky while open. The header content sits in the 1200 container on wide screens. Preview only: the live site renders its own Salient header. Note: LLM.md non-negotiable 3 still lists the older navigation (What We Do, UXAudit, Work, About, Insights, Contact).
+- **Preview shell** (`scripts/build.mjs`, every preview page): the stand-in header now matches the latest live header: What We Do, White Label, Success Stories, Company (dropdown: About Us, Contact Us, How We Work, Why Choose UXTeam), Insights, and the Glass "Book a Discovery Call". The Company menu opens on hover and keyboard focus (CSS only), a white panel with Stroke Soft dividers; the label turns Sky while open. The header content sits in the 1200 container on wide screens. Preview only: the live site renders its own Salient header.
 
 ## 2.26.2 · 3 Dec 2026
 

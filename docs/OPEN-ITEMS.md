@@ -68,8 +68,7 @@ Each is built as a partial with a new PART the first time a page needs it (LLM.m
 ## Not designed yet
 
 - Tablet and mobile frames for Insights listing, Insights detail and About. They currently follow the rules of the designed pages (same breakpoints, the detail page TOC becomes the floating bottom menu).
-- Header navigation dropdowns (carets are ready as buttons).
-- Nav will change later; it is built as designed for now.
+- Header dropdowns beyond Company. The Company menu (About Us, Contact Us, How We Work, Why Choose UXTeam) is live and documented in LLM.md 16.5.
 
 ## Decisions made while building (old system pages, carry over when converting)
 

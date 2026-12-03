@@ -14,7 +14,7 @@ Breaking any of these means the page is wrong, however good it looks.
 
 1. **Only the developers' classes, only their stylesheet** ([docs/CSS-GUIDE.md](docs/CSS-GUIDE.md), mandatory). The live site runs one stylesheet, `src/css/uxteam-site.css`. A page uses only classes in [docs/CLASS-REGISTRY.md](docs/CLASS-REGISTRY.md): no `<style>` blocks, no inline styles, no invented, Bootstrap, Salient or old `ux-` classes. When nothing fits, add a new PART in `src/css/parts/` the developers' way (CSS-GUIDE section 5), never CSS in a page. A page built here pastes into WordPress as it is. **Build from the repo, never from scratch:** a page is the wrapper `<div class="uxt-home uxt-<key>">` plus sections copied from `src/partials/` (`<!-- @include partials/... -->`), with only text, links and images changed.
 2. **Global sections are fixed and never in the page.** The header is Salient's own; the booking card and the footer are the footer global section (`src/global/footer-global.html`), on every page, with the card overlapping the footer. A page body never contains a header, a footer or a booking card; buttons that book a call link to `#book-call` (16.5).
-3. **Header navigation is the site navigation** (What We Do, UXAudit, Work, About, Insights, Contact), never anchor links to the current page's sections.
+3. **Header navigation is the site navigation** (What We Do, White Label, Success Stories, Company, Insights, then the "Book a Discovery Call" button; Company opens About Us, Contact Us, How We Work and Why Choose UXTeam), never anchor links to the current page's sections.
 4. **Every button is the developers' Arrow Glide button** (`uxt-button` + one type, `src/partials/elements/button.html`), always with the circle and its two arrow SVGs. No plain pills, no underlined links as CTAs, no buttons without the arrow.
 5. **A hero uses the existing hero section** (`partials/sections/hero.html`): centered, one CTA, the dark hero that fades to white. No flat dark blocks, no glow blobs, no left aligned hero unless the design says so.
 6. **Reuse the matching section first, whole.** Process or steps use the process section with icons. Ways to work use the engagement section. FAQ uses the FAQ component. Stories use story cards. Reuse approved sections with their approved copy, labels and layout, and never merge two of them (12.5). Only content with no matching section gets a new design.
@@ -1153,6 +1153,19 @@ A page task adds a page, and the new sections that page needs as reusable sectio
 ### 16.5 Global header and page end
 
 **Header:** Salient's own header, not part of any page. PART O hides it on scroll down and shows it on scroll up. Never add a header, a sticky bar, a border or a background to a page.
+
+**Navigation (Dec 2026):** the same on every page, left to right:
+
+| Item | Goes to |
+|---|---|
+| What We Do | The services hub page |
+| White Label | The white label page (agencies) |
+| Success Stories | The success stories listing |
+| Company (dropdown) | About Us, Contact Us, How We Work, Why Choose UXTeam |
+| Insights | The insights listing |
+| Book a Discovery Call | The Glass Arrow Glide button, linking to `#book-call` |
+
+The Company menu opens on hover and keyboard focus: a white panel, radius 6, one item per row with Stroke Soft dividers; "Company" turns Sky while it is open. The preview's stand-in header (`scripts/build.mjs`) follows this; the live header is Salient's.
 
 **Booking card and footer:** the footer global section (`src/global/footer-global.html`, PART E, L and D), with fixed copy, on every page. The card overlaps the top of the footer, as in Figma. A page never contains either one; a button that books a call links to `#book-call`, which scrolls to the card.
 
