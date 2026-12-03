@@ -95,8 +95,7 @@ const STANDIN_CSS = `/* PREVIEW ONLY. Not part of uxteam-site.css. */
 body{margin:0}
 .preview-header{position:sticky;top:0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:18px 120px;background:#0a1b33;font:500 16px/1 'Manrope',sans-serif}
 .preview-header a{color:#fff;text-decoration:none;margin-left:28px}.preview-logo{margin-left:0!important;font-weight:600;font-size:20px}
-.preview-note{font:13px/1.4 'Manrope',sans-serif;background:#fedfba;color:#0a1b33;padding:8px 120px}
-@media (max-width:999px){.preview-header,.preview-note{padding-left:24px;padding-right:24px}.preview-header nav{display:none}}`;
+@media (max-width:999px){.preview-header{padding-left:24px;padding-right:24px}.preview-header nav{display:none}}`;
 
 const STANDIN_JS = `<!-- PREVIEW ONLY: stand-in FAQ toggle. The live site uses its own global script. -->
 <script>
@@ -124,7 +123,6 @@ function previewDoc(title, body, footer) {
 </head>
 <body>
 ${STANDIN_HEADER}
-<p class="preview-note">Preview. Images load from ${LIVE}. Aeonik shows only where it is installed. Header and FAQ script are stand-ins.</p>
 ${forPreview(body)}
 ${forPreview(footer)}
 ${STANDIN_JS}

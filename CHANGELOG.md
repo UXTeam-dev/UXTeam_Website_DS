@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.8.10 · 3 Dec 2026
+
+- Previews: removed the yellow "Preview." note strip from the generated preview pages (scripts/build.mjs).
+
 ## 2.8.9 · 2 Dec 2026
 
 - Why choose UXTeam comparison: the UXTeam column loses its Steel stroke (Mist fill, dark header and radius stay) and the rule under the last row is gone. Fit section: removed "You're an agency looking for low-cost white-label production rather than UX thinking and quality" (four not-a-fit points remain).
