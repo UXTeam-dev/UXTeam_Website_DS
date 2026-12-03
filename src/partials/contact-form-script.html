@@ -1,23 +1,23 @@
 <!--
-  SCRIPT: Contact page form (src/pages/contact.html), include once at the end
-  of the page. A copy of the developers' booking card script in
-  src/global/footer-global.html with only the selectors changed
-  (#uxt-contact-form, .uxt-contact-form-success, -error, -again). It posts to
-  the same WordPress action (uxt_discovery_call), then opens Calendly.
-  For the developers to confirm before it goes live.
+  SCRIPT: Contact page booking form (src/pages/contact.html, #contact-form).
+  The developers' live script, kept as is (copied from the live Contact page,
+  3 Dec 2026). The section uses the footer CTA markup (uxt-cta-*), the form is
+  #uxt-contact-form. Posts to WordPress (action uxt_discovery_call), shows the
+  success message for 2 seconds, then goes to Calendly.
 -->
 <script>
-/* Contact page form: the booking card's behaviour, for the form in the
-   Contact hero. Sends to WordPress (action uxt_discovery_call), shows the
-   success message for 2 seconds, then goes to Calendly in the same tab */
+/* Contact page booking form (#uxt-contact-form, footer CTA design).
+   Sends to WordPress (action uxt_discovery_call, snippet 5 "Form": emails
+   the team and the visitor), shows the success message for 2 seconds,
+   then goes to Calendly in the same tab */
 (function () {
   var CALENDLY_URL = 'https://calendly.com/chintanuxteam';
   var REDIRECT_DELAY = 2000; /* 2 seconds on the success message */
   var form = document.getElementById('uxt-contact-form');
   if (!form) return;
   var wrap = form.parentNode;
-  var success = wrap.querySelector('.uxt-contact-form-success');
-  var error = form.querySelector('.uxt-contact-form-error');
+  var success = wrap.querySelector('.uxt-cta-success');
+  var error = form.querySelector('.uxt-cta-error');
   var button = form.querySelector('button[type="submit"]');
   var label = button.querySelector('.uxt-button-label');
   var email = form.elements.work_email;
@@ -44,6 +44,7 @@
           form.reset();
           form.hidden = true;
           success.hidden = false;
+          if (window.dataLayer) window.dataLayer.push({ event: 'uxt_contact_booking_submit' });
           /* Show the message first, then go to Calendly in this tab */
           setTimeout(function () { window.location.href = CALENDLY_URL; }, REDIRECT_DELAY);
         } else {
@@ -54,7 +55,7 @@
       .then(function () { button.disabled = false; label.textContent = 'Book a Discovery Call'; });
   });
 
-  wrap.querySelector('.uxt-contact-form-again').addEventListener('click', function () {
+  wrap.querySelector('.uxt-cta-again').addEventListener('click', function () {
     success.hidden = true;
     form.hidden = false;
     form.elements.full_name.focus();

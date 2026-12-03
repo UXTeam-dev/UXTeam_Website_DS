@@ -176,31 +176,31 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 
 | Class | Works | Used in |
 |---|---|---|
-| `cta-bottom` | inside `.uxt-cta` | global/footer-global.html |
-| `cta-bottom-left` | inside `.uxt-cta` | global/footer-global.html |
-| `cta-bottom-right` | inside `.uxt-cta` | global/footer-global.html |
-| `cta-top` | inside `.uxt-cta` | global/footer-global.html |
+| `cta-bottom` | inside `.uxt-cta` | global/footer-global.html, pages/contact.html |
+| `cta-bottom-left` | inside `.uxt-cta` | global/footer-global.html, pages/contact.html |
+| `cta-bottom-right` | inside `.uxt-cta` | global/footer-global.html, pages/contact.html |
+| `cta-top` | inside `.uxt-cta` | global/footer-global.html, pages/contact.html |
 | `is-invalid` | inside `.uxt-contact` | not used yet |
 | `uxt-button` | anywhere | global/footer-global.html, pages/contact.html, pages/homepage.html +12 |
-| `uxt-cta` | anywhere | global/footer-global.html |
-| `uxt-cta-body` | anywhere | global/footer-global.html |
-| `uxt-cta-box` | anywhere | global/footer-global.html |
-| `uxt-cta-cal-link` | inside `.uxt-cta-success` | global/footer-global.html |
-| `uxt-cta-description` | anywhere | global/footer-global.html |
-| `uxt-cta-error` | anywhere | global/footer-global.html |
+| `uxt-cta` | anywhere | global/footer-global.html, pages/contact.html |
+| `uxt-cta-body` | anywhere | global/footer-global.html, pages/contact.html |
+| `uxt-cta-box` | anywhere | global/footer-global.html, pages/contact.html |
+| `uxt-cta-cal-link` | inside `.uxt-cta-success` | global/footer-global.html, pages/contact.html |
+| `uxt-cta-description` | anywhere | global/footer-global.html, pages/contact.html |
+| `uxt-cta-error` | anywhere | global/footer-global.html, pages/contact.html |
 | `uxt-cta-facts` | anywhere | not used yet |
-| `uxt-cta-form` | anywhere | global/footer-global.html |
-| `uxt-cta-form-wrap` | anywhere | global/footer-global.html |
-| `uxt-cta-founder` | inside `.uxt-cta` | global/footer-global.html |
-| `uxt-cta-heading` | anywhere | global/footer-global.html |
-| `uxt-cta-hp` | inside `.uxt-cta-form` | global/footer-global.html |
-| `uxt-cta-info` | anywhere | global/footer-global.html |
-| `uxt-cta-name` | inside `.uxt-cta-person` | global/footer-global.html |
-| `uxt-cta-person` | anywhere | global/footer-global.html |
-| `uxt-cta-photo` | anywhere | global/footer-global.html |
-| `uxt-cta-role` | inside `.uxt-cta-person` | global/footer-global.html |
-| `uxt-cta-success` | anywhere | global/footer-global.html |
-| `uxt-cta-success-icon` | anywhere | global/footer-global.html |
+| `uxt-cta-form` | anywhere | global/footer-global.html, pages/contact.html |
+| `uxt-cta-form-wrap` | anywhere | global/footer-global.html, pages/contact.html |
+| `uxt-cta-founder` | inside `.uxt-cta` | global/footer-global.html, pages/contact.html |
+| `uxt-cta-heading` | anywhere | global/footer-global.html, pages/contact.html |
+| `uxt-cta-hp` | inside `.uxt-cta-form` | global/footer-global.html, pages/contact.html |
+| `uxt-cta-info` | anywhere | global/footer-global.html, pages/contact.html |
+| `uxt-cta-name` | inside `.uxt-cta-person` | global/footer-global.html, pages/contact.html |
+| `uxt-cta-person` | anywhere | global/footer-global.html, pages/contact.html |
+| `uxt-cta-photo` | anywhere | global/footer-global.html, pages/contact.html |
+| `uxt-cta-role` | inside `.uxt-cta-person` | global/footer-global.html, pages/contact.html |
+| `uxt-cta-success` | anywhere | global/footer-global.html, pages/contact.html |
+| `uxt-cta-success-icon` | anywhere | global/footer-global.html, pages/contact.html |
 | `uxt-h2` | anywhere | global/footer-global.html, pages/contact.html, pages/homepage.html +14 |
 | `uxt-h3` | anywhere | pages/contact.html, pages/homepage.html, pages/what-we-do.html +8 |
 | `uxt-home-counter` | anywhere | not used yet |
@@ -268,15 +268,15 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 
 | Class | Works | Used in |
 |---|---|---|
-| `cta-bottom` | inside `.uxt-cta` | global/footer-global.html |
-| `cta-bottom-left` | inside `.uxt-cta` | global/footer-global.html |
-| `cta-bottom-right` | inside `.uxt-cta` | global/footer-global.html |
-| `cta-top` | inside `.uxt-cta` | global/footer-global.html |
-| `uxt-cta-box` | anywhere | global/footer-global.html |
-| `uxt-cta-description` | anywhere | global/footer-global.html |
-| `uxt-cta-form-wrap` | anywhere | global/footer-global.html |
-| `uxt-cta-founder` | inside `.uxt-cta` | global/footer-global.html |
-| `uxt-cta-info` | anywhere | global/footer-global.html |
+| `cta-bottom` | inside `.uxt-cta` | global/footer-global.html, pages/contact.html |
+| `cta-bottom-left` | inside `.uxt-cta` | global/footer-global.html, pages/contact.html |
+| `cta-bottom-right` | inside `.uxt-cta` | global/footer-global.html, pages/contact.html |
+| `cta-top` | inside `.uxt-cta` | global/footer-global.html, pages/contact.html |
+| `uxt-cta-box` | anywhere | global/footer-global.html, pages/contact.html |
+| `uxt-cta-description` | anywhere | global/footer-global.html, pages/contact.html |
+| `uxt-cta-form-wrap` | anywhere | global/footer-global.html, pages/contact.html |
+| `uxt-cta-founder` | inside `.uxt-cta` | global/footer-global.html, pages/contact.html |
+| `uxt-cta-info` | anywhere | global/footer-global.html, pages/contact.html |
 | `uxt-heading` | anywhere | global/footer-global.html, pages/contact.html, pages/homepage.html +14 |
 
 ## PART M: WHAT WE DO PAGE  (Figma 1852:10874, prototype 1857:781)
@@ -707,31 +707,31 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 | `uxt-contact-field` | inside `.uxt-contact` | pages/contact.html |
 | `uxt-contact-field-row` | inside `.uxt-contact` | pages/contact.html |
 | `uxt-contact-find` | inside `.uxt-contact` | pages/contact.html |
-| `uxt-contact-form` | inside `.uxt-contact` | pages/contact.html |
-| `uxt-contact-form-cal` | inside `.uxt-contact` | pages/contact.html |
+| `uxt-contact-form` | inside `.uxt-contact` | not used yet |
+| `uxt-contact-form-cal` | inside `.uxt-contact` | not used yet |
 | `uxt-contact-form-error` | inside `.uxt-contact` | pages/contact.html |
 | `uxt-contact-form-hp` | inside `.uxt-contact` | pages/contact.html |
-| `uxt-contact-form-success` | inside `.uxt-contact` | pages/contact.html |
+| `uxt-contact-form-success` | inside `.uxt-contact` | not used yet |
 | `uxt-contact-form-success-icon` | inside `.uxt-contact` | pages/contact.html |
-| `uxt-contact-form-wrap` | inside `.uxt-contact` | pages/contact.html |
+| `uxt-contact-form-wrap` | inside `.uxt-contact` | not used yet |
 | `uxt-contact-hero` | inside `.uxt-contact` | pages/contact.html |
 | `uxt-contact-message-form` | inside `.uxt-contact` | pages/contact.html |
 | `uxt-contact-message-sent` | inside `.uxt-contact` | pages/contact.html |
-| `uxt-contact-name` | inside `.uxt-contact` | pages/contact.html |
+| `uxt-contact-name` | inside `.uxt-contact` | not used yet |
 | `uxt-contact-office` | inside `.uxt-contact` | pages/contact.html |
 | `uxt-contact-office-address` | inside `.uxt-contact` | pages/contact.html |
 | `uxt-contact-offices` | inside `.uxt-contact` | pages/contact.html |
-| `uxt-contact-panel` | inside `.uxt-contact` | pages/contact.html |
-| `uxt-contact-panel-body` | inside `.uxt-contact` | pages/contact.html |
-| `uxt-contact-panel-glow` | inside `.uxt-contact` | pages/contact.html |
-| `uxt-contact-panel-head` | inside `.uxt-contact` | pages/contact.html |
-| `uxt-contact-panel-info` | inside `.uxt-contact` | pages/contact.html |
-| `uxt-contact-panel-note` | inside `.uxt-contact` | pages/contact.html |
-| `uxt-contact-panel-person` | inside `.uxt-contact` | pages/contact.html |
-| `uxt-contact-panel-photo` | inside `.uxt-contact` | pages/contact.html |
-| `uxt-contact-panel-row` | inside `.uxt-contact` | pages/contact.html |
-| `uxt-contact-panel-thumb` | inside `.uxt-contact` | pages/contact.html |
-| `uxt-contact-role` | inside `.uxt-contact` | pages/contact.html |
+| `uxt-contact-panel` | inside `.uxt-contact` | not used yet |
+| `uxt-contact-panel-body` | inside `.uxt-contact` | not used yet |
+| `uxt-contact-panel-glow` | inside `.uxt-contact` | not used yet |
+| `uxt-contact-panel-head` | inside `.uxt-contact` | not used yet |
+| `uxt-contact-panel-info` | inside `.uxt-contact` | not used yet |
+| `uxt-contact-panel-note` | inside `.uxt-contact` | not used yet |
+| `uxt-contact-panel-person` | inside `.uxt-contact` | not used yet |
+| `uxt-contact-panel-photo` | inside `.uxt-contact` | not used yet |
+| `uxt-contact-panel-row` | inside `.uxt-contact` | not used yet |
+| `uxt-contact-panel-thumb` | inside `.uxt-contact` | not used yet |
+| `uxt-contact-role` | inside `.uxt-contact` | not used yet |
 | `uxt-contact-route` | inside `.uxt-contact` | pages/contact.html |
 | `uxt-contact-route-grid` | inside `.uxt-contact` | pages/contact.html |
 | `uxt-contact-route-icon` | inside `.uxt-contact` | pages/contact.html |
@@ -818,10 +818,10 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 
 | Class | Works | Used in |
 |---|---|---|
-| `cta-bottom` | inside `.uxt-cta` | global/footer-global.html |
-| `cta-bottom-left` | inside `.uxt-cta` | global/footer-global.html |
-| `cta-bottom-right` | inside `.uxt-cta` | global/footer-global.html |
-| `cta-top` | inside `.uxt-cta` | global/footer-global.html |
+| `cta-bottom` | inside `.uxt-cta` | global/footer-global.html, pages/contact.html |
+| `cta-bottom-left` | inside `.uxt-cta` | global/footer-global.html, pages/contact.html |
+| `cta-bottom-right` | inside `.uxt-cta` | global/footer-global.html, pages/contact.html |
+| `cta-top` | inside `.uxt-cta` | global/footer-global.html, pages/contact.html |
 | `uxt-accent` | anywhere | global/footer-global.html, pages/homepage.html, pages/what-we-do.html +9 |
 | `uxt-bdc` | anywhere | not used yet |
 | `uxt-bdc-cal-link` | inside `.uxt-bdc` | not used yet |
@@ -883,11 +883,11 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 | `uxt-choose-team-out` | inside `.uxt-choose` | not used yet |
 | `uxt-choose-team-title` | inside `.uxt-choose` | not used yet |
 | `uxt-contact` | anywhere | pages/contact.html |
-| `uxt-cta-box` | anywhere | global/footer-global.html |
-| `uxt-cta-description` | anywhere | global/footer-global.html |
-| `uxt-cta-form-wrap` | anywhere | global/footer-global.html |
-| `uxt-cta-founder` | inside `.uxt-cta` | global/footer-global.html |
-| `uxt-cta-info` | anywhere | global/footer-global.html |
+| `uxt-cta-box` | anywhere | global/footer-global.html, pages/contact.html |
+| `uxt-cta-description` | anywhere | global/footer-global.html, pages/contact.html |
+| `uxt-cta-form-wrap` | anywhere | global/footer-global.html, pages/contact.html |
+| `uxt-cta-founder` | inside `.uxt-cta` | global/footer-global.html, pages/contact.html |
+| `uxt-cta-info` | anywhere | global/footer-global.html, pages/contact.html |
 | `uxt-engage-cta` | inside `.uxt-home` | not used yet |
 | `uxt-engage-item` | inside `.uxt-home` | pages/homepage.html, partials/sections/engage.html |
 | `uxt-h3` | anywhere | pages/contact.html, pages/homepage.html, pages/what-we-do.html +8 |
@@ -903,9 +903,9 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 | Class | Works | Used in |
 |---|---|---|
 | `is-moved` | inside `n/a` | not used yet |
-| `uxt-contact-form-again` | inside `n/a` | pages/contact.html |
+| `uxt-contact-form-again` | inside `n/a` | not used yet |
 | `uxt-contact-zone-offset` | inside `n/a` | pages/contact.html |
-| `uxt-cta-again` | inside `n/a` | global/footer-global.html |
+| `uxt-cta-again` | inside `n/a` | global/footer-global.html, pages/contact.html |
 | `uxt-insights` | inside `n/a` | pages/homepage.html, pages/what-we-do.html, partials/sections/insights.html |
 | `uxt-logo-dark` | inside `n/a` | pages/homepage.html, pages/what-we-do.html, partials/sections/hero.html +1 |
 

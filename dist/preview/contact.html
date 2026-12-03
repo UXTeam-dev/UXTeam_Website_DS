@@ -139,66 +139,82 @@ body{margin:0}
     </div>
   </div>
 
-  <!-- ================= 4. BOOK A DISCOVERY CALL: the card holds its heading, founder and form ================= -->
-  <div class="uxt-full uxt-section uxt-contact-book">
+<!-- ================= 4. BOOK A DISCOVERY CALL: the developers' live section, kept as is.
+       Same design as the footer CTA (#book-call). The footer CTA is hidden on this page
+       (Custom CSS PART X2), so this is the only one. Styles: the footer CTA classes
+       (uxt-cta-*) + PART X2 mirrors the #book-call layout rules onto #contact-form.
+       Sends to snippet 5 "Form" (action uxt_discovery_call). ================= -->
+  <section class="uxt-full uxt-section uxt-cta uxt-contact-book" id="contact-form">
     <div class="uxt-container">
-      <div class="uxt-contact-panel" id="contact-form">
-        <div class="uxt-heading uxt-contact-panel-head">
-          <p class="uxt-subheading underline-white">Book a discovery call</p>
-          <h2 class="uxt-h2">Let's talk about what <span class="uxt-nowrap">you're building.</span></h2>
+      <div class="uxt-cta-box">
+
+        <!-- TOP: heading -->
+        <div class="cta-top">
+          <div class="uxt-heading uxt-cta-heading">
+            <p class="uxt-subheading underline-white">Book a discovery call</p>
+            <h2 class="uxt-h2">Let's talk about what <span class="uxt-nowrap">you're building.</span></h2>
+          </div>
         </div>
 
-        <div class="uxt-contact-panel-row">
-          <div class="uxt-contact-panel-photo">
-            <img src="https://new.ux.team/wp-content/uploads/2026/10/chintan_bhatt_founder_uxteam-web.webp" alt="Chintan Bhatt, Founder of UXTeam" width="535" height="802" loading="lazy">
-            <img class="uxt-contact-panel-glow" src="https://new.ux.team/wp-content/uploads/2026/10/chintan_bhatt_founder_uxteam-web.webp" alt="" aria-hidden="true" width="535" height="802" loading="lazy">
+        <!-- BOTTOM: left photo, right facts and form -->
+        <div class="cta-bottom">
+
+          <!-- Left: large founder photo (desktop only), bottom aligned -->
+          <div class="cta-bottom-left">
+            <img class="uxt-cta-founder" src="https://new.ux.team/wp-content/uploads/2026/10/chintan_bhatt_founder_uxteam-web.webp" alt="Chintan Bhatt, Founder of UXTeam" width="535" height="802" loading="lazy">
           </div>
 
-          <div class="uxt-contact-panel-body">
-            <div class="uxt-contact-panel-info">
-              <div class="uxt-contact-panel-thumb"><img src="https://new.ux.team/wp-content/uploads/2026/10/chintan_bhatt_founder_uxteam-web.webp" alt="" aria-hidden="true" width="120" height="120" loading="lazy"></div>
-              <div class="uxt-contact-panel-person">
-                <p class="uxt-contact-name">Chintan Bhatt</p>
-                <p class="uxt-contact-role">Founder, UXTeam</p>
+          <!-- Right: founder name, facts and form -->
+          <div class="cta-bottom-right uxt-cta-body">
+
+            <div class="uxt-cta-info">
+              <!-- Small founder photo, tablet and mobile only -->
+              <div class="uxt-cta-photo"><img src="https://new.ux.team/wp-content/uploads/2026/10/chintan_bhatt_founder_uxteam-web.webp" alt="" aria-hidden="true" loading="lazy"></div>
+              <div class="uxt-cta-person">
+                <p class="uxt-cta-name">Chintan Bhatt</p>
+                <span class="uxt-cta-role">Founder, UXTeam</span>
               </div>
-              <p class="uxt-p uxt-p-xs uxt-contact-panel-note">Tell us about your product, your website, or the experience you want to improve, and we'll recommend the right place to start.</p>
+              <p class="uxt-cta-description">Tell us about your product, your website, or the experience you want to improve, and we'll recommend the right place to start.</p>
             </div>
 
-            <div class="uxt-contact-form-wrap">
-              <form class="uxt-contact-form" id="uxt-contact-form" novalidate aria-label="Book a discovery call">
-                <label class="uxt-contact-field"><span class="uxt-label">Full name</span><input type="text" name="full_name" placeholder="John Anderson" autocomplete="name" maxlength="100"></label>
-                <label class="uxt-contact-field"><span class="uxt-label">Work email*</span><input type="email" name="work_email" placeholder="johna@agencywebsite.com" autocomplete="email" maxlength="150" required></label>
-                <label class="uxt-contact-field"><span class="uxt-label">Company website</span><input type="text" name="company_website" placeholder="www.agencywebsite.com" autocomplete="url" maxlength="200"></label>
+            <!-- Form, then success message after sending -->
+            <div class="uxt-cta-form-wrap">
+              <form class="uxt-cta-form" id="uxt-contact-form" novalidate aria-label="Book a discovery call">
+                <label><span class="uxt-label">Full name</span><input type="text" name="full_name" placeholder="John Anderson" autocomplete="name" maxlength="100"></label>
+                <label><span class="uxt-label">Work email*</span><input type="email" name="work_email" placeholder="johna@agencywebsite.com" autocomplete="email" maxlength="150" required></label>
+                <label><span class="uxt-label">Company website</span><input type="text" name="company_website" placeholder="www.agencywebsite.com" autocomplete="url" maxlength="200"></label>
                 <!-- Spam trap, keep it hidden -->
-                <input type="text" name="uxt_hp" class="uxt-contact-form-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-                <p class="uxt-contact-form-error" role="alert" aria-live="polite"></p>
+                <input type="text" name="uxt_hp" class="uxt-cta-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+                <p class="uxt-cta-error" role="alert" aria-live="polite"></p>
                 <button type="submit" class="uxt-button uxt-button-primary">
                   <span class="uxt-button-label">Book a Discovery Call</span>
                   <span class="uxt-button-circle">
-                  <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                  <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                </span>
+                    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </span>
                 </button>
               </form>
 
-              <div class="uxt-contact-form-success" hidden>
-                <svg class="uxt-contact-form-success-icon" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="24" fill="#0d1315"/><path d="M15 24.5l6 6 12-13" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <div class="uxt-cta-success" hidden>
+                <svg class="uxt-cta-success-icon" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="24" fill="#0d1315"/><path d="M15 24.5l6 6 12-13" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
                 <p class="uxt-label" role="status">Your request has been submitted.<br>We'll get back to you shortly.</p>
-                <a class="uxt-p uxt-p-xs uxt-contact-form-cal" href="https://calendly.com/chintanuxteam">Taking you to Calendly to pick a time</a>
-                <button type="button" class="uxt-button uxt-button-primary uxt-contact-form-again">
+                <!-- Shown while we move to Calendly; also works as a direct link -->
+                <a class="uxt-cta-cal-link" href="https://calendly.com/chintanuxteam">Taking you to Calendly to pick a time</a>
+                <button type="button" class="uxt-button uxt-button-primary uxt-cta-again">
                   <span class="uxt-button-label">Book Another Discovery Call</span>
                   <span class="uxt-button-circle">
-                  <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                  <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                </span>
+                    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </span>
                 </button>
               </div>
             </div>
+
           </div>
         </div>
       </div>
     </div>
-  </div>
+  </section>
 
   <!-- ================= 5. LOCATIONS: offices with a live clock (Deep Navy, centred, no strokes) ================= -->
   <div class="uxt-full uxt-section uxt-contact-find">
@@ -282,17 +298,18 @@ body{margin:0}
   </div>
 
   <script>
-/* Contact page form: the booking card's behaviour, for the form in the
-   Contact hero. Sends to WordPress (action uxt_discovery_call), shows the
-   success message for 2 seconds, then goes to Calendly in the same tab */
+/* Contact page booking form (#uxt-contact-form, footer CTA design).
+   Sends to WordPress (action uxt_discovery_call, snippet 5 "Form": emails
+   the team and the visitor), shows the success message for 2 seconds,
+   then goes to Calendly in the same tab */
 (function () {
   var CALENDLY_URL = 'https://calendly.com/chintanuxteam';
   var REDIRECT_DELAY = 2000; /* 2 seconds on the success message */
   var form = document.getElementById('uxt-contact-form');
   if (!form) return;
   var wrap = form.parentNode;
-  var success = wrap.querySelector('.uxt-contact-form-success');
-  var error = form.querySelector('.uxt-contact-form-error');
+  var success = wrap.querySelector('.uxt-cta-success');
+  var error = form.querySelector('.uxt-cta-error');
   var button = form.querySelector('button[type="submit"]');
   var label = button.querySelector('.uxt-button-label');
   var email = form.elements.work_email;
@@ -319,6 +336,7 @@ body{margin:0}
           form.reset();
           form.hidden = true;
           success.hidden = false;
+          if (window.dataLayer) window.dataLayer.push({ event: 'uxt_contact_booking_submit' });
           /* Show the message first, then go to Calendly in this tab */
           setTimeout(function () { window.location.href = CALENDLY_URL; }, REDIRECT_DELAY);
         } else {
@@ -329,7 +347,7 @@ body{margin:0}
       .then(function () { button.disabled = false; label.textContent = 'Book a Discovery Call'; });
   });
 
-  wrap.querySelector('.uxt-contact-form-again').addEventListener('click', function () {
+  wrap.querySelector('.uxt-cta-again').addEventListener('click', function () {
     success.hidden = true;
     form.hidden = false;
     form.elements.full_name.focus();
