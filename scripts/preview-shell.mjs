@@ -6,9 +6,10 @@
  * look like the real page. Nothing here goes to WordPress.
  *
  * Rules (LLM.md 16.5, 19.3 rows 2, 3, 53, 55):
- *  - Header: UXTeam logo, nav What We Do, UXAudit, Work, About, Insights,
- *    Contact (carets on What We Do, Work, About), Glass "Book a Discovery
- *    Call". No line under it. Scrolling up pins an Ink bar.
+ *  - Header: UXTeam logo, nav What We Do, White Label, Success Stories,
+ *    Company (caret; dropdown About Us, Contact Us, How We Work, Why Choose
+ *    UXTeam), Insights, Glass "Book a Discovery Call". No line under it.
+ *    Scrolling up pins an Ink bar.
  *  - Booking card: homepage and hub pages use "Skip the layers, talk to the
  *    founder."; every other page uses "Let's talk about what you're building."
  *  - The booking card overlaps the top of the footer by 40px.
@@ -20,15 +21,19 @@ const ARROW = '<svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" ari
 const CARET = '<svg viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M14 8 9 13 4 8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 
 /** Pages that use the homepage booking card (LLM.md 15.5). */
+/** The site navigation (LLM.md non-negotiable 3). Company opens a dropdown. */
+export const COMPANY = ['About Us', 'Contact Us', 'How We Work', 'Why Choose UXTeam'];
+
 export const HOME_BOOKING_PAGES = new Set(['homepage.html', 'what-we-do.html']);
 
 export function header(root) {
   const logo = readFileSync(join(root, 'assets', 'logos', 'uxteam-logo-white.svg'), 'utf8').trim()
     .replace(/<\?xml[^>]*>\s*/, '').replace('<svg ', '<svg class="preview-logo-svg" ');
   const item = (label, menu) => menu
-    ? `<li><button class="preview-nav-link" type="button" aria-expanded="false">${label}${CARET}</button></li>`
-    : `<li><a class="preview-nav-link" href="#">${label}</a></li>`;
-  const nav = [['What We Do', 1], ['UXAudit'], ['Work', 1], ['About', 1], ['Insights'], ['Contact']];
+    ? `<li class="preview-nav-item"><button class="preview-nav-link" type="button" aria-expanded="false">${label}${CARET}</button><ul class="preview-dropdown">${menu.map(m => `<li><a href="#">${m}</a></li>`).join('')}</ul></li>`
+    : `<li class="preview-nav-item"><a class="preview-nav-link" href="#">${label}</a></li>`;
+  const nav = [['What We Do'], ['White Label'], ['Success Stories'], ['Company', COMPANY], ['Insights']];
+  const flat = nav.flatMap(([l, m]) => m || [l]);
   return `<!-- PREVIEW ONLY: the site header (Salient's on the live site). Not part of the page. -->
 <div class="preview-header-slot">
 <header class="preview-header" data-preview-header>
@@ -41,7 +46,7 @@ export function header(root) {
     </div>
   </div>
   <div class="preview-mobile-nav" id="preview-mobile-nav" hidden>
-    <ul>${nav.map(([l]) => `<li><a href="#">${l}</a></li>`).join('')}</ul>
+    <ul>${flat.map(l => `<li><a href="#">${l}</a></li>`).join('')}</ul>
   </div>
 </header>
 </div>`;
@@ -54,9 +59,16 @@ body{margin:0}
 .preview-header-bar{position:relative;display:flex;align-items:center;justify-content:space-between;height:92px;max-width:1200px;margin:0 auto;padding:0 120px;box-sizing:content-box}
 .preview-logo{display:block;line-height:0}.preview-logo-svg{width:156px;height:38px}
 .preview-nav{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%)}
-.preview-nav ul{display:flex;align-items:center;gap:28px;margin:0;padding:0;list-style:none}
-.preview-nav-link{display:inline-flex;align-items:center;gap:6px;padding:0;border:0;background:none;font:400 16px/1.6 'Manrope',sans-serif;color:#fff;text-decoration:none;white-space:nowrap;cursor:pointer;transition:opacity .2s}
-.preview-nav-link:hover{opacity:.75}.preview-nav-link svg{width:18px;height:18px;transition:transform .2s}.preview-nav-link[aria-expanded=true] svg{transform:rotate(180deg)}
+.preview-nav>ul{display:flex;align-items:center;gap:40px;margin:0;padding:0;list-style:none}
+.preview-nav-item{position:relative}
+.preview-nav-link{display:inline-flex;align-items:center;gap:6px;padding:0;border:0;background:none;font:500 17px/1.6 'Aeonik','Manrope',sans-serif;color:#fff;text-decoration:none;white-space:nowrap;cursor:pointer;transition:color .2s}
+.preview-nav-link:hover,.preview-nav-item:hover>.preview-nav-link,.preview-nav-link[aria-expanded=true]{color:#6cc4e8}.preview-nav-link svg{width:16px;height:16px;transition:transform .2s}.preview-nav-link[aria-expanded=true] svg,.preview-nav-item:hover>.preview-nav-link svg{transform:rotate(180deg)}
+.preview-dropdown{position:absolute;top:calc(100% + 20px);left:-20px;width:280px;margin:0;padding:5px 24px;list-style:none;background:#fff;border-radius:5px;box-shadow:0 16px 40px rgba(8,18,25,.18);opacity:0;visibility:hidden;transform:translateY(-6px);transition:opacity .2s,transform .2s,visibility .2s}
+.preview-dropdown::before{content:'';position:absolute;left:0;right:0;top:-20px;height:20px}
+.preview-nav-item:hover .preview-dropdown,.preview-nav-link[aria-expanded=true]+.preview-dropdown{opacity:1;visibility:visible;transform:none}
+.preview-dropdown li{border-bottom:1px solid rgba(38,63,82,.27)}.preview-dropdown li:last-child{border-bottom:0}
+.preview-dropdown a{display:block;padding:20px 0;font:600 18px/1.55 'Aeonik','Manrope',sans-serif;color:#081219;text-decoration:none}
+.preview-dropdown a:hover{opacity:.7}
 .preview-actions{display:flex;align-items:center;gap:16px}
 .preview-cta-short{display:none}
 .preview-toggle{display:none;flex-direction:column;justify-content:center;gap:5px;width:30px;height:30px;padding:0 4px;border:0;background:none;color:#fff;cursor:pointer}
@@ -81,6 +93,7 @@ export const JS = `<!-- PREVIEW ONLY: header menu and scroll behaviour (Salient 
   var t = h.querySelector('.preview-toggle'), p = h.querySelector('.preview-mobile-nav');
   t.addEventListener('click', function () { var o = t.getAttribute('aria-expanded') !== 'true'; t.setAttribute('aria-expanded', String(o)); t.setAttribute('aria-label', o ? 'Close menu' : 'Open menu'); p.hidden = !o; h.classList.toggle('is-menu-open', o); });
   h.querySelectorAll('button.preview-nav-link').forEach(function (b) { b.addEventListener('click', function () { b.setAttribute('aria-expanded', b.getAttribute('aria-expanded') === 'true' ? 'false' : 'true'); }); });
+  document.addEventListener('click', function (e) { if (!e.target.closest('.preview-nav-item')) h.querySelectorAll('button.preview-nav-link').forEach(function (b) { b.setAttribute('aria-expanded', 'false'); }); });
   var last = window.scrollY, tick = false;
   function pin(on) { if (h.classList.contains('is-pinned') === on) return; h.classList.toggle('is-pinned', on); if (!on) h.classList.remove('is-shown'); }
   function update() { tick = false; var y = window.scrollY, d = y - last; last = y; if (h.classList.contains('is-menu-open')) return;

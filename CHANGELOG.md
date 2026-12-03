@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.14.0 · 3 Dec 2026
+
+- Preview header (`scripts/preview-shell.mjs`, preview and shared files only, not WordPress) updated to the new site navigation: What We Do, White Label, Success Stories, Company (dropdown: About Us, Contact Us, How We Work, Why Choose UXTeam), Insights, plus the Book a Discovery Call button. Dropdown styled like the live one: white card, 5px corners, hairline dividers, Aeonik 18 navy items; Company turns sky blue when open. The mobile menu lists every link. LLM.md non-negotiable 3 and row 57 updated. No change to `uxteam-site.css` or any page HTML.
+
 ## 2.13.0 · 3 Dec 2026
 
 - Universal CSS updated to the file sent on 3 Dec: the only change is the developers' PART Y (How we work page, now from Figma 3061:1125, about 220 lines more, scoped to `.uxt-hww`). Every other PART, including our T (Shared helpers) and U (White label), is identical to the repo. Checked: White label, homepage and What we do pixel-identical before and after at 1440, 768 and 375. The White label HTML is unchanged.
