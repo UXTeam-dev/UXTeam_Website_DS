@@ -43,39 +43,39 @@ Eyebrow, heading, group labels and questions stay as they are. Answers go in eac
 ### Our approach
 
 **How are you different from other agencies?**
-We start with the metric, not the screen. We agree one business metric with you, diagnose what's holding it back, then design, build, test, and report against it. Senior people lead every engagement, and AI speeds up the work.
+We agree one business metric first, then design, build, and report against it. Senior people lead every project.
 
 **Do you design and build, or only design?**
-We do both. Our in-house developers work alongside our designers, so nothing gets lost between design and code. If you'd rather use your own developers, we hand over structured design files, responsive layouts, and documentation.
+Both. Our in-house developers build what we design, so nothing gets lost in handoff.
 
 **Do you use AI?**
-Yes, where it speeds the work: first-pass analysis, drafts, variations, and audits at volume. Our people frame the problem, set priorities, and own the recommendation. We use AI. We don't outsource the decision.
+Yes, to speed up analysis, drafts, and audits. We use AI. We don't outsource the decision.
 
 **How do you measure success?**
-Before any design starts, we agree one business metric with you, such as demo requests, sign-ups, or activation. Then we test what ships against it and report the result honestly, with the baseline and the time period.
+By one business metric we agree with you upfront, like sign-ups or demo requests. We report against it honestly.
 
 **Do you guarantee results?**
-No. Nobody can honestly promise a result before seeing your data. What we do promise is to agree one metric at the start, work toward it, and report against it openly.
+No. We agree one metric at the start, work toward it, and report the result openly.
 
 ### Working together
 
 **Can you share results and client work?**
-Yes, where clients have approved it. Voro's agent sign-ups rose from 4.0% to 5.4% in a 4-week homepage A/B test, and AgentSelect saw a 20 to 30% increase in lead generation after launch. Some of our work is under NDA, so we'll walk you through more on a call.
+Yes, where clients approve it. Voro's agent sign-ups rose from 4.0% to 5.4% in a 4-week homepage A/B test.
 
 **How do we get started?**
-Book a Discovery Call. We'll talk through your goals and what's holding growth back, then recommend where to start: a UX audit, a project, or a partnership. Every project opens with a small audit, so decisions rest on evidence.
+Book a Discovery Call. We'll recommend where to start: a UX audit, a project, or a partnership.
 
 **How much does it cost?**
-It depends on scope, complexity, and timeline, so we scope each engagement individually and send you a clear proposal. A standalone UX audit is a fixed fee, quoted after one call. We don't sell fixed hourly packages.
+It depends on scope and timeline. A UX audit is a fixed fee, quoted after one call.
 
 **Who do you work with?**
-Mostly product, growth, and marketing leaders at B2B companies in SaaS and AI, FinTech and insurance, real estate, and events. We also work with select eCommerce brands, and with agencies as a white label partner. Our clients are in the USA, Canada, the UAE and wider Middle East, Southeast Asia, and Australia.
+Product, growth, and marketing leaders at B2B companies, mostly in SaaS and AI, FinTech, real estate, and events.
 
 **How do NDA and IP ownership work?**
-Every engagement includes a mutual NDA, and you own full IP in everything we create for you. Your data is used only for your project. We're happy to sign before you share any details.
+Every engagement includes a mutual NDA, and you own full IP in everything we create.
 
 Notes for review:
 
-- The Voro and AgentSelect figures are the two results the brand guide approves. Voro is attributed to the homepage test, as the guide asks. AgentSelect has no timeframe yet (pending with Chintan), so it says "after launch".
-- The client regions are the brand guide's list, which leaves out the UK (still pending).
-- Answers match the brand guide's wording for pricing, the audit, AI, NDA and IP, so they can be reused on How we work and What we do without changes.
+- Answers are one or two short sentences (under 25 words), so the accordion stays light. Fuller versions belong on How we work.
+- Voro is the brand guide's approved result, attributed to the homepage test as the guide asks.
+- Wording matches the brand guide for pricing, the audit, AI, NDA and IP, so it can be reused on other pages unchanged.

@@ -4,7 +4,7 @@ Newest first. One entry per change that reaches GitHub. Name the Figma node when
 
 ## 2.0.1 · 3 Dec 2026
 
-- **Homepage copy draft:** new `docs/copy/homepage-industries-faq.md` with a separate description line for each of the four industry cards (all four shared one unfinished placeholder line) and answers for all 10 homepage FAQs (9 were "Add answer here." and one was off topic). Written from the brand guide and knowledge file, safe numbers only, waiting for Chintan's sign-off. `homepage.html` is unchanged; the developers paste the approved copy. OPEN-ITEMS updated.
+- **Homepage copy draft:** new `docs/copy/homepage-industries-faq.md` with a separate description line for each of the four industry cards (all four shared one unfinished placeholder line) and short answers (under 25 words) for all 10 homepage FAQs (9 were "Add answer here." and one was off topic). Written from the brand guide and knowledge file, safe numbers only, waiting for Chintan's sign-off. `homepage.html` is unchanged; the developers paste the approved copy. OPEN-ITEMS updated.
 
 ## 2.0.0 · 25 Nov 2026
 
