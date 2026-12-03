@@ -2,6 +2,11 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.26.0 · 3 Dec 2026
+
+- How we work, KPI reports by industry: the cards use the Deep Navy gradient (the Audit header's) with white text; result and change in the outcome card green #1dac78, baseline and arrow in Stroke Soft, a white 20% divider. A gradient card on the Warm Glow band, at the person's request.
+- How we work, Three ways to work: the line under the last row and the Audit column's outline are removed.
+
 ## 2.25.0 · 2 Dec 2026
 
 - How we work, KPI reports by industry: Real estate platforms replaced by eCommerce (checkout completion, 62% → 68%, +6 points, fewer checkout steps, 4-week A/B test); order is now eCommerce, FinTech and insurance, B2B SaaS and AI. Illustrative numbers, as before.

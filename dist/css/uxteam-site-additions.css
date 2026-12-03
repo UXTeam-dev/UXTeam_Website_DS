@@ -409,6 +409,40 @@
     color: var(--uxt-color-border) !important;
 }
 
+/* KPI cards on the dark Deep Navy gradient (the Audit header's), white text.
+   The result and the change use the outcome card green #1dac78, which reads
+   on Navy. A gradient card on the Warm Glow band, at the person's request. */
+.uxt-hww .uxt-hww-kpi {
+    background: linear-gradient(180deg, #0d1315 0%, rgba(10, 27, 51, 0.9) 98.24%);
+    border-color: transparent;
+}
+
+.uxt-hww .uxt-hww-kpi-industry,
+.uxt-hww .uxt-hww-kpi-metric,
+.uxt-hww .uxt-hww-kpi-meta {
+    color: #ffffff !important;
+}
+
+.uxt-hww .uxt-hww-kpi-metric,
+.uxt-hww .uxt-hww-kpi-meta {
+    opacity: 0.85;
+}
+
+.uxt-hww .uxt-hww-kpi-before,
+.uxt-hww .uxt-hww-kpi-arrow,
+.uxt-hww .uxt-hww-kpi-change {
+    color: #acb5c2 !important;
+}
+
+.uxt-hww .uxt-hww-kpi-after,
+.uxt-hww .uxt-hww-kpi-delta {
+    color: #1dac78 !important;
+}
+
+.uxt-hww .uxt-hww-kpi-meta {
+    border-top-color: rgba(255, 255, 255, 0.2);
+}
+
 /* ---------- Impact (approved outcome cards) ---------- */
 /* On the homepage the cards overlap the hero fade (40px top); here they follow
    a band, so they get the standard section top */
@@ -441,15 +475,9 @@
     border-top: 1px solid var(--uxt-color-border);
 }
 
-.uxt-hww .uxt-hww-ways-labels > div:last-child,
-.uxt-hww .uxt-hww-way-row:last-child {
-    border-bottom: 1px solid var(--uxt-color-border);
-}
-
 /* The highlighted column (Audit): a Mist panel with a Navy outline, radius 8 */
 .uxt-hww .uxt-hww-way.is-featured {
     background: #f2f3f8;
-    border: 1px solid #acb5c2;
     border-radius: 8px;
     overflow: hidden;
 }
@@ -685,6 +713,9 @@
     }
     .uxt-hww .uxt-hww-way .uxt-hww-way-head {
         padding: 0 0 16px;
+    }
+    .uxt-hww .uxt-hww-way.is-featured {
+        border-color: transparent;
     }
     .uxt-hww .uxt-hww-way.is-featured .uxt-hww-way-head {
         margin: -24px -24px 8px;
