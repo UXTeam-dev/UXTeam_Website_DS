@@ -2,6 +2,12 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.1.9 · 7 Dec 2026
+
+Careers page:
+- Removed the Insights (blog) section; the page now ends with Open roles, then the global booking card and footer.
+- Merged Life at UXTeam into Why build your career here. The six points are now Experienced people beside you, AI in the workflow, Real B2B products, From research to launch, Industry sessions and Recreation sessions. Dropped: Design and build together, Work that gets measured, Training sessions. The intro line now reads "Real B2B products, experienced people and a team that learns together." The Life grid and tint tile rules are gone from PART V.
+
 ## 2.1.8 · 7 Dec 2026
 
 Careers page: new "Our oath" section after Our culture ("What we hold ourselves to"). The concrete wall photo and the UXTeam Oath board are the images from the current site's "How we approach every engagement" section (`/wp-content/uploads/2026/04/`). Text on the left, board on the right, stacked on tablet and mobile. The board image carries the full oath as its alt text. New rules in PART V (`uxt-careers-oath*`).

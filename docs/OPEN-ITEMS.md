@@ -22,7 +22,7 @@ Things that are placeholders, pending a decision, or waiting for a file. Remove 
 | Sanjana Muley's current role (old site: Content Designer) and permission to reuse both team quotes and headshots | Shown as Content Designer, from the old site; Vishal Kumar shown as UX Lead, as on About (the old site said Product Designer) |
 | Our oath: the two images (`/wp-content/uploads/2026/04/Engagement-Approach-Image-scaled.webp`, the concrete wall, and `UXTeam-Oath-Img.webp`, the oath board) come from the current site's "Why agencies choose UXTeam" page. Check they exist at the same paths on the new site | Paths are set as on the current site |
 | How we hire: the four steps are a proposal | Shown without a placeholder at the owner's request; check with HR when convenient |
-| Why build your career here: six reasons written from approved company facts (no pay or benefits named). "From research to launch" replaced "One team, three countries" | Confirm with Chintan; add real benefits when HR shares them |
+| Why build your career here: six points, four from approved company facts plus Industry sessions and Recreation sessions from the old Life at UXTeam section (no pay or benefits named) | Confirm with Chintan; add real benefits when HR shares them |
 | Salient header in light mode for this page, as on About | Developer setting in WordPress |
 | The booking card ("Book a Discovery Call") is global, so it also shows on Careers | Decide whether Careers should end with the footer only, like Insights |
 

@@ -4,23 +4,22 @@
    HTML: src/pages/careers.html, wrapped in
          <div class="uxt-home uxt-careers">
    Scope: .uxt-careers
-   Reuses the homepage styles (Part C) for buttons and insight cards.
+   Reuses the homepage styles (Part C) for buttons and the hiring steps.
    This part only adds what is new on this page:
      1. Light hero, the same look as the About hero (Part R), so the
         Salient header stays in its light mode as on About, and an auto
         scrolling photo strip (the logo strip's uxt-marquee, Part C):
         wide and narrow items alternate, each photo at its own shape.
-     2. Life at UXTeam: three columns with soft tint icon tiles.
-     3. Why UXTeam: the page's Deep Navy band, six points with Peach line
-        icons, then three numbers.
-     4. Culture: centered title; a light values list left (icons and
+     2. Why UXTeam: the page's Deep Navy band, six points with Peach line
+        icons (Life at UXTeam merged in), then three numbers.
+     3. Culture: centered title; a light values list left (icons and
         hairlines, no boxes), two team quote cards with headshots right.
-     5. Our oath: the concrete wall photo from the current site's
+     4. Our oath: the concrete wall photo from the current site's
         engagement section, text left, the oath board image right.
-     6. How we hire: the page's Warm Glow band (as the About beliefs,
+     5. How we hire: the page's Warm Glow band (as the About beliefs,
         Part R), the homepage steps (Part C) in four columns with new
         64px step icons in the process icon style.
-     7. Open roles: split, intro left, one role card with a brief JD
+     6. Open roles: split, intro left, one role card with a brief JD
         right, then a Mist CTA band (LLM.md 13.9).
    Letter V: S is the shared part on main; T, U and X are taken by pages
    on other branches.
@@ -38,23 +37,6 @@
 .uxt-careers .uxt-heading > .uxt-p {
     max-width: 760px;
     margin: 6px auto 0 !important;
-}
-
-/* Line icon, Navy, no tile (docs/GRAPHICS.md 4.1) */
-.uxt-careers .uxt-careers-tile {
-    display: flex;
-    flex-shrink: 0;
-    color: var(--uxt-color-navy);
-}
-
-/* Soft tint tile, 56 x 56 (Life at UXTeam, on white only) */
-.uxt-careers .uxt-careers-tile-tint {
-    align-items: center;
-    justify-content: center;
-    width: 56px;
-    height: 56px;
-    border-radius: 8px;
-    background: linear-gradient(135deg, rgba(169, 251, 255, 0.55) 0%, rgba(254, 223, 186, 0.55) 100%);
 }
 
 /* ---------- 1. Hero (light, as the About hero) + photo strip ---------- */
@@ -148,26 +130,7 @@
     background: #f2f3f8;
 }
 
-/* ---------- 2. Life at UXTeam ---------- */
-.uxt-careers .uxt-careers-grow-grid {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 30px;
-}
-
-.uxt-careers .uxt-careers-grow-item {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 16px;
-}
-
-.uxt-careers .uxt-careers-grow-item .uxt-h3-sm {
-    margin-top: 8px !important;
-    color: var(--uxt-color-navy) !important;
-}
-
-/* ---------- 3. Why UXTeam (Deep Navy band) ---------- */
+/* ---------- 2. Why UXTeam (Deep Navy band) ---------- */
 .uxt-careers .uxt-careers-why {
     padding: 164px 0 167px;
     background: linear-gradient(180deg, #0d1315 0%, rgba(10, 27, 51, 0.9) 98.24%);
@@ -237,7 +200,7 @@
     color: var(--uxt-color-peach);
 }
 
-/* ---------- 4. Culture (values left, team voices right) ---------- */
+/* ---------- 3. Culture (values left, team voices right) ---------- */
 .uxt-careers .uxt-careers-culture-row {
     display: grid;
     grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
@@ -351,7 +314,7 @@
     display: none !important;
 }
 
-/* ---------- 7. Open roles (split, role cards) ---------- */
+/* ---------- 6. Open roles (split, role cards) ---------- */
 .uxt-careers .uxt-careers-jobs-row {
     display: grid;
     grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
@@ -499,7 +462,7 @@
     flex-shrink: 0;
 }
 
-/* ---------- 5. Our oath (concrete wall photo) ---------- */
+/* ---------- 4. Our oath (concrete wall photo) ---------- */
 .uxt-careers .uxt-careers-oath {
     background: linear-gradient(rgba(13, 19, 21, 0.35), rgba(13, 19, 21, 0.35)),
         url('/wp-content/uploads/2026/04/Engagement-Approach-Image-scaled.webp') center / cover no-repeat;
@@ -537,7 +500,7 @@
     margin: 0 0 0 auto !important;
 }
 
-/* ---------- 6. How we hire (Warm Glow) ---------- */
+/* ---------- 5. How we hire (Warm Glow) ---------- */
 .uxt-careers .uxt-careers-hire {
     background: radial-gradient(95.5% 100% at 50% 100%, #ffecbc 0%, #edfdff 42.8%, #ffffff 100%);
 }
@@ -596,9 +559,6 @@
     }
     .uxt-careers .uxt-careers-reel-stack {
         width: 198px;
-    }
-    .uxt-careers .uxt-careers-grow-grid {
-        gap: 24px;
     }
     .uxt-careers .uxt-careers-why {
         padding: 120px 0;
@@ -661,7 +621,6 @@
         width: 162px;
         gap: 12px;
     }
-    .uxt-careers .uxt-careers-grow-grid,
     .uxt-careers .uxt-careers-perks {
         grid-template-columns: 1fr;
         gap: 32px;
