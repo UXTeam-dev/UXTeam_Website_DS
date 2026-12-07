@@ -697,7 +697,7 @@
    This part only adds what is new on this page:
      1. Light hero, the same look as the Careers hero: a back link to
         the open roles, the title (H1 at H2 size, no eyebrow) and the intro on the
-        left with Apply Now on the right, then four Mist tiles with the
+        left with Apply Now on the right, then four white tiles with the
         role's key facts (icon, label, value). Figma: Test Pages, node
         3259:3723 ("Job page · Variation 1 · Editorial rows").
      2. Role details: one row per part of the job description, heading
@@ -764,7 +764,8 @@
     flex-shrink: 0;
 }
 
-/* Four key fact tiles (Mist) */
+/* Four key fact tiles: white cards with a 1px Steel border (LLM.md 8.5),
+   so they stand out on the tinted hero */
 .uxt-job .uxt-job-facts {
     display: grid;
     grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -781,8 +782,9 @@
     margin: 0 !important;
     padding: 32px !important;
     list-style: none !important;
+    border: 1px solid var(--uxt-color-border);
     border-radius: 8px;
-    background: #f2f3f8;
+    background: #ffffff;
 }
 
 .uxt-job .uxt-job-fact-icon {

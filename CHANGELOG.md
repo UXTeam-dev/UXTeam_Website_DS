@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.1.20 · 7 Dec 2026
+
+Job page key facts: the four tiles are now white with a 1px Steel border (the content card style, LLM.md 8.5) instead of Mist, so they stand out on the tinted hero. Figma frame 3259:3723 updated to match.
+
 ## 2.1.19 · 7 Dec 2026
 
 Job page: no eyebrows, at the owner's request. "Open role" above the H1 and "The role" above "About the role" are removed (also from the Figma frame, node 3259:3723). The check now allows an owner exception: a page with `<!-- check: no-eyebrow (…) -->` gets warnings instead of errors for missing eyebrows (`scripts/check.mjs`, docs/CSS-GUIDE.md 4.2). Only the job page uses it.
