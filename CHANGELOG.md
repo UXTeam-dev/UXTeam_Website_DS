@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.1.15 · 7 Dec 2026
+
+Careers hero photo strip: removed the team dinner photo, so the strip has eight photos. New order: industry session, festival evening, day out, studio, game break, event booth, then the stacked pickleball and Ganesh Chaturthi pair. Narrow and wide photos alternate except where the strip loops (the stack meets the industry session photo). Files are renumbered `careers-life-01.webp` to `-08.webp` in `assets/images/careers/` (grade unchanged); `-09.webp` is gone. Figma strip updated to match.
+
 ## 2.1.14 · 7 Dec 2026
 
 Careers hero photo strip: the nine graded photos are now in the repo at `assets/images/careers/careers-life-01.webp` to `-09.webp`. They are made at 2x straight from the original photos with the same grade as the Figma strip (Test Pages, component 3233:3705), WebP quality 88: 760px tall (05 and 06 are 486 x 364), 30 to 230 KB each. A 2x export from Figma was tried first but resampled and softened four of them, so it is not used. Upload them to `/wp-content/uploads/2026/12/` with the same names.
