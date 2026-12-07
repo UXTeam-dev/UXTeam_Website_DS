@@ -2,6 +2,15 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.1.2 · 7 Dec 2026
+
+Careers page, round 4:
+- Hero: more space between the button and the photo strip (120px). The strip now alternates narrow and wide items, and each photo shows at its own shape with no cropping: portraits and panoramas stand alone, and four landscape photos sit in stacked pairs as the narrow items.
+- Icons: no tint tiles any more, line icons only (Navy on light, Peach on the Deep Navy band), at 40px.
+- Our culture: title and intro centered on top. Left, seven value tiles with icons and a Mist "What we value" tile, matched to the height of the two quote cards on the right. Names and roles in Besley.
+- Removed the "What we believe" principles section.
+- Open roles: no department groups or divider lines, just the three role cards. How we hire now comes before Open roles.
+
 ## 2.1.1 · 7 Dec 2026
 
 Careers page, round 3:

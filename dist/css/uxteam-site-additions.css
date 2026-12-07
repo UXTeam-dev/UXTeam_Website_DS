@@ -63,16 +63,16 @@
    This part only adds what is new on this page:
      1. Light hero, the same look as the About hero (Part R), so the
         Salient header stays in its light mode as on About, and an auto
-        scrolling photo strip (the logo strip's uxt-marquee, Part C).
-     2. Life at UXTeam: three columns with a soft tint icon tile.
-     3. Why UXTeam: the page's Deep Navy band, six points with soft tint
-        icon tiles, then the numbers row.
-     4. Culture: as on the old career page, a statement and value tags
-        on the left, two team quote cards with photos on the right.
-     5. Principles: Warm Glow band (About beliefs, Part R), white cards.
-     6. Open roles: split, intro left, role groups right (<details>, no
-        script), then a Mist CTA band (LLM.md 13.9).
-     7. How we hire: four steps with tint icon tiles and a hairline.
+        scrolling photo strip (the logo strip's uxt-marquee, Part C):
+        wide and narrow items alternate, each photo at its own shape.
+     2. Life at UXTeam: three columns, line icons only.
+     3. Why UXTeam: the page's Deep Navy band, six points with Peach line
+        icons, then the numbers row.
+     4. Culture: centered title; value tiles left, two team quote cards
+        with headshots right, both columns the same height.
+     5. How we hire: four steps with line icons and a hairline.
+     6. Open roles: split, intro left, role cards right, then a Mist CTA
+        band (LLM.md 13.9).
    Letter V: S is the shared part on main; T, U and X are taken by pages
    on other branches.
    ===================================================================== */
@@ -91,16 +91,10 @@
     margin: 6px auto 0 !important;
 }
 
-/* Soft tint tile, 56 x 56, Navy line icon (docs/GRAPHICS.md 4.1) */
+/* Line icon, Navy, no tile (docs/GRAPHICS.md 4.1) */
 .uxt-careers .uxt-careers-tile {
     display: flex;
-    align-items: center;
-    justify-content: center;
     flex-shrink: 0;
-    width: 56px;
-    height: 56px;
-    border-radius: 8px;
-    background: linear-gradient(135deg, rgba(169, 251, 255, 0.55) 0%, rgba(254, 223, 186, 0.55) 100%);
     color: var(--uxt-color-navy);
 }
 
@@ -133,7 +127,7 @@
 }
 
 .uxt-careers .uxt-careers-reel {
-    margin-top: 80px;
+    margin-top: 120px;
     overflow: hidden;
 }
 
@@ -155,9 +149,9 @@
     list-style: none !important;
 }
 
+/* Each photo keeps its own shape: fixed height, width from the photo */
 .uxt-careers .uxt-careers-reel-item {
     flex-shrink: 0;
-    width: 320px;
     height: 380px;
     margin: 0 !important;
     padding: 0 !important;
@@ -169,11 +163,30 @@
 
 .uxt-careers .uxt-careers-reel-item img {
     display: block;
-    width: 100% !important;
+    width: auto !important;
     height: 100% !important;
     max-width: none !important;
     margin: 0 !important;
+}
+
+/* Narrow item: two landscape photos stacked */
+.uxt-careers .uxt-careers-reel-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    width: 236px;
+    border-radius: 0;
+    background: none;
+}
+
+.uxt-careers .uxt-careers-reel-stack img {
+    flex: 1;
+    min-height: 0;
+    width: 100% !important;
+    height: auto !important;
+    border-radius: 8px;
     object-fit: cover;
+    background: #f2f3f8;
 }
 
 /* ---------- 2. Life at UXTeam ---------- */
@@ -258,63 +271,74 @@
     color: #e4f0ff !important;
 }
 
-/* Icon tile on dark: the same soft tint tile as the light sections */
+/* Line icon on dark, Peach (LLM.md 8.2), no tile */
 .uxt-careers .uxt-careers-perk-icon {
     display: flex;
-    align-items: center;
-    justify-content: center;
-    width: 56px;
-    height: 56px;
-    margin-bottom: 8px;
-    border-radius: 8px;
-    background: linear-gradient(135deg, #a9fbff 0%, #fedfba 100%);
-    color: var(--uxt-color-navy);
+    margin-bottom: 4px;
+    color: var(--uxt-color-peach);
 }
 
-/* ---------- 4. Culture (statement and values, team voices) ---------- */
+/* ---------- 4. Culture (values left, team voices right) ---------- */
 .uxt-careers .uxt-careers-culture-row {
     display: grid;
-    grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
-    gap: 80px;
-    align-items: start;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 40px;
+    align-items: stretch;
 }
 
-.uxt-careers .uxt-careers-culture-intro .uxt-h2 {
-    margin: 16px 0 40px !important;
-}
-
-.uxt-careers .uxt-careers-culture-intro .uxt-accent {
-    display: block;
-    margin: 0 0 16px !important;
-    color: var(--uxt-color-navy) !important;
-}
-
-/* Value tags: not clickable, so radius 8 and Steel stroke, not a CTA pill */
-.uxt-careers .uxt-careers-chips {
-    display: flex;
-    flex-wrap: wrap;
+/* Value tiles: white cards, line icon top, name bottom. The first tile
+   is the Mist label tile; rows share the right column's height. */
+.uxt-careers .uxt-careers-values {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-auto-rows: 1fr;
     gap: 16px;
     margin: 0 !important;
     padding: 0 !important;
 }
 
-.uxt-careers .uxt-careers-chips li {
+.uxt-careers .uxt-careers-value {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 16px;
     margin: 0 !important;
-    padding: 10px 20px !important;
+    padding: 24px !important;
     list-style: none !important;
     background: #ffffff;
     border: 1px solid var(--uxt-color-border);
     border-radius: 8px;
+}
+
+.uxt-careers .uxt-careers-value .uxt-h3-sm {
+    margin: 0 !important;
+    color: var(--uxt-color-navy) !important;
+}
+
+.uxt-careers .uxt-careers-value-icon {
+    color: var(--uxt-color-navy);
+}
+
+.uxt-careers .uxt-careers-value-lead {
+    justify-content: flex-end;
+    gap: 6px;
+    background: #f2f3f8;
+    border-color: #f2f3f8;
+}
+
+.uxt-careers .uxt-careers-value-lead .uxt-h3 {
+    margin: 0 !important;
     color: var(--uxt-color-navy) !important;
 }
 
 .uxt-careers .uxt-careers-voices {
     display: flex;
     flex-direction: column;
-    gap: 40px;
+    gap: 16px;
 }
 
 .uxt-careers .uxt-careers-voice {
+    flex: 1;
     display: flex;
     flex-direction: column;
     gap: 24px;
@@ -347,7 +371,14 @@
     gap: 2px;
 }
 
+/* Name and role in Besley: the name as a small serif title */
 .uxt-careers .uxt-careers-voice-name .uxt-label {
+    font-family: var(--uxt-font-besley) !important;
+    font-weight: 600 !important;
+    font-size: 22px !important;
+    line-height: 1.3 !important;
+    letter-spacing: 0 !important;
+    text-transform: none !important;
     color: var(--uxt-color-navy) !important;
 }
 
@@ -365,33 +396,7 @@
     display: none !important;
 }
 
-/* ---------- 5. Principles (Warm Glow, white cards) ---------- */
-.uxt-careers .uxt-careers-principles {
-    background: radial-gradient(95.5% 100% at 50% 100%, #ffecbc 0%, #edfdff 42.8%, #ffffff 100%);
-}
-
-.uxt-careers .uxt-careers-principle-grid {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 30px;
-}
-
-.uxt-careers .uxt-careers-principle {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 16px;
-    padding: 40px 40px 44px;
-    background: #ffffff;
-    border: 1px solid var(--uxt-color-border);
-    border-radius: 8px;
-}
-
-.uxt-careers .uxt-careers-principle .uxt-h3 {
-    color: var(--uxt-color-navy) !important;
-}
-
-/* ---------- 6. Open roles (split) ---------- */
+/* ---------- 6. Open roles (split, role cards) ---------- */
 .uxt-careers .uxt-careers-jobs-row {
     display: grid;
     grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
@@ -434,57 +439,12 @@
     color: var(--uxt-color-border);
 }
 
-.uxt-careers .uxt-careers-depts {
-    border-top: 1px solid var(--uxt-color-border);
-}
-
-.uxt-careers .uxt-careers-dept {
-    border-bottom: 1px solid var(--uxt-color-border);
-}
-
-.uxt-careers .uxt-careers-dept-head {
-    display: flex;
-    align-items: center;
-    gap: 16px;
-    padding: 28px 0;
-    list-style: none;
-    cursor: pointer;
-}
-
-.uxt-careers .uxt-careers-dept-head::-webkit-details-marker {
-    display: none;
-}
-
-.uxt-careers .uxt-careers-dept-head .uxt-h3 {
-    color: var(--uxt-color-navy) !important;
-}
-
-.uxt-careers .uxt-careers-dept-head .uxt-accent {
-    opacity: 0.8;
-}
-
-.uxt-careers .uxt-careers-dept-caret {
-    flex-shrink: 0;
-    margin-left: auto;
-    color: var(--uxt-color-navy);
-    transition: transform 0.3s ease;
-}
-
-.uxt-careers .uxt-careers-dept[open] .uxt-careers-dept-caret {
-    transform: rotate(180deg);
-}
-
-.uxt-careers .uxt-careers-dept-head:focus-visible {
-    outline: 2px solid var(--uxt-color-navy);
-    outline-offset: 4px;
-}
-
 .uxt-careers .uxt-careers-job-list {
     display: flex;
     flex-direction: column;
     gap: 16px;
     margin: 0 !important;
-    padding: 0 0 32px !important;
+    padding: 0 !important;
 }
 
 .uxt-careers .uxt-careers-job {
@@ -540,7 +500,7 @@
     flex-shrink: 0;
 }
 
-/* ---------- 7. How we hire ---------- */
+/* ---------- 5. How we hire ---------- */
 .uxt-careers .uxt-careers-steps {
     position: relative;
     display: grid;
@@ -554,8 +514,8 @@
 .uxt-careers .uxt-careers-steps::before {
     content: '';
     position: absolute;
-    top: 28px;
-    left: 56px;
+    top: 20px;
+    left: 52px;
     right: 0;
     height: 1px;
     background: var(--uxt-color-border);
@@ -573,9 +533,11 @@
     list-style: none !important;
 }
 
+/* White behind the icon hides the hairline under it (white section) */
 .uxt-careers .uxt-careers-step .uxt-careers-tile {
     position: relative;
     margin-bottom: 12px;
+    background: #ffffff;
     box-shadow: 0 0 0 12px #ffffff;
 }
 
@@ -589,11 +551,13 @@
         padding-top: 72px;
     }
     .uxt-careers .uxt-careers-reel {
-        margin-top: 60px;
+        margin-top: 88px;
     }
     .uxt-careers .uxt-careers-reel-item {
-        width: 260px;
-        height: 310px;
+        height: 320px;
+    }
+    .uxt-careers .uxt-careers-reel-stack {
+        width: 198px;
     }
     .uxt-careers .uxt-careers-grow-grid {
         gap: 24px;
@@ -623,19 +587,12 @@
     }
     .uxt-careers .uxt-careers-culture-row {
         grid-template-columns: 1fr;
-        gap: 56px;
+        gap: 16px;
     }
-    .uxt-careers .uxt-careers-voices {
-        gap: 24px;
+    .uxt-careers .uxt-careers-values {
+        grid-auto-rows: auto;
     }
     .uxt-careers .uxt-careers-voice {
-        padding: 32px;
-    }
-    .uxt-careers .uxt-careers-principle-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 24px;
-    }
-    .uxt-careers .uxt-careers-principle {
         padding: 32px;
     }
     .uxt-careers .uxt-careers-jobs-row {
@@ -667,15 +624,21 @@
         padding-top: 60px;
     }
     .uxt-careers .uxt-careers-reel {
-        margin-top: 48px;
+        margin-top: 64px;
+    }
+    .uxt-careers .uxt-careers-reel-list {
+        gap: 12px;
+        padding-right: 12px !important;
     }
     .uxt-careers .uxt-careers-reel-item {
-        width: 220px;
         height: 260px;
+    }
+    .uxt-careers .uxt-careers-reel-stack {
+        width: 162px;
+        gap: 12px;
     }
     .uxt-careers .uxt-careers-grow-grid,
     .uxt-careers .uxt-careers-perks,
-    .uxt-careers .uxt-careers-principle-grid,
     .uxt-careers .uxt-careers-steps {
         grid-template-columns: 1fr;
         gap: 32px;
@@ -692,15 +655,17 @@
     .uxt-careers .uxt-careers-numbers {
         margin-top: 48px;
     }
-    .uxt-careers .uxt-careers-chips {
+    .uxt-careers .uxt-careers-values {
         gap: 12px;
     }
-    .uxt-careers .uxt-careers-voice,
-    .uxt-careers .uxt-careers-principle {
-        padding: 24px 20px;
+    .uxt-careers .uxt-careers-value {
+        padding: 20px !important;
     }
-    .uxt-careers .uxt-careers-dept-head {
-        padding: 24px 0;
+    .uxt-careers .uxt-careers-voice-name .uxt-label {
+        font-size: 20px !important;
+    }
+    .uxt-careers .uxt-careers-voice {
+        padding: 24px 20px;
     }
     .uxt-careers .uxt-careers-job {
         flex-direction: column;
