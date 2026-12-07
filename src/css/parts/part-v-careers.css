@@ -462,6 +462,15 @@
     box-shadow: inset 0 0 0 1px rgba(10, 27, 51, 0.25);
 }
 
+/* The card is narrow below 1280: one list under the other, so each
+   point stays within two lines */
+@media (max-width: 1280px) {
+    .uxt-careers .uxt-careers-role-cols {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+}
+
 /* CTA band: Mist panel, 30 heading, one line, Primary on the right */
 .uxt-careers .uxt-careers-band {
     display: flex;

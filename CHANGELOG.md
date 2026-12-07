@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.1.7 · 7 Dec 2026
+
+Careers page: shortened the UX/UI Design Intern points so each one in "What you'll do" and "What we look for" fits in two lines at most. Below 1280px the two lists stack, so the narrower card keeps every point within two lines.
+
 ## 2.1.6 · 7 Dec 2026
 
 Careers page: How we hire now uses the homepage How we work steps (Part C markup: `uxt-steps`, `uxt-step`, `uxt-step-icon`, black hairline connectors) in four columns, with four new 64px step icons drawn in the process icon style (Navy 1.5 outline, one G4 fill): `assets/icons/process/hire-apply.svg`, `hire-call.svg`, `hire-walkthrough.svg`, `hire-team.svg`. Step text follows the homepage pattern (number and label, one-line heading, one sentence). `scripts/build.mjs`: `@icon … set="process"` inlines the 64px step icons. Logged in `docs/GRAPHICS.md` section 3.
