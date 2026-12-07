@@ -2,6 +2,14 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.1.16 · 7 Dec 2026
+
+Careers open roles and a new job detail page:
+- The role card on Careers now shows only the title and an Apply Now button. Apply Now opens the role's own page.
+- New page `src/pages/ui-ux-design-intern.html` (URL `/careers/ui-ux-design-intern/`), with content taken from the UI/UX Design Intern job description document. It has a light hero (a link back to all open roles, eyebrow, H1, Apply Now) and a card with four key facts: location, employment type, duration and experience. Below that, one row per part of the description (heading left, content right), then an "Interested?" band with Apply Now. Apply Now emails career@ux.team with the role in the subject line.
+- House style changes to the document's text: "UI/UX" in the title, American spelling ("colors", "user-centered"), sentence case headings, no exclamation mark.
+- New PART Y (`src/css/parts/part-y-job.css`, scope `.uxt-job`), written for every job page: a new role copies the page and changes only the text. PART V drops the old role card list styles.
+
 ## 2.1.15 · 7 Dec 2026
 
 Careers hero photo strip: removed the team dinner photo, so the strip has eight photos. New order: industry session, festival evening, day out, studio, game break, event booth, then the stacked pickleball and Ganesh Chaturthi pair. Narrow and wide photos alternate except where the strip loops (the stack meets the industry session photo). Files are renumbered `careers-life-01.webp` to `-08.webp` in `assets/images/careers/` (grade unchanged); `-09.webp` is gone. Figma strip updated to match.

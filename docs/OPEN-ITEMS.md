@@ -26,6 +26,13 @@ Things that are placeholders, pending a decision, or waiting for a file. Remove 
 | Salient header in light mode for this page, as on About | Developer setting in WordPress |
 | The booking card ("Book a Discovery Call") is global, so it also shows on Careers | Decide whether Careers should end with the footer only, like Insights |
 
+## Job detail page (`src/pages/ui-ux-design-intern.html`)
+
+| Item | Status |
+|---|---|
+| Publish at `/careers/ui-ux-design-intern/` (the Careers Apply Now links there) and set the Salient header on the page to light mode, as on Careers | To do when the page is added in WordPress |
+| Location shows "Ahmedabad" only; the document gives no office address or work mode (on site, hybrid) | Confirm, then add if needed |
+
 ## Waiting for files
 
 | Item | Where it goes | Until then |

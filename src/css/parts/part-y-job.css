@@ -1,0 +1,263 @@
+/* =====================================================================
+   PART Y | JOB DETAIL PAGE  (no Figma frame yet; follows the Careers
+   page, PART V)
+   HTML: src/pages/ui-ux-design-intern.html, wrapped in
+         <div class="uxt-home uxt-job">
+   Scope: .uxt-job
+   Reuses the homepage styles (Part C) for buttons. Written for every job
+   page: a new role copies the page and changes only the text.
+   This part only adds what is new on this page:
+     1. Light hero, the same look as the Careers hero: a back link to
+        the open roles, eyebrow, H1, Apply Now, then a white card with
+        the role's four key facts (icon, label, value).
+     2. Role details: one row per part of the job description, heading
+        left and content right, hairlines between rows; lists use the
+        G4 dot of the Careers role card.
+     3. Apply band: Mist panel, as the Careers band.
+   Letter Y: S, T, U, V, W and X are taken by pages on this and other
+   branches.
+   ===================================================================== */
+
+/* ---------- 1. Hero (light) + key facts ---------- */
+.uxt-job .uxt-job-hero {
+    padding: 100px 0 0;
+    background: radial-gradient(95.5% 80% at 50% 0%, rgba(255, 236, 188, 0.5) 0%, #edfdff 58.4%, #ffffff 100%);
+}
+
+.uxt-job .uxt-job-hero-content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 24px;
+}
+
+/* Back link: a plain text link, not a button (the arrow moves on hover) */
+.uxt-job .uxt-job-back {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin: 0 0 16px !important;
+    font-weight: 600 !important;
+    color: var(--uxt-color-navy) !important;
+    text-decoration: none !important;
+}
+
+.uxt-job .uxt-job-back svg {
+    flex-shrink: 0;
+    transition: transform 0.2s ease;
+}
+
+.uxt-job .uxt-job-back:hover svg {
+    transform: translateX(-4px);
+}
+
+.uxt-job .uxt-job-hero-content .uxt-h1 {
+    color: var(--uxt-color-body) !important;
+}
+
+.uxt-job .uxt-job-hero-content .uxt-button {
+    margin-top: 8px;
+}
+
+.uxt-job .uxt-job-facts {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    margin: 64px 0 0 !important;
+    padding: 0 !important;
+    background: #ffffff;
+    border: 1px solid var(--uxt-color-border);
+    border-radius: 8px;
+}
+
+.uxt-job .uxt-job-fact {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+    margin: 0 !important;
+    padding: 32px !important;
+    list-style: none !important;
+    border-left: 1px solid rgba(172, 181, 194, 0.5);
+}
+
+.uxt-job .uxt-job-fact:first-child {
+    border-left: 0;
+}
+
+.uxt-job .uxt-job-fact-icon {
+    margin-bottom: 10px;
+    color: var(--uxt-color-navy);
+}
+
+.uxt-job .uxt-job-fact .uxt-label {
+    color: var(--uxt-color-body) !important;
+}
+
+.uxt-job .uxt-job-fact .uxt-p {
+    color: var(--uxt-color-navy) !important;
+}
+
+.uxt-job .uxt-job-fact .uxt-p-sm {
+    color: var(--uxt-color-body) !important;
+}
+
+/* ---------- 2. Role details ---------- */
+.uxt-job .uxt-job-row {
+    display: grid;
+    grid-template-columns: minmax(0, 4fr) minmax(0, 8fr);
+    gap: 80px;
+    padding: 56px 0;
+    border-top: 1px solid rgba(172, 181, 194, 0.5);
+}
+
+.uxt-job .uxt-job-row:first-child {
+    padding-top: 0;
+    border-top: 0;
+}
+
+.uxt-job .uxt-job-row-head {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+}
+
+.uxt-job .uxt-job-row-head .uxt-h2,
+.uxt-job .uxt-job-row-head .uxt-h3 {
+    margin: 0 !important;
+    color: var(--uxt-color-navy) !important;
+}
+
+.uxt-job .uxt-job-row-body {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    max-width: 760px;
+}
+
+.uxt-job .uxt-job-row-body > .uxt-p {
+    margin: 0 !important;
+}
+
+.uxt-job .uxt-job-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+.uxt-job .uxt-job-list li {
+    position: relative;
+    margin: 0 !important;
+    padding: 0 0 0 22px !important;
+    list-style: none !important;
+}
+
+/* G4 dot before each point, as on the Careers role card */
+.uxt-job .uxt-job-list li::before {
+    content: '';
+    position: absolute;
+    top: 0.7em;
+    left: 0;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #a9fbff 0%, #fedfba 100%);
+    box-shadow: inset 0 0 0 1px rgba(10, 27, 51, 0.25);
+}
+
+/* ---------- 3. Apply band (Mist, as the Careers band) ---------- */
+.uxt-job .uxt-job-band {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 32px;
+    margin-top: 56px;
+    padding: 48px 56px;
+    border-radius: 8px;
+    background: #f2f3f8;
+}
+
+.uxt-job .uxt-job-band-text {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    max-width: 680px;
+}
+
+.uxt-job .uxt-job-band .uxt-h3 {
+    color: var(--uxt-color-navy) !important;
+}
+
+.uxt-job .uxt-job-band .uxt-button {
+    flex-shrink: 0;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 1024px) {
+    .uxt-job .uxt-job-row {
+        gap: 48px;
+    }
+}
+
+@media (max-width: 999px) {
+    .uxt-job .uxt-job-hero {
+        padding: 72px 0 0;
+    }
+    .uxt-job .uxt-job-facts {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        margin-top: 48px !important;
+    }
+    .uxt-job .uxt-job-fact {
+        padding: 24px !important;
+    }
+    .uxt-job .uxt-job-fact:nth-child(3) {
+        border-left: 0;
+    }
+    .uxt-job .uxt-job-fact:nth-child(n+3) {
+        border-top: 1px solid rgba(172, 181, 194, 0.5);
+    }
+    .uxt-job .uxt-job-row {
+        grid-template-columns: 1fr;
+        gap: 24px;
+        padding: 48px 0;
+    }
+    .uxt-job .uxt-job-band {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 40px;
+    }
+}
+
+@media (max-width: 767px) {
+    .uxt-job .uxt-job-hero {
+        padding: 60px 0 0;
+    }
+    .uxt-job .uxt-job-hero-content {
+        gap: 20px;
+    }
+    .uxt-job .uxt-job-back {
+        margin-bottom: 8px;
+    }
+    .uxt-job .uxt-job-facts {
+        grid-template-columns: 1fr;
+        margin-top: 40px !important;
+    }
+    .uxt-job .uxt-job-fact {
+        padding: 20px 24px !important;
+        border-left: 0;
+    }
+    .uxt-job .uxt-job-fact:nth-child(n+2) {
+        border-top: 1px solid rgba(172, 181, 194, 0.5);
+    }
+    .uxt-job .uxt-job-row {
+        padding: 40px 0;
+    }
+    .uxt-job .uxt-job-list {
+        gap: 12px;
+    }
+    .uxt-job .uxt-job-band {
+        padding: 32px 24px;
+    }
+}

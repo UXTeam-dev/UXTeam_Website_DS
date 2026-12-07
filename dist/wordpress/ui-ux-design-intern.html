@@ -1,0 +1,171 @@
+<!-- ============================================================
+     UXTEAM: JOB DETAIL PAGE, UI/UX DESIGN INTERN  (no Figma frame yet;
+     follows the Careers page)
+     Paste into one Salient "Raw HTML" element (page body only).
+     Header, "Book a Discovery Call" and footer come from the global
+     sections, so they are not in this file.
+     Header: set the Salient header on this page to the same light mode
+     as the Careers and About pages (dark logo and nav on the light hero).
+     URL: /careers/ui-ux-design-intern/ (the Careers page's Apply Now
+     links here).
+     CSS: uxteam-site.css (Part C for buttons) + PART Y
+     (src/css/parts/part-y-job.css). PART Y is written for every job
+     page: a new role copies this file and changes only the text.
+     Content: the UI/UX Design Intern JD document, word for word, with
+     American spelling and sentence case headings.
+     ============================================================ -->
+<div class="uxt-home uxt-job">
+
+  <!-- ================= 1. HERO (light) + KEY FACTS ================= -->
+  <div class="uxt-full uxt-section uxt-job-hero">
+    <div class="uxt-container">
+      <div class="uxt-job-hero-content">
+        <a class="uxt-p uxt-job-back" href="/careers/#open-roles"><svg width="20" height="20" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M222,128a6,6,0,0,1-6,6H54.49l61.75,61.76a6,6,0,1,1-8.48,8.48l-72-72a6,6,0,0,1,0-8.48l72-72a6,6,0,0,1,8.48,8.48L54.49,122H216A6,6,0,0,1,222,128Z"/></svg>All open roles</a>
+        <p class="uxt-subheading underline-sky-blue">Open role</p>
+        <h1 class="uxt-h1">UI/UX Design Intern</h1>
+        <a href="mailto:career@ux.team?subject=Application%3A%20UI%2FUX%20Design%20Intern" class="uxt-button uxt-button-primary">
+  <span class="uxt-button-label">Apply Now</span>
+  <span class="uxt-button-circle">
+    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </span>
+</a>
+      </div>
+
+      <ul class="uxt-job-facts">
+        <li class="uxt-job-fact">
+          <svg class="uxt-job-fact-icon" width="24" height="24" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M128,66a38,38,0,1,0,38,38A38,38,0,0,0,128,66Zm0,64a26,26,0,1,1,26-26A26,26,0,0,1,128,130Zm0-112a86.1,86.1,0,0,0-86,86c0,30.91,14.34,63.74,41.47,94.94a252.32,252.32,0,0,0,41.09,38,6,6,0,0,0,6.88,0,252.32,252.32,0,0,0,41.09-38c27.13-31.2,41.47-64,41.47-94.94A86.1,86.1,0,0,0,128,18Zm0,206.51C113,212.93,54,163.62,54,104a74,74,0,0,1,148,0C202,163.62,143,212.93,128,224.51Z"/></svg>
+          <span class="uxt-label">Location</span>
+          <span class="uxt-p">Ahmedabad</span>
+        </li>
+        <li class="uxt-job-fact">
+          <svg class="uxt-job-fact-icon" width="24" height="24" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M106,112a6,6,0,0,1,6-6h32a6,6,0,0,1,0,12H112A6,6,0,0,1,106,112ZM230,72V200a14,14,0,0,1-14,14H40a14,14,0,0,1-14-14V72A14,14,0,0,1,40,58H82V48a22,22,0,0,1,22-22h48a22,22,0,0,1,22,22V58h42A14,14,0,0,1,230,72ZM94,58h68V48a10,10,0,0,0-10-10H104A10,10,0,0,0,94,48ZM38,72v42.79A186,186,0,0,0,128,138a185.91,185.91,0,0,0,90-23.22V72a2,2,0,0,0-2-2H40A2,2,0,0,0,38,72ZM218,200V128.37A198.12,198.12,0,0,1,128,150a198.05,198.05,0,0,1-90-21.62V200a2,2,0,0,0,2,2H216A2,2,0,0,0,218,200Z"/></svg>
+          <span class="uxt-label">Employment type</span>
+          <span class="uxt-p">Internship</span>
+        </li>
+        <li class="uxt-job-fact">
+          <svg class="uxt-job-fact-icon" width="24" height="24" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M208,34H182V24a6,6,0,0,0-12,0V34H86V24a6,6,0,0,0-12,0V34H48A14,14,0,0,0,34,48V208a14,14,0,0,0,14,14H208a14,14,0,0,0,14-14V48A14,14,0,0,0,208,34ZM48,46H74V56a6,6,0,0,0,12,0V46h84V56a6,6,0,0,0,12,0V46h26a2,2,0,0,1,2,2V82H46V48A2,2,0,0,1,48,46ZM208,210H48a2,2,0,0,1-2-2V94H210V208A2,2,0,0,1,208,210Zm-98-90v64a6,6,0,0,1-12,0V129.71l-7.32,3.66a6,6,0,1,1-5.36-10.74l16-8A6,6,0,0,1,110,120Zm59.57,29.25L148,178h20a6,6,0,0,1,0,12H136a6,6,0,0,1-4.8-9.6L160,142a10,10,0,1,0-16.65-11A6,6,0,1,1,133,125a22,22,0,1,1,36.62,24.26Z"/></svg>
+          <span class="uxt-label">Duration</span>
+          <span class="uxt-p">6 months</span>
+          <span class="uxt-p uxt-p-sm">Can be converted to 1.5 years of employment with UXTeam</span>
+        </li>
+        <li class="uxt-job-fact">
+          <svg class="uxt-job-fact-icon" width="24" height="24" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M225.9,58.31l-96-32a6,6,0,0,0-3.8,0l-96,32A6,6,0,0,0,26,64v80a6,6,0,0,0,12,0V72.32l38.68,12.9A62,62,0,0,0,99,174.75c-19.25,6.53-36,19.59-48,38A6,6,0,0,0,61,219.28C76.47,195.59,100.88,182,128,182s51.53,13.59,67,37.28A6,6,0,0,0,205,212.72c-12-18.38-28.73-31.44-48-38a62,62,0,0,0,22.27-89.53L225.9,69.69a6,6,0,0,0,0-11.38ZM178,120A50,50,0,1,1,88.63,89.2l37.47,12.49a6,6,0,0,0,3.8,0L167.37,89.2A49.78,49.78,0,0,1,178,120ZM128,89.68,51,64l77-25.68L205,64Z"/></svg>
+          <span class="uxt-label">Experience</span>
+          <span class="uxt-p">Fresher, 0 to 3 months</span>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- ================= 2. ROLE DETAILS (heading left, content right, hairlines between) ================= -->
+  <div class="uxt-full uxt-section">
+    <div class="uxt-container">
+
+      <div class="uxt-job-row">
+        <div class="uxt-job-row-head">
+          <p class="uxt-subheading underline-sky-blue">The role</p>
+          <h2 class="uxt-h2">About the role</h2>
+        </div>
+        <div class="uxt-job-row-body">
+          <p class="uxt-p">We are looking for a creative and curious UI/UX Design Intern who is passionate about building meaningful digital experiences.</p>
+          <p class="uxt-p">This is an opportunity for someone starting their career in UI/UX design to work on real-world projects, understand design challenges, and learn how to create user-friendly digital products.</p>
+          <p class="uxt-p">We are also interested in candidates who are curious about emerging AI tools and how they can be used to support research, ideation, and everyday design workflows.</p>
+        </div>
+      </div>
+
+      <div class="uxt-job-row">
+        <div class="uxt-job-row-head">
+          <h3 class="uxt-h3">What you'll be doing</h3>
+        </div>
+        <div class="uxt-job-row-body">
+          <ul class="uxt-job-list">
+            <li class="uxt-p">Assist in designing user interfaces for websites, mobile applications, and digital products.</li>
+            <li class="uxt-p">Create wireframes, user flows, mockups, and interactive prototypes.</li>
+            <li class="uxt-p">Work on layouts, visual elements, and design components while following established design principles.</li>
+            <li class="uxt-p">Understand user requirements and translate them into simple, intuitive design solutions.</li>
+            <li class="uxt-p">Collaborate with designers, developers, and other team members.</li>
+            <li class="uxt-p">Participate in design discussions, feedback sessions, and brainstorming activities.</li>
+            <li class="uxt-p">Explore AI-powered tools to support design research, generate ideas, and improve workflow efficiency.</li>
+            <li class="uxt-p">Stay updated with UI/UX trends, design practices, and emerging technologies.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="uxt-job-row">
+        <div class="uxt-job-row-head">
+          <h3 class="uxt-h3">What we're looking for</h3>
+        </div>
+        <div class="uxt-job-row-body">
+          <ul class="uxt-job-list">
+            <li class="uxt-p">Basic understanding of UI/UX design principles and fundamentals.</li>
+            <li class="uxt-p">Familiarity with Figma or similar design tools.</li>
+            <li class="uxt-p">Understanding of wireframing, prototyping, typography, colors, and layouts.</li>
+            <li class="uxt-p">A basic understanding of user-centered design and usability.</li>
+            <li class="uxt-p">Willingness to learn and experiment with new tools and technologies.</li>
+            <li class="uxt-p">Good visual sense, attention to detail, and problem-solving skills.</li>
+            <li class="uxt-p">Openness to feedback and the ability to work collaboratively.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="uxt-job-row">
+        <div class="uxt-job-row-head">
+          <h3 class="uxt-h3">AI and emerging tools</h3>
+        </div>
+        <div class="uxt-job-row-body">
+          <p class="uxt-p">You don't need to be an AI expert. However, familiarity with or curiosity about tools such as ChatGPT, Claude, or AI-assisted design tools is a plus.</p>
+          <p class="uxt-p">We encourage candidates who are interested in exploring how AI can assist with:</p>
+          <ul class="uxt-job-list">
+            <li class="uxt-p">Design ideation and brainstorming.</li>
+            <li class="uxt-p">Basic user research and information gathering.</li>
+            <li class="uxt-p">Exploring design alternatives and improving workflows.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="uxt-job-row">
+        <div class="uxt-job-row-head">
+          <h3 class="uxt-h3">What you'll gain</h3>
+        </div>
+        <div class="uxt-job-row-body">
+          <ul class="uxt-job-list">
+            <li class="uxt-p">Hands-on experience working on real-world design projects.</li>
+            <li class="uxt-p">Exposure to different industries, products, and design challenges.</li>
+            <li class="uxt-p">Mentorship and guidance from experienced designers.</li>
+            <li class="uxt-p">Understanding of how design decisions translate into actual digital experiences.</li>
+            <li class="uxt-p">Opportunities to explore modern design practices and AI-assisted workflows.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="uxt-job-row">
+        <div class="uxt-job-row-head">
+          <h3 class="uxt-h3">Who should apply</h3>
+        </div>
+        <div class="uxt-job-row-body">
+          <p class="uxt-p">Fresh graduates, design students, or aspiring UI/UX designers who are eager to learn, build their portfolios, and gain practical industry experience.</p>
+        </div>
+      </div>
+
+      <!-- ================= 3. APPLY BAND (Mist, as the Careers band) ================= -->
+      <div class="uxt-job-band">
+        <div class="uxt-job-band-text">
+          <h3 class="uxt-h3">Interested?</h3>
+          <p class="uxt-p uxt-p-sm">Share your resume and portfolio (academic projects, personal projects, or practice work are welcome). We would love to see what you've been working on.</p>
+        </div>
+        <a href="mailto:career@ux.team?subject=Application%3A%20UI%2FUX%20Design%20Intern" class="uxt-button uxt-button-primary">
+  <span class="uxt-button-label">Apply Now</span>
+  <span class="uxt-button-circle">
+    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </span>
+</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Book a Discovery Call and the footer come from the footer global section
+       (src/global/footer-global.html). -->
+
+</div>

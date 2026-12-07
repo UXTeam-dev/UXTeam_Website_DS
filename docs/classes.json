@@ -7,7 +7,8 @@
     "PART B",
     "PART C",
     "PART R",
-    "PART V (new)"
+    "PART V (new)",
+    "PART Y (new)"
    ],
    "scope": "global",
    "scopes": [],
@@ -15,6 +16,7 @@
    "usedIn": [
     "pages/careers.html",
     "pages/homepage.html",
+    "pages/ui-ux-design-intern.html",
     "pages/what-we-do.html",
     "partials/sections/hero.html",
     "starters/page.html"
@@ -28,7 +30,8 @@
     "PART E",
     "PART D",
     "PART R",
-    "PART V (new)"
+    "PART V (new)",
+    "PART Y (new)"
    ],
    "scope": "global",
    "scopes": [],
@@ -37,6 +40,7 @@
     "global/footer-global.html",
     "pages/careers.html",
     "pages/homepage.html",
+    "pages/ui-ux-design-intern.html",
     "pages/what-we-do.html",
     "partials/elements/heading-intro.html",
     "partials/elements/heading.html",
@@ -60,7 +64,8 @@
     "PART C",
     "PART M",
     "PART R",
-    "PART V (new)"
+    "PART V (new)",
+    "PART Y (new)"
    ],
    "scope": "global",
    "scopes": [],
@@ -68,6 +73,7 @@
    "usedIn": [
     "pages/careers.html",
     "pages/homepage.html",
+    "pages/ui-ux-design-intern.html",
     "pages/what-we-do.html",
     "partials/sections/approach-stats.html",
     "partials/sections/capabilities.html",
@@ -112,7 +118,8 @@
     "PART N",
     "PART P",
     "PART R",
-    "PART V (new)"
+    "PART V (new)",
+    "PART Y (new)"
    ],
    "scope": "global",
    "scopes": [],
@@ -120,6 +127,7 @@
    "usedIn": [
     "pages/careers.html",
     "pages/homepage.html",
+    "pages/ui-ux-design-intern.html",
     "pages/what-we-do.html",
     "partials/elements/faq-item-open.html",
     "partials/elements/faq-item.html",
@@ -144,14 +152,16 @@
    "sources": [
     "PART B",
     "PART E",
-    "PART V (new)"
+    "PART V (new)",
+    "PART Y (new)"
    ],
    "scope": "global",
    "scopes": [],
    "example": ".uxt-label",
    "usedIn": [
     "global/footer-global.html",
-    "pages/careers.html"
+    "pages/careers.html",
+    "pages/ui-ux-design-intern.html"
    ]
   },
   "uxt-accent": {
@@ -196,6 +206,7 @@
     "global/footer-global.html",
     "pages/careers.html",
     "pages/homepage.html",
+    "pages/ui-ux-design-intern.html",
     "pages/what-we-do.html",
     "partials/elements/heading-intro.html",
     "partials/elements/heading.html",
@@ -258,7 +269,8 @@
   "uxt-p-sm": {
    "kind": "styled",
    "sources": [
-    "PART B"
+    "PART B",
+    "PART Y (new)"
    ],
    "scope": "global",
    "scopes": [],
@@ -266,6 +278,7 @@
    "usedIn": [
     "pages/careers.html",
     "pages/homepage.html",
+    "pages/ui-ux-design-intern.html",
     "pages/what-we-do.html",
     "partials/elements/faq-item-open.html",
     "partials/elements/faq-item.html",
@@ -301,6 +314,7 @@
    "usedIn": [
     "pages/careers.html",
     "pages/homepage.html",
+    "pages/ui-ux-design-intern.html",
     "pages/what-we-do.html",
     "partials/sections/approach-stats.html",
     "partials/sections/capabilities.html",
@@ -376,6 +390,7 @@
     "global/footer-global.html",
     "pages/careers.html",
     "pages/homepage.html",
+    "pages/ui-ux-design-intern.html",
     "pages/what-we-do.html",
     "partials/sections/approach-stats.html",
     "partials/sections/capabilities.html",
@@ -408,6 +423,7 @@
    "usedIn": [
     "pages/careers.html",
     "pages/homepage.html",
+    "pages/ui-ux-design-intern.html",
     "pages/what-we-do.html",
     "starters/page.html"
    ]
@@ -424,6 +440,7 @@
     "global/footer-global.html",
     "pages/careers.html",
     "pages/homepage.html",
+    "pages/ui-ux-design-intern.html",
     "pages/what-we-do.html",
     "partials/sections/approach-stats.html",
     "partials/sections/capabilities.html",
@@ -462,6 +479,7 @@
     "global/footer-global.html",
     "pages/careers.html",
     "pages/homepage.html",
+    "pages/ui-ux-design-intern.html",
     "pages/what-we-do.html",
     "partials/sections/approach-stats.html",
     "partials/sections/capabilities.html",
@@ -600,7 +618,8 @@
     "PART G",
     "PART P",
     "PART R",
-    "PART V (new)"
+    "PART V (new)",
+    "PART Y (new)"
    ],
    "scope": "global",
    "scopes": [],
@@ -4276,62 +4295,6 @@
     "pages/careers.html"
    ]
   },
-  "uxt-careers-role-head": {
-   "kind": "styled",
-   "sources": [
-    "PART V (new)"
-   ],
-   "scope": ".uxt-careers",
-   "scopes": [
-    ".uxt-careers"
-   ],
-   "example": ".uxt-careers .uxt-careers-role-head",
-   "usedIn": [
-    "pages/careers.html"
-   ]
-  },
-  "uxt-careers-job-text": {
-   "kind": "styled",
-   "sources": [
-    "PART V (new)"
-   ],
-   "scope": ".uxt-careers",
-   "scopes": [
-    ".uxt-careers"
-   ],
-   "example": ".uxt-careers .uxt-careers-job-text",
-   "usedIn": [
-    "pages/careers.html"
-   ]
-  },
-  "uxt-careers-role-cols": {
-   "kind": "styled",
-   "sources": [
-    "PART V (new)"
-   ],
-   "scope": ".uxt-careers",
-   "scopes": [
-    ".uxt-careers"
-   ],
-   "example": ".uxt-careers .uxt-careers-role-cols",
-   "usedIn": [
-    "pages/careers.html"
-   ]
-  },
-  "uxt-careers-role-list": {
-   "kind": "styled",
-   "sources": [
-    "PART V (new)"
-   ],
-   "scope": ".uxt-careers",
-   "scopes": [
-    ".uxt-careers"
-   ],
-   "example": ".uxt-careers .uxt-careers-role-list",
-   "usedIn": [
-    "pages/careers.html"
-   ]
-  },
   "uxt-careers-band": {
    "kind": "styled",
    "sources": [
@@ -4428,6 +4391,184 @@
    "example": ".uxt-careers .uxt-careers-hire",
    "usedIn": [
     "pages/careers.html"
+   ]
+  },
+  "uxt-job": {
+   "kind": "styled",
+   "sources": [
+    "PART Y (new)"
+   ],
+   "scope": "global",
+   "scopes": [],
+   "example": ".uxt-job .uxt-job-hero",
+   "usedIn": [
+    "pages/ui-ux-design-intern.html"
+   ]
+  },
+  "uxt-job-hero": {
+   "kind": "styled",
+   "sources": [
+    "PART Y (new)"
+   ],
+   "scope": ".uxt-job",
+   "scopes": [
+    ".uxt-job"
+   ],
+   "example": ".uxt-job .uxt-job-hero",
+   "usedIn": [
+    "pages/ui-ux-design-intern.html"
+   ]
+  },
+  "uxt-job-hero-content": {
+   "kind": "styled",
+   "sources": [
+    "PART Y (new)"
+   ],
+   "scope": ".uxt-job",
+   "scopes": [
+    ".uxt-job"
+   ],
+   "example": ".uxt-job .uxt-job-hero-content",
+   "usedIn": [
+    "pages/ui-ux-design-intern.html"
+   ]
+  },
+  "uxt-job-back": {
+   "kind": "styled",
+   "sources": [
+    "PART Y (new)"
+   ],
+   "scope": ".uxt-job",
+   "scopes": [
+    ".uxt-job"
+   ],
+   "example": ".uxt-job .uxt-job-back",
+   "usedIn": [
+    "pages/ui-ux-design-intern.html"
+   ]
+  },
+  "uxt-job-facts": {
+   "kind": "styled",
+   "sources": [
+    "PART Y (new)"
+   ],
+   "scope": ".uxt-job",
+   "scopes": [
+    ".uxt-job"
+   ],
+   "example": ".uxt-job .uxt-job-facts",
+   "usedIn": [
+    "pages/ui-ux-design-intern.html"
+   ]
+  },
+  "uxt-job-fact": {
+   "kind": "styled",
+   "sources": [
+    "PART Y (new)"
+   ],
+   "scope": ".uxt-job",
+   "scopes": [
+    ".uxt-job"
+   ],
+   "example": ".uxt-job .uxt-job-fact",
+   "usedIn": [
+    "pages/ui-ux-design-intern.html"
+   ]
+  },
+  "uxt-job-fact-icon": {
+   "kind": "styled",
+   "sources": [
+    "PART Y (new)"
+   ],
+   "scope": ".uxt-job",
+   "scopes": [
+    ".uxt-job"
+   ],
+   "example": ".uxt-job .uxt-job-fact-icon",
+   "usedIn": []
+  },
+  "uxt-job-row": {
+   "kind": "styled",
+   "sources": [
+    "PART Y (new)"
+   ],
+   "scope": ".uxt-job",
+   "scopes": [
+    ".uxt-job"
+   ],
+   "example": ".uxt-job .uxt-job-row",
+   "usedIn": [
+    "pages/ui-ux-design-intern.html"
+   ]
+  },
+  "uxt-job-row-head": {
+   "kind": "styled",
+   "sources": [
+    "PART Y (new)"
+   ],
+   "scope": ".uxt-job",
+   "scopes": [
+    ".uxt-job"
+   ],
+   "example": ".uxt-job .uxt-job-row-head",
+   "usedIn": [
+    "pages/ui-ux-design-intern.html"
+   ]
+  },
+  "uxt-job-row-body": {
+   "kind": "styled",
+   "sources": [
+    "PART Y (new)"
+   ],
+   "scope": ".uxt-job",
+   "scopes": [
+    ".uxt-job"
+   ],
+   "example": ".uxt-job .uxt-job-row-body",
+   "usedIn": [
+    "pages/ui-ux-design-intern.html"
+   ]
+  },
+  "uxt-job-list": {
+   "kind": "styled",
+   "sources": [
+    "PART Y (new)"
+   ],
+   "scope": ".uxt-job",
+   "scopes": [
+    ".uxt-job"
+   ],
+   "example": ".uxt-job .uxt-job-list",
+   "usedIn": [
+    "pages/ui-ux-design-intern.html"
+   ]
+  },
+  "uxt-job-band": {
+   "kind": "styled",
+   "sources": [
+    "PART Y (new)"
+   ],
+   "scope": ".uxt-job",
+   "scopes": [
+    ".uxt-job"
+   ],
+   "example": ".uxt-job .uxt-job-band",
+   "usedIn": [
+    "pages/ui-ux-design-intern.html"
+   ]
+  },
+  "uxt-job-band-text": {
+   "kind": "styled",
+   "sources": [
+    "PART Y (new)"
+   ],
+   "scope": ".uxt-job",
+   "scopes": [
+    ".uxt-job"
+   ],
+   "example": ".uxt-job .uxt-job-band-text",
+   "usedIn": [
+    "pages/ui-ux-design-intern.html"
    ]
   },
   "uxt-insights": {
