@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.1.11 · 7 Dec 2026
+
+Careers hero: the intro's second sentence is now "Do work that gets used, measured and improved, with people who make you better."
+
 ## 2.1.10 · 7 Dec 2026
 
 Careers hero:
