@@ -10,6 +10,7 @@ Careers page, round 4:
 - Our culture: title and intro centered on top. Left, seven value tiles with icons and a Mist "What we value" tile, matched to the height of the two quote cards on the right. Names and roles in Besley.
 - Removed the "What we believe" principles section.
 - Open roles: no department groups or divider lines, just the three role cards. How we hire now comes before Open roles.
+- Why UXTeam numbers: removed "3 Countries"; the strip is now 8+, 450+ and 50+ in three columns (stacked on mobile).
 
 ## 2.1.1 · 7 Dec 2026
 

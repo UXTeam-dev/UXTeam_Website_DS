@@ -67,7 +67,7 @@
         wide and narrow items alternate, each photo at its own shape.
      2. Life at UXTeam: three columns, line icons only.
      3. Why UXTeam: the page's Deep Navy band, six points with Peach line
-        icons, then the numbers row.
+        icons, then three numbers.
      4. Culture: centered title; value tiles left, two team quote cards
         with headshots right, both columns the same height.
      5. How we hire: four steps with line icons and a hairline.
@@ -220,7 +220,7 @@
 
 .uxt-careers .uxt-careers-numbers {
     display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     margin-top: 80px;
     border-top: 1px solid rgba(255, 255, 255, 0.2);
     border-bottom: 1px solid rgba(255, 255, 255, 0.2);
@@ -565,17 +565,6 @@
     .uxt-careers .uxt-careers-why {
         padding: 120px 0;
     }
-    .uxt-careers .uxt-careers-numbers {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-    .uxt-careers .uxt-careers-number:nth-child(3) {
-        padding-left: 0;
-        border-left: 0;
-        border-top: 1px solid rgba(255, 255, 255, 0.2);
-    }
-    .uxt-careers .uxt-careers-number:nth-child(4) {
-        border-top: 1px solid rgba(255, 255, 255, 0.2);
-    }
     .uxt-careers .uxt-careers-number-value {
         font-size: 48px !important;
     }
@@ -646,8 +635,15 @@
     .uxt-careers .uxt-careers-why {
         padding: 80px 0;
     }
+    .uxt-careers .uxt-careers-numbers {
+        grid-template-columns: 1fr;
+    }
     .uxt-careers .uxt-careers-number {
-        padding: 24px 16px;
+        padding: 24px 0;
+    }
+    .uxt-careers .uxt-careers-number + .uxt-careers-number {
+        border-left: 0;
+        border-top: 1px solid rgba(255, 255, 255, 0.2);
     }
     .uxt-careers .uxt-careers-number-value {
         font-size: 40px !important;
