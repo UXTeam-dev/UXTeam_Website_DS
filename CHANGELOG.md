@@ -2,6 +2,13 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.1.10 · 7 Dec 2026
+
+Careers hero:
+- The H1 keeps "B2B teams grow" together, so "B2B" starts the second line (balanced lines on mobile).
+- The intro no longer lists India, the UAE and the USA (those are office locations; UXTeam works with clients worldwide). It now reads "a UX-led design studio for B2B teams around the world".
+- 120px of space between the photo strip and the Why UXTeam band (88px on tablet, 64px on mobile).
+
 ## 2.1.9 · 7 Dec 2026
 
 Careers page:

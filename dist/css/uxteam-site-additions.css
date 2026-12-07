@@ -96,7 +96,7 @@
 
 /* ---------- 1. Hero (light, as the About hero) + photo strip ---------- */
 .uxt-careers .uxt-careers-hero {
-    padding: 100px 0 0;
+    padding: 100px 0 120px;
     overflow: hidden;
     background: radial-gradient(95.5% 80% at 50% 0%, rgba(255, 236, 188, 0.5) 0%, #edfdff 58.4%, #ffffff 100%);
 }
@@ -605,6 +605,7 @@
 @media (max-width: 999px) {
     .uxt-careers .uxt-careers-hero {
         padding-top: 72px;
+        padding-bottom: 88px;
     }
     .uxt-careers .uxt-careers-reel {
         margin-top: 88px;
@@ -661,6 +662,11 @@
     }
     .uxt-careers .uxt-careers-hero {
         padding-top: 60px;
+        padding-bottom: 64px;
+    }
+    /* "B2B teams grow" stays together, so balance the lines above it */
+    .uxt-careers .uxt-careers-hero-content .uxt-h1 {
+        text-wrap: balance;
     }
     .uxt-careers .uxt-careers-reel {
         margin-top: 64px;
