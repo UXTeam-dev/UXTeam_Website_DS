@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.1.8 · 7 Dec 2026
+
+Careers page: new "Our oath" section after Our culture ("What we hold ourselves to"). The concrete wall photo and the UXTeam Oath board are the images from the current site's "How we approach every engagement" section (`/wp-content/uploads/2026/04/`). Text on the left, board on the right, stacked on tablet and mobile. The board image carries the full oath as its alt text. New rules in PART V (`uxt-careers-oath*`).
+
 ## 2.1.7 · 7 Dec 2026
 
 Careers page: shortened the UX/UI Design Intern points so each one in "What you'll do" and "What we look for" fits in two lines at most. Below 1280px the two lists stack, so the narrower card keeps every point within two lines.

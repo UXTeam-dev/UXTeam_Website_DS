@@ -70,10 +70,12 @@
         icons, then three numbers.
      4. Culture: centered title; a light values list left (icons and
         hairlines, no boxes), two team quote cards with headshots right.
-     5. How we hire: the page's Warm Glow band (as the About beliefs,
+     5. Our oath: the concrete wall photo from the current site's
+        engagement section, text left, the oath board image right.
+     6. How we hire: the page's Warm Glow band (as the About beliefs,
         Part R), the homepage steps (Part C) in four columns with new
         64px step icons in the process icon style.
-     6. Open roles: split, intro left, one role card with a brief JD
+     7. Open roles: split, intro left, one role card with a brief JD
         right, then a Mist CTA band (LLM.md 13.9).
    Letter V: S is the shared part on main; T, U and X are taken by pages
    on other branches.
@@ -404,7 +406,7 @@
     display: none !important;
 }
 
-/* ---------- 6. Open roles (split, role cards) ---------- */
+/* ---------- 7. Open roles (split, role cards) ---------- */
 .uxt-careers .uxt-careers-jobs-row {
     display: grid;
     grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
@@ -552,7 +554,45 @@
     flex-shrink: 0;
 }
 
-/* ---------- 5. How we hire (Warm Glow) ---------- */
+/* ---------- 5. Our oath (concrete wall photo) ---------- */
+.uxt-careers .uxt-careers-oath {
+    background: linear-gradient(rgba(13, 19, 21, 0.35), rgba(13, 19, 21, 0.35)),
+        url('/wp-content/uploads/2026/04/Engagement-Approach-Image-scaled.webp') center / cover no-repeat;
+    background-color: #0d1315;
+}
+
+.uxt-careers .uxt-careers-oath-row {
+    display: grid;
+    grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+    gap: 80px;
+    align-items: center;
+}
+
+.uxt-careers .uxt-careers-oath-text {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+}
+
+.uxt-careers .uxt-careers-oath-text .uxt-h2 {
+    margin: 0 !important;
+}
+
+.uxt-careers .uxt-careers-oath-text .uxt-p {
+    max-width: 480px;
+    color: #e4f0ff !important;
+}
+
+.uxt-careers .uxt-careers-oath-board img {
+    display: block;
+    width: 100% !important;
+    max-width: 600px !important;
+    height: auto !important;
+    margin: 0 0 0 auto !important;
+}
+
+/* ---------- 6. How we hire (Warm Glow) ---------- */
 .uxt-careers .uxt-careers-hire {
     background: radial-gradient(95.5% 100% at 50% 100%, #ffecbc 0%, #edfdff 42.8%, #ffffff 100%);
 }
@@ -630,6 +670,13 @@
     .uxt-careers .uxt-careers-culture-row {
         grid-template-columns: 1fr;
         gap: 48px;
+    }
+    .uxt-careers .uxt-careers-oath-row {
+        grid-template-columns: 1fr;
+        gap: 48px;
+    }
+    .uxt-careers .uxt-careers-oath-board img {
+        margin: 0 auto !important;
     }
     .uxt-careers .uxt-careers-voice {
         padding: 32px;
