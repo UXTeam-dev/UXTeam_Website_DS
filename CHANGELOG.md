@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.1.13 · 7 Dec 2026
+
+Careers hero photo strip: the photos no longer use `loading="lazy"` (now `decoding="async"`). In the moving strip the browser did not always notice a lazy photo coming into view, so the last photo showed as a blank grey box. The strip is in the hero, so loading it straight away is also right for speed.
+
 ## 2.1.12 · 7 Dec 2026
 
 Careers hero photo strip (Figma: Test Pages, "Careers · Hero photo strip", component 3233:3705):
