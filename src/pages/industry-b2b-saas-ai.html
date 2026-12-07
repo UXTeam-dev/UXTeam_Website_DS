@@ -8,15 +8,18 @@
      Header, "Book a Discovery Call" and footer come from the global
      sections, so they are not in this file.
      CSS: uxteam-site.css (Part B and the homepage Part C: hero, logo
-     strip, story cards, FAQ) + PART W (src/css/parts/part-w-sector.css).
-     Structure decided on the page's own merits (the copy doc is a content
-     reference): where products lose users and what we design for each
-     as one journey, published SaaS and AI stories, AI trust (four
-     principles), how we fit your team, why UXTeam, FAQ.
+     strip, approach columns, outcome cards, process, FAQ) + PART W
+     (src/css/parts/part-w-sector.css).
+     Structure (from the reference sections the client chose): where
+     products lose users as the homepage approach columns; what we design
+     as the What we do capability stack (styles moved into PART W, no
+     script: see docs/OPEN-ITEMS.md); AI trust; why UXTeam; two outcome
+     cards; how we work with the approved process; FAQ.
      The wrapper key "uxt-sector" is meant for every industry page.
-     No new images to upload: graphics are inline SVG; story logos are
-     already in the media library. One placeholder ([...]) stays until
-     Chintan confirms the AI proof (docs/OPEN-ITEMS.md).
+     No new images to upload: capability pictures, story logos and process
+     icons are already in the media library. Placeholders ([...]) stay
+     until Chintan confirms the AI proof and the two case cards' metrics
+     and screens (docs/OPEN-ITEMS.md).
      SEO (set in WordPress): title "B2B SaaS & AI UX Design Agency |
      UXTeam"; meta description "UXTeam designs B2B SaaS and AI products,
      websites, and AI interfaces that users adopt. UX audits, product
@@ -37,268 +40,247 @@
     <!-- @include partials/sections/logos.html -->
   </div>
 
-  <!-- ================= 2. WHERE PRODUCTS LOSE USERS, AND WHAT WE DESIGN FOR EACH (journey rows; UX audit band) ================= -->
-  <div class="uxt-full uxt-section uxt-sector-journey">
+  <!-- ================= 2. WHERE SAAS AND AI PRODUCTS LOSE USERS (the homepage approach columns, Part C; the page's Warm Glow band) ================= -->
+  <div class="uxt-full uxt-section uxt-approach">
     <div class="uxt-container">
-      <!-- @include partials/elements/heading-intro.html sub="The SaaS journey" title="Where SaaS and AI products lose&nbsp;users" intro="In B2B SaaS, the product is the demo, the onboarding, and the renewal. When the experience gets in the way, it shows up in your&nbsp;numbers." -->
+      <!-- @include partials/elements/heading-intro.html sub="Where users drop off" title="Where SaaS and AI products lose&nbsp;users" intro="In B2B SaaS, the product is the demo, the onboarding, and the renewal. When the experience gets in the way, it shows up in your&nbsp;numbers." -->
 
-      <div class="uxt-sector-journey-labels" aria-hidden="true">
-        <span class="uxt-accent uxt-accent-strong">Where users drop off</span>
-        <span class="uxt-accent uxt-accent-strong">What we design</span>
-      </div>
-      <ol class="uxt-sector-journey-list">
-        <li class="uxt-sector-journey-row">
-          <div class="uxt-sector-journey-problem">
-            <span class="uxt-accent">01 &middot; First visit</span>
-            <h3 class="uxt-h3-sm">A website that undersells the&nbsp;product</h3>
-            <p class="uxt-p uxt-p-sm">The product has grown, but the site still explains the version from two years ago.</p>
-          </div>
-          <span class="uxt-sector-journey-arrow" aria-hidden="true">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M4 12h15M14 7l5 5-5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          </span>
-          <!-- Link: What we do, Web and marketing design -->
-          <a href="/what-we-do/#cap-web-marketing-design" class="uxt-sector-journey-fix uxt-button-trigger">
-            <div class="uxt-sector-journey-art">
-              <svg xmlns="http://www.w3.org/2000/svg" width="200" height="140" viewBox="0 0 200 140" fill="none" aria-hidden="true" focusable="false">
-              <path d="M34 16H166C170.418 16 174 19.5817 174 24V116C174 120.418 170.418 124 166 124H34C29.5817 124 26 120.418 26 116V24C26 19.5817 29.5817 16 34 16Z" stroke="#0A1B33" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-              <path d="M26 32H174" stroke="#0A1B33" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-              <path d="M36 26C37.1046 26 38 25.1046 38 24C38 22.8954 37.1046 22 36 22C34.8954 22 34 22.8954 34 24C34 25.1046 34.8954 26 36 26Z" fill="#0A1B33"/>
-              <path d="M44 26C45.1046 26 46 25.1046 46 24C46 22.8954 45.1046 22 44 22C42.8954 22 42 22.8954 42 24C42 25.1046 42.8954 26 44 26Z" fill="#0A1B33"/>
-              <path d="M52 26C53.1046 26 54 25.1046 54 24C54 22.8954 53.1046 22 52 22C50.8954 22 50 22.8954 50 24C50 25.1046 50.8954 26 52 26Z" fill="#0A1B33"/>
-              <path d="M156 44H44C41.7909 44 40 45.7909 40 48V78C40 80.2091 41.7909 82 44 82H156C158.209 82 160 80.2091 160 78V48C160 45.7909 158.209 44 156 44Z" fill="url(#ux-spot-website-accent)" stroke="#0A1B33" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-              <path d="M52 56H116" stroke="#0A1B33" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-              <path d="M76 66H56C53.7909 66 52 67.7909 52 70C52 72.2091 53.7909 74 56 74H76C78.2091 74 80 72.2091 80 70C80 67.7909 78.2091 66 76 66Z" fill="#0A1B33"/>
-              <path d="M44 92H92C94.2091 92 96 93.7909 96 96V110C96 112.209 94.2091 114 92 114H44C41.7909 114 40 112.209 40 110V96C40 93.7909 41.7909 92 44 92Z" stroke="#0A1B33" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-              <path d="M108 92H156C158.209 92 160 93.7909 160 96V110C160 112.209 158.209 114 156 114H108C105.791 114 104 112.209 104 110V96C104 93.7909 105.791 92 108 92Z" stroke="#0A1B33" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-              <defs>
-              <linearGradient id="ux-spot-website-accent" x1="40" y1="44" x2="160" y2="82" gradientUnits="userSpaceOnUse">
-              <stop stop-color="#A9FBFF"/>
-              <stop offset="1" stop-color="#FEDFBA"/>
-              </linearGradient>
-              </defs>
-              </svg>
-            </div>
-            <div class="uxt-sector-journey-text">
-              <div class="uxt-sector-journey-title">
-                <h3 class="uxt-h3-sm">SaaS website&nbsp;design</h3>
-                <!-- @include partials/elements/button-icon.html -->
-              </div>
-              <p class="uxt-p uxt-p-sm">Marketing sites, product pages, pricing pages, and landing pages that explain complex products simply and turn visits into demos and trials.</p>
-            </div>
-          </a>
-        </li>
-        <li class="uxt-sector-journey-row">
-          <div class="uxt-sector-journey-problem">
-            <span class="uxt-accent">02 &middot; Trial</span>
-            <h3 class="uxt-h3-sm">Trials that don't&nbsp;convert</h3>
-            <p class="uxt-p uxt-p-sm">Users sign up, look around, and leave before they reach the moment that shows them the value.</p>
-          </div>
-          <span class="uxt-sector-journey-arrow" aria-hidden="true">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M4 12h15M14 7l5 5-5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          </span>
-          <!-- Link: What we do, Conversion optimization. Move to the Conversion optimization page when it is live -->
-          <a href="/what-we-do/#cap-cro" class="uxt-sector-journey-fix uxt-button-trigger">
-            <div class="uxt-sector-journey-art">
-              <svg xmlns="http://www.w3.org/2000/svg" width="200" height="140" viewBox="0 0 200 140" fill="none" aria-hidden="true" focusable="false">
-              <g transform="translate(-89 -24)">
-              <path d="M123 114H141C143.209 114 145 115.791 145 118V150C145 152.209 143.209 154 141 154H123C120.791 154 119 152.209 119 150V118C119 115.791 120.791 114 123 114Z" stroke="#0A1B33" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-              <path d="M165 94H183C185.209 94 187 95.7909 187 98V150C187 152.209 185.209 154 183 154H165C162.791 154 161 152.209 161 150V98C161 95.7909 162.791 94 165 94Z" stroke="#0A1B33" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-              <path d="M207 72H225C227.209 72 229 73.7909 229 76V150C229 152.209 227.209 154 225 154H207C204.791 154 203 152.209 203 150V76C203 73.7909 204.791 72 207 72Z" stroke="#0A1B33" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-              <path d="M267 44H249C246.791 44 245 45.7909 245 48V150C245 152.209 246.791 154 249 154H267C269.209 154 271 152.209 271 150V48C271 45.7909 269.209 44 267 44Z" fill="url(#ux-spot-cro-accent)"/>
-              <path d="M113 102L114.938 101.188M267 32L265.143 33M118.812 99.5625L122.688 97.9375M126.562 96.3125L130.438 94.6875M134.313 93.0625L138.188 91.4375M142.063 89.8125L145.938 88.1875M149.813 86.5625L153.688 84.9375M157.563 83.3125L161.438 81.6875M165.313 80.0625L169.188 78.4375M173.063 76.8125L175 76L177 75.2M181 73.6L185 72M189 70.4L193 68.8M197 67.2L201 65.6M205 64L209 62.4M213 60.8L215 60L216.857 59M220.571 57L224.286 55M228 53L231.714 51M235.429 49L239.143 47M242.857 45L246.571 43M250.286 41L254 39M257.714 37L261.429 35" stroke="#0A1B33" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-              </g>
-              <defs>
-              <linearGradient id="ux-spot-cro-accent" x1="245" y1="44" x2="294.249" y2="55.6406" gradientUnits="userSpaceOnUse">
-              <stop stop-color="#A9FBFF"/>
-              <stop offset="1" stop-color="#FEDFBA"/>
-              </linearGradient>
-              </defs>
-              </svg>
-            </div>
-            <div class="uxt-sector-journey-text">
-              <div class="uxt-sector-journey-title">
-                <h3 class="uxt-h3-sm">Conversion optimization</h3>
-                <!-- @include partials/elements/button-icon.html -->
-              </div>
-              <p class="uxt-p uxt-p-sm">Signup, trial-to-paid, and pricing page improvements, designed and tested against real metrics.</p>
-            </div>
-          </a>
-        </li>
-        <li class="uxt-sector-journey-row">
-          <div class="uxt-sector-journey-problem">
-            <span class="uxt-accent">03 &middot; Onboarding and daily use</span>
-            <h3 class="uxt-h3-sm">Onboarding that stalls</h3>
-            <p class="uxt-p uxt-p-sm">Setup takes too long, activation drops, and support tickets climb.</p>
-            <h3 class="uxt-h3-sm">Dashboards nobody acts&nbsp;on</h3>
-            <p class="uxt-p uxt-p-sm">The data is there, but users can't find what they need or decide what to do next.</p>
-          </div>
-          <span class="uxt-sector-journey-arrow" aria-hidden="true">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M4 12h15M14 7l5 5-5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          </span>
-          <!-- Link: What we do, Product and app design -->
-          <a href="/what-we-do/#cap-product-app-design" class="uxt-sector-journey-fix uxt-button-trigger">
-            <div class="uxt-sector-journey-art">
-              <svg xmlns="http://www.w3.org/2000/svg" width="200" height="140" viewBox="0 0 200 140" fill="none" aria-hidden="true" focusable="false">
-              <path d="M38 16H162C166.418 16 170 19.5817 170 24V116C170 120.418 166.418 124 162 124H38C33.5817 124 30 120.418 30 116V24C30 19.5817 33.5817 16 38 16Z" stroke="#0A1B33" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-              <path d="M62 16V124M40 36H52M40 48H52M40 60H52" stroke="#0A1B33" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-              <path d="M110 30H78C75.7909 30 74 31.7909 74 34V62C74 64.2091 75.7909 66 78 66H110C112.209 66 114 64.2091 114 62V34C114 31.7909 112.209 30 110 30Z" fill="url(#ux-spot-product-app-accent)" stroke="#0A1B33" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-              <path d="M124 30H154C156.209 30 158 31.7909 158 34V62C158 64.2091 156.209 66 154 66H124C121.791 66 120 64.2091 120 62V34C120 31.7909 121.791 30 124 30Z" stroke="#0A1B33" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-              <path d="M78 76H154C156.209 76 158 77.7909 158 80V108C158 110.209 156.209 112 154 112H78C75.7909 112 74 110.209 74 108V80C74 77.7909 75.7909 76 78 76Z" stroke="#0A1B33" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-              <path d="M82 102L84 100.75M150 89L148.167 88.75M88 98.25L92 95.75M96 93.25L98 92L99.75 92.625M103.25 93.875L106.75 95.125M110.25 96.375L112 97L114 95.625M118 92.875L122 90.125M126 87.375L128 86L129.833 86.25M133.5 86.75L137.167 87.25M140.833 87.75L144.5 88.25" stroke="#0A1B33" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-              <defs>
-              <linearGradient id="ux-spot-product-app-accent" x1="74" y1="30" x2="114" y2="66" gradientUnits="userSpaceOnUse">
-              <stop stop-color="#A9FBFF"/>
-              <stop offset="1" stop-color="#FEDFBA"/>
-              </linearGradient>
-              </defs>
-              </svg>
-            </div>
-            <div class="uxt-sector-journey-text">
-              <div class="uxt-sector-journey-title">
-                <h3 class="uxt-h3-sm">Product and app&nbsp;design</h3>
-                <!-- @include partials/elements/button-icon.html -->
-              </div>
-              <p class="uxt-p uxt-p-sm">Onboarding, dashboards, workflows, settings, and admin areas, designed around how your users actually work. For new products, redesigns, and new features that shouldn't add friction.</p>
-            </div>
-          </a>
-        </li>
-        <li class="uxt-sector-journey-row">
-          <div class="uxt-sector-journey-problem">
-            <span class="uxt-accent">04 &middot; AI features</span>
-            <h3 class="uxt-h3-sm">AI features users don't&nbsp;trust</h3>
-            <p class="uxt-p uxt-p-sm">If people can't see what the AI did or why, they ignore it or work around it.</p>
-          </div>
-          <span class="uxt-sector-journey-arrow" aria-hidden="true">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M4 12h15M14 7l5 5-5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          </span>
-          <!-- Link: What we do, AI design. Move to the AI agent experience page when it is live -->
-          <a href="/what-we-do/#cap-ai-design" class="uxt-sector-journey-fix uxt-button-trigger">
-            <div class="uxt-sector-journey-art">
-              <svg xmlns="http://www.w3.org/2000/svg" width="200" height="140" viewBox="0 0 200 140" fill="none" aria-hidden="true" focusable="false">
-              <path d="M100 70L50 40L70 112L100 70ZM100 70L150 34M100 70L146 106" stroke-width="1.5" stroke="#0A1B33"/>
-              <path d="M100 86C108.837 86 116 78.8366 116 70C116 61.1634 108.837 54 100 54C91.1634 54 84 61.1634 84 70C84 78.8366 91.1634 86 100 86Z" fill="url(#ux-spot-ai-product-accent)" stroke-width="1.5" stroke="#0A1B33"/>
-              <path d="M50 48C54.4183 48 58 44.4183 58 40C58 35.5817 54.4183 32 50 32C45.5817 32 42 35.5817 42 40C42 44.4183 45.5817 48 50 48Z" fill="#0A1B33"/>
-              <path d="M158 34C158 38.4183 154.418 42 150 42C145.582 42 142 38.4183 142 34C142 29.5817 145.582 26 150 26C154.418 26 158 29.5817 158 34Z" stroke-width="1.5" stroke="#0A1B33"/>
-              <path d="M78 112C78 116.418 74.4183 120 70 120C65.5817 120 62 116.418 62 112C62 107.582 65.5817 104 70 104C74.4183 104 78 107.582 78 112Z" stroke-width="1.5" stroke="#0A1B33"/>
-              <path d="M146 114C150.418 114 154 110.418 154 106C154 101.582 150.418 98 146 98C141.582 98 138 101.582 138 106C138 110.418 141.582 114 146 114Z" fill="#0A1B33"/>
-              <defs>
-              <linearGradient id="ux-spot-ai-product-accent" x1="84" y1="54" x2="116" y2="86" gradientUnits="userSpaceOnUse">
-              <stop stop-color="#A9FBFF"/>
-              <stop offset="1" stop-color="#FEDFBA"/>
-              </linearGradient>
-              </defs>
-              </svg>
-            </div>
-            <div class="uxt-sector-journey-text">
-              <div class="uxt-sector-journey-title">
-                <h3 class="uxt-h3-sm">AI product and interface&nbsp;design</h3>
-                <!-- @include partials/elements/button-icon.html -->
-              </div>
-              <p class="uxt-p uxt-p-sm">Copilots, agents, assistants, and AI-powered features that are clear about what they're doing, easy to steer, and honest about their limits.</p>
-            </div>
-          </a>
-        </li>
-        <li class="uxt-sector-journey-row">
-          <div class="uxt-sector-journey-problem">
-            <span class="uxt-accent">05 &middot; As you grow</span>
-            <h3 class="uxt-h3-sm">Feature bloat</h3>
-            <p class="uxt-p uxt-p-sm">Every release adds options, and the product gets harder to use with each one.</p>
-          </div>
-          <span class="uxt-sector-journey-arrow" aria-hidden="true">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M4 12h15M14 7l5 5-5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          </span>
-          <!-- Link: What we do, Design systems -->
-          <a href="/what-we-do/#cap-design-systems" class="uxt-sector-journey-fix uxt-button-trigger">
-            <div class="uxt-sector-journey-art">
-              <svg xmlns="http://www.w3.org/2000/svg" width="200" height="140" viewBox="0 0 200 140" fill="none" aria-hidden="true" focusable="false">
-              <g transform="translate(-89 -24)">
-              <path d="M161 40H141C137.686 40 135 42.6863 135 46V66C135 69.3137 137.686 72 141 72H161C164.314 72 167 69.3137 167 66V46C167 42.6863 164.314 40 161 40Z" fill="#0A1B33" stroke="#0A1B33" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-              <path d="M181 40H201C204.314 40 207 42.6863 207 46V66C207 69.3137 204.314 72 201 72H181C177.686 72 175 69.3137 175 66V46C175 42.6863 177.686 40 181 40Z" stroke="#0A1B33" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-              <path d="M241 40H221C217.686 40 215 42.6863 215 46V66C215 69.3137 217.686 72 221 72H241C244.314 72 247 69.3137 247 66V46C247 42.6863 244.314 40 241 40Z" fill="#0A1B33" stroke="#0A1B33" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-              <path d="M141 80H161C164.314 80 167 82.6863 167 86V106C167 109.314 164.314 112 161 112H141C137.686 112 135 109.314 135 106V86C135 82.6863 137.686 80 141 80Z" stroke="#0A1B33" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-              <path d="M201 80H181C177.686 80 175 82.6863 175 86V106C175 109.314 177.686 112 181 112H201C204.314 112 207 109.314 207 106V86C207 82.6863 204.314 80 201 80Z" fill="url(#ux-spot-design-systems-accent)" stroke="#0A1B33" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-              <path d="M221 80H241C244.314 80 247 82.6863 247 86V106C247 109.314 244.314 112 241 112H221C217.686 112 215 109.314 215 106V86C215 82.6863 217.686 80 221 80Z" stroke="#0A1B33" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-              <path d="M161 120H141C137.686 120 135 122.686 135 126V146C135 149.314 137.686 152 141 152H161C164.314 152 167 149.314 167 146V126C167 122.686 164.314 120 161 120Z" fill="#0A1B33" stroke="#0A1B33" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-              <path d="M181 120H201C204.314 120 207 122.686 207 126V146C207 149.314 204.314 152 201 152H181C177.686 152 175 149.314 175 146V126C175 122.686 177.686 120 181 120Z" stroke="#0A1B33" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-              <path d="M241 120H221C217.686 120 215 122.686 215 126V146C215 149.314 217.686 152 221 152H241C244.314 152 247 149.314 247 146V126C247 122.686 244.314 120 241 120Z" fill="#0A1B33" stroke="#0A1B33" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-              </g>
-              <defs>
-              <linearGradient id="ux-spot-design-systems-accent" x1="175" y1="80" x2="207" y2="112" gradientUnits="userSpaceOnUse">
-              <stop stop-color="#A9FBFF"/>
-              <stop offset="1" stop-color="#FEDFBA"/>
-              </linearGradient>
-              </defs>
-              </svg>
-            </div>
-            <div class="uxt-sector-journey-text">
-              <div class="uxt-sector-journey-title">
-                <h3 class="uxt-h3-sm">Design systems</h3>
-                <!-- @include partials/elements/button-icon.html -->
-              </div>
-              <p class="uxt-p uxt-p-sm">Component libraries and design tokens that keep a growing product consistent and help your engineers ship faster.</p>
-            </div>
-          </a>
-        </li>
-      </ol>
-
-      <!-- UX audit: the entry point (LLM.md 2.4), as the section's closing band (LLM.md 13.9) -->
-      <div class="uxt-sector-audit">
-        <div class="uxt-sector-journey-art">
-          <svg xmlns="http://www.w3.org/2000/svg" width="200" height="140" viewBox="0 0 200 140" fill="none" aria-hidden="true" focusable="false">
-          <path d="M58 16H118C121.314 16 124 18.6863 124 22V106C124 109.314 121.314 112 118 112H58C54.6863 112 52 109.314 52 106V22C52 18.6863 54.6863 16 58 16Z" stroke="#0A1B33" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-          <path d="M64 36H110M64 50H100M64 64H104" stroke="#0A1B33" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-          <path d="M124 111C138.912 111 151 98.9117 151 84C151 69.0883 138.912 57 124 57C109.088 57 97 69.0883 97 84C97 98.9117 109.088 111 124 111Z" fill="url(#ux-spot-ux-audit-accent)" stroke="#0A1B33" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-          <path d="M143.5 103.5L161 121" stroke="#0A1B33" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-          <defs>
-          <linearGradient id="ux-spot-ux-audit-accent" x1="97" y1="57" x2="151" y2="111" gradientUnits="userSpaceOnUse">
-          <stop stop-color="#A9FBFF"/>
-          <stop offset="1" stop-color="#FEDFBA"/>
-          </linearGradient>
-          </defs>
-          </svg>
+      <div class="uxt-approach-grid">
+        <div class="uxt-approach-item">
+          <span class="uxt-accent uxt-accent-strong">Trial</span>
+          <h3 class="uxt-h3">Trials that don't&nbsp;convert</h3>
+          <p class="uxt-p">Users sign up, look around, and leave before they reach the moment that shows them the value.</p>
         </div>
-        <div class="uxt-sector-audit-text">
-          <span class="uxt-accent">Start here</span>
-          <h3 class="uxt-h3">UX audit for&nbsp;SaaS</h3>
-          <p class="uxt-p uxt-p-sm">Find where trials, onboarding, and key workflows lose users, then fix them in the right order. You get a prioritized plan tied to activation, conversion, and retention.</p>
+        <div class="uxt-approach-item">
+          <span class="uxt-accent uxt-accent-strong">Onboarding</span>
+          <h3 class="uxt-h3">Onboarding that&nbsp;stalls</h3>
+          <p class="uxt-p">Setup takes too long, activation drops, and support tickets climb.</p>
         </div>
-        <div>
-          <!-- Link: What we do, UX audit. Move to the UXAudit page when it is live -->
-          <!-- @include partials/elements/button.html type="primary" label="See How the UX Audit Works" href="/what-we-do/#cap-ux-audit" -->
+        <div class="uxt-approach-item">
+          <span class="uxt-accent uxt-accent-strong">Every release</span>
+          <h3 class="uxt-h3">Feature&nbsp;bloat</h3>
+          <p class="uxt-p">Every release adds options, and the product gets harder to use with each one.</p>
+        </div>
+        <div class="uxt-approach-item">
+          <span class="uxt-accent uxt-accent-strong">Daily use</span>
+          <h3 class="uxt-h3">Dashboards nobody acts&nbsp;on</h3>
+          <p class="uxt-p">The data is there, but users can't find what they need or decide what to do next.</p>
+        </div>
+        <div class="uxt-approach-item">
+          <span class="uxt-accent uxt-accent-strong">AI features</span>
+          <h3 class="uxt-h3">AI features users don't&nbsp;trust</h3>
+          <p class="uxt-p">If people can't see what the AI did or why, they ignore it or work around it.</p>
+        </div>
+        <div class="uxt-approach-item">
+          <span class="uxt-accent uxt-accent-strong">Your website</span>
+          <h3 class="uxt-h3">A website that undersells the&nbsp;product</h3>
+          <p class="uxt-p">The product has grown, but the site still explains the version from two years ago.</p>
         </div>
       </div>
     </div>
   </div>
 
-  <!-- ================= 3. SAAS AND AI STORIES (published success stories, the homepage story cards, Part C) ================= -->
-  <!-- The copy doc's outcome cards ("Work that moved the numbers") come back when Chintan picks SaaS case studies with approved metrics. -->
-  <div class="uxt-full uxt-section uxt-stories">
+  <!-- ================= 3. WHAT WE DESIGN FOR SAAS AND AI COMPANIES (the What we do capability stack: sticky tabs + stacked cards).
+       The styles of PART M, N, P and Q are moved into PART W for .uxt-sector (CSS-GUIDE 3.3). The What we do
+       script only runs inside .uxt-wwd and a page may not add its own (CSS-GUIDE 4.6), so here the tabs are
+       anchor links and the stacking is CSS only (docs/OPEN-ITEMS.md). ================= -->
+  <div class="uxt-full uxt-section uxt-sector-cap">
     <div class="uxt-container">
-      <!-- @include partials/elements/heading.html sub="Success stories" title="SaaS and AI products we've helped&nbsp;design" -->
+      <!-- @include partials/elements/heading-intro.html sub="What we design" title="What we design for SaaS and AI&nbsp;companies" intro="One team across your product, your website, and your AI features, so the experience feels consistent from the first visit to the hundredth&nbsp;login." -->
 
-      <div class="uxt-story-grid">
-        <a href="/success-story/product-design-partnership-for-fast-growing-experience-management-platform/" class="uxt-story-card uxt-story-link" aria-label="Read story">
-          <img class="uxt-story-card-logo uxt-logo-wide" src="/wp-content/uploads/2026/09/Qwary-featured-logo.png" alt="Qwary">
-          <h3 class="uxt-h3">Product Design Partnership for Fast-Growing Experience Management Platform</h3>
-          <span class="uxt-accent">SaaS Product Company<br>Virginia &middot; US</span>
-          <!-- @include partials/elements/button-in-card.html label="Read Story" -->
-        </a>
-        <a href="/success-story/ux-partnership-with-a-legal-services-platform-to-improve-onboarding-and-retention/" class="uxt-story-card uxt-story-link" aria-label="Read story">
-          <img class="uxt-story-card-logo uxt-logo-wide" src="/wp-content/uploads/2026/09/MTT-featured-logo.png" alt="My Traffic Tickets">
-          <h3 class="uxt-h3">UX Partnership with a Legal Services Platform to Improve Onboarding and Retention</h3>
-          <span class="uxt-accent">Legal Services Technology Platform<br>Texas &middot; US</span>
-          <!-- @include partials/elements/button-in-card.html label="Read Story" -->
-        </a>
-        <a href="/success-story/helping-modernize-a-complex-contact-center-solution-through-ux-design/" class="uxt-story-card uxt-story-link" aria-label="Read story">
-          <img class="uxt-story-card-logo uxt-logo-wide" src="/wp-content/uploads/2026/09/Elision-featured-logo.png" alt="Elision">
-          <h3 class="uxt-h3">Helping Modernize a Complex Contact Center Solution Through UX Design</h3>
-          <span class="uxt-accent">Contact Center Software<br>Ahmedabad &middot; India</span>
-          <!-- @include partials/elements/button-in-card.html label="Read Story" -->
-        </a>
+      <div class="uxt-cap-sticky-area">
+      <div class="uxt-cap-tabs">
+        <nav class="uxt-cap-rail" aria-label="What we design">
+          <a class="uxt-cap-tab" href="#saas-ux-audit">UX Audit</a>
+          <a class="uxt-cap-tab" href="#saas-product-design">Product &amp; App Design</a>
+          <a class="uxt-cap-tab" href="#saas-website-design">SaaS Websites</a>
+          <a class="uxt-cap-tab" href="#saas-design-systems">Design Systems</a>
+          <a class="uxt-cap-tab" href="#saas-cro">Conversion Optimization</a>
+          <a class="uxt-cap-tab" href="#saas-ai-design">AI Design</a>
+        </nav>
+      </div>
+
+      <div class="uxt-cap-stack">
+        <div class="uxt-cap-anchor" id="saas-ux-audit" aria-hidden="true"></div>
+        <article class="uxt-cap-card">
+          <div class="uxt-cap-inner">
+            <div class="uxt-cap-text">
+              <div class="uxt-cap-main">
+                <h3 class="uxt-h3 uxt-cap-title">UX Audit for SaaS</h3>
+                <p class="uxt-p uxt-p-sm">Find where trials, onboarding, and key workflows lose users, then fix them in the right order.</p>
+                <ul class="uxt-cap-points">
+                  <li><svg class="uxt-cap-bullet" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="uxt-p">Trial and signup flows</span></li>
+                  <li><svg class="uxt-cap-bullet" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="uxt-p">Onboarding and activation</span></li>
+                  <li><svg class="uxt-cap-bullet" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="uxt-p">Key workflows</span></li>
+                  <li><svg class="uxt-cap-bullet" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="uxt-p">A prioritized plan tied to activation, conversion, and retention</span></li>
+                </ul>
+              </div>
+              <div class="uxt-cap-ctas">
+                <!-- @include partials/elements/button.html type="secondary" label="See How the UX Audit Works" href="/what-we-do/#cap-ux-audit" -->
+              </div>
+            </div>
+            <div class="uxt-cap-visual">
+              <picture>
+                <!-- Tablet only: wide image 1024 x 517 (What we do image, already in the media library) -->
+                <source media="(min-width: 768px) and (max-width: 1024px)" srcset="/wp-content/uploads/2026/11/ux-audit-tablet.webp" width="1024" height="517">
+                <!-- Desktop and mobile: square image 518 x 518 -->
+                <img src="/wp-content/uploads/2026/11/ux-audit-square.webp" alt="UX Audit for SaaS by UXTeam" width="518" height="518" loading="lazy">
+              </picture>
+            </div>
+          </div>
+        </article>
+
+        <div class="uxt-cap-anchor" id="saas-product-design" aria-hidden="true"></div>
+        <article class="uxt-cap-card">
+          <div class="uxt-cap-inner">
+            <div class="uxt-cap-text has-fit">
+              <div class="uxt-cap-main">
+                <h3 class="uxt-h3 uxt-cap-title">Product &amp; App Design</h3>
+                <p class="uxt-p uxt-p-sm">Designed around how your users actually work, for new products, redesigns, and new features.</p>
+                <ul class="uxt-cap-points">
+                  <li><svg class="uxt-cap-bullet" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="uxt-p">Onboarding</span></li>
+                  <li><svg class="uxt-cap-bullet" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="uxt-p">Dashboards</span></li>
+                  <li><svg class="uxt-cap-bullet" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="uxt-p">Workflows</span></li>
+                  <li><svg class="uxt-cap-bullet" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="uxt-p">Settings and admin areas</span></li>
+                </ul>
+              </div>
+              <div class="uxt-cap-fit">
+                <p class="uxt-accent">Where it fits:</p>
+                <p class="uxt-p uxt-p-xs">New products, redesigns, and new features that shouldn't add friction.</p>
+              </div>
+            </div>
+            <div class="uxt-cap-visual">
+              <picture>
+                <!-- Tablet only: wide image 1024 x 517 (What we do image, already in the media library) -->
+                <source media="(min-width: 768px) and (max-width: 1024px)" srcset="/wp-content/uploads/2026/11/product-app-design-tablet.webp" width="1024" height="517">
+                <!-- Desktop and mobile: square image 518 x 518 -->
+                <img src="/wp-content/uploads/2026/11/product-app-design-square.webp" alt="Product &amp; App Design work by UXTeam" width="518" height="518" loading="lazy">
+              </picture>
+            </div>
+          </div>
+        </article>
+
+        <div class="uxt-cap-anchor" id="saas-website-design" aria-hidden="true"></div>
+        <article class="uxt-cap-card">
+          <div class="uxt-cap-inner">
+            <div class="uxt-cap-text has-fit">
+              <div class="uxt-cap-main">
+                <h3 class="uxt-h3 uxt-cap-title">SaaS Website Design</h3>
+                <p class="uxt-p uxt-p-sm">Sites that explain complex products simply and turn visits into demos and trials.</p>
+                <ul class="uxt-cap-points">
+                  <li><svg class="uxt-cap-bullet" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="uxt-p">Marketing sites</span></li>
+                  <li><svg class="uxt-cap-bullet" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="uxt-p">Product pages</span></li>
+                  <li><svg class="uxt-cap-bullet" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="uxt-p">Pricing pages</span></li>
+                  <li><svg class="uxt-cap-bullet" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="uxt-p">Landing pages</span></li>
+                </ul>
+              </div>
+              <div class="uxt-cap-fit">
+                <p class="uxt-accent">Where it fits:</p>
+                <p class="uxt-p uxt-p-xs">Products that have grown past what the site still explains.</p>
+              </div>
+            </div>
+            <div class="uxt-cap-visual">
+              <picture>
+                <!-- Tablet only: wide image 1024 x 517 (What we do image, already in the media library) -->
+                <source media="(min-width: 768px) and (max-width: 1024px)" srcset="/wp-content/uploads/2026/11/web-marketing-design-tablet.webp" width="1024" height="517">
+                <!-- Desktop and mobile: square image 518 x 518 -->
+                <img src="/wp-content/uploads/2026/11/web-marketing-design-square.webp" alt="SaaS Website Design work by UXTeam" width="518" height="518" loading="lazy">
+              </picture>
+            </div>
+          </div>
+        </article>
+
+        <div class="uxt-cap-anchor" id="saas-design-systems" aria-hidden="true"></div>
+        <article class="uxt-cap-card">
+          <div class="uxt-cap-inner">
+            <div class="uxt-cap-text has-fit">
+              <div class="uxt-cap-main">
+                <h3 class="uxt-h3 uxt-cap-title">Design Systems</h3>
+                <p class="uxt-p uxt-p-sm">Keep a growing product consistent and help your engineers ship faster.</p>
+                <ul class="uxt-cap-points">
+                  <li><svg class="uxt-cap-bullet" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="uxt-p">Component libraries</span></li>
+                  <li><svg class="uxt-cap-bullet" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="uxt-p">Design tokens</span></li>
+                  <li><svg class="uxt-cap-bullet" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="uxt-p">Documented components</span></li>
+                  <li><svg class="uxt-cap-bullet" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="uxt-p">Developer-ready handoff</span></li>
+                </ul>
+              </div>
+              <div class="uxt-cap-fit">
+                <p class="uxt-accent">Where it fits:</p>
+                <p class="uxt-p uxt-p-xs">Growing products where more teams and engineers touch the design.</p>
+              </div>
+            </div>
+            <div class="uxt-cap-visual">
+              <picture>
+                <!-- Tablet only: wide image 1024 x 517 (What we do image, already in the media library) -->
+                <source media="(min-width: 768px) and (max-width: 1024px)" srcset="/wp-content/uploads/2026/11/design-systems-tablet.webp" width="1024" height="517">
+                <!-- Desktop and mobile: square image 518 x 518 -->
+                <img src="/wp-content/uploads/2026/11/design-systems-square.webp" alt="Design Systems work by UXTeam" width="518" height="518" loading="lazy">
+              </picture>
+            </div>
+          </div>
+        </article>
+
+        <div class="uxt-cap-anchor" id="saas-cro" aria-hidden="true"></div>
+        <article class="uxt-cap-card">
+          <div class="uxt-cap-inner">
+            <div class="uxt-cap-text">
+              <div class="uxt-cap-main">
+                <h3 class="uxt-h3 uxt-cap-title">Conversion Optimization</h3>
+                <p class="uxt-p uxt-p-sm">Improvements designed and tested against real metrics.</p>
+                <ul class="uxt-cap-points">
+                  <li><svg class="uxt-cap-bullet" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="uxt-p">Signup flows</span></li>
+                  <li><svg class="uxt-cap-bullet" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="uxt-p">Trial-to-paid conversion</span></li>
+                  <li><svg class="uxt-cap-bullet" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="uxt-p">Pricing pages</span></li>
+                  <li><svg class="uxt-cap-bullet" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="uxt-p">Tests against real metrics</span></li>
+                </ul>
+              </div>
+              <div class="uxt-cap-ctas">
+                <!-- @include partials/elements/button.html type="secondary" label="See How Conversion Optimization Works" href="/what-we-do/#cap-cro" -->
+              </div>
+            </div>
+            <div class="uxt-cap-visual">
+              <picture>
+                <!-- Tablet only: wide image 1024 x 517 (What we do image, already in the media library) -->
+                <source media="(min-width: 768px) and (max-width: 1024px)" srcset="/wp-content/uploads/2026/11/cro-tablet.webp" width="1024" height="517">
+                <!-- Desktop and mobile: square image 518 x 518 -->
+                <img src="/wp-content/uploads/2026/11/cro-square.webp" alt="Conversion Optimization work by UXTeam" width="518" height="518" loading="lazy">
+              </picture>
+            </div>
+          </div>
+        </article>
+
+        <div class="uxt-cap-anchor" id="saas-ai-design" aria-hidden="true"></div>
+        <article class="uxt-cap-card uxt-cap-card-ai">
+          <div class="uxt-cap-ai">
+            <div class="uxt-cap-main">
+              <h3 class="uxt-h3 uxt-cap-title">AI Product and Interface Design</h3>
+              <p class="uxt-p uxt-p-sm">Copilots, agents, assistants, and AI-powered features that are clear about what they're doing, easy to steer, and honest about their limits.</p>
+            </div>
+            <div class="uxt-ai-grid">
+              <div class="uxt-ai-item">
+                <h4 class="uxt-h3-sm uxt-ai-title">AI Interface Design</h4>
+                <div class="uxt-ai-img"><img src="/wp-content/uploads/2026/11/ai-interface-design.webp" alt="AI Interface Design example by UXTeam" width="257" height="152" loading="lazy"></div>
+                <p class="uxt-p uxt-p-sm">Copilots and AI-powered features whose outputs are easy to read, check, and act on.</p>
+              </div>
+              <div class="uxt-ai-item">
+                <h4 class="uxt-h3-sm uxt-ai-title">Conversational Design</h4>
+                <div class="uxt-ai-img"><img src="/wp-content/uploads/2026/11/ai-conversational-design.webp" alt="Conversational Design example by UXTeam" width="257" height="152" loading="lazy"></div>
+                <p class="uxt-p uxt-p-sm">Assistants with clear flows, sensible fallbacks, and an easy way to hand off to a person.</p>
+              </div>
+              <div class="uxt-ai-item">
+                <h4 class="uxt-h3-sm uxt-ai-title">AI Agent Experience</h4>
+                <div class="uxt-ai-img"><img src="/wp-content/uploads/2026/11/ai-agent-experience.webp" alt="AI Agent Experience example by UXTeam" width="257" height="152" loading="lazy"></div>
+                <p class="uxt-p uxt-p-sm">Agents that act on a user's behalf, with clear approvals and the right level of control.</p>
+                <!-- @include partials/elements/button.html type="secondary" label="See AI Agent Experience" href="/what-we-do/#cap-ai-design" -->
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
       </div>
 
       <div class="uxt-sector-center">
-        <!-- @include partials/elements/button.html type="primary" label="Browse Success Stories" href="/success-stories/" -->
+        <!-- @include partials/elements/button.html type="primary" label="See Everything We Do" href="/what-we-do/" -->
       </div>
     </div>
   </div>
@@ -340,54 +322,7 @@
     </div>
   </div>
 
-  <!-- ================= 5. BUILT TO FIT YOUR PRODUCT TEAM (three points on tint tiles, the process in one line, one Primary) ================= -->
-  <div class="uxt-full uxt-section">
-    <div class="uxt-container">
-      <!-- @include partials/elements/heading-intro.html sub="How we work" title="Built to fit your product&nbsp;team" intro="We work the way product teams already work, so design speeds you up instead of adding another&nbsp;layer." -->
-
-      <ul class="uxt-sector-fit-list">
-        <li class="uxt-sector-fit-item">
-          <span class="uxt-sector-fit-icon"><!-- @icon kanban size="32" --></span>
-          <div>
-            <h3 class="uxt-h3-sm">Inside your tools</h3>
-            <p class="uxt-p uxt-p-sm">Figma, Jira or Linear, Slack, and your sprint rhythm.</p>
-          </div>
-        </li>
-        <li class="uxt-sector-fit-item">
-          <span class="uxt-sector-fit-icon"><!-- @icon code size="32" --></span>
-          <div>
-            <h3 class="uxt-h3-sm">Developer-ready handoff</h3>
-            <p class="uxt-p uxt-p-sm">Clean files, documented components, and specs your engineers can build from.</p>
-          </div>
-        </li>
-        <li class="uxt-sector-fit-item">
-          <span class="uxt-sector-fit-icon"><!-- @icon calendar-check size="32" --></span>
-          <div>
-            <h3 class="uxt-h3-sm">Flexible engagement</h3>
-            <p class="uxt-p uxt-p-sm">A defined project, an ongoing partnership, or designers embedded in your team.</p>
-          </div>
-        </li>
-      </ul>
-
-      <div class="uxt-sector-steps">
-        <span class="uxt-accent uxt-accent-strong">Our process</span>
-        <ol class="uxt-sector-steps-list">
-          <li class="uxt-accent">Audit</li>
-          <li class="uxt-accent">Evidence</li>
-          <li class="uxt-accent">Journey</li>
-          <li class="uxt-accent">Build</li>
-          <li class="uxt-accent">Proof</li>
-        </ol>
-      </div>
-
-      <div class="uxt-sector-center">
-        <!-- Link: the process on What we do. Move to the How we work page when it is live -->
-        <!-- @include partials/elements/button.html type="primary" label="See How We Work" href="/what-we-do/#how-we-work" -->
-      </div>
-    </div>
-  </div>
-
-  <!-- ================= 6. WHY SAAS AND AI TEAMS CHOOSE UXTEAM (the page's Warm Glow band; four columns, then one client quote) ================= -->
+  <!-- ================= 5. WHY SAAS AND AI TEAMS CHOOSE UXTEAM (white: the Warm Glow band is section 2; four columns, then one client quote, right before the case cards that prove it) ================= -->
   <div class="uxt-full uxt-section uxt-sector-why">
     <div class="uxt-container">
       <!-- @include partials/elements/heading.html sub="Why UXTeam" title="Why SaaS and AI teams choose&nbsp;UXTeam" -->
@@ -426,7 +361,127 @@
     </div>
   </div>
 
-  <!-- ================= 7. FAQ (homepage FAQ, Part C: approved heading, two groups) ================= -->
+  <!-- ================= 6. WORK THAT MOVED THE NUMBERS (the homepage outcome cards, Part C: two cards).
+       Published SaaS and AI stories (Qwary, My Traffic Tickets). Their stories give no figures, so the metric,
+       and the product screens, stay as placeholders until Chintan confirms them (docs/OPEN-ITEMS.md). ================= -->
+  <div class="uxt-full uxt-section uxt-outcomes uxt-sector-cases">
+    <div class="uxt-container">
+      <!-- @include partials/elements/heading-intro.html sub="Success stories" title="Work that moved the&nbsp;numbers" intro="A few of the SaaS and AI products we've helped&nbsp;design." -->
+
+      <div class="uxt-case-grid">
+        <div class="uxt-case-card uxt-case-green">
+          <div class="uxt-case-top">
+            <img class="uxt-case-logo" src="/wp-content/uploads/2026/09/Qwary-Logo.svg" alt="Qwary">
+            <span class="uxt-accent">AI SaaS &nbsp;·&nbsp; Experience management</span>
+          </div>
+          <h3 class="uxt-h3 uxt-case-title">Became the embedded product design team, so engineers went back to engineering.</h3>
+          <div class="uxt-case-visual">
+            <div class="uxt-sector-case-shot">
+              <!-- @include partials/elements/placeholder.html label="Qwary product screens on a laptop or phone" -->
+            </div>
+            <div class="uxt-case-stat">
+              <p class="uxt-h3 uxt-white uxt-case-metric">[confirm metric]</p>
+              <p class="uxt-p uxt-white uxt-case-suffix">[confirm what it measures]</p>
+              <!-- @include partials/elements/button.html type="secondary" mod="uxt-button-dark" label="Read Case" href="/success-story/product-design-partnership-for-fast-growing-experience-management-platform/" -->
+            </div>
+          </div>
+        </div>
+
+        <div class="uxt-case-card uxt-case-purple">
+          <div class="uxt-case-top">
+            <img class="uxt-case-logo" src="/wp-content/uploads/2026/09/MTT-featured-logo.png" alt="My Traffic Tickets">
+            <span class="uxt-accent">Legal tech &nbsp;·&nbsp; Drivers and attorneys</span>
+          </div>
+          <h3 class="uxt-h3 uxt-case-title">Redesigned onboarding and key journeys to cut friction and keep users coming back.</h3>
+          <div class="uxt-case-visual">
+            <div class="uxt-sector-case-shot">
+              <!-- @include partials/elements/placeholder.html label="My Traffic Tickets product screens on a laptop or phone" -->
+            </div>
+            <div class="uxt-case-stat">
+              <p class="uxt-h3 uxt-white uxt-case-metric">[confirm metric]</p>
+              <p class="uxt-p uxt-white uxt-case-suffix">[confirm what it measures]</p>
+              <!-- @include partials/elements/button.html type="secondary" mod="uxt-button-dark" label="Read Case" href="/success-story/ux-partnership-with-a-legal-services-platform-to-improve-onboarding-and-retention/" -->
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="uxt-sector-center">
+        <!-- @include partials/elements/button.html type="primary" label="Browse Success Stories" href="/success-stories/" -->
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= 7. HOW WE WORK (the approved process, homepage Part C, exactly; then how we fit your product team, one Primary) ================= -->
+  <div class="uxt-full uxt-section uxt-process">
+    <div class="uxt-container">
+      <!-- @include partials/elements/heading-intro.html sub="How we work" title="Built to fit your product&nbsp;team" intro="We work the way product teams already work, so design speeds you up instead of adding another&nbsp;layer." -->
+
+      <div class="uxt-steps">
+        <div class="uxt-step">
+          <div class="uxt-step-icon"><img src="/wp-content/uploads/2026/10/Audit.svg" alt="Audit icon" width="64" height="64"></div>
+          <span class="uxt-accent">1.&nbsp; Audit</span>
+          <h3 class="uxt-h3">We walk your product as your buyers do.</h3>
+          <p class="uxt-p">A UX audit first, to find what's really holding growth back.</p>
+        </div>
+        <div class="uxt-step">
+          <div class="uxt-step-icon"><img src="/wp-content/uploads/2026/10/Evidence.svg" alt="Evidence icon" width="64" height="64"></div>
+          <span class="uxt-accent">2.&nbsp; Evidence</span>
+          <h3 class="uxt-h3">We check it against your data.</h3>
+          <p class="uxt-p">Analytics, behavior data, and category research. One agreed metric.</p>
+        </div>
+        <div class="uxt-step">
+          <div class="uxt-step-icon"><img src="/wp-content/uploads/2026/10/Journey.svg" alt="Journey icon" width="64" height="64"></div>
+          <span class="uxt-accent">3.&nbsp; Journey</span>
+          <h3 class="uxt-h3">We redesign the path around their questions.</h3>
+          <p class="uxt-p">Story, routes, and content built around how your buyers decide.</p>
+        </div>
+        <div class="uxt-step">
+          <div class="uxt-step-icon"><img src="/wp-content/uploads/2026/10/Build.svg" alt="Build icon" width="64" height="64"></div>
+          <span class="uxt-accent">4.&nbsp; Build</span>
+          <h3 class="uxt-h3">We design and build together.</h3>
+          <p class="uxt-p">One team, so nothing waits on a long handover.</p>
+        </div>
+        <div class="uxt-step">
+          <div class="uxt-step-icon"><img src="/wp-content/uploads/2026/10/Proof.svg" alt="Proof icon" width="64" height="64"></div>
+          <span class="uxt-accent">5.&nbsp; Proof</span>
+          <h3 class="uxt-h3">We test, measure, and keep refining.</h3>
+          <p class="uxt-p">A/B tests against the metric we agreed at the start.</p>
+        </div>
+      </div>
+
+      <ul class="uxt-sector-fit-list">
+        <li class="uxt-sector-fit-item">
+          <span class="uxt-sector-fit-icon"><!-- @icon kanban size="32" --></span>
+          <div>
+            <h3 class="uxt-h3-sm">Inside your tools</h3>
+            <p class="uxt-p uxt-p-sm">Figma, Jira or Linear, Slack, and your sprint rhythm.</p>
+          </div>
+        </li>
+        <li class="uxt-sector-fit-item">
+          <span class="uxt-sector-fit-icon"><!-- @icon code size="32" --></span>
+          <div>
+            <h3 class="uxt-h3-sm">Developer-ready handoff</h3>
+            <p class="uxt-p uxt-p-sm">Clean files, documented components, and specs your engineers can build from.</p>
+          </div>
+        </li>
+        <li class="uxt-sector-fit-item">
+          <span class="uxt-sector-fit-icon"><!-- @icon calendar-check size="32" --></span>
+          <div>
+            <h3 class="uxt-h3-sm">Flexible engagement</h3>
+            <p class="uxt-p uxt-p-sm">A defined project, an ongoing partnership, or designers embedded in your team.</p>
+          </div>
+        </li>
+      </ul>
+
+      <div class="uxt-sector-center">
+        <!-- Link: the process on What we do. Move to the How we work page when it is live -->
+        <!-- @include partials/elements/button.html type="primary" label="See How We Work" href="/what-we-do/#how-we-work" -->
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= 8. FAQ (homepage FAQ, Part C: approved heading, two groups) ================= -->
   <div class="uxt-full uxt-section uxt-faq">
     <div class="uxt-container">
       <!-- @include partials/elements/heading.html sub="FAQs" title="What we observe, think, and learn" -->

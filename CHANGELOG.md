@@ -2,6 +2,16 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.1.16 · 7 Dec 2026
+
+B2B SaaS and AI page rebuilt from the reference sections the client chose, `src/pages/industry-b2b-saas-ai.html` and PART W:
+- Order: hero and logo strip, where SaaS and AI products lose users, what we design, AI trust, why UXTeam, work that moved the numbers, how we work, FAQ.
+- Where SaaS and AI products lose users: the homepage approach columns (Part C) on the page's Warm Glow band, six problems in two rows of three with a Besley stage label, title and body. The journey rows and the UX audit band are gone.
+- What we design for SaaS and AI companies: the What we do capability stack (sticky tabs and stacked cards) with six services from the doc, each with an arrow list, a "Where it fits" line or one Secondary link, and the What we do card image; AI design is the last card with three examples, as on What we do. Closes with "See Everything We Do". PART M, N, P and Q rules are copied into PART W for `.uxt-sector`; with no script allowed on the page, tabs are anchor links and the stacking is CSS only (docs/OPEN-ITEMS.md).
+- Work that moved the numbers: the two homepage outcome cards (Qwary, My Traffic Tickets) replace the three story cards; metrics and screens are placeholders until confirmed.
+- How we work: the approved process with its icons and copy, then the three fit points under a hairline and "See How We Work".
+- Why UXTeam is now white (one Warm Glow band per page) and sits right before the case cards.
+
 ## 2.1.15 · 7 Dec 2026
 
 B2B SaaS and AI page redesigned from our own judgment (the copy doc is a content reference, not a layout), `src/pages/industry-b2b-saas-ai.html` and PART W:
