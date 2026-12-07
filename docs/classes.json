@@ -1636,14 +1636,17 @@
   "uxt-steps": {
    "kind": "styled",
    "sources": [
-    "PART C"
+    "PART C",
+    "PART V (new)"
    ],
    "scope": ".uxt-home",
    "scopes": [
-    ".uxt-home"
+    ".uxt-home",
+    ".uxt-careers"
    ],
    "example": ".uxt-home .uxt-steps",
    "usedIn": [
+    "pages/careers.html",
     "pages/homepage.html",
     "pages/what-we-do.html",
     "partials/sections/process.html"
@@ -1652,14 +1655,17 @@
   "uxt-step-icon": {
    "kind": "styled",
    "sources": [
-    "PART C"
+    "PART C",
+    "PART V (new)"
    ],
    "scope": ".uxt-home",
    "scopes": [
-    ".uxt-home"
+    ".uxt-home",
+    ".uxt-careers"
    ],
    "example": ".uxt-home .uxt-step-icon",
    "usedIn": [
+    "pages/careers.html",
     "pages/homepage.html",
     "pages/what-we-do.html",
     "partials/sections/process.html"
@@ -1668,14 +1674,17 @@
   "uxt-step": {
    "kind": "styled",
    "sources": [
-    "PART C"
+    "PART C",
+    "PART V (new)"
    ],
    "scope": ".uxt-home",
    "scopes": [
-    ".uxt-home"
+    ".uxt-home",
+    ".uxt-careers"
    ],
    "example": ".uxt-home .uxt-step:not(:last-child) .uxt-step-icon::after",
    "usedIn": [
+    "pages/careers.html",
     "pages/homepage.html",
     "pages/what-we-do.html",
     "partials/sections/process.html"
@@ -4416,34 +4425,6 @@
     ".uxt-careers"
    ],
    "example": ".uxt-careers .uxt-careers-hire",
-   "usedIn": [
-    "pages/careers.html"
-   ]
-  },
-  "uxt-careers-steps": {
-   "kind": "styled",
-   "sources": [
-    "PART V (new)"
-   ],
-   "scope": ".uxt-careers",
-   "scopes": [
-    ".uxt-careers"
-   ],
-   "example": ".uxt-careers .uxt-careers-steps",
-   "usedIn": [
-    "pages/careers.html"
-   ]
-  },
-  "uxt-careers-step": {
-   "kind": "styled",
-   "sources": [
-    "PART V (new)"
-   ],
-   "scope": ".uxt-careers",
-   "scopes": [
-    ".uxt-careers"
-   ],
-   "example": ".uxt-careers .uxt-careers-step",
    "usedIn": [
     "pages/careers.html"
    ]

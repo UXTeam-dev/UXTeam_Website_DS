@@ -16,7 +16,8 @@
      4. Culture: centered title; a light values list left (icons and
         hairlines, no boxes), two team quote cards with headshots right.
      5. How we hire: the page's Warm Glow band (as the About beliefs,
-        Part R), four steps with line icons and hairline connectors.
+        Part R), the homepage steps (Part C) in four columns with new
+        64px step icons in the process icon style.
      6. Open roles: split, intro left, one role card with a brief JD
         right, then a Mist CTA band (LLM.md 13.9).
    Letter V: S is the shared part on main; T, U and X are taken by pages
@@ -492,47 +493,45 @@
     background: radial-gradient(95.5% 100% at 50% 100%, #ffecbc 0%, #edfdff 42.8%, #ffffff 100%);
 }
 
-.uxt-careers .uxt-careers-steps {
-    position: relative;
-    display: grid;
+/* Steps: the homepage How we work markup and styles (Part C), with the
+   64px step icons (docs/GRAPHICS.md 3) inline; four columns here */
+.uxt-careers .uxt-steps {
     grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 30px;
-    margin: 0 !important;
-    padding: 0 !important;
 }
 
-
-.uxt-careers .uxt-careers-step {
-    position: relative;
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 12px;
-    margin: 0 !important;
-    padding: 0 !important;
-    list-style: none !important;
+/* The icons are inline SVG, so they follow Part C's img sizes here */
+.uxt-careers .uxt-step-icon svg {
+    display: block;
+    width: 64px;
+    height: 64px;
 }
 
-/* White behind the icon hides the hairline under it (white section) */
-.uxt-careers .uxt-careers-step .uxt-careers-tile {
-    margin-bottom: 12px;
+@media (max-width: 1024px) {
+    .uxt-careers .uxt-steps {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 48px 32px;
+    }
+    .uxt-careers .uxt-step .uxt-step-icon::after {
+        display: none;
+    }
 }
 
-/* Hairline from each icon toward the next step (no fill, so it sits on
-   the Warm Glow without a mask) */
-.uxt-careers .uxt-careers-step:not(:last-child)::after {
-    content: '';
-    position: absolute;
-    top: 20px;
-    left: 56px;
-    right: -14px;
-    height: 1px;
-    background: var(--uxt-color-border);
-    opacity: 0.5;
+@media (max-width: 999px) {
+    .uxt-careers .uxt-step-icon svg {
+        width: 56px;
+        height: 56px;
+    }
 }
 
-.uxt-careers .uxt-careers-step .uxt-h3-sm {
-    color: var(--uxt-color-navy) !important;
+@media (max-width: 767px) {
+    .uxt-careers .uxt-steps {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+    .uxt-careers .uxt-step-icon svg {
+        width: 32px;
+        height: 32px;
+    }
 }
 
 /* ---------- Tablet ---------- */
@@ -582,13 +581,6 @@
         margin-top: 72px;
         padding: 40px;
     }
-    .uxt-careers .uxt-careers-steps {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 48px 24px;
-    }
-    .uxt-careers .uxt-careers-step::after {
-        display: none;
-    }
 }
 
 /* ---------- Mobile ---------- */
@@ -614,8 +606,7 @@
         gap: 12px;
     }
     .uxt-careers .uxt-careers-grow-grid,
-    .uxt-careers .uxt-careers-perks,
-    .uxt-careers .uxt-careers-steps {
+    .uxt-careers .uxt-careers-perks {
         grid-template-columns: 1fr;
         gap: 32px;
     }

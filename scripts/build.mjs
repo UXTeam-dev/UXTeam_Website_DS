@@ -58,14 +58,16 @@ export function expand(html, from = 'page', depth = 0) {
 /* ---------- icons ----------
  * <!-- @icon shield-check size="32" class="uxt-industry-icon" label="NDA" -->
  * Inlines assets/icons/phosphor/light/<name>.svg (or assets/icons/custom/<name>.svg
- * with set="custom"). The icon takes the text colour (currentColor). Without
+ * with set="custom", or the 64px step icons in assets/icons/process/ with set="process"). The icon takes the text colour (currentColor). Without
  * label it is hidden from screen readers. Find names: npm run icon -- <word>.
  * Rules: docs/GRAPHICS.md, family 2. The class must be in the registry.
  */
 export function icons(html) {
   return html.replace(/<!--\s*@icon\s+([a-z0-9-]+)((?:\s+[\w-]+="[^"]*")*)\s*-->/g, (_, name, attrs) => {
     const p = parseAttrs(attrs);
-    const dir = p.set === 'custom' ? join(ROOT, 'assets', 'icons', 'custom') : join(ROOT, 'assets', 'icons', 'phosphor', 'light');
+    const dir = p.set === 'custom' ? join(ROOT, 'assets', 'icons', 'custom')
+      : p.set === 'process' ? join(ROOT, 'assets', 'icons', 'process')
+      : join(ROOT, 'assets', 'icons', 'phosphor', 'light');
     const file = join(dir, `${name}.svg`);
     if (!existsSync(file)) throw new Error(`@icon "${name}" not found in ${dir.slice(ROOT.length + 1)}. Search with: npm run icon -- ${name}`);
     const size = p.size || '24';
