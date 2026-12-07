@@ -89,7 +89,7 @@ function additions() {
 const forPreview = (html) => html.replace(/(["'(])\/wp-content\//g, `$1${LIVE}/wp-content/`);
 
 const STANDIN_HEADER = `<!-- PREVIEW ONLY: stand-in for Salient's native header. Not part of the page. -->
-<header class="preview-header"><a href="#" class="preview-logo">UXTeam</a><nav><a href="#">What We Do</a><a href="#">Success Stories</a><a href="#">Insights</a><a href="#">About</a></nav></header>`;
+<header class="preview-header"><a href="#" class="preview-logo">UXTeam</a><nav><a href="#">What We Do</a><a href="#">UXAudit</a><a href="#">Work</a><a href="#">About</a><a href="#">Insights</a><a href="#">Contact</a></nav></header>`;
 
 const STANDIN_CSS = `/* PREVIEW ONLY. Not part of uxteam-site.css. */
 body{margin:0}

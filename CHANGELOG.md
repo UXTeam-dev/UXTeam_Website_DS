@@ -2,13 +2,14 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
-## 2.1.0 · 1 Dec 2026
+## 2.1.0 · 7 Dec 2026
 
 Careers page, redesigned from the old career page in the uxt- system:
-- New page `src/pages/careers.html` (wrapper `uxt-home uxt-careers`): light hero with stats (as the About hero, so the Salient header stays in its light mode), How we learn and grow together (three icon columns), Open roles (Deep Navy band, three role rows that are links with the Arrow Glide icon), Our culture (values line and two team quotes), Principles we believe in (Warm Glow, beliefs grid), UXTeam in motion (photo mosaic of labeled image boxes), Insights (homepage section as it is).
-- New PART V `src/css/parts/part-v-careers.css`, scoped to `.uxt-careers`. Letter V because T, U and X are used by pages on other branches.
+- New page `src/pages/careers.html` (wrapper `uxt-home uxt-careers`): light hero (as the About hero, so the Salient header stays in its light mode) with an auto scrolling team photo strip, Life at UXTeam (three icon columns), Why build your career here (Deep Navy band: the safe company numbers and six reasons with Peach stroke icon tiles), Our culture (bento of two team quotes, the values and a team photo), Principles we work by (Warm Glow, white cards), Open roles (split: intro left, role groups in `<details>` right, Apply Now per role, then a Mist CTA band), How we hire (four steps), Insights (homepage section as it is).
+- New PART V `src/css/parts/part-v-careers.css`, scoped to `.uxt-careers`. Letter V because T, U and X are used by pages on other branches. The photo strip reuses the logo strip's `uxt-marquee` animation; no script.
+- Preview stand-in header (`scripts/build.mjs`) now shows the site navigation: What We Do, UXAudit, Work, About, Insights, Contact.
 
-Handover: `dist/wordpress/careers.html` and PART V in `dist/css/uxteam-site-additions.css`. In WordPress, set this page's Salient header to the same light mode as About. Placeholders are listed in `docs/OPEN-ITEMS.md`.
+Handover: `dist/wordpress/careers.html`, PART V in `dist/css/uxteam-site-additions.css`, and ten team photos to upload as `/wp-content/uploads/2026/12/careers-life-01.webp` to `-10.webp`. In WordPress, set this page's Salient header to the same light mode as About. Placeholders are listed in `docs/OPEN-ITEMS.md`.
 
 ## 2.0.0 · 25 Nov 2026
 

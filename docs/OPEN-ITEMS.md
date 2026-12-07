@@ -18,10 +18,12 @@ Things that are placeholders, pending a decision, or waiting for a file. Remove 
 
 | Item | Until then |
 |---|---|
-| Careers email address (old site showed `hr@` on the old domain) | `hr@ux.team` with a visible [confirm email]; role rows and the button use `mailto:hr@ux.team` |
+| Ten team photos for the hero strip and the culture photo (from the old career page), uploaded as `/wp-content/uploads/2026/12/careers-life-01.webp` to `-10.webp`, about 640 x 760 (01 is also the wide culture photo) | Paths are set; images show once uploaded |
+| Careers email address (old site showed `hr@` on the old domain) | `hr@ux.team` with a visible [confirm email]; Apply Now links and the CTA band use `mailto:hr@ux.team` |
 | Sanjana Muley's current role (old site: Content Designer) and permission to reuse both team quotes | Role marked [confirm role]; Vishal Kumar shown as UX Lead, as on About |
-| Open roles still current, and whether each gets its own job page | Rows open an email with the role in the subject |
-| Four team photos for "UXTeam in motion" (the old career page has them) | Labeled image boxes |
+| Open roles still current, their departments, and whether each gets its own job page | Grouped as Design (2) and Marketing (1); Apply Now opens an email with the role in the subject |
+| How we hire: the four steps are a proposal | Intro carries [confirm steps with HR] |
+| Why build your career here: six reasons written from approved company facts (no pay or benefits named) | Confirm with Chintan; add real benefits when HR shares them |
 | Principle 06 "Own the outcome" is new (from the Accountability value); principle 05 had no title on the old page ("Stay pragmatic") | Shown; confirm with Chintan |
 | Salient header in light mode for this page, as on About | Developer setting in WordPress |
 | The booking card ("Book a Discovery Call") is global, so it also shows on Careers | Decide whether Careers should end with the footer only, like Insights |

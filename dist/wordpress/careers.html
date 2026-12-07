@@ -6,18 +6,22 @@
      sections, so they are not in this file.
      Header: set the Salient header on this page to the same light mode
      as the About page (dark logo and nav on the light hero).
-     CSS: uxteam-site.css (homepage Part C for stats and insight cards)
+     CSS: uxteam-site.css (homepage Part C for buttons and insight cards)
      + PART V (src/css/parts/part-v-careers.css).
+     Images to upload to /wp-content/uploads/2026/12/: careers-life-01.webp
+     to careers-life-10.webp (team photos from the old career page, about
+     640 x 760, cropped to fill). No script: the photo strip and the role
+     groups work with CSS and <details>.
      ============================================================ -->
 <div class="uxt-home uxt-careers">
 
-  <!-- ================= 1. HERO (light, as on About) ================= -->
+  <!-- ================= 1. HERO (light, as on About) + PHOTO STRIP ================= -->
   <div class="uxt-full uxt-section uxt-careers-hero">
     <div class="uxt-container">
       <div class="uxt-careers-hero-content">
         <p class="uxt-subheading underline-sky-blue">Careers at UXTeam</p>
-        <h1 class="uxt-h1">Grow with a team that thinks before&nbsp;it&nbsp;designs</h1>
-        <p class="uxt-p uxt-p-lg">We're a UX-led design studio for B2B teams in India, the UAE and the USA. Join people who ask hard questions, keep learning and own their&nbsp;work.</p>
+        <h1 class="uxt-h1">Help us design how B2B teams&nbsp;grow</h1>
+        <p class="uxt-p uxt-p-lg">We're a UX-led design studio for B2B teams in India, the UAE and the USA. We're looking for curious people who ask hard questions and own their&nbsp;work.</p>
         <a href="#open-roles" class="uxt-button uxt-button-primary">
   <span class="uxt-button-label">See Open Roles</span>
   <span class="uxt-button-circle">
@@ -26,16 +30,39 @@
   </span>
 </a>
       </div>
+    </div>
 
-      <div class="uxt-stats">
-        <div class="uxt-stat-item"><p class="uxt-h2 uxt-stat-num">8+</p><p class="uxt-h3 uxt-stat-text">Years in Business</p></div>
-        <div class="uxt-stat-item"><p class="uxt-h2 uxt-stat-num">450+</p><p class="uxt-h3 uxt-stat-text">Projects Designed</p></div>
-        <div class="uxt-stat-item"><p class="uxt-h2 uxt-stat-num">3</p><p class="uxt-h3 uxt-stat-text">Countries, One Team</p></div>
+    <div class="uxt-careers-reel" role="region" aria-label="Life at UXTeam in photos">
+      <div class="uxt-careers-reel-track">
+        <ul class="uxt-careers-reel-list">
+          <li class="uxt-careers-reel-item"><img src="/wp-content/uploads/2026/12/careers-life-01.webp" alt="The team celebrating the studio anniversary on the rooftop" width="320" height="380" loading="lazy"></li>
+          <li class="uxt-careers-reel-item"><img src="/wp-content/uploads/2026/12/careers-life-02.webp" alt="Team session with an industry expert on a video call" width="320" height="380" loading="lazy"></li>
+          <li class="uxt-careers-reel-item"><img src="/wp-content/uploads/2026/12/careers-life-03.webp" alt="Festival celebration in the office" width="320" height="380" loading="lazy"></li>
+          <li class="uxt-careers-reel-item"><img src="/wp-content/uploads/2026/12/careers-life-04.webp" alt="Team outing by the pool" width="320" height="380" loading="lazy"></li>
+          <li class="uxt-careers-reel-item"><img src="/wp-content/uploads/2026/12/careers-life-05.webp" alt="A game of Jenga in the studio" width="320" height="380" loading="lazy"></li>
+          <li class="uxt-careers-reel-item"><img src="/wp-content/uploads/2026/12/careers-life-06.webp" alt="Training session in the studio" width="320" height="380" loading="lazy"></li>
+          <li class="uxt-careers-reel-item"><img src="/wp-content/uploads/2026/12/careers-life-07.webp" alt="An evening out with the team" width="320" height="380" loading="lazy"></li>
+          <li class="uxt-careers-reel-item"><img src="/wp-content/uploads/2026/12/careers-life-08.webp" alt="Celebrating a work anniversary with balloons" width="320" height="380" loading="lazy"></li>
+          <li class="uxt-careers-reel-item"><img src="/wp-content/uploads/2026/12/careers-life-09.webp" alt="The team cheering after a turf match" width="320" height="380" loading="lazy"></li>
+          <li class="uxt-careers-reel-item"><img src="/wp-content/uploads/2026/12/careers-life-10.webp" alt="Team celebration in traditional dress" width="320" height="380" loading="lazy"></li>
+        </ul>
+        <ul class="uxt-careers-reel-list" aria-hidden="true">
+          <li class="uxt-careers-reel-item"><img src="/wp-content/uploads/2026/12/careers-life-01.webp" alt="" width="320" height="380" loading="lazy"></li>
+          <li class="uxt-careers-reel-item"><img src="/wp-content/uploads/2026/12/careers-life-02.webp" alt="" width="320" height="380" loading="lazy"></li>
+          <li class="uxt-careers-reel-item"><img src="/wp-content/uploads/2026/12/careers-life-03.webp" alt="" width="320" height="380" loading="lazy"></li>
+          <li class="uxt-careers-reel-item"><img src="/wp-content/uploads/2026/12/careers-life-04.webp" alt="" width="320" height="380" loading="lazy"></li>
+          <li class="uxt-careers-reel-item"><img src="/wp-content/uploads/2026/12/careers-life-05.webp" alt="" width="320" height="380" loading="lazy"></li>
+          <li class="uxt-careers-reel-item"><img src="/wp-content/uploads/2026/12/careers-life-06.webp" alt="" width="320" height="380" loading="lazy"></li>
+          <li class="uxt-careers-reel-item"><img src="/wp-content/uploads/2026/12/careers-life-07.webp" alt="" width="320" height="380" loading="lazy"></li>
+          <li class="uxt-careers-reel-item"><img src="/wp-content/uploads/2026/12/careers-life-08.webp" alt="" width="320" height="380" loading="lazy"></li>
+          <li class="uxt-careers-reel-item"><img src="/wp-content/uploads/2026/12/careers-life-09.webp" alt="" width="320" height="380" loading="lazy"></li>
+          <li class="uxt-careers-reel-item"><img src="/wp-content/uploads/2026/12/careers-life-10.webp" alt="" width="320" height="380" loading="lazy"></li>
+        </ul>
       </div>
     </div>
   </div>
 
-  <!-- ================= 2. HOW WE GROW ================= -->
+  <!-- ================= 2. LIFE AT UXTEAM ================= -->
   <div class="uxt-full uxt-section">
     <div class="uxt-container">
       <div class="uxt-heading">
@@ -64,62 +91,58 @@
     </div>
   </div>
 
-  <!-- ================= 3. OPEN ROLES (Deep Navy) ================= -->
-  <div class="uxt-full uxt-section uxt-careers-roles" id="open-roles">
+  <!-- ================= 3. WHY BUILD YOUR CAREER HERE (Deep Navy, numbers + what you get) ================= -->
+  <div class="uxt-full uxt-section uxt-careers-why">
     <div class="uxt-container">
       <div class="uxt-heading">
-  <p class="uxt-subheading underline-white uxt-white">Open roles</p>
-  <h2 class="uxt-h2 uxt-white">Find your place on the&nbsp;team</h2>
-  <p class="uxt-p uxt-white">We hire for curiosity and care as much as skill. Pick a role and send us your portfolio.</p>
+  <p class="uxt-subheading underline-white uxt-white">Why UXTeam</p>
+  <h2 class="uxt-h2 uxt-white">Why build your career&nbsp;here</h2>
+  <p class="uxt-p uxt-white">Real B2B products, experienced people beside you, and work that gets measured.</p>
 </div>
 
-      <ul class="uxt-careers-role-list">
-        <li>
-          <a href="mailto:hr@ux.team?subject=Application%3A%20UX%2FUI%20Design%20Intern" class="uxt-careers-role uxt-button-trigger">
-            <span class="uxt-accent uxt-careers-role-num">01</span>
-            <div class="uxt-careers-role-text">
-              <h3 class="uxt-h3 uxt-white">UX/UI Design Intern</h3>
-              <span class="uxt-p uxt-p-sm uxt-careers-role-meta"><svg class="uxt-careers-role-icon" width="24" height="24" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M106,112a6,6,0,0,1,6-6h32a6,6,0,0,1,0,12H112A6,6,0,0,1,106,112ZM230,72V200a14,14,0,0,1-14,14H40a14,14,0,0,1-14-14V72A14,14,0,0,1,40,58H82V48a22,22,0,0,1,22-22h48a22,22,0,0,1,22,22V58h42A14,14,0,0,1,230,72ZM94,58h68V48a10,10,0,0,0-10-10H104A10,10,0,0,0,94,48ZM38,72v42.79A186,186,0,0,0,128,138a185.91,185.91,0,0,0,90-23.22V72a2,2,0,0,0-2-2H40A2,2,0,0,0,38,72ZM218,200V128.37A198.12,198.12,0,0,1,128,150a198.05,198.05,0,0,1-90-21.62V200a2,2,0,0,0,2,2H216A2,2,0,0,0,218,200Z"/></svg>Fresher</span>
-            </div>
-            <span class="uxt-button uxt-button-icon uxt-button-dark" aria-hidden="true"><span class="uxt-button-circle"><svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span>
-          </a>
-        </li>
-        <li>
-          <a href="mailto:hr@ux.team?subject=Application%3A%20UX%2FUI%20Designer" class="uxt-careers-role uxt-button-trigger">
-            <span class="uxt-accent uxt-careers-role-num">02</span>
-            <div class="uxt-careers-role-text">
-              <h3 class="uxt-h3 uxt-white">UX/UI Designer</h3>
-              <span class="uxt-p uxt-p-sm uxt-careers-role-meta"><svg class="uxt-careers-role-icon" width="24" height="24" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M106,112a6,6,0,0,1,6-6h32a6,6,0,0,1,0,12H112A6,6,0,0,1,106,112ZM230,72V200a14,14,0,0,1-14,14H40a14,14,0,0,1-14-14V72A14,14,0,0,1,40,58H82V48a22,22,0,0,1,22-22h48a22,22,0,0,1,22,22V58h42A14,14,0,0,1,230,72ZM94,58h68V48a10,10,0,0,0-10-10H104A10,10,0,0,0,94,48ZM38,72v42.79A186,186,0,0,0,128,138a185.91,185.91,0,0,0,90-23.22V72a2,2,0,0,0-2-2H40A2,2,0,0,0,38,72ZM218,200V128.37A198.12,198.12,0,0,1,128,150a198.05,198.05,0,0,1-90-21.62V200a2,2,0,0,0,2,2H216A2,2,0,0,0,218,200Z"/></svg>1 to 3 years of experience</span>
-            </div>
-            <span class="uxt-button uxt-button-icon uxt-button-dark" aria-hidden="true"><span class="uxt-button-circle"><svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span>
-          </a>
-        </li>
-        <li>
-          <a href="mailto:hr@ux.team?subject=Application%3A%20Content%20Marketer" class="uxt-careers-role uxt-button-trigger">
-            <span class="uxt-accent uxt-careers-role-num">03</span>
-            <div class="uxt-careers-role-text">
-              <h3 class="uxt-h3 uxt-white">Content Marketer</h3>
-              <span class="uxt-p uxt-p-sm uxt-careers-role-meta"><svg class="uxt-careers-role-icon" width="24" height="24" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M106,112a6,6,0,0,1,6-6h32a6,6,0,0,1,0,12H112A6,6,0,0,1,106,112ZM230,72V200a14,14,0,0,1-14,14H40a14,14,0,0,1-14-14V72A14,14,0,0,1,40,58H82V48a22,22,0,0,1,22-22h48a22,22,0,0,1,22,22V58h42A14,14,0,0,1,230,72ZM94,58h68V48a10,10,0,0,0-10-10H104A10,10,0,0,0,94,48ZM38,72v42.79A186,186,0,0,0,128,138a185.91,185.91,0,0,0,90-23.22V72a2,2,0,0,0-2-2H40A2,2,0,0,0,38,72ZM218,200V128.37A198.12,198.12,0,0,1,128,150a198.05,198.05,0,0,1-90-21.62V200a2,2,0,0,0,2,2H216A2,2,0,0,0,218,200Z"/></svg>1 to 3 years of experience</span>
-            </div>
-            <span class="uxt-button uxt-button-icon uxt-button-dark" aria-hidden="true"><span class="uxt-button-circle"><svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span>
-          </a>
-        </li>
-      </ul>
+      <div class="uxt-careers-numbers">
+        <div class="uxt-careers-number"><p class="uxt-careers-number-value">8+</p><p class="uxt-p uxt-p-sm uxt-white">Years in business</p></div>
+        <div class="uxt-careers-number"><p class="uxt-careers-number-value">450+</p><p class="uxt-p uxt-p-sm uxt-white">Projects designed</p></div>
+        <div class="uxt-careers-number"><p class="uxt-careers-number-value">50+</p><p class="uxt-p uxt-p-sm uxt-white">Agency partners</p></div>
+        <div class="uxt-careers-number"><p class="uxt-careers-number-value">3</p><p class="uxt-p uxt-p-sm uxt-white">Countries: India, UAE, USA</p></div>
+      </div>
 
-      <p class="uxt-p uxt-white uxt-careers-roles-note">Don't see your role? Send your resume and portfolio to hr@ux.team [confirm email] and tell us what you'd like to work on.</p>
-      <div class="uxt-careers-center">
-        <a href="mailto:hr@ux.team?subject=Portfolio" class="uxt-button uxt-button-primary uxt-button-dark">
-  <span class="uxt-button-label">Email Your Portfolio</span>
-  <span class="uxt-button-circle">
-    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-  </span>
-</a>
+      <div class="uxt-careers-perks">
+        <div class="uxt-careers-perk">
+          <span class="uxt-careers-perk-icon"><svg width="32" height="32" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M221.68,106.08a6,6,0,0,0-4.92,6.91A91.66,91.66,0,0,1,218,128a89.65,89.65,0,0,1-24.49,61.64,77.53,77.53,0,0,0-40-31.38,46,46,0,1,0-51,0,77.53,77.53,0,0,0-40,31.38A89.95,89.95,0,0,1,128,38a91.57,91.57,0,0,1,15,1.24,6,6,0,1,0,2-11.83,101.9,101.9,0,1,0,83.6,83.6A6,6,0,0,0,221.68,106.08ZM94,120a34,34,0,1,1,34,34A34,34,0,0,1,94,120ZM71.44,198a66,66,0,0,1,113.12,0,89.8,89.8,0,0,1-113.12,0ZM236.24,44.24l-32,32a6,6,0,0,1-8.48,0l-16-16a6,6,0,0,1,8.48-8.48L200,63.51l27.76-27.75a6,6,0,0,1,8.48,8.48Z"/></svg></span>
+          <h3 class="uxt-h3-sm uxt-white">Experienced people beside you</h3>
+          <p class="uxt-p uxt-p-sm">Work with senior designers and strategists, led by a founder with 20+ years in design.</p>
+        </div>
+        <div class="uxt-careers-perk">
+          <span class="uxt-careers-perk-icon"><svg width="32" height="32" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M216,42H40A14,14,0,0,0,26,56V200a14,14,0,0,0,14,14H216a14,14,0,0,0,14-14V56A14,14,0,0,0,216,42Zm2,158a2,2,0,0,1-2,2H40a2,2,0,0,1-2-2V56a2,2,0,0,1,2-2H216a2,2,0,0,1,2,2ZM78,84A10,10,0,1,1,68,74,10,10,0,0,1,78,84Zm40,0a10,10,0,1,1-10-10A10,10,0,0,1,118,84Z"/></svg></span>
+          <h3 class="uxt-h3-sm uxt-white">Real B2B products</h3>
+          <p class="uxt-p uxt-p-sm">Design for SaaS and AI, FinTech, real estate and event platforms with real customers.</p>
+        </div>
+        <div class="uxt-careers-perk">
+          <span class="uxt-careers-perk-icon"><svg width="32" height="32" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M67.84,92.61,25.37,128l42.47,35.39a6,6,0,1,1-7.68,9.22l-48-40a6,6,0,0,1,0-9.22l48-40a6,6,0,0,1,7.68,9.22Zm176,30.78-48-40a6,6,0,1,0-7.68,9.22L230.63,128l-42.47,35.39a6,6,0,1,0,7.68,9.22l48-40a6,6,0,0,0,0-9.22Zm-81.79-89A6,6,0,0,0,154.36,38l-64,176A6,6,0,0,0,94,221.64a6.15,6.15,0,0,0,2,.36,6,6,0,0,0,5.64-3.95l64-176A6,6,0,0,0,162.05,34.36Z"/></svg></span>
+          <h3 class="uxt-h3-sm uxt-white">Design and build together</h3>
+          <p class="uxt-p uxt-p-sm">Our in-house developers build what you design, so nothing gets lost in handoff.</p>
+        </div>
+        <div class="uxt-careers-perk">
+          <span class="uxt-careers-perk-icon"><svg width="32" height="32" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M196.89,130.94,144.4,111.6,125.06,59.11a13.92,13.92,0,0,0-26.12,0L79.6,111.6,27.11,130.94a13.92,13.92,0,0,0,0,26.12L79.6,176.4l19.34,52.49a13.92,13.92,0,0,0,26.12,0L144.4,176.4l52.49-19.34a13.92,13.92,0,0,0,0-26.12Zm-4.15,14.86-55.08,20.3a6,6,0,0,0-3.56,3.56l-20.3,55.08a1.92,1.92,0,0,1-3.6,0L89.9,169.66a6,6,0,0,0-3.56-3.56L31.26,145.8a1.92,1.92,0,0,1,0-3.6l55.08-20.3a6,6,0,0,0,3.56-3.56l20.3-55.08a1.92,1.92,0,0,1,3.6,0l20.3,55.08a6,6,0,0,0,3.56,3.56l55.08,20.3a1.92,1.92,0,0,1,0,3.6ZM146,40a6,6,0,0,1,6-6h18V16a6,6,0,0,1,12,0V34h18a6,6,0,0,1,0,12H182V64a6,6,0,0,1-12,0V46H152A6,6,0,0,1,146,40ZM246,88a6,6,0,0,1-6,6H230v10a6,6,0,0,1-12,0V94H208a6,6,0,0,1,0-12h10V72a6,6,0,0,1,12,0V82h10A6,6,0,0,1,246,88Z"/></svg></span>
+          <h3 class="uxt-h3-sm uxt-white">AI in the workflow</h3>
+          <p class="uxt-p uxt-p-sm">Use AI for first-pass analysis and drafts, and learn where judgment still matters.</p>
+        </div>
+        <div class="uxt-careers-perk">
+          <span class="uxt-careers-perk-icon"><svg width="32" height="32" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M230,208a6,6,0,0,1-6,6H32a6,6,0,0,1-6-6V48a6,6,0,0,1,12,0V161.52l53.76-53.76a6,6,0,0,1,8.48,0L128,135.51,185.52,78H160a6,6,0,0,1,0-12h40a6,6,0,0,1,6,6v40a6,6,0,0,1-12,0V86.48l-61.76,61.76a6,6,0,0,1-8.48,0L96,120.49l-58,58V202H224A6,6,0,0,1,230,208Z"/></svg></span>
+          <h3 class="uxt-h3-sm uxt-white">Work that gets measured</h3>
+          <p class="uxt-p uxt-p-sm">Projects start with one agreed metric, so you see what your design changed.</p>
+        </div>
+        <div class="uxt-careers-perk">
+          <span class="uxt-careers-perk-icon"><svg width="32" height="32" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M128,26A102,102,0,1,0,230,128,102.12,102.12,0,0,0,128,26Zm0,12a89.53,89.53,0,0,1,50,15.2V74a2,2,0,0,1-.48,1.31L155.35,101a2,2,0,0,1-1.25.68L122.63,106a2,2,0,0,1-1.44-.36l-.24-.16-19.7-12.89a14,14,0,0,0-19.71,3.64l-21,31.3a13.94,13.94,0,0,0-2.36,7.71L58,171.45a2,2,0,0,1-.9,1.66l-5,3.27A90,90,0,0,1,128,38ZM59.28,186.05l4.43-2.9A14,14,0,0,0,70,171.52l.21-36.23a2.05,2.05,0,0,1,.33-1.1l21-31.3a2,2,0,0,1,1.31-.86,2,2,0,0,1,1.52.35l.24.16,19.7,12.89a13.93,13.93,0,0,0,10,2.44l31.47-4.26a14,14,0,0,0,8.73-4.74l22.17-25.76A14,14,0,0,0,190,74V62.82a89.91,89.91,0,0,1,22.68,95.67l-18.4-16.82a14,14,0,0,0-14.82-2.6L149,151.73a14.11,14.11,0,0,0-8.48,10.89l-2.38,16.19a14,14,0,0,0,10.3,15.58L169.9,200a2.09,2.09,0,0,1,.91.53l4.18,4.18A89.86,89.86,0,0,1,59.28,186.05ZM184.9,197.68l-5.59-5.61a14,14,0,0,0-6.36-3.65l-21.46-5.63a2,2,0,0,1-1.47-2.23l2.39-16.19a2,2,0,0,1,1.21-1.56l30.45-12.66a2,2,0,0,1,2.12.37l21.36,19.54A90.79,90.79,0,0,1,184.9,197.68Z"/></svg></span>
+          <h3 class="uxt-h3-sm uxt-white">One team, three countries</h3>
+          <p class="uxt-p uxt-p-sm">Work with teammates and clients across India, the UAE and the USA.</p>
+        </div>
       </div>
     </div>
   </div>
 
-  <!-- ================= 4. CULTURE ================= -->
+  <!-- ================= 4. OUR CULTURE (bento: quotes, photo, values) ================= -->
   <div class="uxt-full uxt-section">
     <div class="uxt-container">
       <div class="uxt-heading">
@@ -128,41 +151,51 @@
   <p class="uxt-p">Customers will never love a company until the people inside it love it first.</p>
 </div>
 
-      <ul class="uxt-careers-values" aria-label="Our values">
-        <li class="uxt-accent">Creativity first</li>
-        <li class="uxt-accent">Respect</li>
-        <li class="uxt-accent">Trust</li>
-        <li class="uxt-accent">Transparency</li>
-        <li class="uxt-accent">Strong work ethic</li>
-        <li class="uxt-accent">Team player</li>
-        <li class="uxt-accent">Accountability</li>
-      </ul>
-
-      <div class="uxt-careers-quote-grid">
-        <figure class="uxt-careers-quote-card">
-          <blockquote class="uxt-careers-quote">&ldquo;UXTeam offers great personal and professional growth opportunities, and has a supportive and friendly work environment.&rdquo;</blockquote>
-          <figcaption class="uxt-careers-quote-person">
-            <span class="uxt-label">Vishal Kumar</span>
-            <span class="uxt-accent">UX Lead</span>
-          </figcaption>
-        </figure>
-        <figure class="uxt-careers-quote-card">
+      <div class="uxt-careers-bento">
+        <figure class="uxt-careers-bento-card uxt-careers-bento-tall">
+          <span class="uxt-careers-tile"><svg width="32" height="32" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M100,58H40A14,14,0,0,0,26,72v64a14,14,0,0,0,14,14h62v10a34,34,0,0,1-34,34,6,6,0,0,0,0,12,46.06,46.06,0,0,0,46-46V72A14,14,0,0,0,100,58Zm2,80H40a2,2,0,0,1-2-2V72a2,2,0,0,1,2-2h60a2,2,0,0,1,2,2ZM216,58H156a14,14,0,0,0-14,14v64a14,14,0,0,0,14,14h62v10a34,34,0,0,1-34,34,6,6,0,0,0,0,12,46.06,46.06,0,0,0,46-46V72A14,14,0,0,0,216,58Zm2,80H156a2,2,0,0,1-2-2V72a2,2,0,0,1,2-2h60a2,2,0,0,1,2,2Z"/></svg></span>
           <blockquote class="uxt-careers-quote">&ldquo;A positive work environment is what one needs to learn and evolve professionally and UXTeam offers that. What I love about UXTeam is the people I work with and the sense of accomplishment I get after working each day.&rdquo;</blockquote>
           <figcaption class="uxt-careers-quote-person">
             <span class="uxt-label">Sanjana Muley</span>
             <span class="uxt-accent">Content Designer [confirm role]</span>
           </figcaption>
         </figure>
+
+        <div class="uxt-careers-bento-photo">
+          <img src="/wp-content/uploads/2026/12/careers-life-01.webp" alt="The UXTeam team celebrating the studio anniversary on the rooftop" width="785" height="373" loading="lazy">
+        </div>
+
+        <div class="uxt-careers-bento-card uxt-careers-bento-values">
+          <h3 class="uxt-h3-sm">What we value</h3>
+          <ul class="uxt-careers-value-list">
+            <li class="uxt-p uxt-p-sm">Creativity first</li>
+            <li class="uxt-p uxt-p-sm">Respect</li>
+            <li class="uxt-p uxt-p-sm">Trust</li>
+            <li class="uxt-p uxt-p-sm">Transparency</li>
+            <li class="uxt-p uxt-p-sm">Strong work ethic</li>
+            <li class="uxt-p uxt-p-sm">Team player</li>
+            <li class="uxt-p uxt-p-sm">Accountability</li>
+          </ul>
+        </div>
+
+        <figure class="uxt-careers-bento-card">
+          <span class="uxt-careers-tile"><svg width="32" height="32" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M100,58H40A14,14,0,0,0,26,72v64a14,14,0,0,0,14,14h62v10a34,34,0,0,1-34,34,6,6,0,0,0,0,12,46.06,46.06,0,0,0,46-46V72A14,14,0,0,0,100,58Zm2,80H40a2,2,0,0,1-2-2V72a2,2,0,0,1,2-2h60a2,2,0,0,1,2,2ZM216,58H156a14,14,0,0,0-14,14v64a14,14,0,0,0,14,14h62v10a34,34,0,0,1-34,34,6,6,0,0,0,0,12,46.06,46.06,0,0,0,46-46V72A14,14,0,0,0,216,58Zm2,80H156a2,2,0,0,1-2-2V72a2,2,0,0,1,2-2h60a2,2,0,0,1,2,2Z"/></svg></span>
+          <blockquote class="uxt-careers-quote">&ldquo;UXTeam offers great personal and professional growth opportunities, and has a supportive and friendly work environment.&rdquo;</blockquote>
+          <figcaption class="uxt-careers-quote-person">
+            <span class="uxt-label">Vishal Kumar</span>
+            <span class="uxt-accent">UX Lead</span>
+          </figcaption>
+        </figure>
       </div>
     </div>
   </div>
 
-  <!-- ================= 5. PRINCIPLES (Warm Glow) ================= -->
+  <!-- ================= 5. PRINCIPLES (Warm Glow, white cards) ================= -->
   <div class="uxt-full uxt-section uxt-careers-principles">
     <div class="uxt-container">
       <div class="uxt-heading">
-  <p class="uxt-subheading underline-sky-blue">What we value</p>
-  <h2 class="uxt-h2">Principles we believe in</h2>
+  <p class="uxt-subheading underline-sky-blue">What we believe</p>
+  <h2 class="uxt-h2">Principles we work&nbsp;by</h2>
   <p class="uxt-p">How we work with each other, and with the people we design for.</p>
 </div>
 
@@ -201,33 +234,136 @@
     </div>
   </div>
 
-  <!-- ================= 6. UXTEAM IN MOTION ================= -->
-  <div class="uxt-full uxt-section">
+  <!-- ================= 6. OPEN ROLES (split: intro left, role groups right) ================= -->
+  <div class="uxt-full uxt-section" id="open-roles">
     <div class="uxt-container">
-      <div class="uxt-heading">
-  <p class="uxt-subheading underline-sky-blue">UXTeam in motion</p>
-  <h2 class="uxt-h2">Growing, learning and celebrating together</h2>
-  <p class="uxt-p">A few moments from the studio, our outings and the days we stop to celebrate.</p>
-</div>
+      <div class="uxt-careers-jobs-row">
+        <div class="uxt-careers-jobs-intro">
+          <p class="uxt-subheading underline-sky-blue">Open roles</p>
+          <h2 class="uxt-h2">Join us to shape what B2B teams&nbsp;use</h2>
+          <p class="uxt-p">If a role fits, we'd love to hear from you. Send your resume and portfolio, and tell us about a project you're proud of.</p>
+          <ul class="uxt-careers-jobs-facts">
+            <li class="uxt-p uxt-p-sm"><svg class="uxt-careers-fact-icon" width="24" height="24" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M224,50H32a6,6,0,0,0-6,6V192a14,14,0,0,0,14,14H216a14,14,0,0,0,14-14V56A6,6,0,0,0,224,50ZM208.58,62,128,135.86,47.42,62ZM216,194H40a2,2,0,0,1-2-2V69.64l86,78.78a6,6,0,0,0,8.1,0L218,69.64V192A2,2,0,0,1,216,194Z"/></svg>Apply by email: hr@ux.team [confirm email]</li>
+            <li class="uxt-p uxt-p-sm"><svg class="uxt-careers-fact-icon" width="24" height="24" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M198,112a6,6,0,0,1-6,6H152a6,6,0,0,1,0-12h40A6,6,0,0,1,198,112Zm-6,26H152a6,6,0,0,0,0,12h40a6,6,0,0,0,0-12Zm38-82V200a14,14,0,0,1-14,14H40a14,14,0,0,1-14-14V56A14,14,0,0,1,40,42H216A14,14,0,0,1,230,56Zm-12,0a2,2,0,0,0-2-2H40a2,2,0,0,0-2,2V200a2,2,0,0,0,2,2H216a2,2,0,0,0,2-2ZM133.81,166.51a6,6,0,0,1-11.62,3C119.34,158.38,108.08,150,96,150s-23.33,8.38-26.19,19.5a6,6,0,0,1-11.62-3A38,38,0,0,1,76.78,143a30,30,0,1,1,38.45,0A38,38,0,0,1,133.81,166.51ZM96,138a18,18,0,1,0-18-18A18,18,0,0,0,96,138Z"/></svg>Resume and portfolio, or a few work samples</li>
+          </ul>
+        </div>
 
-      <div class="uxt-careers-gallery">
-        <div class="uxt-careers-shot"><div class="uxt-placeholder" role="img" aria-label="Image to come: Team photo, wide: anniversary celebration on the rooftop">
-  <p class="uxt-p uxt-p-xs uxt-placeholder-label">[Image: Team photo, wide: anniversary celebration on the rooftop]</p>
-</div></div>
-        <div class="uxt-careers-shot"><div class="uxt-placeholder" role="img" aria-label="Image to come: Team photo, tall: team outing by the pool">
-  <p class="uxt-p uxt-p-xs uxt-placeholder-label">[Image: Team photo, tall: team outing by the pool]</p>
-</div></div>
-        <div class="uxt-careers-shot"><div class="uxt-placeholder" role="img" aria-label="Image to come: Team photo: festival celebration in the office">
-  <p class="uxt-p uxt-p-xs uxt-placeholder-label">[Image: Team photo: festival celebration in the office]</p>
-</div></div>
-        <div class="uxt-careers-shot"><div class="uxt-placeholder" role="img" aria-label="Image to come: Team photo: game night in the studio">
-  <p class="uxt-p uxt-p-xs uxt-placeholder-label">[Image: Team photo: game night in the studio]</p>
-</div></div>
+        <div class="uxt-careers-depts">
+          <details class="uxt-careers-dept" open>
+            <summary class="uxt-careers-dept-head">
+              <h3 class="uxt-h3">Design</h3>
+              <span class="uxt-accent">2 roles</span>
+              <svg class="uxt-careers-dept-caret" width="24" height="24" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M212.24,100.24l-80,80a6,6,0,0,1-8.48,0l-80-80a6,6,0,0,1,8.48-8.48L128,167.51l75.76-75.75a6,6,0,0,1,8.48,8.48Z"/></svg>
+            </summary>
+            <ul class="uxt-careers-job-list">
+            <li class="uxt-careers-job">
+              <div class="uxt-careers-job-text">
+                <h4 class="uxt-h3-sm">UX/UI Design Intern</h4>
+                <p class="uxt-accent">Fresher</p>
+              </div>
+              <a href="mailto:hr@ux.team?subject=Application%3A%20UX%2FUI%20Design%20Intern" class="uxt-button uxt-button-secondary">
+  <span class="uxt-button-label">Apply Now</span>
+  <span class="uxt-button-circle">
+    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </span>
+</a>
+            </li>
+            <li class="uxt-careers-job">
+              <div class="uxt-careers-job-text">
+                <h4 class="uxt-h3-sm">UX/UI Designer</h4>
+                <p class="uxt-accent">1 to 3 years of experience</p>
+              </div>
+              <a href="mailto:hr@ux.team?subject=Application%3A%20UX%2FUI%20Designer" class="uxt-button uxt-button-secondary">
+  <span class="uxt-button-label">Apply Now</span>
+  <span class="uxt-button-circle">
+    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </span>
+</a>
+            </li>
+            </ul>
+          </details>
+          <details class="uxt-careers-dept" open>
+            <summary class="uxt-careers-dept-head">
+              <h3 class="uxt-h3">Marketing</h3>
+              <span class="uxt-accent">1 role</span>
+              <svg class="uxt-careers-dept-caret" width="24" height="24" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M212.24,100.24l-80,80a6,6,0,0,1-8.48,0l-80-80a6,6,0,0,1,8.48-8.48L128,167.51l75.76-75.75a6,6,0,0,1,8.48,8.48Z"/></svg>
+            </summary>
+            <ul class="uxt-careers-job-list">
+            <li class="uxt-careers-job">
+              <div class="uxt-careers-job-text">
+                <h4 class="uxt-h3-sm">Content Marketer</h4>
+                <p class="uxt-accent">1 to 3 years of experience</p>
+              </div>
+              <a href="mailto:hr@ux.team?subject=Application%3A%20Content%20Marketer" class="uxt-button uxt-button-secondary">
+  <span class="uxt-button-label">Apply Now</span>
+  <span class="uxt-button-circle">
+    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </span>
+</a>
+            </li>
+            </ul>
+          </details>
+        </div>
+      </div>
+
+      <div class="uxt-careers-band">
+        <div class="uxt-careers-band-text">
+          <h3 class="uxt-h3">Don't see the right role for you?</h3>
+          <p class="uxt-p uxt-p-sm">Send us your portfolio anyway, and tell us what you'd like to work on.</p>
+        </div>
+        <a href="mailto:hr@ux.team?subject=Portfolio" class="uxt-button uxt-button-primary">
+  <span class="uxt-button-label">Email Your Portfolio</span>
+  <span class="uxt-button-circle">
+    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </span>
+</a>
       </div>
     </div>
   </div>
 
-  <!-- ================= 7. INSIGHTS (homepage section, as it is) ================= -->
+  <!-- ================= 7. HOW WE HIRE ================= -->
+  <div class="uxt-full uxt-section">
+    <div class="uxt-container">
+      <div class="uxt-heading">
+  <p class="uxt-subheading underline-sky-blue">How we hire</p>
+  <h2 class="uxt-h2">Four steps, no&nbsp;surprises</h2>
+  <p class="uxt-p">What happens after you apply. [confirm steps with HR]</p>
+</div>
+
+      <ol class="uxt-careers-steps">
+        <li class="uxt-careers-step">
+          <span class="uxt-careers-tile"><svg width="32" height="32" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M225.88,30.12a13.83,13.83,0,0,0-13.7-3.58l-.11,0L20.14,84.77A14,14,0,0,0,18,110.85l85.56,41.64L145.12,238a13.87,13.87,0,0,0,12.61,8c.4,0,.81,0,1.21-.05a13.9,13.9,0,0,0,12.29-10.09l58.2-191.93,0-.11A13.83,13.83,0,0,0,225.88,30.12Zm-8,10.4L159.73,232.43l0,.11a2,2,0,0,1-3.76.26l-40.68-83.58,49-49a6,6,0,1,0-8.49-8.49l-49,49L23.15,100a2,2,0,0,1,.31-3.74l.11,0L215.48,38.08a1.94,1.94,0,0,1,1.92.52A2,2,0,0,1,217.92,40.52Z"/></svg></span>
+          <span class="uxt-accent">Step 1</span>
+          <h3 class="uxt-h3-sm">Apply</h3>
+          <p class="uxt-p uxt-p-sm">Send your resume and portfolio, with a line on the work you're proudest of.</p>
+        </li>
+        <li class="uxt-careers-step">
+          <span class="uxt-careers-tile"><svg width="32" height="32" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M216,82H182V48a14,14,0,0,0-14-14H40A14,14,0,0,0,26,48V176a6,6,0,0,0,3.42,5.41A5.86,5.86,0,0,0,32,182a6,6,0,0,0,3.77-1.33L73.71,150H74v34a14,14,0,0,0,14,14h94.29l37.94,30.67A6,6,0,0,0,224,230a5.86,5.86,0,0,0,2.58-.59A6,6,0,0,0,230,224V96A14,14,0,0,0,216,82ZM71.58,138a6,6,0,0,0-3.77,1.33L38,163.43V48a2,2,0,0,1,2-2H168a2,2,0,0,1,2,2v88a2,2,0,0,1-2,2ZM218,211.43l-29.81-24.1a6,6,0,0,0-3.77-1.33H88a2,2,0,0,1-2-2V150h82a14,14,0,0,0,14-14V94h34a2,2,0,0,1,2,2Z"/></svg></span>
+          <span class="uxt-accent">Step 2</span>
+          <h3 class="uxt-h3-sm">Intro call</h3>
+          <p class="uxt-p uxt-p-sm">A short call to get to know you and answer your questions about us.</p>
+        </li>
+        <li class="uxt-careers-step">
+          <span class="uxt-careers-tile"><svg width="32" height="32" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M216,42H134V24a6,6,0,0,0-12,0V42H40A14,14,0,0,0,26,56V176a14,14,0,0,0,14,14H83.52L59.31,220.25a6,6,0,0,0,9.38,7.5L98.88,190h58.24l30.19,37.75a6,6,0,0,0,9.38-7.5L172.48,190H216a14,14,0,0,0,14-14V56A14,14,0,0,0,216,42Zm2,134a2,2,0,0,1-2,2H40a2,2,0,0,1-2-2V56a2,2,0,0,1,2-2H216a2,2,0,0,1,2,2ZM102,120v24a6,6,0,0,1-12,0V120a6,6,0,0,1,12,0Zm32-16v40a6,6,0,0,1-12,0V104a6,6,0,0,1,12,0Zm32-16v56a6,6,0,0,1-12,0V88a6,6,0,0,1,12,0Z"/></svg></span>
+          <span class="uxt-accent">Step 3</span>
+          <h3 class="uxt-h3-sm">Portfolio walkthrough</h3>
+          <p class="uxt-p uxt-p-sm">Walk us through one project: the problem, your decisions and what changed.</p>
+        </li>
+        <li class="uxt-careers-step">
+          <span class="uxt-careers-tile"><svg width="32" height="32" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M252.51,108.8,227,57.75a14,14,0,0,0-18.78-6.27L182.66,64.26,129.53,50.2a6.1,6.1,0,0,0-3.06,0L73.34,64.26,47.79,51.48A14,14,0,0,0,29,57.75L3.49,108.8a14,14,0,0,0,6.26,18.78L36.9,141.16l55.61,39.72a6,6,0,0,0,2,.94l64,16A6.08,6.08,0,0,0,160,198a6,6,0,0,0,4.24-1.76l55.31-55.31,26.7-13.35a14,14,0,0,0,6.26-18.78Zm-53,35.16-35.8-28.68a6,6,0,0,0-8,.45c-18.65,18.79-39.5,16.42-52.79,7.92a2,2,0,0,1-.94-1.5,1.9,1.9,0,0,1,.51-1.55L146.43,78h33.86l28.41,56.82ZM14.11,115.69a2,2,0,0,1,.11-1.52L39.74,63.11a2,2,0,0,1,1.8-1.1,2,2,0,0,1,.89.21l22.21,11.1L37.32,128l-22.21-11.1A2,2,0,0,1,14.11,115.69Zm144.05,69.67-59.6-14.9L47.66,134.1,76.84,75.75,128,62.21l14.8,3.92a5.92,5.92,0,0,0-3,1.57L94.1,112.05a14,14,0,0,0,2.39,21.72c20.22,12.92,44.75,10.49,63.8-5.89L191,152.5Zm83.73-69.67a2,2,0,0,1-1,1.16L218.68,128,191.36,73.32l22.21-11.1a2,2,0,0,1,1.53-.11,2,2,0,0,1,1.16,1l25.52,51.06A2,2,0,0,1,241.89,115.69Zm-112,101.76a6,6,0,0,1-7.27,4.37L80.89,211.39a5.88,5.88,0,0,1-2-.94L52.52,191.64a6,6,0,1,1,7-9.77L84.91,200l40.61,10.15A6,6,0,0,1,129.88,217.45Z"/></svg></span>
+          <span class="uxt-accent">Step 4</span>
+          <h3 class="uxt-h3-sm">Meet the team</h3>
+          <p class="uxt-p uxt-p-sm">Meet the people you'll work with and see how the studio runs day to day.</p>
+        </li>
+      </ol>
+    </div>
+  </div>
+
+  <!-- ================= 8. INSIGHTS (homepage section, as it is) ================= -->
   <!-- ================= 9. INSIGHTS ================= -->
   <div class="uxt-full uxt-section uxt-insights">
     <div class="uxt-container">

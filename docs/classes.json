@@ -161,7 +161,8 @@
     "PART C",
     "PART D",
     "PART M",
-    "PART R"
+    "PART R",
+    "PART V (new)"
    ],
    "scope": "global",
    "scopes": [],
@@ -720,7 +721,6 @@
    "scopes": [],
    "example": ".uxt-button-trigger:hover .uxt-button-arrow:nth-of-type(1)",
    "usedIn": [
-    "pages/careers.html",
     "pages/homepage.html",
     "pages/what-we-do.html",
     "partials/sections/industries.html",
@@ -1459,18 +1459,15 @@
    "kind": "styled",
    "sources": [
     "PART C",
-    "PART R",
-    "PART V (new)"
+    "PART R"
    ],
    "scope": ".uxt-home",
    "scopes": [
     ".uxt-home",
-    ".uxt-about",
-    ".uxt-careers"
+    ".uxt-about"
    ],
    "example": ".uxt-home .uxt-stats",
    "usedIn": [
-    "pages/careers.html",
     "pages/homepage.html",
     "partials/sections/approach-stats.html"
    ]
@@ -1486,7 +1483,6 @@
    ],
    "example": ".uxt-home .uxt-stat-item",
    "usedIn": [
-    "pages/careers.html",
     "pages/homepage.html",
     "partials/sections/approach-stats.html"
    ]
@@ -1495,14 +1491,12 @@
    "kind": "styled",
    "sources": [
     "PART C",
-    "PART R",
-    "PART V (new)"
+    "PART R"
    ],
    "scope": "global",
    "scopes": [],
    "example": ".uxt-home .uxt-stat-num",
    "usedIn": [
-    "pages/careers.html",
     "pages/homepage.html",
     "partials/sections/approach-stats.html"
    ]
@@ -1518,7 +1512,6 @@
    ],
    "example": ".uxt-home .uxt-stat-text",
    "usedIn": [
-    "pages/careers.html",
     "pages/homepage.html",
     "partials/sections/approach-stats.html"
    ]
@@ -3872,7 +3865,7 @@
     "pages/careers.html"
    ]
   },
-  "uxt-careers-center": {
+  "uxt-careers-tile": {
    "kind": "styled",
    "sources": [
     "PART V (new)"
@@ -3881,7 +3874,7 @@
    "scopes": [
     ".uxt-careers"
    ],
-   "example": ".uxt-careers .uxt-careers-center",
+   "example": ".uxt-careers .uxt-careers-tile",
    "usedIn": [
     "pages/careers.html"
    ]
@@ -3914,6 +3907,62 @@
     "pages/careers.html"
    ]
   },
+  "uxt-careers-reel": {
+   "kind": "styled",
+   "sources": [
+    "PART V (new)"
+   ],
+   "scope": ".uxt-careers",
+   "scopes": [
+    ".uxt-careers"
+   ],
+   "example": ".uxt-careers .uxt-careers-reel",
+   "usedIn": [
+    "pages/careers.html"
+   ]
+  },
+  "uxt-careers-reel-track": {
+   "kind": "styled",
+   "sources": [
+    "PART V (new)"
+   ],
+   "scope": ".uxt-careers",
+   "scopes": [
+    ".uxt-careers"
+   ],
+   "example": ".uxt-careers .uxt-careers-reel-track",
+   "usedIn": [
+    "pages/careers.html"
+   ]
+  },
+  "uxt-careers-reel-list": {
+   "kind": "styled",
+   "sources": [
+    "PART V (new)"
+   ],
+   "scope": ".uxt-careers",
+   "scopes": [
+    ".uxt-careers"
+   ],
+   "example": ".uxt-careers .uxt-careers-reel-list",
+   "usedIn": [
+    "pages/careers.html"
+   ]
+  },
+  "uxt-careers-reel-item": {
+   "kind": "styled",
+   "sources": [
+    "PART V (new)"
+   ],
+   "scope": ".uxt-careers",
+   "scopes": [
+    ".uxt-careers"
+   ],
+   "example": ".uxt-careers .uxt-careers-reel-item",
+   "usedIn": [
+    "pages/careers.html"
+   ]
+  },
   "uxt-careers-grow-grid": {
    "kind": "styled",
    "sources": [
@@ -3942,7 +3991,7 @@
     "pages/careers.html"
    ]
   },
-  "uxt-careers-tile": {
+  "uxt-careers-why": {
    "kind": "styled",
    "sources": [
     "PART V (new)"
@@ -3951,12 +4000,12 @@
    "scopes": [
     ".uxt-careers"
    ],
-   "example": ".uxt-careers .uxt-careers-tile",
+   "example": ".uxt-careers .uxt-careers-why",
    "usedIn": [
     "pages/careers.html"
    ]
   },
-  "uxt-careers-roles": {
+  "uxt-careers-numbers": {
    "kind": "styled",
    "sources": [
     "PART V (new)"
@@ -3965,12 +4014,12 @@
    "scopes": [
     ".uxt-careers"
    ],
-   "example": ".uxt-careers .uxt-careers-roles",
+   "example": ".uxt-careers .uxt-careers-numbers",
    "usedIn": [
     "pages/careers.html"
    ]
   },
-  "uxt-careers-role-list": {
+  "uxt-careers-number": {
    "kind": "styled",
    "sources": [
     "PART V (new)"
@@ -3979,12 +4028,12 @@
    "scopes": [
     ".uxt-careers"
    ],
-   "example": ".uxt-careers .uxt-careers-role-list",
+   "example": ".uxt-careers .uxt-careers-number",
    "usedIn": [
     "pages/careers.html"
    ]
   },
-  "uxt-careers-role": {
+  "uxt-careers-number-value": {
    "kind": "styled",
    "sources": [
     "PART V (new)"
@@ -3993,12 +4042,12 @@
    "scopes": [
     ".uxt-careers"
    ],
-   "example": ".uxt-careers .uxt-careers-role",
+   "example": ".uxt-careers .uxt-careers-number-value",
    "usedIn": [
     "pages/careers.html"
    ]
   },
-  "uxt-careers-role-num": {
+  "uxt-careers-perks": {
    "kind": "styled",
    "sources": [
     "PART V (new)"
@@ -4007,12 +4056,12 @@
    "scopes": [
     ".uxt-careers"
    ],
-   "example": ".uxt-careers .uxt-careers-role-num",
+   "example": ".uxt-careers .uxt-careers-perks",
    "usedIn": [
     "pages/careers.html"
    ]
   },
-  "uxt-careers-role-text": {
+  "uxt-careers-perk": {
    "kind": "styled",
    "sources": [
     "PART V (new)"
@@ -4021,12 +4070,12 @@
    "scopes": [
     ".uxt-careers"
    ],
-   "example": ".uxt-careers .uxt-careers-role-text",
+   "example": ".uxt-careers .uxt-careers-perk",
    "usedIn": [
     "pages/careers.html"
    ]
   },
-  "uxt-careers-role-meta": {
+  "uxt-careers-perk-icon": {
    "kind": "styled",
    "sources": [
     "PART V (new)"
@@ -4035,12 +4084,12 @@
    "scopes": [
     ".uxt-careers"
    ],
-   "example": ".uxt-careers .uxt-careers-role-meta",
+   "example": ".uxt-careers .uxt-careers-perk-icon",
    "usedIn": [
     "pages/careers.html"
    ]
   },
-  "uxt-careers-role-icon": {
+  "uxt-careers-bento": {
    "kind": "styled",
    "sources": [
     "PART V (new)"
@@ -4049,24 +4098,12 @@
    "scopes": [
     ".uxt-careers"
    ],
-   "example": ".uxt-careers .uxt-careers-role-icon",
-   "usedIn": []
-  },
-  "uxt-careers-roles-note": {
-   "kind": "styled",
-   "sources": [
-    "PART V (new)"
-   ],
-   "scope": ".uxt-careers",
-   "scopes": [
-    ".uxt-careers"
-   ],
-   "example": ".uxt-careers .uxt-careers-roles-note",
+   "example": ".uxt-careers .uxt-careers-bento",
    "usedIn": [
     "pages/careers.html"
    ]
   },
-  "uxt-careers-values": {
+  "uxt-careers-bento-card": {
    "kind": "styled",
    "sources": [
     "PART V (new)"
@@ -4075,12 +4112,12 @@
    "scopes": [
     ".uxt-careers"
    ],
-   "example": ".uxt-careers .uxt-careers-values",
+   "example": ".uxt-careers .uxt-careers-bento-card",
    "usedIn": [
     "pages/careers.html"
    ]
   },
-  "uxt-careers-quote-grid": {
+  "uxt-careers-bento-tall": {
    "kind": "styled",
    "sources": [
     "PART V (new)"
@@ -4089,12 +4126,12 @@
    "scopes": [
     ".uxt-careers"
    ],
-   "example": ".uxt-careers .uxt-careers-quote-grid",
+   "example": ".uxt-careers .uxt-careers-bento-tall",
    "usedIn": [
     "pages/careers.html"
    ]
   },
-  "uxt-careers-quote-card": {
+  "uxt-careers-bento-photo": {
    "kind": "styled",
    "sources": [
     "PART V (new)"
@@ -4103,7 +4140,35 @@
    "scopes": [
     ".uxt-careers"
    ],
-   "example": ".uxt-careers .uxt-careers-quote-card",
+   "example": ".uxt-careers .uxt-careers-bento-photo",
+   "usedIn": [
+    "pages/careers.html"
+   ]
+  },
+  "uxt-careers-bento-values": {
+   "kind": "styled",
+   "sources": [
+    "PART V (new)"
+   ],
+   "scope": ".uxt-careers",
+   "scopes": [
+    ".uxt-careers"
+   ],
+   "example": ".uxt-careers .uxt-careers-bento-values .uxt-h3-sm",
+   "usedIn": [
+    "pages/careers.html"
+   ]
+  },
+  "uxt-careers-value-list": {
+   "kind": "styled",
+   "sources": [
+    "PART V (new)"
+   ],
+   "scope": ".uxt-careers",
+   "scopes": [
+    ".uxt-careers"
+   ],
+   "example": ".uxt-careers .uxt-careers-value-list",
    "usedIn": [
     "pages/careers.html"
    ]
@@ -4178,7 +4243,7 @@
     "pages/careers.html"
    ]
   },
-  "uxt-careers-gallery": {
+  "uxt-careers-jobs-row": {
    "kind": "styled",
    "sources": [
     "PART V (new)"
@@ -4187,12 +4252,12 @@
    "scopes": [
     ".uxt-careers"
    ],
-   "example": ".uxt-careers .uxt-careers-gallery",
+   "example": ".uxt-careers .uxt-careers-jobs-row",
    "usedIn": [
     "pages/careers.html"
    ]
   },
-  "uxt-careers-shot": {
+  "uxt-careers-jobs-intro": {
    "kind": "styled",
    "sources": [
     "PART V (new)"
@@ -4201,7 +4266,185 @@
    "scopes": [
     ".uxt-careers"
    ],
-   "example": ".uxt-careers .uxt-careers-shot:nth-child(1)",
+   "example": ".uxt-careers .uxt-careers-jobs-intro",
+   "usedIn": [
+    "pages/careers.html"
+   ]
+  },
+  "uxt-careers-jobs-facts": {
+   "kind": "styled",
+   "sources": [
+    "PART V (new)"
+   ],
+   "scope": ".uxt-careers",
+   "scopes": [
+    ".uxt-careers"
+   ],
+   "example": ".uxt-careers .uxt-careers-jobs-facts",
+   "usedIn": [
+    "pages/careers.html"
+   ]
+  },
+  "uxt-careers-fact-icon": {
+   "kind": "styled",
+   "sources": [
+    "PART V (new)"
+   ],
+   "scope": ".uxt-careers",
+   "scopes": [
+    ".uxt-careers"
+   ],
+   "example": ".uxt-careers .uxt-careers-fact-icon",
+   "usedIn": []
+  },
+  "uxt-careers-depts": {
+   "kind": "styled",
+   "sources": [
+    "PART V (new)"
+   ],
+   "scope": ".uxt-careers",
+   "scopes": [
+    ".uxt-careers"
+   ],
+   "example": ".uxt-careers .uxt-careers-depts",
+   "usedIn": [
+    "pages/careers.html"
+   ]
+  },
+  "uxt-careers-dept": {
+   "kind": "styled",
+   "sources": [
+    "PART V (new)"
+   ],
+   "scope": ".uxt-careers",
+   "scopes": [
+    ".uxt-careers"
+   ],
+   "example": ".uxt-careers .uxt-careers-dept",
+   "usedIn": [
+    "pages/careers.html"
+   ]
+  },
+  "uxt-careers-dept-head": {
+   "kind": "styled",
+   "sources": [
+    "PART V (new)"
+   ],
+   "scope": ".uxt-careers",
+   "scopes": [
+    ".uxt-careers"
+   ],
+   "example": ".uxt-careers .uxt-careers-dept-head",
+   "usedIn": [
+    "pages/careers.html"
+   ]
+  },
+  "uxt-careers-dept-caret": {
+   "kind": "styled",
+   "sources": [
+    "PART V (new)"
+   ],
+   "scope": ".uxt-careers",
+   "scopes": [
+    ".uxt-careers"
+   ],
+   "example": ".uxt-careers .uxt-careers-dept-caret",
+   "usedIn": []
+  },
+  "uxt-careers-job-list": {
+   "kind": "styled",
+   "sources": [
+    "PART V (new)"
+   ],
+   "scope": ".uxt-careers",
+   "scopes": [
+    ".uxt-careers"
+   ],
+   "example": ".uxt-careers .uxt-careers-job-list",
+   "usedIn": [
+    "pages/careers.html"
+   ]
+  },
+  "uxt-careers-job": {
+   "kind": "styled",
+   "sources": [
+    "PART V (new)"
+   ],
+   "scope": ".uxt-careers",
+   "scopes": [
+    ".uxt-careers"
+   ],
+   "example": ".uxt-careers .uxt-careers-job",
+   "usedIn": [
+    "pages/careers.html"
+   ]
+  },
+  "uxt-careers-job-text": {
+   "kind": "styled",
+   "sources": [
+    "PART V (new)"
+   ],
+   "scope": ".uxt-careers",
+   "scopes": [
+    ".uxt-careers"
+   ],
+   "example": ".uxt-careers .uxt-careers-job-text",
+   "usedIn": [
+    "pages/careers.html"
+   ]
+  },
+  "uxt-careers-band": {
+   "kind": "styled",
+   "sources": [
+    "PART V (new)"
+   ],
+   "scope": ".uxt-careers",
+   "scopes": [
+    ".uxt-careers"
+   ],
+   "example": ".uxt-careers .uxt-careers-band",
+   "usedIn": [
+    "pages/careers.html"
+   ]
+  },
+  "uxt-careers-band-text": {
+   "kind": "styled",
+   "sources": [
+    "PART V (new)"
+   ],
+   "scope": ".uxt-careers",
+   "scopes": [
+    ".uxt-careers"
+   ],
+   "example": ".uxt-careers .uxt-careers-band-text",
+   "usedIn": [
+    "pages/careers.html"
+   ]
+  },
+  "uxt-careers-steps": {
+   "kind": "styled",
+   "sources": [
+    "PART V (new)"
+   ],
+   "scope": ".uxt-careers",
+   "scopes": [
+    ".uxt-careers"
+   ],
+   "example": ".uxt-careers .uxt-careers-steps",
+   "usedIn": [
+    "pages/careers.html"
+   ]
+  },
+  "uxt-careers-step": {
+   "kind": "styled",
+   "sources": [
+    "PART V (new)"
+   ],
+   "scope": ".uxt-careers",
+   "scopes": [
+    ".uxt-careers"
+   ],
+   "example": ".uxt-careers .uxt-careers-step",
    "usedIn": [
     "pages/careers.html"
    ]

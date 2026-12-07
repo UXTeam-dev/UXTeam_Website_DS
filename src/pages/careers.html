@@ -6,30 +6,57 @@
      sections, so they are not in this file.
      Header: set the Salient header on this page to the same light mode
      as the About page (dark logo and nav on the light hero).
-     CSS: uxteam-site.css (homepage Part C for stats and insight cards)
+     CSS: uxteam-site.css (homepage Part C for buttons and insight cards)
      + PART V (src/css/parts/part-v-careers.css).
+     Images to upload to /wp-content/uploads/2026/12/: careers-life-01.webp
+     to careers-life-10.webp (team photos from the old career page, about
+     640 x 760, cropped to fill). No script: the photo strip and the role
+     groups work with CSS and <details>.
      ============================================================ -->
 <div class="uxt-home uxt-careers">
 
-  <!-- ================= 1. HERO (light, as on About) ================= -->
+  <!-- ================= 1. HERO (light, as on About) + PHOTO STRIP ================= -->
   <div class="uxt-full uxt-section uxt-careers-hero">
     <div class="uxt-container">
       <div class="uxt-careers-hero-content">
         <p class="uxt-subheading underline-sky-blue">Careers at UXTeam</p>
-        <h1 class="uxt-h1">Grow with a team that thinks before&nbsp;it&nbsp;designs</h1>
-        <p class="uxt-p uxt-p-lg">We're a UX-led design studio for B2B teams in India, the UAE and the USA. Join people who ask hard questions, keep learning and own their&nbsp;work.</p>
+        <h1 class="uxt-h1">Help us design how B2B teams&nbsp;grow</h1>
+        <p class="uxt-p uxt-p-lg">We're a UX-led design studio for B2B teams in India, the UAE and the USA. We're looking for curious people who ask hard questions and own their&nbsp;work.</p>
         <!-- @include partials/elements/button.html type="primary" label="See Open Roles" href="#open-roles" -->
       </div>
+    </div>
 
-      <div class="uxt-stats">
-        <div class="uxt-stat-item"><p class="uxt-h2 uxt-stat-num">8+</p><p class="uxt-h3 uxt-stat-text">Years in Business</p></div>
-        <div class="uxt-stat-item"><p class="uxt-h2 uxt-stat-num">450+</p><p class="uxt-h3 uxt-stat-text">Projects Designed</p></div>
-        <div class="uxt-stat-item"><p class="uxt-h2 uxt-stat-num">3</p><p class="uxt-h3 uxt-stat-text">Countries, One Team</p></div>
+    <div class="uxt-careers-reel" role="region" aria-label="Life at UXTeam in photos">
+      <div class="uxt-careers-reel-track">
+        <ul class="uxt-careers-reel-list">
+          <li class="uxt-careers-reel-item"><img src="/wp-content/uploads/2026/12/careers-life-01.webp" alt="The team celebrating the studio anniversary on the rooftop" width="320" height="380" loading="lazy"></li>
+          <li class="uxt-careers-reel-item"><img src="/wp-content/uploads/2026/12/careers-life-02.webp" alt="Team session with an industry expert on a video call" width="320" height="380" loading="lazy"></li>
+          <li class="uxt-careers-reel-item"><img src="/wp-content/uploads/2026/12/careers-life-03.webp" alt="Festival celebration in the office" width="320" height="380" loading="lazy"></li>
+          <li class="uxt-careers-reel-item"><img src="/wp-content/uploads/2026/12/careers-life-04.webp" alt="Team outing by the pool" width="320" height="380" loading="lazy"></li>
+          <li class="uxt-careers-reel-item"><img src="/wp-content/uploads/2026/12/careers-life-05.webp" alt="A game of Jenga in the studio" width="320" height="380" loading="lazy"></li>
+          <li class="uxt-careers-reel-item"><img src="/wp-content/uploads/2026/12/careers-life-06.webp" alt="Training session in the studio" width="320" height="380" loading="lazy"></li>
+          <li class="uxt-careers-reel-item"><img src="/wp-content/uploads/2026/12/careers-life-07.webp" alt="An evening out with the team" width="320" height="380" loading="lazy"></li>
+          <li class="uxt-careers-reel-item"><img src="/wp-content/uploads/2026/12/careers-life-08.webp" alt="Celebrating a work anniversary with balloons" width="320" height="380" loading="lazy"></li>
+          <li class="uxt-careers-reel-item"><img src="/wp-content/uploads/2026/12/careers-life-09.webp" alt="The team cheering after a turf match" width="320" height="380" loading="lazy"></li>
+          <li class="uxt-careers-reel-item"><img src="/wp-content/uploads/2026/12/careers-life-10.webp" alt="Team celebration in traditional dress" width="320" height="380" loading="lazy"></li>
+        </ul>
+        <ul class="uxt-careers-reel-list" aria-hidden="true">
+          <li class="uxt-careers-reel-item"><img src="/wp-content/uploads/2026/12/careers-life-01.webp" alt="" width="320" height="380" loading="lazy"></li>
+          <li class="uxt-careers-reel-item"><img src="/wp-content/uploads/2026/12/careers-life-02.webp" alt="" width="320" height="380" loading="lazy"></li>
+          <li class="uxt-careers-reel-item"><img src="/wp-content/uploads/2026/12/careers-life-03.webp" alt="" width="320" height="380" loading="lazy"></li>
+          <li class="uxt-careers-reel-item"><img src="/wp-content/uploads/2026/12/careers-life-04.webp" alt="" width="320" height="380" loading="lazy"></li>
+          <li class="uxt-careers-reel-item"><img src="/wp-content/uploads/2026/12/careers-life-05.webp" alt="" width="320" height="380" loading="lazy"></li>
+          <li class="uxt-careers-reel-item"><img src="/wp-content/uploads/2026/12/careers-life-06.webp" alt="" width="320" height="380" loading="lazy"></li>
+          <li class="uxt-careers-reel-item"><img src="/wp-content/uploads/2026/12/careers-life-07.webp" alt="" width="320" height="380" loading="lazy"></li>
+          <li class="uxt-careers-reel-item"><img src="/wp-content/uploads/2026/12/careers-life-08.webp" alt="" width="320" height="380" loading="lazy"></li>
+          <li class="uxt-careers-reel-item"><img src="/wp-content/uploads/2026/12/careers-life-09.webp" alt="" width="320" height="380" loading="lazy"></li>
+          <li class="uxt-careers-reel-item"><img src="/wp-content/uploads/2026/12/careers-life-10.webp" alt="" width="320" height="380" loading="lazy"></li>
+        </ul>
       </div>
     </div>
   </div>
 
-  <!-- ================= 2. HOW WE GROW ================= -->
+  <!-- ================= 2. LIFE AT UXTEAM ================= -->
   <div class="uxt-full uxt-section">
     <div class="uxt-container">
       <!-- @include partials/elements/heading-intro.html sub="Life at UXTeam" title="How we learn and grow&nbsp;together" intro="Three habits that keep the team curious, connected and sharp." -->
@@ -54,89 +81,101 @@
     </div>
   </div>
 
-  <!-- ================= 3. OPEN ROLES (Deep Navy) ================= -->
-  <div class="uxt-full uxt-section uxt-careers-roles" id="open-roles">
+  <!-- ================= 3. WHY BUILD YOUR CAREER HERE (Deep Navy, numbers + what you get) ================= -->
+  <div class="uxt-full uxt-section uxt-careers-why">
     <div class="uxt-container">
-      <!-- @include partials/elements/heading-intro.html sub="Open roles" title="Find your place on the&nbsp;team" intro="We hire for curiosity and care as much as skill. Pick a role and send us your portfolio." underline="white" white="uxt-white" -->
+      <!-- @include partials/elements/heading-intro.html sub="Why UXTeam" title="Why build your career&nbsp;here" intro="Real B2B products, experienced people beside you, and work that gets measured." underline="white" white="uxt-white" -->
 
-      <ul class="uxt-careers-role-list">
-        <li>
-          <a href="mailto:hr@ux.team?subject=Application%3A%20UX%2FUI%20Design%20Intern" class="uxt-careers-role uxt-button-trigger">
-            <span class="uxt-accent uxt-careers-role-num">01</span>
-            <div class="uxt-careers-role-text">
-              <h3 class="uxt-h3 uxt-white">UX/UI Design Intern</h3>
-              <span class="uxt-p uxt-p-sm uxt-careers-role-meta"><!-- @icon briefcase size="24" class="uxt-careers-role-icon" -->Fresher</span>
-            </div>
-            <!-- @include partials/elements/button-icon.html mod="uxt-button-dark" -->
-          </a>
-        </li>
-        <li>
-          <a href="mailto:hr@ux.team?subject=Application%3A%20UX%2FUI%20Designer" class="uxt-careers-role uxt-button-trigger">
-            <span class="uxt-accent uxt-careers-role-num">02</span>
-            <div class="uxt-careers-role-text">
-              <h3 class="uxt-h3 uxt-white">UX/UI Designer</h3>
-              <span class="uxt-p uxt-p-sm uxt-careers-role-meta"><!-- @icon briefcase size="24" class="uxt-careers-role-icon" -->1 to 3 years of experience</span>
-            </div>
-            <!-- @include partials/elements/button-icon.html mod="uxt-button-dark" -->
-          </a>
-        </li>
-        <li>
-          <a href="mailto:hr@ux.team?subject=Application%3A%20Content%20Marketer" class="uxt-careers-role uxt-button-trigger">
-            <span class="uxt-accent uxt-careers-role-num">03</span>
-            <div class="uxt-careers-role-text">
-              <h3 class="uxt-h3 uxt-white">Content Marketer</h3>
-              <span class="uxt-p uxt-p-sm uxt-careers-role-meta"><!-- @icon briefcase size="24" class="uxt-careers-role-icon" -->1 to 3 years of experience</span>
-            </div>
-            <!-- @include partials/elements/button-icon.html mod="uxt-button-dark" -->
-          </a>
-        </li>
-      </ul>
+      <div class="uxt-careers-numbers">
+        <div class="uxt-careers-number"><p class="uxt-careers-number-value">8+</p><p class="uxt-p uxt-p-sm uxt-white">Years in business</p></div>
+        <div class="uxt-careers-number"><p class="uxt-careers-number-value">450+</p><p class="uxt-p uxt-p-sm uxt-white">Projects designed</p></div>
+        <div class="uxt-careers-number"><p class="uxt-careers-number-value">50+</p><p class="uxt-p uxt-p-sm uxt-white">Agency partners</p></div>
+        <div class="uxt-careers-number"><p class="uxt-careers-number-value">3</p><p class="uxt-p uxt-p-sm uxt-white">Countries: India, UAE, USA</p></div>
+      </div>
 
-      <p class="uxt-p uxt-white uxt-careers-roles-note">Don't see your role? Send your resume and portfolio to hr@ux.team [confirm email] and tell us what you'd like to work on.</p>
-      <div class="uxt-careers-center">
-        <!-- @include partials/elements/button.html type="primary" mod="uxt-button-dark" label="Email Your Portfolio" href="mailto:hr@ux.team?subject=Portfolio" -->
+      <div class="uxt-careers-perks">
+        <div class="uxt-careers-perk">
+          <span class="uxt-careers-perk-icon"><!-- @icon user-circle-check size="32" --></span>
+          <h3 class="uxt-h3-sm uxt-white">Experienced people beside you</h3>
+          <p class="uxt-p uxt-p-sm">Work with senior designers and strategists, led by a founder with 20+ years in design.</p>
+        </div>
+        <div class="uxt-careers-perk">
+          <span class="uxt-careers-perk-icon"><!-- @icon app-window size="32" --></span>
+          <h3 class="uxt-h3-sm uxt-white">Real B2B products</h3>
+          <p class="uxt-p uxt-p-sm">Design for SaaS and AI, FinTech, real estate and event platforms with real customers.</p>
+        </div>
+        <div class="uxt-careers-perk">
+          <span class="uxt-careers-perk-icon"><!-- @icon code size="32" --></span>
+          <h3 class="uxt-h3-sm uxt-white">Design and build together</h3>
+          <p class="uxt-p uxt-p-sm">Our in-house developers build what you design, so nothing gets lost in handoff.</p>
+        </div>
+        <div class="uxt-careers-perk">
+          <span class="uxt-careers-perk-icon"><!-- @icon sparkle size="32" --></span>
+          <h3 class="uxt-h3-sm uxt-white">AI in the workflow</h3>
+          <p class="uxt-p uxt-p-sm">Use AI for first-pass analysis and drafts, and learn where judgment still matters.</p>
+        </div>
+        <div class="uxt-careers-perk">
+          <span class="uxt-careers-perk-icon"><!-- @icon chart-line-up size="32" --></span>
+          <h3 class="uxt-h3-sm uxt-white">Work that gets measured</h3>
+          <p class="uxt-p uxt-p-sm">Projects start with one agreed metric, so you see what your design changed.</p>
+        </div>
+        <div class="uxt-careers-perk">
+          <span class="uxt-careers-perk-icon"><!-- @icon globe-hemisphere-east size="32" --></span>
+          <h3 class="uxt-h3-sm uxt-white">One team, three countries</h3>
+          <p class="uxt-p uxt-p-sm">Work with teammates and clients across India, the UAE and the USA.</p>
+        </div>
       </div>
     </div>
   </div>
 
-  <!-- ================= 4. CULTURE ================= -->
+  <!-- ================= 4. OUR CULTURE (bento: quotes, photo, values) ================= -->
   <div class="uxt-full uxt-section">
     <div class="uxt-container">
       <!-- @include partials/elements/heading-intro.html sub="Our culture" title="People who love the work, and each&nbsp;other" intro="Customers will never love a company until the people inside it love it first." -->
 
-      <ul class="uxt-careers-values" aria-label="Our values">
-        <li class="uxt-accent">Creativity first</li>
-        <li class="uxt-accent">Respect</li>
-        <li class="uxt-accent">Trust</li>
-        <li class="uxt-accent">Transparency</li>
-        <li class="uxt-accent">Strong work ethic</li>
-        <li class="uxt-accent">Team player</li>
-        <li class="uxt-accent">Accountability</li>
-      </ul>
-
-      <div class="uxt-careers-quote-grid">
-        <figure class="uxt-careers-quote-card">
-          <blockquote class="uxt-careers-quote">&ldquo;UXTeam offers great personal and professional growth opportunities, and has a supportive and friendly work environment.&rdquo;</blockquote>
-          <figcaption class="uxt-careers-quote-person">
-            <span class="uxt-label">Vishal Kumar</span>
-            <span class="uxt-accent">UX Lead</span>
-          </figcaption>
-        </figure>
-        <figure class="uxt-careers-quote-card">
+      <div class="uxt-careers-bento">
+        <figure class="uxt-careers-bento-card uxt-careers-bento-tall">
+          <span class="uxt-careers-tile"><!-- @icon quotes size="32" --></span>
           <blockquote class="uxt-careers-quote">&ldquo;A positive work environment is what one needs to learn and evolve professionally and UXTeam offers that. What I love about UXTeam is the people I work with and the sense of accomplishment I get after working each day.&rdquo;</blockquote>
           <figcaption class="uxt-careers-quote-person">
             <span class="uxt-label">Sanjana Muley</span>
             <span class="uxt-accent">Content Designer [confirm role]</span>
           </figcaption>
         </figure>
+
+        <div class="uxt-careers-bento-photo">
+          <img src="/wp-content/uploads/2026/12/careers-life-01.webp" alt="The UXTeam team celebrating the studio anniversary on the rooftop" width="785" height="373" loading="lazy">
+        </div>
+
+        <div class="uxt-careers-bento-card uxt-careers-bento-values">
+          <h3 class="uxt-h3-sm">What we value</h3>
+          <ul class="uxt-careers-value-list">
+            <li class="uxt-p uxt-p-sm">Creativity first</li>
+            <li class="uxt-p uxt-p-sm">Respect</li>
+            <li class="uxt-p uxt-p-sm">Trust</li>
+            <li class="uxt-p uxt-p-sm">Transparency</li>
+            <li class="uxt-p uxt-p-sm">Strong work ethic</li>
+            <li class="uxt-p uxt-p-sm">Team player</li>
+            <li class="uxt-p uxt-p-sm">Accountability</li>
+          </ul>
+        </div>
+
+        <figure class="uxt-careers-bento-card">
+          <span class="uxt-careers-tile"><!-- @icon quotes size="32" --></span>
+          <blockquote class="uxt-careers-quote">&ldquo;UXTeam offers great personal and professional growth opportunities, and has a supportive and friendly work environment.&rdquo;</blockquote>
+          <figcaption class="uxt-careers-quote-person">
+            <span class="uxt-label">Vishal Kumar</span>
+            <span class="uxt-accent">UX Lead</span>
+          </figcaption>
+        </figure>
       </div>
     </div>
   </div>
 
-  <!-- ================= 5. PRINCIPLES (Warm Glow) ================= -->
+  <!-- ================= 5. PRINCIPLES (Warm Glow, white cards) ================= -->
   <div class="uxt-full uxt-section uxt-careers-principles">
     <div class="uxt-container">
-      <!-- @include partials/elements/heading-intro.html sub="What we value" title="Principles we believe in" intro="How we work with each other, and with the people we design for." -->
+      <!-- @include partials/elements/heading-intro.html sub="What we believe" title="Principles we work&nbsp;by" intro="How we work with each other, and with the people we design for." -->
 
       <div class="uxt-careers-principle-grid">
         <div class="uxt-careers-principle">
@@ -173,21 +212,108 @@
     </div>
   </div>
 
-  <!-- ================= 6. UXTEAM IN MOTION ================= -->
-  <div class="uxt-full uxt-section">
+  <!-- ================= 6. OPEN ROLES (split: intro left, role groups right) ================= -->
+  <div class="uxt-full uxt-section" id="open-roles">
     <div class="uxt-container">
-      <!-- @include partials/elements/heading-intro.html sub="UXTeam in motion" title="Growing, learning and celebrating together" intro="A few moments from the studio, our outings and the days we stop to celebrate." -->
+      <div class="uxt-careers-jobs-row">
+        <div class="uxt-careers-jobs-intro">
+          <p class="uxt-subheading underline-sky-blue">Open roles</p>
+          <h2 class="uxt-h2">Join us to shape what B2B teams&nbsp;use</h2>
+          <p class="uxt-p">If a role fits, we'd love to hear from you. Send your resume and portfolio, and tell us about a project you're proud of.</p>
+          <ul class="uxt-careers-jobs-facts">
+            <li class="uxt-p uxt-p-sm"><!-- @icon envelope-simple size="24" class="uxt-careers-fact-icon" -->Apply by email: hr@ux.team [confirm email]</li>
+            <li class="uxt-p uxt-p-sm"><!-- @icon identification-card size="24" class="uxt-careers-fact-icon" -->Resume and portfolio, or a few work samples</li>
+          </ul>
+        </div>
 
-      <div class="uxt-careers-gallery">
-        <div class="uxt-careers-shot"><!-- @include partials/elements/placeholder.html label="Team photo, wide: anniversary celebration on the rooftop" --></div>
-        <div class="uxt-careers-shot"><!-- @include partials/elements/placeholder.html label="Team photo, tall: team outing by the pool" --></div>
-        <div class="uxt-careers-shot"><!-- @include partials/elements/placeholder.html label="Team photo: festival celebration in the office" --></div>
-        <div class="uxt-careers-shot"><!-- @include partials/elements/placeholder.html label="Team photo: game night in the studio" --></div>
+        <div class="uxt-careers-depts">
+          <details class="uxt-careers-dept" open>
+            <summary class="uxt-careers-dept-head">
+              <h3 class="uxt-h3">Design</h3>
+              <span class="uxt-accent">2 roles</span>
+              <!-- @icon caret-down size="24" class="uxt-careers-dept-caret" -->
+            </summary>
+            <ul class="uxt-careers-job-list">
+            <li class="uxt-careers-job">
+              <div class="uxt-careers-job-text">
+                <h4 class="uxt-h3-sm">UX/UI Design Intern</h4>
+                <p class="uxt-accent">Fresher</p>
+              </div>
+              <!-- @include partials/elements/button.html type="secondary" label="Apply Now" href="mailto:hr@ux.team?subject=Application%3A%20UX%2FUI%20Design%20Intern" -->
+            </li>
+            <li class="uxt-careers-job">
+              <div class="uxt-careers-job-text">
+                <h4 class="uxt-h3-sm">UX/UI Designer</h4>
+                <p class="uxt-accent">1 to 3 years of experience</p>
+              </div>
+              <!-- @include partials/elements/button.html type="secondary" label="Apply Now" href="mailto:hr@ux.team?subject=Application%3A%20UX%2FUI%20Designer" -->
+            </li>
+            </ul>
+          </details>
+          <details class="uxt-careers-dept" open>
+            <summary class="uxt-careers-dept-head">
+              <h3 class="uxt-h3">Marketing</h3>
+              <span class="uxt-accent">1 role</span>
+              <!-- @icon caret-down size="24" class="uxt-careers-dept-caret" -->
+            </summary>
+            <ul class="uxt-careers-job-list">
+            <li class="uxt-careers-job">
+              <div class="uxt-careers-job-text">
+                <h4 class="uxt-h3-sm">Content Marketer</h4>
+                <p class="uxt-accent">1 to 3 years of experience</p>
+              </div>
+              <!-- @include partials/elements/button.html type="secondary" label="Apply Now" href="mailto:hr@ux.team?subject=Application%3A%20Content%20Marketer" -->
+            </li>
+            </ul>
+          </details>
+        </div>
+      </div>
+
+      <div class="uxt-careers-band">
+        <div class="uxt-careers-band-text">
+          <h3 class="uxt-h3">Don't see the right role for you?</h3>
+          <p class="uxt-p uxt-p-sm">Send us your portfolio anyway, and tell us what you'd like to work on.</p>
+        </div>
+        <!-- @include partials/elements/button.html type="primary" label="Email Your Portfolio" href="mailto:hr@ux.team?subject=Portfolio" -->
       </div>
     </div>
   </div>
 
-  <!-- ================= 7. INSIGHTS (homepage section, as it is) ================= -->
+  <!-- ================= 7. HOW WE HIRE ================= -->
+  <div class="uxt-full uxt-section">
+    <div class="uxt-container">
+      <!-- @include partials/elements/heading-intro.html sub="How we hire" title="Four steps, no&nbsp;surprises" intro="What happens after you apply. [confirm steps with HR]" -->
+
+      <ol class="uxt-careers-steps">
+        <li class="uxt-careers-step">
+          <span class="uxt-careers-tile"><!-- @icon paper-plane-tilt size="32" --></span>
+          <span class="uxt-accent">Step 1</span>
+          <h3 class="uxt-h3-sm">Apply</h3>
+          <p class="uxt-p uxt-p-sm">Send your resume and portfolio, with a line on the work you're proudest of.</p>
+        </li>
+        <li class="uxt-careers-step">
+          <span class="uxt-careers-tile"><!-- @icon chats size="32" --></span>
+          <span class="uxt-accent">Step 2</span>
+          <h3 class="uxt-h3-sm">Intro call</h3>
+          <p class="uxt-p uxt-p-sm">A short call to get to know you and answer your questions about us.</p>
+        </li>
+        <li class="uxt-careers-step">
+          <span class="uxt-careers-tile"><!-- @icon presentation-chart size="32" --></span>
+          <span class="uxt-accent">Step 3</span>
+          <h3 class="uxt-h3-sm">Portfolio walkthrough</h3>
+          <p class="uxt-p uxt-p-sm">Walk us through one project: the problem, your decisions and what changed.</p>
+        </li>
+        <li class="uxt-careers-step">
+          <span class="uxt-careers-tile"><!-- @icon handshake size="32" --></span>
+          <span class="uxt-accent">Step 4</span>
+          <h3 class="uxt-h3-sm">Meet the team</h3>
+          <p class="uxt-p uxt-p-sm">Meet the people you'll work with and see how the studio runs day to day.</p>
+        </li>
+      </ol>
+    </div>
+  </div>
+
+  <!-- ================= 8. INSIGHTS (homepage section, as it is) ================= -->
   <!-- @include partials/sections/insights.html -->
 
   <!-- Book a Discovery Call and the footer come from the footer global section
