@@ -65,9 +65,10 @@
         Salient header stays in its light mode as on About, and an auto
         scrolling photo strip (the logo strip's uxt-marquee, Part C).
      2. Life at UXTeam: three columns with a soft tint icon tile.
-     3. Why UXTeam: the page's Deep Navy band, numbers row and six points
-        with Peach stroke icon tiles (service card stroke, Part C).
-     4. Culture: bento of white cards (two quotes, values) and one photo.
+     3. Why UXTeam: the page's Deep Navy band, six points with soft tint
+        icon tiles, then the numbers row.
+     4. Culture: as on the old career page, a statement and value tags
+        on the left, two team quote cards with photos on the right.
      5. Principles: Warm Glow band (About beliefs, Part R), white cards.
      6. Open roles: split, intro left, role groups right (<details>, no
         script), then a Mist CTA band (LLM.md 13.9).
@@ -207,6 +208,7 @@
 .uxt-careers .uxt-careers-numbers {
     display: grid;
     grid-template-columns: repeat(4, minmax(0, 1fr));
+    margin-top: 80px;
     border-top: 1px solid rgba(255, 255, 255, 0.2);
     border-bottom: 1px solid rgba(255, 255, 255, 0.2);
 }
@@ -243,7 +245,6 @@
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 48px 30px;
-    margin-top: 64px;
 }
 
 .uxt-careers .uxt-careers-perk {
@@ -257,7 +258,7 @@
     color: #e4f0ff !important;
 }
 
-/* Icon tile on dark: no fill, Peach stroke (service card stroke, Part C) */
+/* Icon tile on dark: the same soft tint tile as the light sections */
 .uxt-careers .uxt-careers-perk-icon {
     display: flex;
     align-items: center;
@@ -265,119 +266,103 @@
     width: 56px;
     height: 56px;
     margin-bottom: 8px;
-    border: 1px solid var(--uxt-color-peach);
     border-radius: 8px;
-    color: #ffffff;
+    background: linear-gradient(135deg, #a9fbff 0%, #fedfba 100%);
+    color: var(--uxt-color-navy);
 }
 
-/* ---------- 4. Culture (bento) ---------- */
-.uxt-careers .uxt-careers-bento {
+/* ---------- 4. Culture (statement and values, team voices) ---------- */
+.uxt-careers .uxt-careers-culture-row {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    grid-template-rows: minmax(300px, auto) minmax(300px, auto);
-    gap: 30px;
+    grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+    gap: 80px;
+    align-items: start;
 }
 
-.uxt-careers .uxt-careers-bento-card {
+.uxt-careers .uxt-careers-culture-intro .uxt-h2 {
+    margin: 16px 0 40px !important;
+}
+
+.uxt-careers .uxt-careers-culture-intro .uxt-accent {
+    display: block;
+    margin: 0 0 16px !important;
+    color: var(--uxt-color-navy) !important;
+}
+
+/* Value tags: not clickable, so radius 8 and Steel stroke, not a CTA pill */
+.uxt-careers .uxt-careers-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+.uxt-careers .uxt-careers-chips li {
+    margin: 0 !important;
+    padding: 10px 20px !important;
+    list-style: none !important;
+    background: #ffffff;
+    border: 1px solid var(--uxt-color-border);
+    border-radius: 8px;
+    color: var(--uxt-color-navy) !important;
+}
+
+.uxt-careers .uxt-careers-voices {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.uxt-careers .uxt-careers-voice {
     display: flex;
     flex-direction: column;
     gap: 24px;
     margin: 0;
-    padding: 40px 40px 32px;
+    padding: 40px;
     background: #ffffff;
     border: 1px solid var(--uxt-color-border);
     border-radius: 8px;
 }
 
-.uxt-careers .uxt-careers-bento-tall {
-    grid-column: 1;
-    grid-row: 1 / span 2;
+.uxt-careers .uxt-careers-voice-person {
+    display: flex;
+    align-items: center;
+    gap: 20px;
 }
 
-.uxt-careers .uxt-careers-bento-photo {
-    grid-column: 2 / span 2;
-    grid-row: 1;
-    min-height: 300px;
-    border-radius: 8px;
-    overflow: hidden;
+.uxt-careers .uxt-careers-voice-person img {
+    flex: none;
+    width: 64px !important;
+    height: 64px !important;
+    margin: 0 !important;
+    border-radius: 50%;
+    object-fit: cover;
     background: #f2f3f8;
 }
 
-.uxt-careers .uxt-careers-bento-photo img {
-    display: block;
-    width: 100% !important;
-    height: 100% !important;
-    max-width: none !important;
-    margin: 0 !important;
-    object-fit: cover;
-    object-position: center 30%;
+.uxt-careers .uxt-careers-voice-name {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
 }
 
-.uxt-careers .uxt-careers-bento-values .uxt-h3-sm {
+.uxt-careers .uxt-careers-voice-name .uxt-label {
     color: var(--uxt-color-navy) !important;
 }
 
-.uxt-careers .uxt-careers-value-list {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 10px;
-    margin: 0 !important;
-    padding: 0 !important;
-}
-
-.uxt-careers .uxt-careers-value-list li {
-    position: relative;
-    margin: 0 !important;
-    padding: 0 0 0 18px !important;
-    list-style: none !important;
-}
-
-/* G4 dot before each value (signature accent, small) */
-.uxt-careers .uxt-careers-value-list li::before {
-    content: '';
-    position: absolute;
-    top: 0.65em;
-    left: 0;
-    width: 8px;
-    height: 8px;
-    border-radius: 50%;
-    background: linear-gradient(135deg, #a9fbff 0%, #fedfba 100%);
-    box-shadow: inset 0 0 0 1px rgba(10, 27, 51, 0.25);
-}
-
-/* Team quote: Besley Italic (the quote style), sized for a card */
-.uxt-careers .uxt-careers-quote {
-    flex: 1;
+.uxt-careers .uxt-careers-voice-quote {
     margin: 0 !important;
     padding: 0 !important;
     border: 0 !important;
     background: none !important;
     quotes: none;
-    font-family: var(--uxt-font-besley) !important;
-    font-style: italic !important;
-    font-weight: 400 !important;
-    font-size: 22px !important;
-    line-height: 1.6 !important;
-    letter-spacing: 0 !important;
-    color: var(--uxt-color-navy) !important;
 }
 
-.uxt-careers .uxt-careers-quote::before,
-.uxt-careers .uxt-careers-quote::after {
+.uxt-careers .uxt-careers-voice-quote::before,
+.uxt-careers .uxt-careers-voice-quote::after {
     content: none !important;
     display: none !important;
-}
-
-.uxt-careers .uxt-careers-quote-person {
-    display: flex;
-    flex-direction: column;
-    gap: 2px;
-    padding-top: 20px;
-    border-top: 1px solid var(--uxt-color-border);
-}
-
-.uxt-careers .uxt-careers-quote-person .uxt-label {
-    color: var(--uxt-color-navy) !important;
 }
 
 /* ---------- 5. Principles (Warm Glow, white cards) ---------- */
@@ -633,25 +618,18 @@
     .uxt-careers .uxt-careers-perks {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
-    .uxt-careers .uxt-careers-bento {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        grid-template-rows: auto;
+    .uxt-careers .uxt-careers-numbers {
+        margin-top: 64px;
+    }
+    .uxt-careers .uxt-careers-culture-row {
+        grid-template-columns: 1fr;
+        gap: 56px;
+    }
+    .uxt-careers .uxt-careers-voices {
         gap: 24px;
     }
-    .uxt-careers .uxt-careers-bento-photo {
-        grid-column: 1 / -1;
-        grid-row: 1;
-        height: 320px;
-    }
-    .uxt-careers .uxt-careers-bento-tall {
-        grid-column: 1;
-        grid-row: 2 / span 2;
-    }
-    .uxt-careers .uxt-careers-bento-card {
+    .uxt-careers .uxt-careers-voice {
         padding: 32px;
-    }
-    .uxt-careers .uxt-careers-quote {
-        font-size: 20px !important;
     }
     .uxt-careers .uxt-careers-principle-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -711,28 +689,15 @@
     .uxt-careers .uxt-careers-number-value {
         font-size: 40px !important;
     }
-    .uxt-careers .uxt-careers-perks {
+    .uxt-careers .uxt-careers-numbers {
         margin-top: 48px;
     }
-    .uxt-careers .uxt-careers-bento {
-        grid-template-columns: 1fr;
-        gap: 20px;
+    .uxt-careers .uxt-careers-chips {
+        gap: 12px;
     }
-    .uxt-careers .uxt-careers-bento-photo {
-        grid-column: auto;
-        height: 220px;
-        min-height: 0;
-    }
-    .uxt-careers .uxt-careers-bento-tall {
-        grid-column: auto;
-        grid-row: auto;
-    }
-    .uxt-careers .uxt-careers-bento-card,
+    .uxt-careers .uxt-careers-voice,
     .uxt-careers .uxt-careers-principle {
         padding: 24px 20px;
-    }
-    .uxt-careers .uxt-careers-quote {
-        font-size: 18px !important;
     }
     .uxt-careers .uxt-careers-dept-head {
         padding: 24px 0;

@@ -2,6 +2,15 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.1.1 · 7 Dec 2026
+
+Careers page, round 3:
+- Why build your career here: icon tiles now use the soft tint gradient tile, the numbers row moved below the six points, and "One team, three countries" became "From research to launch".
+- Our culture: back to the old career page layout. Statement as the H2 with the value tags on the left (radius 8 tags, not pills, as pills are kept for clickable things), two team quote cards with headshots on the right. The bento and its photo are gone.
+- Principles kept as they were.
+
+Handover: two more images, `careers-vishal-kumar.webp` and `careers-sanjana-muley.webp`, in `/wp-content/uploads/2026/12/`.
+
 ## 2.1.0 · 7 Dec 2026
 
 Careers page, redesigned from the old career page in the uxt- system:

@@ -453,11 +453,9 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 | `uxt-careers` | anywhere | pages/careers.html |
 | `uxt-careers-band` | inside `.uxt-careers` | pages/careers.html |
 | `uxt-careers-band-text` | inside `.uxt-careers` | pages/careers.html |
-| `uxt-careers-bento` | inside `.uxt-careers` | pages/careers.html |
-| `uxt-careers-bento-card` | inside `.uxt-careers` | pages/careers.html |
-| `uxt-careers-bento-photo` | inside `.uxt-careers` | pages/careers.html |
-| `uxt-careers-bento-tall` | inside `.uxt-careers` | pages/careers.html |
-| `uxt-careers-bento-values` | inside `.uxt-careers` | pages/careers.html |
+| `uxt-careers-chips` | inside `.uxt-careers` | pages/careers.html |
+| `uxt-careers-culture-intro` | inside `.uxt-careers` | pages/careers.html |
+| `uxt-careers-culture-row` | inside `.uxt-careers` | pages/careers.html |
 | `uxt-careers-dept` | inside `.uxt-careers` | pages/careers.html |
 | `uxt-careers-dept-caret` | inside `.uxt-careers` | not used yet |
 | `uxt-careers-dept-head` | inside `.uxt-careers` | pages/careers.html |
@@ -482,8 +480,6 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 | `uxt-careers-principle` | inside `.uxt-careers` | pages/careers.html |
 | `uxt-careers-principle-grid` | inside `.uxt-careers` | pages/careers.html |
 | `uxt-careers-principles` | inside `.uxt-careers` | pages/careers.html |
-| `uxt-careers-quote` | inside `.uxt-careers` | pages/careers.html |
-| `uxt-careers-quote-person` | inside `.uxt-careers` | pages/careers.html |
 | `uxt-careers-reel` | inside `.uxt-careers` | pages/careers.html |
 | `uxt-careers-reel-item` | inside `.uxt-careers` | pages/careers.html |
 | `uxt-careers-reel-list` | inside `.uxt-careers` | pages/careers.html |
@@ -491,7 +487,11 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 | `uxt-careers-step` | inside `.uxt-careers` | pages/careers.html |
 | `uxt-careers-steps` | inside `.uxt-careers` | pages/careers.html |
 | `uxt-careers-tile` | inside `.uxt-careers` | pages/careers.html |
-| `uxt-careers-value-list` | inside `.uxt-careers` | pages/careers.html |
+| `uxt-careers-voice` | inside `.uxt-careers` | pages/careers.html |
+| `uxt-careers-voice-name` | inside `.uxt-careers` | pages/careers.html |
+| `uxt-careers-voice-person` | inside `.uxt-careers` | pages/careers.html |
+| `uxt-careers-voice-quote` | inside `.uxt-careers` | pages/careers.html |
+| `uxt-careers-voices` | inside `.uxt-careers` | pages/careers.html |
 | `uxt-careers-why` | inside `.uxt-careers` | pages/careers.html |
 | `uxt-h1` | anywhere | pages/careers.html, pages/homepage.html, pages/what-we-do.html +2 |
 | `uxt-h2` | anywhere | global/footer-global.html, pages/careers.html, pages/homepage.html +14 |
