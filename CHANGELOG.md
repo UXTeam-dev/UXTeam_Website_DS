@@ -2,6 +2,13 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.1.12 · 7 Dec 2026
+
+Careers hero photo strip (Figma: Test Pages, "Careers · Hero photo strip", component 3233:3705):
+- Nine new team photos replace the ten from the old career page. Order: industry session, festival evening, day out, studio, a stack of pickleball and Ganesh Chaturthi, team dinner, game break, event booth. Narrow and wide photos alternate, and none is cropped except the 4:3 stacked pair.
+- The photos are color graded as a set with a light touch so the strip reads evenly: white balance moved 40% toward neutral with a slight warmth, exposure, contrast and saturation moved halfway toward the set's middle. The two mirrored selfies (pickleball, event booth) are flipped so text and logos read the right way.
+- The stack is now 243px wide (203 on tablet, 165 on mobile) to fit two 4:3 photos.
+
 ## 2.1.11 · 7 Dec 2026
 
 Careers hero: the intro's second sentence is now "Do work that gets used, measured and improved, with people who make you better."

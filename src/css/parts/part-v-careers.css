@@ -110,12 +110,12 @@
     margin: 0 !important;
 }
 
-/* Narrow item: two landscape photos stacked */
+/* Narrow item: two 4:3 photos stacked, sized so neither is cropped */
 .uxt-careers .uxt-careers-reel-stack {
     display: flex;
     flex-direction: column;
     gap: 16px;
-    width: 236px;
+    width: 243px;
     border-radius: 0;
     background: none;
 }
@@ -559,7 +559,7 @@
         height: 320px;
     }
     .uxt-careers .uxt-careers-reel-stack {
-        width: 198px;
+        width: 203px;
     }
     .uxt-careers .uxt-careers-why {
         padding: 120px 0;
@@ -624,7 +624,7 @@
         height: 260px;
     }
     .uxt-careers .uxt-careers-reel-stack {
-        width: 162px;
+        width: 165px;
         gap: 12px;
     }
     .uxt-careers .uxt-careers-perks {
