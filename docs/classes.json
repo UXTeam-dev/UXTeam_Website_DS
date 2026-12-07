@@ -7,8 +7,7 @@
     "PART B",
     "PART C",
     "PART R",
-    "PART V (new)",
-    "PART Y (new)"
+    "PART V (new)"
    ],
    "scope": "global",
    "scopes": [],
@@ -16,7 +15,6 @@
    "usedIn": [
     "pages/careers.html",
     "pages/homepage.html",
-    "pages/ui-ux-design-intern.html",
     "pages/what-we-do.html",
     "partials/sections/hero.html",
     "starters/page.html"
@@ -4419,20 +4417,6 @@
     "pages/ui-ux-design-intern.html"
    ]
   },
-  "uxt-job-hero-content": {
-   "kind": "styled",
-   "sources": [
-    "PART Y (new)"
-   ],
-   "scope": ".uxt-job",
-   "scopes": [
-    ".uxt-job"
-   ],
-   "example": ".uxt-job .uxt-job-hero-content",
-   "usedIn": [
-    "pages/ui-ux-design-intern.html"
-   ]
-  },
   "uxt-job-back": {
    "kind": "styled",
    "sources": [
@@ -4443,6 +4427,34 @@
     ".uxt-job"
    ],
    "example": ".uxt-job .uxt-job-back",
+   "usedIn": [
+    "pages/ui-ux-design-intern.html"
+   ]
+  },
+  "uxt-job-hero-row": {
+   "kind": "styled",
+   "sources": [
+    "PART Y (new)"
+   ],
+   "scope": ".uxt-job",
+   "scopes": [
+    ".uxt-job"
+   ],
+   "example": ".uxt-job .uxt-job-hero-row",
+   "usedIn": [
+    "pages/ui-ux-design-intern.html"
+   ]
+  },
+  "uxt-job-hero-text": {
+   "kind": "styled",
+   "sources": [
+    "PART Y (new)"
+   ],
+   "scope": ".uxt-job",
+   "scopes": [
+    ".uxt-job"
+   ],
+   "example": ".uxt-job .uxt-job-hero-text",
    "usedIn": [
     "pages/ui-ux-design-intern.html"
    ]

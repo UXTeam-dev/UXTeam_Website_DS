@@ -2,6 +2,15 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.1.18 · 7 Dec 2026
+
+Job page (`ui-ux-design-intern.html`) rebuilt to the owner's edit of Figma "Job page · Variation 1 · Editorial rows" (Test Pages, node 3259:3723):
+- Hero: back link, then the title (H1 at H2 size) and the first line of the description on the left, with Apply Now on the right. On tablet and mobile the button drops below the text.
+- Key facts: four separate Mist tiles (radius 8, no border) instead of one bordered card; two per row on tablet, one on mobile.
+- The "Open role" eyebrow stays above the H1, though the Figma frame drops it, because the check needs one above every H1.
+- No booking card above the footer on job pages (Figma). It comes from the footer global section, so it has to be hidden in WordPress (see open items).
+- Five more layout variations (2 to 5) and a sixth after the old site's job page are on Test Pages for reference, with shared parts in "Job page · Components".
+
 ## 2.1.17 · 7 Dec 2026
 
 Careers open roles: the intro (eyebrow, heading, text and the two apply facts) is now centered, and the role card sits below it at full width instead of beside it. The two facts sit side by side.

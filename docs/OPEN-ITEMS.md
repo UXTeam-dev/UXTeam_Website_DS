@@ -32,6 +32,8 @@ Things that are placeholders, pending a decision, or waiting for a file. Remove 
 |---|---|
 | Publish at `/careers/ui-ux-design-intern/` (the Careers Apply Now links there) and set the Salient header on the page to light mode, as on Careers | To do when the page is added in WordPress |
 | Location shows "Ahmedabad" only; the document gives no office address or work mode (on site, hybrid) | Confirm, then add if needed |
+| No booking card ("Book a Discovery Call") above the footer on job pages, as in Figma. It is part of the footer global section, so hide it on job pages in WordPress | Shows on the page until hidden |
+| The first line of "About the role" also appears in the hero (as in Figma) | Keep or drop one; say which |
 
 ## Waiting for files
 
