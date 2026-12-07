@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.1.17 · 7 Dec 2026
+
+Careers open roles: the intro (eyebrow, heading, text and the two apply facts) is now centered, and the role card sits below it at full width instead of beside it. The two facts sit side by side.
+
 ## 2.1.16 · 7 Dec 2026
 
 Careers open roles and a new job detail page:

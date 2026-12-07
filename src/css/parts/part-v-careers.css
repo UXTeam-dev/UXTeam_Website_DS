@@ -19,8 +19,8 @@
      5. How we hire: the page's Warm Glow band (as the About beliefs,
         Part R), the homepage steps (Part C) in four columns with new
         64px step icons in the process icon style.
-     6. Open roles: split, intro left, one role card right (title and
-        Apply Now, which opens the job page), then a Mist CTA band
+     6. Open roles: centered intro, then full-width role cards (title
+        and Apply Now, which opens the job page), then a Mist CTA band
         (LLM.md 13.9).
    Letter V: S is the shared part on main; T, U and X are taken by pages
    on other branches.
@@ -315,21 +315,22 @@
     display: none !important;
 }
 
-/* ---------- 6. Open roles (split, role cards) ---------- */
+/* ---------- 6. Open roles (centered intro, full-width role cards) ---------- */
 .uxt-careers .uxt-careers-jobs-row {
-    display: grid;
-    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
-    gap: 80px;
-    align-items: start;
-}
-
-.uxt-careers .uxt-careers-jobs-intro {
-    position: sticky;
-    top: 120px;
     display: flex;
     flex-direction: column;
-    align-items: flex-start;
+    gap: 56px;
+}
+
+/* Intro centered above the full-width role cards */
+.uxt-careers .uxt-careers-jobs-intro {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
     gap: 16px;
+    max-width: 760px;
+    margin: 0 auto;
+    text-align: center;
 }
 
 .uxt-careers .uxt-careers-jobs-intro .uxt-h2 {
@@ -338,8 +339,9 @@
 
 .uxt-careers .uxt-careers-jobs-facts {
     display: flex;
-    flex-direction: column;
-    gap: 12px;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px 32px;
     margin: 16px 0 0 !important;
     padding: 0 !important;
 }
@@ -532,11 +534,7 @@
         padding: 32px;
     }
     .uxt-careers .uxt-careers-jobs-row {
-        grid-template-columns: 1fr;
         gap: 48px;
-    }
-    .uxt-careers .uxt-careers-jobs-intro {
-        position: static;
     }
     .uxt-careers .uxt-careers-band {
         margin-top: 72px;
@@ -602,6 +600,14 @@
     }
     .uxt-careers .uxt-careers-voice {
         padding: 24px 20px;
+    }
+    .uxt-careers .uxt-careers-jobs-facts {
+        flex-direction: column;
+        align-items: center;
+    }
+    .uxt-careers .uxt-careers-jobs-facts li {
+        align-items: flex-start;
+        text-align: left;
     }
     .uxt-careers .uxt-careers-role {
         flex-direction: column;
