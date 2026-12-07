@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.1.4 · 7 Dec 2026
+
+Careers page: the careers email is `career@ux.team` (shown in Open roles and used by Apply Now and Email Your Portfolio), and the UX/UI Design Intern job description is confirmed, so both placeholders are gone.
+
 ## 2.1.3 · 7 Dec 2026
 
 Careers page, round 5:
