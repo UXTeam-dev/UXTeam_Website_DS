@@ -100,6 +100,7 @@ PART A is the theme's old CSS (`heading-1`, `font-18`, `btn-1` and about 300 mor
 - The tag sets the outline, the class sets the look: every `h1` to `h6` has one of `uxt-h1`, `uxt-h2`, `uxt-h3`, `uxt-h3-sm` (an `h4` that looks like H3 Small is `<h4 class="uxt-h3-sm">`).
 - **Exactly one H1 per page,** in the hero.
 - **Every H1 and H2 has an eyebrow right above it:** `<p class="uxt-subheading underline-sky-blue">` (light) or `underline-white uxt-white` (dark). Write one if the content has none.
+  - Owner exception: a page the owner has decided has no eyebrows carries `<!-- check: no-eyebrow (who, when, why) -->` in its header comment, and the check then warns instead of failing. Only the owner can ask for it. Used on: `ui-ux-design-intern.html` (job pages).
 - No font sizes, colors or weights on text: the classes carry the responsive sizes (H1 90/64/44, H2 50/40/32, H3 30/26/22, H3 Small 25/22/20, Body 26/22/18 and 20/18/17; tablet up to 999px, mobile up to 767px).
 
 ### 4.3 Buttons

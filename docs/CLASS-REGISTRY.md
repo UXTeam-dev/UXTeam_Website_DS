@@ -12,7 +12,7 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 
 | Class | Works | Used in |
 |---|---|---|
-| `underline-sky-blue` | anywhere | pages/careers.html, pages/homepage.html, pages/ui-ux-design-intern.html +14 |
+| `underline-sky-blue` | anywhere | pages/careers.html, pages/homepage.html, pages/what-we-do.html +13 |
 | `underline-white` | anywhere | global/footer-global.html, pages/careers.html |
 | `uxt-accent` | anywhere | global/footer-global.html, pages/careers.html, pages/homepage.html +10 |
 | `uxt-arrow` | anywhere | not used yet |
@@ -52,7 +52,7 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 | `uxt-p-xs` | anywhere | pages/what-we-do.html, partials/elements/placeholder.html, partials/sections/capabilities.html |
 | `uxt-section` | anywhere | global/footer-global.html, pages/careers.html, pages/homepage.html +15 |
 | `uxt-stories` | anywhere | pages/homepage.html, pages/what-we-do.html, partials/sections/stories.html |
-| `uxt-subheading` | anywhere | global/footer-global.html, pages/careers.html, pages/homepage.html +17 |
+| `uxt-subheading` | anywhere | global/footer-global.html, pages/careers.html, pages/homepage.html +16 |
 | `uxt-white` | anywhere | global/footer-global.html, pages/careers.html, pages/homepage.html +6 |
 | `uxt-wrap` | anywhere | not used yet |
 
@@ -146,7 +146,7 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 | `uxt-story-title` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/stories.html |
 | `uxt-story-top` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/stories.html |
 | `uxt-story-video` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/stories.html |
-| `uxt-subheading` | anywhere | global/footer-global.html, pages/careers.html, pages/homepage.html +17 |
+| `uxt-subheading` | anywhere | global/footer-global.html, pages/careers.html, pages/homepage.html +16 |
 | `uxt-text-right` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/stories.html |
 
 ## PART D: MAIN FOOTER  (site wide, HTML in uxteam-footer.html)
@@ -221,7 +221,7 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 | `uxt-story-card` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/stories.html |
 | `uxt-story-feature` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/stories.html |
 | `uxt-story-video` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/stories.html |
-| `uxt-subheading` | anywhere | global/footer-global.html, pages/careers.html, pages/homepage.html +17 |
+| `uxt-subheading` | anywhere | global/footer-global.html, pages/careers.html, pages/homepage.html +16 |
 
 ## PART G: Story full-card links and actual FAQ height animation
 

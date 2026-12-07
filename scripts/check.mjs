@@ -148,10 +148,13 @@ function checkPage(file, html, { starter = false } = {}) {
   for (const s of elementsWithClass(body, 'uxt-subheading')) {
     if (!/underline-(sky-blue|white)/.test(s.slice(0, 200))) r.error(`a uxt-subheading without underline-sky-blue or underline-white (${G} 4.2).`);
   }
-  // eyebrow above every H1 and H2
+  // eyebrow above every H1 and H2. A page the owner has decided has no eyebrows
+  // carries <!-- check: no-eyebrow (reason) --> and gets warnings instead (4.2).
+  const noEyebrow = /<!--\s*check:\s*no-eyebrow\b/.test(html);
+  const eyebrowReport = noEyebrow ? (m) => r.warn(`${m} [owner exception: check: no-eyebrow]`) : design;
   for (const m of body.matchAll(/<h([12])\b[^>]*>([\s\S]*?)<\/h\1>/g)) {
     const before = body.slice(Math.max(0, m.index - 400), m.index);
-    if (!/class="[^"]*uxt-subheading[^"]*"[^>]*>[^<]*<\/p>\s*$/.test(before)) design(`"${textOf(m[2]).trim().slice(0, 40)}" (H${m[1]}) has no uxt-subheading eyebrow right above it. Every hero and section title has one (${G} 4.2).`);
+    if (!/class="[^"]*uxt-subheading[^"]*"[^>]*>[^<]*<\/p>\s*$/.test(before)) eyebrowReport(`"${textOf(m[2]).trim().slice(0, 40)}" (H${m[1]}) has no uxt-subheading eyebrow right above it. Every hero and section title has one (${G} 4.2).`);
   }
 
   // 1.7 fixed blocks

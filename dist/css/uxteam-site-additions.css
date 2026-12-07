@@ -696,12 +696,12 @@
    page: a new role copies the page and changes only the text.
    This part only adds what is new on this page:
      1. Light hero, the same look as the Careers hero: a back link to
-        the open roles, eyebrow, the title (H1 at H2 size) and the intro on the
+        the open roles, the title (H1 at H2 size, no eyebrow) and the intro on the
         left with Apply Now on the right, then four Mist tiles with the
         role's key facts (icon, label, value). Figma: Test Pages, node
         3259:3723 ("Job page · Variation 1 · Editorial rows").
      2. Role details: one row per part of the job description, heading
-        left and content right, hairlines between rows; lists use the
+        left (no eyebrows on job pages) and content right, hairlines between rows; lists use the
         G4 dot of the Careers role card.
      3. Apply band: Mist panel, as the Careers band.
    Letter Y: S, T, U, V, W and X are taken by pages on this and other
@@ -747,10 +747,6 @@
     align-items: flex-start;
     gap: 24px;
     max-width: 1024px;
-}
-
-.uxt-job .uxt-job-hero-text .uxt-subheading {
-    margin: 0 0 -8px !important;
 }
 
 .uxt-job .uxt-job-hero-text .uxt-h2 {
