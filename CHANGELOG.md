@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.1.17 · 7 Dec 2026
+
+B2B SaaS and AI page: the success stories section now uses the homepage outcome cards exactly as approved (`partials/sections/outcomes.html`: same two cards, copy, images and heading) instead of the Qwary and My Traffic Tickets versions with placeholders. PART W drops the placeholder card rules and keeps only the normal section spacing above the cards.
+
 ## 2.1.16 · 7 Dec 2026
 
 B2B SaaS and AI page rebuilt from the reference sections the client chose, `src/pages/industry-b2b-saas-ai.html` and PART W:

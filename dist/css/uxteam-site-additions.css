@@ -764,8 +764,8 @@
         mockups, LLM.md 13.6), then a proof row.
      5. Why UXTeam: white, four columns as on What we do (Part M, which
         is scoped to .uxt-wwd), then one client quote.
-     6. Work that moved the numbers: the homepage outcome cards, with a
-        labeled image placeholder in the brand band.
+     6. Outcomes: the homepage outcome cards as approved (Part C), with
+        the normal section spacing.
      7. How we work: the approved process, then three points on tint
         tiles under a hairline, one centered Primary.
    Letter W: S, T, U, V, X, Y and Z are taken on main or other branches.
@@ -1172,41 +1172,11 @@
     flex-shrink: 0;
 }
 
-/* ---------- 6. Work that moved the numbers (homepage outcome cards,
-   Part C) ---------- */
+/* ---------- 6. Outcomes (homepage outcome cards, Part C, as approved) ---------- */
 /* Part C pulls the homepage outcomes up under the hero; here the section
-   follows the Deep Navy band, so it keeps the normal section spacing */
-.uxt-sector .uxt-sector-cases {
+   follows Why UXTeam, so it keeps the normal section spacing */
+.uxt-sector .uxt-outcomes {
     padding-top: 110px;
-}
-
-/* The story logos carry their own white panel, so they get more height */
-.uxt-sector .uxt-sector-cases .uxt-case-logo {
-    height: 52px;
-}
-
-/* The image placeholder takes the place of the device image (Part C
-   .uxt-case-img): right side of the brand band, bottom aligned */
-.uxt-sector .uxt-sector-case-shot {
-    position: absolute;
-    right: 0;
-    bottom: 0;
-    z-index: 1;
-    width: 57.3%;
-    height: 100%;
-    padding: 32px 32px 0 0;
-}
-
-.uxt-sector .uxt-sector-case-shot > * {
-    height: 100%;
-    aspect-ratio: auto;
-    border-radius: 6px 6px 0 0 !important;
-    border-bottom: 0 !important;
-}
-
-.uxt-sector .uxt-sector-cases .uxt-case-stat {
-    max-width: 42.7%;
-    padding-right: 16px;
 }
 
 /* ---------- 7. How we work: the approved process (Part C), then how
@@ -1447,7 +1417,7 @@
 }
 
 @media (max-width: 999px) {
-    .uxt-sector .uxt-sector-cases {
+    .uxt-sector .uxt-outcomes {
         padding-top: 90px;
     }
     .uxt-sector .uxt-sector-ai {
@@ -1524,14 +1494,8 @@
     .uxt-sector .uxt-ai-title {
         font-size: 20px !important;
     }
-    .uxt-sector .uxt-sector-cases {
+    .uxt-sector .uxt-outcomes {
         padding-top: 72px;
-    }
-    .uxt-sector .uxt-sector-case-shot {
-        padding: 16px 16px 0 0;
-    }
-    .uxt-sector .uxt-sector-cases .uxt-case-logo {
-        height: 40px;
     }
     .uxt-sector .uxt-sector-ai {
         padding: 100px 0;
