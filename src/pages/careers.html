@@ -62,17 +62,17 @@
 
       <div class="uxt-careers-grow-grid">
         <div class="uxt-careers-grow-item">
-          <span class="uxt-careers-tile"><!-- @icon chalkboard-teacher size="40" --></span>
+          <span class="uxt-careers-tile uxt-careers-tile-tint"><!-- @icon chalkboard-teacher size="32" --></span>
           <h3 class="uxt-h3-sm">Industry sessions</h3>
           <p class="uxt-p uxt-p-sm">Regular sessions with industry experts, so we stay current on UX and UI, find new ideas and pick up new skills.</p>
         </div>
         <div class="uxt-careers-grow-item">
-          <span class="uxt-careers-tile"><!-- @icon confetti size="40" --></span>
+          <span class="uxt-careers-tile uxt-careers-tile-tint"><!-- @icon confetti size="32" --></span>
           <h3 class="uxt-h3-sm">Recreation sessions</h3>
           <p class="uxt-p uxt-p-sm">Time together away from the work, for a healthy work-life balance and friendships that last.</p>
         </div>
         <div class="uxt-careers-grow-item">
-          <span class="uxt-careers-tile"><!-- @icon graduation-cap size="40" --></span>
+          <span class="uxt-careers-tile uxt-careers-tile-tint"><!-- @icon graduation-cap size="32" --></span>
           <h3 class="uxt-h3-sm">Training sessions</h3>
           <p class="uxt-p uxt-p-sm">Hands-on training that builds skills across the team and a stronger design community.</p>
         </div>
@@ -126,46 +126,24 @@
     </div>
   </div>
 
-  <!-- ================= 4. OUR CULTURE (title centered; values left, team voices right) ================= -->
+  <!-- ================= 4. OUR CULTURE (title centered; values list left, team voices right) ================= -->
   <div class="uxt-full uxt-section">
     <div class="uxt-container">
       <!-- @include partials/elements/heading-intro.html sub="Our culture" title="Customers will never love a company until the employees love it&nbsp;first." intro="The values behind how we work, and what the team says about working here." -->
 
       <div class="uxt-careers-culture-row">
-        <ul class="uxt-careers-values">
-          <li class="uxt-careers-value uxt-careers-value-lead">
-            <h3 class="uxt-h3">What we value</h3>
-            <p class="uxt-p uxt-p-sm">Seven values the team works by.</p>
-          </li>
-          <li class="uxt-careers-value">
-            <!-- @icon lightbulb size="40" class="uxt-careers-value-icon" -->
-            <p class="uxt-h3-sm">Creativity first</p>
-          </li>
-          <li class="uxt-careers-value">
-            <!-- @icon hand-heart size="40" class="uxt-careers-value-icon" -->
-            <p class="uxt-h3-sm">Respect</p>
-          </li>
-          <li class="uxt-careers-value">
-            <!-- @icon seal-check size="40" class="uxt-careers-value-icon" -->
-            <p class="uxt-h3-sm">Trust</p>
-          </li>
-          <li class="uxt-careers-value">
-            <!-- @icon eye size="40" class="uxt-careers-value-icon" -->
-            <p class="uxt-h3-sm">Transparency</p>
-          </li>
-          <li class="uxt-careers-value">
-            <!-- @icon medal size="40" class="uxt-careers-value-icon" -->
-            <p class="uxt-h3-sm">Strong work ethic</p>
-          </li>
-          <li class="uxt-careers-value">
-            <!-- @icon users-three size="40" class="uxt-careers-value-icon" -->
-            <p class="uxt-h3-sm">Team player</p>
-          </li>
-          <li class="uxt-careers-value">
-            <!-- @icon target size="40" class="uxt-careers-value-icon" -->
-            <p class="uxt-h3-sm">Accountability</p>
-          </li>
-        </ul>
+        <div class="uxt-careers-values">
+          <h3 class="uxt-h3">What we value</h3>
+          <ul class="uxt-careers-value-list">
+            <li class="uxt-careers-value"><!-- @icon lightbulb size="28" class="uxt-careers-value-icon" --><span class="uxt-h3-sm">Creativity first</span></li>
+            <li class="uxt-careers-value"><!-- @icon hand-heart size="28" class="uxt-careers-value-icon" --><span class="uxt-h3-sm">Respect</span></li>
+            <li class="uxt-careers-value"><!-- @icon seal-check size="28" class="uxt-careers-value-icon" --><span class="uxt-h3-sm">Trust</span></li>
+            <li class="uxt-careers-value"><!-- @icon eye size="28" class="uxt-careers-value-icon" --><span class="uxt-h3-sm">Transparency</span></li>
+            <li class="uxt-careers-value"><!-- @icon medal size="28" class="uxt-careers-value-icon" --><span class="uxt-h3-sm">Strong work ethic</span></li>
+            <li class="uxt-careers-value"><!-- @icon users-three size="28" class="uxt-careers-value-icon" --><span class="uxt-h3-sm">Team player</span></li>
+            <li class="uxt-careers-value"><!-- @icon target size="28" class="uxt-careers-value-icon" --><span class="uxt-h3-sm">Accountability</span></li>
+          </ul>
+        </div>
 
         <div class="uxt-careers-voices">
         <figure class="uxt-careers-voice">
@@ -187,8 +165,8 @@
     </div>
   </div>
 
-  <!-- ================= 5. HOW WE HIRE ================= -->
-  <div class="uxt-full uxt-section">
+  <!-- ================= 5. HOW WE HIRE (the page's Warm Glow band) ================= -->
+  <div class="uxt-full uxt-section uxt-careers-hire">
     <div class="uxt-container">
       <!-- @include partials/elements/heading-intro.html sub="How we hire" title="Four steps, no&nbsp;surprises" intro="What happens after you apply. [confirm steps with HR]" -->
 
@@ -221,7 +199,7 @@
     </div>
   </div>
 
-  <!-- ================= 6. OPEN ROLES (split: intro left, roles right) ================= -->
+  <!-- ================= 6. OPEN ROLES (split: intro left, role and brief JD right) ================= -->
   <div class="uxt-full uxt-section" id="open-roles">
     <div class="uxt-container">
       <div class="uxt-careers-jobs-row">
@@ -235,29 +213,36 @@
           </ul>
         </div>
 
-        <ul class="uxt-careers-job-list">
-            <li class="uxt-careers-job">
-              <div class="uxt-careers-job-text">
-                <h3 class="uxt-h3-sm">UX/UI Design Intern</h3>
-                <p class="uxt-accent">Fresher</p>
-              </div>
-              <!-- @include partials/elements/button.html type="secondary" label="Apply Now" href="mailto:hr@ux.team?subject=Application%3A%20UX%2FUI%20Design%20Intern" -->
-            </li>
-            <li class="uxt-careers-job">
-              <div class="uxt-careers-job-text">
-                <h3 class="uxt-h3-sm">UX/UI Designer</h3>
-                <p class="uxt-accent">1 to 3 years of experience</p>
-              </div>
-              <!-- @include partials/elements/button.html type="secondary" label="Apply Now" href="mailto:hr@ux.team?subject=Application%3A%20UX%2FUI%20Designer" -->
-            </li>
-            <li class="uxt-careers-job">
-              <div class="uxt-careers-job-text">
-                <h3 class="uxt-h3-sm">Content Marketer</h3>
-                <p class="uxt-accent">1 to 3 years of experience</p>
-              </div>
-              <!-- @include partials/elements/button.html type="secondary" label="Apply Now" href="mailto:hr@ux.team?subject=Application%3A%20Content%20Marketer" -->
-            </li>
-        </ul>
+        <article class="uxt-careers-role">
+          <div class="uxt-careers-role-head">
+            <div class="uxt-careers-job-text">
+              <h3 class="uxt-h3">UX/UI Design Intern</h3>
+              <p class="uxt-accent">Design &middot; Fresher</p>
+            </div>
+            <!-- @include partials/elements/button.html type="secondary" label="Apply Now" href="mailto:hr@ux.team?subject=Application%3A%20UX%2FUI%20Design%20Intern" -->
+          </div>
+          <p class="uxt-p uxt-p-sm">Learn UX and UI design on real B2B products, working beside senior designers from research to final screens. [confirm JD with HR]</p>
+          <div class="uxt-careers-role-cols">
+            <div>
+              <h4 class="uxt-h3-sm">What you'll do</h4>
+              <ul class="uxt-careers-role-list">
+              <li class="uxt-p uxt-p-sm">Help with user research, UX audits and competitor reviews</li>
+              <li class="uxt-p uxt-p-sm">Sketch user flows and wireframes, then design UI screens in Figma</li>
+              <li class="uxt-p uxt-p-sm">Work inside our design systems and hand designs to our developers</li>
+              <li class="uxt-p uxt-p-sm">Share your work in reviews and act on the feedback</li>
+              </ul>
+            </div>
+            <div>
+              <h4 class="uxt-h3-sm">What we look for</h4>
+              <ul class="uxt-careers-role-list">
+              <li class="uxt-p uxt-p-sm">A design degree or course, or a strong self-taught portfolio</li>
+              <li class="uxt-p uxt-p-sm">A portfolio that shows how you think, not just final screens</li>
+              <li class="uxt-p uxt-p-sm">Working knowledge of Figma</li>
+              <li class="uxt-p uxt-p-sm">Curiosity, clear writing and the drive to learn fast</li>
+              </ul>
+            </div>
+          </div>
+        </article>
       </div>
 
       <div class="uxt-careers-band">

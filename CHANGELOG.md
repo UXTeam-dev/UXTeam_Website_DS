@@ -2,6 +2,14 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.1.3 · 7 Dec 2026
+
+Careers page, round 5:
+- Life at UXTeam: the soft tint icon tiles are back.
+- Our culture: the values are now a light list (line icon, name, Steel hairlines) beside the two quote cards, instead of seven boxed tiles, so the left side no longer outweighs the reviews.
+- How we hire: now the page's one Warm Glow band. The hairline is drawn per step between the icons, so it needs no white mask on the gradient.
+- Open roles: only the UX/UI Design Intern, as one card with a brief job description (summary, what you'll do, what we look for), marked [confirm JD with HR].
+
 ## 2.1.2 · 7 Dec 2026
 
 Careers page, round 4:
