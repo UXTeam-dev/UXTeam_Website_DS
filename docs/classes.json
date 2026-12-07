@@ -247,6 +247,7 @@
    "example": ".uxt-stories .uxt-h3",
    "usedIn": [
     "pages/homepage.html",
+    "pages/industry-b2b-saas-ai.html",
     "pages/what-we-do.html",
     "partials/sections/stories.html"
    ]
@@ -1024,7 +1025,6 @@
    "example": ".uxt-home .uxt-case-grid",
    "usedIn": [
     "pages/homepage.html",
-    "pages/industry-b2b-saas-ai.html",
     "pages/what-we-do.html",
     "partials/sections/outcomes.html"
    ]
@@ -1041,7 +1041,6 @@
    "example": ".uxt-home .uxt-case-card",
    "usedIn": [
     "pages/homepage.html",
-    "pages/industry-b2b-saas-ai.html",
     "pages/what-we-do.html",
     "partials/sections/outcomes.html"
    ]
@@ -1058,7 +1057,6 @@
    "example": ".uxt-home .uxt-case-top",
    "usedIn": [
     "pages/homepage.html",
-    "pages/industry-b2b-saas-ai.html",
     "pages/what-we-do.html",
     "partials/sections/outcomes.html"
    ]
@@ -1091,7 +1089,6 @@
    "example": ".uxt-home .uxt-case-title",
    "usedIn": [
     "pages/homepage.html",
-    "pages/industry-b2b-saas-ai.html",
     "pages/what-we-do.html",
     "partials/sections/outcomes.html"
    ]
@@ -1108,7 +1105,6 @@
    "example": ".uxt-home .uxt-case-visual",
    "usedIn": [
     "pages/homepage.html",
-    "pages/industry-b2b-saas-ai.html",
     "pages/what-we-do.html",
     "partials/sections/outcomes.html"
    ]
@@ -1125,7 +1121,6 @@
    "example": ".uxt-home .uxt-case-green .uxt-case-visual",
    "usedIn": [
     "pages/homepage.html",
-    "pages/industry-b2b-saas-ai.html",
     "pages/what-we-do.html",
     "partials/sections/outcomes.html"
    ]
@@ -1142,7 +1137,6 @@
    "example": ".uxt-home .uxt-case-purple .uxt-case-visual",
    "usedIn": [
     "pages/homepage.html",
-    "pages/industry-b2b-saas-ai.html",
     "pages/what-we-do.html",
     "partials/sections/outcomes.html"
    ]
@@ -1166,18 +1160,15 @@
   "uxt-case-stat": {
    "kind": "styled",
    "sources": [
-    "PART C",
-    "PART W (new)"
+    "PART C"
    ],
    "scope": ".uxt-home",
    "scopes": [
-    ".uxt-home",
-    ".uxt-sector"
+    ".uxt-home"
    ],
    "example": ".uxt-home .uxt-case-stat",
    "usedIn": [
     "pages/homepage.html",
-    "pages/industry-b2b-saas-ai.html",
     "pages/what-we-do.html",
     "partials/sections/outcomes.html"
    ]
@@ -1211,7 +1202,6 @@
    "example": ".uxt-home .uxt-case-metric",
    "usedIn": [
     "pages/homepage.html",
-    "pages/industry-b2b-saas-ai.html",
     "pages/what-we-do.html",
     "partials/sections/outcomes.html"
    ]
@@ -1228,7 +1218,6 @@
    "example": ".uxt-home .uxt-case-suffix",
    "usedIn": [
     "pages/homepage.html",
-    "pages/industry-b2b-saas-ai.html",
     "pages/what-we-do.html",
     "partials/sections/outcomes.html"
    ]
@@ -1395,6 +1384,7 @@
    "example": ".uxt-home .uxt-story-grid",
    "usedIn": [
     "pages/homepage.html",
+    "pages/industry-b2b-saas-ai.html",
     "pages/what-we-do.html",
     "partials/sections/stories.html"
    ]
@@ -1404,16 +1394,19 @@
    "sources": [
     "PART C",
     "PART F",
-    "PART R"
+    "PART R",
+    "PART W (new)"
    ],
    "scope": ".uxt-home",
    "scopes": [
     ".uxt-home",
-    ".uxt-about"
+    ".uxt-about",
+    ".uxt-sector"
    ],
    "example": ".uxt-home .uxt-story-card",
    "usedIn": [
     "pages/homepage.html",
+    "pages/industry-b2b-saas-ai.html",
     "pages/what-we-do.html",
     "partials/sections/stories.html"
    ]
@@ -1421,15 +1414,18 @@
   "uxt-story-card-logo": {
    "kind": "styled",
    "sources": [
-    "PART C"
+    "PART C",
+    "PART W (new)"
    ],
    "scope": ".uxt-home",
    "scopes": [
-    ".uxt-home"
+    ".uxt-home",
+    ".uxt-sector"
    ],
    "example": ".uxt-home .uxt-story-card-logo",
    "usedIn": [
     "pages/homepage.html",
+    "pages/industry-b2b-saas-ai.html",
     "pages/what-we-do.html",
     "partials/sections/stories.html"
    ]
@@ -1437,15 +1433,18 @@
   "uxt-logo-wide": {
    "kind": "styled",
    "sources": [
-    "PART C"
+    "PART C",
+    "PART W (new)"
    ],
    "scope": ".uxt-home",
    "scopes": [
-    ".uxt-home"
+    ".uxt-home",
+    ".uxt-sector"
    ],
    "example": ".uxt-home .uxt-story-card-logo.uxt-logo-wide",
    "usedIn": [
     "pages/homepage.html",
+    "pages/industry-b2b-saas-ai.html",
     "pages/what-we-do.html",
     "partials/sections/stories.html"
    ]
@@ -2648,6 +2647,7 @@
    "example": ".uxt-home a.uxt-story-link",
    "usedIn": [
     "pages/homepage.html",
+    "pages/industry-b2b-saas-ai.html",
     "pages/what-we-do.html",
     "partials/sections/stories.html"
    ]
@@ -4499,7 +4499,7 @@
     "pages/industry-b2b-saas-ai.html"
    ]
   },
-  "uxt-sector-problems": {
+  "uxt-sector-journey": {
    "kind": "styled",
    "sources": [
     "PART W (new)"
@@ -4508,12 +4508,12 @@
    "scopes": [
     ".uxt-sector"
    ],
-   "example": ".uxt-sector .uxt-sector-problems .uxt-heading",
+   "example": ".uxt-sector .uxt-sector-journey .uxt-heading",
    "usedIn": [
     "pages/industry-b2b-saas-ai.html"
    ]
   },
-  "uxt-sector-problem-list": {
+  "uxt-sector-journey-labels": {
    "kind": "styled",
    "sources": [
     "PART W (new)"
@@ -4522,12 +4522,12 @@
    "scopes": [
     ".uxt-sector"
    ],
-   "example": ".uxt-sector .uxt-sector-problem-list",
+   "example": ".uxt-sector .uxt-sector-journey-labels",
    "usedIn": [
     "pages/industry-b2b-saas-ai.html"
    ]
   },
-  "uxt-sector-problem": {
+  "uxt-sector-journey-row": {
    "kind": "styled",
    "sources": [
     "PART W (new)"
@@ -4536,12 +4536,12 @@
    "scopes": [
     ".uxt-sector"
    ],
-   "example": ".uxt-sector .uxt-sector-problem",
+   "example": ".uxt-sector .uxt-sector-journey-row",
    "usedIn": [
     "pages/industry-b2b-saas-ai.html"
    ]
   },
-  "uxt-sector-tiles": {
+  "uxt-sector-journey-list": {
    "kind": "styled",
    "sources": [
     "PART W (new)"
@@ -4550,12 +4550,12 @@
    "scopes": [
     ".uxt-sector"
    ],
-   "example": ".uxt-sector .uxt-sector-tiles",
+   "example": ".uxt-sector .uxt-sector-journey-list",
    "usedIn": [
     "pages/industry-b2b-saas-ai.html"
    ]
   },
-  "uxt-sector-tile": {
+  "uxt-sector-journey-problem": {
    "kind": "styled",
    "sources": [
     "PART W (new)"
@@ -4564,12 +4564,12 @@
    "scopes": [
     ".uxt-sector"
    ],
-   "example": ".uxt-sector .uxt-sector-tile",
+   "example": ".uxt-sector .uxt-sector-journey-problem > .uxt-accent",
    "usedIn": [
     "pages/industry-b2b-saas-ai.html"
    ]
   },
-  "uxt-sector-tile-art": {
+  "uxt-sector-journey-arrow": {
    "kind": "styled",
    "sources": [
     "PART W (new)"
@@ -4578,12 +4578,12 @@
    "scopes": [
     ".uxt-sector"
    ],
-   "example": ".uxt-sector .uxt-sector-tile-art",
+   "example": ".uxt-sector .uxt-sector-journey-arrow",
    "usedIn": [
     "pages/industry-b2b-saas-ai.html"
    ]
   },
-  "uxt-sector-tile-body": {
+  "uxt-sector-journey-fix": {
    "kind": "styled",
    "sources": [
     "PART W (new)"
@@ -4592,12 +4592,12 @@
    "scopes": [
     ".uxt-sector"
    ],
-   "example": ".uxt-sector .uxt-sector-tile-body",
+   "example": ".uxt-sector .uxt-sector-journey-fix",
    "usedIn": [
     "pages/industry-b2b-saas-ai.html"
    ]
   },
-  "uxt-sector-tile-head": {
+  "uxt-sector-journey-art": {
    "kind": "styled",
    "sources": [
     "PART W (new)"
@@ -4606,7 +4606,63 @@
    "scopes": [
     ".uxt-sector"
    ],
-   "example": ".uxt-sector .uxt-sector-tile-head",
+   "example": ".uxt-sector .uxt-sector-journey-art",
+   "usedIn": [
+    "pages/industry-b2b-saas-ai.html"
+   ]
+  },
+  "uxt-sector-journey-text": {
+   "kind": "styled",
+   "sources": [
+    "PART W (new)"
+   ],
+   "scope": ".uxt-sector",
+   "scopes": [
+    ".uxt-sector"
+   ],
+   "example": ".uxt-sector .uxt-sector-journey-text",
+   "usedIn": [
+    "pages/industry-b2b-saas-ai.html"
+   ]
+  },
+  "uxt-sector-journey-title": {
+   "kind": "styled",
+   "sources": [
+    "PART W (new)"
+   ],
+   "scope": ".uxt-sector",
+   "scopes": [
+    ".uxt-sector"
+   ],
+   "example": ".uxt-sector .uxt-sector-journey-title",
+   "usedIn": [
+    "pages/industry-b2b-saas-ai.html"
+   ]
+  },
+  "uxt-sector-audit": {
+   "kind": "styled",
+   "sources": [
+    "PART W (new)"
+   ],
+   "scope": ".uxt-sector",
+   "scopes": [
+    ".uxt-sector"
+   ],
+   "example": ".uxt-sector .uxt-sector-audit",
+   "usedIn": [
+    "pages/industry-b2b-saas-ai.html"
+   ]
+  },
+  "uxt-sector-audit-text": {
+   "kind": "styled",
+   "sources": [
+    "PART W (new)"
+   ],
+   "scope": ".uxt-sector",
+   "scopes": [
+    ".uxt-sector"
+   ],
+   "example": ".uxt-sector .uxt-sector-audit-text > .uxt-accent",
    "usedIn": [
     "pages/industry-b2b-saas-ai.html"
    ]
@@ -4679,7 +4735,7 @@
    "example": ".uxt-sector .uxt-sector-ai-icon",
    "usedIn": []
   },
-  "uxt-sector-case-shot": {
+  "uxt-sector-fit-list": {
    "kind": "styled",
    "sources": [
     "PART W (new)"
@@ -4688,49 +4744,7 @@
    "scopes": [
     ".uxt-sector"
    ],
-   "example": ".uxt-sector .uxt-sector-case-shot",
-   "usedIn": [
-    "pages/industry-b2b-saas-ai.html"
-   ]
-  },
-  "uxt-sector-cases": {
-   "kind": "styled",
-   "sources": [
-    "PART W (new)"
-   ],
-   "scope": ".uxt-sector",
-   "scopes": [
-    ".uxt-sector"
-   ],
-   "example": ".uxt-sector .uxt-sector-cases .uxt-case-stat",
-   "usedIn": [
-    "pages/industry-b2b-saas-ai.html"
-   ]
-  },
-  "uxt-sector-fit": {
-   "kind": "styled",
-   "sources": [
-    "PART W (new)"
-   ],
-   "scope": ".uxt-sector",
-   "scopes": [
-    ".uxt-sector"
-   ],
-   "example": ".uxt-sector .uxt-sector-fit .uxt-heading",
-   "usedIn": [
-    "pages/industry-b2b-saas-ai.html"
-   ]
-  },
-  "uxt-sector-fit-grid": {
-   "kind": "styled",
-   "sources": [
-    "PART W (new)"
-   ],
-   "scope": ".uxt-sector",
-   "scopes": [
-    ".uxt-sector"
-   ],
-   "example": ".uxt-sector .uxt-sector-fit-grid",
+   "example": ".uxt-sector .uxt-sector-fit-list",
    "usedIn": [
     "pages/industry-b2b-saas-ai.html"
    ]
@@ -4773,20 +4787,6 @@
     ".uxt-sector"
    ],
    "example": ".uxt-sector .uxt-sector-steps",
-   "usedIn": [
-    "pages/industry-b2b-saas-ai.html"
-   ]
-  },
-  "uxt-sector-steps-text": {
-   "kind": "styled",
-   "sources": [
-    "PART W (new)"
-   ],
-   "scope": ".uxt-sector",
-   "scopes": [
-    ".uxt-sector"
-   ],
-   "example": ".uxt-sector .uxt-sector-steps-text",
    "usedIn": [
     "pages/industry-b2b-saas-ai.html"
    ]

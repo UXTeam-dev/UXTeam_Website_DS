@@ -1,27 +1,24 @@
 /* =====================================================================
    PART W | INDUSTRY PAGES  (no Figma page frame yet; graphics on the
    Figma working page "Graphic Work" 2891:718, section "B2B SaaS and AI
-   page · Graphics", and the Graphics board 2638:6786)
+   page · Graphics" 3246:5051, and the Graphics board 2638:6786)
    HTML: src/pages/industry-b2b-saas-ai.html, wrapped in
          <div class="uxt-home uxt-sector">
    Scope: .uxt-sector
-   One wrapper key for the five industry pages (B2B SaaS and AI first),
-   which share the same sections and order. Reuses the homepage styles
-   (Part C) for the hero, logo strip, outcome cards and FAQ, and the
-   image placeholder (Part S). This part
-   only adds what is new:
-     3. Where products lose users: a numbered hairline list, two columns.
-     4. What we design: six tiles, curated spot illustrations on a Mist
-        panel (docs/GRAPHICS.md 4.5 and 5), each tile a link with the
-        Arrow Glide icon, then one centered Primary.
-     5. AI trust: the page's Deep Navy band (as the homepage services),
-        four unfilled cards with a G4 stroke and curated 48px icons,
-        then a proof row.
-     6. Case studies: the homepage outcome cards with labeled image
-        placeholders inside the brand band.
-     7. Built to fit your team: 2 x 2 points with Phosphor icons on
-        tint tiles, then the process as one Mist band with a Primary.
-     8. Why UXTeam: the page's Warm Glow band, four columns as on What we
+   One wrapper key for the industry pages (B2B SaaS and AI first).
+   Reuses the homepage styles (Part C) for the hero, logo strip, story
+   cards and FAQ. This part only adds what is new:
+     2. The journey: where users drop off and what we design for each,
+        as hairline rows under a G4 rule (problem, Steel arrow, a linked
+        fix with its curated spot on a Mist panel), closed by the UX
+        audit as a Mist CTA band with one Primary (LLM.md 13.9).
+     3. Stories: the homepage story cards, centered button below.
+     4. AI trust: the page's Deep Navy band, four unfilled cards with a
+        G4 stroke and curated 48px icons (an approach section: no
+        mockups, LLM.md 13.6), then a proof row.
+     5. Built to fit your team: three points on tint tiles, the process
+        in one line, one centered Primary.
+     6. Why UXTeam: the page's Warm Glow band, four columns as on What we
         do (Part M, which is scoped to .uxt-wwd), then one client quote.
    Letter W: S, T, U, V, X, Y and Z are taken on main or other branches.
    ===================================================================== */
@@ -42,116 +39,165 @@
     margin-top: 48px;
 }
 
-/* ---------- 3. Where products lose users ---------- */
-.uxt-sector .uxt-sector-problems .uxt-heading {
+/* ---------- 2. The journey: where users drop off, what we design ---------- */
+.uxt-sector .uxt-sector-journey .uxt-heading {
     margin-bottom: 64px;
 }
 
-.uxt-sector .uxt-sector-problem-list {
+.uxt-sector .uxt-sector-journey-labels,
+.uxt-sector .uxt-sector-journey-row {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    column-gap: 64px;
-    margin: 0 !important;
-    padding: 0 !important;
-    list-style: none !important;
+    grid-template-columns: minmax(0, 1fr) 56px minmax(0, 1.25fr);
+    column-gap: 32px;
 }
 
-.uxt-sector .uxt-sector-problem {
-    display: grid;
-    grid-template-columns: 48px minmax(0, 1fr);
-    gap: 16px;
+.uxt-sector .uxt-sector-journey-labels {
+    padding-bottom: 18px;
+}
+
+.uxt-sector .uxt-sector-journey-labels > :last-child {
+    grid-column: 3;
+}
+
+.uxt-sector .uxt-sector-journey-list {
     margin: 0 !important;
-    padding: 32px 0 !important;
+    padding: 0 !important;
     list-style: none !important;
     border-top: 1px solid var(--uxt-color-border);
 }
 
-.uxt-sector .uxt-sector-problem:nth-last-child(-n + 2) {
+.uxt-sector .uxt-sector-journey-row {
+    align-items: start;
+    margin: 0 !important;
+    padding: 40px 0 !important;
+    list-style: none !important;
     border-bottom: 1px solid var(--uxt-color-border);
 }
 
-/* The number sits on the title's first line */
-.uxt-sector .uxt-sector-problem > .uxt-accent {
-    padding-top: 6px !important;
-    font-variant-numeric: tabular-nums;
+.uxt-sector .uxt-sector-journey-problem > .uxt-accent {
+    display: block;
+    margin-bottom: 14px !important;
 }
 
-.uxt-sector .uxt-sector-problem .uxt-h3-sm {
+.uxt-sector .uxt-sector-journey-problem .uxt-h3-sm {
     margin-bottom: 6px !important;
 }
 
-/* ---------- 4. What we design (topic tiles with spot illustrations) ---------- */
-.uxt-sector .uxt-sector-tiles {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 30px;
-    margin: 0 !important;
-    padding: 0 !important;
-    list-style: none !important;
+.uxt-sector .uxt-sector-journey-problem .uxt-p + .uxt-h3-sm {
+    margin-top: 24px !important;
 }
 
-.uxt-sector .uxt-sector-tiles > li {
-    margin: 0 !important;
-    padding: 0 !important;
-    list-style: none !important;
-}
-
-.uxt-sector .uxt-sector-tile {
+/* A quiet connector, not a CTA (LLM.md 13.4, 13.5) */
+.uxt-sector .uxt-sector-journey-arrow {
     display: flex;
-    flex-direction: column;
-    height: 100%;
-    overflow: hidden;
-    background: #ffffff;
-    border: 1px solid var(--uxt-color-border);
+    justify-content: center;
+    align-self: center;
+    color: var(--uxt-color-border);
+}
+
+.uxt-sector .uxt-sector-journey-arrow svg {
+    display: block;
+}
+
+.uxt-sector .uxt-sector-journey-fix {
+    display: grid;
+    grid-template-columns: 152px minmax(0, 1fr);
+    gap: 28px;
+    align-items: start;
     border-radius: 8px;
     color: var(--uxt-color-body);
+    text-decoration: none !important;
 }
 
-.uxt-sector .uxt-sector-tile:focus-visible {
+.uxt-sector .uxt-sector-journey-fix:focus-visible {
     outline: 2px solid var(--uxt-color-navy);
-    outline-offset: 4px;
+    outline-offset: 6px;
 }
 
-.uxt-sector .uxt-sector-tile-art {
+/* Curated spot on a Mist panel (docs/GRAPHICS.md 4.5) */
+.uxt-sector .uxt-sector-journey-art {
     display: grid;
     place-items: center;
-    height: 188px;
+    width: 152px;
+    height: 116px;
+    border-radius: 8px;
     background: #f2f3f8;
-    border-bottom: 1px solid var(--uxt-color-border);
 }
 
-.uxt-sector .uxt-sector-tile-art svg {
+.uxt-sector .uxt-sector-journey-art svg {
     display: block;
-    width: 200px;
-    height: 140px;
+    width: 132px;
+    height: auto;
     transition: transform 0.3s ease-out;
 }
 
-.uxt-sector .uxt-sector-tile:hover .uxt-sector-tile-art svg,
-.uxt-sector .uxt-sector-tile:focus-visible .uxt-sector-tile-art svg {
-    transform: scale(1.04);
+.uxt-sector .uxt-sector-journey-fix:hover .uxt-sector-journey-art svg,
+.uxt-sector .uxt-sector-journey-fix:focus-visible .uxt-sector-journey-art svg {
+    transform: scale(1.05);
 }
 
-.uxt-sector .uxt-sector-tile-body {
-    display: flex;
-    flex-direction: column;
-    gap: 12px;
-    padding: 32px 32px 40px;
+.uxt-sector .uxt-sector-journey-text {
+    min-width: 0;
 }
 
-.uxt-sector .uxt-sector-tile-head {
+.uxt-sector .uxt-sector-journey-title {
     display: flex;
     align-items: flex-start;
     justify-content: space-between;
     gap: 16px;
+    margin-bottom: 8px;
 }
 
-.uxt-sector .uxt-sector-tile-head .uxt-button {
+.uxt-sector .uxt-sector-journey-title .uxt-h3-sm {
+    margin: 0 !important;
+}
+
+.uxt-sector .uxt-sector-journey-title .uxt-button {
     flex-shrink: 0;
     margin-top: 2px;
 }
 
-/* ---------- 5. AI trust (Deep Navy band) ---------- */
+/* UX audit: the entry point, as a Mist CTA band closing the section */
+.uxt-sector .uxt-sector-audit {
+    display: grid;
+    grid-template-columns: 152px minmax(0, 1fr) auto;
+    gap: 40px;
+    align-items: center;
+    margin-top: 64px;
+    padding: 40px 48px;
+    border-radius: 8px;
+    background: #f2f3f8;
+}
+
+.uxt-sector .uxt-sector-audit .uxt-sector-journey-art {
+    background: #ffffff;
+}
+
+.uxt-sector .uxt-sector-audit-text > .uxt-accent {
+    display: block;
+    margin-bottom: 8px !important;
+}
+
+.uxt-sector .uxt-sector-audit-text .uxt-h3 {
+    margin-bottom: 8px !important;
+    color: var(--uxt-color-navy) !important;
+}
+
+/* ---------- 3. Stories (homepage story cards, Part C) ---------- */
+/* Keep the titles as written on the live success stories (Part C
+   capitalizes every word, which turns "with a" into "With A"). */
+.uxt-sector .uxt-story-card .uxt-h3 {
+    text-transform: none;
+}
+
+/* The media library logos carry a tagline, so they get more room */
+.uxt-sector .uxt-story-card-logo.uxt-logo-wide {
+    width: 150px !important;
+    height: 52px;
+    margin: 6px 0;
+}
+
+/* ---------- 4. AI trust (Deep Navy band) ---------- */
 .uxt-sector .uxt-sector-ai {
     padding: 164px 0 167px;
     background: linear-gradient(180deg, #0d1315 0%, rgba(10, 27, 51, 0.9) 98.24%);
@@ -223,50 +269,20 @@
     flex-shrink: 0;
 }
 
-/* ---------- 6. Case studies (homepage outcome cards) ---------- */
-/* The image placeholder takes the place of the device image (Part C
-   .uxt-case-img): right side of the brand band, bottom aligned. */
-.uxt-sector .uxt-sector-case-shot {
-    position: absolute;
-    right: 0;
-    bottom: 0;
-    z-index: 1;
-    width: 57.3%;
-    height: 100%;
-    padding: 32px 32px 0 0;
-}
-
-.uxt-sector .uxt-sector-case-shot > * {
-    height: 100%;
-    aspect-ratio: auto;
-    border-radius: 6px 6px 0 0 !important;
-    border-bottom: 0 !important;
-}
-
-.uxt-sector .uxt-sector-cases .uxt-case-stat {
-    max-width: 42.7%;
-    padding-right: 16px;
-}
-
-/* ---------- 7. Built to fit your team ---------- */
-.uxt-sector .uxt-sector-fit .uxt-heading {
-    margin-bottom: 64px;
-}
-
-.uxt-sector .uxt-sector-fit-grid {
+/* ---------- 5. Built to fit your product team ---------- */
+.uxt-sector .uxt-sector-fit-list {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 48px 64px;
-    max-width: 1025px;
-    margin: 0 auto !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 48px;
+    margin: 0 !important;
     padding: 0 !important;
     list-style: none !important;
 }
 
 .uxt-sector .uxt-sector-fit-item {
-    display: grid;
-    grid-template-columns: 56px minmax(0, 1fr);
-    gap: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
     margin: 0 !important;
     padding: 0 !important;
     list-style: none !important;
@@ -280,6 +296,7 @@
 .uxt-sector .uxt-sector-fit-icon {
     display: grid;
     place-items: center;
+    flex-shrink: 0;
     width: 56px;
     height: 56px;
     border-radius: 8px;
@@ -293,31 +310,23 @@
     height: 32px;
 }
 
-/* The process in one Mist band (LLM.md 13.9), not the full process section */
+/* The process in one line under a hairline, not the full process section */
 .uxt-sector .uxt-sector-steps {
     display: flex;
+    flex-wrap: wrap;
     align-items: center;
-    justify-content: space-between;
-    gap: 48px;
-    margin-top: 80px;
-    padding: 44px 48px;
-    border-radius: 8px;
-    background: #f2f3f8;
-}
-
-.uxt-sector .uxt-sector-steps-text {
-    min-width: 0;
-}
-
-.uxt-sector .uxt-sector-steps .uxt-h3 {
-    margin-bottom: 12px !important;
-    color: var(--uxt-color-navy) !important;
+    justify-content: center;
+    gap: 8px 32px;
+    margin-top: 64px;
+    padding-top: 32px;
+    border-top: 1px solid var(--uxt-color-border);
 }
 
 .uxt-sector .uxt-sector-steps-list {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
+    justify-content: center;
     gap: 8px 16px;
     margin: 0 !important;
     padding: 0 !important;
@@ -343,11 +352,11 @@
     transform: rotate(45deg);
 }
 
-.uxt-sector .uxt-sector-steps .uxt-button {
-    flex-shrink: 0;
+.uxt-sector .uxt-sector-steps + .uxt-sector-center {
+    margin-top: 40px;
 }
 
-/* ---------- 8. Why UXTeam (Warm Glow band, as What we do) ---------- */
+/* ---------- 6. Why UXTeam (Warm Glow band, as What we do) ---------- */
 .uxt-sector .uxt-sector-why {
     padding: 80px 0 100px;
     background: radial-gradient(1376px 747px at 50% 100%, #ffecbc 0%, #edfdff 42.79%, #ffffff 100%);
@@ -432,22 +441,35 @@
 }
 
 /* ---------- Responsive ---------- */
-@media (max-width: 1280px) {
-    .uxt-sector .uxt-sector-tile-body {
-        padding: 28px 28px 36px;
-    }
-}
-
 @media (max-width: 1024px) {
-    .uxt-sector .uxt-sector-tiles {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
+    .uxt-sector .uxt-sector-journey-labels,
+    .uxt-sector .uxt-sector-journey-row {
+        grid-template-columns: minmax(0, 1fr) 40px minmax(0, 1.25fr);
+        column-gap: 20px;
+    }
+    /* The drawing moves above the text so the fix keeps its width */
+    .uxt-sector .uxt-sector-journey-fix {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 20px;
+    }
+    .uxt-sector .uxt-sector-journey-art {
+        width: 120px;
+        height: 96px;
+    }
+    .uxt-sector .uxt-sector-journey-art svg {
+        width: 104px;
+    }
+    .uxt-sector .uxt-sector-audit {
+        grid-template-columns: 120px minmax(0, 1fr);
+        gap: 24px 32px;
+    }
+    .uxt-sector .uxt-sector-audit > :last-child {
+        grid-column: 2;
     }
     .uxt-sector .uxt-sector-ai-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
-    .uxt-sector .uxt-sector-steps {
-        flex-direction: column;
-        align-items: flex-start;
+    .uxt-sector .uxt-sector-fit-list {
         gap: 32px;
     }
     .uxt-sector .uxt-sector-why-grid {
@@ -472,14 +494,18 @@
 }
 
 @media (max-width: 999px) {
-    .uxt-sector .uxt-sector-problem-list {
-        column-gap: 32px;
-    }
-    .uxt-sector .uxt-sector-fit-grid {
-        column-gap: 32px;
-    }
     .uxt-sector .uxt-sector-ai {
         padding: 120px 0;
+    }
+    .uxt-sector .uxt-sector-fit-list {
+        grid-template-columns: minmax(0, 1fr);
+        max-width: 560px;
+        margin: 0 auto !important;
+        gap: 32px;
+    }
+    .uxt-sector .uxt-sector-fit-item {
+        flex-direction: row;
+        gap: 24px;
     }
     .uxt-sector .uxt-sector-quote-text {
         font-size: 24px !important;
@@ -487,40 +513,42 @@
 }
 
 @media (max-width: 767px) {
-    .uxt-sector .uxt-sector-problems .uxt-heading,
+    .uxt-sector .uxt-sector-journey .uxt-heading,
     .uxt-sector .uxt-sector-ai .uxt-heading,
-    .uxt-sector .uxt-sector-fit .uxt-heading,
     .uxt-sector .uxt-sector-why .uxt-heading {
         margin-bottom: 48px;
     }
-    .uxt-sector .uxt-sector-problem-list {
+    /* One column: each row reads stage, problem, arrow down, fix */
+    .uxt-sector .uxt-sector-journey-labels {
+        display: none;
+    }
+    .uxt-sector .uxt-sector-journey-row {
         grid-template-columns: minmax(0, 1fr);
+        row-gap: 16px;
+        padding: 32px 0 !important;
     }
-    .uxt-sector .uxt-sector-problem {
-        grid-template-columns: 40px minmax(0, 1fr);
-        padding: 24px 0 !important;
+    .uxt-sector .uxt-sector-journey-arrow {
+        justify-content: flex-start;
+        align-self: start;
+        transform: rotate(90deg);
+        width: 24px;
     }
-    .uxt-sector .uxt-sector-problem:nth-last-child(-n + 2) {
-        border-bottom: 0;
+    .uxt-sector .uxt-sector-journey-fix {
+        gap: 16px;
     }
-    .uxt-sector .uxt-sector-problem:last-child {
-        border-bottom: 1px solid var(--uxt-color-border);
-    }
-    .uxt-sector .uxt-sector-tiles,
-    .uxt-sector .uxt-sector-ai-grid,
-    .uxt-sector .uxt-sector-fit-grid {
+    .uxt-sector .uxt-sector-audit {
         grid-template-columns: minmax(0, 1fr);
+        margin-top: 48px;
+        padding: 32px 24px;
     }
-    .uxt-sector .uxt-sector-tiles {
-        gap: 20px;
-    }
-    .uxt-sector .uxt-sector-tile-body {
-        padding: 24px 24px 32px;
+    .uxt-sector .uxt-sector-audit > :last-child {
+        grid-column: auto;
     }
     .uxt-sector .uxt-sector-ai {
         padding: 100px 0;
     }
     .uxt-sector .uxt-sector-ai-grid {
+        grid-template-columns: minmax(0, 1fr);
         gap: 20px;
     }
     .uxt-sector .uxt-sector-ai-card {
@@ -533,17 +561,13 @@
         flex-direction: column;
         gap: 8px;
     }
-    .uxt-sector .uxt-sector-fit-grid {
-        gap: 32px;
-    }
     .uxt-sector .uxt-sector-fit-item {
-        grid-template-columns: 56px minmax(0, 1fr);
         gap: 20px;
     }
     .uxt-sector .uxt-sector-steps {
-        margin-top: 64px;
-        padding: 32px 24px;
-        gap: 24px;
+        margin-top: 48px;
+        flex-direction: column;
+        gap: 12px;
     }
     .uxt-sector .uxt-sector-why {
         padding: 72px 0;
@@ -563,20 +587,17 @@
     .uxt-sector .uxt-sector-quote {
         margin-top: 48px !important;
     }
-    .uxt-sector .uxt-sector-case-shot {
-        padding: 16px 16px 0 0;
-    }
     .uxt-sector .uxt-sector-quote-text {
         font-size: 20px !important;
     }
 }
 
 @media (prefers-reduced-motion: reduce) {
-    .uxt-sector .uxt-sector-tile-art svg {
+    .uxt-sector .uxt-sector-journey-art svg {
         transition: none;
     }
-    .uxt-sector .uxt-sector-tile:hover .uxt-sector-tile-art svg,
-    .uxt-sector .uxt-sector-tile:focus-visible .uxt-sector-tile-art svg {
+    .uxt-sector .uxt-sector-journey-fix:hover .uxt-sector-journey-art svg,
+    .uxt-sector .uxt-sector-journey-fix:focus-visible .uxt-sector-journey-art svg {
         transform: none;
     }
 }

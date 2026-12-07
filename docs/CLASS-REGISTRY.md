@@ -51,7 +51,7 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 | `uxt-p-sm` | anywhere | pages/careers.html, pages/homepage.html, pages/industry-b2b-saas-ai.html +8 |
 | `uxt-p-xs` | anywhere | pages/what-we-do.html, partials/elements/placeholder.html, partials/sections/capabilities.html |
 | `uxt-section` | anywhere | global/footer-global.html, pages/careers.html, pages/homepage.html +15 |
-| `uxt-stories` | anywhere | pages/homepage.html, pages/what-we-do.html, partials/sections/stories.html |
+| `uxt-stories` | anywhere | pages/homepage.html, pages/industry-b2b-saas-ai.html, pages/what-we-do.html +1 |
 | `uxt-subheading` | anywhere | global/footer-global.html, pages/careers.html, pages/homepage.html +17 |
 | `uxt-white` | anywhere | global/footer-global.html, pages/careers.html, pages/homepage.html +7 |
 | `uxt-wrap` | anywhere | not used yet |
@@ -68,18 +68,18 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 | `uxt-approach-item` | inside `.uxt-home` | pages/homepage.html, partials/sections/approach-stats.html |
 | `uxt-button` | anywhere | global/footer-global.html, pages/homepage.html, pages/what-we-do.html +11 |
 | `uxt-case-arrow` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/outcomes.html |
-| `uxt-case-card` | inside `.uxt-home` | pages/homepage.html, pages/industry-b2b-saas-ai.html, pages/what-we-do.html +1 |
-| `uxt-case-green` | inside `.uxt-home` | pages/homepage.html, pages/industry-b2b-saas-ai.html, pages/what-we-do.html +1 |
-| `uxt-case-grid` | inside `.uxt-home` | pages/homepage.html, pages/industry-b2b-saas-ai.html, pages/what-we-do.html +1 |
+| `uxt-case-card` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/outcomes.html |
+| `uxt-case-green` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/outcomes.html |
+| `uxt-case-grid` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/outcomes.html |
 | `uxt-case-img` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/outcomes.html |
 | `uxt-case-logo` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/outcomes.html |
-| `uxt-case-metric` | inside `.uxt-home` | pages/homepage.html, pages/industry-b2b-saas-ai.html, pages/what-we-do.html +1 |
-| `uxt-case-purple` | inside `.uxt-home` | pages/homepage.html, pages/industry-b2b-saas-ai.html, pages/what-we-do.html +1 |
-| `uxt-case-stat` | inside `.uxt-home` | pages/homepage.html, pages/industry-b2b-saas-ai.html, pages/what-we-do.html +1 |
-| `uxt-case-suffix` | inside `.uxt-home` | pages/homepage.html, pages/industry-b2b-saas-ai.html, pages/what-we-do.html +1 |
-| `uxt-case-title` | inside `.uxt-home` | pages/homepage.html, pages/industry-b2b-saas-ai.html, pages/what-we-do.html +1 |
-| `uxt-case-top` | inside `.uxt-home` | pages/homepage.html, pages/industry-b2b-saas-ai.html, pages/what-we-do.html +1 |
-| `uxt-case-visual` | inside `.uxt-home` | pages/homepage.html, pages/industry-b2b-saas-ai.html, pages/what-we-do.html +1 |
+| `uxt-case-metric` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/outcomes.html |
+| `uxt-case-purple` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/outcomes.html |
+| `uxt-case-stat` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/outcomes.html |
+| `uxt-case-suffix` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/outcomes.html |
+| `uxt-case-title` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/outcomes.html |
+| `uxt-case-top` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/outcomes.html |
+| `uxt-case-visual` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/outcomes.html |
 | `uxt-dot` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/insights.html |
 | `uxt-engage` | inside `.uxt-home` | pages/homepage.html, partials/sections/engage.html |
 | `uxt-engage-grid` | inside `.uxt-home` | pages/homepage.html, partials/sections/engage.html |
@@ -113,7 +113,7 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 | `uxt-insight-top` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/insights.html |
 | `uxt-logo-item` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/hero.html +1 |
 | `uxt-logo-raw` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/hero.html +1 |
-| `uxt-logo-wide` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/stories.html |
+| `uxt-logo-wide` | inside `.uxt-home` | pages/homepage.html, pages/industry-b2b-saas-ai.html, pages/what-we-do.html +1 |
 | `uxt-logos` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/hero.html +1 |
 | `uxt-logos-list` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/hero.html +1 |
 | `uxt-logos-title` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/hero.html +1 |
@@ -137,10 +137,10 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 | `uxt-step-icon` | inside `.uxt-home` | pages/careers.html, pages/homepage.html, pages/what-we-do.html +1 |
 | `uxt-steps` | inside `.uxt-home` | pages/careers.html, pages/homepage.html, pages/what-we-do.html +1 |
 | `uxt-story-body` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/stories.html |
-| `uxt-story-card` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/stories.html |
-| `uxt-story-card-logo` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/stories.html |
+| `uxt-story-card` | inside `.uxt-home` | pages/homepage.html, pages/industry-b2b-saas-ai.html, pages/what-we-do.html +1 |
+| `uxt-story-card-logo` | inside `.uxt-home` | pages/homepage.html, pages/industry-b2b-saas-ai.html, pages/what-we-do.html +1 |
 | `uxt-story-feature` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/stories.html |
-| `uxt-story-grid` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/stories.html |
+| `uxt-story-grid` | inside `.uxt-home` | pages/homepage.html, pages/industry-b2b-saas-ai.html, pages/what-we-do.html +1 |
 | `uxt-story-logo` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/stories.html |
 | `uxt-story-person` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/stories.html |
 | `uxt-story-title` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/stories.html |
@@ -218,7 +218,7 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 | `uxt-home` | anywhere | pages/careers.html, pages/homepage.html, pages/industry-b2b-saas-ai.html +2 |
 | `uxt-play` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/stories.html |
 | `uxt-story-body` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/stories.html |
-| `uxt-story-card` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/stories.html |
+| `uxt-story-card` | inside `.uxt-home` | pages/homepage.html, pages/industry-b2b-saas-ai.html, pages/what-we-do.html +1 |
 | `uxt-story-feature` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/stories.html |
 | `uxt-story-video` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/stories.html |
 | `uxt-subheading` | anywhere | global/footer-global.html, pages/careers.html, pages/homepage.html +17 |
@@ -237,7 +237,7 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 | `uxt-home` | anywhere | pages/careers.html, pages/homepage.html, pages/industry-b2b-saas-ai.html +2 |
 | `uxt-story-body` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/stories.html |
 | `uxt-story-feature` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/stories.html |
-| `uxt-story-link` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/stories.html |
+| `uxt-story-link` | inside `.uxt-home` | pages/homepage.html, pages/industry-b2b-saas-ai.html, pages/what-we-do.html +1 |
 
 ## PART H: FAQ reliable smooth OPEN and CLOSE (both columns share state)
 
@@ -430,7 +430,7 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 | `uxt-stat-num` | anywhere | pages/homepage.html, partials/sections/approach-stats.html |
 | `uxt-stat-plus` | inside `.uxt-about` | not used yet |
 | `uxt-stats` | inside `.uxt-home` | pages/homepage.html, partials/sections/approach-stats.html |
-| `uxt-story-card` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/stories.html |
+| `uxt-story-card` | inside `.uxt-home` | pages/homepage.html, pages/industry-b2b-saas-ai.html, pages/what-we-do.html +1 |
 | `uxt-white` | anywhere | global/footer-global.html, pages/careers.html, pages/homepage.html +7 |
 
 ## PART S (new): SHARED HELPERS  (Figma Graphics 2638:6786, family 6 image boxes) (src/css/parts/part-s-shared.css)
@@ -508,11 +508,11 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 |---|---|---|
 | `uxt-accent` | anywhere | global/footer-global.html, pages/careers.html, pages/homepage.html +11 |
 | `uxt-button` | anywhere | global/footer-global.html, pages/homepage.html, pages/what-we-do.html +11 |
-| `uxt-case-stat` | inside `.uxt-home` | pages/homepage.html, pages/industry-b2b-saas-ai.html, pages/what-we-do.html +1 |
 | `uxt-h2` | anywhere | global/footer-global.html, pages/careers.html, pages/homepage.html +14 |
 | `uxt-h3` | anywhere | pages/careers.html, pages/homepage.html, pages/industry-b2b-saas-ai.html +9 |
 | `uxt-h3-sm` | anywhere | pages/careers.html, pages/homepage.html, pages/industry-b2b-saas-ai.html +7 |
 | `uxt-heading` | anywhere | global/footer-global.html, pages/homepage.html, pages/what-we-do.html +13 |
+| `uxt-logo-wide` | inside `.uxt-home` | pages/homepage.html, pages/industry-b2b-saas-ai.html, pages/what-we-do.html +1 |
 | `uxt-p` | anywhere | pages/careers.html, pages/homepage.html, pages/industry-b2b-saas-ai.html +17 |
 | `uxt-sector` | anywhere | pages/industry-b2b-saas-ai.html |
 | `uxt-sector-ai` | inside `.uxt-sector` | pages/industry-b2b-saas-ai.html |
@@ -520,31 +520,33 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 | `uxt-sector-ai-grid` | inside `.uxt-sector` | pages/industry-b2b-saas-ai.html |
 | `uxt-sector-ai-icon` | inside `.uxt-sector` | not used yet |
 | `uxt-sector-ai-proof` | inside `.uxt-sector` | pages/industry-b2b-saas-ai.html |
-| `uxt-sector-case-shot` | inside `.uxt-sector` | pages/industry-b2b-saas-ai.html |
-| `uxt-sector-cases` | inside `.uxt-sector` | pages/industry-b2b-saas-ai.html |
+| `uxt-sector-audit` | inside `.uxt-sector` | pages/industry-b2b-saas-ai.html |
+| `uxt-sector-audit-text` | inside `.uxt-sector` | pages/industry-b2b-saas-ai.html |
 | `uxt-sector-center` | inside `.uxt-sector` | pages/industry-b2b-saas-ai.html |
-| `uxt-sector-fit` | inside `.uxt-sector` | pages/industry-b2b-saas-ai.html |
-| `uxt-sector-fit-grid` | inside `.uxt-sector` | pages/industry-b2b-saas-ai.html |
 | `uxt-sector-fit-icon` | inside `.uxt-sector` | pages/industry-b2b-saas-ai.html |
 | `uxt-sector-fit-item` | inside `.uxt-sector` | pages/industry-b2b-saas-ai.html |
-| `uxt-sector-problem` | inside `.uxt-sector` | pages/industry-b2b-saas-ai.html |
-| `uxt-sector-problem-list` | inside `.uxt-sector` | pages/industry-b2b-saas-ai.html |
-| `uxt-sector-problems` | inside `.uxt-sector` | pages/industry-b2b-saas-ai.html |
+| `uxt-sector-fit-list` | inside `.uxt-sector` | pages/industry-b2b-saas-ai.html |
+| `uxt-sector-journey` | inside `.uxt-sector` | pages/industry-b2b-saas-ai.html |
+| `uxt-sector-journey-arrow` | inside `.uxt-sector` | pages/industry-b2b-saas-ai.html |
+| `uxt-sector-journey-art` | inside `.uxt-sector` | pages/industry-b2b-saas-ai.html |
+| `uxt-sector-journey-fix` | inside `.uxt-sector` | pages/industry-b2b-saas-ai.html |
+| `uxt-sector-journey-labels` | inside `.uxt-sector` | pages/industry-b2b-saas-ai.html |
+| `uxt-sector-journey-list` | inside `.uxt-sector` | pages/industry-b2b-saas-ai.html |
+| `uxt-sector-journey-problem` | inside `.uxt-sector` | pages/industry-b2b-saas-ai.html |
+| `uxt-sector-journey-row` | inside `.uxt-sector` | pages/industry-b2b-saas-ai.html |
+| `uxt-sector-journey-text` | inside `.uxt-sector` | pages/industry-b2b-saas-ai.html |
+| `uxt-sector-journey-title` | inside `.uxt-sector` | pages/industry-b2b-saas-ai.html |
 | `uxt-sector-quote` | inside `.uxt-sector` | pages/industry-b2b-saas-ai.html |
 | `uxt-sector-quote-person` | inside `.uxt-sector` | pages/industry-b2b-saas-ai.html |
 | `uxt-sector-quote-text` | inside `.uxt-sector` | pages/industry-b2b-saas-ai.html |
 | `uxt-sector-steps` | inside `.uxt-sector` | pages/industry-b2b-saas-ai.html |
 | `uxt-sector-steps-list` | inside `.uxt-sector` | pages/industry-b2b-saas-ai.html |
-| `uxt-sector-steps-text` | inside `.uxt-sector` | pages/industry-b2b-saas-ai.html |
-| `uxt-sector-tile` | inside `.uxt-sector` | pages/industry-b2b-saas-ai.html |
-| `uxt-sector-tile-art` | inside `.uxt-sector` | pages/industry-b2b-saas-ai.html |
-| `uxt-sector-tile-body` | inside `.uxt-sector` | pages/industry-b2b-saas-ai.html |
-| `uxt-sector-tile-head` | inside `.uxt-sector` | pages/industry-b2b-saas-ai.html |
-| `uxt-sector-tiles` | inside `.uxt-sector` | pages/industry-b2b-saas-ai.html |
 | `uxt-sector-why` | inside `.uxt-sector` | pages/industry-b2b-saas-ai.html |
 | `uxt-sector-why-grid` | inside `.uxt-sector` | pages/industry-b2b-saas-ai.html |
 | `uxt-sector-why-icon` | inside `.uxt-sector` | not used yet |
 | `uxt-sector-why-item` | inside `.uxt-sector` | pages/industry-b2b-saas-ai.html |
+| `uxt-story-card` | inside `.uxt-home` | pages/homepage.html, pages/industry-b2b-saas-ai.html, pages/what-we-do.html +1 |
+| `uxt-story-card-logo` | inside `.uxt-home` | pages/homepage.html, pages/industry-b2b-saas-ai.html, pages/what-we-do.html +1 |
 | `uxt-white` | anywhere | global/footer-global.html, pages/careers.html, pages/homepage.html +7 |
 
 ## src/css/hooks.json: 

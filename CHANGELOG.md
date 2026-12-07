@@ -2,6 +2,17 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.1.15 · 7 Dec 2026
+
+B2B SaaS and AI page redesigned from our own judgment (the copy doc is a content reference, not a layout), `src/pages/industry-b2b-saas-ai.html` and PART W:
+- New order: hero and logo strip, the SaaS journey, success stories, AI trust, built to fit your product team, why UXTeam, FAQ.
+- The doc's six problems and six services are now one High section, "Where SaaS and AI products lose users". Five rows follow the customer journey (first visit, trial, onboarding and daily use, AI features, as you grow). Each row pairs where users drop off with what we design for it, the service's curated spot and a link. The UX audit closes the section as a Mist "Start here" band.
+- The placeholder outcome cards are replaced by three published SaaS and AI success stories (Qwary, My Traffic Tickets, Elision) on the homepage story cards, with "Browse Success Stories". Story titles keep the live site's casing on this page.
+- AI trust keeps the four principles on G4 stroke cards with the curated icons. It is an approach section, so no interface scenes (LLM.md 13.6, 19.3 row 45). The "See AI agent experience" link moves to the AI row of the journey.
+- Built to fit your product team: three points on tint tiles, the process in one line under a hairline, and one centered "See How We Work". "Alongside your team" is cut (the Why section covers it).
+- Every section closes with at most one Primary; the UX audit band has one button.
+- Links that pointed to `#` now go to the matching card on What we do until the UXAudit, AI agent experience, Conversion optimization and How we work pages exist.
+
 ## 2.1.14 · 7 Dec 2026
 
 New page: B2B SaaS and AI industry page, `src/pages/industry-b2b-saas-ai.html` (URL `/industries/b2b-saas-ai`), from the v1.1 copy doc. Graphics in Figma: Graphic Work, "B2B SaaS and AI page · Graphics" (3246:5051).

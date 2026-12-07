@@ -28,14 +28,19 @@ Things that are placeholders, pending a decision, or waiting for a file. Remove 
 
 ## B2B SaaS and AI page (`src/pages/industry-b2b-saas-ai.html`)
 
+The page's structure is our own (the copy doc is a content reference). What changed from the doc and what is still open:
+
 | Item | Until then |
 |---|---|
-| Build question: does UXTeam build, or design and hand off? It changes the FAQ and How we work wording | Wording follows the doc ("developer-ready handoff") |
-| AI proof: one AI project with a screen and a one-line outcome (Chintan to confirm which AI work can be shown) | Text placeholder under the AI cards. Put any screen in a case card, not in the AI band (no mockups in approach sections) |
-| Two SaaS or AI case studies: client logo, product type, the problem and what was designed, one metric, a product screen and the case study link. A third card is optional | Outcome cards with `[…]` placeholders and labeled image boxes |
+| Build question: does UXTeam build, or design and hand off? It changes the FAQ and How we work wording. LLM.md 2.5 says "Design and build together" | Wording follows the doc ("developer-ready handoff") |
+| AI proof: one AI project with a screen and a one-line outcome (Chintan to confirm which AI work can be shown) | Text placeholder under the AI cards. Any screen goes in a success story card, not in the AI band (no mockups in approach sections) |
+| SaaS case studies with approved metrics (the doc's "Work that moved the numbers", two or three outcome cards) | Three published success stories instead: Qwary, My Traffic Tickets, Elision. Swap or add outcome cards once Chintan picks cases and numbers |
+| "Designers embedded in your team" (Flexible engagement) is not one of the three ways to work (Audit, Project, Partnership) | Kept as written in the doc; confirm with Chintan |
+| Cut from the doc: "Alongside your team" (the Why section's "An extension of your team" and the Qwary quote make the point), the "What we design" heading and intro line (the journey section carries both lists), the "See everything we do" link (each journey row links to What we do) | Confirm the cuts are fine |
 | Testimonial: the doc asks for a SaaS founder, CPO or head of product | Vishal Rana's published Qwary quote; confirm it can be used here |
 | Logo strip: the doc asks for SaaS and AI clients only | The shared logo marquee |
-| Links: UX Audit page, AI agent experience, conversion optimization, case studies listing, How we work | Point to `#` (comments in the markup name each target). Product, website and design systems tiles go to `/what-we-do/` |
+| Links: UXAudit page, AI agent experience, Conversion optimization, How we work | Point to the matching card on What we do (`/what-we-do/#cap-…`, `#how-we-work`); comments in the markup name the final page |
+| Story card logos are the success story PNGs (`/wp-content/uploads/2026/09/*-featured-logo.png`) | SVG versions, like the homepage logos, when the developers have them |
 | SEO: title "B2B SaaS & AI UX Design Agency \| UXTeam", the meta description, FAQPage and Service schema | Written in the page's header comment; set in WordPress |
 | Hero heading: the doc gives three alternatives | Uses the main heading, "UX design for B2B SaaS and AI products" |
 
