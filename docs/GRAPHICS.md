@@ -128,6 +128,8 @@ Some sections need icons made for them, not picked from a set. Example: "What we
 
 Curated examples in the repo: `ux-audit`, `product-app`, `website`, `ai-product` (from the B2B SaaS and AI page), and the six topic spots below.
 
+Curated icons in `assets/icons/custom/` (B2B SaaS and AI page, "Designing AI products people trust", Figma 3246:5051): `ai-show-work` (a list with a progress bar, the confidence level in G4), `ai-control` (two sliders, one knob in G4), `ai-when-wrong` (an undo arrow around a point, the point in G4), `ai-workflow` (an app window with an AI chip docked inside, the chip in G4). They are 48 x 48, drawn in `currentColor` so they read white on Deep Navy, Navy on light,, with an accent gradient id of `ux-icon-ai-<name>-accent`. Insert them with `<!-- @icon ai-control set="custom" size="48" -->`. The files carry no width, height or `aria-label`, because the build adds the size and `aria-hidden` when it inlines them (the card title names the idea).
+
 ## 5. Family 3: spot illustrations (topic tiles)
 
 - **Where:** tiles that let the reader choose a direction: "Pick the problem you have today" (Insights topics), service areas on a hub page, categories. Always as a set of 3 or 6, one illustration per tile, all drawn the same way.

@@ -2,6 +2,15 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.1.14 · 7 Dec 2026
+
+New page: B2B SaaS and AI industry page, `src/pages/industry-b2b-saas-ai.html` (URL `/industries/b2b-saas-ai`), from the v1.1 copy doc. Graphics in Figma: Graphic Work, "B2B SaaS and AI page · Graphics" (3246:5051).
+- Sections: hero with the logo strip, where SaaS and AI products lose users (six numbered problems), what we design (six service tiles with the curated spot illustrations), designing AI products people trust (Deep Navy band, four cards), work that moved the numbers (two outcome cards as placeholders), built to fit your product team (four ways of working and the five process steps), why SaaS and AI teams choose UXTeam (Warm Glow band with the Qwary quote), and FAQ (nine questions in two groups). The global booking card and footer follow.
+- New PART W (`src/css/parts/part-w-sector.css`, scope `.uxt-sector`) styles the sections that are new. Every industry page can share it. Hero, buttons, headings, outcome cards and FAQ reuse the homepage and What we do markup.
+- Four new curated icons for the AI cards in `assets/icons/custom/`: `ai-show-work`, `ai-control`, `ai-when-wrong`, `ai-workflow` (48px, Navy-on-dark 1.5 strokes, one G4 accent each).
+- Copy follows the doc, with house style applied: sentence case, no trailing periods on headings, "UXTeam" for "UX.team", one hero CTA. Placeholders, `#` links and items to confirm are listed in docs/OPEN-ITEMS.md.
+- Handover: `dist/wordpress/industry-b2b-saas-ai.html` and `dist/css/uxteam-site-additions.css`.
+
 ## 2.1.13 · 7 Dec 2026
 
 Careers hero photo strip: the photos no longer use `loading="lazy"` (now `decoding="async"`). In the moving strip the browser did not always notice a lazy photo coming into view, so the last photo showed as a blank grey box. The strip is in the hero, so loading it straight away is also right for speed.

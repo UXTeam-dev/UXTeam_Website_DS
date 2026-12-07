@@ -1,0 +1,582 @@
+/* =====================================================================
+   PART W | INDUSTRY PAGES  (no Figma page frame yet; graphics on the
+   Figma working page "Graphic Work" 2891:718, section "B2B SaaS and AI
+   page · Graphics", and the Graphics board 2638:6786)
+   HTML: src/pages/industry-b2b-saas-ai.html, wrapped in
+         <div class="uxt-home uxt-sector">
+   Scope: .uxt-sector
+   One wrapper key for the five industry pages (B2B SaaS and AI first),
+   which share the same sections and order. Reuses the homepage styles
+   (Part C) for the hero, logo strip, outcome cards and FAQ, and the
+   image placeholder (Part S). This part
+   only adds what is new:
+     3. Where products lose users: a numbered hairline list, two columns.
+     4. What we design: six tiles, curated spot illustrations on a Mist
+        panel (docs/GRAPHICS.md 4.5 and 5), each tile a link with the
+        Arrow Glide icon, then one centered Primary.
+     5. AI trust: the page's Deep Navy band (as the homepage services),
+        four unfilled cards with a G4 stroke and curated 48px icons,
+        then a proof row.
+     6. Case studies: the homepage outcome cards with labeled image
+        placeholders inside the brand band.
+     7. Built to fit your team: 2 x 2 points with Phosphor icons on
+        tint tiles, then the process as one Mist band with a Primary.
+     8. Why UXTeam: the page's Warm Glow band, four columns as on What we
+        do (Part M, which is scoped to .uxt-wwd), then one client quote.
+   Letter W: S, T, U, V, X, Y and Z are taken on main or other branches.
+   ===================================================================== */
+
+/* ---------- Shared on this page ---------- */
+.uxt-sector .uxt-h2:not(.uxt-white) {
+    color: var(--uxt-color-navy) !important;
+}
+
+.uxt-sector .uxt-heading > .uxt-p {
+    max-width: 760px;
+    margin: 6px auto 0 !important;
+}
+
+.uxt-sector .uxt-sector-center {
+    display: flex;
+    justify-content: center;
+    margin-top: 48px;
+}
+
+/* ---------- 3. Where products lose users ---------- */
+.uxt-sector .uxt-sector-problems .uxt-heading {
+    margin-bottom: 64px;
+}
+
+.uxt-sector .uxt-sector-problem-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 64px;
+    margin: 0 !important;
+    padding: 0 !important;
+    list-style: none !important;
+}
+
+.uxt-sector .uxt-sector-problem {
+    display: grid;
+    grid-template-columns: 48px minmax(0, 1fr);
+    gap: 16px;
+    margin: 0 !important;
+    padding: 32px 0 !important;
+    list-style: none !important;
+    border-top: 1px solid var(--uxt-color-border);
+}
+
+.uxt-sector .uxt-sector-problem:nth-last-child(-n + 2) {
+    border-bottom: 1px solid var(--uxt-color-border);
+}
+
+/* The number sits on the title's first line */
+.uxt-sector .uxt-sector-problem > .uxt-accent {
+    padding-top: 6px !important;
+    font-variant-numeric: tabular-nums;
+}
+
+.uxt-sector .uxt-sector-problem .uxt-h3-sm {
+    margin-bottom: 6px !important;
+}
+
+/* ---------- 4. What we design (topic tiles with spot illustrations) ---------- */
+.uxt-sector .uxt-sector-tiles {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 30px;
+    margin: 0 !important;
+    padding: 0 !important;
+    list-style: none !important;
+}
+
+.uxt-sector .uxt-sector-tiles > li {
+    margin: 0 !important;
+    padding: 0 !important;
+    list-style: none !important;
+}
+
+.uxt-sector .uxt-sector-tile {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    overflow: hidden;
+    background: #ffffff;
+    border: 1px solid var(--uxt-color-border);
+    border-radius: 8px;
+    color: var(--uxt-color-body);
+}
+
+.uxt-sector .uxt-sector-tile:focus-visible {
+    outline: 2px solid var(--uxt-color-navy);
+    outline-offset: 4px;
+}
+
+.uxt-sector .uxt-sector-tile-art {
+    display: grid;
+    place-items: center;
+    height: 188px;
+    background: #f2f3f8;
+    border-bottom: 1px solid var(--uxt-color-border);
+}
+
+.uxt-sector .uxt-sector-tile-art svg {
+    display: block;
+    width: 200px;
+    height: 140px;
+    transition: transform 0.3s ease-out;
+}
+
+.uxt-sector .uxt-sector-tile:hover .uxt-sector-tile-art svg,
+.uxt-sector .uxt-sector-tile:focus-visible .uxt-sector-tile-art svg {
+    transform: scale(1.04);
+}
+
+.uxt-sector .uxt-sector-tile-body {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 32px 32px 40px;
+}
+
+.uxt-sector .uxt-sector-tile-head {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.uxt-sector .uxt-sector-tile-head .uxt-button {
+    flex-shrink: 0;
+    margin-top: 2px;
+}
+
+/* ---------- 5. AI trust (Deep Navy band) ---------- */
+.uxt-sector .uxt-sector-ai {
+    padding: 164px 0 167px;
+    background: linear-gradient(180deg, #0d1315 0%, rgba(10, 27, 51, 0.9) 98.24%);
+}
+
+.uxt-sector .uxt-sector-ai .uxt-heading {
+    margin-bottom: 64px;
+}
+
+.uxt-sector .uxt-sector-ai .uxt-heading > .uxt-p,
+.uxt-sector .uxt-sector-ai-card .uxt-p,
+.uxt-sector .uxt-sector-ai-proof .uxt-p {
+    color: #e4f0ff !important;
+}
+
+.uxt-sector .uxt-sector-ai-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 30px;
+    margin: 0 !important;
+    padding: 0 !important;
+    list-style: none !important;
+}
+
+/* No fill on Deep Navy: a 1px G4 stroke drawn with a mask, so the band
+   shows through (LLM.md 8.5) */
+.uxt-sector .uxt-sector-ai-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin: 0 !important;
+    padding: 36px 32px 40px !important;
+    list-style: none !important;
+    border-radius: 8px;
+}
+
+.uxt-sector .uxt-sector-ai-card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    padding: 1px;
+    border-radius: inherit;
+    background: linear-gradient(135deg, #a9fbff 0%, #fedfba 100%);
+    -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+    pointer-events: none;
+}
+
+.uxt-sector .uxt-sector-ai-icon {
+    display: block;
+    width: 48px;
+    height: 48px;
+    margin-bottom: 24px;
+    color: #ffffff;
+}
+
+.uxt-sector .uxt-sector-ai-proof {
+    display: flex;
+    align-items: baseline;
+    gap: 32px;
+    margin-top: 48px;
+    padding-top: 32px;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.uxt-sector .uxt-sector-ai-proof .uxt-accent {
+    flex-shrink: 0;
+}
+
+/* ---------- 6. Case studies (homepage outcome cards) ---------- */
+/* The image placeholder takes the place of the device image (Part C
+   .uxt-case-img): right side of the brand band, bottom aligned. */
+.uxt-sector .uxt-sector-case-shot {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    z-index: 1;
+    width: 57.3%;
+    height: 100%;
+    padding: 32px 32px 0 0;
+}
+
+.uxt-sector .uxt-sector-case-shot > * {
+    height: 100%;
+    aspect-ratio: auto;
+    border-radius: 6px 6px 0 0 !important;
+    border-bottom: 0 !important;
+}
+
+.uxt-sector .uxt-sector-cases .uxt-case-stat {
+    max-width: 42.7%;
+    padding-right: 16px;
+}
+
+/* ---------- 7. Built to fit your team ---------- */
+.uxt-sector .uxt-sector-fit .uxt-heading {
+    margin-bottom: 64px;
+}
+
+.uxt-sector .uxt-sector-fit-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 48px 64px;
+    max-width: 1025px;
+    margin: 0 auto !important;
+    padding: 0 !important;
+    list-style: none !important;
+}
+
+.uxt-sector .uxt-sector-fit-item {
+    display: grid;
+    grid-template-columns: 56px minmax(0, 1fr);
+    gap: 24px;
+    margin: 0 !important;
+    padding: 0 !important;
+    list-style: none !important;
+}
+
+.uxt-sector .uxt-sector-fit-item .uxt-h3-sm {
+    margin-bottom: 6px !important;
+}
+
+/* Soft tint tile (docs/GRAPHICS.md 4.1): an icon accent, not a card */
+.uxt-sector .uxt-sector-fit-icon {
+    display: grid;
+    place-items: center;
+    width: 56px;
+    height: 56px;
+    border-radius: 8px;
+    background: linear-gradient(135deg, rgba(169, 251, 255, 0.75) 0%, rgba(254, 223, 186, 0.75) 100%);
+    color: var(--uxt-color-navy);
+}
+
+.uxt-sector .uxt-sector-fit-icon svg {
+    display: block;
+    width: 32px;
+    height: 32px;
+}
+
+/* The process in one Mist band (LLM.md 13.9), not the full process section */
+.uxt-sector .uxt-sector-steps {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 48px;
+    margin-top: 80px;
+    padding: 44px 48px;
+    border-radius: 8px;
+    background: #f2f3f8;
+}
+
+.uxt-sector .uxt-sector-steps-text {
+    min-width: 0;
+}
+
+.uxt-sector .uxt-sector-steps .uxt-h3 {
+    margin-bottom: 12px !important;
+    color: var(--uxt-color-navy) !important;
+}
+
+.uxt-sector .uxt-sector-steps-list {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px 16px;
+    margin: 0 !important;
+    padding: 0 !important;
+    list-style: none !important;
+}
+
+.uxt-sector .uxt-sector-steps-list > li {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin: 0 !important;
+    list-style: none !important;
+    opacity: 1;
+}
+
+/* Quiet Steel chevron between steps: a connector, not a CTA (LLM.md 13.5) */
+.uxt-sector .uxt-sector-steps-list > li + li::before {
+    content: "";
+    width: 7px;
+    height: 7px;
+    border-top: 1.5px solid var(--uxt-color-border);
+    border-right: 1.5px solid var(--uxt-color-border);
+    transform: rotate(45deg);
+}
+
+.uxt-sector .uxt-sector-steps .uxt-button {
+    flex-shrink: 0;
+}
+
+/* ---------- 8. Why UXTeam (Warm Glow band, as What we do) ---------- */
+.uxt-sector .uxt-sector-why {
+    padding: 80px 0 100px;
+    background: radial-gradient(1376px 747px at 50% 100%, #ffecbc 0%, #edfdff 42.79%, #ffffff 100%);
+}
+
+.uxt-sector .uxt-sector-why .uxt-heading {
+    margin-bottom: 64px;
+}
+
+.uxt-sector .uxt-sector-why-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    margin: 0 !important;
+    padding: 0 !important;
+    list-style: none !important;
+    border-top: 1px solid var(--uxt-color-border);
+    border-bottom: 1px solid var(--uxt-color-border);
+}
+
+.uxt-sector .uxt-sector-why-item {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    margin: 0 !important;
+    padding: 40px 32px !important;
+    list-style: none !important;
+}
+
+.uxt-sector .uxt-sector-why-item:first-child {
+    padding-left: 0 !important;
+}
+
+.uxt-sector .uxt-sector-why-item + .uxt-sector-why-item {
+    border-left: 1px solid var(--uxt-color-border);
+}
+
+.uxt-sector .uxt-sector-why-icon {
+    display: block;
+    width: 40px;
+    height: 40px;
+    margin-bottom: 6px;
+    color: var(--uxt-color-navy);
+}
+
+.uxt-sector .uxt-sector-why-item .uxt-h3-sm,
+.uxt-sector .uxt-sector-why-item .uxt-p {
+    color: var(--uxt-color-body) !important;
+}
+
+/* Client quote: Besley Italic 28 (LLM.md 8.4, Quote) */
+.uxt-sector .uxt-sector-quote {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+    max-width: 900px;
+    margin: 64px auto 0 !important;
+    padding: 0 !important;
+    text-align: center;
+}
+
+.uxt-sector .uxt-sector-quote-text {
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+    font-family: var(--uxt-font-besley) !important;
+    font-style: italic !important;
+    font-weight: 400 !important;
+    font-size: 28px !important;
+    line-height: 1.45 !important;
+    letter-spacing: -0.01em !important;
+    color: var(--uxt-color-heading) !important;
+    text-wrap: balance;
+}
+
+.uxt-sector .uxt-sector-quote-person {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 1280px) {
+    .uxt-sector .uxt-sector-tile-body {
+        padding: 28px 28px 36px;
+    }
+}
+
+@media (max-width: 1024px) {
+    .uxt-sector .uxt-sector-tiles {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .uxt-sector .uxt-sector-ai-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .uxt-sector .uxt-sector-steps {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 32px;
+    }
+    .uxt-sector .uxt-sector-why-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .uxt-sector .uxt-sector-why-item,
+    .uxt-sector .uxt-sector-why-item:first-child {
+        padding: 40px 32px 40px 0 !important;
+    }
+    .uxt-sector .uxt-sector-why-item:nth-child(even) {
+        padding: 40px 0 40px 32px !important;
+    }
+    .uxt-sector .uxt-sector-why-item + .uxt-sector-why-item {
+        border-left: 0;
+    }
+    .uxt-sector .uxt-sector-why-item:nth-child(even) {
+        border-left: 1px solid var(--uxt-color-border);
+    }
+    .uxt-sector .uxt-sector-why-item:nth-child(n + 3) {
+        border-top: 1px solid var(--uxt-color-border);
+    }
+}
+
+@media (max-width: 999px) {
+    .uxt-sector .uxt-sector-problem-list {
+        column-gap: 32px;
+    }
+    .uxt-sector .uxt-sector-fit-grid {
+        column-gap: 32px;
+    }
+    .uxt-sector .uxt-sector-ai {
+        padding: 120px 0;
+    }
+    .uxt-sector .uxt-sector-quote-text {
+        font-size: 24px !important;
+    }
+}
+
+@media (max-width: 767px) {
+    .uxt-sector .uxt-sector-problems .uxt-heading,
+    .uxt-sector .uxt-sector-ai .uxt-heading,
+    .uxt-sector .uxt-sector-fit .uxt-heading,
+    .uxt-sector .uxt-sector-why .uxt-heading {
+        margin-bottom: 48px;
+    }
+    .uxt-sector .uxt-sector-problem-list {
+        grid-template-columns: minmax(0, 1fr);
+    }
+    .uxt-sector .uxt-sector-problem {
+        grid-template-columns: 40px minmax(0, 1fr);
+        padding: 24px 0 !important;
+    }
+    .uxt-sector .uxt-sector-problem:nth-last-child(-n + 2) {
+        border-bottom: 0;
+    }
+    .uxt-sector .uxt-sector-problem:last-child {
+        border-bottom: 1px solid var(--uxt-color-border);
+    }
+    .uxt-sector .uxt-sector-tiles,
+    .uxt-sector .uxt-sector-ai-grid,
+    .uxt-sector .uxt-sector-fit-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+    .uxt-sector .uxt-sector-tiles {
+        gap: 20px;
+    }
+    .uxt-sector .uxt-sector-tile-body {
+        padding: 24px 24px 32px;
+    }
+    .uxt-sector .uxt-sector-ai {
+        padding: 100px 0;
+    }
+    .uxt-sector .uxt-sector-ai-grid {
+        gap: 20px;
+    }
+    .uxt-sector .uxt-sector-ai-card {
+        padding: 32px 24px !important;
+    }
+    .uxt-sector .uxt-sector-ai-icon {
+        margin-bottom: 16px;
+    }
+    .uxt-sector .uxt-sector-ai-proof {
+        flex-direction: column;
+        gap: 8px;
+    }
+    .uxt-sector .uxt-sector-fit-grid {
+        gap: 32px;
+    }
+    .uxt-sector .uxt-sector-fit-item {
+        grid-template-columns: 56px minmax(0, 1fr);
+        gap: 20px;
+    }
+    .uxt-sector .uxt-sector-steps {
+        margin-top: 64px;
+        padding: 32px 24px;
+        gap: 24px;
+    }
+    .uxt-sector .uxt-sector-why {
+        padding: 72px 0;
+    }
+    .uxt-sector .uxt-sector-why-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+    .uxt-sector .uxt-sector-why-item,
+    .uxt-sector .uxt-sector-why-item:first-child,
+    .uxt-sector .uxt-sector-why-item:nth-child(even) {
+        padding: 32px 0 !important;
+        border-left: 0;
+    }
+    .uxt-sector .uxt-sector-why-item + .uxt-sector-why-item {
+        border-top: 1px solid var(--uxt-color-border);
+    }
+    .uxt-sector .uxt-sector-quote {
+        margin-top: 48px !important;
+    }
+    .uxt-sector .uxt-sector-case-shot {
+        padding: 16px 16px 0 0;
+    }
+    .uxt-sector .uxt-sector-quote-text {
+        font-size: 20px !important;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .uxt-sector .uxt-sector-tile-art svg {
+        transition: none;
+    }
+    .uxt-sector .uxt-sector-tile:hover .uxt-sector-tile-art svg,
+    .uxt-sector .uxt-sector-tile:focus-visible .uxt-sector-tile-art svg {
+        transform: none;
+    }
+}

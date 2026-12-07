@@ -26,6 +26,19 @@ Things that are placeholders, pending a decision, or waiting for a file. Remove 
 | Salient header in light mode for this page, as on About | Developer setting in WordPress |
 | The booking card ("Book a Discovery Call") is global, so it also shows on Careers | Decide whether Careers should end with the footer only, like Insights |
 
+## B2B SaaS and AI page (`src/pages/industry-b2b-saas-ai.html`)
+
+| Item | Until then |
+|---|---|
+| Build question: does UXTeam build, or design and hand off? It changes the FAQ and How we work wording | Wording follows the doc ("developer-ready handoff") |
+| AI proof: one AI project with a screen and a one-line outcome (Chintan to confirm which AI work can be shown) | Text placeholder under the AI cards. Put any screen in a case card, not in the AI band (no mockups in approach sections) |
+| Two SaaS or AI case studies: client logo, product type, the problem and what was designed, one metric, a product screen and the case study link. A third card is optional | Outcome cards with `[…]` placeholders and labeled image boxes |
+| Testimonial: the doc asks for a SaaS founder, CPO or head of product | Vishal Rana's published Qwary quote; confirm it can be used here |
+| Logo strip: the doc asks for SaaS and AI clients only | The shared logo marquee |
+| Links: UX Audit page, AI agent experience, conversion optimization, case studies listing, How we work | Point to `#` (comments in the markup name each target). Product, website and design systems tiles go to `/what-we-do/` |
+| SEO: title "B2B SaaS & AI UX Design Agency \| UXTeam", the meta description, FAQPage and Service schema | Written in the page's header comment; set in WordPress |
+| Hero heading: the doc gives three alternatives | Uses the main heading, "UX design for B2B SaaS and AI products" |
+
 ## Waiting for files
 
 | Item | Where it goes | Until then |
@@ -48,7 +61,7 @@ Each is built as a partial with a new PART the first time a page needs it (LLM.m
 - Listing, case study, article and light heroes; the detail page kit (TOC rail, content blocks, related row); filter chips.
 - From the Figma Graphics board (`2638:6786`): service row with scene, mini scene row, expectations row, numbers band, topic tiles, icon tiles. Old versions in `legacy/src/demos/ux-audit.html`.
 - A CTA band for mid-page prompts with an action (LLM.md 13.9) and a comparison table section (LLM.md 13.8).
-- Pages from the old system still to convert: Success Stories listing and detail, Insights listing and article, About (waiting for the developers' markup), the UX Audit demo, the B2B SaaS and AI industry page.
+- Pages from the old system still to convert: Success Stories listing and detail, Insights listing and article, About (waiting for the developers' markup), the UX Audit demo. The other four industry pages (Fintech and insurance, Real estate platforms, Event platforms, eCommerce and D2C) can reuse the B2B SaaS and AI page and PART W.
 
 ## Images
 
