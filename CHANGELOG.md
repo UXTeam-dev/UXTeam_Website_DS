@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.1.21 · 7 Dec 2026
+
+Job page key facts: back in one white card with a 1px Steel border, with hairline separators between the facts (2 by 2 on tablet, stacked on mobile). Figma frame 3259:3723 updated to match.
+
 ## 2.1.20 · 7 Dec 2026
 
 Job page key facts: the four tiles are now white with a 1px Steel border (the content card style, LLM.md 8.5) instead of Mist, so they stand out on the tinted hero. Figma frame 3259:3723 updated to match.
