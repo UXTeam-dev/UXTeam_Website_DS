@@ -20,7 +20,7 @@ Things that are placeholders, pending a decision, or waiting for a file. Remove 
 |---|---|
 | Ten team photos for the hero strip (from the old career page), uploaded as `/wp-content/uploads/2026/12/careers-life-01.webp` to `-10.webp`, 760px tall at each photo's own shape, not cropped (02, 06, 08 and 10 sit in stacked pairs: crop those to about 4:3), and two square headshots for the culture quotes, `careers-vishal-kumar.webp` and `careers-sanjana-muley.webp`, at least 128 x 128 | Paths are set; images show once uploaded |
 | Sanjana Muley's current role (old site: Content Designer) and permission to reuse both team quotes and headshots | Shown as Content Designer, from the old site; Vishal Kumar shown as UX Lead, as on About (the old site said Product Designer) |
-| How we hire: the four steps are a proposal | Intro carries [confirm steps with HR] |
+| How we hire: the four steps are a proposal | Shown without a placeholder at the owner's request; check with HR when convenient |
 | Why build your career here: six reasons written from approved company facts (no pay or benefits named). "From research to launch" replaced "One team, three countries" | Confirm with Chintan; add real benefits when HR shares them |
 | Salient header in light mode for this page, as on About | Developer setting in WordPress |
 | The booking card ("Book a Discovery Call") is global, so it also shows on Careers | Decide whether Careers should end with the footer only, like Insights |
