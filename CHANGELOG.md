@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.1.14 · 7 Dec 2026
+
+Careers hero photo strip: the nine graded photos are now in the repo at `assets/images/careers/careers-life-01.webp` to `-09.webp`. They are made at 2x straight from the original photos with the same grade as the Figma strip (Test Pages, component 3233:3705), WebP quality 88: 760px tall (05 and 06 are 486 x 364), 30 to 230 KB each. A 2x export from Figma was tried first but resampled and softened four of them, so it is not used. Upload them to `/wp-content/uploads/2026/12/` with the same names.
+
 ## 2.1.13 · 7 Dec 2026
 
 Careers hero photo strip: the photos no longer use `loading="lazy"` (now `decoding="async"`). In the moving strip the browser did not always notice a lazy photo coming into view, so the last photo showed as a blank grey box. The strip is in the hero, so loading it straight away is also right for speed.
