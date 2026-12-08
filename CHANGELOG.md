@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.11 · 8 Dec 2026
+
+Profit First case study concepts v4, polish and images: all three concepts are on page 56:2 (concepts 2 and 3 and their spec cards had been placed on the research page by mistake). The tilted image collages are replaced with minimal galleries modeled on Lazarev, Work & Co, Instrument and Fantasy. Each idea sits on one rounded plate (mist, dark, a brand gradient or one library photo) on the 1200 grid, with no rotation or overlap and a numbered caption under each plate. Gallery sections: 74:2, 74:27, 75:2, 75:23, 65:6 (rebuilt; its heading overlapped the images), 76:2, 76:33. Sections are standardized to 120 margins and padding with H2 in Aeonik Light 56/62. Interaction spec layers are hidden. docs/CASE-STUDY-STYLES.md and docs/FIGMA-MAP.md updated. No code changed.
+
 ## 2.2.10 · 8 Dec 2026
 
 Profit First case study concepts v4: three new directions built from the user's review of v1 to v3, on a new Figma page "Profit First · 3 concepts v4" (56:2) in the Case Studies file. 1 light showcase 56:3, 2 centered brief 60:123, 3 dark 66:2. Each has a spec card above it, and purple "Spec · interaction" layers describe the interactive parts. These include tabs, a deposit slider, a before and after toggle, a drag carousel, phone hotspots, sticky scrollytelling, a gantt scrubber and a cursor spotlight. All numbers are set in Besley Regular, never Bold. Content is cut to about 650 words, and real screens from the asset library are used throughout. v3 concept E is dropped (superseded). docs/CASE-STUDY-STYLES.md and docs/FIGMA-MAP.md updated. No code changed.

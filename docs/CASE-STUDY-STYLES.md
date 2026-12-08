@@ -132,7 +132,22 @@ Page "Profit First · 3 concepts v4" (56:2). Built from the review of v1 to v3:
 | 2 Centered brief | 60:123 | v2 B dusk hero centered, E pill labels, v3 D charts in navy, sky and peach, Warm Glow band | Card hover, pulsing phone hotspots, linked donut and list hover, count-up, gallery lightbox |
 | 3 Dark | 66:2 | v3 A charts on ink, navy and slate gradients, aqua and peach accents, giant G4 4x | Count-up, bar tooltip, sticky phone scrollytelling, deposit slider, gantt scrubber, column tooltip, cursor spotlight |
 
-**Interaction specs.** Purple dashed frames named "Spec · interaction" sit over each interactive part. The label above each frame says what it does. Hide them to see the page as shipped. Hover and active states are drawn in place: the tooltips, the active tab, the dimmed tiles and the "Drag" and "View" cursors.
+**Interaction specs.** Purple dashed frames named "Spec · interaction" sit over each interactive part, with a label saying what it does. They are hidden so the pages read as shipped; turn them on in the layers panel to review behavior. Hover and active states are drawn in place: the tooltips, the active tab, the dimmed tiles and the "Drag" and "View" cursors.
+
+**Image galleries.** Each concept shows the client's real screens, elements and badges in "Gallery" sections, laid out the way Lazarev, Work & Co, Instrument and Fantasy show work:
+- One idea per plate. A plate is a 20px rounded frame filled with mist (#F2F3F8) on light, #141C26 or #13243D on dark, a brand gradient, or one library photo.
+- Plates sit on the 1200 grid with 120 side margins: full width (1200), halves (588, 24 gap) or thirds (384, 24 gap).
+- The image sits centered with even padding, or starts 72 to 80px from the top and runs off the bottom edge with only its top corners rounded.
+- No rotation, no overlapping images, no floating pills. At most one soft shadow per image.
+- A caption sits 16px under each plate: a Besley Regular number ("01") and a short Manrope 14/20 label in slate (#5C6D85) on light or #ACB5C2 on dark.
+
+| Concept | Gallery sections |
+| --- | --- |
+| 1 Light showcase | 74:2 the method (calculator on a sky photo, three trick cards), 74:27 habit badges (phones on dusk, badge grid) |
+| 2 Centered brief | 75:2 six reasons (why cards on the aqua to peach gradient), 75:23 habit badges (badge row on ridges, two phones), 65:6 web and mobile (web home, three phone screens) |
+| 3 Dark | 76:2 website scenes (quiet tricks on a peak photo, pricing bento, how it works), 76:17 bento, 76:33 habit badges (phone, badges on dusk, phone) |
+
+**Polish standards.** Side margins of 120 on every section, eyebrows at 120 from the section top, 120 bottom padding, H2 in Aeonik Light 56/62, body in Manrope 18/28.
 
 **Placeholders.** These stay visible on purpose:
 - Client quote and name.
