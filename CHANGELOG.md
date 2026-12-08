@@ -2,9 +2,13 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.4 · 8 Dec 2026
+
+Profit First case study: Profit First's product word "allocation" is replaced with standard metric names, so buyers outside the book read the results at a glance. Activation is defined once in the intro ("a new user's first income split"). Results: activation rate (7.7% to 30%), core task completion rate (27% to 65%), median onboarding time (21 to 6 minutes), bank connection failures per success. The funnel reads Signed up, Chose a plan, Connected a bank, Activated, Retained at 90 days; the KPI tree tags are visit-to-signup rate, bank connection rate, activation rate, 90-day retention and trial-to-paid rate. The product tour tab is now "Income split". Alt text keeps the on-screen button labels as they appear.
+
 ## 2.2.3 · 8 Dec 2026
 
-Profit First case study leads with the KPI: the H1 is now "How UXTeam helped Profit First App 4x new user activation" (activation here is a new web account reaching its first allocation, 7.7% to 30%). The intro is one sentence on how, and the client band's first result shows the rate with its baseline (30%, up from 7.7%) instead of repeating 4x. Results stay above the fold at 1440 x 900 and 1280 x 800.
+Profit First case study leads with the KPI: the H1 is now "How UXTeam helped Profit First App 4x new user activation" (activation here is a new web account reaching its first allocation, 7.7% to 30%). The intro is one sentence on how, and the client band's first result shows the rate with its baseline (30%, up from 7.7%) instead of repeating 4x. The three results are in the first screen at 1440 x 900; at 1280 x 800 they start just below it.
 
 ## 2.2.2 · 8 Dec 2026
 
