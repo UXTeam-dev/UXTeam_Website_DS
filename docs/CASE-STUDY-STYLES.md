@@ -129,7 +129,7 @@ Page "Profit First · 3 concepts v4" (56:2). Built from the review of v1 to v3:
 | Concept | Frame | Look | Interactions shown |
 | --- | --- | --- | --- |
 | 1 Light showcase | 56:3 | v2 A hero, white and mist bands, v3 A charts redrawn on light | Tabs with image swap, bar tooltip, deposit slider, before and after toggle, drag carousel |
-| 2 Centered brief | 60:123 | v2 B dusk hero centered, E pill labels, v3 D charts in navy, sky and peach, Warm Glow band | Card hover, pulsing phone hotspots, linked donut and list hover, count-up, gallery lightbox |
+| 2 Centered brief | 60:123 | v2 B dusk hero centered, E pill labels, v3 D charts in navy, sky and peach, Warm Glow band | Card hover with in-place expand, linked donut and list hover, count-up |
 | 3 Dark | 66:2 | v3 A charts on ink, navy and slate gradients, aqua and peach accents, giant G4 4x | Count-up, bar tooltip, sticky phone scrollytelling, deposit slider, gantt scrubber, column tooltip, cursor spotlight |
 
 **Interaction specs.** Purple dashed frames named "Spec · interaction" sit over each interactive part, with a label saying what it does. They are hidden so the pages read as shipped; turn them on in the layers panel to review behavior. Hover and active states are drawn in place: the tooltips, the active tab, the dimmed tiles and the "Drag" and "View" cursors.
@@ -139,7 +139,8 @@ Page "Profit First · 3 concepts v4" (56:2). Built from the review of v1 to v3:
 - Plates sit on the 1200 grid with 120 side margins: full width (1200), halves (588, 24 gap) or thirds (384, 24 gap).
 - The image sits centered with even padding, or starts 72 to 80px from the top and runs off the bottom edge with only its top corners rounded.
 - No rotation, no overlapping images, no floating pills. At most one soft shadow per image.
-- A caption sits 16px under each plate: a Besley Regular number ("01") and a short Manrope 14/20 label in slate (#5C6D85) on light or #ACB5C2 on dark.
+- No captions, labels or callouts. Screens and elements are there for their look, not to be explained.
+- Vibrant backgrounds behind every plate, card and tile: a two-stop brand gradient (aqua to peach, dawn, sky, violet, navy or emerald), three large blurred color blobs and a quiet pattern (a dot tile or a set of concentric rings). The layers are named "vibe · …".
 
 | Concept | Gallery sections |
 | --- | --- |
@@ -147,11 +148,15 @@ Page "Profit First · 3 concepts v4" (56:2). Built from the review of v1 to v3:
 | 2 Centered brief | 75:2 six reasons (why cards on the aqua to peach gradient), 75:23 habit badges (badge row on ridges, two phones), 65:6 web and mobile (web home, three phone screens) |
 | 3 Dark | 76:2 website scenes (quiet tricks on a peak photo, pricing bento, how it works), 76:17 bento, 76:33 habit badges (phone, badges on dusk, phone) |
 
+**Same page only.** Nothing opens a new page, a popup, a modal or a lightbox. Interactions stay in place: tabs, toggles, sliders, carousels, hover states, show and hide, and accordions. The hero "Book a Discovery Call" scrolls to the booking section on the same page.
+
+**Process first.** The copy talks about how UXTeam worked (the metric agreed at kickoff, the audit, story before screens, shipping in batches), not about what Profit First is or how the method works. Each concept has an "Our approach" section right after the problem (1: 100:2, 2: 100:32, 3: 100:62, 4: 100:92): four principles, each with a 64px process icon from `assets/icons/process` (proof, audit, journey, evidence; white strokes on dark), and a working-together row with 24px Phosphor Light meta icons (clock, chart-line-up, users-three, arrows-clockwise). Team roles and review cadence stay as [confirm] placeholders.
+
 **Polish standards.** Side margins of 120 on every section, eyebrows at 120 from the section top, 120 bottom padding, H2 in Aeonik Light 56/62, body in Manrope 18/28.
 
 ### Concept 4: Connected (frog)
 
-Built from frog's [Connected World](https://www.frog.co/services/connected-world) page, in UXTeam brand. Frame 85:2 on page 56:2, with its spec card (88:344) above it. About 18,800px long, 18 sections.
+Built from frog's [Connected World](https://www.frog.co/services/connected-world) page, in UXTeam brand. Frame 85:2 on page 56:2, with its spec card (88:344) above it. About 18,300px long, 19 sections.
 
 - **Color.** Near-black ink (#0D1315) with a soft, blurred navy glow (#132A4A at 55%) instead of frog's violet. Aqua to peach is used only for the ring arc.
 - **Dotted workspace.** A tiled dot pattern (about 29px pitch) sits only where frog uses its grid: the hero, the problem, the big 4x stat and the results carousel. Every other section is plain, so the dots mark the key moments.
@@ -161,26 +166,26 @@ Built from frog's [Connected World](https://www.frog.co/services/connected-world
   2. Statement and meta.
   3. KPI strip.
   4. Problem.
-  5. Formula toggle.
-  6. Staggered pillars.
-  7. Website tabs.
-  8. Six reasons drag carousel.
-  9. Deposit split slider.
-  10. Big stat.
-  11. Full-bleed bakery photo with a small KPI card.
-  12. Results carousel with ring.
-  13. Staggered product tiles.
-  14. Design system bento.
-  15. Badge feature with ring text.
-  16. How we worked, quote and what's next.
-  17. FAQ.
-  18. Related success stories.
+  5. Our approach, with process icons.
+  6. Formula toggle.
+  7. Staggered pillars.
+  8. Website reel.
+  9. Six reasons drag carousel.
+  10. Audit accordion: four findings (86%, 13%, #1, 334), each opening to the decision it led to.
+  11. Big stat.
+  12. Full-bleed bakery photo with a small KPI card.
+  13. Results carousel with ring.
+  14. Staggered product tiles.
+  15. Design system bento.
+  16. Badge feature with ring text.
+  17. How we worked, quote and what's next.
+  18. FAQ.
   19. The global booking section and footer.
 - **Kept from the brand.** Pill buttons (frog uses square outlined buttons), the global header, booking section and footer.
 - **Interactions (hidden specs).**
   - Ring text and a sticky CTA.
   - A count-up and a stage tooltip.
   - The formula toggle, tab autoplay with a progress line, and a drag carousel.
-  - A deposit slider and photo parallax.
+  - The audit accordion (one finding open at a time) and photo parallax.
   - The results carousel, tile and plate hover, and an accordion.
-- **Placeholders.** The client quote and name, the default split percentages and sign-off for the figures stay as visible [confirm] notes. Related story tiles use the client names and story titles from the live site, with no images until real ones are chosen.
+- **Placeholders.** The client quote and name, team roles, review cadence and sign-off for the figures stay as visible [confirm] notes. The related stories section was removed, because its tiles linked away from the page.

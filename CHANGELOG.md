@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.14 · 8 Dec 2026
+
+Profit First concepts v4 (page 56:2), process first: screens and elements are no longer explained (gallery captions, headers and annotation callouts removed in all four concepts), and every plate, card and tile sits on a vibrant brand gradient with blurred color blobs and a dot or ring pattern. Nothing opens a new page or popup: the related stories section (92:96) is removed, the badge link is now "Show all stages" (show/hide), and the interaction specs say so. Copy now talks about our process and approach, and each concept has a new "Our approach" section (100:2, 100:32, 100:62, 100:92) with the brand process icons and Phosphor Light meta icons. In concept 4 the deposit slider is replaced by an audit accordion (104:2) that pairs each finding with the decision it led to, and the formula section heading no longer overlaps its body. Spec cards, docs/CASE-STUDY-STYLES.md and docs/FIGMA-MAP.md updated. No code changed.
+
 ## 2.2.13 · 8 Dec 2026
 
 Profit First concept 4 "Connected (frog)" (85:2) made longer and richer: eight new sections (KPI count-up strip, formula toggle, website tabs with autoplay, six reasons drag carousel, deposit split slider, full-bleed bakery photo with a KPI card, design system bento, FAQ accordion, related success stories), each with a hidden interaction spec. The grid lines are replaced by a dotted workspace, used only behind the hero, the problem, the big stat and the results carousel. Spec card 88:344 and docs/CASE-STUDY-STYLES.md updated. No code changed.
