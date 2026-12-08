@@ -169,6 +169,13 @@ Page "Profit First · 3 concepts v4" (56:2). Built from the review of v1 to v3:
 - Numbers are now Besley Bold (they were Besley Regular). Small labels and eyebrows follow LLM.md 13.11: Besley, uppercase at 14.
 - "What's next" (phone verification, 28%) was removed from every concept and from the coded page.
 
+**Story sections (2.2.17).** The concepts talked mostly about KPIs, so each now has two sections where a paragraph of our process leads into large images, modeled on Rhea, IDEO (Teal), ustwo (Dojo), Robinhood's editorial grid and a zigzag of alternating rows. Copy uses only facts already on the coded page.
+- *Concept 1.* 126:2 "Inside the audit": facts column on the left, a long paragraph on the right, then the old homepage and the heatmap on Peach and Lilac plates (IDEO). 126:21 "One design system": offset heading and paragraph above one wide Blush plate (Rhea).
+- *Concept 2.* 127:2: a quote on the left, a heading and three paragraphs on the right, then a collage of one large plate and two stacked, then one centered line (ustwo). 127:22 "Inside the work": three alternating rows of text and phones or cards (zigzag).
+- *Concept 3.* 128:2 "The website": an asymmetric editorial grid with small paragraphs under plates, a label with a big statement, and a wide plate (Robinhood). 128:27 "Onboarding": offset heading and paragraph above a wide Plum plate with three phones (Rhea).
+- *Concept 4.* 129:2 "The website first": facts column, paragraph, then the new homepage on a wide Sky plate (IDEO). 129:17 "Inside the app": three alternating rows on Plum, Deep blue and Indigo plates (zigzag).
+- The café photo (pf-life-cafe) is not used: its source is unconfirmed and it shows the same person as the app's sample persona.
+
 **Polish standards.** Side margins of 120 on every section, eyebrows at 120 from the section top, 120 bottom padding, H2 in Aeonik Light 56/62, body in Manrope 18/28.
 
 ### Concept 4: Connected (frog)

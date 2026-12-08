@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.17 · 8 Dec 2026
+
+Profit First concepts v4 (page 56:2) get story sections, so the case study is not only KPIs: each concept has two sections where a paragraph about our process leads into large images, modeled on the user's references (Rhea, IDEO Teal, ustwo Dojo, a zigzag and Robinhood's editorial grid). Concept 1: 126:2, 126:21. Concept 2: 127:2, 127:22. Concept 3: 128:2, 128:27. Concept 4: 129:2, 129:17. Three images (old homepage, heatmap, old app home) were added to the asset library (124:2, 124:3, 124:4). Copy uses only facts on the coded page. docs/CASE-STUDY-STYLES.md and docs/FIGMA-MAP.md updated. No code changed.
+
 ## 2.2.16 · 8 Dec 2026
 
 Profit First concepts v4 (page 56:2) now use the website's type and color system as Figma styles (all named `UXTeam/…`). 15 text styles from CSS PART B (Aeonik headings, Manrope body, Besley labels, eyebrows and quotes) plus Stat/<size> in Besley Bold, as on the homepage, are applied to every text layer (560 in the four concepts), and solid fills, strokes and gradients are bound to brand color, support color, tint and gradient styles. Numbers moved from Besley Regular to Besley Bold, and concept 4's headings moved from Besley to Aeonik. Image plates no longer share one aqua to peach or navy to violet palette: ten plate moods (Sky, Peach, Mint, Lilac, Blush, Lemon; Midnight teal, Deep blue, Indigo, Plum) are styles and vary from section to section. Layout fixes after the restyle: approach meta rows, the concept 4 intro, audit accordion (104:2) and hero ring text, concept 2 label chips and move cards, concept 3 moves and gantt pill, chart labels and tooltips, and the missing eyebrow lines in concept 4. "What's next" (phone verification, 28%) was removed from concepts 1, 3 and 4 (60:38, 68:81, 88:202) and from the coded page (`case-study-profit-first.html`, results strip now two columns in `part-w-case-study.css`). Spec cards and docs/CASE-STUDY-STYLES.md updated.
