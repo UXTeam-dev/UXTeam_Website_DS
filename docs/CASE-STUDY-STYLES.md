@@ -119,3 +119,24 @@ Page "Profit First · asset library" (50:2, frame 50:3) holds 130 pieces collect
 - App screens use demo data (names such as Martin, Florence, Marcus Wayne).
 - Left out on purpose: the hand-held "pocket" photo set duplicates, the empty design system boards (mobile cards, modal, step placeholders) and platform icons.
 
+## Version 4: three concepts from feedback
+
+Page "Profit First · 3 concepts v4" (56:2). Built from the review of v1 to v3:
+- Kept: the v2 A hero, the v2 B hero (centered), v1 A's simple rhythm, the lady photo with the small white card from v1 D, v1 E's labels, and the chart and number styles of v3 A and v3 D.
+- Dropped: every v3 layout, the v1 B and v1 D heroes, bold stat numbers, and v1 E's empty space.
+- Shared rules: about 650 words, one paragraph per section, many real screens from the asset library, and numbers in Besley Regular (never Bold).
+
+| Concept | Frame | Look | Interactions shown |
+| --- | --- | --- | --- |
+| 1 Light showcase | 56:3 | v2 A hero, white and mist bands, v3 A charts redrawn on light | Tabs with image swap, bar tooltip, deposit slider, before and after toggle, drag carousel |
+| 2 Centered brief | 60:123 | v2 B dusk hero centered, E pill labels, v3 D charts in navy, sky and peach, Warm Glow band | Card hover, pulsing phone hotspots, linked donut and list hover, count-up, gallery lightbox |
+| 3 Dark | 66:2 | v3 A charts on ink, navy and slate gradients, aqua and peach accents, giant G4 4x | Count-up, bar tooltip, sticky phone scrollytelling, deposit slider, gantt scrubber, column tooltip, cursor spotlight |
+
+**Interaction specs.** Purple dashed frames named "Spec · interaction" sit over each interactive part. The label above each frame says what it does. Hide them to see the page as shipped. Hover and active states are drawn in place: the tooltips, the active tab, the dimmed tiles and the "Drag" and "View" cursors.
+
+**Placeholders.** These stay visible on purpose:
+- Client quote and name.
+- Homepage launch date.
+- The default split percentages.
+- Sign-off for the results figures.
+

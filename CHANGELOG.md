@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.10 · 8 Dec 2026
+
+Profit First case study concepts v4: three new directions built from the user's review of v1 to v3, on a new Figma page "Profit First · 3 concepts v4" (56:2) in the Case Studies file. 1 light showcase 56:3, 2 centered brief 60:123, 3 dark 66:2. Each has a spec card above it, and purple "Spec · interaction" layers describe the interactive parts. These include tabs, a deposit slider, a before and after toggle, a drag carousel, phone hotspots, sticky scrollytelling, a gantt scrubber and a cursor spotlight. All numbers are set in Besley Regular, never Bold. Content is cut to about 650 words, and real screens from the asset library are used throughout. v3 concept E is dropped (superseded). docs/CASE-STUDY-STYLES.md and docs/FIGMA-MAP.md updated. No code changed.
+
 ## 2.2.9 · 8 Dec 2026
 
 Profit First asset library: a new Figma page "Profit First · asset library" (50:2, frame 50:3) in the Case Studies file collects 130 pieces from the client's website, web app, mobile app and design system files for use in case study layouts. Seven groups: website sections (24), website elements (27), web app screens (30), design system (10), mobile app screens (17), badges (9) and photography and renders (13). Each image layer is named img:lib-<slug>.webp and labeled with its source file, node ID and any caveat. Website claims (stats, testimonials, author) are flagged as not verified, and every photo or render is flagged as source and rights unconfirmed, possibly AI-generated. Work in progress on the same file: v3 refined concepts A to D on page 40:2 (E not built yet). docs/CASE-STUDY-STYLES.md and docs/FIGMA-MAP.md updated. No code changed.
