@@ -140,17 +140,16 @@ Page "Profit First · 3 concepts v4" (56:2). Built from the review of v1 to v3:
 - The image sits centered with even padding, or starts 72 to 80px from the top and runs off the bottom edge with only its top corners rounded.
 - No rotation, no overlapping images, no floating pills. At most one soft shadow per image.
 - No captions, labels or callouts. Screens and elements are there for their look, not to be explained.
-- Vibrant backgrounds behind every plate, card and tile, in one palette per concept: a two-stop gradient, two or three large blurred color blobs and, at most, faint concentric rings. No dot tiles on plates. The layers are named "vibe · …".
-  - Concept 1: aqua to peach (#E8FDFF to #FFF0DE) on light, navy to violet (#0A1B33 to #2B2F7A) on dark.
-  - Concept 2: sky (#E8F1FF to #F5FBFF) on light, navy to violet on dark.
-  - Concept 3: navy to violet only.
-  - Concept 4: ink to navy (#0F1A24 to #1D2F4D), blobs #2D5A8C and #4B3B9E.
+- Vibrant backgrounds behind every plate, card and tile, and they vary from section to section so the page never repeats one look. Each plate is a two-stop gradient with two or three large blurred glows and, at most, faint concentric rings. No dot tiles on plates. The layers are named "vibe · …". The moods are Figma paint styles (`UXTeam/Plate/<mood>`, with `· glow 1` and `· glow 2` for the blobs):
+  - Light: Sky, Peach, Mint, Lilac, Blush, Lemon.
+  - Dark: Midnight teal, Deep blue, Indigo, Plum.
+  - Never the same mood on two plates in a row. Aqua to peach (G4) stays an accent, not a plate.
 - Screens come from the client's product (web app, mobile app, badges). Website marketing sections are not used as gallery images: their copy explains Profit First and is too small to read at gallery size.
 - An image keeps its own proportions. It sits centered or starts 72px from the top and runs off the bottom edge, never stretched or cropped at the side, and never wider than the plate.
 
 | Concept | Gallery sections |
 | --- | --- |
-| 1 Light showcase | 74:27 habit badges (phones and badge grid on navy to violet), 60:4 inside the product (planner on a full plate, two phones on halves) |
+| 1 Light showcase | 74:27 habit badges (phones on Indigo, badge grid on Midnight teal), 60:4 inside the product (planner on a full plate, two phones on halves) |
 | 2 Centered brief | 75:23 habit badges (badge row, two phones), 65:6 web and mobile (web home, three phone screens) |
 | 3 Dark | 76:33 habit badges (phone, badges, phone), 68:56 cursor spotlight (four phones on the 1200 grid) |
 
@@ -161,8 +160,14 @@ Page "Profit First · 3 concepts v4" (56:2). Built from the review of v1 to v3:
 **Review against the references (8 Dec 2026).** All four concepts were compared with Lazarev (Accern, Nimble, Dynascale), Fantasy (Priceline Penny, BNY), Instrument (Oura), Work & Co (Lyft) and frog (Connected World).
 - *Where they lacked.* Galleries reused website marketing sections (the allocation calculator, the quiet tricks cards, the six reasons cards, the pricing bento). Their copy explained the product, the text was too small to read, and the same calculator appeared up to three times in one concept. Concept 1's carousel showed six screens at once with a "Drag" disc over them, and screens ran off the right edge in concept 3. The references show one large screen per plate, cleanly framed.
 - *Where they got overwhelming.* Concept 4 had 19 sections and said "4x" five times. Every concept had a "how the money splits" section (deposit slider, donut or sankey) that explained the method, not our work. Six gradient palettes ran through one page, and dot patterns sat on plates that already sat on dotted sections. Results tiles in concept 2 used four different fills.
-- *Story.* The references run a short arc: who and what, the challenge, the approach, the work, the impact, a quote. Ours now follows it: hero, intro, problem, approach, what we did, a human moment, results, the habit, the product, the quote and what's next, the booking section.
-- *What changed.* Removed 12 sections (C1: 74:2, 59:7; C2: 75:2, 64:2; C3: 76:2, 67:40, 76:17; C4: 91:2, 91:29, 91:49, 91:76, 92:48). Removed the small KPI cards on the bakery photo, since each number is shown once. Concept 4's "How we worked" columns repeated the approach section, so only the quote and what's next stay (88:202). The "Before: …" notes under the moves repeated the audit findings, so they're gone. Concept 1's carousel became a calm plate gallery (60:4). Concept 1's tab panel shows the website hero at its own proportions on a plate. Concept 3's spotlight row is four phones on the 1200 grid. Concept 2's result tiles are white with one navy focal tile. Concept 1's quote lost its grey placeholder avatar. Concepts are now 11,350 (1), 11,979 (2), 12,227 (3) and 13,642px (4) long.
+- *Story.* The references run a short arc: who and what, the challenge, the approach, the work, the impact, a quote. Ours now follows it: hero, intro, problem, approach, what we did, a human moment, results, the habit, the product, the quote, the booking section.
+- *What changed.* Removed 12 sections (C1: 74:2, 59:7; C2: 75:2, 64:2; C3: 76:2, 67:40, 76:17; C4: 91:2, 91:29, 91:49, 91:76, 92:48). Removed the small KPI cards on the bakery photo, since each number is shown once. Concept 4's "How we worked" columns repeated the approach section, so only the quote stays (88:202). The "Before: …" notes under the moves repeated the audit findings, so they're gone. Concept 1's carousel became a calm plate gallery (60:4). Concept 1's tab panel shows the website hero at its own proportions on a plate. Concept 3's spotlight row is four phones on the 1200 grid. Concept 2's result tiles are white with one navy focal tile. Concept 1's quote lost its grey placeholder avatar. Concepts are now 11,350 (1), 11,979 (2), 12,227 (3) and 13,642px (4) long.
+
+**Website styles (2.2.16).** Every text and color in the four concepts uses a Figma style that matches the website (CSS PART B and LLM.md 8.2), all named `UXTeam/…`:
+- Text: Heading 1, Heading 1 Inner (Aeonik Medium 64), Heading 2 (Aeonik Medium 50), Heading 3 (30), Heading 3 Small (25), Body/26, 20, 18 and 16 (Manrope), Body/16 SemiBold, Button/17, Accent/18 (Besley Medium), Subheading/14 (Besley Medium uppercase, 8% tracking, with a 2px Sky line, White on dark), Quote/28 (Besley Italic), and Stat/<size> (Besley Bold, as on the homepage, with the unit in Besley Regular).
+- Color: the brand colors (`Color/…`), the support colors (`Color/Support/…`), opacity tints of them (`Color/Tints/…`), the eight website gradients (`Gradient/G1` to `G8`), a photo scrim (`Gradient/Photo scrim`) and the plate moods (`Plate/…`).
+- Numbers are now Besley Bold (they were Besley Regular). Small labels and eyebrows follow LLM.md 13.11: Besley, uppercase at 14.
+- "What's next" (phone verification, 28%) was removed from every concept and from the coded page.
 
 **Polish standards.** Side margins of 120 on every section, eyebrows at 120 from the section top, 120 bottom padding, H2 in Aeonik Light 56/62, body in Manrope 18/28.
 
@@ -172,7 +177,7 @@ Built from frog's [Connected World](https://www.frog.co/services/connected-world
 
 - **Color.** Near-black ink (#0D1315) with a soft, blurred navy glow (#132A4A at 55%) instead of frog's violet. Aqua to peach is used only for the ring arc.
 - **Dotted workspace.** A tiled dot pattern (about 29px pitch) sits only where frog uses its grid: the hero, the problem, the big 4x stat and the results carousel. Every other section is plain, so the dots mark the key moments.
-- **Type.** Besley Regular as the serif display face for headings, quotes and numbers (frog uses a high-contrast serif). Big numbers set the unit smaller after them (4x, 28%). Manrope for body and small labels.
+- **Type.** The website's type styles, like the other concepts: Aeonik headings (they were Besley before 2.2.16), Manrope body, Besley for labels, quotes and the ring text, stats in Besley Bold with a smaller Regular unit (4x).
 - **Sections.**
   1. Hero.
   2. Statement and meta.
@@ -185,7 +190,7 @@ Built from frog's [Connected World](https://www.frog.co/services/connected-world
   9. Results carousel with ring.
   10. Staggered product tiles.
   11. Badge feature with ring text.
-  12. Quote and what's next.
+  12. Quote.
   13. FAQ.
   14. The global booking section and footer.
 - **Kept from the brand.** Pill buttons (frog uses square outlined buttons), the global header, booking section and footer.
