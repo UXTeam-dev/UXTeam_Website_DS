@@ -80,6 +80,8 @@ SL numbers are the Section Library ids on Guideline board 10 (2354:659).
 
 The finished page design (desktop 1440, editable layers rebuilt from the coded page, layer names match the code classes) is in the Case Studies file `d1Heup6oaDl6XPhdkZYQQg`, page "Profit First case study": frame 13:3, with design notes in 16:79. It is a record of the code, so when the page changes, the code wins until the frame is rebuilt.
 
+Five alternative case study designs for Profit First, each in a different agency's style, are on page "Profit First · 5 case study concepts" (19:2) in the same file: A Lazarev 20:2, B Work & Co 22:2, C Clearleft 24:2, D ustwo 25:2, E frog 26:2. They are explorations, not built pages; see [CASE-STUDY-STYLES.md](CASE-STUDY-STYLES.md).
+
 | What | File (key) | Node |
 |---|---|---|
 | Kickoff deck: metric options, batch plan | Decks `3RSAbgaZDfUgOpf4UNyabj` | 86:1185 |

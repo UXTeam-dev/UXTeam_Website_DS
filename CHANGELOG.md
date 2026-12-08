@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.7 · 8 Dec 2026
+
+Five KPI-led Profit First case study concepts designed in Figma, each in a different agency's style: A product showcase (Lazarev) 20:2, B outcome brief (Work & Co) 22:2, C editorial essay (Clearleft) 24:2, D human story (ustwo) 25:2, E consultancy narrative (frog) 26:2, on page "Profit First · 5 case study concepts" (19:2) of the Case Studies file. Each has a spec card with why it works, how to imitate it and the measured specs. They use only the real Profit First screens and the licensed lifestyle photos; old before screens and the heatmap are left out. New doc: docs/CASE-STUDY-STYLES.md. No code changed.
+
 ## 2.2.6 · 8 Dec 2026
 
 Profit First case study page design added to Figma: Case Studies file, page "Profit First case study", frame 13:3 (desktop 1440) with design notes in 16:79. Built as editable layers from the coded page (text, frames, vectors and the real screens as image fills; layer names match the code classes), including the global Book a Discovery Call section and footer for context. Interactive parts are shown at rest. No code changed.
