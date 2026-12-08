@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.1.23 · 8 Dec 2026
+
+Careers: the role card's Apply Now now links to `/career/ui-ux-design-intern/`, the URL the developers use for job posts (post type "jobs", their PART X43); slug to confirm in docs/OPEN-ITEMS.md. Handoff made outside the repo: the developers' latest site CSS with the Careers page added (PART X45) and the booking card hidden on Careers and job pages (PART X46), plus the job Apply popup HTML for their PART X44.
+
 ## 2.1.22 · 8 Dec 2026
 
 Careers: no booking card above the footer (owner's decision), as on job pages. The card is in the footer global section, so it is hidden in WordPress; docs/OPEN-ITEMS.md updated.
