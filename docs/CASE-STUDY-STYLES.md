@@ -207,3 +207,29 @@ Built from frog's [Connected World](https://www.frog.co/services/connected-world
   - The audit accordion (one finding open at a time) and photo parallax.
   - The results carousel, tile and plate hover, and an accordion.
 - **Placeholders.** The client quote and name, team roles, review cadence and sign-off for the figures stay as visible [confirm] notes. The related stories section was removed, because its tiles linked away from the page.
+
+## Version 5: four concepts rebuilt from scratch
+
+Page "Profit First · 4 concepts v5" (135:2) in the same Figma file. Version 4 stays on its page for comparison. The concepts were rebuilt after a review against the references (Rhea, IDEO Teal, ustwo Dojo, a zigzag of rows, Robinhood, plus Lazarev, Work & Co and frog).
+
+**What was wrong in v4.**
+- *Story flow.* Each concept told the story three or four times (a KPI strip, the problem stats, the approach, a story section, the three moves, "inside the work", the results). "4x" appeared up to five times, and every concept had the same "How we approached it" section.
+- *Cut screens.* Phones ran off the bottom of their plates, and the hero dashboard was cropped mid-screen.
+- *Radius and gaps.* 24px plates with more rounded shapes nested inside them, where the references use 0 to 12. Gaps between sections were uneven, and some hero areas were empty.
+- *Breaks.* Chart labels sat outside the 120 margin, and the same stock-style photo appeared in all four concepts.
+
+**One story, told once.** Every concept follows the same arc, with each fact shown once: hero (title, one line, client facts), the challenge (the app's promise was off by default, the funnel), the audit (old homepage, heatmap, the three findings), the metric agreed at kickoff (the discovery call quote and the plan), the three moves (website, onboarding, home), the design system, results, and the client quote. Copy comes only from the coded page `case-study-profit-first.html`, and every `[confirm …]` placeholder is kept.
+
+**Rules for v5.**
+- Screens are never cropped. Web screens sit in a simple browser frame, so the viewport edge reads as a window, and phones are sized to fit their plate with room to spare.
+- A strict rhythm: 96 at the top and bottom of every section, 44 from eyebrow to heading, 24 from heading to text, 64 from text to images, and 16 to a caption.
+- Corner radius per concept: 12 (concept 1), 8 (concept 2), 0 (concept 3) and 4 (concept 4). Screens inside plates use 4 to 8.
+- Plates use the plate mood styles, and no two in a row share a mood.
+
+**The four concepts.**
+- *Concept 1 · Editorial light (135:3), Rhea and IDEO.* Mist page. An offset text column (from column 4) above wide plates. The audit pairs a facts column with a long paragraph (IDEO Teal), and the metric pairs a quote on the left with paragraphs on the right (ustwo). The before and after phones sit side by side, and the results are on a white band. 12,239px.
+- *Concept 2 · Brief and collage (135:4), Work & Co and ustwo.* Navy and white bands. A centered hero with three outcome numbers up front, a brief with a facts column, the funnel as a strip and the bakery photo (source still to confirm, OPEN-ITEMS). "How we started" follows the ustwo layout: a quote, three paragraphs, a collage and centered stats. The three moves are zigzag rows, followed by a 2×2 tour of the product (home, income split, profit, debt) and a before and after table of the problems the audit named, instead of repeating the hero numbers. 11,921px.
+- *Concept 3 · Dark editorial grid (135:5), Robinhood.* Ink page with 40 margins, 16 gutters and square corners. Each chapter is a large image or a pair of tiles, a small caption under the image and a label with a big statement. The results are a 2×2 hairline grid. 11,693px.
+- *Concept 4 · Zigzag chapters (135:6), frog.* A dark hero with a full-bleed image, a big intro statement, and a five-step "how we worked" timeline (kickoff, audit, website, app, next) with the agreed metric. Six chapters alternate text and image on white (challenge, audit, website, onboarding, home, design system), followed by a dark results band. 9,220px.
+
+The build helpers are saved on the page as shared plugin data (`uxteam.v5` / `lib`). Five more app screens from the coded page were uploaded to the asset library (133:2 to 133:6: allocate, debt and profit on web, allocate and debt on mobile).

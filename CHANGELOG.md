@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.18 · 8 Dec 2026
+
+Profit First concepts rebuilt from scratch as v5 on a new Figma page (135:2); v4 stays on 56:2 for comparison. The v4 review found the story told three or four times per concept, "4x" repeated up to five times, phones and the hero dashboard cut off, 24px plates with nested rounded shapes, uneven gaps, chart labels outside the margin and the same photo in every concept. In v5 every concept tells one story once (challenge, audit, agreed metric, website, onboarding, home, design system, results, quote). Screens are never cropped (web screens in a browser frame), sections share one spacing rhythm, and corner radius is set per concept (12, 8, 0, 4). The four concepts follow the references: editorial light (Rhea, IDEO) 135:3, brief and collage (Work & Co, ustwo) 135:4, dark editorial grid (Robinhood) 135:5, zigzag chapters (frog) 135:6. Five more app screens from the coded page were uploaded to the asset library (133:2 to 133:6). docs/CASE-STUDY-STYLES.md and docs/FIGMA-MAP.md updated. No code changed.
+
 ## 2.2.17 · 8 Dec 2026
 
 Profit First concepts v4 (page 56:2) get story sections, so the case study is not only KPIs: each concept has two sections where a paragraph about our process leads into large images, modeled on the user's references (Rhea, IDEO Teal, ustwo Dojo, a zigzag and Robinhood's editorial grid). Concept 1: 126:2, 126:21. Concept 2: 127:2, 127:22. Concept 3: 128:2, 128:27. Concept 4: 129:2, 129:17. Three images (old homepage, heatmap, old app home) were added to the asset library (124:2, 124:3, 124:4). Copy uses only facts on the coded page. docs/CASE-STUDY-STYLES.md and docs/FIGMA-MAP.md updated. No code changed.
