@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.15 · 8 Dec 2026
+
+Profit First concepts v4 (page 56:2), review against the references (Lazarev, Fantasy, Instrument, Work & Co, frog): 12 sections removed that repeated numbers or explained the product rather than our work. They are the deposit split, donut and sankey sections, the formula toggle, the website marketing galleries, the six reasons carousel, the design system doc bento, the concept 4 KPI strip and website reel, and the concept 3 feature bento (74:2, 59:7, 75:2, 64:2, 76:2, 67:40, 76:17, 91:2, 91:29, 91:49, 91:76, 92:48). Plate backgrounds now use one palette per concept and no dot tiles. The bakery photos lost their duplicate KPI cards. Concept 1's carousel is a plate gallery (60:4) and its tab panel image keeps its proportions. Concept 3's spotlight row fits the grid. Concept 2's result tiles are white with one navy focal tile. Concept 4's How we worked is trimmed to the quote and what's next, and the "Before" notes are gone. Spec cards, docs/CASE-STUDY-STYLES.md (new review section and image rules) and docs/FIGMA-MAP.md updated. No code changed.
+
 ## 2.2.14 · 8 Dec 2026
 
 Profit First concepts v4 (page 56:2), process first: screens and elements are no longer explained (gallery captions, headers and annotation callouts removed in all four concepts), and every plate, card and tile sits on a vibrant brand gradient with blurred color blobs and a dot or ring pattern. Nothing opens a new page or popup: the related stories section (92:96) is removed, the badge link is now "Show all stages" (show/hide), and the interaction specs say so. Copy now talks about our process and approach, and each concept has a new "Our approach" section (100:2, 100:32, 100:62, 100:92) with the brand process icons and Phosphor Light meta icons. In concept 4 the deposit slider is replaced by an audit accordion (104:2) that pairs each finding with the decision it led to, and the formula section heading no longer overlaps its body. Spec cards, docs/CASE-STUDY-STYLES.md and docs/FIGMA-MAP.md updated. No code changed.
