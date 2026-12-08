@@ -41,6 +41,23 @@ Icons: `<!-- @icon name size="32" class="uxt-…" -->` inlines a Phosphor Light 
 | `capabilities.html` | Sticky tabs + stacked capability cards | `.uxt-wwd` only | `uxt-cap-tab`, `uxt-cap-card`. Needs `capabilities-script.html` once at the end of the page |
 | `why.html` | Why choose UXTeam, four icon columns | `.uxt-wwd` only | `uxt-why-item`, `uxt-why-icon` |
 
+| `case-study-script.html` | The script for case study pages: deposit splitter, before and after slider, funnel reveal, tabs. Include once, inside the `.uxt-cs` wrapper, at the end. Every part works without it (needs developer review) | `.uxt-cs` | `data-cs-split`, `data-cs-compare`, `data-cs-reveal`, `data-cs-tabs` |
+
+### Case study modules (PART W, `.uxt-cs`)
+
+Built inline in `src/pages/success-story-profit-first.html`, the first Flagship case study (docs/CASE-STUDY-PLAYBOOK.md). Copy a module from there for the next story; the classes are shared by every case study.
+
+| Module | Classes | Notes |
+|---|---|---|
+| Showcase and at a glance | `uxt-cs-showcase-card`, `uxt-cs-band` (+ `-top`, `-meta`, `-stage`), `uxt-cs-browser`, `uxt-cs-phone`, `uxt-cs-facts`, `uxt-cs-fact` (+ `uxt-cs-fact-key` for the agreed metric) | Band colors are palette blues; set a client's band only from the palette |
+| Tension | `uxt-cs-tension-grid`, `uxt-cs-tension-media`, `uxt-cs-tension-note`, `uxt-cs-formula`, `uxt-cs-key` | Photo with a note card, one line pulled out |
+| Interactive splitter | `uxt-cs-split` (`data-cs-split`), `uxt-cs-range`, `uxt-cs-split-row` (`data-pct`), `uxt-cs-split-fill uxt-cs-fill-N` | Shows default values without the script |
+| Funnel and numbers | `uxt-cs-funnel` (`data-cs-reveal`), `uxt-cs-funnel-row` (+ `is-cliff`), `uxt-cs-heat`, `uxt-cs-stats`, `uxt-cs-stat-number`, `uxt-cs-source` | Fill widths: `uxt-cs-fill-{2,5,8,13,15,30,50,60,100}`; add one for a new value |
+| KPI tree (Warm Glow) | `uxt-cs-plan`, `uxt-cs-tree-root`, `uxt-cs-tree-lines`, `uxt-cs-tree-node`, `uxt-cs-tag` | Stacks below 1000px |
+| Decisions | `uxt-cs-decision` (+ `uxt-cs-decision-wide`, `is-flipped`), `uxt-cs-decision-number`, `uxt-cs-compare` (`data-cs-compare`), `uxt-cs-phones`, `uxt-cs-pair`, `uxt-cs-chip` | The slider is a range input over two figures; side by side without the script |
+| Product tour (Deep Navy) | `uxt-cs-tour`, `uxt-cs-tabs` (`data-cs-tabs`), `uxt-cs-tab`, `uxt-cs-panel`, `uxt-cs-stage`, `uxt-cs-system` | ARIA tabs; all panels stacked without the script |
+| Where it stands | `uxt-cs-strip`, `uxt-cs-measure`, `uxt-cs-table` | Results show "Measuring" until the client signs off |
+
 A section that works only inside `.uxt-wwd` or `.uxt-about` is used on another page only after its styles move to a shared PART (CSS-GUIDE 5.4).
 
 ## Global (`src/global/`)
@@ -55,4 +72,4 @@ A section that works only inside `.uxt-wwd` or `.uxt-about` is used on another p
 
 ## Not built as uxt- yet
 
-Listing, case study, article and light heroes, the detail page kit, numbers band, expectations row, topic tiles, service row with scene, mini scenes, filter chips. Their designs and the old markup are in `legacy/` (old field list: `legacy/docs/COMPONENTS.md`). Each is built as a partial with a new PART the first time a page needs it (LLM.md section 14).
+Listing, article and light heroes, the detail page kit, numbers band, expectations row, topic tiles, service row with scene, mini scenes, filter chips. Their designs and the old markup are in `legacy/` (old field list: `legacy/docs/COMPONENTS.md`). Each is built as a partial with a new PART the first time a page needs it (LLM.md section 14).

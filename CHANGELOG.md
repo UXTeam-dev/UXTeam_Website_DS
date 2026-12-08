@@ -2,6 +2,13 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.0 · 8 Dec 2026
+
+New page: the Profit First success story (`src/pages/success-story-profit-first.html`), the first Flagship case study from `docs/CASE-STUDY-PLAYBOOK.md`. About 900 words, nine sections: hero, client band with browser and phone frames plus an at a glance row, the problem (lifestyle photo, the Profit First formula and a deposit splitter you can drag), what we found (a funnel that grows on view, the heatmap, three numbers), the plan as a KPI tree on Warm Glow, three decisions (a before and after slider for the homepage, the new onboarding, before and after home screens), a product tour with tabs on Deep Navy plus the design system, the process steps, and where it stands with a measures table.
+- New PART W (`src/css/parts/part-w-case-study.css`, scope `.uxt-cs`) for handover. Every case study can reuse its modules (listed in docs/COMPONENTS.md).
+- New `src/partials/sections/case-study-script.html`: splitter, slider, funnel reveal and ARIA tabs with arrow keys. Without the script every part still reads (default values, side by side images, all panels stacked). Motion is transform and opacity only and stops with reduced motion. Needs developer review.
+- Real client screens from the Profit First Figma files (sources in docs/FIGMA-MAP.md), an agreed exception for this page. Images, sign-offs and checks to do are in docs/OPEN-ITEMS.md.
+
 ## 2.1.14 · 8 Dec 2026
 
 New `docs/CASE-STUDY-PLAYBOOK.md`: the strategy for UXTeam case studies. One idea (show the decision trail), what 20 agency case studies do well and badly, three formats (Flagship, Standard, Snapshot) built from ten modules, a proof ladder for KPIs while client numbers are pending, interactive modules, visuals and lifestyle imagery, story types by project, all 49 shortlisted projects mapped to a format, dos and don'ts, and the production workflow. The annotated research board is in Figma (Case Studies file, page "Case study research"). Flags that the homepage 3motionAI outcome card repeats VORO's 4.0% to 5.4% figure, which is not approved.

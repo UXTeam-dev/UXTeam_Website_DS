@@ -26,6 +26,19 @@ Things that are placeholders, pending a decision, or waiting for a file. Remove 
 | Salient header in light mode for this page, as on About | Developer setting in WordPress |
 | The booking card ("Book a Discovery Call") is global, so it also shows on Careers | Decide whether Careers should end with the footer only, like Insights |
 
+## Profit First case study (`src/pages/success-story-profit-first.html`)
+
+| Item | Until then |
+|---|---|
+| This page uses real client screens, an exception to "no real client mockups" (LLM.md 8.6), agreed for the first Flagship case study. Confirm the client is happy for the screens to be public | Screens are in the page |
+| Upload the 20 images in `assets/images/case-studies/profit-first/` to `/wp-content/uploads/2026/12/` with the same names (`pf-*.webp`, 1.4 MB in total) | `npm run check` warns that the images are not on the server yet; previews show broken images |
+| Client sign-off to publish the audit figures (funnel 100/60/13/8/2%, 86%, 334 tickets, Settings as the top screen, 125 vs. 119) | A visible `[confirm client sign-off to publish these figures]` line under the numbers |
+| Client quote "We need the signups and the cancellations to diverge." Approve the wording and the attribution "Profit First team, discovery call" (from the CRO deck) | Shown as is |
+| The two lifestyle photos (`pf-life-cafe`, `pf-life-bakery`) come from the new Profit First website. Confirm their source and that we may reuse them | Shown as is |
+| "Partnership, 7 months and ongoing" in the at a glance row | Confirm the length |
+| Results: the "After launch" column says "Measuring" | Add the numbers once the client shares them and signs off |
+| `case-study-script.html` is new site script | The developers review it before it goes live |
+
 ## Waiting for files
 
 | Item | Where it goes | Until then |
@@ -45,7 +58,7 @@ Things that are placeholders, pending a decision, or waiting for a file. Remove 
 
 Each is built as a partial with a new PART the first time a page needs it (LLM.md section 14, CSS-GUIDE section 5). Their designs live in Figma and in `legacy/` (the old ux- system).
 
-- Listing, case study, article and light heroes; the detail page kit (TOC rail, content blocks, related row); filter chips.
+- Listing, article and light heroes; the detail page kit (TOC rail, content blocks, related row); filter chips.
 - From the Figma Graphics board (`2638:6786`): service row with scene, mini scene row, expectations row, numbers band, topic tiles, icon tiles. Old versions in `legacy/src/demos/ux-audit.html`.
 - A CTA band for mid-page prompts with an action (LLM.md 13.9) and a comparison table section (LLM.md 13.8).
 - Pages from the old system still to convert: Success Stories listing and detail, Insights listing and article, About (waiting for the developers' markup), the UX Audit demo, the B2B SaaS and AI industry page.

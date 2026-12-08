@@ -1,0 +1,90 @@
+<!--
+  Script for the case study page (PART W). Put it once, at the end of the page,
+  inside the page wrapper. It only runs inside .uxt-cs and only adds behaviour:
+  every section is complete and readable without it.
+    1. Deposit splitter: the range input updates the four amounts.
+    2. Before and after slider: turns the two stacked images into one compare
+       view (adds is-ready); the range input moves the split.
+    3. Funnel: bars grow once when the funnel scrolls into view (has-motion,
+       is-visible). Skipped with prefers-reduced-motion.
+    4. Product tabs: ARIA tabs with arrow keys, Home and End (adds is-ready;
+       without the script every panel shows, one under another).
+  Needs developer review before it goes live (docs/OPEN-ITEMS.md).
+-->
+<script>
+(function () {
+  var page = document.querySelector('.uxt-cs');
+  if (!page) return;
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* ---------- 1. Deposit splitter ---------- */
+  [].forEach.call(page.querySelectorAll('[data-cs-split]'), function (box) {
+    var input = box.querySelector('[data-cs-deposit]');
+    var total = box.querySelector('[data-cs-total]');
+    var rows = [].slice.call(box.querySelectorAll('[data-pct]'));
+    if (!input) return;
+    var money = function (n) { return '$' + Math.round(n).toLocaleString('en-US'); };
+    var update = function () {
+      var v = parseFloat(input.value) || 0;
+      total.textContent = money(v);
+      input.setAttribute('aria-valuetext', money(v));
+      rows.forEach(function (row) {
+        var out = row.querySelector('[data-cs-amount]');
+        if (out) out.textContent = money(v * parseFloat(row.getAttribute('data-pct')) / 100);
+      });
+    };
+    input.addEventListener('input', update);
+    update();
+  });
+
+  /* ---------- 2. Before and after slider ---------- */
+  [].forEach.call(page.querySelectorAll('[data-cs-compare]'), function (box) {
+    var input = box.querySelector('[data-cs-compare-range]');
+    if (!input) return;
+    var set = function () { box.style.setProperty('--uxt-cs-pos', input.value + '%'); };
+    input.addEventListener('input', set);
+    set();
+    box.classList.add('is-ready');
+  });
+
+  /* ---------- 3. Funnel bars grow on first view ---------- */
+  var reveals = [].slice.call(page.querySelectorAll('[data-cs-reveal]'));
+  if (reveals.length && !reduce && 'IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) { e.target.classList.add('is-visible'); io.unobserve(e.target); }
+      });
+    }, { threshold: 0.35 });
+    reveals.forEach(function (el) { el.classList.add('has-motion'); io.observe(el); });
+  }
+
+  /* ---------- 4. Product tabs ---------- */
+  [].forEach.call(page.querySelectorAll('[data-cs-tabs]'), function (box) {
+    var tabs = [].slice.call(box.querySelectorAll('[role="tab"]'));
+    var panels = tabs.map(function (t) { return document.getElementById(t.getAttribute('aria-controls')); });
+    var select = function (i, focus) {
+      tabs.forEach(function (t, k) {
+        var on = k === i;
+        t.setAttribute('aria-selected', String(on));
+        t.tabIndex = on ? 0 : -1;
+        t.classList.toggle('is-active', on);
+        if (panels[k]) { panels[k].classList.toggle('is-active', on); panels[k].hidden = !on; }
+      });
+      if (focus) tabs[i].focus();
+    };
+    tabs.forEach(function (t, i) {
+      t.addEventListener('click', function () { select(i, false); });
+      t.addEventListener('keydown', function (e) {
+        var n = tabs.length, k = null;
+        if (e.key === 'ArrowRight') k = (i + 1) % n;
+        else if (e.key === 'ArrowLeft') k = (i - 1 + n) % n;
+        else if (e.key === 'Home') k = 0;
+        else if (e.key === 'End') k = n - 1;
+        if (k !== null) { e.preventDefault(); select(k, true); }
+      });
+    });
+    box.classList.add('is-ready');
+    select(0, false);
+  });
+})();
+</script>

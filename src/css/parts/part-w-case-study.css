@@ -1,0 +1,1256 @@
+/* =====================================================================
+   PART W | CASE STUDY PAGE  (no Figma frame yet; built from the case study
+   playbook, docs/CASE-STUDY-PLAYBOOK.md, Flagship format, and the Profit
+   First Figma files listed in docs/FIGMA-MAP.md)
+   HTML: src/pages/success-story-profit-first.html, wrapped in
+         <div class="uxt-home uxt-cs">
+         Script: src/partials/sections/case-study-script.html
+   Scope: .uxt-cs
+   Reuses the homepage styles (Part C) for the hero, buttons and the process
+   steps. One page key, uxt-cs, for every case study, so the next story reuses
+   these modules with new content. This part adds:
+     1. Showcase: the client band (the outcome card idea, grown up: palette
+        blues only) with a browser and phone frame, and the at-a-glance facts.
+     2. Tension: lifestyle photo, the method formula and the deposit
+        splitter (range input; amounts update with the script).
+     3. What we found: funnel bars (grow once on view), heatmap card,
+        three numbers between hairlines, the source line.
+     4. The plan: the page's Warm Glow band, a KPI tree (navy root card,
+        hairline connectors, three white cards).
+     5. Three decisions: numbered chapters; a before and after slider,
+        a row of phones, a before and after phone pair.
+     6. The product: the page's Deep Navy band, ARIA tabs (web and phone
+        frames per tab) and the design system row.
+     7. Where it stands: navy stat strip, photo and the measures table.
+   Device frames (browser, phone) are the only elements with a shadow
+   (LLM.md 8.5: soft shadows on device mockups).
+   Letter W: S and V are on main; T, U and X are taken by pages on other
+   branches.
+   ===================================================================== */
+
+/* ---------- Shared on this page ---------- */
+.uxt-cs .uxt-h2:not(.uxt-white) {
+    color: var(--uxt-color-navy) !important;
+}
+
+.uxt-cs .uxt-heading > .uxt-p {
+    max-width: 760px;
+    margin: 6px auto 0 !important;
+}
+
+.uxt-cs .uxt-heading .uxt-h2 {
+    max-width: 900px;
+    text-wrap: balance;
+}
+
+.uxt-cs .uxt-cs-tension figure,
+.uxt-cs .uxt-cs-found figure,
+.uxt-cs .uxt-cs-decisions figure,
+.uxt-cs .uxt-cs-status figure,
+.uxt-cs .uxt-cs-key {
+    margin: 0 !important;
+}
+
+.uxt-cs .uxt-cs-facts,
+.uxt-cs .uxt-cs-split-list,
+.uxt-cs .uxt-cs-funnel-list,
+.uxt-cs .uxt-cs-stats,
+.uxt-cs .uxt-cs-tree-nodes,
+.uxt-cs .uxt-cs-strip {
+    margin: 0 !important;
+    padding: 0 !important;
+    list-style: none !important;
+}
+
+/* No lone last words (LLM.md 5.4) */
+.uxt-cs .uxt-p {
+    text-wrap: pretty;
+}
+
+.uxt-cs .uxt-cs-note,
+.uxt-cs .uxt-cs-source {
+    color: var(--uxt-color-border) !important;
+}
+
+/* Small pill label (a tag, never a button) */
+.uxt-cs .uxt-cs-tag {
+    display: inline-flex;
+    align-items: center;
+    padding: 4px 12px;
+    border: 1px solid #acb5c2;
+    border-radius: 200px;
+    font-family: var(--uxt-font-manrope);
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 1.5;
+    color: var(--uxt-color-navy);
+    white-space: nowrap;
+}
+
+/* Before / after chip on images */
+.uxt-cs .uxt-cs-chip {
+    position: absolute;
+    top: 16px;
+    left: 16px;
+    z-index: 2;
+    padding: 4px 12px;
+    border-radius: 200px;
+    background: var(--uxt-color-navy);
+    font-family: var(--uxt-font-manrope);
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 1.5;
+    color: #ffffff;
+}
+
+/* Device frames: the only shadows on the page */
+.uxt-cs .uxt-cs-browser {
+    overflow: hidden;
+    border-radius: 8px;
+    background: #ffffff;
+    box-shadow: 0 24px 60px rgba(10, 27, 51, 0.22);
+}
+
+.uxt-cs .uxt-cs-browser-bar {
+    display: flex;
+    gap: 6px;
+    align-items: center;
+    height: 28px;
+    padding: 0 12px;
+    background: #f2f3f8;
+}
+
+.uxt-cs .uxt-cs-browser-bar i {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #acb5c2;
+}
+
+.uxt-cs .uxt-cs-browser img,
+.uxt-cs .uxt-cs-phone img {
+    display: block;
+    width: 100% !important;
+    height: auto !important;
+}
+
+.uxt-cs .uxt-cs-phone {
+    overflow: hidden;
+    border: 6px solid #0d1315;
+    border-radius: 32px;
+    background: #0d1315;
+    box-shadow: 0 24px 48px rgba(10, 27, 51, 0.2);
+}
+
+/* Bar fills: share of the track (transform only, so they can animate) */
+.uxt-cs .uxt-cs-split-fill,
+.uxt-cs .uxt-cs-funnel-fill {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border-radius: inherit;
+    background: var(--uxt-color-navy);
+    transform-origin: left center;
+}
+
+.uxt-cs .uxt-cs-fill-2 { transform: scaleX(0.02); }
+.uxt-cs .uxt-cs-fill-5 { transform: scaleX(0.05); }
+.uxt-cs .uxt-cs-fill-8 { transform: scaleX(0.08); }
+.uxt-cs .uxt-cs-fill-13 { transform: scaleX(0.13); }
+.uxt-cs .uxt-cs-fill-15 { transform: scaleX(0.15); }
+.uxt-cs .uxt-cs-fill-30 { transform: scaleX(0.3); }
+.uxt-cs .uxt-cs-fill-50 { transform: scaleX(0.5); }
+.uxt-cs .uxt-cs-fill-60 { transform: scaleX(0.6); }
+.uxt-cs .uxt-cs-fill-100 { transform: scaleX(1); }
+
+/* ---------- 1. Hero ---------- */
+.uxt-cs .uxt-cs-hero .uxt-h1 {
+    max-width: 1040px;
+    text-wrap: balance;
+}
+
+.uxt-cs .uxt-cs-hero .uxt-p {
+    max-width: 820px;
+    text-wrap: balance;
+}
+
+/* ---------- 2. Showcase and at a glance ---------- */
+.uxt-cs .uxt-cs-showcase {
+    padding-top: 0;
+}
+
+.uxt-cs .uxt-cs-showcase-card {
+    overflow: hidden;
+    background: #ffffff;
+    border: 1px solid var(--uxt-color-border);
+    border-radius: 8px;
+}
+
+/* Client band: Profit First blue, built from palette blues */
+.uxt-cs .uxt-cs-band {
+    position: relative;
+    overflow: hidden;
+    padding: 40px 50px 0;
+    background: radial-gradient(120% 140% at 0% 100%, #1678a1 0%, #24328c 48%, #12294a 100%);
+}
+
+.uxt-cs .uxt-cs-band-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+}
+
+.uxt-cs .uxt-cs-band-meta {
+    opacity: 0.8;
+}
+
+.uxt-cs .uxt-cs-band-stage {
+    position: relative;
+    margin-top: 40px;
+}
+
+.uxt-cs .uxt-cs-band-browser {
+    width: 78%;
+    margin: 0 0 -48px 4%;
+}
+
+.uxt-cs .uxt-cs-band-phone {
+    position: absolute;
+    top: 14%;
+    right: 5%;
+    width: 17%;
+}
+
+.uxt-cs .uxt-cs-facts {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+}
+
+.uxt-cs .uxt-cs-fact {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 32px 24px 36px;
+    border-left: 1px solid #c1ccde;
+}
+
+.uxt-cs .uxt-cs-fact:first-child {
+    border-left: 0;
+    padding-left: 40px;
+}
+
+.uxt-cs .uxt-cs-fact-icon {
+    margin-bottom: 6px;
+    color: var(--uxt-color-border);
+}
+
+/* The agreed metric gets the G4 rule */
+.uxt-cs .uxt-cs-fact-key::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, #a9fbff 0%, #fedfba 100%);
+}
+
+.uxt-cs .uxt-cs-fact-key .uxt-cs-fact-icon {
+    color: var(--uxt-color-navy);
+}
+
+/* ---------- 3. Tension and the method ---------- */
+.uxt-cs .uxt-cs-tension-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 64px;
+    align-items: center;
+}
+
+.uxt-cs .uxt-cs-tension-media {
+    position: relative;
+    height: 100%;
+    min-height: 560px;
+}
+
+.uxt-cs .uxt-cs-tension-media img {
+    position: absolute;
+    inset: 0;
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover;
+    object-position: 38% center;
+    border-radius: 8px;
+}
+
+.uxt-cs .uxt-cs-tension-note {
+    position: absolute;
+    left: 24px;
+    bottom: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    max-width: 300px;
+    padding: 16px 20px;
+    background: #ffffff;
+    border: 1px solid var(--uxt-color-border);
+    border-radius: 8px;
+}
+
+.uxt-cs .uxt-cs-tension-copy {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.uxt-cs .uxt-cs-formula {
+    margin: 8px 0 !important;
+    padding: 4px 0 4px 20px !important;
+    border-left: 4px solid #fedfba;
+    font-family: var(--uxt-font-besley) !important;
+    font-weight: 500;
+    font-size: 30px !important;
+    line-height: 1.4;
+    color: var(--uxt-color-navy);
+}
+
+.uxt-cs .uxt-cs-split {
+    margin-top: 16px;
+    padding: 28px 32px 24px;
+    background: #ffffff;
+    border: 1px solid var(--uxt-color-border);
+    border-radius: 8px;
+}
+
+.uxt-cs .uxt-cs-split-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 16px;
+}
+
+.uxt-cs .uxt-cs-split-total {
+    font-family: var(--uxt-font-besley);
+    font-weight: 600;
+    font-size: 40px;
+    line-height: 1.2;
+    font-variant-numeric: tabular-nums;
+    color: var(--uxt-color-navy);
+}
+
+.uxt-cs .uxt-cs-range {
+    display: block;
+    width: 100%;
+    height: 44px;
+    margin: 4px 0 8px;
+    accent-color: var(--uxt-color-navy);
+    cursor: pointer;
+}
+
+.uxt-cs .uxt-cs-range:focus-visible {
+    outline: 2px solid #1678a1;
+    outline-offset: 2px;
+}
+
+.uxt-cs .uxt-cs-split-row {
+    display: grid;
+    grid-template-columns: 190px 1fr 88px;
+    align-items: center;
+    gap: 16px;
+    padding: 12px 0;
+    border-top: 1px solid #c1ccde;
+}
+
+.uxt-cs .uxt-cs-split-pct {
+    color: var(--uxt-color-border);
+}
+
+.uxt-cs .uxt-cs-split-bar {
+    height: 8px;
+    border-radius: 8px;
+    background: #f2f3f8;
+    overflow: hidden;
+}
+
+.uxt-cs .uxt-cs-split-row:first-child .uxt-cs-split-fill {
+    background: linear-gradient(90deg, #1678a1 0%, #24328c 100%);
+}
+
+.uxt-cs .uxt-cs-split-amount {
+    font-family: var(--uxt-font-besley);
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 1.4;
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+    color: var(--uxt-color-navy);
+}
+
+.uxt-cs .uxt-cs-split .uxt-cs-note {
+    margin-top: 12px !important;
+}
+
+.uxt-cs .uxt-cs-key {
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    gap: 40px;
+    margin-top: 80px !important;
+    padding: 40px 0 0 !important;
+    border: 0 !important;
+    border-top: 1px solid #c1ccde !important;
+    background: none !important;
+}
+
+.uxt-cs .uxt-cs-key-text {
+    max-width: 900px;
+    margin: 0 !important;
+    font-family: var(--uxt-font-besley) !important;
+    font-style: italic;
+    font-weight: 400;
+    font-size: 28px !important;
+    line-height: 1.5;
+    color: var(--uxt-color-navy);
+    text-wrap: pretty;
+}
+
+/* ---------- 4. What we found ---------- */
+.uxt-cs .uxt-cs-found {
+    padding-top: 0;
+}
+
+.uxt-cs .uxt-cs-found-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 30px;
+}
+
+.uxt-cs .uxt-cs-funnel {
+    padding: 40px;
+    border: 1px solid var(--uxt-color-border);
+    border-radius: 8px;
+}
+
+.uxt-cs .uxt-cs-funnel .uxt-h3-sm {
+    margin: 4px 0 24px !important;
+}
+
+.uxt-cs .uxt-cs-funnel-row {
+    display: grid;
+    grid-template-columns: 200px 1fr 64px;
+    align-items: center;
+    gap: 20px;
+    padding: 10px 12px;
+    border-radius: 8px;
+}
+
+.uxt-cs .uxt-cs-funnel-bar {
+    height: 28px;
+    border-radius: 4px;
+    background: #f2f3f8;
+    overflow: hidden;
+}
+
+.uxt-cs .uxt-cs-funnel-value {
+    font-family: var(--uxt-font-besley);
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 1.4;
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+    color: var(--uxt-color-navy);
+}
+
+/* The cliff row: peach tint and a red value (with the word "cliff" in the note) */
+.uxt-cs .uxt-cs-funnel-row.is-cliff {
+    background: rgba(254, 223, 186, 0.45);
+}
+
+.uxt-cs .uxt-cs-funnel-row.is-cliff .uxt-p {
+    font-weight: 700 !important;
+}
+
+.uxt-cs .uxt-cs-funnel-row.is-cliff .uxt-cs-funnel-value {
+    color: #c62828;
+}
+
+.uxt-cs .uxt-cs-funnel-note {
+    margin-top: 20px !important;
+}
+
+/* Grows once on view (the script adds has-motion, then is-visible) */
+.uxt-cs .uxt-cs-funnel.has-motion .uxt-cs-funnel-fill {
+    transition: transform 450ms ease-out;
+}
+
+.uxt-cs .uxt-cs-funnel.has-motion:not(.is-visible) .uxt-cs-funnel-fill {
+    transform: scaleX(0);
+}
+
+.uxt-cs .uxt-cs-funnel-row:nth-child(2) .uxt-cs-funnel-fill { transition-delay: 80ms; }
+.uxt-cs .uxt-cs-funnel-row:nth-child(3) .uxt-cs-funnel-fill { transition-delay: 160ms; }
+.uxt-cs .uxt-cs-funnel-row:nth-child(4) .uxt-cs-funnel-fill { transition-delay: 240ms; }
+.uxt-cs .uxt-cs-funnel-row:nth-child(5) .uxt-cs-funnel-fill { transition-delay: 320ms; }
+
+.uxt-cs .uxt-cs-heat {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    border: 1px solid var(--uxt-color-border);
+    border-radius: 8px;
+}
+
+.uxt-cs .uxt-cs-heat img {
+    flex: 1 1 0;
+    width: 100% !important;
+    height: 0 !important;
+    min-height: 300px;
+    object-fit: cover;
+    object-position: center top;
+}
+
+.uxt-cs .uxt-cs-heat figcaption {
+    padding: 16px 20px !important;
+    border-top: 1px solid var(--uxt-color-border);
+}
+
+.uxt-cs .uxt-cs-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    margin-top: 64px !important;
+}
+
+.uxt-cs .uxt-cs-stat {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 8px 40px 8px 40px;
+    border-left: 1px solid #c1ccde;
+}
+
+.uxt-cs .uxt-cs-stat:first-child {
+    padding-left: 0;
+    border-left: 0;
+}
+
+.uxt-cs .uxt-cs-stat-number {
+    font-family: var(--uxt-font-besley);
+    font-weight: 700;
+    font-size: 60px;
+    line-height: 1.1;
+    font-variant-numeric: tabular-nums;
+    color: var(--uxt-color-navy);
+}
+
+.uxt-cs .uxt-cs-source {
+    margin-top: 40px !important;
+}
+
+/* ---------- 5. The plan (Warm Glow) ---------- */
+.uxt-cs .uxt-cs-plan {
+    padding-bottom: 117px;
+    background: radial-gradient(70% 60% at 50% 100%, rgba(255, 252, 192, 0.9) 0%, rgba(237, 253, 255, 0.6) 55%, rgba(255, 255, 255, 0) 100%), #ffffff;
+}
+
+.uxt-cs .uxt-cs-tree {
+    position: relative;
+}
+
+.uxt-cs .uxt-cs-tree-root {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    max-width: 640px;
+    margin: 0 auto;
+    padding: 32px 40px;
+    text-align: center;
+    background: var(--uxt-color-navy);
+    border-radius: 8px;
+}
+
+.uxt-cs .uxt-cs-tree-quote {
+    margin: 0 !important;
+    font-family: var(--uxt-font-besley) !important;
+    font-style: italic;
+    font-size: 28px !important;
+    line-height: 1.45;
+    color: #ffffff;
+    text-wrap: balance;
+}
+
+.uxt-cs .uxt-cs-tree-lines {
+    display: block;
+    width: 100%;
+    height: 64px;
+    color: var(--uxt-color-border);
+}
+
+.uxt-cs .uxt-cs-tree-nodes {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.uxt-cs .uxt-cs-tree-node {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 32px;
+    background: #ffffff;
+    border: 1px solid var(--uxt-color-border);
+    border-radius: 8px;
+}
+
+.uxt-cs .uxt-cs-tree-measure {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: auto 0 0 !important;
+    padding-top: 8px !important;
+}
+
+/* ---------- 6. Three decisions ---------- */
+.uxt-cs .uxt-cs-decision {
+    display: grid;
+    grid-template-columns: 5fr 7fr;
+    gap: 64px;
+    align-items: center;
+    margin-top: 100px;
+}
+
+.uxt-cs .uxt-cs-decision:first-of-type {
+    margin-top: 0;
+}
+
+.uxt-cs .uxt-cs-decision.is-flipped .uxt-cs-decision-copy {
+    order: 2;
+}
+
+.uxt-cs .uxt-cs-decision-copy {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.uxt-cs .uxt-cs-decision-copy .uxt-h3 {
+    margin-top: 6px !important;
+    text-wrap: balance;
+}
+
+.uxt-cs .uxt-cs-decision-number {
+    margin: 0 !important;
+    font-family: var(--uxt-font-besley) !important;
+    font-weight: 700;
+    font-size: 60px !important;
+    line-height: 1 !important;
+    background: linear-gradient(90deg, #1678a1 0%, #24328c 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+/* Wide chapter: number, title and copy in a row, visual full width */
+.uxt-cs .uxt-cs-decision-wide {
+    grid-template-columns: 1fr;
+    gap: 40px;
+}
+
+.uxt-cs .uxt-cs-decision-wide .uxt-cs-decision-copy {
+    display: grid;
+    grid-template-columns: 100px 1fr 1.2fr;
+    gap: 40px;
+    align-items: start;
+}
+
+/* Before and after slider. Without the script: the two images side by side. */
+.uxt-cs .uxt-cs-compare {
+    position: relative;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    overflow: hidden;
+    border: 1px solid var(--uxt-color-border);
+    border-radius: 8px;
+}
+
+.uxt-cs .uxt-cs-compare-item {
+    position: relative;
+}
+
+.uxt-cs .uxt-cs-compare-item img {
+    display: block;
+    width: 100% !important;
+    height: auto !important;
+}
+
+.uxt-cs .uxt-cs-compare-handle,
+.uxt-cs .uxt-cs-compare-range {
+    display: none;
+}
+
+.uxt-cs .uxt-cs-compare.is-ready {
+    display: block;
+}
+
+.uxt-cs .uxt-cs-compare.is-ready .uxt-cs-compare-after {
+    position: absolute;
+    inset: 0;
+    clip-path: inset(0 0 0 var(--uxt-cs-pos, 50%));
+}
+
+.uxt-cs .uxt-cs-compare.is-ready .uxt-cs-compare-after .uxt-cs-chip {
+    left: auto;
+    right: 16px;
+}
+
+.uxt-cs .uxt-cs-compare.is-ready .uxt-cs-compare-handle {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: var(--uxt-cs-pos, 50%);
+    z-index: 3;
+    display: block;
+    width: 2px;
+    margin-left: -1px;
+    background: #ffffff;
+    box-shadow: 0 0 0 1px rgba(10, 27, 51, 0.25);
+    pointer-events: none;
+}
+
+.uxt-cs .uxt-cs-compare.is-ready .uxt-cs-compare-handle::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 44px;
+    height: 44px;
+    margin: -22px 0 0 -22px;
+    box-sizing: border-box;
+    border: 2px solid var(--uxt-color-navy);
+    border-radius: 50%;
+    background: #ffffff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230a1b33' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 7l-5 5 5 5M15 7l5 5-5 5'/%3E%3C/svg%3E") center / 22px no-repeat;
+}
+
+.uxt-cs .uxt-cs-compare.is-ready .uxt-cs-compare-range {
+    position: absolute;
+    inset: 0;
+    z-index: 4;
+    display: block;
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    opacity: 0;
+    cursor: ew-resize;
+    touch-action: pan-y;
+}
+
+.uxt-cs .uxt-cs-compare.is-ready:focus-within .uxt-cs-compare-handle::after {
+    outline: 3px solid #1678a1;
+    outline-offset: 3px;
+}
+
+/* Three phones */
+.uxt-cs .uxt-cs-phones {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 24px;
+}
+
+.uxt-cs .uxt-cs-phones .uxt-cs-phone {
+    flex: 0 1 220px;
+}
+
+.uxt-cs .uxt-cs-phones .uxt-cs-phone:nth-child(2) {
+    margin-top: 48px;
+}
+
+/* Before and after phones */
+.uxt-cs .uxt-cs-pair {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+.uxt-cs .uxt-cs-pair-item {
+    position: relative;
+    flex: 0 1 260px;
+    padding-top: 48px;
+}
+
+.uxt-cs .uxt-cs-pair-item .uxt-cs-chip {
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+/* ---------- 7. The product (Deep Navy) ---------- */
+.uxt-cs .uxt-cs-tour {
+    padding: 160px 0 140px;
+    background: linear-gradient(180deg, #0d1315 0%, rgba(10, 27, 51, 0.9) 98.24%);
+}
+
+.uxt-cs .uxt-cs-tablist {
+    display: flex;
+    gap: 4px;
+    width: fit-content;
+    max-width: 100%;
+    margin: 0 auto 48px;
+    padding: 4px;
+    border: 1px solid rgba(254, 223, 186, 0.5);
+    border-radius: 200px;
+    overflow-x: auto;
+}
+
+.uxt-cs .uxt-cs-tabs:not(.is-ready) .uxt-cs-tablist {
+    display: none;
+}
+
+.uxt-cs .uxt-cs-tab {
+    min-height: 44px;
+    padding: 10px 24px !important;
+    border: 0 !important;
+    border-radius: 200px !important;
+    background: transparent !important;
+    font-family: var(--uxt-font-manrope);
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 1.5;
+    color: #ffffff !important;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: background 0.2s ease, color 0.2s ease;
+}
+
+.uxt-cs .uxt-cs-tab:hover {
+    background: rgba(255, 255, 255, 0.1) !important;
+}
+
+.uxt-cs .uxt-cs-tab.is-active {
+    background: #ffffff !important;
+    color: var(--uxt-color-navy) !important;
+}
+
+.uxt-cs .uxt-cs-tab:focus-visible {
+    outline: 2px solid #a5ecff;
+    outline-offset: 2px;
+}
+
+.uxt-cs .uxt-cs-panel + .uxt-cs-panel {
+    margin-top: 80px;
+}
+
+.uxt-cs .uxt-cs-tabs.is-ready .uxt-cs-panel + .uxt-cs-panel {
+    margin-top: 0;
+}
+
+.uxt-cs .uxt-cs-panel[hidden] {
+    display: none !important;
+}
+
+.uxt-cs .uxt-cs-tabs.is-ready .uxt-cs-panel.is-active {
+    animation: uxt-cs-fade 300ms ease-out;
+}
+
+@keyframes uxt-cs-fade {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+.uxt-cs .uxt-cs-stage {
+    position: relative;
+    max-width: 1060px;
+    margin: 0 auto;
+    padding-right: 10%;
+}
+
+.uxt-cs .uxt-cs-stage .uxt-cs-phone {
+    position: absolute;
+    right: 0;
+    bottom: -40px;
+    width: 21%;
+}
+
+.uxt-cs .uxt-cs-panel-copy {
+    max-width: 640px;
+    margin: 80px auto 0;
+    text-align: center;    text-wrap: balance;
+}
+
+.uxt-cs .uxt-cs-panel-copy .uxt-p {
+    margin-top: 8px !important;
+}
+
+.uxt-cs .uxt-cs-system {
+    display: grid;
+    grid-template-columns: 5fr 7fr;
+    gap: 64px;
+    align-items: center;
+    margin-top: 100px;
+    padding-top: 80px;
+    border-top: 1px solid rgba(254, 223, 186, 0.35);
+}
+
+.uxt-cs .uxt-cs-system-copy {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.uxt-cs .uxt-cs-system-media {
+    position: relative;
+    padding-bottom: 14%;
+}
+
+.uxt-cs .uxt-cs-system-media img {
+    display: block;
+    width: 82% !important;
+    height: auto !important;
+    border: 1px solid #acb5c2;
+    border-radius: 8px;
+}
+
+.uxt-cs .uxt-cs-system-media img + img {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    width: 44% !important;
+}
+
+/* ---------- 9. Where it stands ---------- */
+.uxt-cs .uxt-cs-strip {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 32px;
+    padding: 36px 48px !important;
+    background: var(--uxt-color-navy);
+    border-radius: 12px;
+}
+
+.uxt-cs .uxt-cs-strip-item {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.uxt-cs .uxt-cs-strip-label {
+    font-family: var(--uxt-font-besley);
+    font-weight: 600;
+    font-size: 30px;
+    line-height: 1.3;
+    color: var(--uxt-color-peach);
+}
+
+.uxt-cs .uxt-cs-measure {
+    display: grid;
+    grid-template-columns: 5fr 7fr;
+    gap: 64px;
+    align-items: center;
+    margin-top: 64px;
+}
+
+.uxt-cs .uxt-cs-measure-media img {
+    display: block;
+    width: 100% !important;
+    height: auto !important;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.uxt-cs .uxt-cs-measure-copy .uxt-h3-sm {
+    margin-bottom: 20px !important;
+}
+
+.uxt-cs .uxt-cs-table {
+    width: 100%;
+    margin: 0 0 16px !important;
+    border-collapse: collapse;
+    border: 0 !important;
+}
+
+.uxt-cs .uxt-cs-table th,
+.uxt-cs .uxt-cs-table td {
+    padding: 16px 12px 16px 0 !important;
+    border: 0 !important;
+    border-bottom: 1px solid #c1ccde !important;
+    background: none !important;
+    text-align: left;
+    vertical-align: middle;
+    font-family: var(--uxt-font-manrope);
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 1.5;
+    color: var(--uxt-color-body);
+}
+
+.uxt-cs .uxt-cs-table thead th {
+    font-family: var(--uxt-font-besley);
+    font-size: 18px;
+    color: var(--uxt-color-border);
+}
+
+.uxt-cs .uxt-cs-table td:nth-child(2) {
+    font-family: var(--uxt-font-besley);
+    font-weight: 600;
+    font-size: 20px;
+    font-variant-numeric: tabular-nums;
+    color: var(--uxt-color-navy);
+    white-space: nowrap;
+}
+
+/* ---------- Tablet ---------- */
+@media (max-width: 1280px) {
+    .uxt-cs .uxt-cs-band {
+        padding: 32px 40px 0;
+    }
+}
+
+@media (max-width: 999px) {
+    .uxt-cs .uxt-cs-facts {
+        grid-template-columns: repeat(3, 1fr);
+    }
+    .uxt-cs .uxt-cs-fact,
+    .uxt-cs .uxt-cs-fact:first-child {
+        padding: 24px;
+        border-left: 0;
+        border-top: 1px solid #c1ccde;
+    }
+
+    .uxt-cs .uxt-cs-tension-grid,
+    .uxt-cs .uxt-cs-found-grid,
+    .uxt-cs .uxt-cs-decision,
+    .uxt-cs .uxt-cs-system,
+    .uxt-cs .uxt-cs-measure {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .uxt-cs .uxt-cs-tension-media {
+        min-height: 0;
+        aspect-ratio: 4 / 3;
+    }
+
+    .uxt-cs .uxt-cs-heat img {
+        flex: none;
+        height: 320px !important;
+    }
+
+    .uxt-cs .uxt-cs-tree-node {
+        padding: 24px;
+    }
+    .uxt-cs .uxt-cs-tree-lines {
+        display: none;
+    }
+    .uxt-cs .uxt-cs-tree-root {
+        margin-bottom: 24px;
+    }
+    .uxt-cs .uxt-cs-tree-nodes {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .uxt-cs .uxt-cs-decision.is-flipped .uxt-cs-decision-copy {
+        order: 0;
+    }
+
+    .uxt-cs .uxt-cs-decision-wide .uxt-cs-decision-copy {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .uxt-cs .uxt-cs-tour {
+        padding: 120px 0 140px;
+    }
+
+    .uxt-cs .uxt-cs-measure-media img {
+        aspect-ratio: 16 / 9;
+    }
+}
+
+/* ---------- Mobile ---------- */
+@media (max-width: 767px) {
+    .uxt-cs .uxt-cs-band {
+        padding: 24px 20px 0;
+    }
+    .uxt-cs .uxt-cs-band-top {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 4px;
+    }
+    .uxt-cs .uxt-cs-band-stage {
+        margin-top: 24px;
+    }
+    .uxt-cs .uxt-cs-band-browser {
+        width: 84%;
+        margin: 0 0 -24px;
+    }
+    .uxt-cs .uxt-cs-band-phone {
+        right: 0;
+        width: 26%;
+        border-width: 4px;
+        border-radius: 18px;
+    }
+
+    .uxt-cs .uxt-cs-facts {
+        grid-template-columns: 1fr 1fr;
+    }
+    .uxt-cs .uxt-cs-fact,
+    .uxt-cs .uxt-cs-fact:first-child {
+        padding: 20px 16px 22px;
+    }
+    .uxt-cs .uxt-cs-fact:nth-child(even) {
+        border-left: 1px solid #c1ccde;
+    }
+    .uxt-cs .uxt-cs-fact-key {
+        grid-column: 1 / -1;
+    }
+
+    /* Before and after: a square crop on the left of each page, where the headline sits */
+    .uxt-cs .uxt-cs-compare-item img {
+        aspect-ratio: 1 / 1;
+        height: auto !important;
+        object-fit: cover;
+        object-position: 0 50%;
+    }
+    .uxt-cs .uxt-cs-compare:not(.is-ready) .uxt-cs-compare-item img {
+        aspect-ratio: 1 / 2;
+    }
+
+    .uxt-cs .uxt-cs-formula {
+        font-size: 24px !important;
+    }
+    .uxt-cs .uxt-cs-split {
+        padding: 20px;
+    }
+    .uxt-cs .uxt-cs-split-total {
+        font-size: 32px;
+    }
+    .uxt-cs .uxt-cs-split-row {
+        grid-template-columns: 1fr auto;
+        gap: 6px 12px;
+    }
+    .uxt-cs .uxt-cs-split-bar {
+        grid-column: 1 / -1;
+        grid-row: 2;
+    }
+
+    .uxt-cs .uxt-cs-key {
+        grid-template-columns: 1fr;
+        gap: 12px;
+        margin-top: 56px !important;
+    }
+    .uxt-cs .uxt-cs-key-text,
+    .uxt-cs .uxt-cs-tree-quote {
+        font-size: 22px !important;
+    }
+
+    .uxt-cs .uxt-cs-funnel {
+        padding: 24px 16px;
+    }
+    .uxt-cs .uxt-cs-funnel-row {
+        grid-template-columns: 1fr auto;
+        gap: 6px 12px;
+        padding: 10px 8px;
+    }
+    .uxt-cs .uxt-cs-funnel-bar {
+        grid-column: 1 / -1;
+        grid-row: 2;
+        height: 16px;
+    }
+
+    .uxt-cs .uxt-cs-stats {
+        grid-template-columns: 1fr;
+        margin-top: 40px !important;
+    }
+    .uxt-cs .uxt-cs-stat,
+    .uxt-cs .uxt-cs-stat:first-child {
+        padding: 20px 0;
+        border-left: 0;
+        border-top: 1px solid #c1ccde;
+    }
+    .uxt-cs .uxt-cs-stat-number {
+        font-size: 48px;
+    }
+
+    .uxt-cs .uxt-cs-tree-root {
+        padding: 24px 20px;
+    }
+
+    .uxt-cs .uxt-cs-decision {
+        margin-top: 72px;
+    }
+    .uxt-cs .uxt-cs-decision-number {
+        font-size: 44px !important;
+    }
+    .uxt-cs .uxt-cs-phones {
+        gap: 10px;
+    }
+    .uxt-cs .uxt-cs-phones .uxt-cs-phone,
+    .uxt-cs .uxt-cs-pair-item .uxt-cs-phone {
+        border-width: 4px;
+        border-radius: 18px;
+    }
+    .uxt-cs .uxt-cs-phones .uxt-cs-phone:nth-child(2) {
+        margin-top: 24px;
+    }
+    .uxt-cs .uxt-cs-pair {
+        gap: 16px;
+    }
+
+    .uxt-cs .uxt-cs-tour {
+        padding: 90px 0 110px;
+    }
+    .uxt-cs .uxt-cs-tab {
+        padding: 10px 16px !important;
+    }
+    .uxt-cs .uxt-cs-stage {
+        padding-right: 14%;
+    }
+    .uxt-cs .uxt-cs-stage .uxt-cs-phone {
+        bottom: -24px;
+        width: 28%;
+        border-width: 4px;
+        border-radius: 18px;
+    }
+    .uxt-cs .uxt-cs-panel-copy {
+        margin-top: 56px;
+    }
+    .uxt-cs .uxt-cs-system {
+        margin-top: 72px;
+        padding-top: 56px;
+    }
+
+    .uxt-cs .uxt-cs-strip {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        padding: 28px 24px !important;
+    }
+    .uxt-cs .uxt-cs-strip-label {
+        font-size: 24px;
+    }
+    .uxt-cs .uxt-cs-measure {
+        margin-top: 40px;
+    }
+    .uxt-cs .uxt-cs-table th,
+    .uxt-cs .uxt-cs-table td {
+        font-size: 15px;
+        padding: 12px 8px 12px 0 !important;
+    }
+}
+
+/* ---------- Reduced motion ---------- */
+@media (prefers-reduced-motion: reduce) {
+    .uxt-cs .uxt-cs-funnel-fill,
+    .uxt-cs .uxt-cs-tab {
+        transition: none !important;
+    }
+    .uxt-cs .uxt-cs-tabs.is-ready .uxt-cs-panel.is-active {
+        animation: none;
+    }
+}
