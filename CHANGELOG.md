@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.13 · 8 Dec 2026
+
+Profit First concept 4 "Connected (frog)" (85:2) made longer and richer: eight new sections (KPI count-up strip, formula toggle, website tabs with autoplay, six reasons drag carousel, deposit split slider, full-bleed bakery photo with a KPI card, design system bento, FAQ accordion, related success stories), each with a hidden interaction spec. The grid lines are replaced by a dotted workspace, used only behind the hero, the problem, the big stat and the results carousel. Spec card 88:344 and docs/CASE-STUDY-STYLES.md updated. No code changed.
+
 ## 2.2.12 · 8 Dec 2026
 
 Profit First case study concept 4, "Connected (frog)", added to page 56:2 (frame 85:2, spec card 88:344). It follows the look of frog's Connected World service page in UXTeam brand. Sections are near-black ink with a soft navy glow, and white sections have a graph-paper grid. Besley Regular is the serif display face, with a small unit after big numbers. The page has a centered serif hero, staggered pillars, one giant stat with a source line, a numbered results carousel with a ring stat, staggered square tiles of real screens, circular ring text around the master badge, and process columns. It reuses the facts and placeholders of concepts 1 to 3. Interaction specs are hidden layers. docs/CASE-STUDY-STYLES.md and docs/FIGMA-MAP.md updated. No code changed.

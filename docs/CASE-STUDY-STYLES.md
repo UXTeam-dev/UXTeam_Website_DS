@@ -151,27 +151,36 @@ Page "Profit First · 3 concepts v4" (56:2). Built from the review of v1 to v3:
 
 ### Concept 4: Connected (frog)
 
-Built from frog's [Connected World](https://www.frog.co/services/connected-world) page, in UXTeam brand. Frame 85:2 on page 56:2, with its spec card (88:344) above it.
+Built from frog's [Connected World](https://www.frog.co/services/connected-world) page, in UXTeam brand. Frame 85:2 on page 56:2, with its spec card (88:344) above it. About 18,800px long, 18 sections.
 
-- **Color.** Near-black ink (#0D1315) with a soft, blurred navy glow (#132A4A at 55%) instead of frog's violet. White sections carry a faint 48px graph-paper grid. Aqua to peach is used only for the ring arc.
+- **Color.** Near-black ink (#0D1315) with a soft, blurred navy glow (#132A4A at 55%) instead of frog's violet. Aqua to peach is used only for the ring arc.
+- **Dotted workspace.** A tiled dot pattern (about 29px pitch) sits only where frog uses its grid: the hero, the problem, the big 4x stat and the results carousel. Every other section is plain, so the dots mark the key moments.
 - **Type.** Besley Regular as the serif display face for headings, quotes and numbers (frog uses a high-contrast serif). Big numbers set the unit smaller after them (4x, 28%). Manrope for body and small labels.
-- **Structure.**
-  1. Centered serif hero with a small lead line over a giant line ("4x activation rates").
-  2. Statement on the left, body on the right, three meta columns.
-  3. White graph-paper problem section.
-  4. Four staggered pillars.
-  5. One giant stat with a short rule and source line.
-  6. Numbered results carousel with a ring stat.
-  7. Square-cornered product tiles in a staggered two-column grid.
-  8. Badge feature with circular ring text.
-  9. Five process columns, the quote and what's next.
-  10. The global booking section and footer.
+- **Sections.**
+  1. Hero.
+  2. Statement and meta.
+  3. KPI strip.
+  4. Problem.
+  5. Formula toggle.
+  6. Staggered pillars.
+  7. Website tabs.
+  8. Six reasons drag carousel.
+  9. Deposit split slider.
+  10. Big stat.
+  11. Full-bleed bakery photo with a small KPI card.
+  12. Results carousel with ring.
+  13. Staggered product tiles.
+  14. Design system bento.
+  15. Badge feature with ring text.
+  16. How we worked, quote and what's next.
+  17. FAQ.
+  18. Related success stories.
+  19. The global booking section and footer.
 - **Kept from the brand.** Pill buttons (frog uses square outlined buttons), the global header, booking section and footer.
-- **Interactions (hidden specs).** Turning ring text, a sticky CTA, a stage tooltip, a staggered reveal, a count-up, the results carousel and tile hover.
-
-**Placeholders.** These stay visible on purpose:
-- Client quote and name.
-- Homepage launch date.
-- The default split percentages.
-- Sign-off for the results figures.
-
+- **Interactions (hidden specs).**
+  - Ring text and a sticky CTA.
+  - A count-up and a stage tooltip.
+  - The formula toggle, tab autoplay with a progress line, and a drag carousel.
+  - A deposit slider and photo parallax.
+  - The results carousel, tile and plate hover, and an accordion.
+- **Placeholders.** The client quote and name, the default split percentages and sign-off for the figures stay as visible [confirm] notes. Related story tiles use the client names and story titles from the live site, with no images until real ones are chosen.
