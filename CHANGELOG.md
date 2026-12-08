@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.3 · 8 Dec 2026
+
+Profit First case study leads with the KPI: the H1 is now "How UXTeam helped Profit First App 4x new user activation" (activation here is a new web account reaching its first allocation, 7.7% to 30%). The intro is one sentence on how, and the client band's first result shows the rate with its baseline (30%, up from 7.7%) instead of repeating 4x. Results stay above the fold at 1440 x 900 and 1280 x 800.
+
 ## 2.2.2 · 8 Dec 2026
 
 Profit First is now a case study, not a success story: the page is `src/pages/case-study-profit-first.html` and the eyebrow reads "Case study · Fintech". Changes from a review against the leading agencies in docs/CASE-STUDY-PLAYBOOK.md:
