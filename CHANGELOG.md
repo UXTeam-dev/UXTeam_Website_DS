@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.1.14 · 8 Dec 2026
+
+New `docs/CASE-STUDY-PLAYBOOK.md`: the strategy for UXTeam case studies. One idea (show the decision trail), what 20 agency case studies do well and badly, three formats (Flagship, Standard, Snapshot) built from ten modules, a proof ladder for KPIs while client numbers are pending, interactive modules, visuals and lifestyle imagery, story types by project, all 49 shortlisted projects mapped to a format, dos and don'ts, and the production workflow. The annotated research board is in Figma (Case Studies file, page "Case study research"). Flags that the homepage 3motionAI outcome card repeats VORO's 4.0% to 5.4% figure, which is not approved.
+
 ## 2.1.13 · 7 Dec 2026
 
 Careers hero photo strip: the photos no longer use `loading="lazy"` (now `decoding="async"`). In the moving strip the browser did not always notice a lazy photo coming into view, so the last photo showed as a blank grey box. The strip is in the hero, so loading it straight away is also right for speed.
