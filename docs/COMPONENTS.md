@@ -56,7 +56,7 @@ Built inline in `src/pages/success-story-profit-first.html`, the first Flagship 
 | KPI tree (Warm Glow) | `uxt-cs-plan`, `uxt-cs-tree-root`, `uxt-cs-tree-lines`, `uxt-cs-tree-node`, `uxt-cs-tag` | Stacks below 1000px |
 | Decisions | `uxt-cs-decision` (+ `uxt-cs-decision-wide`, `is-flipped`), `uxt-cs-decision-number`, `uxt-cs-compare` (`data-cs-compare`), `uxt-cs-phones`, `uxt-cs-pair`, `uxt-cs-chip` | The slider is a range input over two figures; side by side without the script |
 | Product tour (Deep Navy) | `uxt-cs-tour`, `uxt-cs-tabs` (`data-cs-tabs`), `uxt-cs-tab`, `uxt-cs-panel`, `uxt-cs-stage`, `uxt-cs-system` | ARIA tabs; all panels stacked without the script |
-| Where it stands | `uxt-cs-strip`, `uxt-cs-measure`, `uxt-cs-table` | Results show "Measuring" until the client signs off |
+| Early results | `uxt-cs-results` (`data-cs-reveal`), `uxt-cs-result`, `uxt-cs-result-row`, `uxt-cs-result-before`, `uxt-cs-strip`, `uxt-cs-measure`, `uxt-cs-table` | Before and after cards with bars that grow on view (reuse `uxt-cs-funnel-bar` and `-fill`); a source line with sample sizes under the numbers |
 
 A section that works only inside `.uxt-wwd` or `.uxt-about` is used on another page only after its styles move to a shared PART (CSS-GUIDE 5.4).
 

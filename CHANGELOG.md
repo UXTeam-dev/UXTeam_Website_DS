@@ -2,6 +2,14 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.1 · 8 Dec 2026
+
+Profit First success story: early results from the PostHog check (Figma App Audit, section 353:2) replace "Measuring".
+- The last section is now "Early results": four before and after cards with bars that grow on view (4x new web accounts reaching first allocation, 2.4x allocations finished once started, setup time down 71%, Plaid failures per link down 68%), a Live / Fixed / Next strip (Next is phone verification, where only 28% finish), and a before and after table for the problems the audit named.
+- The hero intro adds the headline result. The new mobile app (16 Nov 2026) and web app (23 Nov) are live, so nothing is shown as in build.
+- New PART W rules `uxt-cs-results`, `uxt-cs-result*` and fills 27, 29, 32 and 65; the grow-on-view rule now works for any `data-cs-reveal` block.
+- Every number carries a source line with sample sizes and a client sign-off placeholder (docs/OPEN-ITEMS.md).
+
 ## 2.2.0 · 8 Dec 2026
 
 New page: the Profit First success story (`src/pages/success-story-profit-first.html`), the first Flagship case study from `docs/CASE-STUDY-PLAYBOOK.md`. About 900 words, nine sections: hero, client band with browser and phone frames plus an at a glance row, the problem (lifestyle photo, the Profit First formula and a deposit splitter you can drag), what we found (a funnel that grows on view, the heatmap, three numbers), the plan as a KPI tree on Warm Glow, three decisions (a before and after slider for the homepage, the new onboarding, before and after home screens), a product tour with tabs on Deep Navy plus the design system, the process steps, and where it stands with a measures table.

@@ -21,7 +21,8 @@
         a row of phones, a before and after phone pair.
      6. The product: the page's Deep Navy band, ARIA tabs (web and phone
         frames per tab) and the design system row.
-     7. Where it stands: navy stat strip, photo and the measures table.
+     7. Early results: four before and after cards (bars grow once on
+        view), navy status strip, photo and the before and after table.
    Device frames (browser, phone) are the only elements with a shadow
    (LLM.md 8.5: soft shadows on device mockups).
    Letter W: S and V are on main; T, U and X are taken by pages on other
@@ -157,6 +158,10 @@
 .uxt-cs .uxt-cs-fill-5 { transform: scaleX(0.05); }
 .uxt-cs .uxt-cs-fill-8 { transform: scaleX(0.08); }
 .uxt-cs .uxt-cs-fill-13 { transform: scaleX(0.13); }
+.uxt-cs .uxt-cs-fill-27 { transform: scaleX(0.27); }
+.uxt-cs .uxt-cs-fill-29 { transform: scaleX(0.29); }
+.uxt-cs .uxt-cs-fill-32 { transform: scaleX(0.32); }
+.uxt-cs .uxt-cs-fill-65 { transform: scaleX(0.65); }
 .uxt-cs .uxt-cs-fill-15 { transform: scaleX(0.15); }
 .uxt-cs .uxt-cs-fill-30 { transform: scaleX(0.3); }
 .uxt-cs .uxt-cs-fill-50 { transform: scaleX(0.5); }
@@ -480,11 +485,11 @@
 }
 
 /* Grows once on view (the script adds has-motion, then is-visible) */
-.uxt-cs .uxt-cs-funnel.has-motion .uxt-cs-funnel-fill {
+.uxt-cs .has-motion .uxt-cs-funnel-fill {
     transition: transform 450ms ease-out;
 }
 
-.uxt-cs .uxt-cs-funnel.has-motion:not(.is-visible) .uxt-cs-funnel-fill {
+.uxt-cs .has-motion:not(.is-visible) .uxt-cs-funnel-fill {
     transform: scaleX(0);
 }
 
@@ -922,7 +927,61 @@
     width: 44% !important;
 }
 
-/* ---------- 9. Where it stands ---------- */
+/* ---------- 9. Early results ---------- */
+.uxt-cs .uxt-cs-results {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    margin: 0 0 64px !important;
+    padding: 0 !important;
+    list-style: none !important;
+}
+
+.uxt-cs .uxt-cs-result {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 36px 40px;
+    background: #ffffff;
+    border: 1px solid var(--uxt-color-border);
+    border-radius: 8px;
+}
+
+.uxt-cs .uxt-cs-result-bars {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: auto;
+    padding-top: 8px;
+}
+
+.uxt-cs .uxt-cs-result-row {
+    display: grid;
+    grid-template-columns: 56px 1fr 72px;
+    align-items: center;
+    gap: 12px;
+}
+
+.uxt-cs .uxt-cs-result-row .uxt-cs-funnel-bar {
+    height: 12px;
+}
+
+.uxt-cs .uxt-cs-result-row .uxt-cs-funnel-value {
+    font-size: 18px;
+}
+
+.uxt-cs .uxt-cs-result-before {
+    background: #acb5c2;
+}
+
+.uxt-cs .uxt-cs-result .uxt-cs-note {
+    margin: 0 !important;
+}
+
+.uxt-cs .uxt-cs-result:nth-child(2) .uxt-cs-funnel-fill { transition-delay: 80ms; }
+.uxt-cs .uxt-cs-result:nth-child(3) .uxt-cs-funnel-fill { transition-delay: 160ms; }
+.uxt-cs .uxt-cs-result:nth-child(4) .uxt-cs-funnel-fill { transition-delay: 240ms; }
+
 .uxt-cs .uxt-cs-strip {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -995,7 +1054,7 @@
     color: var(--uxt-color-border);
 }
 
-.uxt-cs .uxt-cs-table td:nth-child(2) {
+.uxt-cs .uxt-cs-table td {
     font-family: var(--uxt-font-besley);
     font-weight: 600;
     font-size: 20px;
@@ -1224,6 +1283,15 @@
     .uxt-cs .uxt-cs-system {
         margin-top: 72px;
         padding-top: 56px;
+    }
+
+    .uxt-cs .uxt-cs-results {
+        grid-template-columns: 1fr;
+        gap: 16px;
+        margin-bottom: 40px !important;
+    }
+    .uxt-cs .uxt-cs-result {
+        padding: 24px 20px;
     }
 
     .uxt-cs .uxt-cs-strip {

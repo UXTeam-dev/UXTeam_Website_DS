@@ -86,6 +86,7 @@ SL numbers are the Section Library ids on Guideline board 10 (2354:659).
 | App audit deck: funnel, tickets, roadmap | App Audit `Ra92HQLk0kRI9uaTnEW871` | 59:2 (old app screens 29:2, 29:10, 83:118) |
 | New homepage | VD Website `r5T8JMkEX0ramiQEq5r4V3` | 654:10059 (sections 1206:8793) |
 | App: home, allocate, profit, debt (web / mobile) | VD App `rznYmRqEGCRIa4HiTG7kZj` | 1797:159976 / 2363:37911, 2363:78332 / 2363:53525, 1789:138118 / 2227:1186, 2569:143535 / 2570:10862 |
+| Early results: audit vs now and KPIs that improved (PostHog check, 8 Dec 2026) | App Audit | Section 353:2 (headline numbers 338:24, wins 346:2 and 346:44, before and after 346:86 to 346:144) |
 | App: onboarding and activation | VD App | 1:1736, 2440:36501, 2440:35771, 2440:35887 |
 | Design system: color ramps, account cards | Design System `c6sMgpcsvn4dWVrkrlPhgS` | 1269:11, 1032:1000 |
 

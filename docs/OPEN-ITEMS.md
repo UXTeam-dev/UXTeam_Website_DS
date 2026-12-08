@@ -32,11 +32,11 @@ Things that are placeholders, pending a decision, or waiting for a file. Remove 
 |---|---|
 | This page uses real client screens, an exception to "no real client mockups" (LLM.md 8.6), agreed for the first Flagship case study. Confirm the client is happy for the screens to be public | Screens are in the page |
 | Upload the 20 images in `assets/images/case-studies/profit-first/` to `/wp-content/uploads/2026/12/` with the same names (`pf-*.webp`, 1.4 MB in total) | `npm run check` warns that the images are not on the server yet; previews show broken images |
-| Client sign-off to publish the audit figures (funnel 100/60/13/8/2%, 86%, 334 tickets, Settings as the top screen, 125 vs. 119) | A visible `[confirm client sign-off to publish these figures]` line under the numbers |
+| Client sign-off to publish the audit figures (funnel 100/60/13/8/2%, 86%, 334 tickets, Settings as the top screen) and the early results from the PostHog check (Figma App Audit 353:2): 7.7% to 30% (4x), 27% to 65% (2.4x), 21 to 6 minutes, 0.73 to 0.23 Plaid failures per link, 2.4% to 15% bank connection, self serve cancel, Settings #1 to 8th, non-US 6 of 10, phone verification 28%. Also confirm the client is happy to show phone verification as the next problem | A visible `[confirm client sign-off to publish these figures]` line under each set of numbers |
 | Client quote "We need the signups and the cancellations to diverge." Approve the wording and the attribution "Profit First team, discovery call" (from the CRO deck) | Shown as is |
 | The two lifestyle photos (`pf-life-cafe`, `pf-life-bakery`) come from the new Profit First website. Confirm their source and that we may reuse them | Shown as is |
 | "Partnership, 7 months and ongoing" in the at a glance row | Confirm the length |
-| Results: the "After launch" column says "Measuring" | Add the numbers once the client shares them and signs off |
+| Early results rest on three weeks of data and small samples (53 web registrants, 39 new mobile accounts, 3 cancellations). Re-run the PostHog insights after a full billing cycle and in mid-February 2027 for 90-day retention, then update the cards and table | The page says "read these as direction, not proof" |
 | `case-study-script.html` is new site script | The developers review it before it goes live |
 
 ## Waiting for files
