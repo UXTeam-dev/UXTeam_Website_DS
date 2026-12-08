@@ -45,17 +45,18 @@ Icons: `<!-- @icon name size="32" class="uxt-…" -->` inlines a Phosphor Light 
 
 ### Case study modules (PART W, `.uxt-cs`)
 
-Built inline in `src/pages/success-story-profit-first.html`, the first Flagship case study (docs/CASE-STUDY-PLAYBOOK.md). Copy a module from there for the next story; the classes are shared by every case study.
+Built inline in `src/pages/case-study-profit-first.html`, the first Flagship case study (docs/CASE-STUDY-PLAYBOOK.md). Copy a module from there for the next story; the classes are shared by every case study.
 
 | Module | Classes | Notes |
 |---|---|---|
-| Showcase and at a glance | `uxt-cs-showcase-card`, `uxt-cs-band` (+ `-top`, `-meta`, `-stage`), `uxt-cs-browser`, `uxt-cs-phone`, `uxt-cs-facts`, `uxt-cs-fact` (+ `uxt-cs-fact-key` for the agreed metric) | Band colors are palette blues; set a client's band only from the palette |
+| Showcase and at a glance | `uxt-cs-showcase-card`, `uxt-cs-band`, `uxt-cs-band-kpis` and `uxt-cs-band-kpi` (three headline results, `uxt-cs-band-number`), `uxt-cs-band-link` (to `#uxt-cs-results`), `uxt-cs-band-stage`, `uxt-cs-browser`, `uxt-cs-phone`, `uxt-cs-facts`, `uxt-cs-fact` (+ `uxt-cs-fact-key` for the agreed metric) | Band colors are palette blues; set a client's band only from the palette |
 | Tension | `uxt-cs-tension-grid`, `uxt-cs-tension-media`, `uxt-cs-tension-note`, `uxt-cs-formula`, `uxt-cs-key` | Photo with a note card, one line pulled out |
 | Interactive splitter | `uxt-cs-split` (`data-cs-split`), `uxt-cs-range`, `uxt-cs-split-row` (`data-pct`), `uxt-cs-split-fill uxt-cs-fill-N` | Shows default values without the script |
 | Funnel and numbers | `uxt-cs-funnel` (`data-cs-reveal`), `uxt-cs-funnel-row` (+ `is-cliff`), `uxt-cs-heat`, `uxt-cs-stats`, `uxt-cs-stat-number`, `uxt-cs-source` | Fill widths: `uxt-cs-fill-{2,5,8,13,15,30,50,60,100}`; add one for a new value |
 | KPI tree (Warm Glow) | `uxt-cs-plan`, `uxt-cs-tree-root`, `uxt-cs-tree-lines`, `uxt-cs-tree-node`, `uxt-cs-tag` | Stacks below 1000px |
 | Decisions | `uxt-cs-decision` (+ `uxt-cs-decision-wide`, `is-flipped`), `uxt-cs-decision-number`, `uxt-cs-compare` (`data-cs-compare`), `uxt-cs-phones`, `uxt-cs-pair`, `uxt-cs-chip` | The slider is a range input over two figures; side by side without the script |
 | Product tour (Deep Navy) | `uxt-cs-tour`, `uxt-cs-tabs` (`data-cs-tabs`), `uxt-cs-tab`, `uxt-cs-panel`, `uxt-cs-stage`, `uxt-cs-system` | ARIA tabs; all panels stacked without the script |
+| Client voice | `uxt-cs-voice`, `uxt-cs-voice-card`, `uxt-cs-voice-quote` | One quote of 40 words or fewer, with name and role |
 | Early results | `uxt-cs-results` (`data-cs-reveal`), `uxt-cs-result`, `uxt-cs-result-row`, `uxt-cs-result-before`, `uxt-cs-strip`, `uxt-cs-measure`, `uxt-cs-table` | Before and after cards with bars that grow on view (reuse `uxt-cs-funnel-bar` and `-fill`); a source line with sample sizes under the numbers |
 
 A section that works only inside `.uxt-wwd` or `.uxt-about` is used on another page only after its styles move to a shared PART (CSS-GUIDE 5.4).

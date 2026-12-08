@@ -745,7 +745,7 @@
    PART W | CASE STUDY PAGE  (no Figma frame yet; built from the case study
    playbook, docs/CASE-STUDY-PLAYBOOK.md, Flagship format, and the Profit
    First Figma files listed in docs/FIGMA-MAP.md)
-   HTML: src/pages/success-story-profit-first.html, wrapped in
+   HTML: src/pages/case-study-profit-first.html, wrapped in
          <div class="uxt-home uxt-cs">
          Script: src/partials/sections/case-study-script.html
    Scope: .uxt-cs
@@ -753,7 +753,9 @@
    steps. One page key, uxt-cs, for every case study, so the next story reuses
    these modules with new content. This part adds:
      1. Showcase: the client band (the outcome card idea, grown up: palette
-        blues only) with a browser and phone frame, and the at-a-glance facts.
+        blues only) with the three headline results, a browser and phone
+        frame, and the at-a-glance facts. The hero is shorter at the bottom
+        so the band and its results start above the fold.
      2. Tension: lifestyle photo, the method formula and the deposit
         splitter (range input; amounts update with the script).
      3. What we found: funnel bars (grow once on view), heatmap card,
@@ -766,6 +768,7 @@
         frames per tab) and the design system row.
      7. Early results: four before and after cards (bars grow once on
         view), navy status strip, photo and the before and after table.
+     8. Client voice: one Besley italic quote in a white card.
    Device frames (browser, phone) are the only elements with a shadow
    (LLM.md 8.5: soft shadows on device mockups).
    Letter W: S and V are on main; T, U and X are taken by pages on other
@@ -912,8 +915,17 @@
 .uxt-cs .uxt-cs-fill-100 { transform: scaleX(1); }
 
 /* ---------- 1. Hero ---------- */
+/* Shorter bottom so the client band and its results start above the fold.
+   The hero gradient (Part C) is set in percentages, so on a shorter hero its
+   light end would sit behind the intro. Same colors, stops moved down so the
+   copy stays on the dark part (white text 5:1 or better). */
+.uxt-cs .uxt-cs-hero {
+    padding-bottom: 56px;
+    background: linear-gradient(180deg, #0d1315 0%, rgba(10, 27, 51, 0.9) 36%, #5c6d85 76%, #fffdf7 96%, #ffffff 100%) !important;
+}
+
 .uxt-cs .uxt-cs-hero .uxt-h1 {
-    max-width: 1040px;
+    max-width: 1200px;
     text-wrap: balance;
 }
 
@@ -942,15 +954,58 @@
     background: radial-gradient(120% 140% at 0% 100%, #1678a1 0%, #24328c 48%, #12294a 100%);
 }
 
-.uxt-cs .uxt-cs-band-top {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 16px;
+
+/* Headline results on the band (the outcome card's numbers, three at most) */
+.uxt-cs .uxt-cs-band-kpis {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    margin: 0 !important;
+    padding: 0 !important;
+    list-style: none !important;
 }
 
-.uxt-cs .uxt-cs-band-meta {
-    opacity: 0.8;
+.uxt-cs .uxt-cs-band-kpi {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 4px 32px;
+    border-left: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.uxt-cs .uxt-cs-band-kpi:first-child {
+    padding-left: 0;
+    border-left: 0;
+}
+
+.uxt-cs .uxt-cs-band-number {
+    font-family: var(--uxt-font-besley);
+    font-weight: 700;
+    font-size: 56px;
+    line-height: 1.1;
+    font-variant-numeric: tabular-nums;
+    color: #ffffff;
+}
+
+.uxt-cs .uxt-cs-band-link {
+    display: inline-block;
+    margin-top: 16px;
+    font-family: var(--uxt-font-manrope);
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 1.5;
+    color: #ffffff !important;
+    text-decoration: underline;
+    text-decoration-color: #a9fbff;
+    text-underline-offset: 4px;
+}
+
+.uxt-cs .uxt-cs-band-link:hover {
+    text-decoration-color: #ffffff;
+}
+
+.uxt-cs .uxt-cs-band-link:focus-visible {
+    outline: 2px solid #a5ecff;
+    outline-offset: 2px;
 }
 
 .uxt-cs .uxt-cs-band-stage {
@@ -1806,6 +1861,38 @@
     white-space: nowrap;
 }
 
+/* ---------- 10. Client voice ---------- */
+.uxt-cs .uxt-cs-voice {
+    padding-top: 0;
+}
+
+.uxt-cs .uxt-cs-voice-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    max-width: 900px;
+    margin: 0 auto !important;
+    text-align: center;
+}
+
+.uxt-cs .uxt-cs-voice-quote {
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+    background: none !important;
+}
+
+.uxt-cs .uxt-cs-voice-quote p {
+    margin: 0 !important;
+    font-family: var(--uxt-font-besley) !important;
+    font-style: italic;
+    font-size: 32px !important;
+    line-height: 1.45 !important;
+    color: var(--uxt-color-navy);
+    text-wrap: balance;
+}
+
 /* ---------- Tablet ---------- */
 @media (max-width: 1280px) {
     .uxt-cs .uxt-cs-band {
@@ -1814,6 +1901,13 @@
 }
 
 @media (max-width: 999px) {
+    .uxt-cs .uxt-cs-band-number {
+        font-size: 44px;
+    }
+    .uxt-cs .uxt-cs-band-kpi {
+        padding: 4px 20px;
+    }
+
     .uxt-cs .uxt-cs-facts {
         grid-template-columns: repeat(3, 1fr);
     }
@@ -1880,13 +1974,30 @@
     .uxt-cs .uxt-cs-band {
         padding: 24px 20px 0;
     }
-    .uxt-cs .uxt-cs-band-top {
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 4px;
-    }
     .uxt-cs .uxt-cs-band-stage {
         margin-top: 24px;
+    }
+    .uxt-cs .uxt-cs-band-kpis {
+        grid-template-columns: 1fr;
+    }
+    .uxt-cs .uxt-cs-band-kpi,
+    .uxt-cs .uxt-cs-band-kpi:first-child {
+        flex-direction: row;
+        align-items: baseline;
+        gap: 12px;
+        padding: 8px 0;
+        border-left: 0;
+        border-top: 1px solid rgba(255, 255, 255, 0.3);
+    }
+    .uxt-cs .uxt-cs-band-kpi:first-child {
+        border-top: 0;
+    }
+    .uxt-cs .uxt-cs-band-number {
+        flex: 0 0 88px;
+        font-size: 32px;
+    }
+    .uxt-cs .uxt-cs-voice-quote p {
+        font-size: 24px !important;
     }
     .uxt-cs .uxt-cs-band-browser {
         width: 84%;

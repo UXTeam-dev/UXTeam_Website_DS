@@ -2,6 +2,17 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.2 · 8 Dec 2026
+
+Profit First is now a case study, not a success story: the page is `src/pages/case-study-profit-first.html` and the eyebrow reads "Case study · Fintech". Changes from a review against the leading agencies in docs/CASE-STUDY-PLAYBOOK.md:
+- Results first (Huge, Work & Co, Clearleft): the client band now opens with three headline results (4x, 2.4x, minus 71%) and a link to how they were measured. The band's name row is gone; the facts strip already names the client and scope. At 1440 x 900 the results are above the fold.
+- The hero is shorter at the bottom and its H1 runs on two lines. The hero gradient keeps the same colors with its stops moved down, so the intro stays on the dark part at every width.
+- Every results card states its method and sample (for example 7 of 91, then 16 of 53).
+- Headings tell the story on their own: "The plan" is now "One metric, agreed before any screen".
+- Closing client voice (IDEO, Clearleft, Work & Co): an "In their words" quote block, with placeholders until the client gives a quote.
+- Copy cut to about 1,000 words including labels and numbers (was 1,106). The table drops the non-US row (10 people).
+- PART W: new `uxt-cs-band-kpis`, `uxt-cs-band-kpi`, `uxt-cs-band-number`, `uxt-cs-band-link`, `uxt-cs-voice*`; removed `uxt-cs-band-top` and `uxt-cs-band-meta`.
+
 ## 2.2.1 · 8 Dec 2026
 
 Profit First success story: early results from the PostHog check (Figma App Audit, section 353:2) replace "Measuring".

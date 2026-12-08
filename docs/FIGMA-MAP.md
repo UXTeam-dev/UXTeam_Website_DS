@@ -76,7 +76,7 @@ SL numbers are the Section Library ids on Guideline board 10 (2354:659).
 
 ## Profit First case study sources (other Figma files)
 
-`src/pages/success-story-profit-first.html` has no page design in the website file. Its content and screens come from the client project files. Images were exported to `assets/images/case-studies/profit-first/`.
+`src/pages/case-study-profit-first.html` has no page design in the website file. Its content and screens come from the client project files. Images were exported to `assets/images/case-studies/profit-first/`.
 
 | What | File (key) | Node |
 |---|---|---|

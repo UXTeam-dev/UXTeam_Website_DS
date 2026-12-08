@@ -26,7 +26,7 @@ Things that are placeholders, pending a decision, or waiting for a file. Remove 
 | Salient header in light mode for this page, as on About | Developer setting in WordPress |
 | The booking card ("Book a Discovery Call") is global, so it also shows on Careers | Decide whether Careers should end with the footer only, like Insights |
 
-## Profit First case study (`src/pages/success-story-profit-first.html`)
+## Profit First case study (`src/pages/case-study-profit-first.html`)
 
 | Item | Until then |
 |---|---|
@@ -37,6 +37,8 @@ Things that are placeholders, pending a decision, or waiting for a file. Remove 
 | The two lifestyle photos (`pf-life-cafe`, `pf-life-bakery`) come from the new Profit First website. Confirm their source and that we may reuse them | Shown as is |
 | "Partnership, 7 months and ongoing" in the at a glance row | Confirm the length |
 | Early results rest on three weeks of data and small samples (53 web registrants, 39 new mobile accounts, 3 cancellations). Re-run the PostHog insights after a full billing cycle and in mid-February 2027 for 90-day retention, then update the cards and table | The page says "read these as direction, not proof" |
+| Client quote for the closing "In their words" block: 40 words or fewer on working with UXTeam, with name and role (ask on the KPI call, docs/CASE-STUDY-PLAYBOOK.md section 6) | Visible `[confirm …]` placeholders |
+| Page URL: the page is now a case study (`case-study-profit-first`). Decide the WordPress slug and whether the Work listing calls these case studies or success stories | Named case study in this repo |
 | `case-study-script.html` is new site script | The developers review it before it goes live |
 
 ## Waiting for files
