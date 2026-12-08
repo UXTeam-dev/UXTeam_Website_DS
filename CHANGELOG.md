@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.1.22 · 8 Dec 2026
+
+Careers: no booking card above the footer (owner's decision), as on job pages. The card is in the footer global section, so it is hidden in WordPress; docs/OPEN-ITEMS.md updated.
+
 ## 2.1.21 · 7 Dec 2026
 
 Job page key facts: back in one white card with a 1px Steel border, with hairline separators between the facts (2 by 2 on tablet, stacked on mobile). Figma frame 3259:3723 updated to match.

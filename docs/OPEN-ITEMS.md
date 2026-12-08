@@ -24,7 +24,7 @@ Things that are placeholders, pending a decision, or waiting for a file. Remove 
 | How we hire: the four steps are a proposal | Shown without a placeholder at the owner's request; check with HR when convenient |
 | Why build your career here: six points, four from approved company facts plus Industry sessions and Recreation sessions from the old Life at UXTeam section (no pay or benefits named) | Confirm with Chintan; add real benefits when HR shares them |
 | Salient header in light mode for this page, as on About | Developer setting in WordPress |
-| The booking card ("Book a Discovery Call") is global, so it also shows on Careers | Decide whether Careers should end with the footer only, like Insights |
+| No booking card ("Book a Discovery Call", with Chintan) above the footer on Careers: owner's decision, 8 Dec 2026. It is part of the footer global section, so hide it on Careers in WordPress | Shows on the page until hidden |
 
 ## Job detail page (`src/pages/ui-ux-design-intern.html`)
 
