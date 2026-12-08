@@ -149,6 +149,26 @@ Page "Profit First · 3 concepts v4" (56:2). Built from the review of v1 to v3:
 
 **Polish standards.** Side margins of 120 on every section, eyebrows at 120 from the section top, 120 bottom padding, H2 in Aeonik Light 56/62, body in Manrope 18/28.
 
+### Concept 4: Connected (frog)
+
+Built from frog's [Connected World](https://www.frog.co/services/connected-world) page, in UXTeam brand. Frame 85:2 on page 56:2, with its spec card (88:344) above it.
+
+- **Color.** Near-black ink (#0D1315) with a soft, blurred navy glow (#132A4A at 55%) instead of frog's violet. White sections carry a faint 48px graph-paper grid. Aqua to peach is used only for the ring arc.
+- **Type.** Besley Regular as the serif display face for headings, quotes and numbers (frog uses a high-contrast serif). Big numbers set the unit smaller after them (4x, 28%). Manrope for body and small labels.
+- **Structure.**
+  1. Centered serif hero with a small lead line over a giant line ("4x activation rates").
+  2. Statement on the left, body on the right, three meta columns.
+  3. White graph-paper problem section.
+  4. Four staggered pillars.
+  5. One giant stat with a short rule and source line.
+  6. Numbered results carousel with a ring stat.
+  7. Square-cornered product tiles in a staggered two-column grid.
+  8. Badge feature with circular ring text.
+  9. Five process columns, the quote and what's next.
+  10. The global booking section and footer.
+- **Kept from the brand.** Pill buttons (frog uses square outlined buttons), the global header, booking section and footer.
+- **Interactions (hidden specs).** Turning ring text, a sticky CTA, a stage tooltip, a staggered reveal, a count-up, the results carousel and tile hover.
+
 **Placeholders.** These stay visible on purpose:
 - Client quote and name.
 - Homepage launch date.

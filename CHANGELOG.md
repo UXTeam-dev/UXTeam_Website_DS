@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.12 · 8 Dec 2026
+
+Profit First case study concept 4, "Connected (frog)", added to page 56:2 (frame 85:2, spec card 88:344). It follows the look of frog's Connected World service page in UXTeam brand. Sections are near-black ink with a soft navy glow, and white sections have a graph-paper grid. Besley Regular is the serif display face, with a small unit after big numbers. The page has a centered serif hero, staggered pillars, one giant stat with a source line, a numbered results carousel with a ring stat, staggered square tiles of real screens, circular ring text around the master badge, and process columns. It reuses the facts and placeholders of concepts 1 to 3. Interaction specs are hidden layers. docs/CASE-STUDY-STYLES.md and docs/FIGMA-MAP.md updated. No code changed.
+
 ## 2.2.11 · 8 Dec 2026
 
 Profit First case study concepts v4, polish and images: all three concepts are on page 56:2 (concepts 2 and 3 and their spec cards had been placed on the research page by mistake). The tilted image collages are replaced with minimal galleries modeled on Lazarev, Work & Co, Instrument and Fantasy. Each idea sits on one rounded plate (mist, dark, a brand gradient or one library photo) on the 1200 grid, with no rotation or overlap and a numbered caption under each plate. Gallery sections: 74:2, 74:27, 75:2, 75:23, 65:6 (rebuilt; its heading overlapped the images), 76:2, 76:33. Sections are standardized to 120 margins and padding with H2 in Aeonik Light 56/62. Interaction spec layers are hidden. docs/CASE-STUDY-STYLES.md and docs/FIGMA-MAP.md updated. No code changed.
