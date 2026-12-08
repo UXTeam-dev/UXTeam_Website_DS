@@ -2,6 +2,14 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.9 · 8 Dec 2026
+
+Profit First asset library: a new Figma page "Profit First · asset library" (50:2, frame 50:3) in the Case Studies file collects 130 pieces from the client's website, web app, mobile app and design system files for use in case study layouts. Seven groups: website sections (24), website elements (27), web app screens (30), design system (10), mobile app screens (17), badges (9) and photography and renders (13). Each image layer is named img:lib-<slug>.webp and labeled with its source file, node ID and any caveat. Website claims (stats, testimonials, author) are flagged as not verified, and every photo or render is flagged as source and rights unconfirmed, possibly AI-generated. Work in progress on the same file: v3 refined concepts A to D on page 40:2 (E not built yet). docs/CASE-STUDY-STYLES.md and docs/FIGMA-MAP.md updated. No code changed.
+
+## 2.2.8 · 8 Dec 2026
+
+Profit First case study concepts v2: a copy of all five on a new Figma page "Profit First · 5 concepts v2 (UXTeam brand)" (30:2): A 30:3, B 32:2, C 33:2, D 34:2, E 35:2. Each keeps its agency's structure but uses UXTeam branding only (Aeonik headings, Manrope body, Besley eyebrows and stats, the brand gradients, cards and pill buttons, the site's header, booking section and footer). All five now tell the same full story, from the signup funnel and audit to the metric, plan, how we worked, results, before and after and what's next, with sections added where a concept was thin. The originals on 19:2 are unchanged. docs/CASE-STUDY-STYLES.md and docs/FIGMA-MAP.md updated. No code changed.
+
 ## 2.2.7 · 8 Dec 2026
 
 Five KPI-led Profit First case study concepts designed in Figma, each in a different agency's style: A product showcase (Lazarev) 20:2, B outcome brief (Work & Co) 22:2, C editorial essay (Clearleft) 24:2, D human story (ustwo) 25:2, E consultancy narrative (frog) 26:2, on page "Profit First · 5 case study concepts" (19:2) of the Case Studies file. Each has a spec card with why it works, how to imitate it and the measured specs. They use only the real Profit First screens and the licensed lifestyle photos; old before screens and the heatmap are left out. New doc: docs/CASE-STUDY-STYLES.md. No code changed.

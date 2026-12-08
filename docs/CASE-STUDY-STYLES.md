@@ -71,3 +71,51 @@ They are design explorations, not built pages. Once one is chosen, build it in t
 **Measured specs.** Serif H1 96px, 1.05 leading, 1140px wide at x150. Eyebrow 24 to 28px. Body 20px sans in two 585px columns, 30px gutter. Challenge, Solution, Outcome headings 48px serif over 365px columns. Mosaic tiles 705px with 30px gaps. CTA serif italic 60px. 5,600 to 9,900px long, 450 to 1,200 words, media about 30%.
 
 **Best for.** Strategy-led engagements and enterprise buyers.
+
+## Version 2: the same five in UXTeam branding
+
+Page "Profit First · 5 concepts v2 (UXTeam brand)" (30:2) holds a copy of each concept, reworked so the agency sets only the structure and UXTeam sets the look. The originals on 19:2 are unchanged. Each v2 has a spec card above it with a "What changed in v2" column.
+
+| Concept | Style | Wrapper | Page frame |
+| --- | --- | --- | --- |
+| A v2 | Product showcase | 30:3 | 30:27 |
+| B v2 | Outcome brief | 32:2 | 32:26 |
+| C v2 | Editorial essay | 33:2 | 33:26 |
+| D v2 | Human story | 34:2 | 34:26 |
+| E v2 | Consultancy narrative | 35:2 | 35:26 |
+
+**Brand changes, all five.**
+- Fonts: Aeonik for every heading (no serif headlines), Manrope 20 for body, Besley only for eyebrows, labels, stats and quotes.
+- Every section header has a Besley eyebrow with the 2px sky line. Buttons are the site's pill Arrow Glide buttons, and the header, Book a Discovery Call section and footer are copies of the site's own.
+- Colors and gradients from LLM.md section 8: Hero Light (G8) or Hero Dusk (G1) heroes, one Warm Glow band and one Deep Navy band per page, aqua to peach only as an accent. No agency colors.
+- Cards are white with a 1px steel border and radius 8, images radius 6, the navy stat strip radius 12. Content sits on the 1200 grid with 120 margins; the long read in C uses the 210 rail and 810 column.
+
+**One story, all five.** Every version now tells the same arc: who Profit First serves, where 1,310 signups went (the funnel), what the audit found, the metric we chose (first income split), the plan (website, activation, habit), how we worked, the results with baselines, before and after as numbers, what's next, the client's voice, and the CTA. Results stay labeled as early direction with `[confirm …]` placeholders.
+
+**Sections added.**
+- A: About the project, What we found, the metric quote, The plan, How we worked, Before and after, What's next, FAQ, More success stories.
+- B: Overview, What we did, The challenge funnel, What we found, The metric, The plan, Three takeaways, Design system, How we worked, Before and after, What's next.
+- C: "The full story" as eight questions with a contents rail (funnel, audit, metric and plan, website, onboarding, home, how we worked, results table, what's next).
+- D: Who it's for, The problem, Value in one sitting, Is it working, Product strip, How we worked, Results, What's next.
+- E: Overview in two columns, What we found, How we worked, The product, Before and after, What's next.
+
+## Asset library
+
+Page "Profit First · asset library" (50:2, frame 50:3) holds 130 pieces collected from the client's Profit First files, so a concept never runs short of real images. Copy an image layer into any concept: each is named `img:lib-<slug>.webp`, and its label gives the source file and node ID.
+
+| Group | Items | What it holds |
+| --- | --- | --- |
+| 01 Website sections | 24 | Every homepage, how it works and pricing section at 1x (1440 wide) |
+| 02 Website elements | 27 | Single cards at 2x: formula cards, quiet tricks, why and instincts cards, calculator parts, two ways cards, pricing bento, the four step visuals |
+| 03 Web app screens | 30 | Home, activation, allocation, onboarding, profit planner, debt crusher, distributor, rollout plan, owner's draw, coach portal |
+| 04 Design system | 10 | Graphics, icons, glass, type, dark neutrals, score gauges, settings rail, account card states |
+| 05 Mobile app screens | 17 | Full screens at 2x, long scrolls complete (the preview shows the top), plus two phone screen art pieces and the badge board |
+| 06 Badges | 9 | Stage 1 to 7 and Profit First Master, transparent |
+| 07 Photography and renders | 13 | Background landscapes, owner photos, the Dream First Bank building |
+
+**Rules for use.**
+- Website sections show the client's marketing claims (the stats row, testimonials, the author video). They are not verified, so never quote them in our copy.
+- Photos and renders came inside the client's Figma files. Their source and license are unknown and some look AI-generated or composited (the owner in the "Northway" vest, the bank building). Confirm with the client before any public use.
+- App screens use demo data (names such as Martin, Florence, Marcus Wayne).
+- Left out on purpose: the hand-held "pocket" photo set duplicates, the empty design system boards (mobile cards, modal, step placeholders) and platform icons.
+
