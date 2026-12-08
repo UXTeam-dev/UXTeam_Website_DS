@@ -78,6 +78,8 @@ SL numbers are the Section Library ids on Guideline board 10 (2354:659).
 
 `src/pages/case-study-profit-first.html` has no page design in the website file. Its content and screens come from the client project files. Images were exported to `assets/images/case-studies/profit-first/`.
 
+The finished page design (desktop 1440, editable layers rebuilt from the coded page, layer names match the code classes) is in the Case Studies file `d1Heup6oaDl6XPhdkZYQQg`, page "Profit First case study": frame 13:3, with design notes in 16:79. It is a record of the code, so when the page changes, the code wins until the frame is rebuilt.
+
 | What | File (key) | Node |
 |---|---|---|
 | Kickoff deck: metric options, batch plan | Decks `3RSAbgaZDfUgOpf4UNyabj` | 86:1185 |

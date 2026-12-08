@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.6 · 8 Dec 2026
+
+Profit First case study page design added to Figma: Case Studies file, page "Profit First case study", frame 13:3 (desktop 1440) with design notes in 16:79. Built as editable layers from the coded page (text, frames, vectors and the real screens as image fills; layer names match the code classes), including the global Book a Discovery Call section and footer for context. Interactive parts are shown at rest. No code changed.
+
 ## 2.2.5 · 8 Dec 2026
 
 Profit First case study hero: H1 "How UXTeam helped Profit First App 4x activation rates", with the intro opening "A website and platform UX overhaul, built on an audit of real behavior…". The full line in one H1 ran to 4 lines on desktop and 7 on mobile and pushed the results below the fold; split this way the H1 is 2 lines and the three results are in the first screen at 1440 x 900 and 1280 x 800.
