@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.60 · 9 Dec 2026
+
+Profit First v9, Website audit, "Where visits went" (242:2): back to light, on a warm neutral card (Peach 20%). Circles: every visit White, engaged Peach, clicked forward Navy, reached the app an Aqua dot with a White ring. Text back to Steel, Charcoal and Navy. No code changed.
+
 ## 2.2.59 · 9 Dec 2026
 
 Profit First v9, Website audit, "Where visits went" (242:2) is now a dark card: Navy fill, circles in White 12%, 14% and 25% tints, the 0.3% dot in Aqua with a Navy ring. Eyebrow and the 0.3% label in Aqua, note and values in White, descriptions and source in Stroke soft. All colors are local paint styles. No code changed.
