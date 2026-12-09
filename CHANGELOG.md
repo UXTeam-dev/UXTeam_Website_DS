@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.68 · 9 Dec 2026
+
+Profit First v9, Website (208:26): the before and after plates (195:180, 195:189) now show long, full page homepages instead of the first screen. Before (195:187) is the old homepage from the Website Audit deck's desktop capture (21:75), hero through "Who is the Profit First App for". After (195:196) is the new homepage stacked from the asset library sections (50:42 onward, hero through "The quiet tricks", book section left out), both 1200px wide and cropped to the same length. Browsers 524x2,395, plates 588x2,517, rows below moved down 2,114px, section 4,019px. Nothing else changed. No code changed.
+
 ## 2.2.67 · 9 Dec 2026
 
 Profit First v9, App audit (208:14): removed the full width "Where signups went" card (242:44). The funnel now lives in the bottom right card (232:134, renamed app-signups-funnel), replacing the 15 step grid: horizontal bars on the Mist panel for signed up 100%, picked a plan 60%, finished onboarding 34%, connected a bank 13% (Navy, label in SemiBold), first allocation 8%, active at 30 days 4% and at 90 days 2%, with the value after each bar. Caption: "Most signups stopped before connecting a bank." Section 2,107px. No code changed.
