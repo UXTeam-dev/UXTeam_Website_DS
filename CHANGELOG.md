@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.64 · 9 Dec 2026
+
+Profit First v9, Website (208:26): the Before and After plates (195:180, 195:189) get a one line title like the other plates. Before: "The old homepage sold the author and the word official, not what the app does." After: "The new homepage leads with what the app does, with the free plan in the hero." Plates trimmed to 403px so the browsers bleed; section 2,339px. No code changed.
+
 ## 2.2.63 · 9 Dec 2026
 
 Profit First v9: more pages and screens in the Website and apps sections, as plates in the existing style (a light plate mood, a Subheading label, one line from the case study source, a browser or phone frame that bleeds off the bottom). 8 Website (208:26): How it works (249:2) and Pricing (249:18); a full width Homepage strip (250:2) with the allocation calculator, the Dream First Bank section and FAQs; then How it works step by step (250:28), Why Profit First App (250:44) and the pricing comparison table (250:60). Section 2,376px. 9 Web and mobile apps (208:29): Allocation (249:82) and Profit planner (249:98); a Mobile app strip (249:114) with five phones (home, accounts, allocation details, owner's draw, wealth); Debt crusher (249:135), Profit distributor (249:151) and Rollout plan (249:167); Early results moved below. Section 2,794px. Images reuse the asset library (50:65, 50:73, 50:100, 50:113, 50:117, 50:121, 50:133, 50:141, 50:333, 50:361, 50:369, 52:16, 52:21, 52:25, 52:38, 52:47, 133:2, 133:3). No code changed.
