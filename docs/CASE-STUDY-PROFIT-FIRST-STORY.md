@@ -28,10 +28,12 @@ Proof: 4x activation (7.7% to 30%), 2.4x core task completion, −71% onboarding
 1. Profit First App's activation rate went up 4x after we rebuilt the website and the app around one moment.
 2. Who they are, what they wanted, what we did, and the two outcomes that matter most.
 3. Every week the book sent readers to the website; few ever reached the key feature. The website didn't explain the app, and the app didn't lead to the first step. 86% of cancellations were free trials that ended before owners connected a bank.
-4. What we did, in four chapters: sell the method, make connecting a bank the main event, answer "is this working?" on the home screen, and one design system for all three surfaces.
-5. What owners see now: income split, profit and debt.
-6. Early results, eight weeks after launch, with every baseline.
-7. In their words.
+4. What we delivered: an audit, a new website, about 400 app screens and one design system, in the order a reader meets the product.
+5. Three decisions that moved activation: sell the method, make connecting a bank the main event, answer "is this working?" on the home screen.
+6. What owners see now: income split, profit and debt.
+7. A design system that scales without breaking: consistent across three surfaces, light and dark, and safe to change with AI.
+8. Early results, eight weeks after launch, with every baseline.
+9. In their words.
 
 ## Plan
 
@@ -40,13 +42,15 @@ Proof: 4x activation (7.7% to 30%), 2.4x core task completion, −71% onboarding
 | 1 | Hero: the result | High (hero) | Title and sub, ending on a large image or video of the website and app together. No number chips | `case-study-profit-first.html` hero + showcase (PART W) | Opens with the point |
 | 2 | Project overview | Medium (5: 1, 1, 2, 1) | Tag row on a grey band, then a white card: About the project (heading left, three paragraphs right, the brief quote bottom left) and two large outcome cards. Modeled on the user's reference (9 Dec) | Replaces the `uxt-cs-fact` strip and the tension section; new markup needs a PART W addition | Belief 1, objection 3 |
 | 3 | What we found | High (6: 2, 2, 1, 1) | Minimal: three numbers along the journey (the book, the website, the app), then one sentence for the turn | Existing found section, rewritten as a journey | Belief 2 |
-| 4 | What we did | High (7: 2, 1, 2, 2) | Four chapters in the order we worked (website, onboarding, home, design system), each a decision with a big screenshot and the number it answers to. Merges How we worked and Three decisions, which told the website and app twice | Existing decisions section | Beliefs 2 and 3, objection 2 |
-| 5 | Inside the product | Medium (4: 2, 1, 0, 1) | Three screens as tabs (income split, profit, debt), one line each | Existing tour section (tabs) | Belief 3 |
-| 6 | Results | High (7: 1, 2, 2, 2) | Four numbers with baselines, the before and after table, live and fixed | Existing status and results section | Belief 4, objection 1 |
-| 7 | In their words | Low (3: 0, 1, 1, 1) | Quote block | Existing voice section | Belief 4 |
-| 8 | Book a Discovery Call | n/a | Global booking card, right after the results and the quote | `footer-global.html` | Main action |
+| 4 | What we delivered | Medium (5: 1, 1, 2, 1) | 2×2 grid of four deliverables, each with a large screenshot (576×420) and one line: audit, website, web and mobile apps, design system. Deliverables only, no decision language | `src/partials/sections/process.html` (PART C), with screenshots at the user's request | Belief 3, objection 2 |
+| 5 | Three decisions | High (7: 2, 1, 2, 2) | Text only, no screenshots: each decision is a title, then Before → After → Measured by in three columns. Different in kind from the image grid above | Existing decisions section, reworked | Beliefs 2 and 3, objection 2 |
+| 6 | Inside the product | Medium (4: 2, 1, 0, 1) | Three screens as tabs (income split, profit, debt), one line each | Existing tour section (tabs) | Belief 3 |
+| 7 | Design system | Medium (5: 1, 1, 2, 1) | One big before and after visual, three numbers (consistent, scalable, safe with AI), and one line on the AI rules | New section, PART W addition | Belief 3 |
+| 8 | Results | High (7: 1, 2, 2, 2) | Four numbers with baselines, the before and after table, live and fixed | Existing status and results section | Belief 4, objection 1 |
+| 9 | In their words | Low (3: 0, 1, 1, 1) | Quote block | Existing voice section | Belief 4 |
+| 10 | Book a Discovery Call | n/a | Global booking card, right after the results and the quote | `footer-global.html` | Main action |
 
-Three High sections after the hero (3, 4, 6): what we found, what we did, results. The product tour (5) sits between what we did and the results. Body copy is about 850 words, a Flagship length (playbook section 5).
+Three High sections after the hero (3, 5, 8): what we found, the decisions, results. Medium sections sit between them: the deliverables (4) before the decisions, the product tour and the design system (6, 7) before the results. Bands alternate: What we found and the decisions on Mist, the rest on White. Body copy is about 1,000 words, a Flagship length (playbook section 5).
 
 ## Content brief
 
@@ -84,25 +88,42 @@ Modeled on the user's reference of 9 Dec 2026: a tag row, then one card with Abo
 - **Source line:** website and product analytics (February to May 2026), 875 support tickets. [confirm client sign-off to publish these figures]
 - No images and no intro here. The audit artifacts (old homepage, heatmap, funnel) appear in the decisions as the "before". The fuller detail (85% saw only the homepage, the 15 step onboarding with the bank at step 12) is in the decisions and the source.
 
-### 4. What we did (four chapters, one metric)
-- **Eyebrow:** What we did
-- **Heading:** Four chapters, one metric: activation
-- **Intro (the process in one line):** We worked in the order a reader meets the product: website first, then the app in batches so Profit First's developers could build as we went, with one design system underneath.
-- **Chapters (alternating rows, text beside a big screenshot, 690×460):**
-  1. *01 · Website · We sold the method, not the author.* The old homepage led with "the official app" and four price tiers, with the free plan's bank condition in fine print. The new one follows a reader's questions in order: the problem, proof, the product, then the price, with the free plan in the hero. Measured by visit-to-signup rate. (Before and after homepage, full height.)
-  2. *02 · App onboarding · We made connecting a bank the main event.* Onboarding ran 15 steps and offered the bank connection at step 12, as an option. Now one question, annual revenue, shows a personal plan with real dollar amounts, signing up saves that plan, and four steps lead to connecting a bank and running a first income split. Measured by bank connection rate and activation rate. (The four onboarding screens, whole phones.)
-  3. *03 · App home · We answered "is this working?" on the home screen.* The app opened on an AI chat instead of a task, the jar graphics could fill to 520%, and the score owners love most had no real place. The new home leads with income waiting to be split, the next split date and the score, in plain words. Measured by 90-day retention and trial-to-paid rate. (Before and after home, phone and desktop.)
-  4. *04 · Design system · One scalable system for all three.* About 400 screens across three surfaces had to look and work as one. One design system now binds the website, web app and mobile app: about 83 components and 108 text styles, in light and dark themes, with brand colors rebuilt after we found 15 contrast failures. Built for the website, web app and mobile app. (Tokens and components shared by all three.)
-- Why merged (9 Dec): the separate How we worked phases repeated the decisions word for word (website story order, onboarding, home), and the audit phase repeated What we found. The process now lives in the intro line.
+### 4. What we delivered (four deliverables, big screenshots)
+- **Eyebrow:** What we delivered
+- **Heading:** Four deliverables, one metric: activation
+- **Intro:** We worked in the order a reader meets the product: website first, then the app in batches so Profit First's developers could build as we went.
+- **Layout:** a 2×2 grid. Each deliverable has a large screenshot (half the content width, about 576×420) with its label, title and one line below. The user asked for screenshots here (9 Dec), an exception to LLM.md 13.6.
+  1. *01 · Discovery and audit · An audit of the book, website and app.* Website and product analytics, 875 support tickets, competitors, and the book read in full. (The audit boards: heatmaps, the issue register and the funnel.)
+  2. *02 · Website · A new website, designed and built.* Designed, built and live, with the free plan up front. (The new website, full homepage.)
+  3. *03 · Web and mobile apps · About 400 app screens.* Designed in batches, onboarding first, for Profit First's developers to build. (The app on phone and desktop: onboarding, home and income split.)
+  4. *04 · Design system · One system for all three surfaces.* The tokens and components behind the website, web app and mobile app, in light and dark. (Tokens and components shared by all three.) The numbers live in section 7, so they are not said twice.
+- Rule: this section says what we made, never why. The why is section 5.
 
-### 5. Inside the product
+### 5. Three decisions (text only)
+- **Eyebrow:** Key decisions
+- **Heading:** Three decisions that moved activation
+- **Layout:** three rows split by rules. Each row: label, decision title, then three columns, Before → After → Measured by, with a small arrow between them. No screenshots: the deliverables carry the visuals, so the two sections read differently (user, 9 Dec: "show decisions in a different way").
+  1. *01 · Website · We sold the method, not the author.* Before: the homepage led with "the official app" and four price tiers; the free plan's bank condition sat in fine print. After: the page answers a reader's questions in order: the problem, proof, the product, then the price, with the free plan up top. Measured by: visit-to-signup rate.
+  2. *02 · App onboarding · We made connecting a bank the main event.* Before: 15 steps, with the bank connection offered at step 12, as an option. After: one question shows a personal plan in real dollars, then four steps lead to connecting a bank and a first income split. Measured by: bank connection rate and activation rate.
+  3. *03 · App home · We answered "is this working?" on the home screen.* Before: the app opened on an AI chat, and the jar graphics could fill to 520%. After: home leads with income to split, the next split date and the score, in plain words. Measured by: 90-day retention and trial-to-paid rate.
+
+### 6. Inside the product
 - **Eyebrow:** Inside the product
 - **Heading:** What owners see now
-- **Three screens, one line each (Home is chapter 03 of What we did):** Income split: one screen to split income, with current and target percentages explained where they appear. Profit: the quarterly payout is the reward the book promises, so it gets its own moment, not another form. Debt: paying down debt reads as progress, with a debt-free date to aim for and the next payment day.
-- The design system moved to How we worked, phase 4, so it is not said twice.
+- **Three screens, one line each:** Income split: one screen to split income, with current and target percentages explained where they appear. Profit: the quarterly payout is the reward the book promises, so it gets its own moment, not another form. Debt: paying down debt reads as progress, with a debt-free date to aim for and the next payment day.
 - **Visual:** the three web screens as tabs, starting on Income split.
 
-### 6. Results
+### 7. Design system (consistent, scalable, safe with AI)
+- **Eyebrow:** Design system
+- **Heading:** A design system that scales without breaking
+- **Intro:** About 400 screens across the website, web app and mobile app had drifted from the system. We used AI to bring them back at speed, under rules that keep every built screen safe.
+- **Visual (1200×520):** before and after of one drifted screen bound to the system's tokens and components, or the token board shared by all three surfaces.
+- **Three numbers:** Consistent: 108 text styles and about 83 components, shared by the website, web app and mobile app. Scalable: 2 themes, light and dark on one set of semantic tokens, so a new screen starts from the system. Safe with AI: 268 mobile screens aligned by AI and reviewed by designers, without changing what was built.
+- **The rules, one line:** How AI stays safe here: exact matches are applied, near matches go to a designer, notes replace forced changes, and every module is checked pixel by pixel against a saved baseline.
+- **Status line:** Mobile app aligned on 8 December 2026; web app and mobile web in progress.
+- Source: sections 11 and 17 of `knowledge/profit-first-case-study-source.md`. Not published: names of internal reviewers and tooling.
+
+### 8. Results
 - **Eyebrow:** Results
 - **Heading:** Early results, eight weeks after launch
 - **Numbers (4):** 4x activation rate, new web accounts (7.7% to 30%; 7 of 91 from April to June 2026, then 16 of 53) · 2.4x core task completion (27% to 65%) · −71% median onboarding time (21 min to 6 min) · −68% bank connection failures per success (0.73 to 0.23)
@@ -110,7 +131,7 @@ Modeled on the user's reference of 9 Dec 2026: a tag row, then one card with Abo
 - **Live:** website, web app and mobile app. **Fixed:** cancelling takes a minute in the app, not a ticket.
 - **Note:** Product analytics for the 30 days to 8 December 2026, against the audit's analytics and tickets. Eight weeks and small samples, so read these as direction, not proof. Activation means a new account ran its first income split. [confirm client sign-off to publish these figures]
 
-### 7. In their words
+### 9. In their words
 - **Eyebrow:** In their words
 - **Quote:** [confirm client quote: 40 words or fewer on working with UXTeam]
 - **Name:** [confirm name], [confirm role], Profit First App
@@ -145,11 +166,11 @@ Keep: the key insight, the four findings, the old homepage, the heatmap, the fun
 Options: A) the key line large, then four numbered findings in a column beside a tall audit board of artifacts. B) four findings as cards, each with its own artifact. C) an annotated old homepage with hotspots.
 Pick: A. One idea reads first, the artifacts prove it, and it differs from the card rows in the decisions.
 
-**What we did (High), formerly Three decisions.**
+**Three decisions (High).**
 Idea: three calls, each tied to the metric, each with what it replaced.
-Keep: decision titles, one paragraph each, the metric it is measured by, before and after visuals. Cut: screen-by-screen explanations. Move: the four product screens to section 7.
-Options: A) alternating rows of text and image. B) one full-width visual per chapter with text above. C) sticky text with scrolling visuals.
-Pick: A for the wireframe. It keeps the decision and its proof side by side; the design concepts can vary it.
+Keep: decision titles, before and after in one line each, the metric it is measured by. Cut: screenshots (the deliverables above carry them). Move: the four product screens to section 6.
+Options: A) alternating rows of text and image. B) a Before → After → Measured by row per decision, text only. C) sticky text with scrolling visuals.
+Pick: B (9 Dec). A looked like the deliverables grid; B reads as thinking, not as more screens.
 
 **Results (High).**
 Idea: activation moved, measured early and honestly.
