@@ -2,6 +2,16 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.70 · 9 Dec 2026
+
+Profit First v9, apps, gamification and design system, then a polish pass.
+- Stats moved next to their proof: the 4x activation dumbbell left the Website header (208:26) for a result band under the new web app before and after; "15 → 4" moved into the mobile after plate; "20 modules" now opens the module plates.
+- 9 Web and mobile apps (208:29): web app before and after on dark Plum and Midnight teal plates (old dashboard from the App Audit deck 158:1031, new web home 50:273); mobile before with 8 of the old 15 onboarding screens (deck 158:724 to 158:1111) and mobile after with the 4 step checklist; new plates for Coach portal with ORCA, Owner's draw, Savings goals, Notifications and the full Allocation page. The Early results card (199:43) is hidden because Results carries the same numbers. Copy trimmed to one line per chapter.
+- 10 Gamification (208:32): new heading and intro, a five screen habit loop on a dark plate, four "why it works" principles (endowed progress, Zeigarnik, peak end, Fogg), stage names under the medals, and "The score, kept as it was" with the score component.
+- 11 Design system (195:300): a hub graphic (website, web app and mobile app around one system, with the AI plus designer review steps and 400 / 3 / 268), token naming anatomy, Light and Dark values read from the design system file, spacing (16) and radius (8) scales, and component exports (account card, input field states, bank selection cards, stepper). The old three surfaces plate (195:301) and the AI note are hidden.
+- 7 Three decisions: the third decision now shows the new web dashboard instead of repeating the website.
+No code changed. Audit and app screens need client sign-off.
+
 ## 2.2.69 · 9 Dec 2026
 
 Profit First v9, Website (208:26): the before and after plates use dark gradients. Before (195:180) is Plate/Plum with its glows, after (195:189) is Plate/Midnight teal with its glows, and the Before and After labels (195:188, 195:197) are White so they stay readable. Nothing else changed. No code changed.
