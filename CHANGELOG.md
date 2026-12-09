@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.41 · 9 Dec 2026
+
+Profit First v9, What we found (195:77) retold the user's way: lead generation worked; the website did not convert, onboarding lost most new accounts, and the few who onboarded left early. New headline "Getting people in was never the problem. Keeping them was." The one-scale bars are replaced by four grey cards in reading order, each one number on its own stated base with a tag: 01 Lead generation, 2,000 books sold every week with a QR code (Working); 02 The website, 5.5% of homepage visits clicked through to sign up (Didn't convert); 03 Onboarding, 87% of new accounts never connected a bank (Didn't onboard); 04 The first 90 days, 2% of new accounts still active at 90 days (Dropped off early). The 86% cancellations line and sources stay. Section 970px. No code changed.
+
 ## 2.2.40 · 9 Dec 2026
 
 Profit First v9. What we found (195:77): the tapered funnel is replaced by three bars on one scale and one base, the 1,310 new accounts from February to May 2026 (signed up 100%, connected a bank 13%, ran a first income split 8% in navy), drawn to scale, under the line "almost all sent by the book". 01 Audit (195:122): the two charts are now cards of their own, no plate, with audit slides as cards before and after them: the website audit's heatmap slide and homepage review (Website Audit 142:42, 155:40) above, and the app audit's book versus app gap and onboarding heuristics (App Audit 158:102, 158:676) below, each with a one-line caption. Slides with internal business numbers or competitor traffic were left out. No code changed.
