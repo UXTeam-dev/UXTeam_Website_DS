@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.48 · 9 Dec 2026
+
+Profit First, What we found as three cards (218:2, a copy of 216:2 beside it): white cards for the book (2,000 books a week), the website (94.5% of visits left, 5.5% clicked to sign up) and the app (87% never connected a bank, 98% inactive by day 90, split by a thin divider), each with its icon, label, big number and row of 10 circles, with arrows in the gaps. The turn line stays. Section 973px. No code changed.
+
 ## 2.2.47 · 9 Dec 2026
 
 Profit First, What we found journey (216:2): each 10 by 10 dot grid is now one row of 10 circles, 20px, where each circle is 10% and the share that kept going is filled in Navy as a pie (5.5%, 13%, 2%). Captions now read as percentages. The user's arrow positions and removal of the book note are kept. Section 931px. No code changed.
