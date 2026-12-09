@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.45 · 9 Dec 2026
+
+Profit First, What we found (211:746): new headline "The book brought the visitors. The website and app lost most of them." No code changed.
+
 ## 2.2.44 · 9 Dec 2026
 
 Profit First, the user's copy of What we found (211:746) refined. Kept their layout (group icons, each value and label above its bar). Bars now stand on one baseline per group, drawn to scale at 160px: the book, the website (100% to 5.5% of visits) and the app (100% to 13% to 2% of new accounts). Restored the missing 13% bar, rebuilt the flows so they join the bar tops down to the baseline, centered the arrows in the gaps, set the icons in Ink and gave the turn line 72px of space. No code changed.
