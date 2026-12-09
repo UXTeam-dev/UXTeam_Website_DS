@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.42 · 9 Dec 2026
+
+Profit First v9, What we found (195:77) as a chart. The four cards become a "Lead generation worked" tag with the line "The book sold 2,000 copies a week, each with a QR code to the website", then a 100% stacked bar chart on one 0 to 100% scale, one row per break, each with its own base named under the label: the website (of homepage visits, 5.5% signed up, 94.5% didn't), onboarding (of new accounts, 13% connected a bank, 87% never did) and the first 90 days (of new accounts, 2% still active, 98% gone). Made it through in Navy, lost in Peach, with a legend, a direct label on each navy segment and the lost share as a big number on the right. The 86% cancellations line and sources stay. Section 1,078px. No code changed.
+
 ## 2.2.41 · 9 Dec 2026
 
 Profit First v9, What we found (195:77) retold the user's way: lead generation worked; the website did not convert, onboarding lost most new accounts, and the few who onboarded left early. New headline "Getting people in was never the problem. Keeping them was." The one-scale bars are replaced by four grey cards in reading order, each one number on its own stated base with a tag: 01 Lead generation, 2,000 books sold every week with a QR code (Working); 02 The website, 5.5% of homepage visits clicked through to sign up (Didn't convert); 03 Onboarding, 87% of new accounts never connected a bank (Didn't onboard); 04 The first 90 days, 2% of new accounts still active at 90 days (Dropped off early). The 86% cancellations line and sources stay. Section 970px. No code changed.
