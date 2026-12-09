@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.44 · 9 Dec 2026
+
+Profit First, the user's copy of What we found (211:746) refined. Kept their layout (group icons, each value and label above its bar). Bars now stand on one baseline per group, drawn to scale at 160px: the book, the website (100% to 5.5% of visits) and the app (100% to 13% to 2% of new accounts). Restored the missing 13% bar, rebuilt the flows so they join the bar tops down to the baseline, centered the arrows in the gaps, set the icons in Ink and gave the turn line 72px of space. No code changed.
+
 ## 2.2.43 · 9 Dec 2026
 
 Profit First v9 (195:2) as a story: replaced What we delivered with story sections (website audit, app audit, the website, web and mobile apps, gamification), used big audit visuals instead of slide images, turned the What we found chart into a horizontal funnel, renumbered the sections and made the backgrounds alternate. Audit visuals: Website Audit 142:66, 141:716, 142:274, 201:271; App Audit 158:433, 158:750, 158:505, 158:683 (need client sign-off). Updated docs/FIGMA-MAP.md and docs/CASE-STUDY-PROFIT-FIRST-STORY.md. No code changed.
