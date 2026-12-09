@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.59 · 9 Dec 2026
+
+Profit First v9, Website audit, "Where visits went" (242:2) is now a dark card: Navy fill, circles in White 12%, 14% and 25% tints, the 0.3% dot in Aqua with a Navy ring. Eyebrow and the 0.3% label in Aqua, note and values in White, descriptions and source in Stroke soft. All colors are local paint styles. No code changed.
+
 ## 2.2.58 · 9 Dec 2026
 
 Profit First v9, Website audit, "Where visits went" (242:2): the note now states the finding instead of explaining the chart: "Half of visits engaged with the homepage, yet most never went past it. Almost none reached the app." No code changed.
