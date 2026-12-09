@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.30 · 9 Dec 2026
+
+Profit First content wireframe v6: How we worked and Three decisions told the same story twice (the website's story order word for word, onboarding and home in both, the audit again after What we found). They are one section now, What we did (171:2): "Four chapters, one metric: activation", the process in one intro line, then four alternating chapters with big screenshots (website, onboarding, home, design system), each with what it replaced and what it is measured by. Inside the product no longer opens on Home (chapter 03 shows it); its tabs are Income split, Profit and Debt. The page is eight sections, 8,748px. docs/CASE-STUDY-PROFIT-FIRST-STORY.md updated. No code changed.
+
 ## 2.2.29 · 9 Dec 2026
 
 Profit First content wireframe v6: How we worked (170:2) is a 2×2 grid of the four phases, each with a large screenshot (the audit boards, the new website, the app on phone and desktop, the design system), at the user's request. Phase 4 is now the design system: "One scalable system for all three", binding the website, web app and mobile app (83 components, 108 text styles, light and dark themes). The design system block at the end of Inside the product is removed so it isn't said twice. docs/CASE-STUDY-PROFIT-FIRST-STORY.md updated. No code changed.
