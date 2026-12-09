@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.62 · 9 Dec 2026
+
+Profit First v9, Web and mobile apps (208:29): the before and after card (199:43) is simplified from a slope chart plus two side stats into four equal columns under "Early results", each a Stat/56 Navy number, one line on what it measures and one Steel context line: 15% of new mobile accounts connected a bank (up from 2.4%), 65% completed the core task, splitting income (up from 27%), 71% less time to finish onboarding (median, 21 to 6 minutes), 68% fewer failed bank connections (per successful connection). Card 290px, section 1,394px. Figures still need client sign-off (docs/OPEN-ITEMS.md). No code changed.
+
 ## 2.2.61 · 9 Dec 2026
 
 Profit First v9: audit notes rewritten as strategic, high impact findings from the case study source instead of single element issues; pins moved to match. Website audit (208:2), first screen: it never explained what the app does; nothing linked the book's method to the app; free depended on new bank accounts, left in the fine print. Heatmap caption: "The explanation came only after most visitors had already left." App audit (208:14), web onboarding: steps followed the system, not the owner's goal; people ended on a dashboard with no clear next step; the partner bank was an add-on to unlock later. Mobile: account and business questions before any value; sign up worldwide but bank features US only; moving money manual by default though the book promises automation. Dashboard caption: "Profit, the core number, sat below income and a card offer." No code changed.
