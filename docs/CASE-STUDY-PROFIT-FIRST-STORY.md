@@ -86,12 +86,15 @@ Modeled on the user's reference of 9 Dec 2026: a tag row, then one card with Abo
 - **Source line:** website and product analytics (February to May 2026), 875 support tickets. [confirm client sign-off to publish these figures]
 - No images and no intro here. The audit artifacts (old homepage, heatmap, funnel) appear in the decisions as the "before". The fuller detail (85% saw only the homepage, the 15 step onboarding with the bank at step 12) is in the decisions and the source.
 
-### 4. How we worked
+### 4. How we worked (four phases with big screenshots)
 - **Eyebrow:** How we worked
 - **Heading:** Four phases, one metric: activation
 - **The metric agreed first:** activation, a new account running its first income split.
-- **Phases:** 1 Discovery and audit: book, website and app, side by side (website and product analytics, 875 support tickets, competitors, and the book read in full). 2 Website: explain the method, then the app, a new story in the order a reader asks (the problem, proof, the product, then the price), designed, built and live. 3 App: designed in batches, activation first (onboarding, then structure, then income splits and bank connection, then every other module, in the mobile app, web app and mobile web). 4 System and growth: a design system across about 400 screens, QA of the build, then conversion optimization and marketing design.
-- **Visual:** numbered phases with process icons. No screens (LLM.md 13.6).
+- **Layout:** a 2×2 grid. Each phase has a large screenshot (half the content width, about 576×420) with its label, title and one line below. The user asked for screenshots here (9 Dec), an exception to LLM.md 13.6 (no mockups in process). Each shot is wider than the decisions' before and after, so they don't repeat.
+  1. *Discovery and audit · Book, website and app, side by side.* Website and product analytics, 875 support tickets, competitors, and the book read in full. (Screenshot: the audit boards, heatmaps, the issue register and the funnel.)
+  2. *Website · Explain the method, then the app.* A new story in the order a reader asks: the problem, proof, the product, then the price. Designed, built and live. (Screenshot: the new website, full homepage.)
+  3. *App · Designed in batches, activation first.* Onboarding, then structure, then income splits and bank connection, then every other module, in the mobile app and web app. (Screenshot: the app on phone and desktop, onboarding, home and income split.)
+  4. *Design system · One scalable system for all three.* A design system that binds the website, web app and mobile app: about 83 components and 108 text styles, in light and dark themes. (Screenshot: tokens and components shared by the website, web app and mobile app.)
 
 ### 5. Three decisions
 - **Eyebrow:** What we did
@@ -104,8 +107,8 @@ Modeled on the user's reference of 9 Dec 2026: a tag row, then one card with Abo
 - **Eyebrow:** Inside the product
 - **Heading:** What owners see now
 - **Four screens, one line each:** Home: income to split and the next split date come first, then how the year is going. Income split: one screen to split income, with current and target percentages explained where they appear. Profit: the quarterly payout is the reward the book promises, so it gets its own moment, not another form. Debt: paying down debt reads as progress, with a debt-free date to aim for and the next payment day.
-- **Design system line:** About 83 components and 108 text styles, in light and dark themes. One system behind about 400 screens in the mobile app, web app and mobile web. The brand colors were rebuilt after we found 15 contrast failures.
-- **Visual:** the four web screens (tabs or a 2×2), then the design system specimen.
+- The design system moved to How we worked, phase 4, so it is not said twice.
+- **Visual:** the four web screens (tabs or a 2×2).
 
 ### 7. Results
 - **Eyebrow:** Results

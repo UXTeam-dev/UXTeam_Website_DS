@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.29 · 9 Dec 2026
+
+Profit First content wireframe v6: How we worked (170:2) is a 2×2 grid of the four phases, each with a large screenshot (the audit boards, the new website, the app on phone and desktop, the design system), at the user's request. Phase 4 is now the design system: "One scalable system for all three", binding the website, web app and mobile app (83 components, 108 text styles, light and dark themes). The design system block at the end of Inside the product is removed so it isn't said twice. docs/CASE-STUDY-PROFIT-FIRST-STORY.md updated. No code changed.
+
 ## 2.2.28 · 9 Dec 2026
 
 Profit First content wireframe v6, What we found (162:2): the heading was vague ("The book sent readers. The website and the app lost them."), so it now says where readers went and what they missed: "Every week, the book sent readers to the website. Few ever reached the key feature." Two lines at 1440, one sentence each. No code changed.
