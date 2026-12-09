@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.69 · 9 Dec 2026
+
+Profit First v9, Website (208:26): the before and after plates use dark gradients. Before (195:180) is Plate/Plum with its glows, after (195:189) is Plate/Midnight teal with its glows, and the Before and After labels (195:188, 195:197) are White so they stay readable. Nothing else changed. No code changed.
+
 ## 2.2.68 · 9 Dec 2026
 
 Profit First v9, Website (208:26): the before and after plates (195:180, 195:189) now show long, full page homepages instead of the first screen. Before (195:187) is the old homepage from the Website Audit deck's desktop capture (21:75), hero through "Who is the Profit First App for". After (195:196) is the new homepage stacked from the asset library sections (50:42 onward, hero through "The quiet tricks", book section left out), both 1200px wide and cropped to the same length. Browsers 524x2,395, plates 588x2,517, rows below moved down 2,114px, section 4,019px. Nothing else changed. No code changed.
