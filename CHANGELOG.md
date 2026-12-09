@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.57 · 9 Dec 2026
+
+Profit First v9, Website audit (208:2): "Where visits went" (242:2) redrawn from bars to nested circles sized by area, all on one baseline. Every visit is the big circle (Navy 12%), 55% engaged (Navy 25%), 5.5% clicked forward (Navy) and the 0.3% that reached the app is an Aqua dot at the bottom, each with a leader line to its label. New note: "The big circle is every visit. The dot at the bottom is everyone who reached the app." Card 420px, section 2,011px. No code changed.
+
 ## 2.2.56 · 9 Dec 2026
 
 Profit First v9: a chart in each audit, in percentages only (no counts). Website audit (208:2): new full width card "Where visits went" (242:2) under the first screen card, horizontal bars for landed on the homepage 100%, engaged with it 55%, clicked forward 5.5% (Navy) and reached the app 0.3% (7 of about 2,500 sessions, rounded), with the note "Half of visits engaged with the homepage. Almost none made it to the app." Section 1,931px. App audit (208:14): new first card "Where signups went" (242:44), columns for signed up 100%, picked a plan 60%, finished onboarding 34%, connected a bank 13% (Navy), first allocation 8%, active at 30 days 4% and at 90 days 2%, from the App Audit deck's company stages (158:433), with the note "Most signups never connected a bank, the one step that made people stay." Section 2,551px. Needs client sign-off. No code changed.
