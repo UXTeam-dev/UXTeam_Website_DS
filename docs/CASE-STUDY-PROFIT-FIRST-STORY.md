@@ -87,6 +87,7 @@ Two designs of this exact flow and copy, on Figma page "Profit First · 2 design
   - 03 App: about 400 screens, 20 modules, 15 to 4 onboarding steps; web home and three phones, module chips.
   - 04 Gamification: the 8 segment score ring, momentum and overall score, seven stage medals (wood to diamond), the Master seal that can be lost; stages, badge vault and badge earned screens. Medals are labeled Stage 1 to 7 until the image to material mapping is confirmed.
   - Design system follows directly. Results adds a slope chart (task completion 27 to 65%, activation 7.7 to 30%, mobile bank connection 2.4 to 15%, activation in navy) and a 30% activation ring (16 of 53).
+- **v9, 195:2** ("Keep it simple. Not too much stuff together."). Rule: one visual and at most two facts per block. Audit: heatmap and issue register, 66 issues and 875 tickets. Website: before and after only. App: one plate of web and mobile screens, 20 modules and 15 to 4 steps. Gamification: the medal row only, 7 medals and 1 Master seal. Results: the slope chart beside two numbers (−71% onboarding time, −68% failed bank connections); the 4x and 2.4x cards and the ring are cut as repeats.
 
 ## Content brief
 

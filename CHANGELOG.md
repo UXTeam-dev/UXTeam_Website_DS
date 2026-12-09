@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.37 · 9 Dec 2026
+
+Profit First visual design v9, "Design A · v9 simple" (195:2), a copy of v8 with less on screen at once. What we delivered (195:122) keeps the four chapters but each now has one visual and at most two facts: Audit shows the heatmap and issue register only (the book vs the app card and the 15 mechanics fact are gone); Website is the before and after only (the four homepage tiles and the before and after text facts are gone); App drops the module chips; Gamification is the medal row only (phones, score card and captions gone) with a shorter title and paragraph and two facts. Results (195:421) is the slope chart plus the two numbers it does not show (onboarding time −71%, failed bank connections −68%); the 4x and 2.4x cards and the ring are gone because the chart and hero already carry them. Section 4,346px (was 5,326) and 1,092px (was 1,364). No code changed.
+
 ## 2.2.36 · 9 Dec 2026
 
 Profit First visual design v8, "Design A · v8 detailed deliverables" (190:2), a copy of the user's working copy 181:125 so their edits stay intact. What we found (190:77) swaps the rejected horizontal funnel for vertical bars in the style of the user's reference: where 1,310 new accounts went (100%, 60% chose a plan, 13% connected a bank, 8% ran a first income split, 2% still active at 90 days), one grey with the bank step in navy and a callout. What we delivered (190:139) is four detailed chapters in order: 01 Audit (66 issues, 875 tickets, 15 book mechanics, heatmap, issue register, the book vs the app), 02 Website (before and after, four new homepage sections), 03 App (about 400 screens, 20 modules, 15 to 4 onboarding steps), 04 Gamification (the score, seven stage medals from wood to diamond, the Master seal, stages, badge vault and badge earned screens). Design system (190:259) moves directly after it. Results (190:322) adds a before and after slope chart (task completion 27% to 65%, activation 7.7% to 30%, mobile bank connection 2.4% to 15%) and a 30% activation ring. The rejected funnel is still in 181:200. No code changed.
