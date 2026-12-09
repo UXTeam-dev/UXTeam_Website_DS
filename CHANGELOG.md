@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.56 · 9 Dec 2026
+
+Profit First v9: a chart in each audit, in percentages only (no counts). Website audit (208:2): new full width card "Where visits went" (242:2) under the first screen card, horizontal bars for landed on the homepage 100%, engaged with it 55%, clicked forward 5.5% (Navy) and reached the app 0.3% (7 of about 2,500 sessions, rounded), with the note "Half of visits engaged with the homepage. Almost none made it to the app." Section 1,931px. App audit (208:14): new first card "Where signups went" (242:44), columns for signed up 100%, picked a plan 60%, finished onboarding 34%, connected a bank 13% (Navy), first allocation 8%, active at 30 days 4% and at 90 days 2%, from the App Audit deck's company stages (158:433), with the note "Most signups never connected a bank, the one step that made people stay." Section 2,551px. Needs client sign-off. No code changed.
+
 ## 2.2.55 · 9 Dec 2026
 
 Profit First v9, App audit (208:14) rebuilt in the website audit pattern with one more row. Row 1: the old web onboarding in a browser frame, cropped to the stepper, welcome card and bank banner, with three Navy pins on element edges and notes under "Web onboarding". Row 2: notes under "Mobile app" beside three device frames (white, 28px radius, soft shadow) on a Mist panel: signup, business details and the mobile dashboard. Row 3: the old web dashboard bleeding off a Mist panel with the debit card banner outlined, and the 15 step onboarding drawn as a 5 by 3 grid with step 12, "The bank choice, marked optional", highlighted. Removed the unsupported "Most new accounts stopped here" label. Screens are the App Audit deck's original images (158:683, 158:733, 158:1072, 158:750, 158:1031), not 1x renders. Section 2,107px. Needs client sign-off. No code changed.
