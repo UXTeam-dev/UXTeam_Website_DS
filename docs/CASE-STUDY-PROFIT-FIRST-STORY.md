@@ -27,7 +27,7 @@ Proof: 4x activation (7.7% to 30%), 2.4x core task completion, −71% onboarding
 
 1. Profit First App's activation rate went up 4x after we rebuilt the website and the app around one moment.
 2. Who they are, what they wanted, what we did, and the two outcomes that matter most.
-3. The book sent readers. The website didn't explain the app, and the app didn't lead to the first step. 86% of cancellations were trials that ran out before owners connected a bank.
+3. The book sent readers. The website didn't explain the app, and the app didn't lead to the first step. 86% of cancellations were free trials that ended before owners connected a bank.
 4. We fixed the story first, then the app in batches, testing against the metric.
 5. Three decisions: sell the method, make connecting a bank the main event, answer "is this working?" on the home screen.
 6. What owners see now, on one design system.
@@ -55,7 +55,7 @@ Three High sections after the hero (3, 5, 7). The calm process section (4) sits 
 ### 1. Hero
 - **Eyebrow:** Success story · Fintech
 - **H1:** How UXTeam helped Profit First App 4x activation rates
-- **Sub:** A website and platform UX overhaul, built on an audit of real behavior and designed around one moment: a new user's first income split.
+- **Sub:** A website and platform UX overhaul, built on an audit of real behavior and designed around one moment: a new owner's first income split.
 - **Visual:** a large image or video of the new website and the app home together, whole screens, nothing cropped. The hero ends here; the numbers move to the overview.
 
 ### 2. Project overview (after the hero image or video)
@@ -66,12 +66,13 @@ Modeled on the user's reference of 9 Dec 2026: a tag row, then one card with Abo
   - Result: Activation · Onboarding
   - Stage: [confirm company stage]
   - Each tag links to its service or industry page with an arrow, once those pages exist. Until then, tags without arrows.
-- **Card, left:** heading "About the project". Bottom left, in place of the reference's awards: eyebrow "The brief, in their words", the line "We need the signups and the cancellations to diverge." and "Jason Petro, co-founder, on the discovery call". No awards: this project has none to claim.
+- **Card, left:** heading "About the project". The brief quote was removed by the user (9 Dec); the card keeps the heading only.
+- Removed: the brief quote that sat bottom left ("We need the signups and the cancellations to diverge.", Jason Petro, co-founder). No awards either: this project has none to claim.
 - **Card, right (two short paragraphs):**
   1. Profit First App is the official app of Mike Michalowicz's bestselling book Profit First, a cash management method for small business owners. The app was meant to be the next step after the book. For most readers who signed up, it wasn't.
   2. Over seven months, still ongoing, we audited the website and the app, redesigned and built the website, designed about 400 screens across the web and mobile apps for Profit First's developers to build, and created the design system behind them.
 - **Size:** compact, about 870px at 1440 wide. Heading at Heading 2, body at 18, numbers at Stat/84, card padding 40. The brief quote sits right under the heading.
-- **Two outcome cards (number, then a label that credits our work, then where it went from and to):** "4x", Activation for new web accounts after our redesign, From 7.7% to 30%, eight weeks after launch · "−71%", Onboarding time after we rebuilt the app's setup, Median, from 21 minutes to 6 minutes.
+- **Two outcome cards (number, then a label that credits our work, then where it went from and to):** "4x", Activation rate for new web accounts, after our redesign, Accounts that ran a first income split: from 7.7% to 30%, eight weeks after launch · "−71%", Onboarding time, after we cut setup from 15 steps to four, Median, from 21 minutes to 6 minutes.
 - Cut: the at a glance strip and the brief section (folded in here), the photo, the deposit split demo and the formula.
 
 ### 3. What we found (minimal: three numbers, then the turn)
@@ -80,30 +81,30 @@ Modeled on the user's reference of 9 Dec 2026: a tag row, then one card with Abo
 - **Three steps, left to right with arrows, a number and one line each:**
   1. *The book.* **2,000** copies of the book sold each week, with a QR code to the website.
   2. *The website.* **7 in 2,500** website sessions reached the app.
-  3. *The app.* **8%** of new signups reached their first allocation.
-- **The turn (one sentence):** 86% of cancellations were trials that ran out before owners connected a bank. That became the moment we designed for.
-- **Source line:** GA4 (February to May 2026), product analytics, 875 support tickets. [confirm client sign-off to publish these figures]
+  3. *The app.* **8%** of new accounts ran a first income split.
+- **The turn (one sentence):** 86% of cancellations were free trials that ended before owners connected a bank. That became the moment we designed for.
+- **Source line:** website and product analytics (February to May 2026), 875 support tickets. [confirm client sign-off to publish these figures]
 - No images and no intro here. The audit artifacts (old homepage, heatmap, funnel) appear in the decisions as the "before". The fuller detail (85% saw only the homepage, the 15 step onboarding with the bank at step 12) is in the decisions and the source.
 
 ### 4. How we worked
 - **Eyebrow:** How we worked
-- **Heading:** Seven months, one metric, four phases
-- **The metric agreed first:** first allocation completion, which is how we measure activation.
-- **Phases:** 1 Discovery and audit: book, website and app, side by side (GA4, product analytics, 875 support tickets, competitors, and the book read in full). 2 Website: belief before software, a new story in the order a reader asks (the problem, proof, the product, then the price), designed, built and live. 3 App: designed in batches, activation first (onboarding, then structure, then allocation and bank linking, then every other module, on mobile, web and responsive web). 4 System and growth: a design system across about 400 screens, QA of the build, then conversion optimization and marketing design.
+- **Heading:** Four phases, one metric: activation
+- **The metric agreed first:** activation, a new account running its first income split.
+- **Phases:** 1 Discovery and audit: book, website and app, side by side (website and product analytics, 875 support tickets, competitors, and the book read in full). 2 Website: explain the method, then the app, a new story in the order a reader asks (the problem, proof, the product, then the price), designed, built and live. 3 App: designed in batches, activation first (onboarding, then structure, then income splits and bank connection, then every other module, in the mobile app, web app and mobile web). 4 System and growth: a design system across about 400 screens, QA of the build, then conversion optimization and marketing design.
 - **Visual:** numbered phases with process icons. No screens (LLM.md 13.6).
 
 ### 5. Three decisions
 - **Eyebrow:** What we did
 - **Heading:** Three decisions, each judged by activation
 - **Chapter 01 · Website.** *We sold the method, not the author.* The old homepage led with "the official app" and four price tiers, with the free plan's bank condition in fine print. The new one follows a reader's questions in order: the problem, proof, the product, then the price, with the free plan in the hero. Measured by: visit-to-signup rate. Visual: before and after homepage.
-- **Chapter 02 · App onboarding.** *We made connecting a bank the main event.* Onboarding ran 15 steps and offered the bank connection at step 12, as an option. Now one question, annual revenue, shows a personal plan with real dollar amounts, signing up saves that plan, and four steps lead to connecting a bank and running the first allocation. Measured by: bank connection rate, activation rate. Visual: the four onboarding screens.
-- **Chapter 03 · App home.** *We answered "is this working?" on the home screen.* The app opened on an AI chat instead of a task, the jar graphics could fill to 520%, and the score owners love most had no real place. The new home leads with income waiting to be split, the next Allocation Day and the score, in plain words. Measured by: 90-day retention, trial-to-paid rate. Visual: before and after home screen.
+- **Chapter 02 · App onboarding.** *We made connecting a bank the main event.* Onboarding ran 15 steps and offered the bank connection at step 12, as an option. Now one question, annual revenue, shows a personal plan with real dollar amounts, signing up saves that plan, and four steps lead to connecting a bank and running a first income split. Measured by: bank connection rate, activation rate. Visual: the four onboarding screens.
+- **Chapter 03 · App home.** *We answered "is this working?" on the home screen.* The app opened on an AI chat instead of a task, the jar graphics could fill to 520%, and the score owners love most had no real place. The new home leads with income waiting to be split, the next split date and the score, in plain words. Measured by: 90-day retention, trial-to-paid rate. Visual: before and after home screen.
 
 ### 6. Inside the product
 - **Eyebrow:** Inside the product
 - **Heading:** What owners see now
 - **Four screens, one line each:** Home: income to split and the next split date come first, then how the year is going. Income split: one screen to split income, with current and target percentages explained where they appear. Profit: the quarterly payout is the reward the book promises, so it gets its own moment, not another form. Debt: paying down debt reads as progress, with a debt-free date to aim for and the next payment day.
-- **Design system line:** About 83 components and 108 text styles, in light and dark themes. One system behind about 400 screens on mobile, web and responsive web. The brand colors were rebuilt after we found 15 contrast failures.
+- **Design system line:** About 83 components and 108 text styles, in light and dark themes. One system behind about 400 screens in the mobile app, web app and mobile web. The brand colors were rebuilt after we found 15 contrast failures.
 - **Visual:** the four web screens (tabs or a 2×2), then the design system specimen.
 
 ### 7. Results
@@ -112,12 +113,34 @@ Modeled on the user's reference of 9 Dec 2026: a tag row, then one card with Abo
 - **Numbers (4):** 4x activation rate, new web accounts (7.7% to 30%; 7 of 91 from April to June 2026, then 16 of 53) · 2.4x core task completion (27% to 65%) · −71% median onboarding time (21 min to 6 min) · −68% bank connection failures per success (0.73 to 0.23)
 - **The problems the audit named, before and after:** bank connection rate for new mobile users 2.4% to 15% · support tickets from people trying to cancel 334 to self serve · Settings as a destination, #1 screen to 8th
 - **Live:** website, web app and mobile app. **Fixed:** cancelling takes a minute in the app, not a ticket.
-- **Note:** Product analytics for the 30 days to 8 December 2026, against the audit's analytics and tickets. Eight weeks and small samples, so read these as direction, not proof. [confirm client sign-off to publish these figures]
+- **Note:** Product analytics for the 30 days to 8 December 2026, against the audit's analytics and tickets. Eight weeks and small samples, so read these as direction, not proof. Activation means a new account ran its first income split. [confirm client sign-off to publish these figures]
 
 ### 8. In their words
 - **Eyebrow:** In their words
 - **Quote:** [confirm client quote: 40 words or fewer on working with UXTeam]
 - **Name:** [confirm name], [confirm role], Profit First App
+
+## Words we use
+
+One word per idea, so a reader who never read the book follows every number. Use these in the wireframe, the design and the coded page.
+
+| Say | Meaning | Don't say |
+|---|---|---|
+| income split, first income split | Splitting a deposit across the five accounts; the app's key action | allocation, first allocation, Allocation Day (app jargon; say "split date") |
+| activation, activation rate | A new account running its first income split; the share that does. Defined once in the results caveat and in the 4x card | activation without the definition |
+| owners | Small business owners using the app | users, customers |
+| readers | People who bought the book, before they sign up | leads, visitors (except for website analytics) |
+| new accounts, new web accounts | Accounts created in the period; "web" when the figure is web only | signups, registrants, new users |
+| connect a bank, bank connection rate | Linking a bank account to the app | bank linking, Plaid |
+| onboarding | The setup steps from signup to the first income split | setup and onboarding mixed in one line |
+| free trial | The 30 day trial | trial on its own |
+| mobile app, web app, mobile web | The three surfaces | responsive web |
+| website and product analytics | The data sources | GA4, Ripple |
+| task completion, splitting income | The usability test task | core task completion |
+| failed bank connections per successful one | Connection reliability | bank connection failures per success |
+| Settings' rank among the most opened screens | Owners hunting for answers | Settings as a destination |
+
+Headline caveat: the H1 says "4x activation rates". Activation is one rate, so "4x its activation rate" or "4x activation" is more accurate. [confirm H1 wording]
 
 ## Section brainstorms (4A)
 
