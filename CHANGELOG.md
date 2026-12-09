@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.61 · 9 Dec 2026
+
+Profit First v9: audit notes rewritten as strategic, high impact findings from the case study source instead of single element issues; pins moved to match. Website audit (208:2), first screen: it never explained what the app does; nothing linked the book's method to the app; free depended on new bank accounts, left in the fine print. Heatmap caption: "The explanation came only after most visitors had already left." App audit (208:14), web onboarding: steps followed the system, not the owner's goal; people ended on a dashboard with no clear next step; the partner bank was an add-on to unlock later. Mobile: account and business questions before any value; sign up worldwide but bank features US only; moving money manual by default though the book promises automation. Dashboard caption: "Profit, the core number, sat below income and a card offer." No code changed.
+
 ## 2.2.60 · 9 Dec 2026
 
 Profit First v9, Website audit, "Where visits went" (242:2): back to light, on a warm neutral card (Peach 20%). Circles: every visit White, engaged Peach, clicked forward Navy, reached the app an Aqua dot with a White ring. Text back to Steel, Charcoal and Navy. No code changed.
