@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.72 · 9 Dec 2026
+
+- Profit First, "Design A · v10 black and white" (290:2, note above it): a copy of v9 with the same content in alternating black (Ink) and white sections, after concept 85:2, with one interaction per section: a scroll sticker in the hero, a draggable fanned photo stack, What we found as an open number track with a scroll progress rail, a fold handle on the heatmap, Three decisions as tabs with one image at a time, the homepage before and after as a wipe slider, the web app before and after as a toggled card stack, module plates in two drifting rows with arrows, flip cards for the four principles, a theme switch on the tokens card, and Results as typographic rows that count up. Added paint style UXTeam/Color/Tints/White 60% for secondary text on black.
+
 ## 2.2.71 · 9 Dec 2026
 
 - Profit First v9, Web and mobile apps (208:29): removed the descriptions from the eleven module plates so they match the website plates (title, then the screen), moved each screen up and restacked the rows.
