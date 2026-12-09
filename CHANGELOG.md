@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.55 · 9 Dec 2026
+
+Profit First v9, App audit (208:14) rebuilt in the website audit pattern with one more row. Row 1: the old web onboarding in a browser frame, cropped to the stepper, welcome card and bank banner, with three Navy pins on element edges and notes under "Web onboarding". Row 2: notes under "Mobile app" beside three device frames (white, 28px radius, soft shadow) on a Mist panel: signup, business details and the mobile dashboard. Row 3: the old web dashboard bleeding off a Mist panel with the debit card banner outlined, and the 15 step onboarding drawn as a 5 by 3 grid with step 12, "The bank choice, marked optional", highlighted. Removed the unsupported "Most new accounts stopped here" label. Screens are the App Audit deck's original images (158:683, 158:733, 158:1072, 158:750, 158:1031), not 1x renders. Section 2,107px. Needs client sign-off. No code changed.
+
 ## 2.2.54 · 9 Dec 2026
 
 Profit First v9, Website audit (208:2): removed the book image (not cleared for use). The top card is now the old homepage in a 760px browser frame with its three Navy pins, and the matching notes stacked beside it under "The first screen" (Body/18). Card 460px, section 1,567px. No code changed.
