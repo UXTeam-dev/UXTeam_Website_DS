@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.65 · 9 Dec 2026
+
+Profit First v9, 7 Three decisions (195:363, the user's section): added the section header the other sections use, the "Three decisions" eyebrow with its Sky underline and the heading "Three decisions that shaped the redesign" (cloned from 208:30, 208:31 and 195:212). The user's content (195:364) is untouched, moved down to y 400. Section 2,316px. No code changed.
+
 ## 2.2.64 · 9 Dec 2026
 
 Profit First v9, Website (208:26): the Before and After plates (195:180, 195:189) get a one line title like the other plates. Before: "The old homepage sold the author and the word official, not what the app does." After: "The new homepage leads with what the app does, with the free plan in the hero." Plates trimmed to 403px so the browsers bleed; section 2,339px. No code changed.
