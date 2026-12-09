@@ -27,7 +27,7 @@ Proof: 4x activation (7.7% to 30%), 2.4x core task completion, −71% onboarding
 
 1. Profit First App's activation rate went up 4x after we rebuilt the website and the app around one moment.
 2. Who they are, what they wanted, what we did, and the two outcomes that matter most.
-3. The book sent readers. The website didn't explain the app, and the app didn't lead to the first step. 86% of cancellations were free trials that ended before owners connected a bank.
+3. Every week the book sent readers to the website; few ever reached the key feature. The website didn't explain the app, and the app didn't lead to the first step. 86% of cancellations were free trials that ended before owners connected a bank.
 4. We fixed the story first, then the app in batches, testing against the metric.
 5. Three decisions: sell the method, make connecting a bank the main event, answer "is this working?" on the home screen.
 6. What owners see now, on one design system.
@@ -77,7 +77,7 @@ Modeled on the user's reference of 9 Dec 2026: a tag row, then one card with Abo
 
 ### 3. What we found (minimal: three numbers, then the turn)
 - **Eyebrow:** What we found
-- **Heading:** The book sent readers. The website and the app lost them.
+- **Heading (two lines):** Every week, the book sent readers to the website. / Few ever reached the key feature.
 - **Three steps, left to right with arrows, a number and one line each:**
   1. *The book.* **2,000** copies of the book sold each week, with a QR code to the website.
   2. *The website.* **7 in 2,500** website sessions reached the app.

@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.28 · 9 Dec 2026
+
+Profit First content wireframe v6, What we found (162:2): the heading was vague ("The book sent readers. The website and the app lost them."), so it now says where readers went and what they missed: "Every week, the book sent readers to the website. Few ever reached the key feature." Two lines at 1440, one sentence each. No code changed.
+
 ## 2.2.27 · 9 Dec 2026
 
 Profit First content wireframe v6, What we found (162:2): the app step now reads "8% of app users used the key feature", in the user's words. The story doc's line and glossary note the wording. No code changed.
