@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.20 · 9 Dec 2026
+
+Profit First content wireframe v6 (153:3), from the user's reference: the hero now ends on a large image or video with no number chips, and a new project overview follows it. The overview has a tag row (industry, services, result, stage, with arrow links once those pages exist), then a white card with "About the project" on the left, three paragraphs on the right and the brief quote in place of the reference's awards, then two large outcome cards (4x activation, −71% onboarding time). It replaces the at a glance strip and the brief section, so the page has nine sections. Services use the brand guide's names; the company stage is a [confirm] placeholder. docs/CASE-STUDY-PROFIT-FIRST-STORY.md updated. No code changed.
+
 ## 2.2.19 · 9 Dec 2026
 
 Profit First story rethought before any more design. v4 and v5 opened on the bank connection drop-off, which is one finding, not the story. The new arc goes wide before narrow: the result, the client and their goal, the one metric we agreed, what the audit found (the drop-off is finding 2 of 4), how we worked, three decisions each judged by activation, the product, results and the quote. New docs/CASE-STUDY-PROFIT-FIRST-STORY.md holds the strategy and section by section content (weights, jobs, beliefs, copy and visuals). A grey-box content wireframe with real copy and a notes column is on the new Figma page "Profit First · content wireframe v6" (153:2, frame 153:3). The process has four steps; the "Next" step was dropped, as "what's next" was removed earlier. docs/FIGMA-MAP.md updated. No code changed.
