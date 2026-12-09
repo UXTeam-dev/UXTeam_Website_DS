@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.43 · 9 Dec 2026
+
+Profit First v9 (195:2) as a story: replaced What we delivered with story sections (website audit, app audit, the website, web and mobile apps, gamification), used big audit visuals instead of slide images, turned the What we found chart into a horizontal funnel, renumbered the sections and made the backgrounds alternate. Audit visuals: Website Audit 142:66, 141:716, 142:274, 201:271; App Audit 158:433, 158:750, 158:505, 158:683 (need client sign-off). Updated docs/FIGMA-MAP.md and docs/CASE-STUDY-PROFIT-FIRST-STORY.md. No code changed.
+
 ## 2.2.42 · 9 Dec 2026
 
 Profit First v9, What we found (195:77) as a chart. The four cards become a "Lead generation worked" tag with the line "The book sold 2,000 copies a week, each with a QR code to the website", then a 100% stacked bar chart on one 0 to 100% scale, one row per break, each with its own base named under the label: the website (of homepage visits, 5.5% signed up, 94.5% didn't), onboarding (of new accounts, 13% connected a bank, 87% never did) and the first 90 days (of new accounts, 2% still active, 98% gone). Made it through in Navy, lost in Peach, with a legend, a direct label on each navy segment and the lost share as a big number on the right. The 86% cancellations line and sources stay. Section 1,078px. No code changed.
