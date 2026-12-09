@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.50 · 9 Dec 2026
+
+Profit First v9, Website audit (208:2): added one intro line on what we studied (90 days of visits, February to May 2026, desktop and mobile heatmaps, user paths, four competitors, the homepage element by element) and one big Navy number with a short finding under each visual: 86% never reached the end of the homepage (scroll heatmap), 4 competitors mapped with the old site in unclear and high friction (positioning), 5.5% of visits clicked forward (top clicks), 7 of about 2,500 sessions made it to the app (user paths). Findings sit on one line per row; the top images are 540px tall. All figures from the source. Section 1,800px. No code changed.
+
 ## 2.2.49 · 9 Dec 2026
 
 Profit First, What we found cards (218:2) reversed: the big number is now the share who made it through (5.5% of visits clicked to sign up, 13% of new accounts connected a bank, 2% still active at 90 days) and the caption under the circles is the loss (94.5% never signed up, 87% never connected one, 98% went inactive), with a light legend dot matching the empty circles. No code changed.
