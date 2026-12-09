@@ -39,6 +39,7 @@ Things that are placeholders, pending a decision, or waiting for a file. Remove 
 | Early results rest on three weeks of data and small samples (53 web registrants, 39 new mobile accounts, 3 cancellations). Re-run the PostHog insights after a full billing cycle and in mid-February 2027 for 90-day retention, then update the cards and table | The page says "read these as direction, not proof" |
 | Client quote for the closing "In their words" block: 40 words or fewer on working with UXTeam, with name and role (ask on the KPI call, docs/CASE-STUDY-PLAYBOOK.md section 6) | Visible `[confirm …]` placeholders |
 | Page URL: the page is now a case study (`case-study-profit-first`). Decide the WordPress slug and whether the Work listing calls these case studies or success stories | Named case study in this repo |
+| Profit First facts: the project source is now `knowledge/profit-first-case-study-source.md`. It gives the app launch as 16 Oct 2026 (the coded page says mobile 16 Nov, web 23 Nov) and counts cancellation tickets as 44% of 875 (the coded page shows 334). Confirm both, then update the coded page when it is rebuilt from the approved v6 design | The v6 wireframe follows the source; the coded page is unchanged |
 | `case-study-script.html` is new site script | The developers review it before it goes live |
 
 ## Waiting for files
