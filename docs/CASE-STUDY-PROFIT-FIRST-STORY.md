@@ -81,7 +81,7 @@ Modeled on the user's reference of 9 Dec 2026: a tag row, then one card with Abo
 - **Three steps, left to right with arrows, a number and one line each:**
   1. *The book.* **2,000** copies of the book sold each week, with a QR code to the website.
   2. *The website.* **7 in 2,500** website sessions reached the app.
-  3. *The app.* **8%** of new accounts ran a first income split.
+  3. *The app.* **8%** of app users used the key feature. (User's wording, 9 Dec. The key feature is the income split; the source counts 8% of signups reaching a first allocation.)
 - **The turn (one sentence):** 86% of cancellations were free trials that ended before owners connected a bank. That became the moment we designed for.
 - **Source line:** website and product analytics (February to May 2026), 875 support tickets. [confirm client sign-off to publish these figures]
 - No images and no intro here. The audit artifacts (old homepage, heatmap, funnel) appear in the decisions as the "before". The fuller detail (85% saw only the homepage, the 15 step onboarding with the bank at step 12) is in the decisions and the source.
@@ -128,7 +128,7 @@ One word per idea, so a reader who never read the book follows every number. Use
 |---|---|---|
 | income split, first income split | Splitting a deposit across the five accounts; the app's key action | allocation, first allocation, Allocation Day (app jargon; say "split date") |
 | activation, activation rate | A new account running its first income split; the share that does. Defined once in the results caveat and in the 4x card | activation without the definition |
-| owners | Small business owners using the app | users, customers |
+| owners | Small business owners using the app | users, customers (exception: "app users" in the What we found stat, the user's wording) |
 | readers | People who bought the book, before they sign up | leads, visitors (except for website analytics) |
 | new accounts, new web accounts | Accounts created in the period; "web" when the figure is web only | signups, registrants, new users |
 | connect a bank, bank connection rate | Linking a bank account to the app | bank linking, Plaid |

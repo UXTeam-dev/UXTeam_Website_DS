@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.27 · 9 Dec 2026
+
+Profit First content wireframe v6, What we found (162:2): the app step now reads "8% of app users used the key feature", in the user's words. The story doc's line and glossary note the wording. No code changed.
+
 ## 2.2.26 · 9 Dec 2026
 
 Profit First content wireframe v6: terminology pass. One word per idea across every section: "income split" replaces "allocation", "first allocation" and "Allocation Day" (now "split date"); activation is defined once as a new account running its first income split (results caveat and the 4x card); "owners", "readers" and "new accounts" replace users, signups and registrants; "mobile app, web app and mobile web" replaces responsive web; "website and product analytics" replaces GA4. Jargon labels in the results are plain now (task completion, failed bank connections per successful one, Settings' rank among the most opened screens). How we worked is "Four phases, one metric: activation" and phase 2 is "Explain the method, then the app." A "Words we use" glossary is in docs/CASE-STUDY-PROFIT-FIRST-STORY.md. The H1's "4x activation rates" is flagged, not changed. No code changed.
