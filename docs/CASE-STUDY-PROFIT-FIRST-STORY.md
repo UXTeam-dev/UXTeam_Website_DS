@@ -81,6 +81,12 @@ Two designs of this exact flow and copy, on Figma page "Profit First · 2 design
 - **Design B · Bold contrast (183:197).** Dark bands for the hero, What we found, Inside the product and Results; huge Besley numbers; a centered hero with screens bleeding off the fold; the deliverables as a bento of deep plates with text inside; full-bleed strips under each decision. About 15,800px. Risk: decision 03's indigo strip runs straight into the dark product section; add a white gap or make that strip light.
 - **Shared placeholders:** the client photo and quote, company stage, and client sign-off on every figure.
 - **The user's working copy, 181:125** (Design A, edited by the user: staggered decisions, "A brand that scales without breaking"). What we found there has a two-panel funnel under the three numbers: website as a share of sessions (100%, 55.4%, 5.5%, 0.3%) and app as a share of new accounts (100%, about 13%, 8%, about 2%). Source: the audit section of `knowledge/profit-first-case-study-source.md` (GA4 and product analytics, February to May 2026).
+- **v8, 190:2** (copy of 181:125, the user's edits kept). The horizontal funnel was rejected ("looks bad"), so What we found uses vertical bars like the user's reference: where 1,310 new accounts went (100, 60, 13, 8, 2%), grey bars with the bank step in navy and a callout "13% · 170 of 1,310". What we delivered is four chapters in reading order, each a rule, label, title, paragraph and facts on the right, then a plate:
+  - 01 Audit: 66 issues (34 universal, 17 web, 15 mobile), 875 tickets, 15 book mechanics; heatmap, issue register, the book vs the app.
+  - 02 Website: before and after plates, then four new homepage sections (method, formula, calculator, free plan up front).
+  - 03 App: about 400 screens, 20 modules, 15 to 4 onboarding steps; web home and three phones, module chips.
+  - 04 Gamification: the 8 segment score ring, momentum and overall score, seven stage medals (wood to diamond), the Master seal that can be lost; stages, badge vault and badge earned screens. Medals are labeled Stage 1 to 7 until the image to material mapping is confirmed.
+  - Design system follows directly. Results adds a slope chart (task completion 27 to 65%, activation 7.7 to 30%, mobile bank connection 2.4 to 15%, activation in navy) and a 30% activation ring (16 of 53).
 
 ## Content brief
 

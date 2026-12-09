@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.36 · 9 Dec 2026
+
+Profit First visual design v8, "Design A · v8 detailed deliverables" (190:2), a copy of the user's working copy 181:125 so their edits stay intact. What we found (190:77) swaps the rejected horizontal funnel for vertical bars in the style of the user's reference: where 1,310 new accounts went (100%, 60% chose a plan, 13% connected a bank, 8% ran a first income split, 2% still active at 90 days), one grey with the bank step in navy and a callout. What we delivered (190:139) is four detailed chapters in order: 01 Audit (66 issues, 875 tickets, 15 book mechanics, heatmap, issue register, the book vs the app), 02 Website (before and after, four new homepage sections), 03 App (about 400 screens, 20 modules, 15 to 4 onboarding steps), 04 Gamification (the score, seven stage medals from wood to diamond, the Master seal, stages, badge vault and badge earned screens). Design system (190:259) moves directly after it. Results (190:322) adds a before and after slope chart (task completion 27% to 65%, activation 7.7% to 30%, mobile bank connection 2.4% to 15%) and a 30% activation ring. The rejected funnel is still in 181:200. No code changed.
+
 ## 2.2.35 · 9 Dec 2026
 
 Profit First visual design, the user's working copy of Design A (181:125): What we found (181:200) gets a funnel (181:200 › "Funnel · website and app") under the three journey numbers. Two panels with the same bar style: on the website as a share of sessions (100%, 55.4% engaged with the homepage, 5.5% clicked past it, 0.3% or 7 of about 2,500 reached the app) and in the app as a share of new accounts (100%, about 13% connected a bank, 8% ran a first income split, about 2% still active at 90 days). One brand color on white tracks, a value on each row, figures from the project source's audit section. The turn and sources move below it. No code changed.
