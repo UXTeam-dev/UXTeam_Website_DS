@@ -21,7 +21,7 @@ Proof: 4x activation (7.7% to 30%), 2.4x core task completion, −71% onboarding
 **Objections to answer**
 1. "These are early numbers." Answered in the results: three weeks, small samples, read as direction.
 2. "Did they just make it look better?" Answered by the decision trail: each chapter is a call with its reason.
-3. "Is this like my product?" Answered in the project overview: the tag row (industry, services, result, stage) and the last paragraph of About the project, which names who the case study is for.
+3. "Is this like my product?" Answered in the project overview's tag row (industry, services, result, stage).
 
 ## The story in one line per section (the skim test)
 
@@ -67,11 +67,11 @@ Modeled on the user's reference of 9 Dec 2026: a tag row, then one card with Abo
   - Stage: [confirm company stage]
   - Each tag links to its service or industry page with an arrow, once those pages exist. Until then, tags without arrows.
 - **Card, left:** heading "About the project". Bottom left, in place of the reference's awards: eyebrow "The brief, in their words", the line "We need the signups and the cancellations to diverge." and "Profit First team, discovery call". No awards: this project has none to claim.
-- **Card, right (three paragraphs):**
-  1. Profit First App is the companion app to Profit First, a cash management method for small business owners: take profit first and run the business on what's left. The app was meant to be the next step after the book. For most readers who signed up, it wasn't.
-  2. Over seven months of partnership, still ongoing, we audited the website and the app side by side, agreed one number before any design (activation for new accounts), then redesigned the website, the web app and the mobile app. The mobile app went live on 16 November 2026 and the web app on 23 November.
-  3. This case study is for fintech and SaaS teams whose signups don't turn into active users.
-- **Two outcome cards:** "4x" activation rate for new web accounts, three weeks after launch · "−71%" time to finish onboarding. Both carry the results' caveat by link, not by repeating it.
+- **Card, right (two short paragraphs):**
+  1. Profit First App is the companion app to Profit First, a cash management method for small business owners. The app was meant to be the next step after the book. For most readers who signed up, it wasn't.
+  2. Over seven months, still ongoing, we audited the website and the app, agreed one number to move (activation for new accounts) and redesigned the website, web app and mobile app.
+- **Size:** compact, about 870px at 1440 wide. Heading at Heading 2, body at 18, numbers at Stat/84, card padding 40. The brief quote sits right under the heading.
+- **Two outcome cards:** "4x" activation rate for new web accounts · "−71%" time to finish onboarding. Both carry the results' caveat by link, not by repeating it.
 - Cut: the at a glance strip and the brief section (folded in here), the photo, the deposit split demo and the formula.
 
 ### 3. What we found

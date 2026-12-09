@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.21 · 9 Dec 2026
+
+Profit First content wireframe v6: the project overview (156:2) was too big, so it is compact now, 868px instead of 1,332px. About the project has two short paragraphs instead of three (the "who this is for" line is cut; the tags do that job), the heading is Heading 2, the brief quote sits under it, the outcome numbers are Stat/84 and the card padding is 40. The tag helper note moved to the notes column. docs/CASE-STUDY-PROFIT-FIRST-STORY.md updated. No code changed.
+
 ## 2.2.20 · 9 Dec 2026
 
 Profit First content wireframe v6 (153:3), from the user's reference: the hero now ends on a large image or video with no number chips, and a new project overview follows it. The overview has a tag row (industry, services, result, stage, with arrow links once those pages exist), then a white card with "About the project" on the left, three paragraphs on the right and the brief quote in place of the reference's awards, then two large outcome cards (4x activation, −71% onboarding time). It replaces the at a glance strip and the brief section, so the page has nine sections. Services use the brand guide's names; the company stage is a [confirm] placeholder. docs/CASE-STUDY-PROFIT-FIRST-STORY.md updated. No code changed.
