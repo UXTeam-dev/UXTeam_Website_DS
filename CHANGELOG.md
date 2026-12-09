@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.22 · 9 Dec 2026
+
+Profit First content wireframe v6, project overview (156:2): each outcome card now explains its number with a plain label and a from and to line, "Activation rate for new web accounts, from 7.7% to 30%, three weeks after launch" and "Median time to finish onboarding, from 21 minutes to 6 minutes". Figures from the coded page. docs/CASE-STUDY-PROFIT-FIRST-STORY.md updated. No code changed.
+
 ## 2.2.21 · 9 Dec 2026
 
 Profit First content wireframe v6: the project overview (156:2) was too big, so it is compact now, 868px instead of 1,332px. About the project has two short paragraphs instead of three (the "who this is for" line is cut; the tags do that job), the heading is Heading 2, the brief quote sits under it, the outcome numbers are Stat/84 and the card padding is 40. The tag helper note moved to the notes column. docs/CASE-STUDY-PROFIT-FIRST-STORY.md updated. No code changed.

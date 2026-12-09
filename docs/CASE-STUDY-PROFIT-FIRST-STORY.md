@@ -71,7 +71,7 @@ Modeled on the user's reference of 9 Dec 2026: a tag row, then one card with Abo
   1. Profit First App is the companion app to Profit First, a cash management method for small business owners. The app was meant to be the next step after the book. For most readers who signed up, it wasn't.
   2. Over seven months, still ongoing, we audited the website and the app, agreed one number to move (activation for new accounts) and redesigned the website, web app and mobile app.
 - **Size:** compact, about 870px at 1440 wide. Heading at Heading 2, body at 18, numbers at Stat/84, card padding 40. The brief quote sits right under the heading.
-- **Two outcome cards:** "4x" activation rate for new web accounts · "−71%" time to finish onboarding. Both carry the results' caveat by link, not by repeating it.
+- **Two outcome cards (number, then a plain label, then where it went from and to):** "4x", Activation rate for new web accounts, From 7.7% to 30%, three weeks after launch · "−71%", Median time to finish onboarding, From 21 minutes to 6 minutes. Both carry the results' caveat by link, not by repeating it.
 - Cut: the at a glance strip and the brief section (folded in here), the photo, the deposit split demo and the formula.
 
 ### 3. What we found
