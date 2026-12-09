@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.54 · 9 Dec 2026
+
+Profit First v9, Website audit (208:2): removed the book image (not cleared for use). The top card is now the old homepage in a 760px browser frame with its three Navy pins, and the matching notes stacked beside it under "The first screen" (Body/18). Card 460px, section 1,567px. No code changed.
+
 ## 2.2.53 · 9 Dec 2026
 
 Profit First v9, Website audit (208:2) rebuilt with designed visuals instead of deck crops. A full width card sets the book (cut out on a Peach plate) beside the old homepage in a browser frame, with three Navy pins and matching notes: five things to click before anything is explained; it sold the author and the word official, not what the app does; free depended on opening new bank accounts. Below, the desktop heatmap with a dashed Navy line at the drop ("Most visitors stopped here", with what sat further down), next to the refined positioning map. Removed the "Who is it for" and mobile cards. Sources: asset library 124:2 (old homepage) and 124:3 (heatmap), Website Audit deck 142:367 (book). Section 1,665px. No code changed.
