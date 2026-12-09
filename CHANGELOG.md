@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.47 · 9 Dec 2026
+
+Profit First, What we found journey (216:2): each 10 by 10 dot grid is now one row of 10 circles, 20px, where each circle is 10% and the share that kept going is filled in Navy as a pie (5.5%, 13%, 2%). Captions now read as percentages. The user's arrow positions and removal of the book note are kept. Section 931px. No code changed.
+
 ## 2.2.46 · 9 Dec 2026
 
 Profit First, What we found as a journey (216:2, a copy of 211:746 beside it). The book, the website and the app are on different bases (books sold, site visits, new accounts), so one funnel from 100% can't be read as a chain. Instead each stage shows its own leak: the book, 2,000 books a week with a QR code (only some readers scan it, with a [confirm how many reach the site] placeholder); the website, 94.5% of visits left without signing up; the app, 87% of new accounts never connected a bank and 98% were inactive by day 90. Under each leak a 10 by 10 dot grid shows "out of every 100" who kept going (5.5, 13, 2) in Navy. The turn line stays. No code changed.
