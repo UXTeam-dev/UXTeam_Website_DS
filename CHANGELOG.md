@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.38 · 9 Dec 2026
+
+Profit First v9 (195:2), charts moved to where they belong. What we found (195:77) is now one funnel from the book to activation, replacing the three journey numbers and the app funnel: the book (2,000 copies a week, each with a QR code), the website as a share of sessions (100%, 0.3% reached the app, with a callout "7 of about 2,500"), and the app as a share of new accounts (100%, 8% ran a first income split, in navy), with a note that each stage has its own base. The detailed charts are in 01 Audit (195:122), two white cards on the lilac plate: where homepage sessions went (100, 55.4, 5.5, 0.3%) and where 1,310 new accounts went (100, 60, 13, 8, 2%). The before and after charts are in the chapters: 02 Website has a dumbbell, activation for new web accounts 7.7% to 30% (4x); 03 App has a panel under its screens with a slope chart (task completion 27% to 65%, mobile bank connection 2.4% to 15%), −71% onboarding time and −68% failed bank connections. Results (195:421) is back to the four number cards as a summary. No code changed.
+
 ## 2.2.37 · 9 Dec 2026
 
 Profit First visual design v9, "Design A · v9 simple" (195:2), a copy of v8 with less on screen at once. What we delivered (195:122) keeps the four chapters but each now has one visual and at most two facts: Audit shows the heatmap and issue register only (the book vs the app card and the 15 mechanics fact are gone); Website is the before and after only (the four homepage tiles and the before and after text facts are gone); App drops the module chips; Gamification is the medal row only (phones, score card and captions gone) with a shorter title and paragraph and two facts. Results (195:421) is the slope chart plus the two numbers it does not show (onboarding time −71%, failed bank connections −68%); the 4x and 2.4x cards and the ring are gone because the chart and hero already carry them. Section 4,346px (was 5,326) and 1,092px (was 1,364). No code changed.
