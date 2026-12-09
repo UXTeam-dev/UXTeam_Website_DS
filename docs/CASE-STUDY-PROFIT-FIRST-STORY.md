@@ -40,7 +40,7 @@ Proof: 4x activation (7.7% to 30%), 2.4x core task completion, −71% onboarding
 |---|---|---|---|---|---|
 | 1 | Hero: the result | High (hero) | Title and sub, ending on a large image or video of the website and app together. No number chips | `case-study-profit-first.html` hero + showcase (PART W) | Opens with the point |
 | 2 | Project overview | Medium (5: 1, 1, 2, 1) | Tag row on a grey band, then a white card: About the project (heading left, three paragraphs right, the brief quote bottom left) and two large outcome cards. Modeled on the user's reference (9 Dec) | Replaces the `uxt-cs-fact` strip and the tension section; new markup needs a PART W addition | Belief 1, objection 3 |
-| 3 | What we found | High (6: 2, 2, 1, 1) | A journey in three columns (the book, the website, the app), each with its artifact, then the turn: 86% of cancellations were trials that ran out | Existing found section, rewritten as a journey | Belief 2 |
+| 3 | What we found | High (6: 2, 2, 1, 1) | Minimal: three numbers along the journey (the book, the website, the app), then one sentence for the turn | Existing found section, rewritten as a journey | Belief 2 |
 | 4 | How we worked | Medium (4: 1, 1, 1, 1) | The approved process steps, calm, no screens | `src/partials/sections/process.html` (PART C) | Belief 1, calm break between two High sections |
 | 5 | Three decisions | High (7: 2, 1, 2, 2) | One chapter per decision, before and after where it exists | Existing decisions section | Beliefs 2 and 3, objection 2 |
 | 6 | Inside the product | Medium (4: 2, 1, 0, 1) | Four screens with one line each, then the design system | Existing tour section (tabs) | Belief 3 |
@@ -74,17 +74,16 @@ Modeled on the user's reference of 9 Dec 2026: a tag row, then one card with Abo
 - **Two outcome cards (number, then a label that credits our work, then where it went from and to):** "4x", Activation for new web accounts after our redesign, From 7.7% to 30%, eight weeks after launch · "−71%", Onboarding time after we rebuilt the app's setup, Median, from 21 minutes to 6 minutes.
 - Cut: the at a glance strip and the brief section (folded in here), the photo, the deposit split demo and the formula.
 
-### 3. What we found (a journey, wide to narrow)
+### 3. What we found (minimal: three numbers, then the turn)
 - **Eyebrow:** What we found
 - **Heading:** The book sent readers. The website and the app lost them.
-- **Intro:** We followed a reader from the last page of the book to their first weeks in the app, and checked each step against GA4, product analytics, 875 support tickets and the discovery call.
-- **Three chapters, left to right with arrows, each with its artifact above:**
-  1. *The book · The book made the promise.* Profit First sells about 2,000 copies a week. A QR code at the back sends readers to the website, expecting simple, clear steps. (Visual: the book and its QR code page [confirm image rights].)
-  2. *The website · The website didn't explain the app.* About 85% of visits saw only the homepage, and the section explaining who the app is for reached only 10 to 15% of visitors. The free plan's bank condition sat in fine print. Only 7 of about 2,500 sessions reached the app. (Visual: the old homepage beside its scroll heatmap.)
-  3. *The app · The app didn't lead to the first step.* Onboarding ran 15 steps and offered the bank connection at step 12, as an option, then left people on a dashboard with nothing to do next. 13% connected a bank and 8% reached a first allocation. (Visual: the funnel, signed up, chose a plan about half, connected a bank 13%, first allocation 8%, active at 90 days about 2%.)
-- **The turn:** "86%" of cancellations were free trials that simply ran out. *Owners weren't leaving because they disliked the app. Their trial ended before they connected a bank.* So the problem was understanding, not traffic, and the moment that mattered was connecting a bank. Everything we designed leads there.
-- **Source line:** GA4 (February to May 2026), product analytics, 875 HubSpot and Ripple support tickets, the discovery call. [confirm client sign-off to publish these figures]
-- Cut: the 1,310 signup base (the source gives about 1,020 for 2026 at kickoff; percentages only until confirmed), "Settings was the most opened screen" and the 334 cancel tickets (the source gives 44% of 875 tickets).
+- **Three steps, left to right with arrows, a number and one line each:**
+  1. *The book.* **2,000** copies of the book sold each week, with a QR code to the website.
+  2. *The website.* **7 in 2,500** website sessions reached the app.
+  3. *The app.* **8%** of new signups reached their first allocation.
+- **The turn (one sentence):** 86% of cancellations were trials that ran out before owners connected a bank. That became the moment we designed for.
+- **Source line:** GA4 (February to May 2026), product analytics, 875 support tickets. [confirm client sign-off to publish these figures]
+- No images and no intro here. The audit artifacts (old homepage, heatmap, funnel) appear in the decisions as the "before". The fuller detail (85% saw only the homepage, the 15 step onboarding with the bank at step 12) is in the decisions and the source.
 
 ### 4. How we worked
 - **Eyebrow:** How we worked

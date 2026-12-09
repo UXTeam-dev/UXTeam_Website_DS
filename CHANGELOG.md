@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.25 · 9 Dec 2026
+
+Profit First content wireframe v6: What we found (162:2) is minimal, 810px instead of 1,320px. No images and no intro: three steps with a number and one line each (2,000 books a week, 7 in 2,500 website sessions reached the app, 8% of signups reached a first allocation), then one sentence for the turn (86% of cancellations were trials that ran out before owners connected a bank). docs/CASE-STUDY-PROFIT-FIRST-STORY.md updated. No code changed.
+
 ## 2.2.24 · 9 Dec 2026
 
 Profit First: the user's full project source is saved as `knowledge/profit-first-case-study-source.md` and is now the fact source for the case study (its **[Internal]** lines are never published). Content wireframe v6 (153:3) updated from it. What we found (160:2) is rewritten as a journey instead of opening on one drop-off: "The book sent readers. The website and the app lost them.", three chapters (the book, the website, the app) with their artifacts, then the turn: 86% of cancellations were free trials that ran out before owners connected a bank. How we worked is four real phases (discovery and audit, website, app, system and growth). The three decisions use the source's before states (15 step onboarding with the bank at step 12, the AI chat landing screen, the 520% jars). The overview names the book's author, adds Conversion optimization to the services, attributes the quote to Jason Petro and says what we designed and built. The design system line uses 83 components and 108 text styles. Results say eight weeks after launch, following the user's edit and the source's 16 Oct launch. Conflicts with the coded page (launch date, cancel ticket count) are in docs/OPEN-ITEMS.md. docs/CASE-STUDY-PROFIT-FIRST-STORY.md updated. No code changed.
