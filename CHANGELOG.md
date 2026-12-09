@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.40 · 9 Dec 2026
+
+Profit First v9. What we found (195:77): the tapered funnel is replaced by three bars on one scale and one base, the 1,310 new accounts from February to May 2026 (signed up 100%, connected a bank 13%, ran a first income split 8% in navy), drawn to scale, under the line "almost all sent by the book". 01 Audit (195:122): the two charts are now cards of their own, no plate, with audit slides as cards before and after them: the website audit's heatmap slide and homepage review (Website Audit 142:42, 155:40) above, and the app audit's book versus app gap and onboarding heuristics (App Audit 158:102, 158:676) below, each with a one-line caption. Slides with internal business numbers or competitor traffic were left out. No code changed.
+
 ## 2.2.39 · 9 Dec 2026
 
 Profit First v9, What we found (195:77) simplified after review ("too complex, the funnel is not understandable"). The bar funnel with group headers, restarting 100% bars, callout, arrows, base note and the turn box are gone. Now: headline, one tapered funnel of four bands that narrow toward the key feature (2,000 books sold a week with a QR code, about 2,500 website visits February to May, 7 of those visits reached the app, 8% of new accounts used the key feature in navy), the 86% cancellations line as plain text, and the sources line. Section 1,104px (was 1,444). No code changed.
