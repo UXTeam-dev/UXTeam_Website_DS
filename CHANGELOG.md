@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.66 · 9 Dec 2026
+
+Profit First v9: the three audit screen cards drop their numbered pins, note pins and labels for one title and one description, in the Three decisions text styles (cloned from 195:375 and 195:376). Website audit first card (230:2): "The first screen sold the author, not the app." App audit web onboarding (232:3): "Setup followed the system, not the owner." App audit mobile (232:53): "The app asked a lot before it gave anything back." Each description folds in the earlier findings. No code changed.
+
 ## 2.2.65 · 9 Dec 2026
 
 Profit First v9, 7 Three decisions (195:363, the user's section): added the section header the other sections use, the "Three decisions" eyebrow with its Sky underline and the heading "Three decisions that shaped the redesign" (cloned from 208:30, 208:31 and 195:212). The user's content (195:364) is untouched, moved down to y 400. Section 2,316px. No code changed.
