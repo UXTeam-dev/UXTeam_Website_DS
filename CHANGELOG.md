@@ -5,7 +5,7 @@ Newest first. One entry per change that reaches GitHub. Name the Figma node when
 ## 2.2.71 · 9 Dec 2026
 
 - Profit First v9, Web and mobile apps (208:29): removed the descriptions from the eleven module plates so they match the website plates (title, then the screen), moved each screen up and restacked the rows.
-- Profit First v9, Design system: the system graphic (279:2) is now a simple AI design operations flow, design system, AI in Figma, designers, three surfaces, with two numbers (268 screens aligned, 103 conflicts flagged).
+- Profit First v9, Design system: the system graphic (279:2) is now a visual AI design operations diagram: a design system card (token swatches, type scale, a real account card component) feeding an AI in Figma node (audit, bind, flag), a designer check for the 103 conflicts, and the website, web app and mobile app as devices with the 268 screens aligned result.
 
 ## 2.2.70 · 9 Dec 2026
 
