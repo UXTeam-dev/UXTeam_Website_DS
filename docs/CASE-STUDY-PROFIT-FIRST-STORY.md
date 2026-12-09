@@ -80,6 +80,7 @@ Two designs of this exact flow and copy, on Figma page "Profit First · 2 design
 - **Design A · Light showcase (180:3).** Calm and product first. White and grey bands, screens on soft pastel plates, white cards for the overview and the results, left aligned on one grid. About 15,300px. Risk: eight pastel plates in a row can feel samey; vary the plate moods or drop one if it does.
 - **Design B · Bold contrast (183:197).** Dark bands for the hero, What we found, Inside the product and Results; huge Besley numbers; a centered hero with screens bleeding off the fold; the deliverables as a bento of deep plates with text inside; full-bleed strips under each decision. About 15,800px. Risk: decision 03's indigo strip runs straight into the dark product section; add a white gap or make that strip light.
 - **Shared placeholders:** the client photo and quote, company stage, and client sign-off on every figure.
+- **The user's working copy, 181:125** (Design A, edited by the user: staggered decisions, "A brand that scales without breaking"). What we found there has a two-panel funnel under the three numbers: website as a share of sessions (100%, 55.4%, 5.5%, 0.3%) and app as a share of new accounts (100%, about 13%, 8%, about 2%). Source: the audit section of `knowledge/profit-first-case-study-source.md` (GA4 and product analytics, February to May 2026).
 
 ## Content brief
 

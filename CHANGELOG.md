@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.35 · 9 Dec 2026
+
+Profit First visual design, the user's working copy of Design A (181:125): What we found (181:200) gets a funnel (181:200 › "Funnel · website and app") under the three journey numbers. Two panels with the same bar style: on the website as a share of sessions (100%, 55.4% engaged with the homepage, 5.5% clicked past it, 0.3% or 7 of about 2,500 reached the app) and in the app as a share of new accounts (100%, about 13% connected a bank, 8% ran a first income split, about 2% still active at 90 days). One brand color on white tracks, a value on each row, figures from the project source's audit section. The turn and sources move below it. No code changed.
+
 ## 2.2.34 · 9 Dec 2026
 
 Profit First visual designs v7: two designs of the approved v6 content wireframe on new Figma page "Profit First · 2 designs v7" (180:2). Design A, Light showcase (180:3): white and grey bands, real screens on pastel plates, white cards. Design B, Bold contrast (183:197): dark hero, findings, product and results bands, huge Besley numbers, a bento of deliverables and full-bleed decision strips. Both keep the wireframe's 11 sections and copy word for word, and end on the global booking card and footer. Notes in docs/CASE-STUDY-PROFIT-FIRST-STORY.md and docs/FIGMA-MAP.md. No code changed.
