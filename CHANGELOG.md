@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.19 · 9 Dec 2026
+
+Profit First story rethought before any more design. v4 and v5 opened on the bank connection drop-off, which is one finding, not the story. The new arc goes wide before narrow: the result, the client and their goal, the one metric we agreed, what the audit found (the drop-off is finding 2 of 4), how we worked, three decisions each judged by activation, the product, results and the quote. New docs/CASE-STUDY-PROFIT-FIRST-STORY.md holds the strategy and section by section content (weights, jobs, beliefs, copy and visuals). A grey-box content wireframe with real copy and a notes column is on the new Figma page "Profit First · content wireframe v6" (153:2, frame 153:3). The process has four steps; the "Next" step was dropped, as "what's next" was removed earlier. docs/FIGMA-MAP.md updated. No code changed.
+
 ## 2.2.18 · 8 Dec 2026
 
 Profit First concepts rebuilt from scratch as v5 on a new Figma page (135:2); v4 stays on 56:2 for comparison. The v4 review found the story told three or four times per concept, "4x" repeated up to five times, phones and the hero dashboard cut off, 24px plates with nested rounded shapes, uneven gaps, chart labels outside the margin and the same photo in every concept. In v5 every concept tells one story once (challenge, audit, agreed metric, website, onboarding, home, design system, results, quote). Screens are never cropped (web screens in a browser frame), sections share one spacing rhythm, and corner radius is set per concept (12, 8, 0, 4). The four concepts follow the references: editorial light (Rhea, IDEO) 135:3, brief and collage (Work & Co, ustwo) 135:4, dark editorial grid (Robinhood) 135:5, zigzag chapters (frog) 135:6. Five more app screens from the coded page were uploaded to the asset library (133:2 to 133:6). docs/CASE-STUDY-STYLES.md and docs/FIGMA-MAP.md updated. No code changed.
