@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.52 · 9 Dec 2026
+
+Profit First v9, Website audit (208:2) reworked as an even 2 by 2 grid of 588px cards. Removed the user path flow and the top clicks map. New visuals from the Website Audit deck, cropped clean with the deck's red callout boxes redrawn and no callout text: the "Who is it for" section with its steps and footer (165:298) and the two mobile first screens (210:162, 210:179). Kept the scroll heatmap. Removed the big numbers; each card has one plain line (Body/18). The positioning map is refined: four rounded Mist tiles with the target tile in Aqua 22%, Slate competitor dots, a dashed Navy path from the old site's ring to the redesign target with a soft halo, and arrowed axis labels. Section 1,810px. No code changed.
+
 ## 2.2.51 · 9 Dec 2026
 
 Profit First v9, Website audit (208:2): the competitor positioning map is redrawn from scratch in Figma with the file's styles (no deck image) and is now the last card. Quadrants on a thin Ink 14% frame, the target zone ("Believe and convert") in Aqua 22%, competitors as Steel dots with labels (Relay, YNAB, Found, Xero), Profit First App before as a Navy ring and the redesign target as a Navy dot, joined by a Navy arrow; axes "Story and comprehension" and "Conversion and trust". Its caption has no number: "The old site sat in unclear and high friction, far from its rivals." Cards now read scroll heatmap and top clicks, then user paths and the map. Section 1,848px. No code changed.
