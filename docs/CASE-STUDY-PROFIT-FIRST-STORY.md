@@ -31,7 +31,7 @@ Proof: 4x activation (7.7% to 30%), 2.4x core task completion, −71% onboarding
 4. What we delivered: an audit, a new website, about 400 app screens and one design system, in the order a reader meets the product.
 5. Three decisions that moved activation: sell the method, make connecting a bank the main event, answer "is this working?" on the home screen.
 6. What owners see now: income split, profit and debt.
-7. A design system that scales without breaking: consistent across three surfaces, light and dark, and safe to change with AI.
+7. A design system that scales without breaking: one system for the whole product, consistent, scalable, and safe for AI to work on.
 8. Early results, eight weeks after launch, with every baseline.
 9. In their words.
 
@@ -45,7 +45,7 @@ Proof: 4x activation (7.7% to 30%), 2.4x core task completion, −71% onboarding
 | 4 | What we delivered | Medium (5: 1, 1, 2, 1) | 2×2 grid of four deliverables, each with a large screenshot (576×420) and one line: audit, website, web and mobile apps, design system. Deliverables only, no decision language | `src/partials/sections/process.html` (PART C), with screenshots at the user's request | Belief 3, objection 2 |
 | 5 | Three decisions | High (7: 2, 1, 2, 2) | Text only, no screenshots: each decision is a title, then Before → After → Measured by in three columns. Different in kind from the image grid above | Existing decisions section, reworked | Beliefs 2 and 3, objection 2 |
 | 6 | Inside the product | Medium (4: 2, 1, 0, 1) | Three screens as tabs (income split, profit, debt), one line each | Existing tour section (tabs) | Belief 3 |
-| 7 | Design system | Medium (5: 1, 1, 2, 1) | One big before and after visual, three numbers (consistent, scalable, safe with AI), and one line on the AI rules | New section, PART W addition | Belief 3 |
+| 7 | Design system | Medium (5: 1, 1, 2, 1) | Screenshots, no numbers: one big shot of the system across all three surfaces, two half-width shots (components, tokens), three shots for consistent, scalable and safe with AI, then one line on the AI rules | New section, PART W addition | Belief 3 |
 | 8 | Results | High (7: 1, 2, 2, 2) | Four numbers with baselines, the before and after table, live and fixed | Existing status and results section | Belief 4, objection 1 |
 | 9 | In their words | Low (3: 0, 1, 1, 1) | Quote block | Existing voice section | Belief 4 |
 | 10 | Book a Discovery Call | n/a | Global booking card, right after the results and the quote | `footer-global.html` | Main action |
@@ -96,7 +96,7 @@ Modeled on the user's reference of 9 Dec 2026: a tag row, then one card with Abo
   1. *01 · Discovery and audit · An audit of the book, website and app.* Website and product analytics, 875 support tickets, competitors, and the book read in full. (The audit boards: heatmaps, the issue register and the funnel.)
   2. *02 · Website · A new website, designed and built.* Designed, built and live, with the free plan up front. (The new website, full homepage.)
   3. *03 · Web and mobile apps · About 400 app screens.* Designed in batches, onboarding first, for Profit First's developers to build. (The app on phone and desktop: onboarding, home and income split.)
-  4. *04 · Design system · One system for all three surfaces.* The tokens and components behind the website, web app and mobile app, in light and dark. (Tokens and components shared by all three.) The numbers live in section 7, so they are not said twice.
+  4. *04 · Design system · One system for all three surfaces.* The tokens and components behind the website, web app and mobile app, in light and dark. (Tokens and components shared by all three.) Section 7 shows the system in depth.
 - Rule: this section says what we made, never why. The why is section 5.
 
 ### 5. Three decisions (text only)
@@ -116,11 +116,17 @@ Modeled on the user's reference of 9 Dec 2026: a tag row, then one card with Abo
 ### 7. Design system (consistent, scalable, safe with AI)
 - **Eyebrow:** Design system
 - **Heading:** A design system that scales without breaking
-- **Intro:** About 400 screens across the website, web app and mobile app had drifted from the system. We used AI to bring them back at speed, under rules that keep every built screen safe.
-- **Visual (1200×520):** before and after of one drifted screen bound to the system's tokens and components, or the token board shared by all three surfaces.
-- **Three numbers:** Consistent: 108 text styles and about 83 components, shared by the website, web app and mobile app. Scalable: 2 themes, light and dark on one set of semantic tokens, so a new screen starts from the system. Safe with AI: 268 mobile screens aligned by AI and reviewed by designers, without changing what was built.
-- **The rules, one line:** How AI stays safe here: exact matches are applied, near matches go to a designer, notes replace forced changes, and every module is checked pixel by pixel against a saved baseline.
-- **Status line:** Mobile app aligned on 8 December 2026; web app and mobile web in progress.
+- **Intro:** We designed one system for the whole product: the website, web app and mobile app. It keeps every screen consistent, grows with new features, and lets AI work on it without breaking what's built.
+- **Framing (user, 9 Dec):** we designed the whole system, so never call screens "drifted" or frame this as a cleanup. Screenshots, not numbers.
+- **Screenshots (six boxes):**
+  1. Full width (1200×560): the system across all three surfaces, the website, web app and mobile app side by side.
+  2. Half width (576×380): components, the library shared by all three surfaces.
+  3. Half width (576×380): tokens, color and type in light and dark.
+  4. Three columns (384×300), each with a label and one line:
+     - *Consistent:* the same components and text styles on every screen, on every surface. (The same card on the website, web app and mobile app.)
+     - *Scalable:* light and dark themes on one set of shared tokens, so a new screen starts from the system. (A new screen built from the system, in light and dark.)
+     - *Safe with AI:* AI applies changes at speed, and designers review them before anything built changes. (A screen checked against its saved baseline.)
+- **The rules, one line:** How AI works on it safely: exact matches are applied, close matches go to a designer, notes replace forced changes, and every module is checked pixel by pixel against a saved baseline.
 - Source: sections 11 and 17 of `knowledge/profit-first-case-study-source.md`. Not published: names of internal reviewers and tooling.
 
 ### 8. Results
