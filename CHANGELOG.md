@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.39 · 9 Dec 2026
+
+Profit First v9, What we found (195:77) simplified after review ("too complex, the funnel is not understandable"). The bar funnel with group headers, restarting 100% bars, callout, arrows, base note and the turn box are gone. Now: headline, one tapered funnel of four bands that narrow toward the key feature (2,000 books sold a week with a QR code, about 2,500 website visits February to May, 7 of those visits reached the app, 8% of new accounts used the key feature in navy), the 86% cancellations line as plain text, and the sources line. Section 1,104px (was 1,444). No code changed.
+
 ## 2.2.38 · 9 Dec 2026
 
 Profit First v9 (195:2), charts moved to where they belong. What we found (195:77) is now one funnel from the book to activation, replacing the three journey numbers and the app funnel: the book (2,000 copies a week, each with a QR code), the website as a share of sessions (100%, 0.3% reached the app, with a callout "7 of about 2,500"), and the app as a share of new accounts (100%, 8% ran a first income split, in navy), with a note that each stage has its own base. The detailed charts are in 01 Audit (195:122), two white cards on the lilac plate: where homepage sessions went (100, 55.4, 5.5, 0.3%) and where 1,310 new accounts went (100, 60, 13, 8, 2%). The before and after charts are in the chapters: 02 Website has a dumbbell, activation for new web accounts 7.7% to 30% (4x); 03 App has a panel under its screens with a slope chart (task completion 27% to 65%, mobile bank connection 2.4% to 15%), −71% onboarding time and −68% failed bank connections. Results (195:421) is back to the four number cards as a summary. No code changed.
