@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.34 · 9 Dec 2026
+
+Profit First visual designs v7: two designs of the approved v6 content wireframe on new Figma page "Profit First · 2 designs v7" (180:2). Design A, Light showcase (180:3): white and grey bands, real screens on pastel plates, white cards. Design B, Bold contrast (183:197): dark hero, findings, product and results bands, huge Besley numbers, a bento of deliverables and full-bleed decision strips. Both keep the wireframe's 11 sections and copy word for word, and end on the global booking card and footer. Notes in docs/CASE-STUDY-PROFIT-FIRST-STORY.md and docs/FIGMA-MAP.md. No code changed.
+
 ## 2.2.33 · 9 Dec 2026
 
 Profit First content wireframe v6, reference pass: measured against the playbook and the agency references (words, visuals, media share, longest text run, number treatments). New full-bleed photo band, Owners at work (178:2), between the overview and What we found. Each decision in Three decisions (173:28) now ends on one wide, short strip of the screen it produced, with one arrow per row instead of two. Results (153:161) drops the before and after table and the live and fixed rows. The quote gets the client's photo. Now 11 sections, 12,823px, about 872 words, 17 visuals, media about 43% (was 32%), longest text run without a visual about 155 words (was about 250). The comparison table is in docs/CASE-STUDY-PROFIT-FIRST-STORY.md. No code changed.

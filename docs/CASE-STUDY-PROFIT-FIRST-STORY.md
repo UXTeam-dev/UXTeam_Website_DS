@@ -73,6 +73,14 @@ What changed and why:
 - **Kept as is:** the overview (the user's reference), What we found (minimal on request), the deliverables and the design system (just reworked on request).
 - **Still worth watching in design:** the design system section (≈2,150px) is close in size to the decisions (≈2,580px), which are the heart of the story. If it reads too long, cut the two half-width shots first.
 
+## Visual designs (v7, 9 Dec 2026)
+
+Two designs of this exact flow and copy, on Figma page "Profit First · 2 designs v7" (180:2). Both use the file's `UXTeam/…` text and paint styles, the real Profit First screens, the licensed bakery photo, and the global booking card and footer.
+
+- **Design A · Light showcase (180:3).** Calm and product first. White and grey bands, screens on soft pastel plates, white cards for the overview and the results, left aligned on one grid. About 15,300px. Risk: eight pastel plates in a row can feel samey; vary the plate moods or drop one if it does.
+- **Design B · Bold contrast (183:197).** Dark bands for the hero, What we found, Inside the product and Results; huge Besley numbers; a centered hero with screens bleeding off the fold; the deliverables as a bento of deep plates with text inside; full-bleed strips under each decision. About 15,800px. Risk: decision 03's indigo strip runs straight into the dark product section; add a white gap or make that strip light.
+- **Shared placeholders:** the client photo and quote, company stage, and client sign-off on every figure.
+
 ## Content brief
 
 ### 1. Hero
