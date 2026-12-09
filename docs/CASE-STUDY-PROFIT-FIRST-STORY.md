@@ -27,13 +27,14 @@ Proof: 4x activation (7.7% to 30%), 2.4x core task completion, −71% onboarding
 
 1. Profit First App's activation rate went up 4x after we rebuilt the website and the app around one moment.
 2. Who they are, what they wanted, what we did, and the two outcomes that matter most.
-3. Every week the book sent readers to the website; few ever reached the key feature. The website didn't explain the app, and the app didn't lead to the first step. 86% of cancellations were free trials that ended before owners connected a bank.
-4. What we delivered: an audit, a new website, about 400 app screens and one design system, in the order a reader meets the product.
-5. Three decisions that moved activation: sell the method, make connecting a bank the main event, answer "is this working?" on the home screen.
-6. What owners see now: income split, profit and debt.
-7. A design system that scales without breaking: one system for the whole product, consistent, scalable, and safe for AI to work on.
-8. Early results, eight weeks after launch, with every baseline.
-9. In their words.
+3. (Photo) The small business owners this is for.
+4. Every week the book sent readers to the website; few ever reached the key feature. 86% of cancellations were free trials that ended before owners connected a bank.
+5. What we delivered: an audit, a new website, about 400 app screens and one design system, in the order a reader meets the product.
+6. Three decisions that moved activation: sell the method, make connecting a bank the main event, answer "is this working?" on the home screen.
+7. What owners see now: income split, profit and debt.
+8. A design system that scales without breaking: one system for the whole product, consistent, scalable, and safe for AI to work on.
+9. Early results, eight weeks after launch, with every baseline.
+10. In their words.
 
 ## Plan
 
@@ -41,16 +42,36 @@ Proof: 4x activation (7.7% to 30%), 2.4x core task completion, −71% onboarding
 |---|---|---|---|---|---|
 | 1 | Hero: the result | High (hero) | Title and sub, ending on a large image or video of the website and app together. No number chips | `case-study-profit-first.html` hero + showcase (PART W) | Opens with the point |
 | 2 | Project overview | Medium (5: 1, 1, 2, 1) | Tag row on a grey band, then a white card: About the project (heading left, three paragraphs right, the brief quote bottom left) and two large outcome cards. Modeled on the user's reference (9 Dec) | Replaces the `uxt-cs-fact` strip and the tension section; new markup needs a PART W addition | Belief 1, objection 3 |
-| 3 | What we found | High (6: 2, 2, 1, 1) | Minimal: three numbers along the journey (the book, the website, the app), then one sentence for the turn | Existing found section, rewritten as a journey | Belief 2 |
-| 4 | What we delivered | Medium (5: 1, 1, 2, 1) | 2×2 grid of four deliverables, each with a large screenshot (576×420) and one line: audit, website, web and mobile apps, design system. Deliverables only, no decision language | `src/partials/sections/process.html` (PART C), with screenshots at the user's request | Belief 3, objection 2 |
-| 5 | Three decisions | High (7: 2, 1, 2, 2) | Text only, no screenshots: each decision is a title, then Before → After → Measured by in three columns. Different in kind from the image grid above | Existing decisions section, reworked | Beliefs 2 and 3, objection 2 |
-| 6 | Inside the product | Medium (4: 2, 1, 0, 1) | Three screens as tabs (income split, profit, debt), one line each | Existing tour section (tabs) | Belief 3 |
-| 7 | Design system | Medium (5: 1, 1, 2, 1) | Screenshots, no numbers: one big shot of the system across all three surfaces, two half-width shots (components, tokens), three shots for consistent, scalable and safe with AI, then one line on the AI rules | New section, PART W addition | Belief 3 |
-| 8 | Results | High (7: 1, 2, 2, 2) | Four numbers with baselines, the before and after table, live and fixed | Existing status and results section | Belief 4, objection 1 |
-| 9 | In their words | Low (3: 0, 1, 1, 1) | Quote block | Existing voice section | Belief 4 |
-| 10 | Book a Discovery Call | n/a | Global booking card, right after the results and the quote | `footer-global.html` | Main action |
+| 3 | Owners at work | Low (2: 0, 1, 0, 1) | One full-bleed licensed lifestyle photo, no text | New, PART W addition (image band) | Belief 3, people |
+| 4 | What we found | High (6: 2, 2, 1, 1) | Minimal: three numbers along the journey (the book, the website, the app), then one sentence for the turn | Existing found section, rewritten as a journey | Belief 2 |
+| 5 | What we delivered | Medium (5: 1, 1, 2, 1) | 2×2 grid of four deliverables, each with a large screenshot (576×420) and one line: audit, website, web and mobile apps, design system. Deliverables only, no decision language | `src/partials/sections/process.html` (PART C), with screenshots at the user's request | Belief 3, objection 2 |
+| 6 | Three decisions | High (7: 2, 1, 2, 2) | Each decision: a title, then Before → After → Measured by in three columns, then one wide, short strip (1200×400) of the screen it produced | Existing decisions section, reworked | Beliefs 2 and 3, objection 2 |
+| 7 | Inside the product | Medium (4: 2, 1, 0, 1) | Three screens as tabs (income split, profit, debt), one line each | Existing tour section (tabs) | Belief 3 |
+| 8 | Design system | Medium (5: 1, 1, 2, 1) | Screenshots, no numbers: one big shot of the system across all three surfaces, two half-width shots (components, tokens), three shots for consistent, scalable and safe with AI, then one line on the AI rules | New section, PART W addition | Belief 3 |
+| 9 | Results | High (7: 1, 2, 2, 2) | Caveat beside the heading, four numbers with baselines, one source line. No table | Existing status and results section | Belief 4, objection 1 |
+| 10 | In their words | Low (3: 0, 1, 1, 1) | Quote block with the client's photo | Existing voice section | Belief 4 |
+| 11 | Book a Discovery Call | n/a | Global booking card, right after the results and the quote | `footer-global.html` | Main action |
 
-Three High sections after the hero (3, 5, 8): what we found, the decisions, results. Medium sections sit between them: the deliverables (4) before the decisions, the product tour and the design system (6, 7) before the results. Bands alternate: What we found and the decisions on Mist, the rest on White. Body copy is about 1,000 words, a Flagship length (playbook section 5).
+Three High sections after the hero (4, 6, 9): what we found, the decisions, results. The photo band (3) breaks the two text sections at the top; the deliverables (5) sit before the decisions; the product tour and the design system (7, 8) sit before the results. Bands alternate: What we found and the decisions on Mist, the rest on White.
+
+### Reference check (9 Dec 2026)
+
+Measured on the wireframe against the playbook (sections 2 and 5) and CASE-STUDY-STYLES.md.
+
+| Measure | References | Before this pass | Now |
+|---|---|---|---|
+| Body words | Best 450 to 900; Flagship 800 to 1,000 | ≈926 | ≈872 |
+| Visuals | 10 to 15 for 500 to 900 words; Flagship 12 to 16 | 12 (plus booking) | 17 (plus booking) |
+| Media share of the page | Lazarev ≈53%, ustwo 43 to 65%, frog ≈30%, Clearleft ≈14% | ≈32% | ≈43% |
+| Longest run of text with no visual | About 120 words | ≈253 (overview and What we found), 175 (decisions), 184 (results and quote) | ≈155 (the overview card, which has two outcome cards) |
+| Number treatments | One or two per page (Huge, Work & Co outcome strips) | Four: outcome cards, journey numbers, results numbers, results table | Three: outcome cards, journey numbers, results numbers |
+| Real people | ustwo, IDEO: people beside the product | None | Owners photo band, client photo on the quote |
+
+What changed and why:
+- **Too much formatting:** yes, in two places. Results stacked four numbers, a before and after table, live and fixed rows, a caveat and a source (30 text items, seven text styles), so the table and the live and fixed rows are cut. The decisions had two arrows per row; the second (After → Measured by) wasn't a sequence, so it's gone.
+- **More images:** yes. The decisions were 175 words with no screen (Clay and Metalab pair every decision with one large visual), so each now ends on one wide, short strip of the screen it produced; it's a close-up, unlike the deliverables' 2×2 overview shots. The top of the page ran about 250 words with no visual, so a full-bleed owners photo now sits between the overview and What we found. The quote gets the client's photo (playbook section 6).
+- **Kept as is:** the overview (the user's reference), What we found (minimal on request), the deliverables and the design system (just reworked on request).
+- **Still worth watching in design:** the design system section (≈2,150px) is close in size to the decisions (≈2,580px), which are the heart of the story. If it reads too long, cut the two half-width shots first.
 
 ## Content brief
 
@@ -77,7 +98,10 @@ Modeled on the user's reference of 9 Dec 2026: a tag row, then one card with Abo
 - **Two outcome cards (number, then a label that credits our work, then where it went from and to):** "4x", Activation rate for new web accounts, after our redesign, Accounts that ran a first income split: from 7.7% to 30%, eight weeks after launch · "−71%", Onboarding time, after we cut setup from 15 steps to four, Median, from 21 minutes to 6 minutes.
 - Cut: the at a glance strip and the brief section (folded in here), the photo, the deposit split demo and the formula.
 
-### 3. What we found (minimal: three numbers, then the turn)
+### 3. Owners at work (photo band)
+- One full-bleed licensed lifestyle photo of a small business owner at work with the app (for example `pf-life-bakery` or `pf-life-cafe`). No text. No AI-generated imagery.
+
+### 4. What we found (minimal: three numbers, then the turn)
 - **Eyebrow:** What we found
 - **Heading (two lines):** Every week, the book sent readers to the website. / Few ever reached the key feature.
 - **Three steps, left to right with arrows, a number and one line each:**
@@ -88,7 +112,7 @@ Modeled on the user's reference of 9 Dec 2026: a tag row, then one card with Abo
 - **Source line:** website and product analytics (February to May 2026), 875 support tickets. [confirm client sign-off to publish these figures]
 - No images and no intro here. The audit artifacts (old homepage, heatmap, funnel) appear in the decisions as the "before". The fuller detail (85% saw only the homepage, the 15 step onboarding with the bank at step 12) is in the decisions and the source.
 
-### 4. What we delivered (four deliverables, big screenshots)
+### 5. What we delivered (four deliverables, big screenshots)
 - **Eyebrow:** What we delivered
 - **Heading:** Four deliverables, one metric: activation
 - **Intro:** We worked in the order a reader meets the product: website first, then the app in batches so Profit First's developers could build as we went.
@@ -99,21 +123,22 @@ Modeled on the user's reference of 9 Dec 2026: a tag row, then one card with Abo
   4. *04 · Design system · One system for all three surfaces.* The tokens and components behind the website, web app and mobile app, in light and dark. (Tokens and components shared by all three.) Section 7 shows the system in depth.
 - Rule: this section says what we made, never why. The why is section 5.
 
-### 5. Three decisions (text only)
+### 6. Three decisions
 - **Eyebrow:** Key decisions
 - **Heading:** Three decisions that moved activation
-- **Layout:** three rows split by rules. Each row: label, decision title, then three columns, Before → After → Measured by, with a small arrow between them. No screenshots: the deliverables carry the visuals, so the two sections read differently (user, 9 Dec: "show decisions in a different way").
+- **Layout:** three rows split by rules. Each row: label, decision title, then three columns, Before → After → Measured by (one arrow, between Before and After), then one wide, short strip (1200×400) of the screen it produced. The strip is a close-up of one moment, unlike the deliverables' 2×2 overview shots, so the two sections still read differently (user, 9 Dec: "show decisions in a different way").
+- **Strips:** 01 the new homepage story as a strip: the problem, proof, the product, the price. 02 the new onboarding on four phones, from the revenue question to the first income split. 03 the new home on phone and desktop: income to split, the next split date and the score.
   1. *01 · Website · We sold the method, not the author.* Before: the homepage led with "the official app" and four price tiers; the free plan's bank condition sat in fine print. After: the page answers a reader's questions in order: the problem, proof, the product, then the price, with the free plan up top. Measured by: visit-to-signup rate.
   2. *02 · App onboarding · We made connecting a bank the main event.* Before: 15 steps, with the bank connection offered at step 12, as an option. After: one question shows a personal plan in real dollars, then four steps lead to connecting a bank and a first income split. Measured by: bank connection rate and activation rate.
   3. *03 · App home · We answered "is this working?" on the home screen.* Before: the app opened on an AI chat, and the jar graphics could fill to 520%. After: home leads with income to split, the next split date and the score, in plain words. Measured by: 90-day retention and trial-to-paid rate.
 
-### 6. Inside the product
+### 7. Inside the product
 - **Eyebrow:** Inside the product
 - **Heading:** What owners see now
 - **Three screens, one line each:** Income split: one screen to split income, with current and target percentages explained where they appear. Profit: the quarterly payout is the reward the book promises, so it gets its own moment, not another form. Debt: paying down debt reads as progress, with a debt-free date to aim for and the next payment day.
 - **Visual:** the three web screens as tabs, starting on Income split.
 
-### 7. Design system (consistent, scalable, safe with AI)
+### 8. Design system (consistent, scalable, safe with AI)
 - **Eyebrow:** Design system
 - **Heading:** A design system that scales without breaking
 - **Intro:** We designed one system for the whole product: the website, web app and mobile app. It keeps every screen consistent, grows with new features, and lets AI work on it without breaking what's built.
@@ -129,18 +154,17 @@ Modeled on the user's reference of 9 Dec 2026: a tag row, then one card with Abo
 - **The rules, one line:** How AI works on it safely: exact matches are applied, close matches go to a designer, notes replace forced changes, and every module is checked pixel by pixel against a saved baseline.
 - Source: sections 11 and 17 of `knowledge/profit-first-case-study-source.md`. Not published: names of internal reviewers and tooling.
 
-### 8. Results
+### 9. Results
 - **Eyebrow:** Results
 - **Heading:** Early results, eight weeks after launch
 - **Numbers (4):** 4x activation rate, new web accounts (7.7% to 30%; 7 of 91 from April to June 2026, then 16 of 53) · 2.4x core task completion (27% to 65%) · −71% median onboarding time (21 min to 6 min) · −68% bank connection failures per success (0.73 to 0.23)
-- **The problems the audit named, before and after:** bank connection rate for new mobile users 2.4% to 15% · support tickets from people trying to cancel 334 to self serve · Settings as a destination, #1 screen to 8th
-- **Live:** website, web app and mobile app. **Fixed:** cancelling takes a minute in the app, not a ticket.
+- Cut in the reference pass (9 Dec): the before and after table (bank connection rate for new mobile accounts 2.4% to 15%, cancel tickets 334 to self serve, Settings #1 to 8th) and the live and fixed rows. Four numbers carry the section.
 - **Note:** Product analytics for the 30 days to 8 December 2026, against the audit's analytics and tickets. Eight weeks and small samples, so read these as direction, not proof. Activation means a new account ran its first income split. [confirm client sign-off to publish these figures]
 
-### 9. In their words
+### 10. In their words
 - **Eyebrow:** In their words
 - **Quote:** [confirm client quote: 40 words or fewer on working with UXTeam]
-- **Name:** [confirm name], [confirm role], Profit First App
+- **Name:** [confirm name], [confirm role], Profit First App, with a small round photo. [confirm client photo]
 
 ## Words we use
 
@@ -174,14 +198,14 @@ Pick: A. One idea reads first, the artifacts prove it, and it differs from the c
 
 **Three decisions (High).**
 Idea: three calls, each tied to the metric, each with what it replaced.
-Keep: decision titles, before and after in one line each, the metric it is measured by. Cut: screenshots (the deliverables above carry them). Move: the four product screens to section 6.
-Options: A) alternating rows of text and image. B) a Before → After → Measured by row per decision, text only. C) sticky text with scrolling visuals.
-Pick: B (9 Dec). A looked like the deliverables grid; B reads as thinking, not as more screens.
+Keep: decision titles, before and after in one line each, the metric it is measured by, one close-up of the screen it produced. Move: the four product screens to section 7.
+Options: A) alternating rows of text and image. B) a Before → After → Measured by row per decision, then a wide strip of the screen. C) sticky text with scrolling visuals.
+Pick: B (9 Dec). A looked like the deliverables grid; B reads as thinking first, and the strip proves it.
 
 **Results (High).**
 Idea: activation moved, measured early and honestly.
-Keep: four numbers with baselines, the audit problems table, live and fixed, the caveat. Cut: repeating the overview's two outcome cards word for word (the results add baselines and samples).
-Options: A) four numbers in a row, then the table. B) one large number and three smaller ones. C) a before and after chart.
+Keep: four numbers with baselines, the caveat, the source. Cut: the audit problems table and the live and fixed rows (reference pass, 9 Dec), and repeating the overview's two outcome cards word for word.
+Options: A) four numbers in a row. B) one large number and three smaller ones. C) a before and after chart.
 Pick: A. Every number is equal in weight and reads with its baseline.
 
 ## Open questions and placeholders

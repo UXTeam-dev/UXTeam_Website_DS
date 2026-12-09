@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.33 · 9 Dec 2026
+
+Profit First content wireframe v6, reference pass: measured against the playbook and the agency references (words, visuals, media share, longest text run, number treatments). New full-bleed photo band, Owners at work (178:2), between the overview and What we found. Each decision in Three decisions (173:28) now ends on one wide, short strip of the screen it produced, with one arrow per row instead of two. Results (153:161) drops the before and after table and the live and fixed rows. The quote gets the client's photo. Now 11 sections, 12,823px, about 872 words, 17 visuals, media about 43% (was 32%), longest text run without a visual about 155 words (was about 250). The comparison table is in docs/CASE-STUDY-PROFIT-FIRST-STORY.md. No code changed.
+
 ## 2.2.32 · 9 Dec 2026
 
 Profit First content wireframe v6, Design system (172:2): no "drifted" framing. The intro now says we designed one system for the whole product (website, web app and mobile app). The numbers are gone; the section is six screenshot boxes instead: the system across all three surfaces, components, tokens in light and dark, then consistent, scalable and safe with AI, each with one line. The AI rules line stays. Page is 11,189px. docs/CASE-STUDY-PROFIT-FIRST-STORY.md updated. No code changed.
