@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.23 · 9 Dec 2026
+
+Profit First content wireframe v6, project overview (156:2): the outcome card labels now credit our work, "Activation for new web accounts after our redesign" and "Onboarding time after we rebuilt the app's setup", with the from and to line under each. docs/CASE-STUDY-PROFIT-FIRST-STORY.md updated. No code changed.
+
 ## 2.2.22 · 9 Dec 2026
 
 Profit First content wireframe v6, project overview (156:2): each outcome card now explains its number with a plain label and a from and to line, "Activation rate for new web accounts, from 7.7% to 30%, three weeks after launch" and "Median time to finish onboarding, from 21 minutes to 6 minutes". Figures from the coded page. docs/CASE-STUDY-PROFIT-FIRST-STORY.md updated. No code changed.
