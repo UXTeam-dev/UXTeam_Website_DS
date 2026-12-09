@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.67 · 9 Dec 2026
+
+Profit First v9, App audit (208:14): removed the full width "Where signups went" card (242:44). The funnel now lives in the bottom right card (232:134, renamed app-signups-funnel), replacing the 15 step grid: horizontal bars on the Mist panel for signed up 100%, picked a plan 60%, finished onboarding 34%, connected a bank 13% (Navy, label in SemiBold), first allocation 8%, active at 30 days 4% and at 90 days 2%, with the value after each bar. Caption: "Most signups stopped before connecting a bank." Section 2,107px. No code changed.
+
 ## 2.2.66 · 9 Dec 2026
 
 Profit First v9: the three audit screen cards drop their numbered pins, note pins and labels for one title and one description, in the Three decisions text styles (cloned from 195:375 and 195:376). Website audit first card (230:2): "The first screen sold the author, not the app." App audit web onboarding (232:3): "Setup followed the system, not the owner." App audit mobile (232:53): "The app asked a lot before it gave anything back." Each description folds in the earlier findings. No code changed.
