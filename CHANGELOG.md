@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.81
+
+- Figma, How we worked (325:2): timeline rebuilt with nothing singled out. Every bar is now the same Sky bar (12px, 4px radius ends); the G4 App bar and the dashed Peach "App live" marker are gone, and the launch now sits in the Launch and rollout row text. Each row is its own layer with a Heading 3 Small title, a Body/16 line and its dates in the Besley label style (Jun 1 to Jul 6, Jun 12 to Jul 31, Aug 1 to Oct 16, Aug 1 to Nov 30, Oct 16 to Nov 30). Six equal month columns with hairline grid, a stronger top rule under the month names, 120px rows, and the footer "June to November 2026".
+
 ## 2.2.80
 
 - Profit First length is now six months, June to November 2026, as UXTeam confirmed. Figma: the How we worked timeline (325:2) stops at the end of November (six month columns, December removed), the design system bar ends with November, the Launch and rollout bar starts at the October 16 launch, the heading is "Six months, one metric" and the footer reads "June to November 2026". "Over seven months" is now "Over six months" in the overview of the Final page copy (298:1754) and in the v7 to v10 frames (180:67, 181:189, 183:261, 190:66, 195:66, 290:66), which also lose "still ongoing". Coded page: the "Way of working" fact reads "6 months, June to November 2026". The story doc says six months, and the source doc has a note on the published length.
