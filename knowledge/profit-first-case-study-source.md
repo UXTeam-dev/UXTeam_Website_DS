@@ -9,8 +9,9 @@
 
 * This is the **raw source** for the case study. It has everything, in order. Cut it down for the published version.
 * Lines marked **[Internal]** hold commercial terms, file references or client sensitive details. Remove or soften them before publishing.
+* **The published length is six months, June to November 2026.** UXTeam confirmed on Dec 10, 2026 that the timeline stops at the end of November and that rollout started in mid October; use this whatever later sections of this document say.
 * **The engagement is finished.** UXTeam confirmed on Dec 10, 2026 that the work is done, so never describe it as an ongoing partnership, whatever later sections of this document say.
-* **Do not compare the planned length with the real one.** Never publish that the work was planned as 3.5 months and took seven; say only that it ran seven months, June to December 2026.
+* **Do not compare the planned length with the real one.** Never publish that the work was planned as 3.5 months and took longer.
 * **Do not claim dark mode or dark theme work.** UXTeam confirmed on Dec 10, 2026 that it did not work on dark mode, whatever later sections of this document say. Also keep component, variant and token counts out of the published design system section.
 * Numbers come from the client's own data (GA4, Ripple admin analytics, HubSpot and Ripple ticket exports, the discovery call). Where two sources give slightly different values, both are shown with their source.
 * We do not yet have post launch results (conversion, activation, retention on the new designs). Section 18 lists what to collect before publishing.

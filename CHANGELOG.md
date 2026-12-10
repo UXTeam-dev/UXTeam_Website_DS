@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.80
+
+- Profit First length is now six months, June to November 2026, as UXTeam confirmed. Figma: the How we worked timeline (325:2) stops at the end of November (six month columns, December removed), the design system bar ends with November, the Launch and rollout bar starts at the October 16 launch, the heading is "Six months, one metric" and the footer reads "June to November 2026". "Over seven months" is now "Over six months" in the overview of the Final page copy (298:1754) and in the v7 to v10 frames (180:67, 181:189, 183:261, 190:66, 195:66, 290:66), which also lose "still ongoing". Coded page: the "Way of working" fact reads "6 months, June to November 2026". The story doc says six months, and the source doc has a note on the published length.
+
 ## 2.2.79
 
 - Figma, How we worked (325:2): the intro line no longer compares the planned 3.5 months with the seven months it took. It now reads "The website came first, then the web and mobile apps, with the design system growing alongside them, all the way to launch and rollout." Added a note to the source doc to never publish the planned versus actual length.
