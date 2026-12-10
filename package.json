@@ -11,6 +11,7 @@
     "serve": "node scripts/serve.mjs",
     "dev": "node scripts/build.mjs && node scripts/check.mjs; node scripts/serve.mjs",
     "icon": "node scripts/icon.mjs",
+    "share": "node scripts/share.mjs",
     "legacy:build": "node legacy/scripts/build.mjs",
     "legacy:check": "node legacy/scripts/check.mjs",
     "legacy:bundle": "node legacy/scripts/bundle.mjs"

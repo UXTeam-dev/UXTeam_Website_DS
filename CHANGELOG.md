@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.1.19 · 10 Dec 2026
+
+New `npm run share -- <page>` (`scripts/share.mjs`): turns `dist/preview/<page>.html` into one self-contained file in `dist/share/` that opens anywhere, even offline. Both stylesheets are inlined, Manrope and Besley are embedded from `assets/fonts`, and every image is downloaded from new.ux.team and embedded. Aeonik is licensed and not in the repo, so it shows only where it is installed (Manrope otherwise). First file: `dist/share/industry-b2b-saas-ai.html`.
+
 ## 2.1.18 · 10 Dec 2026
 
 B2B SaaS and AI page rebuilt from the final Figma frame 3440:13000 ("Page variation 3 · Problem first"), `src/pages/industry-b2b-saas-ai.html` and PART W rewritten:

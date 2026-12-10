@@ -20,6 +20,7 @@ npm run classes   # rebuilds the class registry (after any CSS change)
 npm run check     # the mandatory check for pages and CSS (run after build)
 npm run serve     # http://localhost:4321/preview/homepage.html
 npm run dev       # build, check, then serve
+npm run share -- <page>   # one self-contained file to send: dist/share/<page>.html
 ```
 
 ## How the live site is put together

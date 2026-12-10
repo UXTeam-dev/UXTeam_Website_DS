@@ -222,14 +222,16 @@ src/starters/page.html     Start every new page from this
 scripts/build.mjs          npm run build
 scripts/classes.mjs        npm run classes (writes the registry)
 scripts/check.mjs          npm run check: the mandatory gate for pages and CSS
+scripts/share.mjs          npm run share -- <page>: one self-contained preview file to send
 dist/wordpress/            Paste-ready page bodies and the footer global section
 dist/preview/              Full pages to review in a browser (stand-in header, images from new.ux.team)
+dist/share/                Self-contained previews from npm run share (CSS, fonts and images embedded)
 dist/css/                  uxteam-site.css and uxteam-site-additions.css
 
 legacy/                    The old ux- system (before the developers' CSS). Not used for new pages; kept as a visual reference while its designs are converted
 ```
 
-Commands: `npm run build`, `npm run classes` (after any CSS change), `npm run check` (run after every build; must pass), `npm run serve` (http://localhost:4321/preview/<page>.html), `npm run dev`, `npm run icon -- <word>` (find a Phosphor icon). Legacy: `npm run legacy:build`, `legacy:check`, `legacy:bundle`.
+Commands: `npm run build`, `npm run classes` (after any CSS change), `npm run check` (run after every build; must pass), `npm run serve` (http://localhost:4321/preview/<page>.html), `npm run dev`, `npm run icon -- <word>` (find a Phosphor icon), `npm run share -- <page>` (one self-contained preview file to send). Legacy: `npm run legacy:build`, `legacy:check`, `legacy:bundle`.
 
 Figma file: **UXTeam Website 2026**, key `9JQFLWC1KBelhUEaEZ6I1C`.
 - Final Design Pages `1231:508` (approved pages, the only design source of truth)
