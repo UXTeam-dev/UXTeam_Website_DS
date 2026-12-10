@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.1.22 · 10 Dec 2026
+
+B2B SaaS and AI page: the adoption checklist section has more space above its heading, 120px on desktop (was 80px) and 100px on tablet. Mobile stays at 72px.
+
 ## 2.1.21 · 10 Dec 2026
 
 B2B SaaS and AI page: the client row "SaaS and AI companies we have worked with" shows six labeled logo boxes (the shared `uxt-placeholder`, sized by the new `uxt-sector-clients-box` in PART W) instead of the six client logos, until the logos are chosen.
