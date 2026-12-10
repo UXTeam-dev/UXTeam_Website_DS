@@ -14,7 +14,7 @@
  *   attributes. The doc comment at the top of a partial is not copied into the output.
  *
  * The preview is the only place this build adds anything that is not in the
- * page: a stand-in header, the footer global section, the two stylesheets and
+ * page: a stand-in for the site header (styled like the live one), the footer global section, the two stylesheets and
  * a stand-in FAQ script (the live site has its own). Nothing from the preview
  * shell goes to WordPress.
  */
@@ -90,18 +90,79 @@ function additions() {
 /* ---------- preview shell ---------- */
 const forPreview = (html) => html.replace(/(["'(])\/wp-content\//g, `$1${LIVE}/wp-content/`);
 
-const STANDIN_HEADER = `<!-- PREVIEW ONLY: stand-in for Salient's native header. Not part of the page. -->
-<header class="preview-header"><a href="#" class="preview-logo">UXTeam</a><nav><a href="#">What We Do</a><a href="#">UXAudit</a><a href="#">Work</a><a href="#">About</a><a href="#">Insights</a><a href="#">Contact</a></nav></header>`;
+/* The site header as on the live site (Salient, Figma SL-01 2099:476): a
+   transparent bar over the hero with the logo, the centered menu and the
+   Glass "Book a Discovery Call" button. Scrolling up below the hero slides in
+   a pinned Ink bar; scrolling down hides it (PART O). Pages with a light hero
+   get the light version (Figma 2516:14843). */
+const LIGHT_HEADER = new Set(['careers.html']);
+const logoSvg = (file) => readFileSync(join(ROOT, 'assets', 'logos', file), 'utf8')
+  .replace(/<\?xml[^>]*>\s*/, '').replace(/\s(role|aria-label)="[^"]*"/g, '').replace(/<svg\b/, '<svg class="preview-logo-img" aria-hidden="true" focusable="false"').trim();
+const CARET = '<svg viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M14 8 9 13 4 8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+const ARROW = '<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+const standinHeader = (light) => `<!-- PREVIEW ONLY: stand-in for Salient's native header. Not part of the page. -->
+<header class="preview-header${light ? ' is-light' : ''}" data-preview-header>
+  <div class="preview-bar">
+    <a href="${LIVE}/" class="preview-logo" aria-label="UXTeam home"><span class="preview-logo-white">${logoSvg('uxteam-logo-white.svg')}</span><span class="preview-logo-navy">${logoSvg('uxteam-logo-navy.svg')}</span></a>
+    <nav class="preview-nav" aria-label="Main"><a href="${LIVE}/what-we-do/">What We Do${CARET}</a><a href="#">UXAudit</a><a href="${LIVE}/success-stories/">Work${CARET}</a><a href="${LIVE}/about/">About${CARET}</a><a href="${LIVE}/insights/">Insights</a><a href="#book-call">Contact</a></nav>
+    <div class="preview-actions">
+      <a href="#book-call" class="preview-cta"><span class="preview-cta-full">Book a Discovery Call</span><span class="preview-cta-short">Book a Call</span><span class="preview-cta-circle">${ARROW}</span></a>
+      <button type="button" class="preview-toggle" aria-expanded="false" aria-controls="preview-menu" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+  <nav class="preview-menu" id="preview-menu" aria-label="Main" hidden><a href="${LIVE}/what-we-do/">What We Do</a><a href="#">UXAudit</a><a href="${LIVE}/success-stories/">Work</a><a href="${LIVE}/about/">About</a><a href="${LIVE}/insights/">Insights</a><a href="#book-call">Contact</a></nav>
+</header>`;
 
 const STANDIN_CSS = `/* PREVIEW ONLY. Not part of uxteam-site.css. */
 body{margin:0}
-.preview-header{position:sticky;top:0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:18px 120px;background:#0a1b33;font:500 16px/1 'Manrope',sans-serif}
-.preview-header a{color:#fff;text-decoration:none;margin-left:28px}.preview-logo{margin-left:0!important;font-weight:600;font-size:20px}
-.preview-note{font:13px/1.4 'Manrope',sans-serif;background:#fedfba;color:#0a1b33;padding:8px 120px}
-@media (max-width:999px){.preview-header,.preview-note{padding-left:24px;padding-right:24px}.preview-header nav{display:none}}`;
+.preview-header{position:absolute;z-index:9000;top:0;left:0;right:0;color:#fff}
+.preview-bar{position:relative;display:flex;align-items:center;justify-content:space-between;box-sizing:border-box;max-width:1440px;height:92px;margin:0 auto;padding:0 120px}
+.preview-header.is-pinned{position:fixed;background:#0d1315;color:#fff;box-shadow:0 8px 24px rgba(8,18,25,.18);transform:translateY(-100%);transition:transform .3s ease-out}
+.preview-header.is-pinned.is-shown{transform:none}
+.preview-logo{display:block;line-height:0}.preview-logo-img{width:156px;height:38px}
+.preview-logo-navy{display:none}
+.preview-header.is-light:not(.is-pinned):not(.is-open){color:#0a1b33}
+.preview-header.is-light:not(.is-pinned):not(.is-open) .preview-logo-white{display:none}
+.preview-header.is-light:not(.is-pinned):not(.is-open) .preview-logo-navy{display:block}
+.preview-nav{position:absolute;left:50%;top:50%;display:flex;gap:28px;transform:translate(-50%,-50%)}
+.preview-nav a{display:inline-flex;align-items:center;gap:6px;color:inherit;text-decoration:none;white-space:nowrap;font:400 16px/1.6 'Manrope',sans-serif;transition:opacity .2s}
+.preview-nav a:hover{opacity:.75}.preview-nav svg{width:18px;height:18px}
+.preview-actions{display:flex;align-items:center;gap:16px}
+.preview-cta{display:inline-flex;align-items:center;gap:12px;min-height:50px;box-sizing:border-box;padding:12px 12px 12px 20px;border-radius:999px;background:rgba(255,255,255,.1);color:#fff;text-decoration:none;white-space:nowrap;font:500 17px/1.5 'Aeonik','Manrope',sans-serif;transition:background .2s}
+.preview-cta:hover{background:rgba(255,255,255,.2)}
+.preview-cta-circle{display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;border-radius:50%;background:#fff;color:#0a1b33}.preview-cta-circle svg{width:14px;height:14px}
+.preview-header.is-light:not(.is-pinned):not(.is-open) .preview-cta{background:#0a1b33}
+.preview-header.is-light:not(.is-pinned):not(.is-open) .preview-cta-circle{background:rgba(255,255,255,.3);color:#fff}
+.preview-cta-short{display:none}
+.preview-toggle{display:none;flex-direction:column;justify-content:center;gap:5px;width:30px;height:30px;padding:0 4px;border:0;background:none;color:inherit;cursor:pointer}
+.preview-toggle span{display:block;height:2px;border-radius:2px;background:currentColor}
+.preview-menu{padding:8px 40px 32px;background:#0d1315}
+.preview-menu[hidden]{display:none}
+.preview-menu a{display:block;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.12);color:#fff;text-decoration:none;font:500 22px/1.3 'Aeonik','Manrope',sans-serif}
+.preview-header.is-open{background:#0d1315}
+@media (max-width:1199px){.preview-nav,.preview-cta{display:none}.preview-toggle{display:flex}.preview-bar{height:70px;padding:0 40px}.preview-logo-img{width:123px;height:30px}}
+@media (max-width:767px){.preview-bar{padding:0 15px}.preview-menu{padding:8px 15px 32px}.preview-cta{display:inline-flex;min-height:44px;padding:8px 8px 8px 16px;font-size:16px}.preview-cta-full{display:none}.preview-cta-short{display:inline}}
+@media (prefers-reduced-motion:reduce){.preview-header.is-pinned{transition:none}}`;
 
-const STANDIN_JS = `<!-- PREVIEW ONLY: stand-in FAQ toggle. The live site uses its own global script. -->
+const STANDIN_JS = `<!-- PREVIEW ONLY: stand-in header behavior and FAQ toggle. The live site uses its own scripts. -->
 <script>
+(function () {
+  var h = document.querySelector('[data-preview-header]');
+  if (!h) return;
+  var last = window.scrollY, t = h.querySelector('.preview-toggle'), m = document.getElementById('preview-menu');
+  window.addEventListener('scroll', function () {
+    var y = window.scrollY;
+    if (y <= h.offsetHeight) { h.classList.remove('is-pinned', 'is-shown'); }
+    else { h.classList.add('is-pinned'); h.classList.toggle('is-shown', y < last); }
+    last = y;
+  }, { passive: true });
+  t.addEventListener('click', function () {
+    var open = t.getAttribute('aria-expanded') !== 'true';
+    t.setAttribute('aria-expanded', String(open)); t.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    m.hidden = !open; h.classList.toggle('is-open', open);
+  });
+  m.addEventListener('click', function (e) { if (e.target.closest('a')) t.click(); });
+})();
 document.querySelectorAll('.uxt-faq-question').forEach(function (b) {
   b.addEventListener('click', function () {
     var item = b.closest('.uxt-faq-item'), panel = document.getElementById(b.getAttribute('aria-controls'));
@@ -113,7 +174,7 @@ document.querySelectorAll('.uxt-faq-question').forEach(function (b) {
 });
 </script>`;
 
-function previewDoc(title, body, footer) {
+function previewDoc(title, body, footer, light = false) {
   return `<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -125,8 +186,7 @@ function previewDoc(title, body, footer) {
 <style>${STANDIN_CSS}</style>
 </head>
 <body>
-${STANDIN_HEADER}
-<p class="preview-note">Preview. Images load from ${LIVE}. Aeonik shows only where it is installed. Header and FAQ script are stand-ins.</p>
+${standinHeader(light)}
 ${forPreview(body)}
 ${forPreview(footer)}
 ${STANDIN_JS}
@@ -151,7 +211,7 @@ export function build({ quiet = false } = {}) {
     const body = expand(readFileSync(join(SRC, 'pages', f), 'utf8'), f).trim() + '\n';
     writeFileSync(join(DIST, 'wordpress', f), body);
     const title = basename(f, '.html').replace(/-/g, ' ').replace(/^./, (c) => c.toUpperCase());
-    writeFileSync(join(DIST, 'preview', f), previewDoc(title, body, footer));
+    writeFileSync(join(DIST, 'preview', f), previewDoc(title, body, footer, LIGHT_HEADER.has(f)));
   }
 
   // starters build too, so a broken include in a starter is caught early

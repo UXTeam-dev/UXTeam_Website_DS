@@ -2,6 +2,12 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.1.20 · 10 Dec 2026
+
+- B2B SaaS and AI page: the hero gradient is taller (the dark part runs further down before it fades into white) and the hero leaves 101px at the top for the site header, which sits over it as on the live site.
+- B2B SaaS and AI page: What we design is the homepage services section as it is on the homepage (heading, card titles and text sizes, card borders, spacing), with the page's six services. The intro line and the "See everything we do" button are removed and PART W no longer changes the section.
+- Previews (`dist/preview`, `dist/share`): the stand-in header now looks like the live site header (Figma SL-01 2099:476): transparent over the hero, white UXTeam logo, centered menu with carets, the Glass "Book a Discovery Call" button, a pinned Ink bar on scroll up, and a menu button below 1200px. Careers gets the light version. The peach preview note bar is removed.
+
 ## 2.1.19 · 10 Dec 2026
 
 New `npm run share -- <page>` (`scripts/share.mjs`): turns `dist/preview/<page>.html` into one self-contained file in `dist/share/` that opens anywhere, even offline. Both stylesheets are inlined, Manrope and Besley are embedded from `assets/fonts`, and every image is downloaded from new.ux.team and embedded. Aeonik is licensed and not in the repo, so it shows only where it is installed (Manrope otherwise). First file: `dist/share/industry-b2b-saas-ai.html`.

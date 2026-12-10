@@ -109,9 +109,6 @@ function share(page) {
     return uri ? `url(${q}${uri}${q})` : m;
   });
 
-  html = html.replace(/<p class="preview-note">[^<]*<\/p>/,
-    '<p class="preview-note">Shareable preview of the page. The header is a stand-in for the site header. Headings use Aeonik where it is installed, otherwise Manrope.</p>');
-
   const out = join(DIST, 'share', `${page}.html`);
   mkdirSync(dirname(out), { recursive: true });
   writeFileSync(out, html);

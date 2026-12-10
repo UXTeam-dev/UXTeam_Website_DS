@@ -38,10 +38,10 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 | `uxt-eyebrow` | anywhere | not used yet |
 | `uxt-full` | anywhere | global/footer-global.html, pages/careers.html, pages/homepage.html +15 |
 | `uxt-h1` | anywhere | pages/careers.html, pages/homepage.html, pages/industry-b2b-saas-ai.html +3 |
-| `uxt-h2` | anywhere | global/footer-global.html, pages/careers.html, pages/homepage.html +14 |
+| `uxt-h2` | anywhere | global/footer-global.html, pages/careers.html, pages/homepage.html +15 |
 | `uxt-h3` | anywhere | pages/careers.html, pages/homepage.html, pages/industry-b2b-saas-ai.html +9 |
 | `uxt-h3-sm` | anywhere | pages/careers.html, pages/homepage.html, pages/industry-b2b-saas-ai.html +7 |
-| `uxt-heading` | anywhere | global/footer-global.html, pages/homepage.html, pages/what-we-do.html +13 |
+| `uxt-heading` | anywhere | global/footer-global.html, pages/homepage.html, pages/industry-b2b-saas-ai.html +14 |
 | `uxt-home` | anywhere | pages/careers.html, pages/homepage.html, pages/industry-b2b-saas-ai.html +2 |
 | `uxt-label` | anywhere | global/footer-global.html, pages/careers.html |
 | `uxt-link` | anywhere | not used yet |
@@ -91,9 +91,9 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 | `uxt-faq-item` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/elements/faq-item-open.html +2 |
 | `uxt-faq-list` | inside `.uxt-home` | pages/homepage.html, pages/industry-b2b-saas-ai.html, pages/what-we-do.html +1 |
 | `uxt-h1` | anywhere | pages/careers.html, pages/homepage.html, pages/industry-b2b-saas-ai.html +3 |
-| `uxt-h2` | anywhere | global/footer-global.html, pages/careers.html, pages/homepage.html +14 |
+| `uxt-h2` | anywhere | global/footer-global.html, pages/careers.html, pages/homepage.html +15 |
 | `uxt-h3` | anywhere | pages/careers.html, pages/homepage.html, pages/industry-b2b-saas-ai.html +9 |
-| `uxt-heading` | anywhere | global/footer-global.html, pages/homepage.html, pages/what-we-do.html +13 |
+| `uxt-heading` | anywhere | global/footer-global.html, pages/homepage.html, pages/industry-b2b-saas-ai.html +14 |
 | `uxt-hero` | inside `.uxt-home` | pages/homepage.html, pages/industry-b2b-saas-ai.html, pages/what-we-do.html +2 |
 | `uxt-hero-content` | inside `.uxt-home` | pages/homepage.html, pages/industry-b2b-saas-ai.html, pages/what-we-do.html +2 |
 | `uxt-home` | anywhere | pages/careers.html, pages/homepage.html, pages/industry-b2b-saas-ai.html +2 |
@@ -155,7 +155,7 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 |---|---|---|
 | `uxt-accent` | anywhere | global/footer-global.html, pages/careers.html, pages/homepage.html +11 |
 | `uxt-approach` | anywhere | pages/homepage.html, partials/sections/approach-stats.html |
-| `uxt-h2` | anywhere | global/footer-global.html, pages/careers.html, pages/homepage.html +14 |
+| `uxt-h2` | anywhere | global/footer-global.html, pages/careers.html, pages/homepage.html +15 |
 | `uxt-main-footer` | anywhere | global/footer-global.html |
 | `uxt-main-footer-address` | anywhere | global/footer-global.html |
 | `uxt-main-footer-bottom` | anywhere | global/footer-global.html |
@@ -201,7 +201,7 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 | `uxt-cta-role` | inside `.uxt-cta-person` | global/footer-global.html |
 | `uxt-cta-success` | anywhere | global/footer-global.html |
 | `uxt-cta-success-icon` | anywhere | global/footer-global.html |
-| `uxt-h2` | anywhere | global/footer-global.html, pages/careers.html, pages/homepage.html +14 |
+| `uxt-h2` | anywhere | global/footer-global.html, pages/careers.html, pages/homepage.html +15 |
 | `uxt-label` | anywhere | global/footer-global.html, pages/careers.html |
 | `uxt-p` | anywhere | pages/careers.html, pages/homepage.html, pages/industry-b2b-saas-ai.html +17 |
 
@@ -273,7 +273,7 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 | `uxt-cta-form-wrap` | anywhere | global/footer-global.html |
 | `uxt-cta-founder` | inside `.uxt-cta` | global/footer-global.html |
 | `uxt-cta-info` | anywhere | global/footer-global.html |
-| `uxt-heading` | anywhere | global/footer-global.html, pages/homepage.html, pages/what-we-do.html +13 |
+| `uxt-heading` | anywhere | global/footer-global.html, pages/homepage.html, pages/industry-b2b-saas-ai.html +14 |
 
 ## PART M: WHAT WE DO PAGE  (Figma 1852:10874, prototype 1857:781)
 
@@ -302,7 +302,7 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 | `uxt-full` | anywhere | global/footer-global.html, pages/careers.html, pages/homepage.html +15 |
 | `uxt-h3` | anywhere | pages/careers.html, pages/homepage.html, pages/industry-b2b-saas-ai.html +9 |
 | `uxt-h3-sm` | anywhere | pages/careers.html, pages/homepage.html, pages/industry-b2b-saas-ai.html +7 |
-| `uxt-heading` | anywhere | global/footer-global.html, pages/homepage.html, pages/what-we-do.html +13 |
+| `uxt-heading` | anywhere | global/footer-global.html, pages/homepage.html, pages/industry-b2b-saas-ai.html +14 |
 | `uxt-p` | anywhere | pages/careers.html, pages/homepage.html, pages/industry-b2b-saas-ai.html +17 |
 | `uxt-why-grid` | inside `.uxt-wwd` | pages/what-we-do.html, partials/sections/why.html |
 | `uxt-why-icon` | inside `.uxt-wwd` | pages/what-we-do.html, partials/sections/why.html |
@@ -422,10 +422,10 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 | `uxt-faq-panel` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/elements/faq-item-open.html +2 |
 | `uxt-faq-question` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/elements/faq-item-open.html +2 |
 | `uxt-h1` | anywhere | pages/careers.html, pages/homepage.html, pages/industry-b2b-saas-ai.html +3 |
-| `uxt-h2` | anywhere | global/footer-global.html, pages/careers.html, pages/homepage.html +14 |
+| `uxt-h2` | anywhere | global/footer-global.html, pages/careers.html, pages/homepage.html +15 |
 | `uxt-h3` | anywhere | pages/careers.html, pages/homepage.html, pages/industry-b2b-saas-ai.html +9 |
 | `uxt-h3-sm` | anywhere | pages/careers.html, pages/homepage.html, pages/industry-b2b-saas-ai.html +7 |
-| `uxt-heading` | anywhere | global/footer-global.html, pages/homepage.html, pages/what-we-do.html +13 |
+| `uxt-heading` | anywhere | global/footer-global.html, pages/homepage.html, pages/industry-b2b-saas-ai.html +14 |
 | `uxt-p` | anywhere | pages/careers.html, pages/homepage.html, pages/industry-b2b-saas-ai.html +17 |
 | `uxt-stat-num` | anywhere | pages/homepage.html, partials/sections/approach-stats.html |
 | `uxt-stat-plus` | inside `.uxt-about` | not used yet |
@@ -491,10 +491,10 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 | `uxt-careers-voices` | inside `.uxt-careers` | pages/careers.html |
 | `uxt-careers-why` | inside `.uxt-careers` | pages/careers.html |
 | `uxt-h1` | anywhere | pages/careers.html, pages/homepage.html, pages/industry-b2b-saas-ai.html +3 |
-| `uxt-h2` | anywhere | global/footer-global.html, pages/careers.html, pages/homepage.html +14 |
+| `uxt-h2` | anywhere | global/footer-global.html, pages/careers.html, pages/homepage.html +15 |
 | `uxt-h3` | anywhere | pages/careers.html, pages/homepage.html, pages/industry-b2b-saas-ai.html +9 |
 | `uxt-h3-sm` | anywhere | pages/careers.html, pages/homepage.html, pages/industry-b2b-saas-ai.html +7 |
-| `uxt-heading` | anywhere | global/footer-global.html, pages/homepage.html, pages/what-we-do.html +13 |
+| `uxt-heading` | anywhere | global/footer-global.html, pages/homepage.html, pages/industry-b2b-saas-ai.html +14 |
 | `uxt-label` | anywhere | global/footer-global.html, pages/careers.html |
 | `uxt-p` | anywhere | pages/careers.html, pages/homepage.html, pages/industry-b2b-saas-ai.html +17 |
 | `uxt-step` | inside `.uxt-home` | pages/careers.html, pages/homepage.html, pages/what-we-do.html +1 |
@@ -522,7 +522,7 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 | `uxt-h1` | anywhere | pages/careers.html, pages/homepage.html, pages/industry-b2b-saas-ai.html +3 |
 | `uxt-h3` | anywhere | pages/careers.html, pages/homepage.html, pages/industry-b2b-saas-ai.html +9 |
 | `uxt-h3-sm` | anywhere | pages/careers.html, pages/homepage.html, pages/industry-b2b-saas-ai.html +7 |
-| `uxt-heading` | anywhere | global/footer-global.html, pages/homepage.html, pages/what-we-do.html +13 |
+| `uxt-heading` | anywhere | global/footer-global.html, pages/homepage.html, pages/industry-b2b-saas-ai.html +14 |
 | `uxt-hero-content` | inside `.uxt-home` | pages/homepage.html, pages/industry-b2b-saas-ai.html, pages/what-we-do.html +2 |
 | `uxt-outcomes` | inside `.uxt-home` | pages/homepage.html, pages/industry-b2b-saas-ai.html, pages/what-we-do.html +1 |
 | `uxt-p` | anywhere | pages/careers.html, pages/homepage.html, pages/industry-b2b-saas-ai.html +17 |
@@ -598,11 +598,7 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 | `uxt-sector-stats` | inside `.uxt-sector` | pages/industry-b2b-saas-ai.html |
 | `uxt-sector-why` | inside `.uxt-sector` | pages/industry-b2b-saas-ai.html |
 | `uxt-service-card` | inside `.uxt-home` | pages/homepage.html, pages/industry-b2b-saas-ai.html, partials/sections/services.html |
-| `uxt-service-groups` | inside `.uxt-home` | pages/homepage.html, pages/industry-b2b-saas-ai.html, partials/sections/services.html |
-| `uxt-service-question` | inside `.uxt-home` | pages/homepage.html, pages/industry-b2b-saas-ai.html, partials/sections/services.html |
 | `uxt-service-row` | inside `.uxt-home` | pages/homepage.html, pages/industry-b2b-saas-ai.html, partials/sections/services.html |
-| `uxt-service-stack` | inside `.uxt-home` | pages/homepage.html, pages/industry-b2b-saas-ai.html, partials/sections/services.html |
-| `uxt-services` | inside `.uxt-home` | pages/homepage.html, pages/industry-b2b-saas-ai.html, partials/sections/services.html |
 
 ## src/css/hooks.json: 
 

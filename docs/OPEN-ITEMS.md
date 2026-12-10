@@ -42,6 +42,7 @@ Built from the final Figma frame 3440:13000 ("Page variation 3 · Problem first"
 | Client row: logos come from the live media library (`/wp-content/uploads/2026/09/*-featured-logo.png`, `2026/10/voro-homepage.svg`) | Check they are the current files |
 | Links: UXAudit page, AI agent experience, Conversion optimization, terms and pricing | Point to the matching card on What we do (`/what-we-do/#cap-…`, `#how-we-work`); comments in the markup name the final page |
 | Timeline tabs: no script is allowed on the page (CSS-GUIDE 4.6), so the two tabs are radio buttons and CSS shows the chosen track | Works without a script; arrow keys switch tracks |
+| What we design: the homepage services section as on the homepage, as the client asked. Figma's intro line ("One team designs your product, your website, and your AI features…") and the "See everything we do" button are left out | Add them back if wanted |
 | Testimonials: Vishal Rana (Qwary) and Daniel Shamooil (VORO), both published | Confirm both can be used here |
 | SEO: title "B2B SaaS & AI UX Design Agency \| UXTeam", the meta description, FAQPage and Service schema | Written in the page's header comment; set in WordPress |
 

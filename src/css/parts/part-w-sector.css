@@ -39,8 +39,12 @@
 /* ---------- 1. Hero: the homepage hero (Part C) with the text on the
    left and image boxes on the right that fade into the white ---------- */
 .uxt-sector .uxt-sector-hero {
-    padding: 9px 0 0;
+    /* Salient's transparent header sits over the top 101px, as on the
+       homepage. The homepage hero gradient, stretched so the dark part
+       runs further down before it fades into white */
+    padding: 101px 0 0;
     overflow: hidden;
+    background: linear-gradient(180deg, #0d1315 0%, rgba(10, 27, 51, 0.9) 40%, #5c6d85 70%, #fffdf7 94%, #ffffff 100%);
 }
 
 .uxt-sector .uxt-sector-hero-grid {
@@ -52,7 +56,7 @@
 
 .uxt-sector .uxt-sector-hero .uxt-hero-content {
     align-items: flex-start;
-    margin-top: 120px;
+    margin-top: 131px;
     text-align: left;
 }
 
@@ -76,7 +80,7 @@
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 16px;
-    height: 819px;
+    height: 900px;
     overflow: hidden;
 }
 
@@ -404,69 +408,8 @@
     line-height: 1.7 !important;
 }
 
-/* ---------- 6. What we design: the homepage services (Part C), the
-   page's Deep Navy band, wider and with an intro ---------- */
-.uxt-sector .uxt-services .uxt-heading {
-    margin-bottom: 72px;
-}
-
-.uxt-sector .uxt-services .uxt-heading > .uxt-p,
-.uxt-sector .uxt-service-card .uxt-p {
-    color: rgba(255, 255, 255, 0.78) !important;
-}
-
-.uxt-sector .uxt-services .uxt-heading > .uxt-p {
-    max-width: 860px;
-}
-
-.uxt-sector .uxt-service-groups {
-    max-width: none;
-    gap: 56px;
-}
-
-.uxt-sector .uxt-service-question {
-    font-weight: 400 !important;
-}
-
-.uxt-sector .uxt-service-stack {
-    gap: 12px;
-}
-
-.uxt-sector .uxt-service-card {
-    margin-top: 0;
-    background: rgba(255, 255, 255, 0.03);
-    border-color: rgba(169, 251, 255, 0.35);
-}
-
-.uxt-sector .uxt-service-card .uxt-p {
-    margin-top: 8px !important;
-    line-height: 1.7 !important;
-}
-
-.uxt-sector .uxt-service-card .uxt-button {
-    margin-top: 12px;
-}
-
-.uxt-sector .uxt-services .uxt-sector-center {
-    margin-top: 72px;
-}
-
-@media (min-width: 1025px) {
-    .uxt-sector .uxt-services {
-        padding: 130px 0 120px;
-    }
-    .uxt-sector .uxt-service-row {
-        grid-template-columns: 300px minmax(0, 1fr);
-        gap: 64px;
-    }
-    .uxt-sector .uxt-service-question {
-        padding-top: 26px !important;
-        font-size: 26px !important;
-    }
-    .uxt-sector .uxt-service-card {
-        padding: 26px 32px 28px;
-    }
-}
+/* ---------- 6. What we design: the homepage services (Part C) exactly
+   as on the homepage, no changes here except the mobile fix below ---------- */
 
 /* ---------- 7. Adoption checklist ---------- */
 .uxt-sector .uxt-sector-check {
@@ -1006,9 +949,6 @@
     .uxt-sector .uxt-sector-grid-item:nth-child(n + 3) {
         border-top: 1px solid rgba(111, 118, 128, 0.45);
     }
-    .uxt-sector .uxt-service-card {
-        padding: 26px 28px;
-    }
     .uxt-sector .uxt-sector-gantt-head,
     .uxt-sector .uxt-sector-gantt-row {
         grid-template-columns: 220px minmax(0, 1fr);
@@ -1026,7 +966,7 @@
     }
     /* Hero: text only, as the homepage hero on tablet */
     .uxt-sector .uxt-sector-hero {
-        padding: 100px 0 150px;
+        padding: 140px 0 260px;
     }
     .uxt-sector .uxt-sector-hero-grid {
         display: block;
@@ -1112,7 +1052,7 @@
         padding-bottom: 40px;
     }
     .uxt-sector .uxt-sector-hero {
-        padding: 100px 0 120px;
+        padding: 120px 0 200px;
     }
     .uxt-sector .uxt-sector-hero .uxt-h1 {
         font-size: 40px !important;
@@ -1168,15 +1108,6 @@
     }
     .uxt-sector .uxt-sector-grid-item:nth-child(n + 2) {
         border-top: 1px solid rgba(111, 118, 128, 0.45);
-    }
-    .uxt-sector .uxt-services .uxt-heading {
-        margin-bottom: 48px;
-    }
-    .uxt-sector .uxt-service-card {
-        padding: 22px 18px;
-    }
-    .uxt-sector .uxt-services .uxt-sector-center {
-        margin-top: 48px;
     }
     .uxt-sector .uxt-sector-check {
         padding: 72px 0;
