@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.79
+
+- Figma, How we worked (325:2): the intro line no longer compares the planned 3.5 months with the seven months it took. It now reads "The website came first, then the web and mobile apps, with the design system growing alongside them, all the way to launch and rollout." Added a note to the source doc to never publish the planned versus actual length.
+
 ## 2.2.78
 
 - Figma, How we worked (325:2): removed "Partnership, ongoing" from the footer meta, which now reads "June to December 2026", because the engagement is finished. The coded page fact "Partnership, 7 months and ongoing" now reads "7 months, June to December 2026", and "still ongoing" is gone from the story doc. Added a note to the source doc that the work is done and is never to be described as an ongoing partnership.
