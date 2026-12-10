@@ -110,7 +110,7 @@ Modeled on the user's reference of 9 Dec 2026: a tag row, then one card with Abo
 - Removed: the brief quote that sat bottom left ("We need the signups and the cancellations to diverge.", Jason Petro, co-founder). No awards either: this project has none to claim.
 - **Card, right (two short paragraphs):**
   1. Profit First App is the official app of Mike Michalowicz's bestselling book Profit First, a cash management method for small business owners. The app was meant to be the next step after the book. For most readers who signed up, it wasn't.
-  2. Over seven months, still ongoing, we audited the website and the app, redesigned and built the website, designed about 400 screens across the web and mobile apps for Profit First's developers to build, and created the design system behind them.
+  2. Over seven months, we audited the website and the app, redesigned and built the website, designed about 400 screens across the web and mobile apps for Profit First's developers to build, and created the design system behind them.
 - **Size:** compact, about 870px at 1440 wide. Heading at Heading 2, body at 18, numbers at Stat/84, card padding 40. The brief quote sits right under the heading.
 - **Two outcome cards (number, then a label that credits our work, then where it went from and to):** "4x", Activation rate for new web accounts, after our redesign, Accounts that ran a first income split: from 7.7% to 30%, eight weeks after launch · "−71%", Onboarding time, after we cut setup from 15 steps to four, Median, from 21 minutes to 6 minutes.
 - Cut: the at a glance strip and the brief section (folded in here), the photo, the deposit split demo and the formula.

@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.78
+
+- Figma, How we worked (325:2): removed "Partnership, ongoing" from the footer meta, which now reads "June to December 2026", because the engagement is finished. The coded page fact "Partnership, 7 months and ongoing" now reads "7 months, June to December 2026", and "still ongoing" is gone from the story doc. Added a note to the source doc that the work is done and is never to be described as an ongoing partnership.
+
 ## 2.2.77
 
 - Figma, Profit First v9 copy (298:1690): new dark section "12 · How we worked" (325:2) before Results, adapted from the v3 timeline (42:258). Ink background, centered eyebrow with Sky underline, white Heading 2 "Seven months, one metric" and a Body/18 line on how the 3.5 month plan became a partnership. The timeline runs June to December with month columns in Besley, a Heading 3 Small title and a Body/16 line per row, and 8px bars with rounded ends. The bar dates now come from the actual timeline in the source doc instead of the concept's placeholder bars: Audit (website June 1 to 10, platform June 21 to July 6), Website (June 12 to July 31), App (August to October 16, the only G4 bar), Design system (August to December), Launch and rollout (October 16 to December). A dashed Peach line marks "App live · Oct 16". The footer reads "June to December 2026 · Partnership, ongoing". The layer names note that the bars draw in on scroll and that hovering a row shows its dates.
