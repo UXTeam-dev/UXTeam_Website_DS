@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.1.21 · 10 Dec 2026
+
+B2B SaaS and AI page: the client row "SaaS and AI companies we have worked with" shows six labeled logo boxes (the shared `uxt-placeholder`, sized by the new `uxt-sector-clients-box` in PART W) instead of the six client logos, until the logos are chosen.
+
 ## 2.1.20 · 10 Dec 2026
 
 - B2B SaaS and AI page: the hero gradient is taller (the dark part runs further down before it fades into white) and the hero leaves 101px at the top for the site header, which sits over it as on the live site.

@@ -8,7 +8,7 @@
    Reuses the homepage styles (Part C) for the outcome cards, services,
    ways to work and FAQ, and only adjusts them here. New on this page:
      1. Hero: left text and image boxes for project work (3440:13830)
-     2. SaaS and AI clients: a static row of six logos (3440:13965)
+     2. SaaS and AI clients: a static row of six logo boxes (3440:13965)
      3. Results at a glance: a quote and a stats strip (3463:31852)
      5. Where products lose users / 10. Why UXTeam: a 3 by 2 hairline
         grid with Phosphor Light icons (3446:7887, 3447:31031)
@@ -161,6 +161,14 @@
 
 .uxt-sector .uxt-sector-clients-list .uxt-sector-clients-svg {
     height: 26px !important;
+}
+
+/* Logo boxes until the logos are chosen: the shared image box (PART S)
+   filling the 168 x 64 slot */
+.uxt-sector .uxt-sector-clients-box {
+    height: 100%;
+    aspect-ratio: auto;
+    padding: 8px;
 }
 
 /* ---------- 3. Results at a glance ---------- */
