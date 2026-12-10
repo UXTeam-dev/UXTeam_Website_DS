@@ -2,6 +2,14 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.1.18 · 10 Dec 2026
+
+B2B SaaS and AI page rebuilt from the final Figma frame 3440:13000 ("Page variation 3 · Problem first"), `src/pages/industry-b2b-saas-ai.html` and PART W rewritten:
+- Order: hero with image boxes, SaaS and AI clients row, results at a glance (Qwary quote and a G4 stats strip), case studies (the homepage outcome cards), where SaaS and AI products lose users, what we design (the homepage services on Deep Navy), adoption checklist, how a project runs, ways to work together, why UXTeam, FAQ.
+- New on this page, each its own `uxt-sector-*` block: the left-aligned hero with six image boxes fading into white; a static row of six SaaS and AI client logos; the quote and stats strip; a 3 by 2 hairline grid with Phosphor Light icons (problems and why UXTeam); the adoption scorecard with a Mist prompt; the project timeline with two track tabs (SaaS website about 10 weeks, product or app about 16 weeks) and a week chart, CSS only; a Mist CTA band under the ways to work.
+- Type follows the Figma: 64px hero heading, 20px FAQ questions and 16px answers, 16px service card text, 21px why UXTeam titles.
+- The Figma "Let's talk" section is the global booking card, so it is not in the page. The old capability stack, AI band, fit list and approach rules are removed from PART W.
+
 ## 2.1.17 · 7 Dec 2026
 
 B2B SaaS and AI page: the success stories section now uses the homepage outcome cards exactly as approved (`partials/sections/outcomes.html`: same two cards, copy, images and heading) instead of the Qwary and My Traffic Tickets versions with placeholders. PART W drops the placeholder card rules and keeps only the normal section spacing above the cards.

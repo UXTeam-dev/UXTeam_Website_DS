@@ -1,38 +1,30 @@
 /* =====================================================================
-   PART W | INDUSTRY PAGES  (no Figma page frame yet; graphics on the
-   Figma working page "Graphic Work" 2891:718, section "B2B SaaS and AI
-   page · Graphics" 3246:5051, and the Graphics board 2638:6786)
+   PART W | INDUSTRY PAGES  (Figma 3440:13000, "Page variation 3 ·
+   Problem first" on the page "B2B AI & SaaS" 3291:12311)
    HTML: src/pages/industry-b2b-saas-ai.html, wrapped in
          <div class="uxt-home uxt-sector">
    Scope: .uxt-sector
    One wrapper key for the industry pages (B2B SaaS and AI first).
-   Reuses the homepage styles (Part C) for the hero, logo strip, approach
-   columns, outcome cards, process and FAQ. This part only adds what is new:
-     2. Where products lose users: the homepage approach columns on the
-        page's Warm Glow band, six columns in two rows.
-     3. What we design: the What we do capability stack (sticky tabs and
-        stacked cards). PART M, N, P and Q are scoped to .uxt-wwd, so
-        their rules are moved here for .uxt-sector (CSS-GUIDE 3.3). The
-        What we do script only runs in .uxt-wwd and a page may not add
-        one (CSS-GUIDE 4.6), so the tabs are anchor links and the
-        stacking is CSS only.
-     4. AI trust: the page's Deep Navy band, four unfilled cards with a
-        G4 stroke and curated 48px icons (an approach section: no
-        mockups, LLM.md 13.6), then a proof row.
-     5. Why UXTeam: white, four columns as on What we do (Part M, which
-        is scoped to .uxt-wwd), then one client quote.
-     6. Outcomes: the homepage outcome cards as approved (Part C), with
-        the normal section spacing.
-     7. How we work: the approved process, then three points on tint
-        tiles under a hairline, one centered Primary.
+   Reuses the homepage styles (Part C) for the outcome cards, services,
+   ways to work and FAQ, and only adjusts them here. New on this page:
+     1. Hero: left text and image boxes for project work (3440:13830)
+     2. SaaS and AI clients: a static row of six logos (3440:13965)
+     3. Results at a glance: a quote and a stats strip (3463:31852)
+     5. Where products lose users / 10. Why UXTeam: a 3 by 2 hairline
+        grid with Phosphor Light icons (3446:7887, 3447:31031)
+     6. What we design: the homepage services, wider, with an intro
+        (3470:33648)
+     7. Adoption checklist: one scorecard (3470:33573)
+     8. How a project runs: two track tabs and a week chart
+        (3473:8161, tab component 3475:8157). No script on the page
+        (CSS-GUIDE 4.6): the tabs are radio buttons, CSS shows the
+        chosen track.
+     9. Ways to work: the homepage engagement columns on Warm Glow, a
+        note per column and a Mist CTA band (3447:30597)
    Letter W: S, T, U, V, X, Y and Z are taken on main or other branches.
    ===================================================================== */
 
 /* ---------- Shared on this page ---------- */
-.uxt-sector .uxt-h2:not(.uxt-white) {
-    color: var(--uxt-color-navy) !important;
-}
-
 .uxt-sector .uxt-heading > .uxt-p {
     max-width: 760px;
     margin: 6px auto 0 !important;
@@ -44,763 +36,1216 @@
     margin-top: 48px;
 }
 
-/* ---------- 2. Where products lose users (homepage approach columns,
-   Part C, on the page's Warm Glow band): six columns in two rows ---------- */
-.uxt-sector .uxt-approach-item:nth-child(3n + 1) {
-    padding-left: 2px;
-    border-left: 0;
-}
-
-.uxt-sector .uxt-approach-item:nth-child(n + 4) {
-    border-top: 1px solid var(--uxt-color-border);
-}
-
-/* ---------- 3. What we design: the What we do capability stack
-   (PART M, N, P and Q, moved here for .uxt-sector, CSS-GUIDE 3.3).
-   No script on this page (CSS-GUIDE 4.6): the tabs are anchor links,
-   the tab bar and the cards stick with CSS only. ---------- */
-/* Sticky needs every parent to have visible overflow */
-.uxt-sector .uxt-sector-cap.uxt-full {
-    overflow: visible !important;
-}
-
-.uxt-sector .uxt-sector-cap .uxt-heading {
-    gap: 10px;
-    margin-bottom: 64px;
-    text-align: center;
-}
-
-.uxt-sector .uxt-cap-sticky-area {
-    position: relative;
-}
-
-/* Tab bar: sticks at the top of the screen (the site header slides away
-   on scroll down) */
-.uxt-sector .uxt-cap-tabs {
-    position: sticky;
-    top: 0;
-    z-index: 20;
-    background: #ffffff;
-    box-shadow: 0 6px 6px -4px rgba(0, 0, 0, 0.08);
-}
-
-.uxt-sector .uxt-cap-rail {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 41px;
-    padding: 32px 0;
-    overflow-x: auto;
-    scrollbar-width: none;
-}
-
-.uxt-sector .uxt-cap-rail::-webkit-scrollbar {
-    display: none;
-}
-
-.uxt-sector .uxt-cap-tab {
-    position: relative;
-    flex-shrink: 0;
-    margin: 0 !important;
-    padding: 0 !important;
-    font-family: var(--uxt-font-aeonik) !important;
-    font-size: 18px !important;
-    font-weight: 500 !important;
-    line-height: 1.4 !important;
-    letter-spacing: 0 !important;
-    text-transform: none !important;
-    text-decoration: none !important;
-    white-space: nowrap;
-    color: #5c6d85 !important;
-    background: none !important;
-    border: 0 !important;
-    border-radius: 0 !important;
-    box-shadow: none !important;
-    cursor: pointer;
-    transition: color 0.2s ease;
-}
-
-.uxt-sector .uxt-cap-tab:hover,
-.uxt-sector .uxt-cap-tab:focus-visible {
-    color: var(--uxt-color-navy) !important;
-}
-
-/* Underline grows from the middle on hover */
-.uxt-sector .uxt-cap-tab::after {
-    content: '';
-    position: absolute;
-    left: 0;
-    right: 0;
-    bottom: -8px;
-    height: 2px;
-    border-radius: 2px;
-    background: var(--uxt-color-navy);
-    transform: scaleX(0);
-    transform-origin: center;
-    transition: transform 0.3s ease;
-}
-
-.uxt-sector .uxt-cap-tab:hover::after {
-    transform: scaleX(1);
-}
-
-.uxt-sector .uxt-cap-tab:focus-visible {
-    outline: 2px solid var(--uxt-color-navy);
-    outline-offset: 4px;
-}
-
-/* Stacked cards: each one sticks under the tab bar and the next card
-   slides over it */
-.uxt-sector .uxt-cap-stack {
-    display: flex;
-    flex-direction: column;
-}
-
-.uxt-sector .uxt-cap-anchor {
-    height: 0;
-    margin-top: 40px;
-    scroll-margin-top: 120px;
-}
-
-.uxt-sector .uxt-cap-anchor:first-child {
-    margin-top: 0;
-}
-
-.uxt-sector .uxt-cap-card {
-    position: sticky;
-    top: 120px;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    padding: 40px 40px 40px 56px;
-    background: #ffffff;
-    border: 1px solid var(--uxt-color-border);
-    border-radius: 8px;
-}
-
-.uxt-sector .uxt-cap-card:nth-of-type(1) { z-index: 1; }
-.uxt-sector .uxt-cap-card:nth-of-type(2) { z-index: 2; }
-.uxt-sector .uxt-cap-card:nth-of-type(3) { z-index: 3; }
-.uxt-sector .uxt-cap-card:nth-of-type(4) { z-index: 4; }
-.uxt-sector .uxt-cap-card:nth-of-type(5) { z-index: 5; }
-.uxt-sector .uxt-cap-card:nth-of-type(6) { z-index: 6; }
-
-.uxt-sector .uxt-cap-inner {
-    display: flex;
-    align-items: center;
-    gap: 40px;
-}
-
-.uxt-sector .uxt-cap-text {
-    flex: 1;
-    min-width: 0;
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 48px;
-}
-
-.uxt-sector .uxt-cap-text.has-fit {
-    gap: 32px;
-}
-
-.uxt-sector .uxt-cap-main {
-    display: flex;
-    flex-direction: column;
-    width: 100%;
-}
-
-.uxt-sector .uxt-cap-title {
-    margin: 0 0 16px !important;
-    font-size: 40px !important;
-    line-height: 1.2 !important;
-    letter-spacing: -0.02em !important;
-    color: var(--uxt-color-navy) !important;
-}
-
-.uxt-sector .uxt-cap-main > .uxt-p {
-    margin: 0 0 32px !important;
-}
-
-.uxt-sector .uxt-cap-points {
-    display: flex;
-    flex-direction: column;
-    gap: 7px;
-}
-
-.uxt-sector .uxt-cap-points li {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    margin: 0;
-    padding: 0;
-}
-
-.uxt-sector .uxt-cap-bullet {
-    flex: 0 0 16px;
-    width: 16px;
-    height: 16px;
-    color: var(--uxt-color-body);
-}
-
-.uxt-sector .uxt-cap-points .uxt-p {
-    font-size: 20px !important;
-    font-weight: 500 !important;
-    line-height: 1.6 !important;
-}
-
-.uxt-sector .uxt-cap-fit {
-    display: flex;
-    flex-direction: column;
-    gap: 5px;
-}
-
-.uxt-sector .uxt-cap-fit .uxt-accent {
-    opacity: 1;
-}
-
-.uxt-sector .uxt-cap-ctas {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 24px 32px;
-}
-
-/* Card images (picture: square on desktop and mobile, wide on tablet) */
-.uxt-sector .uxt-cap-visual {
-    flex: 0 0 auto;
-    width: 518px;
-    max-width: 100%;
-    aspect-ratio: 1 / 1;
+/* ---------- 1. Hero: the homepage hero (Part C) with the text on the
+   left and image boxes on the right that fade into the white ---------- */
+.uxt-sector .uxt-sector-hero {
+    padding: 9px 0 0;
     overflow: hidden;
-    border-radius: 8px;
 }
 
-.uxt-sector .uxt-cap-visual picture {
-    display: block;
-    width: 100%;
-    height: 100%;
-}
-
-.uxt-sector .uxt-cap-visual img {
-    display: block;
-    width: 100% !important;
-    height: 100% !important;
-    max-width: none !important;
-    margin: 0 !important;
-    object-fit: cover;
-    border-radius: 8px;
-}
-
-/* AI card (last, as on What we do): three examples in a row */
-.uxt-sector .uxt-cap-card-ai {
-    padding: 48px 40px 48px 56px;
-}
-
-.uxt-sector .uxt-cap-ai {
-    display: flex;
-    flex-direction: column;
-    gap: 32px;
-    width: 100%;
-}
-
-.uxt-sector .uxt-cap-ai .uxt-cap-main > .uxt-p {
-    margin: 0 !important;
-}
-
-.uxt-sector .uxt-ai-grid {
+.uxt-sector .uxt-sector-hero-grid {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 32px;
+    grid-template-columns: minmax(0, 520px) 564px;
+    justify-content: space-between;
+    align-items: start;
 }
 
-.uxt-sector .uxt-ai-item {
-    display: flex;
-    flex-direction: column;
+.uxt-sector .uxt-sector-hero .uxt-hero-content {
     align-items: flex-start;
-    gap: 10px;
+    margin-top: 120px;
+    text-align: left;
 }
 
-.uxt-sector .uxt-ai-title {
-    margin: 0 0 6px !important;
-    padding: 0 !important;
-    font-family: var(--uxt-font-aeonik) !important;
-    font-size: 22px !important;
+/* Inner page H1: Aeonik Medium 64 (LLM.md 8.4) */
+.uxt-sector .uxt-sector-hero .uxt-h1 {
+    font-size: 64px !important;
     font-weight: 500 !important;
-    line-height: 1.4 !important;
-    letter-spacing: 0 !important;
-    color: var(--uxt-color-navy) !important;
+    line-height: 1.22 !important;
 }
 
-.uxt-sector .uxt-ai-img {
-    width: 100%;
-    aspect-ratio: 257 / 152;
-    overflow: hidden;
-    border-radius: 8px;
-}
-
-.uxt-sector .uxt-ai-img img {
-    display: block;
-    width: 100% !important;
-    height: 100% !important;
-    max-width: none !important;
-    margin: 0 !important;
-    object-fit: cover;
-}
-
-.uxt-sector .uxt-ai-item > .uxt-p {
-    margin: 0 !important;
-    padding: 0 !important;
-}
-
-.uxt-sector .uxt-ai-item .uxt-button {
-    margin-top: 6px;
-}
-
-/* ---------- 4. AI trust (Deep Navy band) ---------- */
-.uxt-sector .uxt-sector-ai {
-    padding: 164px 0 167px;
-    background: linear-gradient(180deg, #0d1315 0%, rgba(10, 27, 51, 0.9) 98.24%);
-}
-
-.uxt-sector .uxt-sector-ai .uxt-heading {
-    margin-bottom: 64px;
-}
-
-.uxt-sector .uxt-sector-ai .uxt-heading > .uxt-p,
-.uxt-sector .uxt-sector-ai-card .uxt-p,
-.uxt-sector .uxt-sector-ai-proof .uxt-p {
+.uxt-sector .uxt-sector-hero .uxt-hero-content .uxt-p {
+    max-width: 520px;
+    margin: 24px 0 32px !important;
     color: #e4f0ff !important;
 }
 
-.uxt-sector .uxt-sector-ai-grid {
-    display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 30px;
-    margin: 0 !important;
-    padding: 0 !important;
-    list-style: none !important;
-}
-
-/* No fill on Deep Navy: a 1px G4 stroke drawn with a mask, so the band
-   shows through (LLM.md 8.5) */
-.uxt-sector .uxt-sector-ai-card {
+/* Image boxes (family 6): two staggered columns, cut off at the bottom
+   and faded into the white under the hero */
+.uxt-sector .uxt-sector-hero-tiles {
     position: relative;
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
-    margin: 0 !important;
-    padding: 36px 32px 40px !important;
-    list-style: none !important;
-    border-radius: 8px;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    height: 819px;
+    overflow: hidden;
 }
 
-.uxt-sector .uxt-sector-ai-card::before {
+.uxt-sector .uxt-sector-hero-tiles::after {
     content: "";
     position: absolute;
-    inset: 0;
-    padding: 1px;
-    border-radius: inherit;
-    background: linear-gradient(135deg, #a9fbff 0%, #fedfba 100%);
-    -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
-    -webkit-mask-composite: xor;
-    mask-composite: exclude;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 280px;
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0) 0%, #ffffff 100%);
     pointer-events: none;
 }
 
-.uxt-sector .uxt-sector-ai-icon {
-    display: block;
-    width: 48px;
-    height: 48px;
-    margin-bottom: 24px;
-    color: #ffffff;
-}
-
-.uxt-sector .uxt-sector-ai-proof {
-    display: flex;
-    align-items: baseline;
-    gap: 32px;
-    margin-top: 48px;
-    padding-top: 32px;
-    border-top: 1px solid rgba(255, 255, 255, 0.2);
-}
-
-.uxt-sector .uxt-sector-ai-proof .uxt-accent {
-    flex-shrink: 0;
-}
-
-/* ---------- 6. Outcomes (homepage outcome cards, Part C, as approved) ---------- */
-/* Part C pulls the homepage outcomes up under the hero; here the section
-   follows Why UXTeam, so it keeps the normal section spacing */
-.uxt-sector .uxt-outcomes {
-    padding-top: 110px;
-}
-
-/* ---------- 7. How we work: the approved process (Part C), then how
-   we fit your team in three points under a hairline ---------- */
-.uxt-sector .uxt-sector-fit-list {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 48px;
-    margin: 80px 0 0 !important;
-    padding: 56px 0 0 !important;
-    list-style: none !important;
-    border-top: 1px solid var(--uxt-color-border);
-}
-
-.uxt-sector .uxt-sector-fit-item {
-    display: flex;
-    align-items: flex-start;
-    gap: 20px;
-    margin: 0 !important;
-    padding: 0 !important;
-    list-style: none !important;
-}
-
-.uxt-sector .uxt-sector-fit-item .uxt-h3-sm {
-    margin-bottom: 6px !important;
-}
-
-/* Soft tint tile (docs/GRAPHICS.md 4.1): an icon accent, not a card */
-.uxt-sector .uxt-sector-fit-icon {
-    display: grid;
-    place-items: center;
-    flex-shrink: 0;
-    width: 56px;
-    height: 56px;
-    border-radius: 8px;
-    background: linear-gradient(135deg, rgba(169, 251, 255, 0.75) 0%, rgba(254, 223, 186, 0.75) 100%);
-    color: var(--uxt-color-navy);
-}
-
-.uxt-sector .uxt-sector-fit-icon svg {
-    display: block;
-    width: 32px;
-    height: 32px;
-}
-
-/* ---------- 5. Why UXTeam (white: the Warm Glow band is section 2) ---------- */
-.uxt-sector .uxt-sector-why .uxt-heading {
-    margin-bottom: 64px;
-}
-
-.uxt-sector .uxt-sector-why-grid {
-    display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    margin: 0 !important;
-    padding: 0 !important;
-    list-style: none !important;
-    border-top: 1px solid var(--uxt-color-border);
-    border-bottom: 1px solid var(--uxt-color-border);
-}
-
-.uxt-sector .uxt-sector-why-item {
+.uxt-sector .uxt-sector-hero-col {
     display: flex;
     flex-direction: column;
-    align-items: flex-start;
-    gap: 10px;
+    gap: 16px;
+}
+
+.uxt-sector .uxt-sector-hero-tile {
+    flex-shrink: 0;
+    height: 290px;
+    background: #f2f3f8;
+    border: 1px solid rgba(92, 109, 133, 0.6);
+    border-radius: 8px;
+}
+
+.uxt-sector .uxt-sector-hero-tile-tall {
+    height: 400px;
+}
+
+.uxt-sector .uxt-sector-hero-tile-mid {
+    height: 357px;
+}
+
+/* ---------- 2. SaaS and AI clients ---------- */
+.uxt-sector .uxt-sector-clients {
+    padding: 64px 0 80px;
+    background: #ffffff;
+}
+
+.uxt-sector .uxt-sector-clients-title {
+    margin: 0 0 30px !important;
+    text-align: center;
+    color: #5c6d85 !important;
+}
+
+.uxt-sector .uxt-sector-clients-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 16px 38px;
     margin: 0 !important;
-    padding: 40px 32px !important;
+    padding: 0 !important;
     list-style: none !important;
 }
 
-.uxt-sector .uxt-sector-why-item:first-child {
-    padding-left: 0 !important;
+.uxt-sector .uxt-sector-clients-list li {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 168px;
+    height: 64px;
+    margin: 0 !important;
+    padding: 0 !important;
+    list-style: none !important;
 }
 
-.uxt-sector .uxt-sector-why-item + .uxt-sector-why-item {
-    border-left: 1px solid var(--uxt-color-border);
-}
-
-.uxt-sector .uxt-sector-why-icon {
+.uxt-sector .uxt-sector-clients-list img {
     display: block;
-    width: 40px;
-    height: 40px;
-    margin-bottom: 6px;
-    color: var(--uxt-color-navy);
+    width: auto !important;
+    max-width: 100% !important;
+    height: 50px !important;
+    margin: 0 !important;
+    object-fit: contain;
 }
 
-.uxt-sector .uxt-sector-why-item .uxt-h3-sm,
-.uxt-sector .uxt-sector-why-item .uxt-p {
-    color: var(--uxt-color-body) !important;
+.uxt-sector .uxt-sector-clients-list .uxt-sector-clients-svg {
+    height: 26px !important;
 }
 
-/* Client quote: Besley Italic 28 (LLM.md 8.4, Quote) */
+/* ---------- 3. Results at a glance ---------- */
+.uxt-sector .uxt-sector-results {
+    padding: 80px 0 110px;
+}
+
+/* Client quote, used here and in Why UXTeam */
 .uxt-sector .uxt-sector-quote {
     display: flex;
     flex-direction: column;
     align-items: center;
     gap: 24px;
-    max-width: 900px;
-    margin: 64px auto 0 !important;
+    max-width: 1060px;
+    margin: 56px auto 0 !important;
     padding: 0 !important;
     text-align: center;
 }
 
+.uxt-sector .uxt-sector-quote-lg {
+    gap: 32px;
+    margin-top: 0 !important;
+}
+
+.uxt-sector .uxt-sector-quote-mark {
+    display: block;
+    height: 48px;
+    font-family: var(--uxt-font-besley);
+    font-weight: 500;
+    font-size: 80px;
+    line-height: 1;
+    color: #a5ecff;
+}
+
 .uxt-sector .uxt-sector-quote-text {
+    max-width: 900px;
     margin: 0 !important;
     padding: 0 !important;
     border: 0 !important;
-    font-family: var(--uxt-font-besley) !important;
-    font-style: italic !important;
+    font-family: var(--uxt-font-aeonik) !important;
+    font-style: normal !important;
     font-weight: 400 !important;
-    font-size: 28px !important;
-    line-height: 1.45 !important;
+    font-size: 30px !important;
+    line-height: 1.3 !important;
     letter-spacing: -0.01em !important;
     color: var(--uxt-color-heading) !important;
     text-wrap: balance;
 }
 
+.uxt-sector .uxt-sector-quote-lg .uxt-sector-quote-text {
+    max-width: 850px;
+    font-size: 36px !important;
+    line-height: 1.25 !important;
+    letter-spacing: -0.02em !important;
+}
+
 .uxt-sector .uxt-sector-quote-person {
     display: flex;
-    flex-direction: column;
     align-items: center;
+    justify-content: center;
+    gap: 16px;
+    text-align: left;
+}
+
+.uxt-sector .uxt-sector-quote-person .uxt-accent {
+    opacity: 1;
+    color: var(--uxt-color-heading) !important;
+}
+
+/* Image box for the person's photo (family 6, round) */
+.uxt-sector .uxt-sector-quote-photo {
+    flex-shrink: 0;
+    width: 56px;
+    height: 56px;
+    border: 1px dashed rgba(111, 118, 128, 0.6);
+    border-radius: 50%;
+    background: rgba(254, 223, 186, 0.6);
+}
+
+.uxt-sector .uxt-sector-quote-who {
+    display: flex;
+    flex-direction: column;
     gap: 2px;
 }
 
-/* ---------- Responsive ---------- */
-@media (max-width: 1280px) {
-    .uxt-sector .uxt-cap-visual {
-        width: 44%;
+.uxt-sector .uxt-sector-quote-role {
+    font-family: var(--uxt-font-manrope);
+    font-size: 15px;
+    line-height: 1.5;
+    color: #5c6d85;
+}
+
+.uxt-sector .uxt-sector-quote-logo {
+    display: block;
+    width: auto !important;
+    height: 24px !important;
+    margin: 0 !important;
+}
+
+.uxt-sector .uxt-sector-quote-logo + .uxt-accent {
+    margin-left: 2px !important;
+    padding-left: 14px !important;
+    border-left: 1px solid rgba(111, 118, 128, 0.5);
+}
+
+/* Stats strip on the G4 accent */
+.uxt-sector .uxt-sector-stats {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    margin: 88px 0 0 !important;
+    padding: 0 !important;
+    list-style: none !important;
+    border-radius: 8px;
+    background: linear-gradient(90deg, rgba(169, 251, 255, 0.55) 0%, rgba(254, 223, 186, 0.75) 100%);
+}
+
+.uxt-sector .uxt-sector-stat {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    margin: 0 !important;
+    padding: 44px !important;
+    list-style: none !important;
+    text-align: center;
+}
+
+.uxt-sector .uxt-sector-stat + .uxt-sector-stat::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 0;
+    height: 113px;
+    border-left: 1px solid var(--uxt-color-border);
+    transform: translateY(-50%);
+}
+
+.uxt-sector .uxt-sector-stat-num {
+    font-family: var(--uxt-font-besley);
+    font-weight: 500;
+    font-size: 40px;
+    line-height: 1;
+    letter-spacing: -0.02em;
+    font-variant-numeric: lining-nums;
+    color: var(--uxt-color-heading);
+}
+
+.uxt-sector .uxt-sector-stat-label {
+    max-width: 312px;
+    font-family: var(--uxt-font-aeonik);
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 1.4;
+    color: var(--uxt-color-body);
+    text-wrap: balance;
+}
+
+/* ---------- 4. Case studies: the homepage outcome cards (Part C).
+   Part C pulls them up under the homepage hero; here they keep the
+   normal section spacing ---------- */
+.uxt-sector .uxt-outcomes {
+    padding-top: 90px;
+}
+
+/* ---------- 5. The problem: the case studies section above ends
+   with its own button, so this section starts a little closer ---------- */
+.uxt-sector .uxt-sector-problems {
+    position: relative;
+}
+
+@media (min-width: 1000px) {
+    .uxt-sector .uxt-sector-problems {
+        padding-top: 70px;
+    }
+    /* The quote above already ends in white space */
+    .uxt-sector .uxt-faq {
+        padding-top: 80px;
     }
 }
 
+/* ---------- 5. and 10. Hairline grid with icons ---------- */
+.uxt-sector .uxt-sector-grid {
+    display: grid;
+    /* The first column has no left padding, so it is 33px narrower and
+       the three text columns come out the same width (Figma 378/411/411) */
+    grid-template-columns: minmax(0, 378fr) minmax(0, 411fr) minmax(0, 411fr);
+    margin: 0 !important;
+    padding: 0 !important;
+    list-style: none !important;
+    border-top: 1px solid rgba(111, 118, 128, 0.45);
+    border-bottom: 1px solid rgba(111, 118, 128, 0.45);
+}
+
+.uxt-sector .uxt-sector-grid-item {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+    margin: 0 !important;
+    padding: 36px 32px 40px !important;
+    list-style: none !important;
+    border-left: 1px solid rgba(111, 118, 128, 0.45);
+}
+
+.uxt-sector .uxt-sector-grid-item:nth-child(3n + 1) {
+    padding-left: 0 !important;
+    border-left: 0;
+}
+
+.uxt-sector .uxt-sector-grid-item:nth-child(n + 4) {
+    border-top: 1px solid rgba(111, 118, 128, 0.45);
+}
+
+.uxt-sector .uxt-sector-grid-icon {
+    display: block;
+    flex-shrink: 0;
+    color: var(--uxt-color-navy);
+}
+
+.uxt-sector .uxt-sector-grid-item .uxt-h3-sm {
+    margin: 0 !important;
+    line-height: 1.3 !important;
+}
+
+.uxt-sector .uxt-sector-grid-item .uxt-p {
+    margin: 0 !important;
+    max-width: 350px;
+}
+
+.uxt-sector .uxt-sector-why .uxt-sector-grid-item {
+    gap: 14px;
+    padding-top: 32px !important;
+    padding-bottom: 36px !important;
+}
+
+/* Why UXTeam reads a step smaller than the problem grid (Figma: titles
+   21, body 16) */
+.uxt-sector .uxt-sector-why .uxt-sector-grid-item .uxt-h3-sm {
+    font-size: 21px !important;
+}
+
+.uxt-sector .uxt-sector-why .uxt-sector-grid-item .uxt-p {
+    line-height: 1.7 !important;
+}
+
+/* ---------- 6. What we design: the homepage services (Part C), the
+   page's Deep Navy band, wider and with an intro ---------- */
+.uxt-sector .uxt-services .uxt-heading {
+    margin-bottom: 72px;
+}
+
+.uxt-sector .uxt-services .uxt-heading > .uxt-p,
+.uxt-sector .uxt-service-card .uxt-p {
+    color: rgba(255, 255, 255, 0.78) !important;
+}
+
+.uxt-sector .uxt-services .uxt-heading > .uxt-p {
+    max-width: 860px;
+}
+
+.uxt-sector .uxt-service-groups {
+    max-width: none;
+    gap: 56px;
+}
+
+.uxt-sector .uxt-service-question {
+    font-weight: 400 !important;
+}
+
+.uxt-sector .uxt-service-stack {
+    gap: 12px;
+}
+
+.uxt-sector .uxt-service-card {
+    margin-top: 0;
+    background: rgba(255, 255, 255, 0.03);
+    border-color: rgba(169, 251, 255, 0.35);
+}
+
+.uxt-sector .uxt-service-card .uxt-p {
+    margin-top: 8px !important;
+    line-height: 1.7 !important;
+}
+
+.uxt-sector .uxt-service-card .uxt-button {
+    margin-top: 12px;
+}
+
+.uxt-sector .uxt-services .uxt-sector-center {
+    margin-top: 72px;
+}
+
 @media (min-width: 1025px) {
-    /* Same height for every card, so a shorter card fully covers the one
-       under it (the What we do script does this with JavaScript) */
-    .uxt-sector .uxt-cap-card:not(.uxt-cap-card-ai) {
-        min-height: 600px;
+    .uxt-sector .uxt-services {
+        padding: 130px 0 120px;
+    }
+    .uxt-sector .uxt-service-row {
+        grid-template-columns: 300px minmax(0, 1fr);
+        gap: 64px;
+    }
+    .uxt-sector .uxt-service-question {
+        padding-top: 26px !important;
+        font-size: 26px !important;
+    }
+    .uxt-sector .uxt-service-card {
+        padding: 26px 32px 28px;
+    }
+}
+
+/* ---------- 7. Adoption checklist ---------- */
+.uxt-sector .uxt-sector-check {
+    padding: 80px 0 120px;
+    background: linear-gradient(180deg, #ffffff 0%, #edfdff 100%);
+}
+
+.uxt-sector .uxt-sector-check .uxt-heading {
+    margin-bottom: 56px;
+}
+
+.uxt-sector .uxt-sector-check-card {
+    overflow: hidden;
+    background: #ffffff;
+    border: 1px solid rgba(111, 118, 128, 0.5);
+    border-radius: 8px;
+}
+
+.uxt-sector .uxt-sector-check-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    padding: 24px 32px;
+    border-bottom: 1px solid rgba(111, 118, 128, 0.35);
+}
+
+.uxt-sector .uxt-sector-check-head .uxt-h3-sm {
+    margin: 0 !important;
+}
+
+.uxt-sector .uxt-sector-check-head .uxt-accent {
+    opacity: 1;
+    font-size: 15px !important;
+    color: #5c6d85 !important;
+}
+
+.uxt-sector .uxt-sector-check-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    margin: 0 !important;
+    padding: 0 !important;
+    list-style: none !important;
+}
+
+.uxt-sector .uxt-sector-check-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+    margin: 0 !important;
+    padding: 28px 32px !important;
+    list-style: none !important;
+    border-bottom: 1px solid rgba(111, 118, 128, 0.35);
+}
+
+.uxt-sector .uxt-sector-check-item:nth-child(odd) {
+    border-right: 1px solid rgba(111, 118, 128, 0.35);
+}
+
+.uxt-sector .uxt-sector-check-item:nth-last-child(-n + 2) {
+    border-bottom: 0;
+}
+
+/* A mark, not a checkbox: soft G4 circle with a navy tick */
+.uxt-sector .uxt-sector-check-mark {
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, rgba(169, 251, 255, 0.55) 0%, rgba(254, 223, 186, 0.75) 100%);
+    color: var(--uxt-color-navy);
+}
+
+.uxt-sector .uxt-sector-check-mark svg {
+    display: block;
+    width: 16px;
+    height: 16px;
+}
+
+.uxt-sector .uxt-sector-check-item .uxt-h3-sm {
+    margin: 0 0 6px !important;
+    font-size: 21px !important;
+    line-height: 1.4 !important;
+}
+
+.uxt-sector .uxt-sector-check-item .uxt-p,
+.uxt-sector .uxt-sector-check-prompt .uxt-p {
+    margin: 0 !important;
+}
+
+.uxt-sector .uxt-sector-check-prompt {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 32px;
+    padding: 28px 32px;
+    background: #f2f3f8;
+}
+
+.uxt-sector .uxt-sector-check-prompt > div {
+    max-width: 760px;
+}
+
+.uxt-sector .uxt-sector-check-prompt .uxt-h3-sm {
+    margin: 0 0 6px !important;
+    font-size: 24px !important;
+}
+
+.uxt-sector .uxt-sector-check-prompt .uxt-button {
+    flex-shrink: 0;
+}
+
+/* ---------- 8. How a project runs: track tabs and the week chart ---------- */
+.uxt-sector .uxt-sector-plan .uxt-heading {
+    margin-bottom: 40px;
+}
+
+.uxt-sector .uxt-sector-plan-body {
+    position: relative;
+}
+
+/* The radio buttons stay in the page for the keyboard and screen
+   readers; the labels are the visible tabs */
+.uxt-sector .uxt-sector-plan-input {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 1px;
+    height: 1px;
+    margin: 0;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.uxt-sector .uxt-sector-plan-tabs {
+    display: flex;
+    width: max-content;
+    max-width: 100%;
+    gap: 4px;
+    margin: 0 auto 56px;
+    padding: 5px;
+    border-radius: 100px;
+    background: #f2f3f8;
+}
+
+.uxt-sector .uxt-sector-plan-tab {
+    display: inline-flex;
+    align-items: baseline;
+    gap: 8px;
+    margin: 0 !important;
+    padding: 11px 22px;
+    border-radius: 100px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.uxt-sector .uxt-sector-plan-tab-name {
+    font-family: var(--uxt-font-manrope);
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 1.4;
+    color: var(--uxt-color-navy);
+    transition: color 0.2s ease;
+}
+
+.uxt-sector .uxt-sector-plan-tab-time {
+    font-family: var(--uxt-font-manrope);
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 1.4;
+    color: #5c6d85;
+    transition: color 0.2s ease;
+}
+
+.uxt-sector .uxt-sector-plan-tab:hover {
+    background: rgba(10, 27, 51, 0.06);
+}
+
+.uxt-sector .uxt-sector-plan-input-web:checked ~ .uxt-sector-plan-tabs .uxt-sector-plan-tab-web,
+.uxt-sector .uxt-sector-plan-input-app:checked ~ .uxt-sector-plan-tabs .uxt-sector-plan-tab-app {
+    background: var(--uxt-color-navy);
+}
+
+.uxt-sector .uxt-sector-plan-input-web:checked ~ .uxt-sector-plan-tabs .uxt-sector-plan-tab-web .uxt-sector-plan-tab-name,
+.uxt-sector .uxt-sector-plan-input-app:checked ~ .uxt-sector-plan-tabs .uxt-sector-plan-tab-app .uxt-sector-plan-tab-name {
+    color: #ffffff;
+}
+
+.uxt-sector .uxt-sector-plan-input-web:checked ~ .uxt-sector-plan-tabs .uxt-sector-plan-tab-web .uxt-sector-plan-tab-time,
+.uxt-sector .uxt-sector-plan-input-app:checked ~ .uxt-sector-plan-tabs .uxt-sector-plan-tab-app .uxt-sector-plan-tab-time {
+    color: rgba(228, 240, 255, 0.8);
+}
+
+.uxt-sector .uxt-sector-plan-input-web:focus-visible ~ .uxt-sector-plan-tabs .uxt-sector-plan-tab-web,
+.uxt-sector .uxt-sector-plan-input-app:focus-visible ~ .uxt-sector-plan-tabs .uxt-sector-plan-tab-app {
+    outline: 2px solid var(--uxt-color-navy);
+    outline-offset: 3px;
+}
+
+/* One track shows at a time */
+.uxt-sector .uxt-sector-gantt {
+    position: relative;
+}
+
+.uxt-sector .uxt-sector-gantt-app,
+.uxt-sector .uxt-sector-plan-input-app:checked ~ .uxt-sector-gantt-web {
+    display: none;
+}
+
+.uxt-sector .uxt-sector-plan-input-app:checked ~ .uxt-sector-gantt-app {
+    display: block;
+}
+
+/* Chart: stage column, then the weeks and "After launch" */
+.uxt-sector .uxt-sector-gantt-head,
+.uxt-sector .uxt-sector-gantt-row {
+    display: grid;
+    grid-template-columns: 280px minmax(0, 1fr);
+}
+
+.uxt-sector .uxt-sector-gantt-head {
+    align-items: end;
+    padding-bottom: 12px;
+    border-bottom: 1px solid rgba(111, 118, 128, 0.5);
+}
+
+.uxt-sector .uxt-sector-gantt-weeks,
+.uxt-sector .uxt-sector-gantt-track {
+    display: grid;
+    grid-template-columns: repeat(10, minmax(0, 1fr)) 180px;
+}
+
+.uxt-sector .uxt-sector-gantt-app .uxt-sector-gantt-weeks,
+.uxt-sector .uxt-sector-gantt-app .uxt-sector-gantt-track {
+    grid-template-columns: repeat(16, minmax(0, 1fr)) 180px;
+}
+
+.uxt-sector .uxt-sector-gantt-weeks .uxt-sector-gantt-label {
+    text-align: center;
+}
+
+.uxt-sector .uxt-sector-gantt-label {
+    font-family: var(--uxt-font-besley);
+    font-weight: 500;
+    font-size: 12px;
+    line-height: 1.5;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    font-variant-numeric: lining-nums;
+    color: #5c6d85;
+}
+
+.uxt-sector .uxt-sector-gantt-rows {
+    margin: 0 !important;
+    padding: 0 !important;
+    list-style: none !important;
+}
+
+.uxt-sector .uxt-sector-gantt-row {
+    min-height: 112px;
+    margin: 0 !important;
+    padding: 0 !important;
+    list-style: none !important;
+    border-bottom: 1px solid rgba(111, 118, 128, 0.22);
+}
+
+.uxt-sector .uxt-sector-gantt-stage {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 20px 24px 20px 0;
+}
+
+.uxt-sector .uxt-sector-gantt-stage .uxt-h3-sm {
+    margin: 0 0 6px !important;
+    font-size: 20px !important;
+    line-height: 1.3 !important;
+}
+
+.uxt-sector .uxt-sector-gantt-stage .uxt-p {
+    margin: 0 !important;
+    color: #5c6d85 !important;
+}
+
+.uxt-sector .uxt-sector-gantt-track {
+    position: relative;
+    align-items: center;
+}
+
+/* Week lines over the weeks, the launch line at the end of the weeks */
+.uxt-sector .uxt-sector-gantt-track::before {
+    content: "";
+    grid-row: 1;
+    grid-column: 1 / -2;
+    align-self: stretch;
+    background-image: linear-gradient(90deg, rgba(111, 118, 128, 0.14) 1px, transparent 1px);
+    background-size: calc(100% / 10) 100%;
+}
+
+.uxt-sector .uxt-sector-gantt-app .uxt-sector-gantt-track::before {
+    background-size: calc(100% / 16) 100%;
+}
+
+.uxt-sector .uxt-sector-gantt-track::after {
+    content: "";
+    grid-row: 1;
+    grid-column: -2;
+    align-self: stretch;
+    justify-self: start;
+    width: 2px;
+    margin: 0 0 -1px -1px;
+    background: rgba(10, 27, 51, 0.6);
+}
+
+.uxt-sector .uxt-sector-gantt-bar {
+    z-index: 1;
+    grid-row: 1;
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+    margin: 0 6px;
+    padding: 0 14px;
+    border-radius: 6px;
+    background: var(--uxt-color-navy);
+    font-family: var(--uxt-font-manrope);
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 1.3;
+    white-space: nowrap;
+    color: #ffffff;
+}
+
+.uxt-sector .uxt-sector-gantt-app .uxt-sector-gantt-bar {
+    margin: 0 4px;
+    padding: 0 10px;
+}
+
+.uxt-sector .uxt-sector-gantt-bar.uxt-sector-gantt-proof {
+    padding: 6px 14px;
+    border: 1px dashed rgba(92, 109, 133, 0.7);
+    background: #f2f3f8;
+    font-size: 13px;
+    white-space: normal;
+    color: var(--uxt-color-navy);
+}
+
+/* Where each bar sits: SaaS website, 10 weeks */
+.uxt-sector .uxt-sector-gantt-web .uxt-sector-gantt-audit { grid-column: 1 / 3; }
+.uxt-sector .uxt-sector-gantt-web .uxt-sector-gantt-evidence { grid-column: 3 / 5; }
+.uxt-sector .uxt-sector-gantt-web .uxt-sector-gantt-design { grid-column: 5 / 8; }
+.uxt-sector .uxt-sector-gantt-web .uxt-sector-gantt-build { grid-column: 8 / 11; }
+.uxt-sector .uxt-sector-gantt-web .uxt-sector-gantt-proof { grid-column: 11 / 12; }
+
+/* SaaS product or app, 16 weeks */
+.uxt-sector .uxt-sector-gantt-app .uxt-sector-gantt-audit { grid-column: 1 / 3; }
+.uxt-sector .uxt-sector-gantt-app .uxt-sector-gantt-evidence { grid-column: 3 / 6; }
+.uxt-sector .uxt-sector-gantt-app .uxt-sector-gantt-design { grid-column: 6 / 12; }
+.uxt-sector .uxt-sector-gantt-app .uxt-sector-gantt-build { grid-column: 12 / 17; }
+.uxt-sector .uxt-sector-gantt-app .uxt-sector-gantt-proof { grid-column: 17 / 18; }
+
+.uxt-sector .uxt-sector-gantt-launch {
+    display: grid;
+    grid-template-columns: 280px minmax(0, 1fr) 180px;
+    margin: 12px 0 0 !important;
+    padding: 0 !important;
+}
+
+.uxt-sector .uxt-sector-gantt-launch span {
+    grid-column: 3;
+    justify-self: start;
+    transform: translateX(-50%);
+    font-family: var(--uxt-font-manrope);
+    font-weight: 600;
+    font-size: 13px;
+    line-height: 1.4;
+    color: var(--uxt-color-navy);
+}
+
+/* ---------- 9. Ways to work: the homepage engagement columns (Part C)
+   on the page's Warm Glow band, then a Mist CTA band (LLM.md 13.9) ---------- */
+.uxt-sector .uxt-engage {
+    background: radial-gradient(70% 60% at 50% 100%, rgba(255, 252, 192, 0.9) 0%, rgba(237, 253, 255, 0.6) 55%, rgba(255, 255, 255, 0) 100%), #ffffff;
+}
+
+.uxt-sector .uxt-engage .uxt-heading {
+    margin-bottom: 56px;
+}
+
+.uxt-sector .uxt-engage-grid {
+    gap: 40px;
+}
+
+.uxt-sector .uxt-engage-item .uxt-h3 {
+    margin-top: 16px !important;
+    padding-bottom: 16px !important;
+}
+
+.uxt-sector .uxt-engage-item .uxt-p {
+    margin: 16px 0 0 !important;
+}
+
+.uxt-sector .uxt-engage-item .uxt-sector-engage-note {
+    margin-top: 12px !important;
+    font-size: 15px !important;
+    color: #5c6d85 !important;
+}
+
+.uxt-sector .uxt-sector-band {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px 32px;
+    margin-top: 56px;
+    padding: 28px 28px 28px 40px;
+    border-radius: 8px;
+    background: #f2f3f8;
+}
+
+.uxt-sector .uxt-sector-band-text .uxt-h3-sm {
+    margin: 0 0 4px !important;
+    font-size: 22px !important;
+}
+
+.uxt-sector .uxt-sector-band-text .uxt-p {
+    margin: 0 !important;
+}
+
+.uxt-sector .uxt-sector-band-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 16px 28px;
+    flex-shrink: 0;
+}
+
+/* ---------- 10. Why UXTeam: the grid of section 5, then the quote ---------- */
+.uxt-sector .uxt-sector-why .uxt-heading {
+    margin-bottom: 56px;
+}
+
+/* ---------- 11. FAQ: the homepage FAQ (Part C and H), set one step
+   smaller as in Figma: 20px questions, 16px answers, a thin G4 line
+   under each group label ---------- */
+.uxt-sector .uxt-faq .uxt-heading {
+    margin-bottom: 56px;
+}
+
+.uxt-sector .uxt-faq-col > .uxt-accent {
+    margin-bottom: 30px !important;
+    padding-bottom: 6px !important;
+    font-size: 20px !important;
+    opacity: 1;
+    border-bottom: 1px solid #a9fbff;
+    border-image: linear-gradient(90deg, #a9fbff 0%, #fedfba 100%) 1;
+}
+
+.uxt-sector .uxt-faq-list {
+    border-top: 0;
+    border-image: none;
+}
+
+.uxt-sector .uxt-faq-item {
+    border-bottom-color: rgba(111, 118, 128, 0.35);
+}
+
+.uxt-sector .uxt-faq-item > .uxt-faq-question {
+    align-items: flex-start;
+    padding: 18px 0;
+}
+
+.uxt-sector .uxt-faq-item:first-child > .uxt-faq-question {
+    padding-top: 0;
+}
+
+.uxt-sector .uxt-faq-item.is-expanded > .uxt-faq-question {
+    padding-bottom: 10px;
+}
+
+.uxt-sector .uxt-faq-question .uxt-h3-sm {
+    font-size: 20px !important;
+    font-weight: 400 !important;
+    line-height: 1.4 !important;
+}
+
+.uxt-sector .uxt-faq-icon::before,
+.uxt-sector .uxt-faq-icon::after {
+    height: 1.5px;
+}
+
+.uxt-sector .uxt-faq-item .uxt-faq-panel .uxt-p {
+    padding-bottom: 20px !important;
+    font-size: 16px !important;
+    color: var(--uxt-color-body) !important;
+}
+
+/* ---------- Responsive ---------- */
+/* Wide screens: the image boxes run 39px past the container, as in
+   the Figma frame (x 795 to 1359 at 1440) */
+@media (min-width: 1281px) {
+    .uxt-sector .uxt-sector-hero-tiles {
+        margin-right: -39px;
+    }
+}
+
+@media (max-width: 1280px) {
+    .uxt-sector .uxt-sector-hero-grid {
+        grid-template-columns: minmax(0, 480px) minmax(0, 520px);
+        gap: 48px;
+    }
+}
+
+@media (min-width: 1000px) {
+    .uxt-sector .uxt-sector-gantt-stage .uxt-p {
+        font-size: 14px !important;
+        line-height: 1.5 !important;
     }
 }
 
 @media (max-width: 1024px) {
-    .uxt-sector .uxt-approach-grid {
+    .uxt-sector .uxt-sector-clients-list {
+        justify-content: center;
+    }
+    .uxt-sector .uxt-sector-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
-    .uxt-sector .uxt-approach-item:nth-child(n) {
-        padding: 32px 24px 36px;
-        border-left: 1px solid var(--uxt-color-border);
+    .uxt-sector .uxt-sector-grid-item:nth-child(n) {
+        padding: 32px 24px 36px !important;
+        border-left: 1px solid rgba(111, 118, 128, 0.45);
         border-top: 0;
     }
-    .uxt-sector .uxt-approach-item:nth-child(2n + 1) {
-        padding-left: 2px;
+    .uxt-sector .uxt-sector-grid-item:nth-child(2n + 1) {
+        padding-left: 0 !important;
         border-left: 0;
     }
-    .uxt-sector .uxt-approach-item:nth-child(n + 3) {
-        border-top: 1px solid var(--uxt-color-border);
+    .uxt-sector .uxt-sector-grid-item:nth-child(n + 3) {
+        border-top: 1px solid rgba(111, 118, 128, 0.45);
     }
-    /* Tabs swipe sideways; cards scroll as normal boxes (as What we do) */
-    .uxt-sector .uxt-cap-rail {
-        justify-content: flex-start;
-        -webkit-overflow-scrolling: touch;
-        overscroll-behavior-x: contain;
-        scroll-snap-type: x proximity;
+    .uxt-sector .uxt-service-card {
+        padding: 26px 28px;
     }
-    .uxt-sector .uxt-cap-tab {
-        scroll-snap-align: center;
+    .uxt-sector .uxt-sector-gantt-head,
+    .uxt-sector .uxt-sector-gantt-row {
+        grid-template-columns: 220px minmax(0, 1fr);
     }
-    .uxt-sector .uxt-cap-card {
-        position: relative;
-        top: auto;
-        padding: 40px;
-    }
-    .uxt-sector .uxt-cap-anchor {
-        margin-top: 24px;
-        scroll-margin-top: 110px;
-    }
-    .uxt-sector .uxt-cap-anchor:first-child {
-        margin-top: 0;
-    }
-    /* Card: picture on top, text below */
-    .uxt-sector .uxt-cap-inner {
-        flex-direction: column-reverse;
-        align-items: stretch;
-    }
-    .uxt-sector .uxt-cap-visual {
-        width: 100%;
-        max-width: 518px;
-        margin: 0 auto;
-    }
-    .uxt-sector .uxt-cap-title {
-        font-size: 32px !important;
-    }
-    .uxt-sector .uxt-cap-points .uxt-p {
-        font-size: 18px !important;
-    }
-    .uxt-sector .uxt-cap-card-ai {
-        padding: 40px;
-    }
-    .uxt-sector .uxt-ai-grid {
-        gap: 24px;
-    }
-    .uxt-sector .uxt-sector-ai-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-    .uxt-sector .uxt-sector-fit-list {
-        gap: 32px;
-    }
-    .uxt-sector .uxt-sector-fit-item {
-        flex-direction: column;
-    }
-    .uxt-sector .uxt-sector-why-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-    .uxt-sector .uxt-sector-why-item,
-    .uxt-sector .uxt-sector-why-item:first-child {
-        padding: 40px 32px 40px 0 !important;
-    }
-    .uxt-sector .uxt-sector-why-item:nth-child(even) {
-        padding: 40px 0 40px 32px !important;
-    }
-    .uxt-sector .uxt-sector-why-item + .uxt-sector-why-item {
-        border-left: 0;
-    }
-    .uxt-sector .uxt-sector-why-item:nth-child(even) {
-        border-left: 1px solid var(--uxt-color-border);
-    }
-    .uxt-sector .uxt-sector-why-item:nth-child(n + 3) {
-        border-top: 1px solid var(--uxt-color-border);
-    }
-}
-
-@media (min-width: 768px) and (max-width: 1024px) {
-    /* Tablet uses the wide image */
-    .uxt-sector .uxt-cap-visual {
-        width: 100%;
-        max-width: none;
-        aspect-ratio: 1024 / 517;
-        margin: 0;
+    .uxt-sector .uxt-sector-gantt-launch {
+        grid-template-columns: 220px minmax(0, 1fr) 180px;
     }
 }
 
 @media (max-width: 999px) {
-    .uxt-sector .uxt-outcomes {
-        padding-top: 90px;
+    /* CTA band: the text takes the full width, the buttons go under it */
+    .uxt-sector .uxt-sector-band {
+        flex-direction: column;
+        align-items: flex-start;
     }
-    .uxt-sector .uxt-sector-ai {
-        padding: 120px 0;
+    /* Hero: text only, as the homepage hero on tablet */
+    .uxt-sector .uxt-sector-hero {
+        padding: 100px 0 150px;
     }
-    .uxt-sector .uxt-sector-fit-list {
-        grid-template-columns: minmax(0, 1fr);
-        max-width: 560px;
-        margin: 64px auto 0 !important;
-        padding-top: 48px !important;
+    .uxt-sector .uxt-sector-hero-grid {
+        display: block;
     }
-    .uxt-sector .uxt-sector-fit-item {
-        flex-direction: row;
-        gap: 24px;
+    .uxt-sector .uxt-sector-hero .uxt-hero-content {
+        margin-top: 0;
+    }
+    .uxt-sector .uxt-sector-hero .uxt-h1 {
+        font-size: 52px !important;
+    }
+    .uxt-sector .uxt-sector-hero .uxt-hero-content .uxt-p {
+        max-width: 640px;
+    }
+    .uxt-sector .uxt-sector-hero-tiles {
+        display: none;
     }
     .uxt-sector .uxt-sector-quote-text {
-        font-size: 24px !important;
+        font-size: 26px !important;
+    }
+    .uxt-sector .uxt-sector-quote-lg .uxt-sector-quote-text {
+        font-size: 30px !important;
+    }
+    .uxt-sector .uxt-sector-stat {
+        padding: 36px 24px !important;
+    }
+    .uxt-sector .uxt-sector-stat-num {
+        font-size: 36px;
+    }
+    .uxt-sector .uxt-sector-check-list {
+        grid-template-columns: minmax(0, 1fr);
+    }
+    .uxt-sector .uxt-sector-check-item:nth-child(odd) {
+        border-right: 0;
+    }
+    .uxt-sector .uxt-sector-check-item:nth-last-child(2) {
+        border-bottom: 1px solid rgba(111, 118, 128, 0.35);
+    }
+    /* Chart becomes a list: stage, outcome, then the weeks as a chip */
+    .uxt-sector .uxt-sector-gantt-head,
+    .uxt-sector .uxt-sector-gantt-launch {
+        display: none;
+    }
+    .uxt-sector .uxt-sector-gantt-rows {
+        border-top: 1px solid rgba(111, 118, 128, 0.5);
+    }
+    .uxt-sector .uxt-sector-gantt-row {
+        display: block;
+        min-height: 0;
+        padding: 24px 0 !important;
+    }
+    .uxt-sector .uxt-sector-gantt-stage {
+        padding: 0 0 14px;
+    }
+    .uxt-sector .uxt-sector-gantt-track,
+    .uxt-sector .uxt-sector-gantt-app .uxt-sector-gantt-track {
+        display: block;
+    }
+    .uxt-sector .uxt-sector-gantt-track::before,
+    .uxt-sector .uxt-sector-gantt-track::after {
+        display: none;
+    }
+    .uxt-sector .uxt-sector-gantt-bar,
+    .uxt-sector .uxt-sector-gantt-app .uxt-sector-gantt-bar,
+    .uxt-sector .uxt-sector-gantt-bar.uxt-sector-gantt-proof {
+        display: inline-flex;
+        min-height: 40px;
+        margin: 0;
+        padding: 8px 14px;
+        white-space: normal;
     }
 }
 
 @media (max-width: 767px) {
-    .uxt-sector .uxt-sector-cap .uxt-heading,
-    .uxt-sector .uxt-sector-ai .uxt-heading,
-    .uxt-sector .uxt-sector-why .uxt-heading {
+    /* Long card links wrap instead of pushing the card past the screen */
+    .uxt-sector .uxt-service-row {
+        grid-template-columns: minmax(0, 1fr);
+    }
+    .uxt-sector .uxt-service-card .uxt-button {
+        white-space: normal;
+        text-align: left;
+    }
+    .uxt-sector .uxt-sector-clients {
+        padding-bottom: 40px;
+    }
+    .uxt-sector .uxt-sector-hero {
+        padding: 100px 0 120px;
+    }
+    .uxt-sector .uxt-sector-hero .uxt-h1 {
+        font-size: 40px !important;
+    }
+    .uxt-sector .uxt-sector-clients {
+        padding: 48px 0 56px;
+    }
+    .uxt-sector .uxt-sector-clients-list {
+        gap: 8px 16px;
+    }
+    .uxt-sector .uxt-sector-clients-list li {
+        width: calc(50% - 8px);
+        height: 56px;
+    }
+    .uxt-sector .uxt-sector-clients-list img {
+        height: 44px !important;
+    }
+    .uxt-sector .uxt-sector-results {
+        padding: 72px 0;
+    }
+    .uxt-sector .uxt-sector-quote-text,
+    .uxt-sector .uxt-sector-quote-lg .uxt-sector-quote-text {
+        font-size: 22px !important;
+        line-height: 1.35 !important;
+    }
+    .uxt-sector .uxt-sector-quote-person {
+        flex-wrap: wrap;
+    }
+    .uxt-sector .uxt-sector-stats {
+        grid-template-columns: minmax(0, 1fr);
+        margin-top: 56px !important;
+    }
+    .uxt-sector .uxt-sector-stat {
+        gap: 12px;
+        padding: 28px 24px !important;
+    }
+    .uxt-sector .uxt-sector-stat + .uxt-sector-stat::before {
+        top: 0;
+        left: 50%;
+        width: 113px;
+        height: 0;
+        border-left: 0;
+        border-top: 1px solid var(--uxt-color-border);
+        transform: translateX(-50%);
+    }
+    .uxt-sector .uxt-sector-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+    .uxt-sector .uxt-sector-grid-item:nth-child(n) {
+        gap: 12px;
+        padding: 28px 0 32px !important;
+        border-left: 0;
+    }
+    .uxt-sector .uxt-sector-grid-item:nth-child(n + 2) {
+        border-top: 1px solid rgba(111, 118, 128, 0.45);
+    }
+    .uxt-sector .uxt-services .uxt-heading {
         margin-bottom: 48px;
     }
-    .uxt-sector .uxt-approach-grid {
-        grid-template-columns: minmax(0, 1fr);
+    .uxt-sector .uxt-service-card {
+        padding: 22px 18px;
     }
-    .uxt-sector .uxt-approach-item:nth-child(n) {
-        padding: 32px 0;
-        border-left: 0;
-        border-top: 0;
+    .uxt-sector .uxt-services .uxt-sector-center {
+        margin-top: 48px;
     }
-    .uxt-sector .uxt-cap-rail {
-        gap: 28px;
-        padding: 24px 15px;
+    .uxt-sector .uxt-sector-check {
+        padding: 72px 0;
     }
-    .uxt-sector .uxt-cap-tab {
-        font-size: 16px !important;
+    .uxt-sector .uxt-sector-check .uxt-heading,
+    .uxt-sector .uxt-sector-why .uxt-heading,
+    .uxt-sector .uxt-engage .uxt-heading {
+        margin-bottom: 40px;
     }
-    .uxt-sector .uxt-cap-anchor {
-        margin-top: 16px;
-        scroll-margin-top: 90px;
+    .uxt-sector .uxt-sector-check-head,
+    .uxt-sector .uxt-sector-check-item {
+        padding: 20px !important;
     }
-    .uxt-sector .uxt-cap-card,
-    .uxt-sector .uxt-cap-card-ai {
-        padding: 24px;
+    .uxt-sector .uxt-sector-check-item {
+        gap: 14px;
     }
-    .uxt-sector .uxt-cap-inner {
-        gap: 28px;
+    .uxt-sector .uxt-sector-check-item .uxt-h3-sm {
+        font-size: 19px !important;
     }
-    .uxt-sector .uxt-cap-text {
-        gap: 32px;
-    }
-    .uxt-sector .uxt-cap-title {
-        font-size: 28px !important;
-    }
-    .uxt-sector .uxt-cap-main > .uxt-p {
-        margin-bottom: 24px !important;
-    }
-    .uxt-sector .uxt-cap-points .uxt-p {
-        font-size: 17px !important;
-    }
-    .uxt-sector .uxt-cap-visual {
-        width: 100%;
-        max-width: 518px;
-        aspect-ratio: 1 / 1;
-    }
-    .uxt-sector .uxt-ai-grid {
-        grid-template-columns: minmax(0, 1fr);
-        gap: 32px;
-    }
-    .uxt-sector .uxt-ai-title {
-        font-size: 20px !important;
-    }
-    .uxt-sector .uxt-outcomes {
-        padding-top: 72px;
-    }
-    .uxt-sector .uxt-sector-ai {
-        padding: 100px 0;
-    }
-    .uxt-sector .uxt-sector-ai-grid {
-        grid-template-columns: minmax(0, 1fr);
-        gap: 20px;
-    }
-    .uxt-sector .uxt-sector-ai-card {
-        padding: 32px 24px !important;
-    }
-    .uxt-sector .uxt-sector-ai-icon {
-        margin-bottom: 16px;
-    }
-    .uxt-sector .uxt-sector-ai-proof {
+    .uxt-sector .uxt-sector-check-prompt {
         flex-direction: column;
-        gap: 8px;
-    }
-    .uxt-sector .uxt-sector-fit-list {
-        margin-top: 48px !important;
-        padding-top: 40px !important;
-    }
-    .uxt-sector .uxt-sector-fit-item {
+        align-items: flex-start;
         gap: 20px;
+        padding: 24px 20px;
     }
-    .uxt-sector .uxt-sector-why-grid {
-        grid-template-columns: minmax(0, 1fr);
+    .uxt-sector .uxt-sector-check-prompt .uxt-h3-sm {
+        font-size: 21px !important;
     }
-    .uxt-sector .uxt-sector-why-item,
-    .uxt-sector .uxt-sector-why-item:first-child,
-    .uxt-sector .uxt-sector-why-item:nth-child(even) {
-        padding: 32px 0 !important;
-        border-left: 0;
+    .uxt-sector .uxt-sector-plan-tabs {
+        width: 100%;
     }
-    .uxt-sector .uxt-sector-why-item + .uxt-sector-why-item {
-        border-top: 1px solid var(--uxt-color-border);
+    .uxt-sector .uxt-sector-plan-tab {
+        flex: 1 1 0;
+        flex-direction: column;
+        align-items: center;
+        gap: 0;
+        padding: 10px 12px;
+        text-align: center;
+    }
+    .uxt-sector .uxt-sector-plan-tab-name {
+        font-size: 15px;
+    }
+    .uxt-sector .uxt-sector-plan-tabs {
+        margin-bottom: 32px;
+    }
+    .uxt-sector .uxt-sector-band {
+        flex-direction: column;
+        align-items: flex-start;
+        margin-top: 48px;
+        padding: 24px 20px;
+    }
+    .uxt-sector .uxt-sector-band-actions {
+        flex-direction: column-reverse;
+        align-items: flex-start;
+        gap: 20px;
     }
     .uxt-sector .uxt-sector-quote {
         margin-top: 48px !important;
     }
-    .uxt-sector .uxt-sector-quote-text {
-        font-size: 20px !important;
+    .uxt-sector .uxt-sector-quote-mark {
+        height: 36px;
+        font-size: 64px;
     }
 }
 
 @media (prefers-reduced-motion: reduce) {
-    .uxt-sector .uxt-cap-tab,
-    .uxt-sector .uxt-cap-tab::after {
+    .uxt-sector .uxt-sector-plan-tab,
+    .uxt-sector .uxt-sector-plan-tab-name,
+    .uxt-sector .uxt-sector-plan-tab-time {
         transition: none;
     }
 }

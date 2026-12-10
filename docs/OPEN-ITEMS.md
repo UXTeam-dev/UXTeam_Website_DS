@@ -28,26 +28,22 @@ Things that are placeholders, pending a decision, or waiting for a file. Remove 
 
 ## B2B SaaS and AI page (`src/pages/industry-b2b-saas-ai.html`)
 
-The structure follows the reference sections the client chose (homepage approach columns, the What we do capability stack, the outcome cards, the approved process). What changed from the doc and what is still open:
+Built from the final Figma frame 3440:13000 ("Page variation 3 · Problem first" on the page "B2B AI & SaaS"). The client designed it, so where it differs from LLM.md the page follows the design and the difference is listed here.
 
 | Item | Until then |
 |---|---|
-| Capability stack script: the What we do script (`partials/sections/capabilities-script.html`) only runs inside `.uxt-wwd`, and a page may not add its own (CSS-GUIDE 4.6). Developers: let it also run on `.uxt-sector .uxt-sector-cap` (active tab following the scroll, tab bar under the site header, equal card heights, pinned tabs on tablet and mobile, the Salient `body { overflow: hidden }` fix) | CSS only: the tabs are anchor links with no active state; the tab bar sticks at the top of the screen and the cards stack with `position: sticky`. On WordPress, Salient's body overflow can stop sticky on desktop, so the tabs and cards may simply scroll. When the site header slides back in on scroll up, it covers the tab bar |
-| Capability styles: PART M, N, P and Q are scoped to `.uxt-wwd`, so their `uxt-cap-*` and `uxt-ai-*` rules are copied into PART W for `.uxt-sector` (CSS-GUIDE 3.3). The copies keep the developers' font sizes (the check warns) | Developers may prefer one shared PART for both pages |
-| Capability cards: pictures are the What we do card images (SaaS website design shows the VORO website, a real estate client). Arrow lists and "Where it fits" lines are drawn from the doc's own wording | Swap in SaaS pictures if wanted; confirm the lists |
-| Outcomes: the homepage outcome cards are reused exactly as approved (3motionAI and VORO, heading "Outcomes we've delivered"), as the client asked. The doc wanted SaaS and AI cases with metrics. The homepage items apply here too: 3motionAI is not approved yet and both cards carry the same Figma headline and numbers (see "Placeholder copy" below); the "Read Case" links point to `#` | Same as the homepage until the cards are updated there |
-| Section heading: the process sits under the doc's "Built to fit your product team" instead of "From first audit to final result" (LLM.md 12.5). The process step copy is unchanged | Confirm, or switch back to the approved headings |
-| How we work: the full process and the three fit points share one section, as the client asked (LLM.md 19.3 row 49 warns against this) | Keep as asked |
-| Why UXTeam is white now: the problems section (homepage approach columns) carries the page's one Warm Glow band | |
-| Build question: does UXTeam build, or design and hand off? It changes the FAQ and How we work wording. LLM.md 2.5 says "Design and build together" | Wording follows the doc ("developer-ready handoff") |
-| AI proof: one AI project with a screen and a one-line outcome (Chintan to confirm which AI work can be shown) | Text placeholder under the AI cards. Any screen goes in an outcome card, not in the AI band (no mockups in approach sections) |
-| "Designers embedded in your team" (Flexible engagement) is not one of the three ways to work (Audit, Project, Partnership) | Kept as written in the doc; confirm with Chintan |
-| Cut from the doc: "Alongside your team" (the Why section's "An extension of your team" and the Qwary quote make the point) | Confirm the cut is fine |
-| Testimonial: the doc asks for a SaaS founder, CPO or head of product | Vishal Rana's published Qwary quote; confirm it can be used here |
-| Logo strip: the doc asks for SaaS and AI clients only | The shared logo marquee |
-| Links: UXAudit page, AI agent experience, Conversion optimization, How we work | Point to the matching card on What we do (`/what-we-do/#cap-…`, `#how-we-work`); comments in the markup name the final page |
+| Hero: six image boxes for SaaS and AI project work | Mist boxes with a hairline (family 6), hidden at 999px and below. Send the project images and their sizes (274 wide; 400, 290, 290 and 295, 357, 290 tall) |
+| Vishal Rana's photo for the Results quote | Dashed peach circle |
+| Project lengths: SaaS website "about 10 weeks" (weeks 1-2, 3-4, 5-7, 8-10) and product or app "about 16 weeks" (1-2, 3-5, 6-11, 12-16), also in the FAQ answer | From the doc and the Figma chart; Chintan to confirm |
+| FAQ "Do you also handle development?": no confirmed answer | Visible `[Answer to come: …]` placeholder (the check warns) |
+| Section "Let's talk" in Figma (heading "Let's make your product easier to adopt", founder card and form) | Not built: the booking card is global (`src/global/footer-global.html`) and shows under every page. If the page needs its own heading and copy, that is a change for the developers |
+| Design choices that differ from LLM.md: left-aligned hero with image boxes; a static SaaS client row instead of the logo marquee; G4 on the stats strip; three tinted areas (checklist band, Warm Glow ways band, Deep Navy services); a Secondary and a Primary together in the CTA band; both FAQ columns start with an open item; FAQ heading "Frequently asked questions" instead of the approved one | Built as designed. The scorecard's drop shadow is left out (no shadows, LLM.md) |
+| Outcome cards: the homepage cards reused exactly (3motionAI and VORO). 3motionAI is not approved yet and both cards carry the same headline and numbers, as on the homepage; "Read Case" links point to `#` | Same as the homepage until the cards are updated there |
+| Client row: logos come from the live media library (`/wp-content/uploads/2026/09/*-featured-logo.png`, `2026/10/voro-homepage.svg`) | Check they are the current files |
+| Links: UXAudit page, AI agent experience, Conversion optimization, terms and pricing | Point to the matching card on What we do (`/what-we-do/#cap-…`, `#how-we-work`); comments in the markup name the final page |
+| Timeline tabs: no script is allowed on the page (CSS-GUIDE 4.6), so the two tabs are radio buttons and CSS shows the chosen track | Works without a script; arrow keys switch tracks |
+| Testimonials: Vishal Rana (Qwary) and Daniel Shamooil (VORO), both published | Confirm both can be used here |
 | SEO: title "B2B SaaS & AI UX Design Agency \| UXTeam", the meta description, FAQPage and Service schema | Written in the page's header comment; set in WordPress |
-| Hero heading: the doc gives three alternatives | Uses the main heading, "UX design for B2B SaaS and AI products" |
 
 ## Waiting for files
 
