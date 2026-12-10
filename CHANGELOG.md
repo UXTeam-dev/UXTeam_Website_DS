@@ -4,7 +4,7 @@ Newest first. One entry per change that reaches GitHub. Name the Figma node when
 
 ## 2.2.85
 
-- Figma, Three decisions, homepage decision (Final 298:1988, v9 195:376, v10 290:300): the body now explains the new strategy instead of the old page. "We built the homepage on belief before software: prove the method first, then show the product. The page answers a reader's questions in order, the problem, proof, the product, then the price, with the free plan in the hero and one clear way to start." The title "We sold the method, not the author." stays, and the text block keeps its bottom edge.
+- Figma, Three decisions, homepage decision (Final 298:1988, v9 195:376, v10 290:300): the body now explains the new strategy instead of the old page. "We built the homepage on belief before software: prove the method first, then show the product. The page answers a reader's questions in order, the problem, proof, the product, then the price, with the free plan in the hero and one clear way to start." The title "We sold the method, not the author." stays, and the text block keeps its bottom edge. The story doc's decision 01 now uses the same copy.
 
 ## 2.2.84
 
