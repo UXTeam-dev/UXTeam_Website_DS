@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.85
+
+- Figma, Three decisions, homepage decision (Final 298:1988, v9 195:376, v10 290:300): the body now explains the new strategy instead of the old page. "We built the homepage on belief before software: prove the method first, then show the product. The page answers a reader's questions in order, the problem, proof, the product, then the price, with the free plan in the hero and one clear way to start." The title "We sold the method, not the author." stays, and the text block keeps its bottom edge.
+
 ## 2.2.84
 
 - Figma, App audit web onboarding card (Final 298:1929, v9 298:1353, v10 290:241): new copy. Title "A confusing setup in a scattered layout." Body "Owners could not tell where they were or what came next. Fields and actions sat all over the screen with no clear order, so every step took more effort than it should." The text block keeps its bottom edge.
