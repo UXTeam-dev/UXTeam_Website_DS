@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.84
+
+- Figma, App audit web onboarding card (Final 298:1929, v9 298:1353, v10 290:241): new copy. Title "A confusing setup in a scattered layout." Body "Owners could not tell where they were or what came next. Fields and actions sat all over the screen with no clear order, so every step took more effort than it should." The text block keeps its bottom edge.
+
 ## 2.2.83
 
 - Figma, Website audit first card (Final 298:1857, v9 261:1208, v10 290:169): new copy on the old first screen. Title "The first screen claimed a title, not a clear path." Body "It led with being the official app, yet never said what the app does or how it puts the book's method to work. Too many elements and buttons competed at once, so a first visit had no clear place to start." The text block is bottom aligned with the browser frame.
