@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.73 · 10 Dec 2026
+
+- Profit First v10, Design system (290:721): a proper section header (eyebrow, heading "A brand that scales without breaking", description), and the two old images replaced by a 2x2 bento of real pages from the Profit First design system file: color system, text styles, balance card variants and the icon library, each on a pastel plate.
+
 ## 2.2.72 · 9 Dec 2026
 
 - Profit First, "Design A · v10 black and white" (290:2, note above it): a copy of v9 with the same content in alternating black (Ink) and white sections, after concept 85:2, with one interaction per section: a scroll sticker in the hero, a draggable fanned photo stack, What we found as an open number track with a scroll progress rail, a fold handle on the heatmap, Three decisions as tabs with one image at a time, the homepage before and after as a wipe slider, the web app before and after as a toggled card stack, module plates in two drifting rows with arrows, flip cards for the four principles, a theme switch on the tokens card, and Results as typographic rows that count up. Added paint style UXTeam/Color/Tints/White 60% for secondary text on black.
