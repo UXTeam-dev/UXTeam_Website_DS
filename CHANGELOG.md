@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.83
+
+- Figma, Website audit first card (Final 298:1857, v9 261:1208, v10 290:169): new copy on the old first screen. Title "The first screen claimed a title, not a clear path." Body "It led with being the official app, yet never said what the app does or how it puts the book's method to work. Too many elements and buttons competed at once, so a first visit had no clear place to start." The text block is bottom aligned with the browser frame.
+
 ## 2.2.82
 
 - Figma, How we worked (325:2): removed the dates from each row, and "App live on Oct 16" is now "App live". Each row is a title and one line, centered in the row. The month columns and the footer "June to November 2026" stay.
