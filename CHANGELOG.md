@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.88
+
+- Figma, Three decisions, decision 03 (Final 298:2011, v9 195:399, v10 290:324 and 290:325): now about the current design. Title "We answered what matters: "Is the Profit First method working?"" Body "Home opens on the income waiting to be split, the date of the next split and the owner's score, all in plain words. At a glance, owners see whether the method is working and what to do next." The story doc's decision 03 and story arc line match.
+
 ## 2.2.87
 
 - Figma, Three decisions, decision 02 (Final 298:1990, v9 195:378, v10 290:303 and 290:304): reframed around activation. Title "We designed for one goal: activation." Body "Onboarding and every flow after it guide the owner toward one moment, their first allocation. One question shows a personal plan in real dollars, then four steps lead to connecting a bank and running a first income split." The story doc's decision 02 and story arc line use the same framing.
