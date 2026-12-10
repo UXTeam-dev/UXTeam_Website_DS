@@ -2,6 +2,11 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.76
+
+- Figma, Profit First v9 copy (298:1690), brand alignment with no layout changes. Icons are now Phosphor Light from `assets/icons/phosphor/light` instead of hand-drawn vectors: book, browser and device mobile on the What we found cards, arrow right connectors in Steel, arrow up right on the Industry and Services links in the overview, plus circle and x circle on the principle flip cards, and check in the AI card. The arrows on Result and Stage were removed because those items are not links. "Saas" is now "SaaS", and the casing of "The app and web app", "The decisions" and "AI on artboard" was fixed. Badge names now use Body/16 SemiBold, centered and wrapped to the medal width. The habit loop step markers are now Peach rings with Besley numerals (01 to 05) instead of filled circles, because decorative markers never sit in a filled circle.
+- Figma, Owners at work (298:1763): one circular stamp sits on the seam between the first two photos. It reads "End user personas · Small business owners" in the Besley eyebrow style around a G4 ring, with a Phosphor Light users icon in the center, white disc, no shadow and tilted 8 degrees. On the live page the ring text turns slowly as the page scrolls.
+
 ## 2.2.75 · 10 Dec 2026
 
 - Profit First, Three decisions (298:1975, in "Design A · v9 simple" 298:1690): the homepage card is now 1040 tall with the full length new homepage (hero, Maya's story, the split, proof, the problem) bleeding off the bottom; the bank connection card has larger phones that bleed off the bottom; the "is this working?" card is 760 tall with the full length web app home and a phone showing home with the balance and Allocate Now.
