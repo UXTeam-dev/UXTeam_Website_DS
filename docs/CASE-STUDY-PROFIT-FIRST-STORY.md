@@ -137,7 +137,7 @@ Modeled on the user's reference of 9 Dec 2026: a tag row, then one card with Abo
   1. *01 · Discovery and audit · An audit of the book, website and app.* Website and product analytics, 875 support tickets, competitors, and the book read in full. (The audit boards: heatmaps, the issue register and the funnel.)
   2. *02 · Website · A new website, designed and built.* Designed, built and live, with the free plan up front. (The new website, full homepage.)
   3. *03 · Web and mobile apps · About 400 app screens.* Designed in batches, onboarding first, for Profit First's developers to build. (The app on phone and desktop: onboarding, home and income split.)
-  4. *04 · Design system · One system for all three surfaces.* The tokens and components behind the website, web app and mobile app, in light and dark. (Tokens and components shared by all three.) Section 7 shows the system in depth.
+  4. *04 · Design system · One system for all three surfaces.* The tokens and components behind the website, web app and mobile app. (Tokens and components shared by all three.) Section 7 shows the system in depth.
 - Rule: this section says what we made, never why. The why is section 5.
 
 ### 6. Three decisions
@@ -163,10 +163,10 @@ Modeled on the user's reference of 9 Dec 2026: a tag row, then one card with Abo
 - **Screenshots (six boxes):**
   1. Full width (1200×560): the system across all three surfaces, the website, web app and mobile app side by side.
   2. Half width (576×380): components, the library shared by all three surfaces.
-  3. Half width (576×380): tokens, color and type in light and dark.
+  3. Half width (576×380): tokens, color and type.
   4. Three columns (384×300), each with a label and one line:
      - *Consistent:* the same components and text styles on every screen, on every surface. (The same card on the website, web app and mobile app.)
-     - *Scalable:* light and dark themes on one set of shared tokens, so a new screen starts from the system. (A new screen built from the system, in light and dark.)
+     - *Scalable:* shared tokens and components, so a new screen starts from the system. (A new screen built from the system.)
      - *Safe with AI:* AI applies changes at speed, and designers review them before anything built changes. (A screen checked against its saved baseline.)
 - **The rules, one line:** How AI works on it safely: exact matches are applied, close matches go to a designer, notes replace forced changes, and every module is checked pixel by pixel against a saved baseline.
 - Source: sections 11 and 17 of `knowledge/profit-first-case-study-source.md`. Not published: names of internal reviewers and tooling.

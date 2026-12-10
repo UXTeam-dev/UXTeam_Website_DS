@@ -2,6 +2,12 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.74 · 10 Dec 2026
+
+- Profit First v9 and v10, Design system (298:1400, 290:721): removed every dark mode mention (the Scalable card, the tokens description, the Light and dark card, now "Color roles" with one swatch column and no theme switch) and every count or value (16 and 8 tokens, the spacing and radius value labels, about 83 components, 51 variants, 268 and 103 in the AI card). The modules line in Web and mobile apps now reads "modules, from onboarding to coaching".
+- Profit First v10, AI design operations card (290:787, copied to v9 as 303:71): rebuilt on a three-column grid with numbered column heads and rules, a framed system card, a layered AI core with Audit, Bind and Flag on its orbit, dashed connectors with ports, a "Designers decide the close calls" chip and a "One look on every surface" chip.
+- Coded case study page: design system heading changed from "10 component families, light and dark themes" to "One system behind every screen". Story doc and the case study source now say not to claim dark mode.
+
 ## 2.2.73 · 10 Dec 2026
 
 - Profit First v10, Design system (290:721): a proper section header (eyebrow, heading "A brand that scales without breaking", description), and the two old images replaced by a 2x2 bento of real pages from the Profit First design system file: color system, text styles, balance card variants and the icon library, each on a pastel plate.
