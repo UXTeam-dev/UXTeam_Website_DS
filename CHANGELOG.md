@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.87
+
+- Figma, Three decisions, decision 02 (Final 298:1990, v9 195:378, v10 290:303 and 290:304): reframed around activation. Title "We designed for one goal: activation." Body "Onboarding and every flow after it guide the owner toward one moment, their first allocation. One question shows a personal plan in real dollars, then four steps lead to connecting a bank and running a first income split." The story doc's decision 02 and story arc line use the same framing.
+
 ## 2.2.86
 
 - Figma, App audit mobile card (Final 298:1932, v9 298:1356, v10 290:244): new copy and better screens. Title "The app asked for a lot before it gave anything back." Body "Onboarding ran 15 steps of forms and choices, and nothing marked the moment the plan began. Owners kept filling in screens without seeing what they would get." The three phones are replaced by a cascade of the eight old onboarding screens (sign up, company details, plan, team members, assessment, custom plan, rhythm, bank choice) ending on the still empty dashboard, with a rail underneath labeled Sign up, 15 steps and Dashboard in the Besley label style. The layer name notes that the phones fan out one by one as the card scrolls in.

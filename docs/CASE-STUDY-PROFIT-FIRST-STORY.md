@@ -30,7 +30,7 @@ Proof: 4x activation (7.7% to 30%), 2.4x core task completion, −71% onboarding
 3. (Photo) The small business owners this is for.
 4. Every week the book sent readers to the website; few ever reached the key feature. 86% of cancellations were free trials that ended before owners connected a bank.
 5. What we delivered: an audit, a new website, about 400 app screens and one design system, in the order a reader meets the product.
-6. Three decisions that moved activation: sell the method, make connecting a bank the main event, answer "is this working?" on the home screen.
+6. Three decisions that moved activation: sell the method, design for one goal, activation, answer "is this working?" on the home screen.
 7. What owners see now: income split, profit and debt.
 8. A design system that scales without breaking: one system for the whole product, consistent, scalable, and safe for AI to work on.
 9. Early results, eight weeks after launch, with every baseline.
@@ -146,7 +146,7 @@ Modeled on the user's reference of 9 Dec 2026: a tag row, then one card with Abo
 - **Layout:** three rows split by rules. Each row: label, decision title, then three columns, Before → After → Measured by (one arrow, between Before and After), then one wide, short strip (1200×400) of the screen it produced. The strip is a close-up of one moment, unlike the deliverables' 2×2 overview shots, so the two sections still read differently (user, 9 Dec: "show decisions in a different way").
 - **Strips:** 01 the new homepage story as a strip: the problem, proof, the product, the price. 02 the new onboarding on four phones, from the revenue question to the first income split. 03 the new home on phone and desktop: income to split, the next split date and the score.
   1. *01 · Website · We sold the method, not the author.* We built the homepage on belief before software: prove the method first, then show the product. The page answers a reader's questions in order, the problem, proof, the product, then the price, with the free plan in the hero and one clear way to start. Measured by: visit-to-signup rate.
-  2. *02 · App onboarding · We made connecting a bank the main event.* Before: 15 steps, with the bank connection offered at step 12, as an option. After: one question shows a personal plan in real dollars, then four steps lead to connecting a bank and a first income split. Measured by: bank connection rate and activation rate.
+  2. *02 · App onboarding · We designed for one goal: activation.* Onboarding and every flow after it guide the owner toward one moment, their first allocation. One question shows a personal plan in real dollars, then four steps lead to connecting a bank and running a first income split. Measured by: bank connection rate and activation rate.
   3. *03 · App home · We answered "is this working?" on the home screen.* Before: the app opened on an AI chat, and the jar graphics could fill to 520%. After: home leads with income to split, the next split date and the score, in plain words. Measured by: 90-day retention and trial-to-paid rate.
 
 ### 7. Inside the product
