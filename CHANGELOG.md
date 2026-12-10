@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.86
+
+- Figma, App audit mobile card (Final 298:1932, v9 298:1356, v10 290:244): new copy and better screens. Title "The app asked for a lot before it gave anything back." Body "Onboarding ran 15 steps of forms and choices, and nothing marked the moment the plan began. Owners kept filling in screens without seeing what they would get." The three phones are replaced by a cascade of the eight old onboarding screens (sign up, company details, plan, team members, assessment, custom plan, rhythm, bank choice) ending on the still empty dashboard, with a rail underneath labeled Sign up, 15 steps and Dashboard in the Besley label style. The layer name notes that the phones fan out one by one as the card scrolls in.
+
 ## 2.2.85
 
 - Figma, Three decisions, homepage decision (Final 298:1988, v9 195:376, v10 290:300): the body now explains the new strategy instead of the old page. "We built the homepage on belief before software: prove the method first, then show the product. The page answers a reader's questions in order, the problem, proof, the product, then the price, with the free plan in the hero and one clear way to start." The title "We sold the method, not the author." stays, and the text block keeps its bottom edge. The story doc's decision 01 now uses the same copy.
