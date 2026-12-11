@@ -506,13 +506,11 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 
 | Class | Works | Used in |
 |---|---|---|
-| `is-active` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/capabilities.html +1 |
-| `is-cycling` | inside `.uxt-study` | not used yet |
+| `is-hidden` | inside `.uxt-study` | not used yet |
 | `is-in` | inside `.uxt-study` | not used yet |
 | `is-paused` | inside `.uxt-study` | not used yet |
 | `is-ready` | anywhere | not used yet |
 | `is-scrollable` | inside `.uxt-study` | not used yet |
-| `is-scrolling` | inside `.uxt-study` | not used yet |
 | `underline-sky-blue` | anywhere | pages/careers.html, pages/case-study-profit-first.html, pages/homepage.html +14 |
 | `underline-white` | anywhere | global/footer-global.html, pages/careers.html, pages/case-study-profit-first.html |
 | `uxt-h1` | anywhere | pages/careers.html, pages/case-study-profit-first.html, pages/homepage.html +3 |
@@ -581,14 +579,7 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 | `uxt-study-fact` | inside `.uxt-study` | pages/case-study-profit-first.html |
 | `uxt-study-fact-link` | inside `.uxt-study` | pages/case-study-profit-first.html |
 | `uxt-study-facts` | inside `.uxt-study` | pages/case-study-profit-first.html |
-| `uxt-study-flip` | inside `.uxt-study` | pages/case-study-profit-first.html |
-| `uxt-study-flip-back` | inside `.uxt-study` | pages/case-study-profit-first.html |
-| `uxt-study-flip-face` | inside `.uxt-study` | pages/case-study-profit-first.html |
-| `uxt-study-flip-inner` | inside `.uxt-study` | pages/case-study-profit-first.html |
-| `uxt-study-flip-text` | inside `.uxt-study` | pages/case-study-profit-first.html |
-| `uxt-study-flip-title` | inside `.uxt-study` | pages/case-study-profit-first.html |
 | `uxt-study-flips` | inside `.uxt-study` | pages/case-study-profit-first.html |
-| `uxt-study-flips-grid` | inside `.uxt-study` | pages/case-study-profit-first.html |
 | `uxt-study-found` | inside `.uxt-study` | pages/case-study-profit-first.html |
 | `uxt-study-found-arrow` | inside `.uxt-study` | pages/case-study-profit-first.html |
 | `uxt-study-found-card` | inside `.uxt-study` | pages/case-study-profit-first.html |
@@ -720,6 +711,10 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 | `uxt-study-stat` | inside `.uxt-study` | pages/case-study-profit-first.html |
 | `uxt-study-step` | inside `.uxt-study` | pages/case-study-profit-first.html |
 | `uxt-study-step-num` | inside `.uxt-study` | pages/case-study-profit-first.html |
+| `uxt-study-stepper` | inside `.uxt-study` | pages/case-study-profit-first.html |
+| `uxt-study-stepper-current` | inside `.uxt-study` | pages/case-study-profit-first.html |
+| `uxt-study-stepper-done` | inside `.uxt-study` | pages/case-study-profit-first.html |
+| `uxt-study-stepper-mark` | inside `.uxt-study` | pages/case-study-profit-first.html |
 | `uxt-study-steps` | inside `.uxt-study` | pages/case-study-profit-first.html |
 | `uxt-study-swatches` | inside `.uxt-study` | pages/case-study-profit-first.html |
 | `uxt-study-timeline` | inside `.uxt-study` | pages/case-study-profit-first.html |
@@ -745,6 +740,10 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 | `uxt-study-w60` | inside `.uxt-study` | pages/case-study-profit-first.html |
 | `uxt-study-w8` | inside `.uxt-study` | pages/case-study-profit-first.html |
 | `uxt-study-white` | inside `.uxt-study` | pages/case-study-profit-first.html |
+| `uxt-study-why` | inside `.uxt-study` | pages/case-study-profit-first.html |
+| `uxt-study-why-button` | inside `.uxt-study` | pages/case-study-profit-first.html |
+| `uxt-study-why-item` | inside `.uxt-study` | pages/case-study-profit-first.html |
+| `uxt-study-why-text` | inside `.uxt-study` | pages/case-study-profit-first.html |
 | `uxt-study-word` | inside `.uxt-study` | not used yet |
 | `uxt-subheading` | anywhere | global/footer-global.html, pages/careers.html, pages/case-study-profit-first.html +17 |
 

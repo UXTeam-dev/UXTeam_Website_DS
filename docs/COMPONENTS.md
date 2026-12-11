@@ -40,7 +40,7 @@ Icons: `<!-- @icon name size="32" class="uxt-…" -->` inlines a Phosphor Light 
 | `faq.html` | FAQ, two columns | `.uxt-home` | `uxt-faq-col`, `uxt-faq-item` (use `elements/faq-item.html`) |
 | `capabilities.html` | Sticky tabs + stacked capability cards | `.uxt-wwd` only | `uxt-cap-tab`, `uxt-cap-card`. Needs `capabilities-script.html` once at the end of the page |
 | `why.html` | Why choose UXTeam, four icon columns | `.uxt-wwd` only | `uxt-why-item`, `uxt-why-icon` |
-| `case-study-script.html` | Motion for the case study page: reveals, count ups, the hero tilt, frames that scroll a full page on hover, focus or tap, the habit loop, flip cards | `.uxt-study` only | Hooks are data attributes (`data-study-scroll`, `data-study-count`, `data-study-progress`, `data-study-seq`, `data-study-in`, `data-study-loop`, `data-study-words`); styles in PART Z. Put it once at the end of the page. Needs developer review before going live |
+| `case-study-script.html` | Motion for the case study page: reveals, count ups, the hero tilt, frames people can scroll by hand that also glide through the full page on hover, focus or tap, the "Why it works" accordion | `.uxt-study` only | Hooks are data attributes (`data-study-scroll`, `data-study-count`, `data-study-progress`, `data-study-seq`, `data-study-in`, `data-study-accordion`, `data-study-words`); styles in PART Z. Put it once at the end of the page. Needs developer review before going live |
 
 A section that works only inside `.uxt-wwd` or `.uxt-about` is used on another page only after its styles move to a shared PART (CSS-GUIDE 5.4).
 

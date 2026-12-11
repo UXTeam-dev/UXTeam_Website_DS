@@ -34,11 +34,11 @@ Things that are placeholders, pending a decision, or waiting for a file. Remove 
 | `case-study-script.html` is new behaviour (LLM.md 4.6): developer review before it goes live | It is approved by `npm run check` only because it is a `*-script.html` partial |
 | Client quote, name, role and photo for "In their words" | `[confirm …]` placeholders, as in Figma |
 | Fact links (Industry, Result, Stage) point to `/success-stories/`; Services point to `/what-we-do/`. Confirm the destinations, for example filtered success story lists | Links as set |
-| Flip card backs: Figma has copy for "Endowed progress" only. The Zeigarnik effect, Peak end rule and Fogg behavior model backs are drafted from the habit loop | Drafted copy, to review |
+| "Why it works" accordion text: Figma has copy for "Endowed progress" only. The Zeigarnik effect, Peak end rule and Fogg behavior model texts are drafted from the habit loop | Drafted copy, to review |
 | Plate gradients (Peach, Sky, Mint, Lilac, Lemon, Blush, Plum, Midnight teal, Deep blue) and the design system swatches come from the case study Figma and are not in the palette. Written as `rgb()` in PART Z | Add them to the palette if they become shared |
 | Four dark bands (App audit, Website, Gamification, How we worked) as in the approved Figma, against the one Deep Navy band rule (LLM.md 13) | Kept as designed |
 | "About the project" has a "Project overview" eyebrow, which Figma does not show, because every H2 needs one | Remove if the rule is relaxed for cards |
-| Motion runs longer than 450ms in places (reveals 0.7 to 0.9s, bars and meters up to 2.2s, full page scrolls up to 9s) because the brief asked for an immersive page; it is transform and opacity only, never blocks scrolling or clicks, and stops for reduced motion | Shorten if the developers prefer |
+| Motion runs longer than 450ms in places (reveals 0.7 to 0.9s, bars and meters up to 2.2s, full page glides up to 9s) because the brief asked for an immersive page; it is transform and opacity only, never blocks scrolling or clicks, and stops for reduced motion | Shorten if the developers prefer |
 
 ## Waiting for files
 

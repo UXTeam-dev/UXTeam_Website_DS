@@ -3,7 +3,7 @@
   Put it once, at the end of the page, inside the page wrapper. It only runs
   inside .uxt-study and only adds motion: without it every section reads in
   full. With prefers-reduced-motion it shows everything at once, and full page
-  frames scroll by hand instead of on their own.
+  frames only scroll by hand.
     1. Reveals: blocks rise in as they come into view (.uxt-study-reveal,
        .uxt-study-stagger for children one by one, data-study-in to switch
        on a block's own animation without fading it).
@@ -14,14 +14,14 @@
     4. Scroll progress: data-study-progress sets --uxt-study-p (0 to 1)
        as the element passes through the screen (hero tilt, photo
        parallax, the turning stamp, floating phones).
-    5. Full page frames: data-study-scroll on a .uxt-study-screen whose
-       image is taller than the frame scrolls to the bottom on hover or
-       keyboard focus, and back up on leave. Tap toggles it on touch.
+    5. Full page frames: data-study-scroll on a .uxt-study-screen makes it
+       a scroll area people can scroll by hand. On hover or keyboard focus
+       it also glides to the bottom, and back up on leave; tap toggles it
+       on touch. Scrolling by hand (wheel, touch, keys) stops the glide.
     6. Hero title: data-study-words lets the words rise one by one.
-    7. Habit loop: data-study-loop lights one step at a time while on
-       screen; hovering a step holds it.
-    8. Flip cards: .uxt-study-flip buttons toggle aria-pressed.
-    9. Looping animations pause while their block is off screen.
+    7. Why it works: in data-study-accordion, one aria-expanded button is
+       open at a time; clicking a closed one opens it and closes the rest.
+    8. Looping animations pause while their block is off screen.
   Needs developer review before it goes live (LLM.md 4.6).
 -->
 <script>
@@ -142,60 +142,89 @@
   }
 
   /* ---------- 5. Full page frames ---------- */
-  var SPEED = 520; /* pixels a second while scrolling down */
+  var SPEED = 520; /* pixels a second while gliding down */
   var ARROW = '<svg width="14" height="14" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"><path d="M128 40v168M64 144l64 64 64-64"/></svg>';
+  var KEYS = { ArrowUp: 1, ArrowDown: 1, PageUp: 1, PageDown: 1, Home: 1, End: 1 };
   var frames = [];
   all('[data-study-scroll]').forEach(function (frame) {
-    var img = frame.querySelector('img');
-    if (!img) return;
-    var state = { on: false, hint: null };
-    function dist() {
-      return Math.max(0, img.getBoundingClientRect().height - frame.getBoundingClientRect().height);
+    var state = { raf: 0, down: false, mine: false, held: false, hint: null };
+    function dist() { return Math.max(0, frame.scrollHeight - frame.clientHeight); }
+    function stop() {
+      if (state.raf) window.cancelAnimationFrame(state.raf);
+      state.raf = 0;
+    }
+    function glide(to, secs) {
+      stop();
+      var from = frame.scrollTop, t0 = null;
+      if (Math.abs(to - from) < 2) return;
+      function tick(t) {
+        if (!t0) t0 = t;
+        var k = Math.min(1, (t - t0) / (secs * 1000));
+        var e = k < 0.5 ? 2 * k * k : 1 - Math.pow(-2 * k + 2, 2) / 2;
+        frame.scrollTop = from + (to - from) * e;
+        state.raf = k < 1 ? window.requestAnimationFrame(tick) : 0;
+        hint();
+      }
+      state.raf = window.requestAnimationFrame(tick);
     }
     function go() {
       var d = dist();
       if (d < 24 || reduce) return;
-      state.on = true;
-      frame.style.setProperty('--uxt-study-time', Math.min(9, Math.max(1.4, d / SPEED)).toFixed(2) + 's');
-      img.style.transform = 'translateY(' + (-d).toFixed(1) + 'px)';
-      frame.classList.add('is-scrolling');
+      state.down = true;
+      state.mine = false;
+      glide(d, Math.min(9, Math.max(1.4, (d - frame.scrollTop) / SPEED)));
     }
     function back() {
-      if (!state.on) return;
-      state.on = false;
-      frame.style.setProperty('--uxt-study-time', Math.min(1.1, Math.max(0.5, dist() / 3000)).toFixed(2) + 's');
-      img.style.transform = '';
-      frame.classList.remove('is-scrolling');
+      state.down = false;
+      if (state.mine || reduce) { stop(); return; }
+      glide(0, Math.min(1.1, Math.max(0.5, frame.scrollTop / 3000)));
+    }
+    /* scrolling by hand takes over from the glide */
+    function takeOver() { state.mine = true; stop(); }
+    function hint() {
+      if (state.hint) state.hint.classList.toggle('is-hidden', !!state.raf || frame.scrollTop > 8);
     }
     function check() {
       var ok = dist() >= 24;
       frame.classList.toggle('is-scrollable', ok);
-      if (!ok) { back(); return; }
-      if (state.hint) return;
+      if (!ok || state.hint) return;
       state.hint = document.createElement('span');
       state.hint.className = 'uxt-study-hint';
       state.hint.setAttribute('aria-hidden', 'true');
       if (frame.offsetWidth >= 380) state.hint.innerHTML = ARROW + '<span>' + (touch ? 'Tap to scroll' : 'Hover to scroll') + '</span>';
       else { state.hint.innerHTML = ARROW; state.hint.className += ' uxt-study-hint-icon'; }
-      frame.appendChild(state.hint);
-      if (img.alt) {
-        frame.tabIndex = 0;
-        frame.setAttribute('role', 'group');
-        frame.setAttribute('aria-label', img.alt + (reduce ? '. Scroll inside to see it all.' : '. Focus to scroll through it.'));
-      }
+      frame.parentElement.appendChild(state.hint);
+      var img = frame.querySelector('img');
+      frame.tabIndex = 0;
+      frame.setAttribute('role', 'region');
+      frame.setAttribute('aria-label', (img && img.alt ? img.alt + '. ' : '') + 'Scroll inside to see the full page.');
+      hint();
     }
     frame.addEventListener('pointerenter', function (e) { if (e.pointerType === 'mouse') go(); });
     frame.addEventListener('pointerleave', function (e) { if (e.pointerType === 'mouse') back(); });
-    frame.addEventListener('pointerup', function (e) {
-      if (e.pointerType !== 'mouse') { if (state.on) back(); else go(); }
+    frame.addEventListener('pointerdown', function (e) { if (e.pointerType === 'mouse' && e.target === frame) takeOver(); });
+    frame.addEventListener('wheel', takeOver, { passive: true });
+    frame.addEventListener('touchstart', function () { state.held = !!state.raf; takeOver(); }, { passive: true });
+    frame.addEventListener('scroll', hint, { passive: true });
+    frame.addEventListener('click', function (e) {
+      if (e.pointerType === 'mouse' || (!touch && !e.pointerType)) return;
+      if (state.raf || state.held) { stop(); state.held = false; return; }
+      state.mine = false;
+      if (frame.scrollTop > dist() / 2) back(); else go();
     });
     frame.addEventListener('focus', function () { if (frame.matches(':focus-visible')) go(); });
     frame.addEventListener('blur', back);
     frame.addEventListener('keydown', function (e) {
-      if (e.key === 'Escape') back();
-      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); if (state.on) back(); else go(); }
+      if (KEYS[e.key]) { takeOver(); return; }
+      if (e.key === 'Escape') { state.mine = false; back(); }
+      if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        state.mine = false;
+        if (state.down) back(); else go();
+      }
     });
-    if (!img.complete) img.addEventListener('load', check);
+    var img = frame.querySelector('img');
+    if (img && !img.complete) img.addEventListener('load', check);
     frames.push(check);
     check();
   });
@@ -205,40 +234,17 @@
     resizeTimer = window.setTimeout(function () { frames.forEach(function (f) { f(); }); }, 200);
   });
 
-  /* ---------- 7. Habit loop ---------- */
-  all('[data-study-loop]').forEach(function (loop) {
-    var steps = all('.uxt-study-loop-step', loop);
-    var at = 0, timer = null, hold = false;
-    function set(n) {
-      at = n;
-      steps.forEach(function (s, k) { s.classList.toggle('is-active', k === n); });
-    }
-    function start() {
-      if (timer || reduce) return;
-      loop.classList.add('is-cycling');
-      set(at);
-      timer = window.setInterval(function () { if (!hold) set((at + 1) % steps.length); }, 2200);
-    }
-    function stop() { window.clearInterval(timer); timer = null; }
-    steps.forEach(function (s, k) {
-      s.addEventListener('pointerenter', function () { hold = true; loop.classList.add('is-cycling'); set(k); });
-      s.addEventListener('pointerleave', function () { hold = false; });
-    });
-    if (canObserve) {
-      new IntersectionObserver(function (entries) {
-        entries.forEach(function (e) { if (e.isIntersecting) start(); else stop(); });
-      }, { threshold: 0.35 }).observe(loop);
-    }
-  });
-
-  /* ---------- 8. Flip cards ---------- */
-  all('.uxt-study-flip').forEach(function (b) {
-    b.addEventListener('click', function () {
-      b.setAttribute('aria-pressed', b.getAttribute('aria-pressed') === 'true' ? 'false' : 'true');
+  /* ---------- 7. Why it works: one card open at a time ---------- */
+  all('[data-study-accordion]').forEach(function (group) {
+    var buttons = all('[aria-expanded]', group);
+    buttons.forEach(function (b) {
+      b.addEventListener('click', function () {
+        buttons.forEach(function (o) { o.setAttribute('aria-expanded', o === b ? 'true' : 'false'); });
+      });
     });
   });
 
-  /* ---------- 9. Pause loops off screen ---------- */
+  /* ---------- 8. Pause loops off screen ---------- */
   if (canObserve && !reduce) {
     var loops = new IntersectionObserver(function (entries) {
       entries.forEach(function (e) { e.target.classList.toggle('is-paused', !e.isIntersecting); });

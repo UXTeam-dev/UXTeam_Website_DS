@@ -1766,13 +1766,11 @@
    "kind": "styled",
    "sources": [
     "PART C",
-    "PART M",
-    "PART Z (new)"
+    "PART M"
    ],
    "scope": ".uxt-home",
    "scopes": [
     ".uxt-home",
-    ".uxt-study",
     ".uxt-wwd"
    ],
    "example": ".uxt-home .uxt-industry.is-active",
@@ -5138,18 +5136,6 @@
    "example": ".uxt-study .uxt-study-screen.is-scrollable",
    "usedIn": []
   },
-  "is-scrolling": {
-   "kind": "styled",
-   "sources": [
-    "PART Z (new)"
-   ],
-   "scope": ".uxt-study",
-   "scopes": [
-    ".uxt-study"
-   ],
-   "example": ".uxt-study .uxt-study-screen.is-scrolling::after",
-   "usedIn": []
-  },
   "uxt-study-hint": {
    "kind": "styled",
    "sources": [
@@ -5160,6 +5146,18 @@
     ".uxt-study"
    ],
    "example": ".uxt-study .uxt-study-hint",
+   "usedIn": []
+  },
+  "is-hidden": {
+   "kind": "styled",
+   "sources": [
+    "PART Z (new)"
+   ],
+   "scope": ".uxt-study",
+   "scopes": [
+    ".uxt-study"
+   ],
+   "example": ".uxt-study .uxt-study-hint.is-hidden",
    "usedIn": []
   },
   "uxt-study-hint-icon": {
@@ -6912,18 +6910,6 @@
     "pages/case-study-profit-first.html"
    ]
   },
-  "is-cycling": {
-   "kind": "styled",
-   "sources": [
-    "PART Z (new)"
-   ],
-   "scope": ".uxt-study",
-   "scopes": [
-    ".uxt-study"
-   ],
-   "example": ".uxt-study .uxt-study-loop.is-cycling .uxt-study-loop-step:not(.is-active) .uxt-study-phone",
-   "usedIn": []
-  },
   "uxt-study-loop-back": {
    "kind": "styled",
    "sources": [
@@ -6952,7 +6938,7 @@
     "pages/case-study-profit-first.html"
    ]
   },
-  "uxt-study-flip": {
+  "uxt-study-why": {
    "kind": "styled",
    "sources": [
     "PART Z (new)"
@@ -6961,12 +6947,12 @@
    "scopes": [
     ".uxt-study"
    ],
-   "example": ".uxt-study .uxt-study-flip",
+   "example": ".uxt-study .uxt-study-why",
    "usedIn": [
     "pages/case-study-profit-first.html"
    ]
   },
-  "uxt-study-flip-inner": {
+  "uxt-study-why-item": {
    "kind": "styled",
    "sources": [
     "PART Z (new)"
@@ -6975,12 +6961,12 @@
    "scopes": [
     ".uxt-study"
    ],
-   "example": ".uxt-study .uxt-study-flip-inner",
+   "example": ".uxt-study .uxt-study-why-item",
    "usedIn": [
     "pages/case-study-profit-first.html"
    ]
   },
-  "uxt-study-flip-face": {
+  "uxt-study-why-button": {
    "kind": "styled",
    "sources": [
     "PART Z (new)"
@@ -6989,12 +6975,12 @@
    "scopes": [
     ".uxt-study"
    ],
-   "example": ".uxt-study .uxt-study-flip-face",
+   "example": ".uxt-study .uxt-study-why-button",
    "usedIn": [
     "pages/case-study-profit-first.html"
    ]
   },
-  "uxt-study-flip-back": {
+  "uxt-study-why-text": {
    "kind": "styled",
    "sources": [
     "PART Z (new)"
@@ -7003,35 +6989,7 @@
    "scopes": [
     ".uxt-study"
    ],
-   "example": ".uxt-study .uxt-study-flip-back",
-   "usedIn": [
-    "pages/case-study-profit-first.html"
-   ]
-  },
-  "uxt-study-flip-title": {
-   "kind": "styled",
-   "sources": [
-    "PART Z (new)"
-   ],
-   "scope": ".uxt-study",
-   "scopes": [
-    ".uxt-study"
-   ],
-   "example": ".uxt-study .uxt-study-flip-title",
-   "usedIn": [
-    "pages/case-study-profit-first.html"
-   ]
-  },
-  "uxt-study-flip-text": {
-   "kind": "styled",
-   "sources": [
-    "PART Z (new)"
-   ],
-   "scope": ".uxt-study",
-   "scopes": [
-    ".uxt-study"
-   ],
-   "example": ".uxt-study .uxt-study-flip-text",
+   "example": ".uxt-study .uxt-study-why-text",
    "usedIn": [
     "pages/case-study-profit-first.html"
    ]
@@ -7412,6 +7370,62 @@
     "pages/case-study-profit-first.html"
    ]
   },
+  "uxt-study-stepper": {
+   "kind": "styled",
+   "sources": [
+    "PART Z (new)"
+   ],
+   "scope": ".uxt-study",
+   "scopes": [
+    ".uxt-study"
+   ],
+   "example": ".uxt-study .uxt-study-stepper",
+   "usedIn": [
+    "pages/case-study-profit-first.html"
+   ]
+  },
+  "uxt-study-stepper-done": {
+   "kind": "styled",
+   "sources": [
+    "PART Z (new)"
+   ],
+   "scope": ".uxt-study",
+   "scopes": [
+    ".uxt-study"
+   ],
+   "example": ".uxt-study .uxt-study-stepper li.uxt-study-stepper-done:not(:last-child)::before",
+   "usedIn": [
+    "pages/case-study-profit-first.html"
+   ]
+  },
+  "uxt-study-stepper-mark": {
+   "kind": "styled",
+   "sources": [
+    "PART Z (new)"
+   ],
+   "scope": ".uxt-study",
+   "scopes": [
+    ".uxt-study"
+   ],
+   "example": ".uxt-study .uxt-study-stepper-mark",
+   "usedIn": [
+    "pages/case-study-profit-first.html"
+   ]
+  },
+  "uxt-study-stepper-current": {
+   "kind": "styled",
+   "sources": [
+    "PART Z (new)"
+   ],
+   "scope": ".uxt-study",
+   "scopes": [
+    ".uxt-study"
+   ],
+   "example": ".uxt-study .uxt-study-stepper-current .uxt-study-stepper-mark",
+   "usedIn": [
+    "pages/case-study-profit-first.html"
+   ]
+  },
   "uxt-study-comp-row": {
    "kind": "styled",
    "sources": [
@@ -7646,20 +7660,6 @@
     ".uxt-study"
    ],
    "example": ".uxt-study .uxt-study-visit-list",
-   "usedIn": [
-    "pages/case-study-profit-first.html"
-   ]
-  },
-  "uxt-study-flips-grid": {
-   "kind": "styled",
-   "sources": [
-    "PART Z (new)"
-   ],
-   "scope": ".uxt-study",
-   "scopes": [
-    ".uxt-study"
-   ],
-   "example": ".uxt-study .uxt-study-grid-4.uxt-study-flips-grid",
    "usedIn": [
     "pages/case-study-profit-first.html"
    ]

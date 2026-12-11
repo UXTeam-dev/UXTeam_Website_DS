@@ -1137,8 +1137,6 @@
 .uxt-study .uxt-study-screen > img {
     width: 100%;
     max-width: none;
-    will-change: transform;
-    transition: transform var(--uxt-study-time, 0.8s) cubic-bezier(0.45, 0.05, 0.4, 1);
 }
 
 .uxt-study .uxt-study-phone {
@@ -1166,8 +1164,29 @@
     border-radius: 18px;
 }
 
-/* A frame whose image is taller than the frame scrolls through it on
-   hover, focus or tap (the script adds is-scrollable and is-scrolling) */
+/* Frames that scroll (data-study-scroll): a real scroll area, so people
+   can scroll by hand; the script also glides it to the bottom on hover,
+   keyboard focus or tap, and back up on leave */
+.uxt-study [data-study-scroll] {
+    overflow-x: hidden;
+    overflow-y: auto;
+    scrollbar-width: thin;
+    scrollbar-color: rgba(10, 27, 51, 0.35) transparent;
+}
+
+.uxt-study [data-study-scroll]::-webkit-scrollbar {
+    width: 6px;
+}
+
+.uxt-study [data-study-scroll]::-webkit-scrollbar-thumb {
+    border-radius: 6px;
+    background: rgba(10, 27, 51, 0.35);
+}
+
+.uxt-study [data-study-scroll]::-webkit-scrollbar-track {
+    background: transparent;
+}
+
 .uxt-study .uxt-study-screen.is-scrollable {
     cursor: ns-resize;
 }
@@ -1179,26 +1198,6 @@
 
 .uxt-study .uxt-study-plate-dark .uxt-study-screen.is-scrollable:focus-visible {
     outline-color: var(--uxt-study-sky);
-}
-
-/* scroll progress, on the right edge */
-.uxt-study .uxt-study-screen.is-scrollable::after {
-    content: "";
-    position: absolute;
-    top: 6px;
-    right: 4px;
-    bottom: 6px;
-    width: 3px;
-    border-radius: 3px;
-    background: rgba(10, 27, 51, 0.45);
-    transform: scaleY(0);
-    transform-origin: top;
-    transition: transform var(--uxt-study-time, 0.8s) cubic-bezier(0.45, 0.05, 0.4, 1);
-    pointer-events: none;
-}
-
-.uxt-study .uxt-study-screen.is-scrolling::after {
-    transform: scaleY(1);
 }
 
 /* "Hover to scroll" chip (aria-hidden, the script fills it in) */
@@ -1220,10 +1219,14 @@
     line-height: 1.2;
     white-space: nowrap;
     box-shadow: 0 8px 20px rgba(10, 27, 51, 0.25);
-    opacity: 0;
-    transform: translateY(6px);
     transition: opacity 0.3s ease, transform 0.3s var(--uxt-study-ease);
     pointer-events: none;
+}
+
+/* hidden while the frame is scrolled or scrolling */
+.uxt-study .uxt-study-hint.is-hidden {
+    opacity: 0;
+    transform: translateY(6px);
 }
 
 .uxt-study .uxt-study-hint svg {
@@ -1233,32 +1236,6 @@
 /* small frames: the arrow alone */
 .uxt-study .uxt-study-hint-icon {
     padding: 7px;
-}
-
-.uxt-study .uxt-study-screen.is-scrollable .uxt-study-hint {
-    opacity: 1;
-    transform: none;
-}
-
-.uxt-study .uxt-study-screen.is-scrolling .uxt-study-hint {
-    opacity: 0;
-    transform: translateY(6px);
-}
-
-.uxt-study .uxt-study-phone .uxt-study-hint {
-    right: 50%;
-    bottom: 10px;
-    padding: 5px 9px 5px 7px;
-    font-size: 11px;
-    transform: translate(50%, 6px);
-}
-
-.uxt-study .uxt-study-phone .uxt-study-screen.is-scrollable .uxt-study-hint {
-    transform: translate(50%, 0);
-}
-
-.uxt-study .uxt-study-phone .uxt-study-screen.is-scrolling .uxt-study-hint {
-    transform: translate(50%, 6px);
 }
 
 /* Lift on hover */
@@ -2788,7 +2765,6 @@
     flex-direction: column;
     gap: 14px;
     min-width: 0;
-    cursor: default;
 }
 
 .uxt-study .uxt-study-loop-step .uxt-study-phone {
@@ -2822,7 +2798,6 @@
     font-weight: 500;
     font-size: 12px;
     color: var(--uxt-study-peach);
-    transition: background-color 0.4s ease, color 0.4s ease, transform 0.4s var(--uxt-study-ease);
 }
 
 /* connector to the next marker */
@@ -2841,31 +2816,6 @@
     font-size: 14px;
     line-height: 1.5;
     color: rgba(255, 255, 255, 0.7);
-}
-
-.uxt-study .uxt-study-loop-step .uxt-study-phone,
-.uxt-study .uxt-study-loop-step p {
-    transition: opacity 0.5s ease, transform 0.5s var(--uxt-study-ease);
-}
-
-/* the script lights one step at a time while the loop is on screen */
-.uxt-study .uxt-study-loop.is-cycling .uxt-study-loop-step:not(.is-active) .uxt-study-phone {
-    opacity: 0.55;
-}
-
-.uxt-study .uxt-study-loop.is-cycling .uxt-study-loop-step:not(.is-active) p {
-    opacity: 0.6;
-}
-
-.uxt-study .uxt-study-loop-step.is-active .uxt-study-phone {
-    transform: translateY(-10px);
-    box-shadow: 0 30px 56px rgba(0, 0, 0, 0.45);
-}
-
-.uxt-study .uxt-study-loop-step.is-active .uxt-study-loop-marker i {
-    background: var(--uxt-study-peach);
-    color: var(--uxt-study-ink);
-    transform: scale(1.12);
 }
 
 .uxt-study .uxt-study-loop-back {
@@ -2890,7 +2840,8 @@
     border-radius: 0 0 10px 10px;
 }
 
-/* Why it works: flip cards */
+/* Why it works: one card open at a time, opened by a click. The open
+   card is wider and Peach; the others show only their title. */
 .uxt-study .uxt-study-flips {
     margin-top: 48px;
 }
@@ -2899,86 +2850,107 @@
     margin-bottom: 18px;
 }
 
-.uxt-study .uxt-study-flip {
-    position: relative;
-    display: block;
-    width: 100%;
-    height: 210px;
-    padding: 0 !important;
-    margin: 0;
-    border: 0 !important;
-    background: none !important;
-    text-align: left;
-    cursor: pointer;
-    perspective: 1000px;
-    font: inherit;
-}
-
-.uxt-study .uxt-study-flip-inner {
-    position: absolute;
-    inset: 0;
-    transform-style: preserve-3d;
-    transition: transform 0.7s var(--uxt-study-ease);
-}
-
-.uxt-study .uxt-study-flip:hover .uxt-study-flip-inner,
-.uxt-study .uxt-study-flip[aria-pressed="true"] .uxt-study-flip-inner {
-    transform: rotateY(180deg);
-}
-
-.uxt-study .uxt-study-flip-face {
-    position: absolute;
-    inset: 0;
+.uxt-study .uxt-study-why {
     display: flex;
+    gap: 16px;
+    min-height: 210px;
+}
+
+.uxt-study .uxt-study-why-item {
+    position: relative;
+    display: flex;
+    flex: 1 1 0;
     flex-direction: column;
     justify-content: space-between;
-    gap: 12px;
-    padding: 22px 22px 18px;
+    gap: 16px;
+    min-width: 0;
+    padding: 22px 22px 20px;
     border-radius: 16px;
     background: rgba(255, 255, 255, 0.12);
-    backface-visibility: hidden;
-    -webkit-backface-visibility: hidden;
+    overflow: hidden;
     box-sizing: border-box;
+    transition: flex-grow 0.55s var(--uxt-study-ease), background-color 0.4s ease;
 }
 
-.uxt-study .uxt-study-flip-back {
+.uxt-study .uxt-study-why-item:hover {
+    background: rgba(255, 255, 255, 0.17);
+}
+
+.uxt-study .uxt-study-why-item:has([aria-expanded="true"]) {
+    flex-grow: 2.4;
     background: var(--uxt-study-peach);
-    transform: rotateY(180deg);
 }
 
-.uxt-study .uxt-study-flip-title {
-    font-family: var(--uxt-font-aeonik);
-    font-weight: 500;
-    font-size: 20px;
-    line-height: 1.25;
-    color: #ffffff;
+.uxt-study .uxt-study-why-item .uxt-h3-sm {
+    font-size: 20px !important;
+    line-height: 1.25 !important;
+    color: #ffffff !important;
 }
 
-.uxt-study .uxt-study-flip-back .uxt-study-flip-title {
-    color: var(--uxt-study-ink);
-    font-size: 16px;
+.uxt-study .uxt-study-why-item:has([aria-expanded="true"]) .uxt-h3-sm {
+    color: var(--uxt-study-ink) !important;
 }
 
-.uxt-study .uxt-study-flip-text {
-    font-family: var(--uxt-font-manrope);
-    font-size: 15px;
-    line-height: 1.5;
-    color: var(--uxt-study-ink);
+/* the button covers the whole card, so a click anywhere opens it */
+.uxt-study .uxt-study-why-button {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 12px;
+    width: 100%;
+    margin: 0;
+    padding: 0 !important;
+    border: 0 !important;
+    background: none !important;
+    color: inherit !important;
+    font: inherit;
+    text-align: left;
+    cursor: pointer;
 }
 
-.uxt-study .uxt-study-flip-face svg {
-    align-self: flex-end;
-    color: rgba(255, 255, 255, 0.8);
+.uxt-study .uxt-study-why-button::after {
+    content: "";
+    position: absolute;
+    inset: 0;
 }
 
-.uxt-study .uxt-study-flip-back svg {
-    color: var(--uxt-study-ink);
+.uxt-study .uxt-study-why-button svg {
+    flex: none;
+    transition: transform 0.45s var(--uxt-study-ease);
 }
 
-.uxt-study .uxt-study-flip:focus-visible {
+.uxt-study .uxt-study-why-button[aria-expanded="true"] {
+    cursor: default;
+}
+
+.uxt-study .uxt-study-why-button[aria-expanded="true"] svg {
+    transform: rotate(45deg);
+}
+
+.uxt-study .uxt-study-why-button:focus-visible {
+    outline: none;
+}
+
+.uxt-study .uxt-study-why-item:has(:focus-visible) {
     outline: 2px solid var(--uxt-study-peach);
     outline-offset: 4px;
-    border-radius: 16px;
+}
+
+.uxt-study .uxt-study-why-text {
+    min-width: 230px;
+    font-family: var(--uxt-font-manrope) !important;
+    font-size: 16px;
+    line-height: 1.5;
+    color: var(--uxt-study-ink);
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease, visibility 0s linear 0.3s;
+}
+
+.uxt-study .uxt-study-why-item:has([aria-expanded="true"]) .uxt-study-why-text {
+    opacity: 1;
+    visibility: visible;
+    transition: opacity 0.45s ease 0.25s, visibility 0s;
 }
 
 /* ---------- 12. Design system ---------- */
@@ -3569,12 +3541,114 @@
 .uxt-study .uxt-study-comp .uxt-study-panel {
     display: flex;
     flex-direction: column;
-    padding-bottom: 0;
-    overflow: hidden;
 }
 
 .uxt-study .uxt-study-comp .uxt-study-doc {
     flex: none;
+}
+
+/* Stepper: the onboarding checklist's four states */
+.uxt-study .uxt-study-stepper {
+    flex: 1 1 auto;
+    display: flex;
+    align-items: center;
+    padding: 28px 26px;
+    border-radius: 12px;
+    background: #ffffff;
+    box-shadow: 0 12px 30px rgba(13, 26, 51, 0.1);
+}
+
+.uxt-study .uxt-study-stepper li {
+    position: relative;
+    display: grid;
+    grid-template-columns: 28px minmax(0, 1fr);
+    gap: 14px;
+    align-items: start;
+    padding-bottom: 22px !important;
+}
+
+.uxt-study .uxt-study-stepper li:last-child {
+    padding-bottom: 0 !important;
+}
+
+/* line to the next step: blue once a step is done */
+.uxt-study .uxt-study-stepper li:not(:last-child)::before {
+    content: "";
+    position: absolute;
+    left: 13px;
+    top: 34px;
+    bottom: 4px;
+    width: 2px;
+    border-radius: 2px;
+    background: rgb(204, 207, 209);
+}
+
+.uxt-study .uxt-study-stepper li.uxt-study-stepper-done:not(:last-child)::before {
+    background: rgb(13, 103, 237);
+}
+
+.uxt-study .uxt-study-stepper-mark {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    border: 2px solid rgb(204, 207, 209);
+    border-radius: 50%;
+    box-sizing: border-box;
+    font-family: var(--uxt-font-manrope);
+    font-weight: 700;
+    font-size: 12px;
+    color: var(--uxt-study-slate);
+    background: #ffffff;
+    transition: transform 0.5s var(--uxt-study-ease);
+    transition-delay: var(--uxt-study-delay, 0s);
+}
+
+.uxt-study .uxt-study-stepper-done .uxt-study-stepper-mark {
+    border: 0;
+    color: #ffffff;
+    background: linear-gradient(135deg, rgb(255, 160, 40), rgb(242, 101, 34));
+}
+
+/* a bolder tick, like the component's */
+.uxt-study .uxt-study-stepper-mark svg path {
+    stroke: currentColor;
+    stroke-width: 10px;
+}
+
+.uxt-study .uxt-study-stepper-current .uxt-study-stepper-mark {
+    border-color: rgb(242, 101, 34);
+    color: rgb(242, 101, 34);
+    box-shadow: 0 0 0 4px rgba(249, 127, 80, 0.18);
+}
+
+.uxt-study.is-ready .uxt-study-stepper ol:not(.is-in) .uxt-study-stepper-mark {
+    transform: scale(0.4);
+}
+
+.uxt-study .uxt-study-stepper small {
+    display: block;
+    margin-bottom: 2px;
+    font-family: var(--uxt-font-manrope);
+    font-weight: 600;
+    font-size: 11px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--uxt-study-slate);
+}
+
+.uxt-study .uxt-study-stepper b {
+    display: block;
+    font-family: var(--uxt-font-manrope);
+    font-weight: 600;
+    font-size: 15px;
+    line-height: 1.35;
+    color: var(--uxt-color-heading);
+}
+
+.uxt-study .uxt-study-stepper li:last-child b {
+    color: var(--uxt-study-slate);
 }
 
 .uxt-study .uxt-study-comp-row {
@@ -3901,6 +3975,19 @@
 }
 
 @media (max-width: 999px) {
+    .uxt-study .uxt-study-why {
+        flex-wrap: wrap;
+    }
+
+    .uxt-study .uxt-study-why-item {
+        flex-basis: calc(50% - 8px);
+        min-height: 180px;
+    }
+
+    .uxt-study .uxt-study-why-item:has([aria-expanded="true"]) {
+        flex-grow: 1;
+    }
+
     .uxt-study .uxt-study-hero {
         padding: 90px 0 90px;
     }
@@ -4370,8 +4457,7 @@
         height: 300px;
     }
 
-    .uxt-study .uxt-study-grid-3,
-    .uxt-study .uxt-study-grid-4.uxt-study-flips-grid {
+    .uxt-study .uxt-study-grid-3 {
         grid-template-columns: minmax(0, 1fr);
     }
 
@@ -4439,8 +4525,27 @@
         right: 4%;
     }
 
-    .uxt-study .uxt-study-flip {
-        height: 180px;
+    .uxt-study .uxt-study-why {
+        flex-direction: column;
+        gap: 10px;
+        min-height: 0;
+    }
+
+    .uxt-study .uxt-study-why-item {
+        flex: none;
+        gap: 0;
+        min-height: 0;
+        padding: 18px 20px;
+    }
+
+    .uxt-study .uxt-study-why-text {
+        display: none;
+        min-width: 0;
+        padding-top: 10px !important;
+    }
+
+    .uxt-study .uxt-study-why-item:has([aria-expanded="true"]) .uxt-study-why-text {
+        display: block;
     }
 
     .uxt-study .uxt-study-ai {
@@ -4525,13 +4630,11 @@
         transform: none !important;
     }
 
-    /* full pages scroll by hand instead */
+    /* full pages scroll by hand only */
     .uxt-study .uxt-study-screen.is-scrollable {
-        overflow-y: auto;
         cursor: auto;
     }
 
-    .uxt-study .uxt-study-screen.is-scrollable::after,
     .uxt-study .uxt-study-hint {
         display: none;
     }

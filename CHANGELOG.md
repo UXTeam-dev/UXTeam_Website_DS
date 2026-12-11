@@ -2,6 +2,15 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.1.15 · 11 Dec 2026
+
+Case study page (`src/pages/case-study-profit-first.html`), changes after review:
+- Only these frames scroll now: the website audit, decision 1 ("We sold the method"), the redesigned website before and after, and the web app frames in "Web and mobile apps" (not Profit distributor or Rollout plan). Phones, documents and every other frame are still.
+- Those frames are real scroll areas (`data-study-scroll` sets `overflow-y: auto` with a thin scrollbar), so people can scroll by hand. Hover or keyboard focus still glides to the bottom and back on leave; wheel, touch or arrow keys stop the glide and leave the frame where the person put it. The old moving image and progress line are gone; the "Hover to scroll" chip hides once the frame is scrolled.
+- Habit loop: no animation, the four steps are static.
+- "Why it works": the flip cards are now an accordion. The first card is open; clicking another opens it and closes the rest (buttons with `aria-expanded`). On desktop the open card widens; on mobile the cards stack.
+- Design system: the stepper is rebuilt in code (four onboarding steps: two done, current, next) instead of the cropped image, matching the component's orange marks and blue connectors.
+
 ## 2.1.14 · 11 Dec 2026
 
 New page: the Profit First App case study, `src/pages/case-study-profit-first.html` (Figma "Case Studies", frame "Design A · v9 simple" 298:1690), with PART Z (`src/css/parts/part-z-case-study.css`, scope `.uxt-study`) and a new script, `src/partials/sections/case-study-script.html`.
