@@ -2,6 +2,11 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.100
+
+- VORO v3 by process (Case Studies Figma, page "VORO", frame 464:2 beside v2): the journey stages become Step 01 Research (new, with the old eight-screen sign-up and three ranked issues), Step 02 Brand (with the explored and chosen directions and the headline options), Step 03 Decision 01 to 04 (website, sign-up, portal, recruiters) and Step 04 Test and system; a new Our process row; agent questions and side text cards cut; Outputs on every step. About 1,680 words.
+- Qwary v3 by process (page "Qwary", frame 466:2 beside v2): Collect, Understand and AI are regrouped into Step 02 (three design decisions: one builder, insights that lead with a summary, AI that hands off to a person) and Step 03 (the platform, visual first); Structure is Step 01, the design system and the website are Step 04 handover and launch; the process row is four steps. About 1,460 words. Story docs and Figma map updated.
+
 ## 2.2.99
 
 - 3motionAI case study (frame 455:3), per UXTeam's notes: new **Step 03 · Iterations** section (462:102) showing the rounds before the final: Flash light in six rounds (find the person, flag the risk, a body map and a meter, scores on screen, a skeleton overlay, final) and the report in three (a carousel, a body on every card, one grid). The design system is gone; Step 04 is now the **movement system** (455:450): 37 named movement icons and 5 protocols, illustrated start, move, end sequences with target angles, one drawing in three sizes, how it shows up in capture and the demo card, and three principles. Process row, services and timeline updated. A watermarked stock drawing in one iteration screen is fully blurred. About 1,430 words. Story and source docs updated.

@@ -13,7 +13,21 @@ One goal: more agents join VORO and stay     One metric: agent sign-ups (with on
 Proof: agent sign-ups 4.0% to 5.4% and onboarding 21% to 30.7%, from a 4-week homepage A/B test with about 600K visitors per variant. Always say the numbers come from the homepage test.
 ```
 
-## v2 minimal (current, frame 422:2)
+## v3 by process (current, frame 464:2)
+
+UXTeam's review: show the process, not the pages or journey stages. v3 keeps v2's content but the body follows our four steps (see section 11 of [CASE-STUDY-REFERENCE.md](CASE-STUDY-REFERENCE.md)). v2 (422:2) is untouched. **About 1,680 words** (v2: 1,852).
+
+| # | Section | ID | What changed |
+|---|---|---|---|
+| 1 to 5 | Hero, overview, agents at work, what we found, the agent journey | 464:3 to 464:168 | Unchanged |
+| 6 | Our process | 465:2 | New: *Four steps, the brand before the screens*: Research, Brand, Design, Test and system |
+| 7 | Step 01 · Research | 465:48 | New: *We mapped six stages before designing one*. The old eight-screen sign-up plate (moved from Join and onboard), three ranked issues (joining felt like a checkout; one site, two audiences; paperwork before the deal [Confirm]). Outputs |
+| 8 | Step 02 · Brand | 464:222 | Was Stage 01 · Discover. The agent question is gone; adds the explored and chosen directions and the headline options from Behind every stage. Side card cut. Outputs |
+| 9 to 12 | Step 03 · Decision 01 to 04 | 464:281, 464:398, 464:537, 464:663 | Were the Consider, Join and onboard, Work and Advocate stages. Titles stay as the choices made (split the website by who is asking; one goal, a finished application; the portal around the deal; agents into recruiters). The agent questions and side text cards are cut. Outputs at the end of Decision 04 |
+| 13 | Step 04 · Test and system | 464:754 | Was Behind every stage: now the homepage A/B test and the design system with AI. Voice and tone strip cut. Outputs |
+| 14 to 16 | How we worked, results, quote | 464:887 to 464:951 | Unchanged |
+
+## v2 minimal (frame 422:2)
 
 UXTeam asked for a simpler, easier page, measured against the approved Profit First case study (1,705 words over about 27,300px). v1 (370:3) ran 2,728 words with one section at 605 words and showed the 5.4% and 30.7% results five times. v2 is a copy beside it on the same page: **1,852 words over about 24,300px, no section over about 255 words, no paragraph over about 45.** v1 stays untouched for comparison.
 

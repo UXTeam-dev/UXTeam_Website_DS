@@ -12,7 +12,22 @@ Story type: A (product transformation) + H (partnership), Flagship
 Proof: one platform designed end to end through a seven-step process; KPI placeholders per chapter and in results for Qwary to fill; the published quote from Vishal Rana, Co-Founder. No outcome number is approved yet.
 ```
 
-## v2 minimal (current, frame 422:1096)
+## v3 by process (current, frame 466:2)
+
+UXTeam's review: show the process, not product modules. v2's Collect, Understand and AI sections read like pages; v3 regroups the same work into four steps (see section 11 of [CASE-STUDY-REFERENCE.md](CASE-STUDY-REFERENCE.md)). v2 (422:1096) is untouched. **About 1,460 words** (v2: 1,640).
+
+| # | Section | ID | What changed |
+|---|---|---|---|
+| 1 to 5 | Hero, overview, what we walked into, the platform loop, who it is for | 466:3 to 466:183 | Unchanged |
+| 6 | Our process | 466:658 | Four steps instead of seven: Structure, Decisions, The platform, System and website |
+| 7 | Step 01 · Structure | 466:236 | The question line is cut. Outputs: information architecture, main user flow, platform areas |
+| 8 | Step 02 · Design decisions | 466:260 | New: *Three decisions that shaped the platform*: 01 one builder for every study type, 02 insights lead with a summary, 03 AI that explains itself, then hands off to a person (the AI section's plates moved here). Outputs |
+| 9 | Step 03 · The platform | 466:339 | *Every screen, from first question to shared report*: the Collect and Understand plates together, visual first. Outputs |
+| 10 | Step 04 · Handover | 466:437 | The design system. Outputs |
+| 11 | Step 04 · Website and sales | 466:476 | The website and sales deck. Outputs |
+| 12 to 14 | How we worked, results, quote | 466:554 to 466:651 | Unchanged |
+
+## v2 minimal (frame 422:1096)
 
 UXTeam asked for a simpler, easier page, measured against Profit First (1,705 words over about 27,300px). v1 (397:3) ran 2,772 words, with a caption under every screen and a KPI strip in every section on top of eight result cards. v2 is a copy beside it: **1,640 words over about 22,900px, no section over about 230 words.** v1 stays untouched for comparison.
 
