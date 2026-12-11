@@ -141,6 +141,18 @@ The Cupshe case study is told as one goal (confident first orders, measured by n
 | Information architecture (FigJam) | `taXebaPBHXo0LWP2BtfMNq` |
 | 3MotionAI (App) | `LT0ppCckVTaxMNTpSI3ppp` |
 
+## ARInspect case study sources (other Figma files)
+
+**Client approval needed** (playbook row 19): the build is private. The ARInspect case study is told as a workflow redesign by process: one loop (assign by risk, inspect, decide, close) across three roles (supervisors on the web, inspectors on a tablet, regulated businesses in a portal). Its plan and copy are in [CASE-STUDY-ARINSPECT-STORY.md](CASE-STUDY-ARINSPECT-STORY.md); facts, the Tyler Technologies acquisition (context [Confirm]) and the never-publish list are in `knowledge/arinspect-case-study-source.md`. It is built in the Case Studies file `d1Heup6oaDl6XPhdkZYQQg`, page "ARInspect" (486:2), frame 486:3, cloned from the 3motionAI frame. Sections: Hero 486:4, Overview 486:37, Field inspectors 486:84, The inspector journey 486:131, What we found 486:171, Our process 486:200, Step 01 Audit 486:246, Step 02 Strategy 486:287, Step 03 Five design decisions 486:325, Step 03 The redesign 486:443, Step 04 Design system 486:483, How we worked 486:522, Results 486:571, Quote 486:593. Every name, email, phone, avatar, address and facility name is blurred. All client files below were only read.
+
+| What | File (key) |
+|---|---|
+| Assign Inspection (web: Mission Control, risk, assignment) | `wfhMpNOaLdiuUYvngrzXDe` |
+| Visual Designs New Resolutions (Android tablet app, design system) | `jINvthhsaOhWmGN7MDsI8C` |
+| Video Demo (inspector web portal, business self assessments) | `l3yGgdtn3VFzcJyNbwW9Xj` |
+| Self Inspection (tablet: inspector and owner modules) | `pmqS5IZDY03F26BvNyeoCO` |
+| Tab (truck inspection, not used) | `7VpeZRQRpvUSMCxmYt4BaC` |
+
 ## Qwary case study sources (other Figma files)
 
 The Qwary case study is told as one platform (collect, understand, act) and the seven-step process that built it, not as product generations. Its plan, copy and KPI placeholders are in [CASE-STUDY-QWARY-STORY.md](CASE-STUDY-QWARY-STORY.md); facts and what must never be published are in `knowledge/qwary-case-study-source.md`. It is built in the Case Studies file `d1Heup6oaDl6XPhdkZYQQg`, page "Qwary" (397:2), frame 397:3, cloned from the VORO frame on the Profit First design and rewritten. Sections: Hero 397:4, Overview 397:43, What we walked into 397:140, The platform 411:4, Who it is for (six personas) 416:2, Our process (seven steps) 411:89, Ch 01 Structure 412:2, Ch 02 Collect 413:2, Ch 03 Understand 413:97, Ch 04 AI 406:2, Ch 05 Design system 413:161, Ch 06 Website and sales 404:2, How we worked 397:1011, Results (KPI placeholders) 397:1073, Quote 397:1090. Every chapter ends on a "What we measured here" KPI strip with placeholder values. Icons come from "_icons · VORO" (378:2). The research tools are shown as part of Qwary; their own name and logo are blurred or cropped out of every image, as are logos, ratings, sample brands, a dev URL and people in stock video. Persona photos come from the 2024 website design, rights [Confirm]. v2 minimal is frame 422:1096 beside v1, cut to 1,640 words, with work sections labeled by process step (never "chapter") and KPIs only in Results; its section IDs are in the story doc. **v3 by process (current) is frame 466:2**: structure, three design decisions, the platform, handover and launch, each step ending on Outputs; IDs in the story doc. Later on Dec 11: Step 01 Structure (466:236) gets three method tiles under the IA plate (roles and jobs to be done, leading feedback tools as unnamed cards, the first study step by step). All client files below were only read.

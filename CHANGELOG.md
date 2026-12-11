@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.102
+
+- New ARInspect case study (Case Studies Figma, page "ARInspect" 486:2, frame 486:3), told as a workflow redesign by process across three roles: supervisors on the web, inspectors on a tablet, regulated businesses in a portal. Impact-led title *How our product design helped ARInspect give agencies one platform, from risk to resolution*; Tyler Technologies' 2023 acquisition in the sub as context [Confirm wording]. A Field inspectors people section (Unsplash photos [Confirm license]), the inspector journey, Step 01 Audit with method tiles (the live app in the field, every program's checklist, the supervisor's day), Step 02 Strategy (From → To, three views), five design decisions (assign by risk, a checklist that cites the rule, work offline, close the loop with the business, a home that plans the day), the redesign and the Material-based design system. No filler counts; results are [X%] placeholders. Every name, address, contact and facility name blurred; the NOV preview, FAA-branded frames and live data screenshots never used. Client approval needed. New `docs/CASE-STUDY-ARINSPECT-STORY.md` and `knowledge/arinspect-case-study-source.md`; Figma map updated.
+
 ## 2.2.101
 
 - Case study heroes get impact-led titles, after the agency card references UXTeam shared (Profit First unchanged): Cupshe *How our ecommerce redesign turned Cupshe's brand refresh into a store built to convert* (453:30), 3motionAI *How our AI product redesign helped 3motionAI turn a phone camera into a movement lab teams trust* (455:31), VORO *How our customer experience redesign helped VORO lift agent sign-ups by 35%* (464:30), Qwary *How our design partnership took Qwary from survey tool to AI experience platform* (466:30). Eyebrows now carry industry tags; subs rewritten. Titles name the overall change, never one narrow problem.
