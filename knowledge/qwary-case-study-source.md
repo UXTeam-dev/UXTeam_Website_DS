@@ -10,7 +10,8 @@
 * This is the **raw source** for the Qwary case study. The story and page copy are in `docs/CASE-STUDY-QWARY-STORY.md`.
 * **[Internal]** lines are never published.
 * **[Confirm …]** marks anything the files do not state: a gap UXTeam asked us to fill ourselves. Each one stays visible on the page until UXTeam or Qwary confirms it.
-* **No approved outcome number exists for Qwary.** The brand guide and the playbook both say so. The page uses delivery counts (three websites, two products) and the published qualitative results only, plus a visible placeholder for the demo or trial rate.
+* **No approved outcome number exists for Qwary.** The brand guide and the playbook both say so. UXTeam says it measured task completion rate, onboarding and other SaaS KPIs, so the page shows them as visible placeholders ([X%], [X min]) per chapter and in results, for UXTeam to confirm. See section 10.
+* **The page tells one platform and the process around it**, not product generations (UXTeam's direction after the first draft). The generation history below is background only.
 * **The research platform is told as part of Qwary.** [Internal] It was built under its own name (Vimbeat) for the same client and later became part of Qwary. Never show that name or its logo, and never say it was a separate product.
 * No em dashes in the prose, per UXTeam's copy rule.
 
@@ -23,10 +24,10 @@
 | Client | Qwary, a US experience management platform: collect feedback from customers and employees, understand it with AI, act on it |
 | Industry | SaaS, customer experience (CX) and experience management |
 | Co-founder | Vishal Rana, Co-Founder (published testimonial) |
-| UXTeam's role | Embedded product design team from day one: web app, research platform, three websites, sales deck, a style guide per generation, AI features |
+| UXTeam's role | Embedded product design team from day one: research and structure, every product screen on web and phone, the design system, AI features, the website and the sales deck, all for one platform |
 | Engagement | About six years, 2020 to 2026 [Confirm]. The playbook says 4 years; the files run from 2019 to 2020 web app mocks to 2026 website comments. Live story #16 calls it a partnership [Confirm whether still ongoing] |
 | Project type | End-to-end UX and UI product design partnership (playbook story types A, product transformation, and H, partnership). See section 5 |
-| Approved results | None in numbers. Published: no design bottlenecks, engineers back on engineering, faster features, no in-house UX team needed |
+| Approved results | None in numbers yet; KPI placeholders wait for UXTeam (section 10). Published: no design bottlenecks, engineers back on engineering, faster features, no in-house UX team needed |
 
 ## 2. The client and the business
 
@@ -111,8 +112,18 @@
 * The sample brand on respondent screens and the "Aloe Vera Organic" sample logo.
 * Stock photos of people without confirmed rights: the 2024 hero video presenter, the Converse AI hero, the deck cover photo, the research platform's webcam frames [Confirm rights].
 
+## 6.5 Screens and personas added in the platform rewrite
+
+* Research platform visual design (fYrG3Yki5G6pnj7NswXPS2): theme designer 716:16363, shared report 781:17588, people profile 1056:27954, drag-and-drop dashboard 975:32648 (logo blurred), prototype question 1133:46179, share 755:36835 (prepared, not used); design system buttons 1177:38387, cards 1177:39878, graphs 1177:40287, typography 1177:37844.
+* Personas: Qwary Website 2024 (RLsLwd94XI1ZHdGl0zGUVl), section 899:49185, frames 899:45238, 899:45239, 899:45343, 899:45447, 899:45551, 899:45655: product marketing teams, product managers, user researchers, marketing teams, customer success teams, business leadership. Shown at UXTeam's request; rights for the people photos [Confirm].
+* Not shown on request: the wireframe to final pairs (section 6.2 keeps the node IDs).
+
 ## 9. Images prepared for the page (all checked)
 
 Blurred: the G2 and Capterra rating row (2020 site), APEXON (AI builder), the sample logo (question types), the AWS URL (collect), the research platform logo on every app screen, the SDK snippet name, the respondent sample brand and "Powered by", the sample project name on the research projects screen, and the presenter in the 2024 hero video (play button kept). Cropped: the 2024 logo strip, the 2026 NPS escalation list with company names, the competitor labels on the FigJam board, the mega menu's empty top state.
 
-Left out on purpose: the deck cover (stock photo of people), the Converse AI hero (presenter), the 2026 Collect section (names a competitor), the research webcam and desktop video screens, pricing and plan screens.
+Left out on purpose: the deck cover (stock photo of people), the Converse AI hero (presenter), the 2026 Collect section (names a competitor), the research webcam and desktop video screens, the campaign screen (internal name), the responses screen (emails), the respondent responsive screen (sample brand and "Powered by"), all wireframes, pricing and plan screens.
+
+## 10. KPIs measured [Confirm every value]
+
+UXTeam reports measuring task completion rate, onboarding and other enterprise SaaS KPIs. The values are not in the files. The page shows each KPI with a placeholder value and a one-line definition; the full list, by chapter, is in `docs/CASE-STUDY-QWARY-STORY.md` ("KPI placeholders for Qwary to fill"). Results cards: task completion rate, onboarding completion, time to first study, response completion rate, AI feature adoption, active teams, how-to support tickets, trial to paid. Confirm each value, the source (product analytics tool) and the before and after periods. Drop any KPI that was not measured. Once confirmed, add the numbers to section 10 of `knowledge/uxteam-website-knowledge.txt`.

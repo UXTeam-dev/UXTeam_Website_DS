@@ -117,6 +117,27 @@ The VORO case study is told as VORO's customer experience, in six agent journey 
 
 ## Qwary case study sources (other Figma files)
 
+The Qwary case study is told as one platform (collect, understand, act) and the seven-step process that built it, not as product generations. Its plan, copy and KPI placeholders are in [CASE-STUDY-QWARY-STORY.md](CASE-STUDY-QWARY-STORY.md); facts and what must never be published are in `knowledge/qwary-case-study-source.md`. It is built in the Case Studies file `d1Heup6oaDl6XPhdkZYQQg`, page "Qwary" (397:2), frame 397:3, cloned from the VORO frame on the Profit First design and rewritten. Sections: Hero 397:4, Overview 397:43, What we walked into 397:140, The platform 411:4, Who it is for (six personas) 416:2, Our process (seven steps) 411:89, Ch 01 Structure 412:2, Ch 02 Collect 413:2, Ch 03 Understand 413:97, Ch 04 AI 406:2, Ch 05 Design system 413:161, Ch 06 Website and sales 404:2, How we worked 397:1011, Results (KPI placeholders) 397:1073, Quote 397:1090. Every chapter ends on a "What we measured here" KPI strip with placeholder values. Icons come from "_icons · VORO" (378:2). The research tools are shown as part of Qwary; their own name and logo are blurred or cropped out of every image, as are logos, ratings, sample brands, a dev URL and people in stock video. Persona photos come from the 2024 website design, rights [Confirm]. All client files below were only read.
+
+| What | File (key) |
+|---|---|
+| IA | `8hPuEjFxncesQ1icwsahtG` |
+| User flows | `hn7jSAWSj8T9CbjNqbhVms` |
+| Client portal and sign-up | Voro - Client `vJTHbnyrkyABpA0twhLOBu` |
+| Extra screens | VORO Extra `ux2HGmMyF3xW7qmKsZ8fTi` |
+| Website (earlier) | VORO - Website `YEehunvOkVjZAffTI6A4sI` |
+| Visual design (internal) | `VNstSghQ1zOtdjx2uhwPDJ` |
+| Brand guidelines | `98qLbbhzIlIvOt3gz7Mznx` |
+| Client file (sign-up, teams) | `9bPjrZQ6emTDI3AklrFD25` |
+| Deck (internal, never publish its figures) | `PXx8ubu2nzMPxBPAjvfJ5Y` |
+| Website sitemap (FigJam) | `6U82sGOpWCHCvDn1LIt1l1` |
+| Website, ready for dev | `QYdLpmTjvRJtz5slssjLC8` |
+| Portal design system | `pMbZQ0br4B4jinvcuwebFN` |
+| Real estate portal | `O8A0cwSTZSrE1qnnScXo4U` |
+| Marketing collaterals | `irpDjxeRrPI9nVM4wmYPUb` |
+
+## Qwary case study sources (other Figma files)
+
 The Qwary case study is told as a product design partnership across four product shifts (2020 survey platform, 2022 research platform, 2024 product insights, 2026 AI experience platform). Its plan and copy are in [CASE-STUDY-QWARY-STORY.md](CASE-STUDY-QWARY-STORY.md); facts and what must never be published are in `knowledge/qwary-case-study-source.md`. It is built in the Case Studies file `d1Heup6oaDl6XPhdkZYQQg`, page "Qwary" (397:2), frame 397:3, cloned from the VORO frame on the Profit First design and rewritten. Sections: Hero 397:4, Overview 397:43, What we walked into 397:140, The story at a glance (four shifts graphic) 400:30, Chapter 01 survey platform 401:2, Chapter 02 research platform (IA board, wireframe to final pairs) 403:2, Chapter 03 three website generations (five homepage options, mega menu, NPS page, mobile, deck) 404:2, Chapter 04 AI people can trust 406:2, A design system for every generation 406:63, How we worked timeline and cards 397:1011, Results 397:1073, Quote 397:1090. Icons come from "_icons · VORO" (378:2). The research platform is shown as part of Qwary; its own name and logo are blurred or cropped out of every image, as are logos, ratings, sample brands, a dev URL and people in stock video. All client files below were only read.
 
 | What | File (key) |
