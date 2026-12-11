@@ -94,6 +94,27 @@ Five alternative case study designs for Profit First, each in a different agency
 | App: onboarding and activation | VD App | 1:1736, 2440:36501, 2440:35771, 2440:35887 |
 | Design system: color ramps, account cards | Design System `c6sMgpcsvn4dWVrkrlPhgS` | 1269:11, 1032:1000 |
 
+## VORO case study sources (other Figma files)
+
+The VORO case study is told as VORO's customer experience, in six agent journey stages. Its plan and copy are in [CASE-STUDY-VORO-STORY.md](CASE-STUDY-VORO-STORY.md); facts and what must never be published are in `knowledge/voro-case-study-source.md`. It is built in the Case Studies file `d1Heup6oaDl6XPhdkZYQQg`, page "VORO" (370:2), frame 370:3, on the design of the approved Profit First case study. Sections: Hero 370:4, Overview 370:43, Agents at work 370:94, What we found 370:142, The agent journey (CX map 375:7) 375:2, 01 Discover 382:2, 02 Consider (sitemap by audience) 383:2, 03 + 04 Join and onboard (before filmstrip and new path diagram) 379:2, 05 Work (service blueprint) 384:2, 06 Advocate (growth loop) 385:2, Design system 385:86, How we worked timeline 370:1091, Results 370:1138, Quote 370:1155. The Phosphor icons it uses are in the frame "_icons · VORO" (378:2) on the same page. Screens with prices, splits, commission, VORO platform stats, test emails or the placeholder testimonial are blurred in the uploaded images. All client files below were only read.
+
+| What | File (key) |
+|---|---|
+| IA | `8hPuEjFxncesQ1icwsahtG` |
+| User flows | `hn7jSAWSj8T9CbjNqbhVms` |
+| Client portal and sign-up | Voro - Client `vJTHbnyrkyABpA0twhLOBu` |
+| Extra screens | VORO Extra `ux2HGmMyF3xW7qmKsZ8fTi` |
+| Website (earlier) | VORO - Website `YEehunvOkVjZAffTI6A4sI` |
+| Visual design (internal) | `VNstSghQ1zOtdjx2uhwPDJ` |
+| Brand guidelines | `98qLbbhzIlIvOt3gz7Mznx` |
+| Client file (sign-up, teams) | `9bPjrZQ6emTDI3AklrFD25` |
+| Deck (internal, never publish its figures) | `PXx8ubu2nzMPxBPAjvfJ5Y` |
+| Website sitemap (FigJam) | `6U82sGOpWCHCvDn1LIt1l1` |
+| Website, ready for dev | `QYdLpmTjvRJtz5slssjLC8` |
+| Portal design system | `pMbZQ0br4B4jinvcuwebFN` |
+| Real estate portal | `O8A0cwSTZSrE1qnnScXo4U` |
+| Marketing collaterals | `irpDjxeRrPI9nVM4wmYPUb` |
+
 ## Approved live references (not in Figma)
 
 | Page | Live URL | Blueprint |

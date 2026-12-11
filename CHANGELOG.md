@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.90
+
+- New VORO case study, told as VORO's customer experience, in the Case Studies Figma file, page "VORO" (370:2, frame 370:3), on the approved Profit First design. Agents are the customers; the story follows six journey stages (Discover, Consider, Join, Onboard, Work, Advocate), each opening with the question the agent asks. New graphics: a CX journey map with the KPIs on the Join and Onboard stages (375:7), a sitemap by audience (383:2), the old sign-up filmstrip and new path diagram (379:2), an agent and broker service blueprint (384:2) and a growth loop (385:2). Results stay credited to the 4-week homepage A/B test (sign-ups 4.0% to 5.4%, onboarding 21% to 30.7%, about 600K visitors per variant). Prices, splits, commission, VORO platform stats and test emails are blurred in screens. Gaps are marked [Confirm]. New `docs/CASE-STUDY-VORO-STORY.md` (plan, copy and open items) and `knowledge/voro-case-study-source.md` (facts from fourteen VORO Figma files and what never to publish); VORO section added to `docs/FIGMA-MAP.md`.
+
 ## 2.2.89
 
 - New `docs/CASE-STUDY-REFERENCE.md`: the approved Profit First case study (Figma page "Final", frame 298:1690) is now the example every case study follows. It records the story order, each section measured (job, background, words, visuals), the proportions to copy (about 1,650 words over about 27,300px, no section over about 240 words, no paragraph over about 45), the storytelling rules, the balance of visuals and copy, the content cuts and the rule each became, copy limits with the before and after rewrites, a brand checklist and steps to reuse it. Linked from CLAUDE.md, the case study playbook, the uxteam-page-strategy and uxteam-creative-review skills and the Figma map. Figma: a note above the frame (366:2) points to the doc.
