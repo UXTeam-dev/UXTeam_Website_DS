@@ -31,7 +31,7 @@ The brand line does the framing: "Freedom for agents. Trust for clients." The we
 8. **03 + 04 Join and onboard:** from eight one-question screens to one account, one path, eight clear steps.
 9. **05 Work:** the portal is built around the deal, with the broker's approval visible to the agent.
 10. **06 Advocate:** two loops turn agents and team leads into recruiters.
-11. **Behind every stage:** one design system across portal, emails and website.
+11. **Behind every stage:** one brand direction, one voice and one design system, with AI doing the production and designers making the calls.
 12. **How we worked:** about three years, phase by phase.
 13. **Results:** what the homepage test showed.
 14. **In their words:** the founder's testimonial.
@@ -40,7 +40,7 @@ The brand line does the framing: "Freedom for agents. Trust for clients." The we
 
 ### 1. Hero (370:4)
 - Eyebrow: CASE STUDY · Customer experience
-- H1 (written): How UXTeam redesigned VORO's agent experience and lifted sign-ups to 5.4%. **Note:** during the build the Figma headline was edited to "…and lifted sign-ups by ~25%". The approved figures give a relative lift of about 35% (5.4 / 4.0), so "~25%" needs fixing or confirming.
+- H1: How UXTeam redesigned VORO's agent experience and lifted sign-ups by 35%. The relative lift is worked out from the approved figures (5.4 / 4.0 = 1.35). It replaced an earlier "~25%" edit, which did not match them. The body always gives the 4.0% to 5.4% figures beside it.
 - Body: Agents are VORO's customers. We designed their whole experience, from the first billboard to the deal they close and the colleague they bring in. Sign-ups rose from 4.0% to 5.4% in a homepage A/B test.
 - Images: homepage (desktop) and mobile, with VORO's platform stat blurred.
 
@@ -55,6 +55,7 @@ Three VORO website photos [Confirm image rights] and the "End user personas · I
 
 ### 4. What we found (370:142, Mist)
 - Title: Agents liked the promise. / The experience made it hard to commit.
+- Lead: Agent sign-ups are how a brokerage like VORO grows. Every agent lost on the website or in the sign-up had already been paid for with billboards, social posts and referrals.
 - Consider · the website: 4.0% of homepage visitors signed up as agents.
 - Join · the sign-up: 21% of agents who started onboarding finished it [Confirm base].
 - Work · daily admin: 45% of agents say admin takes most of their time [Confirm NAR survey year].
@@ -62,7 +63,7 @@ Three VORO website photos [Confirm image rights] and the "End user personas · I
 ### 5. The agent journey · CX map (375:2, White) · new graphic
 - Title: We mapped VORO as one experience, / then designed every stage of it
 - Intro: we followed one agent from the first billboard to the first referral, wrote down the question they ask at each stage, and designed the touchpoint that answers it.
-- Map (375:7): six stages (Discover, Consider, Join, Onboard, Work, Advocate) with Peach markers and icons; rows The agent asks, Touchpoints, What we designed, Measured by. Join and Onboard sit on a Sky band and carry the KPI cards (5.4% and 30.7%).
+- Map (375:7): six stages (Discover, Consider, Join, Onboard, Work, Advocate) with Peach markers and icons; rows The agent asks, Touchpoints, What we designed, Measured by. Join and Onboard sit on a Sky band and carry the KPI cards (5.4% and 30.7%). The other Measured by cells: Discover "Visits from campaigns to voro.com [Confirm]", Consider "Homepage A/B test, about 600K visitors per variant", Work "Report KPIs we set: cycle time, time in each stage", Advocate "Invites accepted and agents referred [Confirm]".
 - Note: Sign-ups and onboarding come from a 4-week homepage A/B test, about 600K visitors per variant. The rest of this story follows the same six stages.
 
 Every stage chapter opens the same way: a Peach stage marker, the title, then "The agent asks" with the stage question and a short body.
@@ -70,7 +71,7 @@ Every stage chapter opens the same way: a Peach stage marker, the title, then "T
 ### 6. Stage 01 · Discover (382:2, White)
 - Title: Freedom for agents. Trust for clients. · The agent asks: "Who is VORO, and can I trust it?"
 - Story: VORO has two customers, the agents who join it and the buyers and sellers those agents serve. One brand speaks to both, carried from billboards to the folder an agent hands a client.
-- Plates: billboard (stats blurred), the V mark, colors, sub-brands [Confirm which launched], social, print (letterhead, folder, envelope).
+- Plates: billboard (stats blurred), the V mark, colors, sub-brands [Confirm which launched], social, print (letterhead, folder, envelope), and in-tool ads (Lending, Abstract, Refer an Agent) with the card "Meet agents where they already work": ads that run inside the transaction software agents already use, in five sizes. The host software is never named. [Confirm image rights for ad photos]
 
 ### 7. Stage 02 · Consider (383:2, Ink)
 - Title: We split the website by who is asking · The agent asks: "What will I keep, and who backs me?"
@@ -84,27 +85,34 @@ Every stage chapter opens the same way: a Peach stage marker, the title, then "T
 - Before: the old sign-up as a filmstrip of eight screens on a Blush plate (test data blurred). "Joining felt like a checkout, one question at a time." Each personal detail had its own screen, nothing showed how much was left, and teams had no path of their own [Confirm].
 - After, new graphic: Get started, three roles (individual agent, team lead, invited agent), one account, eight steps (Basic details, Credentials, Professional, Membership, Review, Payment, W-9, Agreement), Onboarded, with a progress bar.
 - Plates: get started, agent or team, licenses in one table, plan inside the flow, team invite (prices, splits, VORO stats and the placeholder testimonial blurred).
+- Result band (Ink): "What changed · homepage A/B test" 5.4% and 30.7% with their baselines, beside "Expectations, set up front": applications reviewed within 24 to 48 hours [Confirm], onboarded over the next two weeks [Confirm], "Any questions? Please call" on every onboarding screen. The refund promise is left out.
 
 ### 9. Stage 05 · Work (384:2, Ink)
 - Title: We built the portal around the deal, not the paperwork · The agent asks: "Where is my deal right now?"
 - Story: every deal moves between the agent who closes it and the VORO broker who approves it. We mapped every path first, then designed the portal so the agent always sees what is missing, in review or approved.
 - New graphic, service blueprint: deal status (Draft, Active, In review, Approved, Closed); agent lane; line of interaction; broker lane (review each document; approve or comment to fix); what the agent sees; activity log.
-- Plates: dashboard, every path mapped first, in review, approved, all deals in one table, activity log (emails blurred).
+- Plates: dashboard, every path mapped first, in review, approved, all deals in one table, activity log (emails blurred), and "A guided start: who you represent" (the create transaction wizard).
+- Card "Report KPIs we set with VORO": transaction volume, average cycle time, revenue generated, commission earned, time in each stage, so the Work stage can be measured the way the sign-up was.
 
 ### 10. Stage 06 · Advocate (385:2, White)
 - Title: We turned agents and team leads into recruiters · The agent asks: "What do I get for bringing others?"
 - Story: two loops feed the same sign-up: teams, where a lead recruits agents and pays for their seats, and VORO Connect, where any agent can refer another.
 - New graphic: the growth loop (1 Agent joins, 2 Closes deals, 3 Invites or refers, 4 New agent signs up).
 - Cards: Teams · VORO Connect [Confirm VORO Connect is live] · Emails for every step.
-- Plates: my invites, VORO Connect, seats plans and splits, invitation email (emails, splits, prices, payouts and commission blurred).
+- Plates: my invites, VORO Connect, seats plans and splits, invitation email (emails, splits, prices, payouts and commission blurred), and the team leader application (the policy line with a production threshold blurred).
+- Card "Two ways in for team leads": apply now in six steps, or talk to VORO first with a call back within 48 working hours [Confirm].
 
-### 11. Behind every stage (385:86, Mist)
-- Title: One design system behind every touchpoint
-- The portal, emails and website share one set of tokens and components. Plates: the table pattern and color tokens. No component counts.
+### 11. Behind every stage (385:86, Mist) · brand direction, voice and tone, design system with AI
+- Title: One brand, one voice, one system behind every touchpoint. Body: six stages only feel like one company if they look, sound and behave the same; AI does the repetitive production and a designer makes every call.
+- **01 Brand direction**, "We explored before we committed": the early black and lime website direction (commission line blurred) beside the chosen purple and pink homepage. Rationale marked [Confirm rationale]. Three notes: What VORO steered (silver and grey over orange, calmer illustrations, one formal icon style), Real people, never staged (the imagery rule) [Confirm every photo meets it], One guide for everyone (the brand guide's chapters).
+- **02 Voice and tone**, "VORO sounds like a partner, not a pitch" [Confirm voice principles with VORO]: the six hero headline options set side by side in the real layout (commission lines blurred). Four voice principles, each with a real VORO line: Confident, not loud ("Results That Move you. Ready. Set. VORO."), On the agent's side ("You are in control"), Plain about the work ("One Platform. Every Transaction. Zero Friction."), Clear on what's next ("Getting Started is Simple"). A tone strip across the journey: Discover bold, Consider confident, Join and onboard calm, Work precise, Advocate warm, each with a real line.
+- **03 Design system, with AI**, "AI speeds up production. Designers stay in charge.": the AI design ops diagram, reused from the Profit First pattern with VORO's tokens, table component and touchpoints (website, agent portal, mobile website): 01 Design system, 02 AI on artboard (Audit, Bind, Flag; Designers direct the UX), 03 Every touchpoint (Same VORO on every touchpoint). Three steps: Designers set the rules; AI drafts the volume (screen sizes, states, email and ad variants) [Confirm]; Designers make every call.
+- Inside the system: the table pattern and color tokens plates. No component or token counts.
 
 ### 12. How we worked (370:1091, Ink timeline)
 - Title: About three years as VORO's design team. Intro ends "Phase timing is approximate [Confirm]."
 - Columns 2024 H1 to 2026 H2. Rows: Brand and marketing; Sign-up and portal; Journeys and sitemap; Website and design system; Teams, test and rollout.
+- Three cards on the working model: Embedded with VORO's team; Reviewed together, in the file (what VORO steered); Shipped in batches, ready for dev (every website page at four sizes, five batches, with a style guide and components).
 
 ### 13. Results (370:1138, Mist)
 - Title: What the homepage test showed
@@ -123,7 +131,7 @@ Every stage chapter opens the same way: a Peach stage marker, the title, then "T
 1. Partnership length and dates (2024 to 2026, about three years) and whether it is still ongoing.
 2. The base of the 21% onboarding figure (of agents who started onboarding).
 3. The NAR survey year for the 45% figure, or drop that card.
-4. The hero headline: "by ~25%" was set in Figma during the build; the approved numbers give about 35% relative. Fix or confirm.
+4. The hero headline's "35%" relative lift (worked out from 4.0% to 5.4%), which replaced "~25%". Confirm VORO is happy with a relative figure in the headline.
 5. That the old sign-up had no team path and showed no progress. There is no old homepage capture, so no homepage before/after is shown.
 6. That the homepage test ran before rollout.
 7. That VORO Connect is live, and which sub-brands launched.
@@ -132,3 +140,12 @@ Every stage chapter opens the same way: a Peach stage marker, the title, then "T
 10. A client photo for the quote, with permission.
 11. The refund and 24-hour promises shown in portal screens, if any appear on the page.
 12. Whether the lead form for states without listings ("no dead ends") is live.
+13. The timing promises on screens: review within 24 to 48 hours, onboarded within two weeks, a team lead call back within 48 working hours.
+14. The brand rationale for moving from black and lime to purple and pink, and the four voice principles (written from VORO's shipped copy).
+15. Which production tasks AI did on VORO (screen sizes, states, email and ad variants), and image rights for the photos in the in-tool ads.
+16. The Measured by cells for Discover and Advocate: whether campaign visits, accepted invites and referrals were tracked.
+
+## ICP review (Dec 11, 2026)
+
+Read as a founder or growth lead deciding whether to hire UXTeam. Gaps found and fixed: the headline's lift figure was wrong; What we found gave no business reason sign-ups matter; four of six stages had nothing under Measured by; the Join chapter never showed its own result; Work had no measure; How we worked said when but not how. Added from the files: in-tool ads, expectations set in the onboarding screens, the create transaction wizard, the report KPIs UXTeam proposed, the team leader paths, the early brand direction, the hero copy options and the working model. Left out on purpose: the founder's welcome letter and photo, pricing and team pages, the recruiting highlight sheet (stats and plans), the attorney flyer, webinar banners, the lead-routing checklist and the ad slide with internal notes.
+

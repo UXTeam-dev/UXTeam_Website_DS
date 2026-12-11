@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.91
+
+- VORO case study, ICP pass (Figma page "VORO", 370:3). Hero headline lift fixed to 35% (from 4.0% to 5.4%; it read "~25%"). What we found gets a lead on why sign-ups matter. The journey map's Measured by row is filled for every stage. New proof from the files: in-tool ads in Discover, a result and expectations band in Join and onboard, the create transaction wizard and the report KPIs UXTeam set in Work, the team leader application and its two paths in Advocate, and working-model cards in How we worked. Section 11 is rebuilt as "One brand, one voice, one system behind every touchpoint": brand direction (black and lime explored, purple and pink chosen), voice and tone (headline options, four voice principles with real lines, tone across the journey) and the design system with AI, where AI drafts the volume and designers make every call (diagram 391:82). Commission lines, a policy threshold and ad photo rights are blurred or marked [Confirm]. Story doc and Figma map updated.
+
 ## 2.2.90
 
 - New VORO case study, told as VORO's customer experience, in the Case Studies Figma file, page "VORO" (370:2, frame 370:3), on the approved Profit First design. Agents are the customers; the story follows six journey stages (Discover, Consider, Join, Onboard, Work, Advocate), each opening with the question the agent asks. New graphics: a CX journey map with the KPIs on the Join and Onboard stages (375:7), a sitemap by audience (383:2), the old sign-up filmstrip and new path diagram (379:2), an agent and broker service blueprint (384:2) and a growth loop (385:2). Results stay credited to the 4-week homepage A/B test (sign-ups 4.0% to 5.4%, onboarding 21% to 30.7%, about 600K visitors per variant). Prices, splits, commission, VORO platform stats and test emails are blurred in screens. Gaps are marked [Confirm]. New `docs/CASE-STUDY-VORO-STORY.md` (plan, copy and open items) and `knowledge/voro-case-study-source.md` (facts from fourteen VORO Figma files and what never to publish); VORO section added to `docs/FIGMA-MAP.md`.
