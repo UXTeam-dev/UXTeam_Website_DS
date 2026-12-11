@@ -1,0 +1,117 @@
+# Cupshe case study: story and page copy
+
+Written Dec 11, 2026 after reading all eight Cupshe Figma files (research, audit, user journey, navigation menu, outlines, wireframes, visual design, design system). It follows [CASE-STUDY-REFERENCE.md](CASE-STUDY-REFERENCE.md), and was checked section by section against the approved Profit First case study for storytelling and reading experience (see "Compared with Profit First" below). Facts come from `knowledge/cupshe-case-study-source.md`. Every gap is marked **[Confirm …]** here and on the Figma page.
+
+The Figma build is in the *Case Studies* file, page "Cupshe" (432:2), frame **432:3 "Cupshe case study · v1"**, on the Profit First design. See [FIGMA-MAP.md](FIGMA-MAP.md).
+
+```
+Page: Cupshe case study     Reader: an ecommerce or DTC fashion lead whose store gets traffic but loses first-time shoppers before checkout
+Job: prove UXTeam can research, audit and redesign a whole store, at every screen size, and leave a design system behind
+Main action: Book a Discovery Call
+Story type: A (product transformation), ecommerce, Flagship
+One goal: confident first orders. One metric: new-shopper conversion. One moment: picking a size without doubt.
+Proof: seven page types at four screen sizes, the audit and wireframes, the design system. No outcome number is approved: results are [X%] placeholders.
+```
+
+## What kind of project is it?
+
+**An end-to-end, UX-led ecommerce redesign.** Research (shoppers and store data), a full UX audit, the shopper journey, three rounds of navigation, the homepage story and outline, wireframes for every page type, visual design at 1920, 1440, 768 and 375, and the design system with components, page templates and interaction specs. The work was done through a partner agency; the partner is never named (see the source doc).
+
+## Compared with Profit First
+
+UXTeam asked for the Cupshe page to be checked against Profit First (PFA) for storytelling and a good reading experience. What the first plan got wrong, and what changed:
+
+| PFA does | The first Cupshe plan | Now |
+|---|---|---|
+| One thread: activation is named in the hero, agreed first in the approach, built for in the decisions, used to title the timeline and measured in the results | Several goals (fit, checkout, brand split) with no single thread | One goal, confident first orders, measured by new-shopper conversion. The hero names the moment (picking a size), approach 01 agrees the metric, the product page is the heart, the timeline is "one goal", the first result is new-shopper conversion |
+| People before the problem (the owners, then the funnel) | Problem numbers first, journey later | The shopper journey (four shopper groups, five questions) comes before What we found |
+| Four approach principles, the first naming the metric | An eight-step process list that repeated the timeline | PFA's approach section, rewritten with four Cupshe principles; the process list is gone |
+| The audit stands alone: the strategic mistake, then its cost to the user. Decisions describe only the new design | The old navigation audit sat inside the menu section | A separate audit section (the annotated old header and three mistakes). Every work section shows only new screens |
+| Work sections are visual-first, plates carry a title only | Same | Same. Each work section also opens with the shopper's question from the journey, so the page answers the five questions in order |
+| Four results with short labels | Eight KPI cards | Four: new-shopper conversion, add to bag rate, fit-related returns, checkout completion |
+| About 60 words per 1,000px | n/a | 1,261 words over about 19,300px (about 65 per 1,000px); no section over 150 words |
+
+## The story in one line per section (the skim test)
+
+1. **Hero:** How UXTeam helped Cupshe turn browsers into confident buyers.
+2. **About the project:** a global swimwear brand, shoppers loved the look but left unsure; 7 page types, 4 screen sizes.
+3. **The shopper:** five questions every shopper asks before they buy.
+4. **What we found:** shoppers loved the look; doubt made them leave.
+5. **Our approach:** one goal first, research shoppers, sell the trip, one system.
+6. **The audit:** the old store asked shoppers to decode it.
+7. **The menu:** one menu for vacation and every day.
+8. **The homepage:** a homepage that sells the trip, not the discount.
+9. **Collections and search:** browse the way people plan a trip.
+10. **The product page:** answer fit before people have to ask.
+11. **Bag and checkout:** checkout without surprises.
+12. **Design system:** one system behind every page and screen size.
+13. **How we worked:** about eight months, one goal.
+14. **Results:** four placeholders, labeled by what we measure.
+15. **In their words:** [Confirm a quote].
+
+## Sections, IDs and copy
+
+Backgrounds alternate: Mist, White, Mist, White, Mist, White, Mist, White, Ink (product page), White, Mist, Ink (timeline), Mist, White.
+
+| # | Section | ID | Words | Visuals |
+|---|---|---|---|---|
+| 1 | Hero | 432:4 | 50 | Homepage in a browser and on a phone |
+| 2 | Project overview | 432:43 | 112 | Facets, two stat cards |
+| 3 | The shopper journey | 432:688 | 80 | Five-phase map with the shopper's question per phase |
+| 4 | What we found | 432:659 | 70 | Three cards |
+| 5 | Our approach | 435:2 | 112 | Four principles (cloned from Profit First 330:2840) |
+| 6 | The audit | 435:48 | 145 | Annotated old header, three mistakes |
+| 7 | The menu | 432:340 | 64 | Mega menu, search, mobile menu |
+| 8 | The homepage | 432:237 | 138 | Homepage wireframe with section notes, three points |
+| 9 | Collections and search | 432:261 | 70 | Collection page, filter drawer, mobile collection |
+| 10 | The product page | 432:394 | 149 | Product page, Find my size, size guide, three fit signals |
+| 11 | Bag and checkout | 432:742 | 63 | Bag, checkout |
+| 12 | Design system | 432:438 | 63 | Color, type, product cards, feature icons, grid |
+| 13 | How we worked | 432:555 | 69 | Timeline, Jun to Jan, five equal rows |
+| 14 | Results | 432:604 | 61 | Four KPI cards |
+| 15 | In their words | 432:652 | 15 | Quote placeholder |
+
+**1 · Hero.** Eyebrow: Case study · Ecommerce redesign. H1: *How UXTeam helped Cupshe turn browsers into confident buyers.* Sub: *Cupshe sells swimwear and vacation fashion, mostly to shoppers on their phones. We redesigned the whole store around one moment: picking a size without doubt.*
+
+**2 · About the project.** Industry: Ecommerce, Fashion. Services: UX research, UX audit, Web design, Design systems. Result: Conversion. Stage: Global brand. *Cupshe is a global swimwear and vacation fashion brand that sells online [Confirm markets]. Shoppers loved the look, yet many left before they felt sure about fit, price or delivery.* / *In 2025 [Confirm], UXTeam researched, audited and redesigned the whole store, from the menu to checkout, at four screen sizes, and built the design system behind it.* Stats: **7** page types redesigned (home, menu, search, collections, product, bag, About Us); **4** screen sizes (1920, 1440, 768 and 375 pixels wide).
+
+**3 · The shopper.** *Five questions every shopper asks before they buy.* Lead: four shopper groups (new shoppers, returning customers, bargain hunters, premium seekers); each phase raises one question. Discover: Is this my vacation style? Consider: Will it fit me? Buy: What will I pay, and when will it arrive? Receive: What if it doesn't fit? Come back: What's new for my next trip?
+
+**4 · What we found.** *Shoppers loved the look. Doubt made them leave.* Lead ends [Confirm sharing client data]. Cards: Browse · the store, **2** tabs, Vacation and Everyday, split one brand into two stores; Consider · fit, **[X%]** of swimwear returns said the item didn't fit [Confirm]; Buy · checkout, **[X%]** of new shoppers left a full bag at checkout [Confirm].
+
+**5 · Our approach.** 01 Agree one goal first (new-shopper conversion judges every page). 02 Research shoppers, not opinions. 03 Sell the trip, then the product. 04 One system, four screen sizes.
+
+**6 · The audit.** *The old store asked shoppers to decode it.* What we checked: every page type at every screen size, against usability, accessibility and the shopper journey; issues ranked by their cost to the shopper. Mistakes: one brand, two stores; a menu that needed decoding; search out of reach.
+
+**7 to 11 · The work.** Each opens with the shopper's question, then one paragraph, then plates with a title only.
+* Menu (*Where do I start?*): three directions merged into one menu of about ten categories [Confirm], mega menus with pictures, #CupsheCrew replaced About Us.
+* Homepage (*Is this my vacation style?*): five beats (inspire, discover, trust, convert, return), left out on purpose (hero carousel, endless product walls, stacked discount banners), notes on every section (what it holds, when it shows, how it behaves, what to track).
+* Collections and search (*Which of these is right for my trip?*): style shortcuts, filters in one drawer, three grid sizes, Load more on mobile.
+* Product page (*Will it fit me?*): fit and size beside the photos, before Add to bag, size guide and Find my size one tap away. Three fit signals: fit from reviews, real bodies and real sizes, size before the bag. Footnote: [Confirm which fit features shipped and that model measurements can be shown.]
+* Bag and checkout (*What will I pay, and when will it arrive?*): every discount and a delivery date per item, three steps, guest checkout, codes in the order summary.
+
+**12 · Design system.** *One system behind every page and screen size.* Color, type, icons, spacing and grid for four screen sizes; every component and page template built from them. No counts.
+
+**13 · How we worked.** *About eight months, one goal.* June 2025 to January 2026 [Confirm dates]. Rows: Research and audit, Journey and menu, Homepage and wireframes, Visual design, Design system. Month columns only.
+
+**14 · Results.** *What changed for Cupshe.* Placeholders until Cupshe confirms values and launch status: new-shopper conversion [+X%], add to bag rate [+X%], fit-related returns [−X%], checkout completion [+X%].
+
+**15 · In their words.** [Confirm a quote from Cupshe about the redesign.] [Name, role, Cupshe] [Confirm].
+
+## Images
+
+All screens come from the Cupshe visual design, wireframe and audit files (read only), exported, cropped and blurred in the scratchpad, then placed on the `img:` layers: hero web and phone, the annotated old header, mega menu, search, mobile menu, homepage wireframe, collection page, filter drawer, mobile collection, product page, Find my size, size guide, bag, checkout, color, type, product cards, feature icons, layout grid.
+
+Blurred or cropped before upload: the influencer collaboration item in the top menu, every price, the "people bought" counter, the model's name on the product page, order summary values, the deal price, coupons, delivery addresses, the pay button amount and every payment logo, and the influencer tag on product cards.
+
+## [Confirm] before publishing
+
+1. Cupshe's sign-off to show its screens, research findings and store data, and the partner agency's approval to publish.
+2. Image rights for model and campaign photos inside the screens.
+3. Markets, the year and the timeline (June 2025 to January 2026).
+4. The two "What we found" numbers (fit-related returns, abandoned bags) and permission to share them.
+5. The number of menu categories, and which fit features shipped (fit hint from reviews, model size, Find my size).
+6. Launch status and the four result values.
+7. A client quote with name and role.
+
+Never publish anything on the never-publish list in `knowledge/cupshe-case-study-source.md`, including the internal A/B test numbers, influencer and celebrity names, competitor benchmarks, campaign names, prices and payment logos.

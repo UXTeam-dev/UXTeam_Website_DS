@@ -115,6 +115,21 @@ The VORO case study is told as VORO's customer experience, in six agent journey 
 | Real estate portal | `O8A0cwSTZSrE1qnnScXo4U` |
 | Marketing collaterals | `irpDjxeRrPI9nVM4wmYPUb` |
 
+## Cupshe case study sources (other Figma files)
+
+The Cupshe case study is told as one goal (confident first orders, measured by new-shopper conversion) built around one moment, picking a size without doubt. It was checked section by section against Profit First for storytelling. Its plan, copy and [Confirm] list are in [CASE-STUDY-CUPSHE-STORY.md](CASE-STUDY-CUPSHE-STORY.md); facts and what must never be published are in `knowledge/cupshe-case-study-source.md`. It is built in the Case Studies file `d1Heup6oaDl6XPhdkZYQQg`, page "Cupshe" (432:2), frame 432:3, on the Profit First design. Sections: Hero 432:4, Overview 432:43, The shopper journey 432:688, What we found 432:659, Our approach 435:2 (cloned from Profit First 330:2840), The audit 435:48, The menu 432:340, The homepage 432:237, Collections and search 432:261, The product page 432:394, Bag and checkout 432:742, Design system 432:438, How we worked 432:555, Results (four KPI placeholders) 432:604, Quote 432:652. Icons come from "_icons · VORO" (378:2). Influencer names, prices, counters, model names, order values, addresses and payment logos are blurred in every screen. The work was done through a partner agency that is never named. All client files below were only read.
+
+| What | File (key) |
+|---|---|
+| Research (FigJam) | `yEypqxt6XbHHfym9VSRR2w` |
+| UX audit deck | `PFpFCp5DyrF7TlfpUch86R` |
+| User journey | `vixBc2gV0KUjdE9FYkRaCu` |
+| Navigation menu | `y4W0kaOhSh06cA8xDK2nKb` |
+| Outlines | `HIi9zopt9cMKn7in1SYvtk` |
+| Wireframes | `uPV593pW7Go1F9m2KRaeMB` |
+| Visual design (1920, 1440, 768, 375) | `c5AyTaAF3xIv6ezgMtrmKH` |
+| Design system | `GuAm6tuo8eJN68NYK3mR5M` |
+
 ## Qwary case study sources (other Figma files)
 
 The Qwary case study is told as one platform (collect, understand, act) and the seven-step process that built it, not as product generations. Its plan, copy and KPI placeholders are in [CASE-STUDY-QWARY-STORY.md](CASE-STUDY-QWARY-STORY.md); facts and what must never be published are in `knowledge/qwary-case-study-source.md`. It is built in the Case Studies file `d1Heup6oaDl6XPhdkZYQQg`, page "Qwary" (397:2), frame 397:3, cloned from the VORO frame on the Profit First design and rewritten. Sections: Hero 397:4, Overview 397:43, What we walked into 397:140, The platform 411:4, Who it is for (six personas) 416:2, Our process (seven steps) 411:89, Ch 01 Structure 412:2, Ch 02 Collect 413:2, Ch 03 Understand 413:97, Ch 04 AI 406:2, Ch 05 Design system 413:161, Ch 06 Website and sales 404:2, How we worked 397:1011, Results (KPI placeholders) 397:1073, Quote 397:1090. Every chapter ends on a "What we measured here" KPI strip with placeholder values. Icons come from "_icons · VORO" (378:2). The research tools are shown as part of Qwary; their own name and logo are blurred or cropped out of every image, as are logos, ratings, sample brands, a dev URL and people in stock video. Persona photos come from the 2024 website design, rights [Confirm]. **v2 minimal (current) is frame 422:1096** beside v1, cut to 1,640 words, with work sections labeled by process step (never "chapter") and KPIs only in Results; its section IDs are in the story doc. All client files below were only read.
