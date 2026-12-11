@@ -2,6 +2,16 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.101
+
+- Case study heroes get impact-led titles, after the agency card references UXTeam shared (Profit First unchanged): Cupshe *How our ecommerce redesign turned Cupshe's brand refresh into a store built to convert* (453:30), 3motionAI *How our AI product redesign helped 3motionAI turn a phone camera into a movement lab teams trust* (455:31), VORO *How our customer experience redesign helped VORO lift agent sign-ups by 35%* (464:30), Qwary *How our design partnership took Qwary from survey tool to AI experience platform* (466:30). Eyebrows now carry industry tags; subs rewritten. Titles name the overall change, never one narrow problem.
+- People sections, as in Profit First: Cupshe 3 · Fast fashion shoppers (470:2) and 3motionAI 3 · Workers and athletes (470:82), each with three photos from the client's files and the End user personas stamp [Confirm image rights]. Cupshe is now described as a global fast fashion brand, not a vacation brand.
+- Audit and research methods shown as visual tiles, not text: Cupshe Step 01 (analytics and funnel, refunds and surveys, every screen every device, competitive benchmarking; the navigation slide is gone), 3motionAI Step 01 (capture flow, reports, information architecture), VORO Step 01 (funnel, website by audience, portal map, brokerages and deal tools), Qwary Step 01 (roles and jobs, leading feedback tools, the first study). No client numbers.
+- Cupshe: new Step 03 · The Fit Guide (473:2) explaining the line illustrations (a neutral body, a drawing per garment, one line style).
+- 3motionAI: Benchmark Gensuite's 2025 investment added as context [Confirm]; a member name in the old app plate blurred.
+- Filler counts of our own deliverables (screens, icons, layouts, rounds) cut from Cupshe, 3motionAI and Qwary.
+- New section 12 in `docs/CASE-STUDY-REFERENCE.md` (people section, no filler numbers, show the methods, impact-led titles). Story docs, source docs and Figma map updated.
+
 ## 2.2.100
 
 - VORO v3 by process (Case Studies Figma, page "VORO", frame 464:2 beside v2): the journey stages become Step 01 Research (new, with the old eight-screen sign-up and three ranked issues), Step 02 Brand (with the explored and chosen directions and the headline options), Step 03 Decision 01 to 04 (website, sign-up, portal, recruiters) and Step 04 Test and system; a new Our process row; agent questions and side text cards cut; Outputs on every step. About 1,680 words.

@@ -35,6 +35,19 @@ UXTeam's review of v2: show the process, not the pages. v3 keeps the brand story
 
 Cut from v2: the roadmap section and the separate homepage, collections, product page and bag sections (their screens now sit inside Step 03).
 
+### Later on Dec 11: people, fast fashion, the Fit Guide, method tiles, no filler numbers
+
+- **Hero title**, in the impact-led style of the reference cards UXTeam shared: *How our ecommerce redesign turned Cupshe's brand refresh into a store built to convert*. Eyebrow: CASE STUDY · Ecommerce · Fashion. Sub: *Cupshe, a global fast fashion brand, refreshed its brand to say wear it like it's vacation, every day. Its store still split the two. We led the strategy, the experience and the system that brought every page in line.* A first draft named fit in the title; UXTeam asked for titles that name the overall change, not one narrow problem.
+
+Sections are now numbered 1 to 15: Hero, Overview, **3 · Fast fashion shoppers (470:2, new)**, Shopper journey, What we found, Our process, Step 01 Audit, Step 02 Strategy, Step 03 Three design decisions, **Step 03 · The Fit Guide (473:2, new)**, Step 03 The redesign, Step 04 Handover, How we worked, Results, In their words.
+
+- **Who the shoppers are.** Cupshe is a global fast fashion brand, best known for swimwear, selling online mostly to women on their phones [Confirm markets]. The shoppers are fast fashion shoppers, not vacation shoppers: they buy often, compare on price and decide fast. The journey groups them as new shoppers, returning customers, bargain hunters and premium seekers. The product page question is now *Is this my style, at this price?*
+- **People section (470:2).** Three campaign photos from the homepage "Shop by Occasion" cards (beach with a hat, vest and jeans, black dress), with the stamp "END USER PERSONAS · FAST FASHION SHOPPERS ·". Image rights [Confirm].
+- **Step 01 Audit (453:204).** The navigation slide is gone. Four method tiles show how we found the issues: *Analytics and funnel* (columns Visit, Bag, Checkout, Order, the checkout drop in the accent color), *Refunds and surveys* (bars, fit marked), *Every screen, every device* (the audit deck's annotated screen grid), *Competitive benchmarking* (homepage tops of three leading fashion stores from the deck). Copy: *We read the data, listened to shoppers, walked every screen and studied the best stores in fashion.* Issues 02 and 03 are now *Fit drove the returns* and *New shoppers stalled at checkout*. No client numbers are shown.
+- **Step 03 · The Fit Guide (473:2).** *A fit guide every shopper can see herself in.* Fit drove the most returns [Confirm], so sizing got its own visual language: line drawings instead of model photos, a body that shows where the tape goes, and a drawing of the exact garment on screen, numbered in the order you measure. Plates: measure yourself (bust, waist, hip); one drawing for each garment type; measure the garment, in order; fit and fabric at a glance. Principles: *No body to compare against* (a neutral outline, no face, skin tone or size, so any shopper can picture herself); *Draw the garment, not the model*; *One line style, everywhere* (the same thin line draws the guide and the fit and fabric icons, blue only where the tape goes).
+- **Filler counts cut** from every section (screen counts, "five" benchmarks, "eleven items", "four screen sizes"): the copy now says "every page, every device".
+
+
 ## v2 brand story (frame 441:620)
 
 **The end goal, from UXTeam:** align the whole site with Cupshe's brand refresh and position Cupshe as the brand that says *wear it like it's vacation, every day* [Confirm exact wording]. The old store contradicted that line literally: it split **Vacation** and **Everyday** into two tabs that swapped places twice a year. That contrast is the spine of the page. v1 (432:3) stays untouched for comparison. **About 1,780 words over about 22,600px.** The word "trip" is not used anywhere.

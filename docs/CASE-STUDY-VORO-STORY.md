@@ -15,6 +15,9 @@ Proof: agent sign-ups 4.0% to 5.4% and onboarding 21% to 30.7%, from a 4-week ho
 
 ## v3 by process (current, frame 464:2)
 
+**Later on Dec 11.** Hero title, in the impact-led style of the reference cards UXTeam shared: *How our customer experience redesign helped VORO lift agent sign-ups by 35%*. Eyebrow: CASE STUDY · Real estate · SaaS. Sub: *Agents are VORO's customers and its growth engine. We redesigned their whole journey, from the first ad to the first deal and the colleague they bring in, so joining feels like a welcome, not a checkout.* Step 01 Research (465:48) now shows its methods as four tiles under the old sign-up filmstrip: analytics and funnel (the sign-up drop in the accent color, no numbers), the website by audience (a crop of the final sitemap, 44:382 in the sitemap board), the portal mapped (a native tree of the transaction management areas) and brokerages and deal tools (unnamed wireframe cards: competitor names and screenshots are never published). Copy: *The funnel, the agent's path from first ad to first deal, the website by audience, the old sign-up and leading brokerages.* Outputs: funnel review, agent journey map, sitemap by audience, sign-up audit, benchmarks.
+
+
 UXTeam's review: show the process, not the pages or journey stages. v3 keeps v2's content but the body follows our four steps (see section 11 of [CASE-STUDY-REFERENCE.md](CASE-STUDY-REFERENCE.md)). v2 (422:2) is untouched. **About 1,680 words** (v2: 1,852).
 
 | # | Section | ID | What changed |

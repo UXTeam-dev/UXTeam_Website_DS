@@ -24,6 +24,11 @@
 
 ## 1. Snapshot
 
+**Investment (found Dec 11, 2026).** On Jan 30, 2025, workplace safety software company Benchmark Gensuite announced a strategic investment in 3motionAI (BusinessWire press release). Dealroom lists it as an acquisition; no other buyer was found. Shown in the hero and overview as context, never credited to the design. [Confirm whether it became an acquisition, and the wording.] Sources: https://www.businesswire.com/news/home/20250130853281/en/Benchmark-Gensuite-Announces-Strategic-Investment-in-3motionAI and https://app.dealroom.co/companies/3motionai
+
+**People section photos (470:82):** a warehouse worker lifting (from the flash screen image f_final 2365:475), a runner (294:3592, cropped) and a baseball pitcher cutout (1488:4612) on a studio gradient. Stock photography from the 3motionAI files [Confirm image rights].
+
+
 | Item | Value |
 |---|---|
 | Client | 3motionAI, an AI app that reads human movement from a phone camera and scores injury risk and performance |

@@ -34,6 +34,15 @@ Proof: before and after screens, five AI decisions, the IA, every screen, a prod
 | 13 | Results | 455:539 | 59 | *What we measure for 3motionAI*: first-try captures [+X%], time to a result [−X%], reports shared [+X%], help requests [−X%] |
 | 14 | In their words | 455:561 | 15 | [Confirm a quote] |
 
+### Later on Dec 11: people, method tiles, investor, no filler numbers
+
+- **Hero title**, impact-led like the reference cards UXTeam shared: *How our AI product redesign helped 3motionAI turn a phone camera into a movement lab teams trust*. Eyebrow: CASE STUDY · AI · Health tech. Sub: the one loop, the AI shows its work, then *In 2025, workplace safety company Benchmark Gensuite invested in 3motionAI* [Confirm], then the approval line. The investment is context, never credited to the design.
+
+- **3 · Workers and athletes (470:82, new)** after the overview: a warehouse worker lifting, a runner and a baseball pitcher, from the stock photography in the 3motionAI files [Confirm image rights], stamp "END USER PERSONAS · WORKERS AND ATHLETES ·". Later sections are renumbered.
+- **Step 01 Audit (455:205)** gets three method tiles under the old app plate: *The capture flow, end to end* (old instruction, camera, scanning and processing screens), *Reports, page by page* (old score and chart pages), *Information architecture* (a crop of our IA board). The member name in the old Members screen is now blurred.
+- **Overview (455:78)** ends: *In 2025, workplace safety software company Benchmark Gensuite invested in 3motionAI* [Confirm whether it became an acquisition, and the wording]. Source: Benchmark Gensuite's press release of Jan 30, 2025 ("strategic investment"); Dealroom lists it as an acquisition. No other buyer was found. Shown as context, never credited to the design.
+- **Filler counts cut:** "37 movement icons and 5 protocols", "six rounds", "three sizes" and similar are gone; the copy says "an icon for every movement and protocol", "one drawing, every size", "round by round".
+
 UXTeam's notes on v1 (Dec 11, 2026): show the iterations and the final, not only the final; do not show the design system (style guide, color, type, components are gone); show the movement illustration system in detail instead.
 
 ## Why these decisions are AI decisions

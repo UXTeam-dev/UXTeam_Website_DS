@@ -30,12 +30,16 @@
 
 ## 2. The client and the brief
 
+* **Who Cupshe is (UXTeam, Dec 11, 2026):** a global fast fashion brand, best known for swimwear, selling online mostly to women on their phones [Confirm markets]. Its shoppers are fast fashion shoppers, not vacation shoppers: they buy often, compare on price and decide fast. Describe them that way on every page.
+
 * The client's brief: a stronger, more visual vacation feeling across the store.
 * **The end goal (UXTeam, Dec 11, 2026):** align the whole site with Cupshe's brand refresh and position Cupshe as the brand that says "wear it like it's vacation, every day" [Confirm exact wording]. The research board backs it: even on Everyday, shoppers should know "we're a vacation-inspired brand", and a shopper segment quote reads "Make me feel like I'm already on vacation." [Internal: the unreleased 2026 logo stays unpublished.]
 * The old site split the store into **Vacation** and **Everyday** tabs that switched with the season, with overlapping categories and About Us in the shopping menu.
 * Most shoppers are on phones. [Internal] May 2025: 83.72% of visits on mobile web, 50.20% bounce (traffic tool data, client sign-off needed).
 
 ## 3. The people
+
+* **People section photos (published on the case study, 470:2):** three campaign photos from the homepage "Shop by Occasion" cards in the visual design file (c5AyTaAF3xIv6ezgMtrmKH): 1435:51282 (beach, hat), 1435:51284 (vest and jeans), 1435:51283 (black dress). Brand campaign photography, not the research personas. [Confirm image rights]. The About Us photos are influencer collaborations: never use them.
 
 * Three proto-personas on the research board (Emily, Jasmine, Alicia) and four shopper groups in the journey deck: **New shopper, Returning customer, Bargain hunter, Premium seeker**. [Internal] Persona photos may show real people; never publish them.
 * Brand audience [Internal]: an Ipsos brand survey (Jan 2025, US women 22 to 44).
@@ -70,6 +74,9 @@ Five phases: Discovery, Consideration, Purchase, Post-purchase, Re-engagement, f
 * Navigation (11 mega menus), homepage V1 and V2, collection page (four grid densities with rationale, editorial tiles, top-4 filters plus an All Filters drawer), product page built around fit, bag and three-step checkout (guest, returning and recognized-email states; Quickship, Regular and Pre-order packages), About Us. Every section is annotated: possibilities, condition, structure, interaction, tracking.
 
 ### 6.4 Visual design (c5AyTaAF3xIv6ezgMtrmKH)
+
+* **Fit Guide.** The product page "How to measure" component set (1619:69752) has a line drawing for every garment type: Woman (bust, waist, hip), Long dress, Top and Skirt, Skirt, Top, Kid, Top and Pant, Short skirt, T-shirt, Pant. Each garment drawing numbers the measurements in the order you take them. The feature icons v2 (2577:671) are about 71 line icons for fit, support and fabric, drawn in the same thin line. The idea: a neutral outline with no face, skin tone or size so any shopper can picture herself; the garment is drawn, not the model, so the guide always matches the item on screen; one line style everywhere, with blue only where the tape goes. Shown in Step 03 · The Fit Guide (473:2).
+* **Audit deck (PFpFCp5DyrF7TlfpUch86R, page "Slides Workspace" 24:2):** approach 24:100, new vs returning 25:15, refunds and fit 34:40, CX surveys 38:92, benchmark sections 59:x and 75:x, Cupshe screens 75:46. The method tiles on the case study use the screen grid (75:46) and three benchmark homepage tops (75:56, 75:76, 75:91). Every number in the deck is [Internal] client data: the tiles show shapes only.
 * Every page at 1920, 1440, 768 and 375: homepage (1435:51252, mobile 1435:36026), mega menu (1435:48203), mobile menu (1435:37012), search (438:11482), collection page (1505:40442) and filters (1505:42214), product page (1342:16959), size guide (1342:18731), find my size (1342:18704), bag (1770:25461), payment (1770:28213), About Us, and about 73 custom feature icons (2577:671).
 * Details: mobile collection pages use Load more so the footer stays reachable; out-of-stock cards hide the price; Quickship, low-stock and countdown tags; 3, 4 or 6 column grids; split shipping; fit sliders, a height and weight size matrix with a "Your size" column, "Runs small" callouts, model measurements and reviews with a fit summary; Add to bag disabled until a size is chosen on mobile.
 

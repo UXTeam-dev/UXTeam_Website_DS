@@ -14,6 +14,9 @@ Proof: one platform designed end to end through a seven-step process; KPI placeh
 
 ## v3 by process (current, frame 466:2)
 
+**Later on Dec 11.** Hero title: *How our design partnership took Qwary from survey tool to AI experience platform*. Eyebrow: CASE STUDY · SaaS · AI. Sub: *Qwary helps companies collect feedback, understand it and act on it. As its design team from day one, we designed every generation of the platform and the story that sells it, so its engineers could stay on engineering.* Step 01 Structure (466:236) now shows its methods as three tiles under the IA plate: roles and jobs to be done (the six roles, product managers first), leading feedback tools (unnamed wireframe cards; competitor names are never published) and the first study, step by step (sign up, create, connect, share, results). Outputs: roles and jobs, tool benchmarks, information architecture, main user flow. Filler counts cut earlier the same day: "five homepage layouts" is now "homepage layouts compared".
+
+
 UXTeam's review: show the process, not product modules. v2's Collect, Understand and AI sections read like pages; v3 regroups the same work into four steps (see section 11 of [CASE-STUDY-REFERENCE.md](CASE-STUDY-REFERENCE.md)). v2 (422:1096) is untouched. **About 1,460 words** (v2: 1,640).
 
 | # | Section | ID | What changed |
