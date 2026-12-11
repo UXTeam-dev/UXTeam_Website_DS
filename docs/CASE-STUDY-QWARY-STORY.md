@@ -1,5 +1,7 @@
 # Qwary case study: story and page copy
 
+> **v4, story-led (current, Dec 11, 2026): frame 506:2.** Section 11 of CASE-STUDY-REFERENCE.md was revised: the story now sets the structure, not a shared template. This case study was re-storied as "The design team Qwary never had to hire": structure, decisions, the platform, one system, the website and sales story, then how an embedded team works and what changed for Qwary in plain outcomes; the process row is gone. The hero is one rendered scene (see section 6 of [CASE-STUDY-STORIES.md](CASE-STUDY-STORIES.md)). The copy below describes the earlier versions; where it differs, the v4 frame wins.
+
 Written Dec 11, 2026 after reading all nine Qwary Figma files, and rewritten the same day after UXTeam's review. It follows [CASE-STUDY-REFERENCE.md](CASE-STUDY-REFERENCE.md) for balance, content load and copy style, but not its section order: Qwary is told as **one platform and the whole process around it**, not as product generations. Facts come from `knowledge/qwary-case-study-source.md`. Every gap UXTeam asked us to fill is marked **[Confirm …]** here and on the Figma page.
 
 The Figma build is in the *Case Studies* file, page "Qwary" (397:2), frame 397:3 "Qwary case study · v1", on the Profit First design (cloned from the VORO frame and rewritten). See [FIGMA-MAP.md](FIGMA-MAP.md).

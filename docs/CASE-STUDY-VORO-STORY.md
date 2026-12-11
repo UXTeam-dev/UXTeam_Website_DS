@@ -1,5 +1,7 @@
 # VORO case study: story and page copy
 
+> **v4, story-led (current, Dec 11, 2026): frame 502:113.** Section 11 of CASE-STUDY-REFERENCE.md was revised: the story now sets the structure, not a shared template. This case study was re-storied as "From one evening on a website to a first deal": the agent's path with the three places agents were lost (504:2), then brand, website, sign-up, portal and growth loop, and "Agents voted with their clicks", the A/B test drawn as bars on one scale, as the payoff; the overview KPI cards and the Gantt are gone. The hero is one rendered scene (see section 6 of [CASE-STUDY-STORIES.md](CASE-STUDY-STORIES.md)). The copy below describes the earlier versions; where it differs, the v4 frame wins.
+
 Written Dec 11, 2026 after reading all fourteen VORO Figma files (the first nine, then the sitemap board, the ready-for-dev website, the portal design system, the real estate portal and the marketing collaterals). It follows [CASE-STUDY-REFERENCE.md](CASE-STUDY-REFERENCE.md) for balance, content load and copy style, but not its section order: VORO is told as a **customer experience (CX)** story, stage by stage. Facts come from `knowledge/voro-case-study-source.md`. Every gap UXTeam asked us to fill is marked **[Confirm …]** here and on the Figma page, and stays visible until it is checked.
 
 The Figma build is in the *Case Studies* file, page "VORO" (370:2), frame 370:3, on the Profit First design. See [FIGMA-MAP.md](FIGMA-MAP.md).

@@ -1,5 +1,7 @@
 # Cupshe case study: story and page copy
 
+> **v4, story-led (current, Dec 11, 2026): frame 500:2.** Section 11 of CASE-STUDY-REFERENCE.md was revised: the story now sets the structure, not a shared template. This case study was re-storied as "One brand line, on every page": the brand line section (500:307), three shopper doubts (501:19), one menu in three rounds, a homepage that reads like a story, the Fit Guide, cost up front, the store at every size and results, one per doubt; the Gantt is gone. The hero is one rendered scene (see section 6 of [CASE-STUDY-STORIES.md](CASE-STUDY-STORIES.md)). The copy below describes the earlier versions; where it differs, the v4 frame wins.
+
 Written Dec 11, 2026 after reading all eight Cupshe Figma files (research, audit, user journey, navigation menu, outlines, wireframes, visual design, design system). It follows [CASE-STUDY-REFERENCE.md](CASE-STUDY-REFERENCE.md), and was checked section by section against the approved Profit First case study for storytelling and reading experience (see "Compared with Profit First" below). Facts come from `knowledge/cupshe-case-study-source.md`. Every gap is marked **[Confirm …]** here and on the Figma page.
 
 The Figma build is in the *Case Studies* file, page "Cupshe" (432:2), frame **432:3 "Cupshe case study · v1"**, on the Profit First design. See [FIGMA-MAP.md](FIGMA-MAP.md).

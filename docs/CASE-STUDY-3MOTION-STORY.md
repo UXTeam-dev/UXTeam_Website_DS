@@ -1,5 +1,7 @@
 # 3motionAI case study: story and page copy
 
+> **v4, story-led (current, Dec 11, 2026): frame 496:114.** Section 11 of CASE-STUDY-REFERENCE.md was revised: the story now sets the structure, not a shared template. This case study was re-storied as "Trust is won or lost in one scan": the scan in five moments with the old app's trust break (498:2), the capture, understand, act loop, five rules for an AI people trust, the rounds of testing, the movement language and what happened next (Benchmark Gensuite, [Confirm wording]). The hero is one rendered scene (see section 6 of [CASE-STUDY-STORIES.md](CASE-STUDY-STORIES.md)). The copy below describes the earlier versions; where it differs, the v4 frame wins.
+
 Written Dec 11, 2026 after reading the four 3motionAI Figma files. It follows [CASE-STUDY-REFERENCE.md](CASE-STUDY-REFERENCE.md), including section 11 (structure by process, not by page). Facts and the never-publish list are in `knowledge/3motion-case-study-source.md`.
 
 > **Not approved for publishing.** BRAND-GUIDE.md says 3motionAI's name, screens and figures need written client approval. This page lives only in the private Case Studies Figma file, with a visible [Confirm written approval …] line in the hero. If approval does not come, anonymize it (see the source document).

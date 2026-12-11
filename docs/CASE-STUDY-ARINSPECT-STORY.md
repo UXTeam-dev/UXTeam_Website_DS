@@ -1,5 +1,7 @@
 # ARInspect case study: story and page copy
 
+> **v4, story-led (current, Dec 11, 2026): frame 493:2.** Section 11 of CASE-STUDY-REFERENCE.md was revised: the story now sets the structure, not a shared template. This case study was re-storied as "One inspection touches three people": the three-lane loop (495:2), one section per role (supervisor 496:2, inspector 496:15, business 496:28), the loop closed (496:37), what happened next with the acquisition (493:460) and three results, one per role. The hero is one rendered scene (see section 6 of [CASE-STUDY-STORIES.md](CASE-STUDY-STORIES.md)). The copy below describes the earlier versions; where it differs, the v4 frame wins.
+
 Written Dec 11, 2026 after reading the five ARInspect Figma files. It follows [CASE-STUDY-REFERENCE.md](CASE-STUDY-REFERENCE.md), including section 11 (structure by process) and section 12 (people section, no filler numbers, methods shown as tiles, impact-led title). Facts, sources and the never-publish list are in `knowledge/arinspect-case-study-source.md`.
 
 > **Client approval needed** (playbook row 19). The page lives only in the private Case Studies Figma file until ARInspect approves its name and screens [Confirm].

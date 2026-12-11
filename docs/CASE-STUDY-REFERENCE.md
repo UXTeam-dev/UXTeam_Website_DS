@@ -163,23 +163,18 @@ From the Cupshe v2 review: UXTeam wants case studies to show how we think and de
 - **Frame the design system as a handover** the client's team owns.
 - **Tie the results back to the strategy:** each result card measures one recommendation.
 
-## 11. Structure by process, not by page (Dec 11, 2026)
+## 11. The story sets the structure, not a template (revised Dec 11, 2026)
 
-From UXTeam's review of Cupshe v2: "The goal is to show the process clearly and not pages." This applies to every case study, as in Profit First.
+The first version of this section prescribed one order for every case study (journey, found, Our process, Step 01 to Step 04). Built five times, it made five case studies that read the same. UXTeam's review: "Define the story. Then design the whole case study." The full critique and the five stories are in [CASE-STUDY-STORIES.md](CASE-STUDY-STORIES.md).
 
-- **The body follows our process, not the client's sitemap.** No section per page (Homepage, Collections, Product page). Pages appear as examples inside the step that produced them.
-- **The order:** hero, overview, the person and their questions, what we found, then **Our process** (one row of four steps), then one section per step:
-  1. **Step 01 · Audit:** what we checked, one plate of the old product, three ranked issues.
-  2. **Step 02 · Strategy:** From → To (four rows at most) and one structure visual (journey, IA or roadmap).
-  3. **Step 03 · Design decisions:** three to five numbered decisions, each titled as the choice made, one or two sentences, then its visual (before and after where we have it).
-  4. **Step 03 · The redesign:** visual first, plates only, one line of copy.
-  5. **Step 04 · Handover:** the system the client owns.
-  Then how we worked, results, quote.
-- **Every step shows examples, decisions and outputs.** Examples are the plates. Decisions are the numbered choices. Outputs are one strip at the end of each step: a rule, the label "Outputs" and the deliverables in one line, separated by " · ".
-- **Less copy, more visuals.** A step title, one paragraph of two sentences at most, then plates. About 1,100 to 1,400 words for the page; no section over about 240.
-- **Step names can change per project** (for example Audit, Strategy, Design, Handover, or Research, Structure, Build, Launch), but each must be a step in how we worked, never a page.
-
-Built this way so far: Cupshe v3 (453:2) and 3motionAI v1 (455:3).
+- **Write the story in one sentence first:** what changed for whom, and the one thread (a metric, a moment, a promise, a partnership).
+- **The story picks the sections.** Keep a section only if this project needs it. No shared skeleton.
+- **Evidence takes the shape of the problem.** A loop gets a loop, a moment gets the moment, a funnel gets a funnel.
+- **At least one signature section** that could not be pasted into another project.
+- **Name sections for what happened**, never "Step 01 · Audit". Process still shows, inside the story: what we checked (method tiles), what we decided, what we made.
+- **Still true from the first version:** no section per page of the client's sitemap; examples, decisions and outputs in every working section; less copy, more visuals (about 1,100 to 1,400 words; no section over about 240).
+- **Fixed parts:** hero with an impact-led title, overview, a people section, results, quote, CTA.
+- **Do not reuse** the five-question journey row, three [X%] "found" cards, the four-step "Our process" row or the Gantt chart unless the story needs it.
 
 ## 12. People, numbers and methods (Dec 11, 2026, later)
 
