@@ -141,3 +141,14 @@ What changed each time: audit copy names a strategic mistake instead of listing 
 4. Draft the copy inside the limits in sections 2 and 6, then cut by a fifth.
 5. Pick one visual idea and at most one interaction per section.
 6. Review with `uxteam-creative-review` against this document before handing over.
+
+## 9. Measured against later case studies (Dec 11, 2026)
+
+VORO and Qwary v1 were each about 2,750 words at the same height as Profit First (1,705). The minimal pass brought them to 1,852 and 1,640. The rules it added:
+
+- **A result appears at most three times:** hero, overview and results. Not in the journey map, not in a band inside a section.
+- **KPIs live in Results only.** No KPI strip at the end of every section.
+- **No caption under a screen.** The plate label is the title; the section paragraph carries the point.
+- **Never say "chapter".** Label work sections by stage or by process step.
+- **One visual idea per subsection.** A cluster of small cards under a big visual is cut first.
+- **Count words before handing over:** about 1,700 to 1,900 words, no section over about 240, no paragraph over about 45.

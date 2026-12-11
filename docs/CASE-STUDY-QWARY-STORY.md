@@ -12,6 +12,19 @@ Story type: A (product transformation) + H (partnership), Flagship
 Proof: one platform designed end to end through a seven-step process; KPI placeholders per chapter and in results for Qwary to fill; the published quote from Vishal Rana, Co-Founder. No outcome number is approved yet.
 ```
 
+## v2 minimal (current, frame 422:1096)
+
+UXTeam asked for a simpler, easier page, measured against Profit First (1,705 words over about 27,300px). v1 (397:3) ran 2,772 words, with a caption under every screen and a KPI strip in every section on top of eight result cards. v2 is a copy beside it: **1,640 words over about 22,900px, no section over about 230 words.** v1 stays untouched for comparison.
+
+What v2 changed:
+* **The word "chapter" is gone** (UXTeam's rule). Work sections are labeled by their process step: Step 02 · Structure, Step 03 · Collect, Step 04 · Understand, Step 05 · AI in the platform, Step 06 · Design system, Step 07 · Website and sales. The process stepper shows the step names only, with no labels under them.
+* **Screens carry a title, not a caption** (Profit First rule): every caption under a plate was removed.
+* **KPIs live in one place:** the six per-section KPI strips were removed and Results keeps eight cards: task completion rate, onboarding completion, time to first study, response completion rate, AI feature adoption, time to ship a new module, how-to support tickets, demo request rate. The other KPIs in the table below are a backlog, not on the page.
+* Persona cards show the photo and the role only, with one line under the set for photo rights [Confirm].
+* Cut: the Who it serves and What we designed chip rows, the step descriptions in the process stepper, AI at every step of the loop (it repeats the platform loop), the second sales deck note, and the three working-model cards under the timeline.
+
+Section IDs in v2: Hero 422:1097, Overview 422:1136, What we walked into 422:1187, The platform 422:1216, Who it is for 422:1301, Our process 422:1332, Step 02 Structure 422:1374, Step 03 Collect 422:1410, Step 04 Understand 422:1520, Step 05 AI 422:1596, Step 06 Design system 422:1669, Step 07 Website and sales 422:1730, How we worked 422:1833, Results 422:1897, Quote 422:1945. The plan below describes v1; v2 follows it minus the cuts above.
+
 ## What kind of project is it?
 
 **An end-to-end UX and UI product design partnership.** UXTeam ran research and structure (information architecture, user flows), designed every product screen on web and phone, built the design system, added AI to the loop, and designed the website and the sales deck. The page tells it as one platform (collect, understand, act) and the process that built it.
@@ -113,7 +126,7 @@ The interesting fact about Qwary is not a redesign. It is that one team designed
 
 ## KPI placeholders for Qwary to fill
 
-Every value shows as [X%], [X min], [X h], [−X%] or [+X%] until confirmed. Replace the value only; keep the label and definition unless Qwary measures it differently.
+On v2 only the Results cards are on the page; the per-section rows are a backlog to bring back if Qwary has strong numbers. Every value shows as [X%], [X min], [X h], [−X%] or [+X%] until confirmed. Replace the value only; keep the label and definition unless Qwary measures it differently.
 
 | Where | KPI | Definition on the page |
 |---|---|---|

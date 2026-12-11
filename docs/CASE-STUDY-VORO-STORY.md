@@ -13,6 +13,21 @@ One goal: more agents join VORO and stay     One metric: agent sign-ups (with on
 Proof: agent sign-ups 4.0% to 5.4% and onboarding 21% to 30.7%, from a 4-week homepage A/B test with about 600K visitors per variant. Always say the numbers come from the homepage test.
 ```
 
+## v2 minimal (current, frame 422:2)
+
+UXTeam asked for a simpler, easier page, measured against the approved Profit First case study (1,705 words over about 27,300px). v1 (370:3) ran 2,728 words with one section at 605 words and showed the 5.4% and 30.7% results five times. v2 is a copy beside it on the same page: **1,852 words over about 24,300px, no section over about 255 words, no paragraph over about 45.** v1 stays untouched for comparison.
+
+What v2 cut:
+* Repeated proof: the Measured by row and the highlighted Join and Onboard band in the journey map, the map's footnote, and the "What changed" result band in Join and onboard. The two numbers now appear in the hero, the overview cards and the results only.
+* The Touchpoints row of the journey map (the stages show them).
+* Text that explains a screen already shown: the before paragraph and the "Get Started sets out the path" paragraph in Join and onboard, the Emails for every step card in Advocate.
+* Two portal plates (Every path, mapped first; Approved), since the blueprint and In review already make the point.
+* In Behind every stage: the three small notes under brand direction, the four voice principle cards, the three AI loop cards and the Inside the system plates (table pattern, tokens). Kept: black and lime vs purple and pink, the headline options, the tone across the journey strip and the AI diagram.
+* The three working-model cards under the How we worked timeline.
+* Long copy trimmed to two sentences: hero, overview, Discover, Consider, Work, Advocate cards and every Behind every stage paragraph.
+
+Section IDs in v2: Hero 422:3, Overview 422:42, Agents at work 422:93, What we found 422:139, Journey map 422:168, Discover 422:244, Consider 422:303, Join and onboard 422:420, Work 422:584, Advocate 422:728, Behind every stage 422:824, How we worked 422:1010, Results 422:1072, Quote 422:1089. The plan below describes v1; v2 follows it minus the cuts above.
+
 ## Why a CX story
 
 VORO's customers are agents. They meet VORO on a billboard, weigh it on the website, apply, onboard, work in the portal every day and, if it goes well, bring the next agent. UXTeam designed every one of those touchpoints over about three years. Telling it as one experience, mapped stage by stage, shows the range of the work without reading like a list of deliverables, and it keeps the KPI in the middle: the two numbers sit on the stages where they were measured (Join and Onboard).
