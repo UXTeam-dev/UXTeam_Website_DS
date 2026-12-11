@@ -2,6 +2,12 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.98
+
+- Case studies are now structured by process, not by page, per UXTeam's review ("show the process clearly and not pages"). New section 11 in `docs/CASE-STUDY-REFERENCE.md`: after the problem, an Our process row of four steps, then one section per step (Audit, Strategy, Design decisions and The redesign, Handover), each with examples (plates), decisions and an Outputs strip; less copy, more visuals.
+- Cupshe v3 by process (Case Studies Figma, page "Cupshe", frame 453:2 beside v2): the roadmap and the homepage, collections, product page and bag sections are gone; their screens sit inside Step 03 as three design decisions (one menu for vacation and every day, fit as the brand's promise, every cost and date up front) and a visual-first redesign. About 1,230 words (v2: 1,780). Story doc and Figma map updated.
+- New 3motionAI case study (page "3Motion" 455:2, frame 455:3), told as an AI product redesign by process: one loop (capture, understand, act), the old app audit, strategy From → To and the information architecture, five AI decisions (guide the camera, show what the AI sees, scores that answer "so what?", keep a human in the loop, a quick scan first), every screen, and the product system. Before and after screens throughout; names, avatars and a tenant logo blurred. About 1,160 words. **Not approved for publishing** per BRAND-GUIDE.md: private Figma only, with a visible [Confirm written approval] line. New `docs/CASE-STUDY-3MOTION-STORY.md` and `knowledge/3motion-case-study-source.md`; Figma map updated.
+
 ## 2.2.97
 
 - Cupshe case study v2 retold around the brand refresh (frame 441:620, renamed "v2 (brand story)"). The end goal is now the thread: align the whole site with Cupshe's refreshed brand, "wear it like it's vacation, every day" [Confirm wording], against an old store that split Vacation and Everyday into two tabs swapped by season. New hero (How UXTeam helped Cupshe make every day feel like vacation), overview, What we found (The brand said vacation, every day. The store said vacation or every day.), approach (Start from the brand), diagnosis, strategy (One brand: vacation, every day, with new From → To rows), roadmap, homepage and handover copy. Decision 01 gets a before and after menu comparison (446:2): both menu bars, changed items struck through or highlighted, and a seven-row what-changed-and-why table. "Trip" is gone from the page. Story doc, source doc and Figma map updated.

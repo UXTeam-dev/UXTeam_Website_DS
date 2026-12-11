@@ -162,3 +162,21 @@ From the Cupshe v2 review: UXTeam wants case studies to show how we think and de
 - **Number the work as decisions.** "Decision 01 · The menu", titled as the choice made, with the reasoning or the trade-off (what we tested, what we left out, what we chose over what). Decisions still describe the new design only.
 - **Frame the design system as a handover** the client's team owns.
 - **Tie the results back to the strategy:** each result card measures one recommendation.
+
+## 11. Structure by process, not by page (Dec 11, 2026)
+
+From UXTeam's review of Cupshe v2: "The goal is to show the process clearly and not pages." This applies to every case study, as in Profit First.
+
+- **The body follows our process, not the client's sitemap.** No section per page (Homepage, Collections, Product page). Pages appear as examples inside the step that produced them.
+- **The order:** hero, overview, the person and their questions, what we found, then **Our process** (one row of four steps), then one section per step:
+  1. **Step 01 · Audit:** what we checked, one plate of the old product, three ranked issues.
+  2. **Step 02 · Strategy:** From → To (four rows at most) and one structure visual (journey, IA or roadmap).
+  3. **Step 03 · Design decisions:** three to five numbered decisions, each titled as the choice made, one or two sentences, then its visual (before and after where we have it).
+  4. **Step 03 · The redesign:** visual first, plates only, one line of copy.
+  5. **Step 04 · Handover:** the system the client owns.
+  Then how we worked, results, quote.
+- **Every step shows examples, decisions and outputs.** Examples are the plates. Decisions are the numbered choices. Outputs are one strip at the end of each step: a rule, the label "Outputs" and the deliverables in one line, separated by " · ".
+- **Less copy, more visuals.** A step title, one paragraph of two sentences at most, then plates. About 1,100 to 1,400 words for the page; no section over about 240.
+- **Step names can change per project** (for example Audit, Strategy, Design, Handover, or Research, Structure, Build, Launch), but each must be a step in how we worked, never a page.
+
+Built this way so far: Cupshe v3 (453:2) and 3motionAI v1 (455:3).

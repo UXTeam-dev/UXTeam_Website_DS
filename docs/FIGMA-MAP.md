@@ -117,7 +117,7 @@ The VORO case study is told as VORO's customer experience, in six agent journey 
 
 ## Cupshe case study sources (other Figma files)
 
-The Cupshe case study is told as one goal (confident first orders, measured by new-shopper conversion) built around one moment, picking a size without doubt. It was checked section by section against Profit First for storytelling. Its plan, copy and [Confirm] list are in [CASE-STUDY-CUPSHE-STORY.md](CASE-STUDY-CUPSHE-STORY.md); facts and what must never be published are in `knowledge/cupshe-case-study-source.md`. It is built in the Case Studies file `d1Heup6oaDl6XPhdkZYQQg`, page "Cupshe" (432:2), frame 432:3, on the Profit First design. Sections: Hero 432:4, Overview 432:43, The shopper journey 432:688, What we found 432:659, Our approach 435:2 (cloned from Profit First 330:2840), The audit 435:48, The menu 432:340, The homepage 432:237, Collections and search 432:261, The product page 432:394, Bag and checkout 432:742, Design system 432:438, How we worked 432:555, Results (four KPI placeholders) 432:604, Quote 432:652. Icons come from "_icons · VORO" (378:2). Influencer names, prices, counters, model names, order values, addresses and payment logos are blurred in every screen. The work was done through a partner agency that is never named. **v2 brand story (current) is frame 441:620** beside v1, told around the brand refresh (vacation, every day): brief, diagnosis, strategy (From → To, 441:1115), roadmap (441:1188), five numbered decisions with the menu before and after and a what-changed-and-why table (446:2), handover, results; its section IDs are in the story doc. All client files below were only read.
+The Cupshe case study is told as one goal (confident first orders, measured by new-shopper conversion) built around one moment, picking a size without doubt. It was checked section by section against Profit First for storytelling. Its plan, copy and [Confirm] list are in [CASE-STUDY-CUPSHE-STORY.md](CASE-STUDY-CUPSHE-STORY.md); facts and what must never be published are in `knowledge/cupshe-case-study-source.md`. It is built in the Case Studies file `d1Heup6oaDl6XPhdkZYQQg`, page "Cupshe" (432:2), frame 432:3, on the Profit First design. Sections: Hero 432:4, Overview 432:43, The shopper journey 432:688, What we found 432:659, Our approach 435:2 (cloned from Profit First 330:2840), The audit 435:48, The menu 432:340, The homepage 432:237, Collections and search 432:261, The product page 432:394, Bag and checkout 432:742, Design system 432:438, How we worked 432:555, Results (four KPI placeholders) 432:604, Quote 432:652. Icons come from "_icons · VORO" (378:2). Influencer names, prices, counters, model names, order values, addresses and payment logos are blurred in every screen. The work was done through a partner agency that is never named. **v2 brand story (current) is frame 441:620** beside v1, told around the brand refresh (vacation, every day): brief, diagnosis, strategy (From → To, 441:1115), roadmap (441:1188), five numbered decisions with the menu before and after and a what-changed-and-why table (446:2), handover, results; its section IDs are in the story doc. **v3 by process (current) is frame 453:2** beside v2, structured by our four steps instead of by page (Audit, Strategy, Design decisions and The redesign, Handover), each step ending on an Outputs strip; its section IDs are in the story doc. All client files below were only read.
 
 | What | File (key) |
 |---|---|
@@ -129,6 +129,17 @@ The Cupshe case study is told as one goal (confident first orders, measured by n
 | Wireframes | `uPV593pW7Go1F9m2KRaeMB` |
 | Visual design (1920, 1440, 768, 375) | `c5AyTaAF3xIv6ezgMtrmKH` |
 | Design system | `GuAm6tuo8eJN68NYK3mR5M` |
+
+## 3motionAI case study sources (other Figma files)
+
+**Not approved for publishing** (BRAND-GUIDE.md): the build is private and carries a visible [Confirm written approval …] line. The 3motionAI case study is told as an AI product redesign, structured by process: one loop (capture, understand, act) and five AI decisions. Its plan and copy are in [CASE-STUDY-3MOTION-STORY.md](CASE-STUDY-3MOTION-STORY.md); facts, the approval flag and the never-publish list are in `knowledge/3motion-case-study-source.md`. It is built in the Case Studies file `d1Heup6oaDl6XPhdkZYQQg`, page "3Motion" (455:2), frame 455:3, cloned from Cupshe v3. Sections: Hero 455:4, Overview 455:43, The assessor journey 455:90, What we found 455:130, Our process 455:159, Step 01 Audit 455:205, Step 02 Strategy 455:232, Step 03 Five AI decisions 455:265, Step 03 The redesign 455:386, Step 04 Handover 455:450, How we worked 455:490, Results 455:539, Quote 455:561. Member names and avatars, a real person's name in an old screen and the white-label tenant's logo and name are blurred. All client files below were only read.
+
+| What | File (key) |
+|---|---|
+| Design-Updates (email templates, never shown) | `IgXcXMJn9KNASdmTwM9bY3` |
+| 3MotionAI App | `BCh6PKF6p20mnom1jJniW1` |
+| Information architecture (FigJam) | `taXebaPBHXo0LWP2BtfMNq` |
+| 3MotionAI (App) | `LT0ppCckVTaxMNTpSI3ppp` |
 
 ## Qwary case study sources (other Figma files)
 

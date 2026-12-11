@@ -13,7 +13,29 @@ One goal: confident first orders. One metric: new-shopper conversion. One moment
 Proof: seven page types at four screen sizes, the audit and wireframes, the design system. No outcome number is approved: results are [X%] placeholders.
 ```
 
-## v2 brand story (current, frame 441:620)
+## v3 by process (current, frame 453:2)
+
+UXTeam's review of v2: show the process, not the pages. v3 keeps the brand story and the menu before and after, but the body now follows our four steps, as in Profit First (see section 11 of [CASE-STUDY-REFERENCE.md](CASE-STUDY-REFERENCE.md)). v2 (441:620) and v1 (432:3) stay untouched. **About 1,230 words over about 19,600px** (v2 was about 1,780).
+
+| # | Section | ID | What it carries |
+|---|---|---|---|
+| 1 | Hero | 453:3 | Unchanged from v2 |
+| 2 | Overview | 453:42 | Unchanged from v2 |
+| 3 | Shopper journey | 453:89 | Five questions |
+| 4 | What we found | 453:129 | The brand said vacation, every day; the store said vacation or every day |
+| 5 | Our process | 453:158 | *Four steps, strategy before screens*: Audit, Strategy, Design, Handover, one line each |
+| 6 | Step 01 · Audit | 453:204 | Old store plate, ranked issues. Outputs: platform discovery, buying patterns, funnel analysis, screen-by-screen audit, two brand benchmarks |
+| 7 | Step 02 · Strategy (Ink) | 453:228 | From → To. Outputs: positioning, shopper journey, five recommendations each with a metric |
+| 8 | Step 03 · Design decisions | 453:297 | *Three decisions that shaped the store*: 01 One menu for vacation and every day (menu bars and a four-row what-changed table), 02 Make fit the brand's promise (product page, Find my size, size guide), 03 Every cost and date up front (bag, checkout) |
+| 9 | Step 03 · The redesign (Ink) | 453:414 | *Wireframes first, then the whole store on brand*: wireframe, mega menu, search and mobile menu, collection page, filters and mobile collection. Outputs: menu and search, homepage story, wireframes for every page, visual design at four screen sizes |
+| 10 | Step 04 · Handover | 453:536 | Design system plates. Outputs: color and type, components, page templates, developer notes |
+| 11 | How we worked | 453:575 | Timeline |
+| 12 | Results | 453:624 | Four KPI placeholders |
+| 13 | Quote | 453:646 | [Confirm] |
+
+Cut from v2: the roadmap section and the separate homepage, collections, product page and bag sections (their screens now sit inside Step 03).
+
+## v2 brand story (frame 441:620)
 
 **The end goal, from UXTeam:** align the whole site with Cupshe's brand refresh and position Cupshe as the brand that says *wear it like it's vacation, every day* [Confirm exact wording]. The old store contradicted that line literally: it split **Vacation** and **Everyday** into two tabs that swapped places twice a year. That contrast is the spine of the page. v1 (432:3) stays untouched for comparison. **About 1,780 words over about 22,600px.** The word "trip" is not used anywhere.
 
