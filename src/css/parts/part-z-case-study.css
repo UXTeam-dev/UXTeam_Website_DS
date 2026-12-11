@@ -1856,21 +1856,43 @@
     min-width: 0;
 }
 
+/* Caption: the step number sits in a small round marker, the name beside it */
 .uxt-study .uxt-study-phone-row figcaption {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
     font-family: var(--uxt-font-manrope);
     font-size: 14px;
     line-height: 1.4;
-    color: rgba(255, 255, 255, 0.72);
+    color: rgba(255, 255, 255, 0.8);
 }
 
 .uxt-study .uxt-study-phone-row figcaption b {
+    flex: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 22px;
+    height: 22px;
+    margin-top: -1px;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 50%;
+    box-sizing: border-box;
     font-weight: 600;
+    font-size: 11px;
+    line-height: 1;
+    font-variant-numeric: lining-nums;
     color: #ffffff;
 }
 
+.uxt-study .uxt-study-phone-row figure:last-child figcaption,
+.uxt-study .uxt-study-phone-row-key figcaption {
+    color: var(--uxt-study-peach);
+}
+
 .uxt-study .uxt-study-phone-row figure:last-child figcaption b,
-.uxt-study .uxt-study-phone-row-key figcaption,
 .uxt-study .uxt-study-phone-row-key figcaption b {
+    border-color: var(--uxt-study-peach);
     color: var(--uxt-study-peach);
 }
 

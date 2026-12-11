@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.1.17 · 11 Dec 2026
+
+Case study page, onboarding before and after: each step number now sits in a small round marker with the step name beside it (aligned to its first line), instead of a bold number run into the name. The last step and the after row keep Peach.
+
 ## 2.1.16 · 11 Dec 2026
 
 Case study page: the "Web and mobile apps" frames no longer scroll (dashboard before and after, allocation, profit planner, debt crusher, coach portal, owner's draw, goals, notifications, allocation in full). Only the website frames scroll now: the website audit, decision 1 and the redesigned website before and after.
