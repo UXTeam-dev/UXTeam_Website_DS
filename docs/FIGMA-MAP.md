@@ -115,6 +115,22 @@ The VORO case study is told as VORO's customer experience, in six agent journey 
 | Real estate portal | `O8A0cwSTZSrE1qnnScXo4U` |
 | Marketing collaterals | `irpDjxeRrPI9nVM4wmYPUb` |
 
+## Qwary case study sources (other Figma files)
+
+The Qwary case study is told as a product design partnership across four product shifts (2020 survey platform, 2022 research platform, 2024 product insights, 2026 AI experience platform). Its plan and copy are in [CASE-STUDY-QWARY-STORY.md](CASE-STUDY-QWARY-STORY.md); facts and what must never be published are in `knowledge/qwary-case-study-source.md`. It is built in the Case Studies file `d1Heup6oaDl6XPhdkZYQQg`, page "Qwary" (397:2), frame 397:3, cloned from the VORO frame on the Profit First design and rewritten. Sections: Hero 397:4, Overview 397:43, What we walked into 397:140, The story at a glance (four shifts graphic) 400:30, Chapter 01 survey platform 401:2, Chapter 02 research platform (IA board, wireframe to final pairs) 403:2, Chapter 03 three website generations (five homepage options, mega menu, NPS page, mobile, deck) 404:2, Chapter 04 AI people can trust 406:2, A design system for every generation 406:63, How we worked timeline and cards 397:1011, Results 397:1073, Quote 397:1090. Icons come from "_icons · VORO" (378:2). The research platform is shown as part of Qwary; its own name and logo are blurred or cropped out of every image, as are logos, ratings, sample brands, a dev URL and people in stock video. All client files below were only read.
+
+| What | File (key) |
+|---|---|
+| 2026 website (homepage, NPS page, five options) | Qwary - 2026 `KaY30KadO00Qcmgxhtqvp6` |
+| 2024 website | Qwary Website 2024 `RLsLwd94XI1ZHdGl0zGUVl` |
+| 2024 website workspace | `L99Iovy3MTaQCcg0Vgha8c` |
+| First website (2020) | Qwary Website `a6RUlzn0jrcquG2L8GUI7B` |
+| Web app and style guide (2020) | Qwary-WebApp `CYBNtKo6Cy8LPaT0CUr82s` |
+| Sales deck (never publish pricing or recognitions slides) | `v7km7FmbBlM4I4eS8fdmt0` |
+| Research platform IA and user flow (FigJam, internal name never published) | `tmVRErSX7Ulh9BWa0tVX2O` |
+| Research platform wireframes | `jlzXbA3S4lYMjJKo0llfLX` |
+| Research platform visual design | `fYrG3Yki5G6pnj7NswXPS2` |
+
 ## Approved live references (not in Figma)
 
 | Page | Live URL | Blueprint |
