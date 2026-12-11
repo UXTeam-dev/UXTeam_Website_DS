@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.1.16 · 11 Dec 2026
+
+Case study page: the "Web and mobile apps" frames no longer scroll (dashboard before and after, allocation, profit planner, debt crusher, coach portal, owner's draw, goals, notifications, allocation in full). Only the website frames scroll now: the website audit, decision 1 and the redesigned website before and after.
+
 ## 2.1.15 · 11 Dec 2026
 
 Case study page (`src/pages/case-study-profit-first.html`), changes after review:
