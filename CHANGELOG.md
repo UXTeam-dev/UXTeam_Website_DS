@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.97
+
+- Cupshe case study v2 retold around the brand refresh (frame 441:620, renamed "v2 (brand story)"). The end goal is now the thread: align the whole site with Cupshe's refreshed brand, "wear it like it's vacation, every day" [Confirm wording], against an old store that split Vacation and Everyday into two tabs swapped by season. New hero (How UXTeam helped Cupshe make every day feel like vacation), overview, What we found (The brand said vacation, every day. The store said vacation or every day.), approach (Start from the brand), diagnosis, strategy (One brand: vacation, every day, with new From → To rows), roadmap, homepage and handover copy. Decision 01 gets a before and after menu comparison (446:2): both menu bars, changed items struck through or highlighted, and a seven-row what-changed-and-why table. "Trip" is gone from the page. Story doc, source doc and Figma map updated.
+
 ## 2.2.96
 
 - Cupshe case study v2, told as consultants' work (Case Studies Figma, page "Cupshe", frame 441:620 beside v1 432:3). The arc is now brief, diagnosis, strategy, roadmap, decisions, handover, proof. New sections: the strategy, four From → To positioning shifts on Ink (441:1115), and the roadmap, five recommendations each with the metric it moves and an honest status (441:1188). The hero, overview (UX strategy first; 6 research steps, 5 recommendations), What we found (the brief vs the data), approach (Strategy before screens) and audit (The diagnosis) are rewritten. Work sections become Decision 01 to 05, each title echoing a positioning shift and giving the reasoning or trade-off; the design system becomes the handover; the timeline and results tie back to the strategy. 1,560 words. Story doc, Figma map and a new section 10 in `docs/CASE-STUDY-REFERENCE.md` on telling a case study as consultants.

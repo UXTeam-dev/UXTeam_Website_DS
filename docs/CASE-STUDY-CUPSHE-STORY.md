@@ -13,40 +13,49 @@ One goal: confident first orders. One metric: new-shopper conversion. One moment
 Proof: seven page types at four screen sizes, the audit and wireframes, the design system. No outcome number is approved: results are [X%] placeholders.
 ```
 
-## v2 consultant (current, frame 441:620)
+## v2 brand story (current, frame 441:620)
 
-UXTeam asked for the page to be more about strategy, positioning, user experience and the decisions behind it, so it reads as consultants' work rather than only design. v2 is a copy beside v1 (432:3), which stays untouched for comparison. **1,560 words over about 21,500px; no section over about 160 words.**
+**The end goal, from UXTeam:** align the whole site with Cupshe's brand refresh and position Cupshe as the brand that says *wear it like it's vacation, every day* [Confirm exact wording]. The old store contradicted that line literally: it split **Vacation** and **Everyday** into two tabs that swapped places twice a year. That contrast is the spine of the page. v1 (432:3) stays untouched for comparison. **About 1,780 words over about 22,600px.** The word "trip" is not used anywhere.
 
-The arc: **brief → diagnosis → strategy → roadmap → five decisions → handover → proof.**
+The story, one line per section:
 
-| # | Section | ID | What it says |
+| # | Section | ID | Line |
 |---|---|---|---|
-| 1 | Hero | 441:621 | *How UXTeam helped Cupshe sell the vacation, not the discount.* Cupshe asked for a stronger vacation feeling; research showed the real problem was confidence, so we led the strategy, the shopper experience and the system that followed |
-| 2 | About the project (the brief) | 441:660 | Services now open with UX strategy. The brief, then how we tested it. Stats: **6** research and audit steps before any design; **5** recommendations that set the roadmap [Confirm agreed with Cupshe] |
-| 3 | The shopper journey | 441:704 | Five questions; "every decision below answers one of them" |
-| 4 | What we found | 441:744 | *The brief asked for a vacation feeling. The data asked for confidence.* Cards: brand positioning [X%] (shoppers who link Cupshe with beachwear beyond swimwear), fit [X%], checkout [X%], all [Confirm] |
-| 5 | Our approach | 441:773 | *Strategy before screens:* question the brief, agree one goal, recommend then design, leave a system behind |
-| 6 | The diagnosis | 441:819 | The six-step audit, issues ranked by cost to the shopper and the business, the old header and three mistakes |
-| 7 | The strategy (new, Ink) | 441:1115 | *From a discount store to a vacation brand shoppers trust.* Four From → To shifts: two stores → one brand for every trip; deals first → the trip first, deals as a bonus; fit as the shopper's risk → fit as the brand's promise; surprises at checkout → every cost and date up front |
-| 8 | The roadmap (new) | 441:1188 | *Five recommendations, one roadmap,* each with what it means, the metric it moves and its status: make fit a promise (fit-related returns, designed); lead with the vacation (category click-through, designed); rethink final sale (returns on sale items, strategy only [Confirm]); remove checkout surprises (checkout completion, designed); build confidence after the sale (repeat orders, journey only [Confirm]) |
-| 9 | Decision 01 · The menu | 441:843 | *One brand, one menu.* Three directions tested, the two Cupshe preferred merged, a Fit and Fabric column, #CupsheCrew replaced About Us |
-| 10 | Decision 02 · The homepage | 441:876 | *The trip first, the price second.* Story before boxes; what we left out and why; built to be measured; mobile decided on its own [Confirm] |
-| 11 | Decision 03 · Collections | 441:900 | *Let shoppers choose how much they see.* Three grid sizes, four top filters plus a drawer, Load more over endless scroll on mobile |
-| 12 | Decision 04 · The product page | 441:933 | *Make fit the brand's promise.* Fit as the page's first job; Add to bag waits for a size on mobile; three fit signals |
-| 13 | Decision 05 · Bag and checkout | 441:977 | *Every cost and date up front.* Bag split by delivery time, codes checked as typed, three steps, guest checkout |
-| 14 | The handover | 441:998 | *A system Cupshe's team can run without us.* Foundations, components, modules, templates, empty states, interaction and tracking notes |
-| 15 | How we worked | 441:1037 | *Eight months, strategy first.* Rows: research and audit, strategy and journey, menu and homepage story, wireframes and visuals, system and handover |
-| 16 | Results | 441:1086 | *What we measure for Cupshe:* one goal, four signals, each tied to a recommendation |
+| 1 | Hero | 441:621 | *How UXTeam helped Cupshe make every day feel like vacation.* The refreshed brand says vacation, every day; the store still split Vacation and Everyday in two |
+| 2 | About the project | 441:660 | The brand was refreshed, the store had not caught up; the brief was to bring the whole site in line. Stage: Brand refresh. **6** research steps, **5** recommendations |
+| 3 | The shopper | 441:704 | Five questions every shopper asks; every decision answers one |
+| 4 | What we found | 441:744 | *The brand said vacation, every day. The store said vacation or every day.* **2** tabs, fit [X%], checkout [X%] |
+| 5 | Our approach | 441:773 | *Strategy before screens:* start from the brand, agree one goal, recommend then design, leave a system behind |
+| 6 | The diagnosis | 441:819 | *The old store contradicted the brand:* one brand, two stores; a menu that needed decoding; search out of reach |
+| 7 | The strategy (Ink) | 441:1115 | *One brand: vacation, every day.* From → To: Vacation or Everyday, swapped by season → vacation, every day, all year; deals first → the feeling first, deals as a bonus; fit as the shopper's risk → fit as the brand's promise; surprises at checkout → every cost and date up front |
+| 8 | The roadmap | 441:1188 | Five recommendations with the metric each moves and its status; 02 is now "Carry the brand into every page" |
+| 9 | Decision 01 · The menu | 441:843 | *One menu for vacation and every day.* The before and after menu bars and a what-changed-and-why table (below), then the mega menu, search and mobile menu |
+| 10 | Decision 02 · The homepage | 441:876 | *The feeling first, the price second.* Vacation and everyday pieces share one story through occasions (beach day, everyday escape, resort nights) |
+| 11 | Decision 03 · Collections | 441:900 | *Let shoppers choose how much they see* |
+| 12 | Decision 04 · The product page | 441:933 | *Make fit the brand's promise* |
+| 13 | Decision 05 · Bag and checkout | 441:977 | *Every cost and date up front* |
+| 14 | The handover | 441:998 | *The refreshed brand, built into a system* |
+| 15 | How we worked | 441:1037 | *Eight months, strategy first* |
+| 16 | Results | 441:1086 | Four signals, each tied to a recommendation |
 | 17 | In their words | 441:1108 | Quote placeholder |
 
-What makes it read as consulting work:
-* **The brief is questioned on the page.** The overview states the ask, then shows we tested it; What we found contrasts the brief with the data.
-* **Strategy has its own sections.** A positioning shift (From → To) and a roadmap where every recommendation names the metric it moves and an honest status.
-* **Work sections are numbered decisions, not deliverables.** Each title echoes a positioning shift, opens with the shopper's question and gives the reasoning or the trade-off (merged menu directions, Load more over endless scroll, what the homepage leaves out).
-* **The design system is framed as a handover** the client's team owns.
-* **Results measure the strategy:** four signals, each tied to a recommendation.
+### The menu, before and after (block 446:2)
 
-Backgrounds: Mist, White, Mist, White, Mist, Ink (strategy), White, Mist, White, Mist, Ink (product page), White, Mist, Ink (timeline), Mist, White. The plan and tables below describe v1.
+Before: **Vacation | Everyday** tabs, then New, Bikinis, One-Pieces, Dresses, Cover-Ups, Rompers & Jumpsuits, Tops & Bottoms, Clothing, Shapewear, Sale, About Us. After: a campaign tab, then New & Trending, Bikinis, One-Pieces, Clothing, Dresses, Cover-Ups, Shapewear, Chic Evening, Sale, #CupsheCrew. Eleven items before and after, one store instead of two. Removed, merged or renamed items are struck through in the before bar; new or changed items are highlighted in the after bar.
+
+| Before | After | Why |
+|---|---|---|
+| Vacation and Everyday tabs, swapped by season | One menu, all year | The brand is vacation, every day, so the store should not switch identity twice a year |
+| New | New & Trending | Trends give first-time visitors a place to start |
+| Rompers & Jumpsuits, Tops & Bottoms | Inside Clothing | Overlapping categories made shoppers guess; every item now has one home |
+| No evening category | Chic Evening | Cupshe asked for it: vacation style goes past the beach |
+| Campaigns in banners | One campaign tab | One fixed slot instead of banners competing with the menu |
+| About Us | #CupsheCrew | The community instead of a company page, so the menu only does shopping |
+| Mega menus by price, discount and size | By category, fit and fabric, and trending styles | Shoppers choose by what they want and how it fits, not by discount |
+
+How it was decided: three directions (balanced, practical-first, vacation-led); Cupshe chose to merge balanced and vacation-led (navigation file, round 1 feedback; final in round 3). The campaign tab is never named on the page.
+
+The plan and tables below describe v1.
 
 ## What kind of project is it?
 
@@ -148,6 +157,6 @@ Blurred or cropped before upload: the influencer collaboration item in the top m
 5. The number of menu categories, and which fit features shipped (fit hint from reviews, model size, Find my size).
 6. Launch status and the four result values.
 7. A client quote with name and role.
-8. v2: that the five recommendations were agreed with Cupshe, the status of final sale and post-purchase work, the brand perception figure, and the mobile homepage choice.
+8. v2: the exact brand line ("wear it like it's vacation, every day"), that the five recommendations were agreed with Cupshe, the status of final sale and post-purchase work, the brand perception figure, and the mobile homepage choice.
 
 Never publish anything on the never-publish list in `knowledge/cupshe-case-study-source.md`, including the internal A/B test numbers, influencer and celebrity names, competitor benchmarks, campaign names, prices and payment logos.

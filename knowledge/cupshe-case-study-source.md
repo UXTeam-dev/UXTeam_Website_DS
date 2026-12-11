@@ -31,6 +31,7 @@
 ## 2. The client and the brief
 
 * The client's brief: a stronger, more visual vacation feeling across the store.
+* **The end goal (UXTeam, Dec 11, 2026):** align the whole site with Cupshe's brand refresh and position Cupshe as the brand that says "wear it like it's vacation, every day" [Confirm exact wording]. The research board backs it: even on Everyday, shoppers should know "we're a vacation-inspired brand", and a shopper segment quote reads "Make me feel like I'm already on vacation." [Internal: the unreleased 2026 logo stays unpublished.]
 * The old site split the store into **Vacation** and **Everyday** tabs that switched with the season, with overlapping categories and About Us in the shopping menu.
 * Most shoppers are on phones. [Internal] May 2025: 83.72% of visits on mobile web, 50.20% bounce (traffic tool data, client sign-off needed).
 
