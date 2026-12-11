@@ -16,6 +16,7 @@ Make sure you are on the latest `main` (LLM.md section 0, Step 0). If `LLM.md` o
 - `docs/BRAND-GUIDE.md`, especially section 8 (page rules) and section 10 (claims).
 - `knowledge/uxteam-website-knowledge.txt` for facts. Use only numbers its section 10 marks as safe, never copy from its section 12.
 - The copy of the approved pages in `src/pages/`, so tone, facts and repeated answers match.
+- For a case study: `docs/CASE-STUDY-REFERENCE.md`. Plan its sections, word counts and copy to the reference's limits.
 
 ## 2. Find out what you were given
 

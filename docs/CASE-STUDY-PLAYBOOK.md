@@ -4,6 +4,8 @@ How UXTeam case studies should think, read, look and behave. Written 8 Dec 2026 
 
 **Research board (Figma):** [Case Studies, page "Case study research"](https://www.figma.com/design/d1Heup6oaDl6XPhdkZYQQg/Case-Studies?node-id=0-1). Every reference below has an annotated, full-page screenshot there, grouped by project type, with what to borrow and what to avoid.
 
+**Reference example:** [CASE-STUDY-REFERENCE.md](CASE-STUDY-REFERENCE.md) is the approved Profit First case study (Figma page "Final", 298:1690), measured, with the rules for storytelling, visual and copy balance, content load and copy. Follow it when executing any case study.
+
 **Status:** strategy and direction. The current success story detail template is retired; this replaces it. Copy rules still come from [BRAND-GUIDE.md](BRAND-GUIDE.md) and [LLM.md](../LLM.md). When a case study page is built, it follows the build rules in LLM.md (classes, partials, placeholders for client imagery).
 
 ---

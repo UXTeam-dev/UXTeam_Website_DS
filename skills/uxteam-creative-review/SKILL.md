@@ -5,7 +5,7 @@ description: Creative judgment for the UXTeam website. Use when designing a High
 
 # UXTeam creative direction and review
 
-Two jobs: give a High weight section the right creative direction, and review finished work against UXTeam's standard. Read `LLM.md` sections 6, 8 to 13 and 19.3 first, and look at `reference/pages/` and the `reference/` folders in `src/sections/outcomes`, `src/sections/featured-story`, `src/sections/services` and `src/components/industry-card`. They show the level expected.
+Two jobs: give a High weight section the right creative direction, and review finished work against UXTeam's standard. Read `LLM.md` sections 6, 8 to 13 and 19.3 first, and look at `reference/pages/` and the `reference/` folders in `src/sections/outcomes`, `src/sections/featured-story`, `src/sections/services` and `src/components/industry-card`. They show the level expected. For a case study, also review against `docs/CASE-STUDY-REFERENCE.md` (story order, words per section, one visual idea and one interaction per section, copy limits, and the cuts in its section 5).
 
 ## Part A. Directing a High weight section
 

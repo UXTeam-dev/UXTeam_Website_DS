@@ -1,0 +1,143 @@
+# Reference case study: Profit First App
+
+**This is the example every UXTeam case study follows** for storytelling, the balance of visuals and copy, how much content a section carries, how simple the copy is, and how it sits in the brand. Approved by UXTeam on Dec 11, 2026.
+
+- **Where it lives:** Figma file *Case Studies*, page **"Final"** (298:1688), frame **298:1690**. A note above the frame points back here.
+- **How to use it:** copy its *structure, proportions and rules*, never its facts. Every project gets its own facts from its own source document, under the claims rules in [BRAND-GUIDE.md](BRAND-GUIDE.md) and [LLM.md](../LLM.md).
+- **How it relates to the playbook:** [CASE-STUDY-PLAYBOOK.md](CASE-STUDY-PLAYBOOK.md) is the strategy (the decision trail, formats, KPIs). This document is that strategy carried out well, measured, with the lessons from the review rounds that got it there. Where they differ, this document wins on execution.
+
+---
+
+## 1. The story in one line
+
+> **People, problem, approach, decisions, the work, proof.**
+
+The page earns each section before the next one. A reader who only skims the headings still gets the whole story:
+
+1. *How UXTeam helped Profit First App, 4x activation rates* (the result, up front)
+2. *About the project* (what it is, what we did, two headline numbers)
+3. The owners themselves (photos, one persona stamp, no copy)
+4. *The book brought the visitors. The website and app lost most of them.* (the problem, in numbers)
+5. *How we approached it* (four principles)
+6. *Readers arrived. The website let them go.* (website audit)
+7. *Few signed up. Almost none stayed.* (app audit)
+8. *Three decisions that shaped the redesign* (the judgment)
+9. *A new website, strategized, designed, and built for conversion* (the work, visuals first)
+10. *About 400 screens for the web and mobile apps*
+11. *We turned the actions into a habit loop*
+12. *A brand that scales without breaking* (design system)
+13. *Six months, one metric* (how we worked)
+14. *Eight weeks after launch* (results)
+15. *In their words* (client quote), then the global booking card and footer
+
+One thread runs through all of it: **one goal (activation) and one metric**. The hero names it, the approach agrees it first, the decisions are built around it, the timeline is titled after it, and the results measure it. Pick the one goal for every case study before writing a word.
+
+## 2. Section by section, measured
+
+Measured on the Final frame on Dec 11, 2026. Words are the reader-facing copy outside screenshots.
+
+| # | Section | Job | Background | Words | Visuals |
+|---|---|---|---|---|---|
+| 1 | Hero (335:2982) | The result and the one moment the work was designed around | G8 gradient | 35 | Product shots |
+| 2 | Project overview (298:1726) | Facts (industry, services, result, stage), what the product is, what we did, two stats | Mist | 150 | Two stat cards |
+| 3 | Owners at work (298:1763) | Show the people before the problem | Photo | 0 body | 3 photos, 1 stamp |
+| 4 | What we found (298:1769) | The problem as a funnel, each number on its stated base | Mist | 77 | 3 cards, dot meters |
+| 5 | Our approach (330:2840) | Four numbered principles, one sentence each | White | 100 | Numbered list |
+| 6 | Website audit (298:1844) | What was wrong, shown on the real screens | White | 168 | 2 screens, a chart, a map |
+| 7 | App audit (298:1916) | Same, for the app | Ink | 143 | 11 screens |
+| 8 | Three decisions (298:1975) | The judgment: three calls, each with its screen | White | 152 | 3 large plates |
+| 9 | Website (298:2018) | The work; the visuals carry it | Ink | 34 | 7 plates |
+| 10 | Web and mobile apps (298:2089) | The work, module by module | White | 201 | 34 screens |
+| 11 | Gamification (298:2312) | The habit loop, why it works | Ink | 189 | 13 (medals, phones) |
+| 12 | Design system (298:2415) | One system behind every screen | White | 240 | 17 |
+| 13 | How we worked (325:2) | The timeline, every phase equal | Ink | 75 | Timeline |
+| 14 | Results (298:2663) | Four numbers, short labels | Mist | 27 | 4 stats |
+| 15 | In their words (298:2680) | The client's voice, last | White | 21 | Quote |
+
+**The proportions to copy:**
+
+- **About 1,650 words across about 27,300px**, roughly 60 words per 1,000px of page. If a draft runs much denser, cut copy before adding sections.
+- **No section over about 240 words**, and the heaviest sections are also the most visual (design system, apps, gamification).
+- **No paragraph over about 45 words.** Card bodies run 25 to 45 words, two to six lines.
+- **The work sections are visual-first:** the website section has 34 words and seven plates.
+- **The opening and closing are light:** the hero, results and quote together are under 90 words.
+- **Light and dark alternate**, and dark lands on the showcase moments (app audit, website, gamification, timeline).
+
+## 3. Storytelling rules
+
+1. **Lead with the result.** The H1 carries the outcome ("4x activation rates"), the sub names the one moment the work was designed around.
+2. **People before the problem.** Show who the product is for before any chart. Real-feeling photos, labeled once with a single stamp ("End user personas · Small business owners"), not one label per photo.
+3. **Problem as a sequence of numbers.** Show where people were lost, in order, each number on its stated base. Three cards are enough.
+4. **Approach before the work.** Four principles, each a short title and one sentence. The first one names the metric.
+5. **Audit cards name the strategic mistake, then the cost to the user.** The title is the diagnosis; the body says what the user could not do because of it. Do not list everything that was wrong.
+6. **Decisions describe the new design, never the old one.** The audit already covered what was wrong. Each decision card says the principle, then how the design delivers it, then what the user gets. Every decision ties back to the one goal.
+7. **Let the work speak.** Work sections get a heading and the screens. Plates carry a title and a screen, no description.
+8. **Show effort and length visually.** Fifteen onboarding steps are a cascade of phones with a rail labeled "Sign up · 15 steps · Dashboard", not a sentence.
+9. **Treat phases equally on the timeline.** No highlighted bar, no milestone line, no dates on rows, only the month columns and the year in the footer.
+10. **End on proof, then voice.** Four results with short labels, then one client quote.
+
+## 4. Balance of visuals and copy
+
+- **Every section has one visual idea** (a funnel, a cascade, a set of plates, a timeline). If a section needs two, it is two sections.
+- **Real screens, at full resolution,** in browser and phone frames. Audit, app and design system screens need client sign-off before publishing.
+- **Copy sits beside the visual, not on it.** In audit cards the text column is about a third of the card, and its bottom lines up with the bottom of the screenshot.
+- **One interaction per section,** written in the layer name (for example "phones fan out one by one as the card scrolls in"). Interactions explain; they never decorate.
+- **Decoration earns its place.** The persona stamp is the only ornament on the photos. The G4 gradient is used sparingly, and never to single out one item in a set.
+
+## 5. Avoiding content overload
+
+What the review rounds cut, and the rule each cut became:
+
+| Cut | Rule |
+|---|---|
+| Descriptions on the module plates | Plates carry a title and a screen |
+| Component, variant and token counts in the design system | No counts or values in the design system section |
+| Dark mode mentions | Only claim work that was done |
+| Dates on each timeline row, the launch marker, the highlighted bar | A timeline shows phases, not a schedule; nothing is singled out |
+| A stamp on each of the three photos | One stamp for the set |
+| "Partnership, ongoing" | State the engagement as it is: finished, six months |
+| "Planned 3.5 months, took seven" | Never compare the planned length with the real one |
+| Old-design detail inside decision cards | Decisions talk about the new design only |
+| Arrows on items that are not links | Arrows and CTA language only on things you can click |
+
+Before adding anything, ask: does the reader need this to follow the story, or does it only prove we were thorough? If it is the second, it goes in the source document, not on the page.
+
+## 6. Copy: simple, strategic, short
+
+- **Titles:** one idea, about 10 words or fewer, two lines (three at most). Contrast works well: "*X*, not *Y*."
+- **Bodies:** two sentences, about 25 to 45 words. First sentence: the point. Second: the mechanism or the consequence.
+- **Plain words** a business owner would use. Sentence case, American spelling, no em dashes.
+- **Do not repeat a word** between a title and its body.
+- **Facts only.** Leave a visible `[confirm …]` placeholder rather than invent.
+
+The rewrites that set the standard:
+
+| Card | Before | After |
+|---|---|---|
+| Website audit | The first screen sold the author, not the app. *It never said what the app does or linked the book's method to it. Free depended on opening new bank accounts, a condition left in the fine print.* | **The first screen claimed a title, not a clear path.** *It led with being the official app, yet never said what the app does or how it puts the book's method to work. Too many elements and buttons competed at once, so a first visit had no clear place to start.* |
+| App audit, web | Setup followed the system, not the owner. *The steps mirrored how the software was built, the partner bank was an add-on to unlock later, and people finished on a dashboard with no clear next step.* | **A confusing setup in a scattered layout.** *Owners could not tell where they were or what came next. Fields and actions sat all over the screen with no clear order, so every step took more effort than it should.* |
+| App audit, mobile | The app asked a lot before it gave anything back. *An account and business questions came before any plan for the owner's money. Bank features were US only, and moving money was manual.* | **The app asked for a lot before it gave anything back.** *Onboarding ran 15 steps of forms and choices, and nothing marked the moment the plan began. Owners kept filling in screens without seeing what they would get.* |
+| Decision 01 | *The homepage led with "the official app" and four price tiers. The free plan's bank condition sat in fine print. The page answers…* | **We sold the method, not the author.** *We built the homepage on belief before software: prove the method first, then show the product. The page answers a reader's questions in order, the problem, proof, the product, then the price, with the free plan in the hero and one clear way to start.* |
+| Decision 02 | We made connecting a bank the main event. *15 steps, with the bank connection offered at step 12, as an option…* | **We designed for one goal: activation.** *Onboarding and every flow after it guide the owner toward one moment, their first allocation. One question shows a personal plan in real dollars, then four steps lead to connecting a bank and running a first income split.* |
+| Decision 03 | We answered what matters: "is this working?". *The app opened on an AI chat, and the jar graphics could fill to 520%…* | **We answered what matters: "Is the Profit First method working?"** *Home opens on the income waiting to be split, the date of the next split and the owner's score, all in plain words. At a glance, owners see whether the method is working and what to do next.* |
+
+What changed each time: audit copy names a strategic mistake instead of listing defects, and decision copy explains the new design's strategy instead of the old design's flaws.
+
+## 7. Brand alignment checklist
+
+- Aeonik for headings, Manrope for body, Besley for eyebrows, labels, numerals, stats and quotes.
+- Every section heading has a Besley eyebrow with the 2px Sky underline.
+- Icons are Phosphor Light only: 32px on their own, 24px beside text, 20px for link arrows. No hand-drawn icons.
+- Step markers are rings with Besley numerals, never filled circles.
+- Arrows, pills and arrow circles only on things you can click.
+- Cards: white, 1px Steel border, radius 8, no shadow. On dark sections: White 12% fill.
+- All text and color from the `UXTeam/…` styles, no loose values.
+
+## 8. Reusing it for another project
+
+1. Write the project's source document first, with its facts, numbers, dates and what must not be published.
+2. Name the one goal and the one metric.
+3. Map the 15 sections above to the project. Drop a section rather than fill it thinly; never add one without a job.
+4. Draft the copy inside the limits in sections 2 and 6, then cut by a fifth.
+5. Pick one visual idea and at most one interaction per section.
+6. Review with `uxteam-creative-review` against this document before handing over.

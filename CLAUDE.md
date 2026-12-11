@@ -14,7 +14,7 @@ When a page has no content file, or you need any fact about UXTeam:
 2. Read `knowledge/uxteam-website-knowledge.txt` for facts taken from the live site (ux.team): company and contact details, services, clients, success stories, testimonials, FAQs and numbers.
 3. Only use numbers listed as safe in its section 10, never copy anything from its section 12, and leave visible `[confirm …]` placeholders instead of inventing facts.
 
-For the Profit First App case study, the full project source is `knowledge/profit-first-case-study-source.md`; never publish its **[Internal]** lines.
+For any case study, follow [docs/CASE-STUDY-REFERENCE.md](docs/CASE-STUDY-REFERENCE.md): the approved Profit First case study is the example for storytelling, the balance of visuals and copy, content load and copy style. For the Profit First App case study, the full project source is `knowledge/profit-first-case-study-source.md`; never publish its **[Internal]** lines.
 
 House style for copy: sentence case, American spelling, no em dashes, main CTA "Book a Discovery Call".
 

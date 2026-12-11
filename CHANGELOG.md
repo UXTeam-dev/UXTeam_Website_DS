@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.89
+
+- New `docs/CASE-STUDY-REFERENCE.md`: the approved Profit First case study (Figma page "Final", frame 298:1690) is now the example every case study follows. It records the story order, each section measured (job, background, words, visuals), the proportions to copy (about 1,650 words over about 27,300px, no section over about 240 words, no paragraph over about 45), the storytelling rules, the balance of visuals and copy, the content cuts and the rule each became, copy limits with the before and after rewrites, a brand checklist and steps to reuse it. Linked from CLAUDE.md, the case study playbook, the uxteam-page-strategy and uxteam-creative-review skills and the Figma map. Figma: a note above the frame (366:2) points to the doc.
+
 ## 2.2.88
 
 - Figma, Three decisions, decision 03 (Final 298:2011, v9 195:399, v10 290:324 and 290:325): now about the current design. Title "We answered what matters: "Is the Profit First method working?"" Body "Home opens on the income waiting to be split, the date of the next split and the owner's score, all in plain words. At a glance, owners see whether the method is working and what to do next." The story doc's decision 03 and story arc line match.
