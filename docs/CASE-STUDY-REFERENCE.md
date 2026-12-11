@@ -152,3 +152,13 @@ VORO and Qwary v1 were each about 2,750 words at the same height as Profit First
 - **Never say "chapter".** Label work sections by stage or by process step.
 - **One visual idea per subsection.** A cluster of small cards under a big visual is cut first.
 - **Count words before handing over:** about 1,700 to 1,900 words, no section over about 240, no paragraph over about 45.
+
+## 10. Tell it as consultants, not only designers (Dec 11, 2026)
+
+From the Cupshe v2 review: UXTeam wants case studies to show how we think and decide, not only what we drew.
+
+- **Question the brief on the page.** State what the client asked for, then what the research showed the real problem was.
+- **Give strategy its own space.** A positioning shift (From → To, four rows at most) and, where there is one, a roadmap: each recommendation with what it means, the metric it moves and an honest status (designed, strategy only, planned).
+- **Number the work as decisions.** "Decision 01 · The menu", titled as the choice made, with the reasoning or the trade-off (what we tested, what we left out, what we chose over what). Decisions still describe the new design only.
+- **Frame the design system as a handover** the client's team owns.
+- **Tie the results back to the strategy:** each result card measures one recommendation.
