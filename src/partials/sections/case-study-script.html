@@ -1,0 +1,249 @@
+<!--
+  Script for the case study page (src/pages/case-study-profit-first.html).
+  Put it once, at the end of the page, inside the page wrapper. It only runs
+  inside .uxt-study and only adds motion: without it every section reads in
+  full. With prefers-reduced-motion it shows everything at once, and full page
+  frames scroll by hand instead of on their own.
+    1. Reveals: blocks rise in as they come into view (.uxt-study-reveal,
+       .uxt-study-stagger for children one by one, data-study-in to switch
+       on a block's own animation without fading it).
+    2. Sequences: data-study-seq="selector" data-study-step="0.1" gives
+       those elements growing delays (bars, pins, medals, phones).
+    3. Count ups: data-study-count counts the last number in the text up
+       (or down from data-study-from) when it comes into view.
+    4. Scroll progress: data-study-progress sets --uxt-study-p (0 to 1)
+       as the element passes through the screen (hero tilt, photo
+       parallax, the turning stamp, floating phones).
+    5. Full page frames: data-study-scroll on a .uxt-study-screen whose
+       image is taller than the frame scrolls to the bottom on hover or
+       keyboard focus, and back up on leave. Tap toggles it on touch.
+    6. Hero title: data-study-words lets the words rise one by one.
+    7. Habit loop: data-study-loop lights one step at a time while on
+       screen; hovering a step holds it.
+    8. Flip cards: .uxt-study-flip buttons toggle aria-pressed.
+    9. Looping animations pause while their block is off screen.
+  Needs developer review before it goes live (LLM.md 4.6).
+-->
+<script>
+(function () {
+  var page = document.querySelector('.uxt-study');
+  if (!page || page.getAttribute('data-study-on')) return;
+  page.setAttribute('data-study-on', '1');
+
+  var mq = function (q) { return !!(window.matchMedia && window.matchMedia(q).matches); };
+  var reduce = mq('(prefers-reduced-motion: reduce)');
+  var touch = mq('(hover: none)');
+  var canObserve = 'IntersectionObserver' in window;
+  var animate = canObserve && !reduce;
+  var all = function (sel, root) { return [].slice.call((root || page).querySelectorAll(sel)); };
+  var delay = function (el, s) { el.style.setProperty('--uxt-study-delay', s.toFixed(2) + 's'); };
+
+  /* ---------- 2. Sequences ---------- */
+  all('.uxt-study-stagger').forEach(function (el) {
+    [].slice.call(el.children).forEach(function (c, i) { delay(c, i * 0.09); });
+  });
+  all('[data-study-seq]').forEach(function (el) {
+    var step = parseFloat(el.getAttribute('data-study-step')) || 0.1;
+    all(el.getAttribute('data-study-seq'), el).forEach(function (c, i) { delay(c, i * step); });
+  });
+
+  /* ---------- 6. Hero title, word by word ---------- */
+  var title = page.querySelector('[data-study-words]');
+  if (title && animate) {
+    var words = title.textContent.trim().split(/\s+/);
+    title.setAttribute('aria-label', words.join(' '));
+    title.textContent = '';
+    words.forEach(function (w, i) {
+      var s = document.createElement('span');
+      s.className = 'uxt-study-word';
+      s.setAttribute('aria-hidden', 'true');
+      s.textContent = w;
+      delay(s, 0.1 + i * 0.06);
+      title.appendChild(s);
+      if (i < words.length - 1) title.appendChild(document.createTextNode(' '));
+    });
+  }
+
+  /* ---------- 3. Count ups ---------- */
+  var NUM = /^([\s\S]*?)(\d[\d,]*(?:\.\d+)?)(\D*)$/;
+  function parts(el) {
+    var text = el.getAttribute('data-study-text') || el.textContent;
+    el.setAttribute('data-study-text', text);
+    var m = text.match(NUM);
+    if (!m) return null;
+    var dec = (m[2].split('.')[1] || '').length;
+    return { pre: m[1], to: parseFloat(m[2].replace(/,/g, '')), post: m[3], dec: dec, comma: m[2].indexOf(',') > -1,
+      from: parseFloat(el.getAttribute('data-study-from') || '0') };
+  }
+  function fmt(p, v) {
+    var s = v.toFixed(p.dec);
+    if (p.comma) s = s.replace(/\B(?=(\d{3})+(?!\d))/g, ',');
+    return p.pre + s + p.post;
+  }
+  function count(el) {
+    var p = parts(el);
+    if (!p) return;
+    var t0 = null, dur = 1400;
+    function tick(t) {
+      if (!t0) t0 = t;
+      var k = Math.min(1, (t - t0) / dur);
+      var e = 1 - Math.pow(1 - k, 3);
+      el.textContent = fmt(p, p.from + (p.to - p.from) * e);
+      if (k < 1) window.requestAnimationFrame(tick);
+      else el.textContent = el.getAttribute('data-study-text');
+    }
+    window.requestAnimationFrame(tick);
+  }
+  var counts = all('[data-study-count]');
+
+  /* ---------- 1. Reveals ---------- */
+  if (animate) {
+    page.classList.add('is-ready');
+    counts.forEach(function (el) {
+      var p = parts(el);
+      if (p) el.textContent = fmt(p, p.from);
+    });
+    var seen = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        var el = e.target;
+        seen.unobserve(el);
+        if (el.hasAttribute('data-study-count')) { count(el); return; }
+        el.classList.add('is-in');
+        if (el.classList.contains('uxt-study-stagger')) {
+          window.setTimeout(function () {
+            [].slice.call(el.children).forEach(function (c) { c.style.removeProperty('--uxt-study-delay'); });
+          }, 1800);
+        }
+      });
+    }, { rootMargin: '0px 0px -12% 0px', threshold: 0 });
+    all('.uxt-study-reveal, .uxt-study-stagger, [data-study-in], [data-study-count]').forEach(function (el) { seen.observe(el); });
+  }
+
+  /* ---------- 4. Scroll progress ---------- */
+  var tracked = all('[data-study-progress]');
+  var ticking = false;
+  function progress() {
+    ticking = false;
+    var vh = window.innerHeight || document.documentElement.clientHeight;
+    tracked.forEach(function (el) {
+      var r = el.getBoundingClientRect();
+      if (r.bottom < -200 || r.top > vh + 200) return;
+      var p = (vh - r.top) / (vh + r.height);
+      el.style.setProperty('--uxt-study-p', Math.max(0, Math.min(1, p)).toFixed(4));
+    });
+  }
+  if (tracked.length && !reduce) {
+    window.addEventListener('scroll', function () {
+      if (!ticking) { ticking = true; window.requestAnimationFrame(progress); }
+    }, { passive: true });
+    window.addEventListener('resize', progress);
+    progress();
+  }
+
+  /* ---------- 5. Full page frames ---------- */
+  var SPEED = 520; /* pixels a second while scrolling down */
+  var ARROW = '<svg width="14" height="14" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"><path d="M128 40v168M64 144l64 64 64-64"/></svg>';
+  var frames = [];
+  all('[data-study-scroll]').forEach(function (frame) {
+    var img = frame.querySelector('img');
+    if (!img) return;
+    var state = { on: false, hint: null };
+    function dist() {
+      return Math.max(0, img.getBoundingClientRect().height - frame.getBoundingClientRect().height);
+    }
+    function go() {
+      var d = dist();
+      if (d < 24 || reduce) return;
+      state.on = true;
+      frame.style.setProperty('--uxt-study-time', Math.min(9, Math.max(1.4, d / SPEED)).toFixed(2) + 's');
+      img.style.transform = 'translateY(' + (-d).toFixed(1) + 'px)';
+      frame.classList.add('is-scrolling');
+    }
+    function back() {
+      if (!state.on) return;
+      state.on = false;
+      frame.style.setProperty('--uxt-study-time', Math.min(1.1, Math.max(0.5, dist() / 3000)).toFixed(2) + 's');
+      img.style.transform = '';
+      frame.classList.remove('is-scrolling');
+    }
+    function check() {
+      var ok = dist() >= 24;
+      frame.classList.toggle('is-scrollable', ok);
+      if (!ok) { back(); return; }
+      if (state.hint) return;
+      state.hint = document.createElement('span');
+      state.hint.className = 'uxt-study-hint';
+      state.hint.setAttribute('aria-hidden', 'true');
+      if (frame.offsetWidth >= 380) state.hint.innerHTML = ARROW + '<span>' + (touch ? 'Tap to scroll' : 'Hover to scroll') + '</span>';
+      else { state.hint.innerHTML = ARROW; state.hint.className += ' uxt-study-hint-icon'; }
+      frame.appendChild(state.hint);
+      if (img.alt) {
+        frame.tabIndex = 0;
+        frame.setAttribute('role', 'group');
+        frame.setAttribute('aria-label', img.alt + (reduce ? '. Scroll inside to see it all.' : '. Focus to scroll through it.'));
+      }
+    }
+    frame.addEventListener('pointerenter', function (e) { if (e.pointerType === 'mouse') go(); });
+    frame.addEventListener('pointerleave', function (e) { if (e.pointerType === 'mouse') back(); });
+    frame.addEventListener('pointerup', function (e) {
+      if (e.pointerType !== 'mouse') { if (state.on) back(); else go(); }
+    });
+    frame.addEventListener('focus', function () { if (frame.matches(':focus-visible')) go(); });
+    frame.addEventListener('blur', back);
+    frame.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') back();
+      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); if (state.on) back(); else go(); }
+    });
+    if (!img.complete) img.addEventListener('load', check);
+    frames.push(check);
+    check();
+  });
+  var resizeTimer = null;
+  window.addEventListener('resize', function () {
+    window.clearTimeout(resizeTimer);
+    resizeTimer = window.setTimeout(function () { frames.forEach(function (f) { f(); }); }, 200);
+  });
+
+  /* ---------- 7. Habit loop ---------- */
+  all('[data-study-loop]').forEach(function (loop) {
+    var steps = all('.uxt-study-loop-step', loop);
+    var at = 0, timer = null, hold = false;
+    function set(n) {
+      at = n;
+      steps.forEach(function (s, k) { s.classList.toggle('is-active', k === n); });
+    }
+    function start() {
+      if (timer || reduce) return;
+      loop.classList.add('is-cycling');
+      set(at);
+      timer = window.setInterval(function () { if (!hold) set((at + 1) % steps.length); }, 2200);
+    }
+    function stop() { window.clearInterval(timer); timer = null; }
+    steps.forEach(function (s, k) {
+      s.addEventListener('pointerenter', function () { hold = true; loop.classList.add('is-cycling'); set(k); });
+      s.addEventListener('pointerleave', function () { hold = false; });
+    });
+    if (canObserve) {
+      new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) { if (e.isIntersecting) start(); else stop(); });
+      }, { threshold: 0.35 }).observe(loop);
+    }
+  });
+
+  /* ---------- 8. Flip cards ---------- */
+  all('.uxt-study-flip').forEach(function (b) {
+    b.addEventListener('click', function () {
+      b.setAttribute('aria-pressed', b.getAttribute('aria-pressed') === 'true' ? 'false' : 'true');
+    });
+  });
+
+  /* ---------- 9. Pause loops off screen ---------- */
+  if (canObserve && !reduce) {
+    var loops = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) { e.target.classList.toggle('is-paused', !e.isIntersecting); });
+    });
+    all('.uxt-study-found, .uxt-study-map, .uxt-study-pillar-visual, .uxt-study-ai').forEach(function (el) { loops.observe(el); });
+  }
+})();
+</script>

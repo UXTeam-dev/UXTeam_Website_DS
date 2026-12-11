@@ -2,6 +2,16 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.1.14 · 11 Dec 2026
+
+New page: the Profit First App case study, `src/pages/case-study-profit-first.html` (Figma "Case Studies", frame "Design A · v9 simple" 298:1690), with PART Z (`src/css/parts/part-z-case-study.css`, scope `.uxt-study`) and a new script, `src/partials/sections/case-study-script.html`.
+- All 15 Figma sections, same copy and order: hero, project overview, owners at work, what we found, approach, website audit, app audit, three decisions, the redesigned website, web and mobile apps, gamification, design system, how we worked, results, in their words. The Figma header bar is the global header and is left out.
+- Frames that scroll: every browser, phone and document frame whose screen is taller than the frame scrolls to the bottom of the full page on hover or keyboard focus and back on leave; tap toggles it on touch. A "Hover to scroll" chip and a progress line on the right edge show it. With reduced motion the frame scrolls by hand instead.
+- Motion: words of the title rise in; the hero plate tilts flat as it scrolls in, with the browser and phone at different speeds; photos drift inside their frames and the persona stamp turns with the scroll; numbers count up (15 → 4 counts down); dot meters drain to the real value; rules, funnel bars, timeline bars and spacing bars draw in; the positioning map's pins pop in and the path draws to the target; the nested circles grow in order with their leaders; the old onboarding screens fan out one by one; medals turn in and light up along the stage track; the habit loop lights one step at a time (hover holds a step); the "Why it works" cards flip on hover or tap (buttons with aria-pressed); the AI core breathes and its chips orbit.
+- Everything reads in full without the script; prefers-reduced-motion shows it all at once. Looping animations pause off screen. Layouts collapse at 1024, 999 and 767; phone rows scroll sideways on tablet and mobile.
+- Images: 79 WebP files in `assets/images/case-studies/profit-first/`, to upload as `/wp-content/uploads/2026/12/pf-*.webp`.
+- Docs: COMPONENTS (the script), FIGMA-MAP (the page), OPEN-ITEMS (uploads, script review, quote, link destinations, drafted flip card copy, plate colors, rule exceptions).
+
 ## 2.1.13 · 7 Dec 2026
 
 Careers hero photo strip: the photos no longer use `loading="lazy"` (now `decoding="async"`). In the moving strip the browser did not always notice a lazy photo coming into view, so the last photo showed as a blank grey box. The strip is in the hero, so loading it straight away is also right for speed.

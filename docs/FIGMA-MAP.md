@@ -25,6 +25,7 @@ Where each coded piece comes from in the Figma file **UXTeam Website 2026** (fil
 | `pages/insights.html` | 2102:3047 | not designed | not designed |
 | `pages/insight-content-strategy.html` | 2102:3181 | not designed | not designed |
 | `pages/about.html` | 2516:14841 | not designed | not designed |
+| `src/pages/case-study-profit-first.html` | 298:1690 in the file "Case Studies" (d1Heup6oaDl6XPhdkZYQQg), frame "Design A · v9 simple" | not designed | not designed |
 
 ## Components
 
