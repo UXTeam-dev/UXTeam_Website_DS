@@ -57,9 +57,23 @@
 4. **Keep a human in the loop.** The app asks about pain the camera can't see ("Pain experienced with movement"), explains errors with a way to recapture ("Uh-oh! Something went wrong"), and lets assessors request a review ("Request submitted") [Confirm who reviews].
 5. **A quick scan first, the deep analysis when it matters.** Flash light scans a worker live, names the riskiest body area in plain words, then hands off to a full assessment [Confirm launch status; confirm the "RiskAI" name is not used].
 
+## 4b. Iterations (from the Archive and Flash Screen Design pages)
+
+* **Flash light, six rounds:** Capture V1 (a box around the person, "Human detected"), Capture V2 (a body map and a red glow, "Back joint risk detected"), Flash Screen Version 0 (grayscale camera, blue body map, risk meter, Start assessment), Version 1 (overall, upper and lower body scores on screen), Version 2 (skeleton on the body map), and the final flash screen.
+* **The report, three rounds:** V1 (overall score and a carousel of protocol cards with a silhouette), V2 (an anatomy drawing on every card, plus notes), final (all movements in a grid, each with its icon and score).
+* An app "Version 2" round (protocol, start assessment, members) and Capture V1 and V2 flows also exist in the Archive.
+* [Internal] The report V2 anatomy drawing is a watermarked stock image. Never show it unblurred.
+
+## 4c. Movement system
+
+* 37 numbered movements and 5 protocols (athlete movement protocol, employee job analysis, low back pain, selective functional movement assessment, first responder movement analysis), each with one name and one icon [Confirm the count the AI scores].
+* Icons in three sizes: 60, 48 and 32.
+* Illustrated sequences (start, move, end) on dark: multi-segment flexion and rotation, shoulder rotation and forward flexion (left and right), lunge backward. Range-of-motion moves mark the target angle on the figure (0°, +90°, −45°).
+* Used in the capture grid, the movement list, the demo card and the report cards.
+
 ## 5. Deliverables
 
-Splash and sign-in, forgot password, capture (movements, protocols, choose member, demo cards, recording), reports (list, search, filters, sort, first-time state, assessment details, movement detail), members (list, details, edit, add), settings (units, countdown, log out), AI states (pain, errors, request review), flash light (live scan, session summary), white-label splash, style guide (color, type styles, components), movement icons in three sizes (60, 48, 32), movement illustrations, launch email templates.
+Splash and sign-in, forgot password, capture (movements, protocols, choose member, demo cards, recording), reports (list, search, filters, sort, first-time state, assessment details, movement detail), members (list, details, edit, add), settings (units, countdown, log out), AI states (pain, errors, request review), flash light (live scan, session summary), white-label splash, movement icons in three sizes (60, 48, 32), movement illustrations, launch email templates.
 
 ## 6. Figma sources (read only)
 

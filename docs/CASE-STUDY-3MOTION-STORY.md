@@ -15,23 +15,26 @@ One goal: trust in the AI's read. One loop: capture, understand, act.
 Proof: before and after screens, five AI decisions, the IA, every screen, a product system. No outcome number is approved: results are [X%] placeholders.
 ```
 
-## Sections, IDs and copy (about 1,160 words, height about 21,000px)
+## Sections, IDs and copy (about 1,430 words, height about 24,600px)
 
 | # | Section | ID | Words | Copy and visuals |
 |---|---|---|---|---|
 | 1 | Hero | 455:4 | 63 | *How UXTeam turned 3motionAI into an AI product teams trust.* Sub: one loop, capture, understand, act, and the AI shows its work, plus the approval [Confirm]. Plate: capture, body map, reports, movement detail |
-| 2 | Overview | 455:43 | 119 | AI health tech and sports tech; product strategy, IA, UX audit, mobile app design, design systems. Stats: 210 data points (public, [Confirm]) and 5 AI decisions |
+| 2 | Overview | 455:43 | 120 | AI health tech and sports tech; product strategy, IA, UX audit, mobile app design, illustration and icons. Stats: 210 data points (public, [Confirm]) and 5 AI decisions |
 | 3 | The assessor | 455:90 | 75 | *Five questions every assessor asks*: set up, capture, wait, read, act |
 | 4 | What we found | 455:130 | 72 | *The AI could read a body in seconds. The app made people wait and guess.* Cards: 1 instruction screen; 3 risk levels explained only in a pop-up; [X%] of assessments needed a recapture [Confirm] |
-| 5 | Our process | 455:159 | 71 | *Four steps, product before screens*: Audit, Strategy, Design, Handover |
+| 5 | Our process | 455:159 | 77 | *Four steps, product before screens*: Audit, Strategy, Design (five AI decisions, tested over several rounds), Movement system |
 | 6 | Step 01 · Audit | 455:205 | 150 | *The old app was a set of tools, not a product.* Plate: old Reports, Capture, Members, Settings. Issues: three tabs, no story; a camera with no coach; lab output, not answers. Outputs |
 | 7 | Step 02 · Strategy (Ink) | 455:232 | 99 | *One product: a movement lab in your pocket.* Four From → To rows; IA plate (one loop, four areas). Outputs |
 | 8 | Step 03 · Five AI decisions | 455:265 | 244 | 01 Guide the camera before the AI judges (before and after); 02 Show what the AI sees; 03 Scores that answer "so what?" (before and after); 04 Keep a human in the loop; 05 A quick scan first, the deep analysis when it matters |
-| 9 | Step 03 · The redesign (Ink) | 455:386 | 67 | *Every screen, from first scan to shared report.* Plates: splash and sign-in (with white label), reports, search and filters, first-time user, members, choose a movement and a member, settings. Outputs |
-| 10 | Step 04 · Handover | 455:450 | 58 | *A product system 3motionAI owns.* Plates: color, type styles, components, movement icons, movement illustrations. Outputs include the launch email templates (listed, never shown) |
-| 11 | How we worked | 455:490 | 71 | *Product first, screens second.* July to December [Confirm dates], five rows |
-| 12 | Results | 455:539 | 59 | *What we measure for 3motionAI*: first-try captures [+X%], time to a result [−X%], reports shared [+X%], help requests [−X%] |
-| 13 | In their words | 455:561 | 15 | [Confirm a quote] |
+| 9 | Step 03 · Iterations | 462:102 | 175 | *Rounds of testing before the final design.* 01 Flash light, six rounds: find the person, flag the risk, a body map and a meter, scores on screen, a skeleton overlay, final (one read, one next step). 02 The report, three rounds: V1 a carousel of scores, V2 a body on every card, final all movements in one grid. Outputs |
+| 10 | Step 03 · The redesign (Ink) | 455:386 | 67 | *Every screen, from first scan to shared report.* Plates: splash and sign-in (with white label), reports, search and filters, first-time user, members, choose a movement and a member, settings. Outputs |
+| 11 | Step 04 · Movement system | 455:450 | 146 | *A visual language for every movement the AI measures.* Plates: 37 movement icons and 5 protocols, each named; illustrated sequences (start, move, end, with target angles); one drawing in three sizes (60, 48, 32); in the product (capture grid, demo card). Principles: one name everywhere; start, move, end; angles on the drawing. Outputs |
+| 12 | How we worked | 455:490 | 69 | *Product first, screens second.* July to December [Confirm dates], five rows, the last is the movement system |
+| 13 | Results | 455:539 | 59 | *What we measure for 3motionAI*: first-try captures [+X%], time to a result [−X%], reports shared [+X%], help requests [−X%] |
+| 14 | In their words | 455:561 | 15 | [Confirm a quote] |
+
+UXTeam's notes on v1 (Dec 11, 2026): show the iterations and the final, not only the final; do not show the design system (style guide, color, type, components are gone); show the movement illustration system in detail instead.
 
 ## Why these decisions are AI decisions
 
@@ -39,7 +42,7 @@ An AI product earns trust in small moments: when it asks for good input, when it
 
 ## Images
 
-Exported from the client files (read only), cropped, blurred and composed on transparent plates in the scratchpad, then placed on the `img:` layers. Blurred: every member name and avatar, the real person's name in an old screen, the white-label tenant's logo, the tenant name in settings and member details, and the profile photo in headers. The email templates and phone home screens are not used.
+Exported from the client files (read only), cropped, blurred and composed on transparent plates in the scratchpad, then placed on the `img:` layers. Blurred: every member name and avatar, the real person's name in an old screen, the white-label tenant's logo, the tenant name in settings and member details, and the profile photo in headers. The email templates and phone home screens are not used. In the report V2 iteration, the anatomy drawing on the card is a watermarked stock image, so it is fully blurred and must never be shown unblurred. Iteration screens come from the Archive and Flash Screen Design pages of the app file.
 
 ## [Confirm] before publishing
 

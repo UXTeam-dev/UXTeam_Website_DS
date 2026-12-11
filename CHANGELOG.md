@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.99
+
+- 3motionAI case study (frame 455:3), per UXTeam's notes: new **Step 03 · Iterations** section (462:102) showing the rounds before the final: Flash light in six rounds (find the person, flag the risk, a body map and a meter, scores on screen, a skeleton overlay, final) and the report in three (a carousel, a body on every card, one grid). The design system is gone; Step 04 is now the **movement system** (455:450): 37 named movement icons and 5 protocols, illustrated start, move, end sequences with target angles, one drawing in three sizes, how it shows up in capture and the demo card, and three principles. Process row, services and timeline updated. A watermarked stock drawing in one iteration screen is fully blurred. About 1,430 words. Story and source docs updated.
+
 ## 2.2.98
 
 - Case studies are now structured by process, not by page, per UXTeam's review ("show the process clearly and not pages"). New section 11 in `docs/CASE-STUDY-REFERENCE.md`: after the problem, an Our process row of four steps, then one section per step (Audit, Strategy, Design decisions and The redesign, Handover), each with examples (plates), decisions and an Outputs strip; less copy, more visuals.
