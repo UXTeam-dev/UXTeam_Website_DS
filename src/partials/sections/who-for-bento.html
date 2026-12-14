@@ -1,0 +1,97 @@
+<!--
+  SECTION: Who we design for, as a bento grid. Six kinds of team in tiles
+  of three sizes: one tall featured tile (Deep Navy), two wide tinted
+  tiles and three white tiles. First used on the FinTech and insurance
+  industry page (src/pages/industry-fintech-insurance.html).
+  Use: an industry page, right after the hero, so visitors find their own
+  kind of product before the problem section. Copy the block and change
+  the tiles. Each tile: an icon, the type of team, one sentence on what
+  their customers need, two to four journeys we design, and a "Recent
+  work" line only when there is approved proof for it (BRAND-GUIDE:
+  industries show approved proof only).
+  Keep six tiles in this order: the tall tile is first, the wide tiles
+  are second and sixth.
+  Scope: PART W (src/css/parts/part-w-fintech.css), only inside
+  <div class="uxt-home uxt-fintech"> until a second page needs it
+  (then move the styles to a shared PART, docs/CSS-GUIDE.md 5.4).
+  Tablet: two columns; the tall tile and the marketplaces tile span both.
+  Mobile: one column.
+-->
+  <div class="uxt-full uxt-section uxt-fintech-for">
+    <div class="uxt-container">
+      <!-- @include partials/elements/heading-intro.html sub="Who we design for" title="Built for teams people trust with their&nbsp;money" intro="Insurers, marketplaces, wealth platforms, banks and payment teams. Different products, one question from every customer: can I trust&nbsp;this?" -->
+
+      <ul class="uxt-fintech-for-grid">
+        <li class="uxt-fintech-for-tile uxt-fintech-for-feature">
+          <!-- @icon umbrella size="40" class="uxt-fintech-for-icon" -->
+          <!-- @icon umbrella size="240" class="uxt-fintech-for-mark" -->
+          <h3 class="uxt-h3 uxt-white">Insurers</h3>
+          <p class="uxt-p uxt-white">Life, health and general insurers whose customers need to understand their cover before they buy, and get help fast when they&nbsp;claim.</p>
+          <ul class="uxt-fintech-for-tags" aria-label="Journeys we design for insurers">
+            <li class="uxt-p uxt-p-xs">Quote and buy</li>
+            <li class="uxt-p uxt-p-xs">Policy servicing</li>
+            <li class="uxt-p uxt-p-xs">Claims</li>
+            <li class="uxt-p uxt-p-xs">Agent and advisor tools</li>
+          </ul>
+          <p class="uxt-p uxt-p-xs uxt-white uxt-fintech-for-proof"><span class="uxt-accent uxt-white">Recent work</span> FWD Group, with innovation teams across&nbsp;Asia</p>
+        </li>
+
+        <li class="uxt-fintech-for-tile uxt-fintech-for-wide uxt-fintech-for-sky">
+          <!-- @icon scales size="32" class="uxt-fintech-for-icon" -->
+          <h3 class="uxt-h3-sm">Insurance and investment marketplaces</h3>
+          <p class="uxt-p uxt-p-sm">Comparison platforms where people weigh many providers and need the real difference made&nbsp;plain.</p>
+          <ul class="uxt-fintech-for-tags" aria-label="Journeys we design for marketplaces">
+            <li class="uxt-p uxt-p-xs">Compare</li>
+            <li class="uxt-p uxt-p-xs">Quote</li>
+            <li class="uxt-p uxt-p-xs">Lead handoff</li>
+          </ul>
+          <p class="uxt-p uxt-p-xs uxt-fintech-for-proof"><span class="uxt-accent">Recent work</span> InsuranceMarket.ae and InvestmentMarket.ae, Alfred&nbsp;Holdings</p>
+        </li>
+
+        <li class="uxt-fintech-for-tile">
+          <!-- @icon chart-line-up size="32" class="uxt-fintech-for-icon" -->
+          <h3 class="uxt-h3-sm">Wealth and investment platforms</h3>
+          <p class="uxt-p uxt-p-sm">Apps and portals where risk, fees and performance have to make sense at a&nbsp;glance.</p>
+          <ul class="uxt-fintech-for-tags" aria-label="Journeys we design for wealth platforms">
+            <li class="uxt-p uxt-p-xs">Onboarding</li>
+            <li class="uxt-p uxt-p-xs">Portfolio dashboards</li>
+            <li class="uxt-p uxt-p-xs">Statements</li>
+          </ul>
+        </li>
+
+        <li class="uxt-fintech-for-tile">
+          <!-- @icon bank size="32" class="uxt-fintech-for-icon" -->
+          <h3 class="uxt-h3-sm">Banks and lenders</h3>
+          <p class="uxt-p uxt-p-sm">Account opening, identity checks and loan applications that people finish in one&nbsp;sitting.</p>
+          <ul class="uxt-fintech-for-tags" aria-label="Journeys we design for banks and lenders">
+            <li class="uxt-p uxt-p-xs">Account opening</li>
+            <li class="uxt-p uxt-p-xs">Applications</li>
+            <li class="uxt-p uxt-p-xs">Self-service</li>
+          </ul>
+        </li>
+
+        <li class="uxt-fintech-for-tile">
+          <!-- @icon wallet size="32" class="uxt-fintech-for-icon" -->
+          <h3 class="uxt-h3-sm">Payments and wallets</h3>
+          <p class="uxt-p uxt-p-sm">Checkouts, transfers and wallets where every fee and status shows before people&nbsp;commit.</p>
+          <ul class="uxt-fintech-for-tags" aria-label="Journeys we design for payments and wallets">
+            <li class="uxt-p uxt-p-xs">Checkout</li>
+            <li class="uxt-p uxt-p-xs">Transfers</li>
+            <li class="uxt-p uxt-p-xs">Disputes</li>
+          </ul>
+        </li>
+
+        <li class="uxt-fintech-for-tile uxt-fintech-for-wide uxt-fintech-for-peach">
+          <!-- @icon rocket-launch size="32" class="uxt-fintech-for-icon" -->
+          <h3 class="uxt-h3-sm">InsurTech and FinTech startups</h3>
+          <p class="uxt-p uxt-p-sm">Lean teams that need product design, a design system and an investor story, without hiring a full design&nbsp;team.</p>
+          <ul class="uxt-fintech-for-tags" aria-label="What we design for startups">
+            <li class="uxt-p uxt-p-xs">First product</li>
+            <li class="uxt-p uxt-p-xs">Design system</li>
+            <li class="uxt-p uxt-p-xs">Pitch decks</li>
+          </ul>
+          <p class="uxt-p uxt-p-xs uxt-fintech-for-proof"><span class="uxt-accent">Recent work</span> Enoviq, an InsurTech company in&nbsp;Singapore</p>
+        </li>
+      </ul>
+    </div>
+  </div>

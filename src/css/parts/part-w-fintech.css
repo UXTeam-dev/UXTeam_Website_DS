@@ -5,13 +5,15 @@
    HTML: src/pages/industry-fintech-insurance.html, wrapped in
          <div class="uxt-home uxt-fintech">
          Section partials: src/partials/sections/hero-split.html,
-         journey-strip.html, results-glance.html, trust-check.html,
+         who-for-bento.html, journey-strip.html, results-glance.html, trust-check.html,
          why-grid.html, lets-talk.html
    Scope: .uxt-fintech
    Reuses the homepage styles (Part C) for the services band, the outcome
    cards, process and FAQ. This part adds:
      1. Split hero (3440:13830): copy left, project thumbnails right,
         fading into the page. Hero variation 2; no logo strip.
+     1b. Who we design for: six kinds of team in a bento grid (one tall
+        Deep Navy tile, two wide tinted tiles, three white tiles).
      2. Journey strip: five stages of a customer journey on a dashed path.
      3. Results at a glance (3463:31852): client quote, then three numbers
         on a Sky to Peach strip.
@@ -39,6 +41,7 @@
 }
 
 /* Section header to content: 56 to 64 (LLM.md 9.3) */
+.uxt-fintech .uxt-fintech-for .uxt-heading,
 .uxt-fintech .uxt-fintech-journey-section .uxt-heading,
 .uxt-fintech .uxt-fintech-trust .uxt-heading,
 .uxt-fintech .uxt-fintech-why .uxt-heading,
@@ -132,6 +135,146 @@
 .uxt-fintech .uxt-fintech-thumb-a { height: 400px; }
 .uxt-fintech .uxt-fintech-thumb-b { height: 295px; }
 .uxt-fintech .uxt-fintech-thumb-d { height: 357px; }
+
+/* ---------- 1b. Who we design for (bento grid) ----------
+   Desktop: three columns, three rows.
+     [ Insurers  ][ Marketplaces (wide)   ]
+     [ (tall)    ][ Wealth   ][ Banks     ]
+     [ Payments  ][ Startups (wide)       ]                        */
+.uxt-fintech .uxt-fintech-for-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+    margin: 0 !important;
+    padding: 0 !important;
+    list-style: none;
+}
+
+.uxt-fintech .uxt-fintech-for-tile {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+    margin: 0 !important;
+    padding: 32px !important;
+    border: 1px solid rgba(111, 118, 128, 0.35);
+    border-radius: 8px;
+    background: #fff;
+}
+
+.uxt-fintech .uxt-fintech-for-feature {
+    position: relative;
+    overflow: hidden;
+    grid-row: span 2;
+    gap: 18px;
+    padding: 40px !important;
+    border-color: transparent;
+    background: linear-gradient(160deg, #0d1315 0%, #0a1b33 55%, #5c6d85 140%);
+}
+
+.uxt-fintech .uxt-fintech-for-wide {
+    grid-column: span 2;
+}
+
+.uxt-fintech .uxt-fintech-for-sky {
+    border-color: transparent;
+    background: linear-gradient(120deg, rgba(169, 251, 255, 0.45) 0%, rgba(165, 236, 255, 0.12) 100%);
+}
+
+.uxt-fintech .uxt-fintech-for-peach {
+    border-color: transparent;
+    background: linear-gradient(120deg, rgba(254, 223, 186, 0.6) 0%, rgba(254, 223, 186, 0.15) 100%);
+}
+
+.uxt-fintech .uxt-fintech-for-icon {
+    flex-shrink: 0;
+    margin-bottom: 6px;
+    color: var(--uxt-color-navy);
+}
+
+.uxt-fintech .uxt-fintech-for-feature .uxt-fintech-for-icon {
+    color: #a5ecff;
+}
+
+/* Large faint umbrella filling the open space of the tall tile
+   (decorative, hidden from screen readers) */
+.uxt-fintech .uxt-fintech-for-mark {
+    position: absolute;
+    right: -36px;
+    bottom: 92px;
+    color: #a5ecff;
+    opacity: 0.1;
+    pointer-events: none;
+}
+
+.uxt-fintech .uxt-fintech-for-feature > :not(.uxt-fintech-for-mark) {
+    position: relative;
+}
+
+.uxt-fintech .uxt-fintech-for-tile .uxt-h3,
+.uxt-fintech .uxt-fintech-for-tile .uxt-h3-sm,
+.uxt-fintech .uxt-fintech-for-tile .uxt-p {
+    margin: 0 !important;
+}
+
+.uxt-fintech .uxt-fintech-for-tile .uxt-p-sm {
+    max-width: 560px;
+    color: rgba(8, 18, 25, 0.78) !important;
+}
+
+.uxt-fintech .uxt-fintech-for-feature > .uxt-p {
+    color: rgba(255, 255, 255, 0.85) !important;
+}
+
+/* Journeys we design, as outlined tags */
+.uxt-fintech .uxt-fintech-for-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 4px 0 0 !important;
+    padding: 0 !important;
+    list-style: none;
+}
+
+.uxt-fintech .uxt-fintech-for-tags > li {
+    margin: 0 !important;
+    padding: 5px 12px !important;
+    border: 1px solid rgba(111, 118, 128, 0.45);
+    border-radius: 100px;
+    color: var(--uxt-color-body);
+    line-height: 1.4 !important;
+}
+
+.uxt-fintech .uxt-fintech-for-feature .uxt-fintech-for-tags > li {
+    border-color: rgba(255, 255, 255, 0.35);
+    color: #fff !important;
+}
+
+/* Proof line, pinned to the foot of the tile */
+.uxt-fintech .uxt-fintech-for-tile .uxt-fintech-for-proof {
+    align-self: stretch;
+    margin-top: auto !important;
+    padding-top: 18px;
+    border-top: 1px solid rgba(111, 118, 128, 0.35);
+}
+
+.uxt-fintech .uxt-fintech-for-tags + .uxt-fintech-for-proof {
+    margin-top: auto !important;
+}
+
+.uxt-fintech .uxt-fintech-for-proof .uxt-accent {
+    display: block;
+    margin-bottom: 4px;
+}
+
+.uxt-fintech .uxt-fintech-for-feature .uxt-fintech-for-proof {
+    border-top-color: rgba(255, 255, 255, 0.25);
+}
+
+/* The proof line needs space above it when the tile is short */
+.uxt-fintech .uxt-fintech-for-tile .uxt-fintech-for-tags {
+    margin-bottom: 10px !important;
+}
 
 /* ---------- 2. Journey strip ---------- */
 .uxt-fintech .uxt-fintech-journey {
@@ -724,11 +867,33 @@
 
 /* ---------- Tablet ---------- */
 @media (max-width: 999px) {
+    .uxt-fintech .uxt-fintech-for .uxt-heading,
     .uxt-fintech .uxt-fintech-journey-section .uxt-heading,
     .uxt-fintech .uxt-fintech-trust .uxt-heading,
     .uxt-fintech .uxt-fintech-why .uxt-heading,
     .uxt-fintech .uxt-fintech-cases .uxt-heading {
         margin-bottom: 48px;
+    }
+
+    /* Who we design for: two columns. The tall tile and the first wide
+       tile span both; the startups tile pairs with payments. */
+    .uxt-fintech .uxt-fintech-for-feature,
+    .uxt-fintech .uxt-fintech-for-sky {
+        grid-column: 1 / -1;
+        grid-row: auto;
+    }
+
+    .uxt-fintech .uxt-fintech-for-peach {
+        grid-column: auto;
+    }
+
+    .uxt-fintech .uxt-fintech-for-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+    .uxt-fintech .uxt-fintech-for-mark {
+        display: none;
     }
 
     /* Hero: copy first, a shorter strip of thumbnails below */
@@ -873,12 +1038,24 @@
 
 /* ---------- Mobile ---------- */
 @media (max-width: 767px) {
+    .uxt-fintech .uxt-fintech-for .uxt-heading,
     .uxt-fintech .uxt-fintech-journey-section .uxt-heading,
     .uxt-fintech .uxt-fintech-trust .uxt-heading,
     .uxt-fintech .uxt-fintech-why .uxt-heading,
     .uxt-fintech .uxt-fintech-cases .uxt-heading,
     .uxt-fintech .uxt-fintech-talk .uxt-heading {
         margin-bottom: 40px;
+    }
+
+    /* Who we design for: one column */
+    .uxt-fintech .uxt-fintech-for-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .uxt-fintech .uxt-fintech-for-tile,
+    .uxt-fintech .uxt-fintech-for-feature {
+        padding: 28px 24px !important;
     }
 
     .uxt-fintech .uxt-fintech-hero .uxt-h1 {

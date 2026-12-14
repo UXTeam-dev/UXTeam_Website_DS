@@ -2,6 +2,14 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.2 · 14 Dec 2026
+
+FinTech and insurance page: new Who we design for section after the hero (`who-for-bento.html`, PART W), a bento grid the site has not used before.
+- Six tiles: Insurers (tall, Deep Navy), Insurance and investment marketplaces (wide, Sky tint), Wealth and investment platforms, Banks and lenders, Payments and wallets, InsurTech and FinTech startups (wide, Peach tint). Each has an icon, one line, the journeys we design as tags, and a "Recent work" line only where proof is approved (FWD Group, Alfred Holdings, Enoviq).
+- Tablet: two columns. Mobile: one column.
+- Story order is now claim > recognition (who we design for) > tension (where trust breaks) > proof and the rest as before.
+- Docs: COMPONENTS, OPEN-ITEMS (confirm the segments), FIGMA-MAP.
+
 ## 2.2.1 · 14 Dec 2026
 
 FinTech and insurance page restructured to the B2B, SaaS and AI frame (Figma 3440:13000):

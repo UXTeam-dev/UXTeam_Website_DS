@@ -63,7 +63,8 @@
     "PART C",
     "PART M",
     "PART R",
-    "PART V (new)"
+    "PART V (new)",
+    "PART W (new)"
    ],
    "scope": "global",
    "scopes": [],
@@ -81,7 +82,8 @@
     "partials/sections/outcomes.html",
     "partials/sections/process.html",
     "partials/sections/services.html",
-    "partials/sections/stories.html"
+    "partials/sections/stories.html",
+    "partials/sections/who-for-bento.html"
    ]
   },
   "uxt-h3-sm": {
@@ -107,6 +109,7 @@
     "partials/sections/insights.html",
     "partials/sections/journey-strip.html",
     "partials/sections/trust-check.html",
+    "partials/sections/who-for-bento.html",
     "partials/sections/why-grid.html",
     "partials/sections/why.html"
    ]
@@ -151,6 +154,7 @@
     "partials/sections/results-glance.html",
     "partials/sections/services.html",
     "partials/sections/trust-check.html",
+    "partials/sections/who-for-bento.html",
     "partials/sections/why-grid.html",
     "partials/sections/why.html",
     "starters/page.html"
@@ -204,6 +208,7 @@
     "partials/sections/results-glance.html",
     "partials/sections/stories.html",
     "partials/sections/trust-check.html",
+    "partials/sections/who-for-bento.html",
     "partials/sections/why-grid.html"
    ]
   },
@@ -287,7 +292,8 @@
   "uxt-p-sm": {
    "kind": "styled",
    "sources": [
-    "PART B"
+    "PART B",
+    "PART W (new)"
    ],
    "scope": "global",
    "scopes": [],
@@ -306,6 +312,7 @@
     "partials/sections/lets-talk.html",
     "partials/sections/logos.html",
     "partials/sections/results-glance.html",
+    "partials/sections/who-for-bento.html",
     "partials/sections/why-grid.html"
    ]
   },
@@ -325,7 +332,8 @@
     "partials/sections/hero-split.html",
     "partials/sections/lets-talk.html",
     "partials/sections/results-glance.html",
-    "partials/sections/trust-check.html"
+    "partials/sections/trust-check.html",
+    "partials/sections/who-for-bento.html"
    ]
   },
   "underline-sky-blue": {
@@ -394,6 +402,7 @@
     "partials/sections/outcomes.html",
     "partials/sections/services.html",
     "partials/sections/stories.html",
+    "partials/sections/who-for-bento.html",
     "starters/page.html"
    ]
   },
@@ -438,6 +447,7 @@
     "partials/sections/services.html",
     "partials/sections/stories.html",
     "partials/sections/trust-check.html",
+    "partials/sections/who-for-bento.html",
     "partials/sections/why-grid.html",
     "partials/sections/why.html",
     "starters/page.html"
@@ -494,6 +504,7 @@
     "partials/sections/services.html",
     "partials/sections/stories.html",
     "partials/sections/trust-check.html",
+    "partials/sections/who-for-bento.html",
     "partials/sections/why-grid.html",
     "partials/sections/why.html",
     "starters/page.html"
@@ -539,6 +550,7 @@
     "partials/sections/services.html",
     "partials/sections/stories.html",
     "partials/sections/trust-check.html",
+    "partials/sections/who-for-bento.html",
     "partials/sections/why-grid.html",
     "partials/sections/why.html",
     "starters/page.html"
@@ -4551,6 +4563,20 @@
     "pages/industry-fintech-insurance.html"
    ]
   },
+  "uxt-fintech-for": {
+   "kind": "styled",
+   "sources": [
+    "PART W (new)"
+   ],
+   "scope": ".uxt-fintech",
+   "scopes": [
+    ".uxt-fintech"
+   ],
+   "example": ".uxt-fintech .uxt-fintech-for .uxt-heading",
+   "usedIn": [
+    "partials/sections/who-for-bento.html"
+   ]
+  },
   "uxt-fintech-journey-section": {
    "kind": "styled",
    "sources": [
@@ -4731,6 +4757,142 @@
    "example": ".uxt-fintech .uxt-fintech-thumb-d",
    "usedIn": [
     "partials/sections/hero-split.html"
+   ]
+  },
+  "uxt-fintech-for-grid": {
+   "kind": "styled",
+   "sources": [
+    "PART W (new)"
+   ],
+   "scope": ".uxt-fintech",
+   "scopes": [
+    ".uxt-fintech"
+   ],
+   "example": ".uxt-fintech .uxt-fintech-for-grid",
+   "usedIn": [
+    "partials/sections/who-for-bento.html"
+   ]
+  },
+  "uxt-fintech-for-tile": {
+   "kind": "styled",
+   "sources": [
+    "PART W (new)"
+   ],
+   "scope": ".uxt-fintech",
+   "scopes": [
+    ".uxt-fintech"
+   ],
+   "example": ".uxt-fintech .uxt-fintech-for-tile",
+   "usedIn": [
+    "partials/sections/who-for-bento.html"
+   ]
+  },
+  "uxt-fintech-for-feature": {
+   "kind": "styled",
+   "sources": [
+    "PART W (new)"
+   ],
+   "scope": ".uxt-fintech",
+   "scopes": [
+    ".uxt-fintech"
+   ],
+   "example": ".uxt-fintech .uxt-fintech-for-feature",
+   "usedIn": [
+    "partials/sections/who-for-bento.html"
+   ]
+  },
+  "uxt-fintech-for-wide": {
+   "kind": "styled",
+   "sources": [
+    "PART W (new)"
+   ],
+   "scope": ".uxt-fintech",
+   "scopes": [
+    ".uxt-fintech"
+   ],
+   "example": ".uxt-fintech .uxt-fintech-for-wide",
+   "usedIn": [
+    "partials/sections/who-for-bento.html"
+   ]
+  },
+  "uxt-fintech-for-sky": {
+   "kind": "styled",
+   "sources": [
+    "PART W (new)"
+   ],
+   "scope": ".uxt-fintech",
+   "scopes": [
+    ".uxt-fintech"
+   ],
+   "example": ".uxt-fintech .uxt-fintech-for-sky",
+   "usedIn": [
+    "partials/sections/who-for-bento.html"
+   ]
+  },
+  "uxt-fintech-for-peach": {
+   "kind": "styled",
+   "sources": [
+    "PART W (new)"
+   ],
+   "scope": ".uxt-fintech",
+   "scopes": [
+    ".uxt-fintech"
+   ],
+   "example": ".uxt-fintech .uxt-fintech-for-peach",
+   "usedIn": [
+    "partials/sections/who-for-bento.html"
+   ]
+  },
+  "uxt-fintech-for-icon": {
+   "kind": "styled",
+   "sources": [
+    "PART W (new)"
+   ],
+   "scope": ".uxt-fintech",
+   "scopes": [
+    ".uxt-fintech"
+   ],
+   "example": ".uxt-fintech .uxt-fintech-for-icon",
+   "usedIn": []
+  },
+  "uxt-fintech-for-mark": {
+   "kind": "styled",
+   "sources": [
+    "PART W (new)"
+   ],
+   "scope": ".uxt-fintech",
+   "scopes": [
+    ".uxt-fintech"
+   ],
+   "example": ".uxt-fintech .uxt-fintech-for-mark",
+   "usedIn": []
+  },
+  "uxt-fintech-for-tags": {
+   "kind": "styled",
+   "sources": [
+    "PART W (new)"
+   ],
+   "scope": ".uxt-fintech",
+   "scopes": [
+    ".uxt-fintech"
+   ],
+   "example": ".uxt-fintech .uxt-fintech-for-tags",
+   "usedIn": [
+    "partials/sections/who-for-bento.html"
+   ]
+  },
+  "uxt-fintech-for-proof": {
+   "kind": "styled",
+   "sources": [
+    "PART W (new)"
+   ],
+   "scope": ".uxt-fintech",
+   "scopes": [
+    ".uxt-fintech"
+   ],
+   "example": ".uxt-fintech .uxt-fintech-for-tile .uxt-fintech-for-proof",
+   "usedIn": [
+    "partials/sections/who-for-bento.html"
    ]
   },
   "uxt-fintech-journey": {

@@ -32,6 +32,7 @@ Things that are placeholders, pending a decision, or waiting for a file. Remove 
 |---|---|
 | Images: six hero thumbnails, two case study visuals (InsuranceMarket.ae, FWD prototypes), Hussain Fakhruddin's headshot and `/wp-content/uploads/2026/12/alfred-holdings-logo.svg` | Labeled placeholders show; no client mockups are made up |
 | No approved FinTech or insurance result number. The case cards show "2 platforms" and "Multiple markets" as stand-ins. FWD "19 prototypes across 11 markets" is not approved | Swap in an approved metric (knowledge section 10) |
+| Who we design for: confirm the six segments. Insurers (FWD), marketplaces (Alfred Holdings) and InsurTech startups (Enoviq) have approved proof; wealth platforms, banks and lenders, and payments have none, so their tiles carry no "Recent work" line | Confirm with Chintan; drop a tile or add proof |
 | Links: Read Case (both cards), Explore Case Studies, Book a UX Audit and the Learn More buttons in the services band point to `#` | Set to the case study and service page URLs when they exist |
 | Let's talk form (`full_name`, `work_email`, `project_details`) has no handler | Developers connect it to the site's form plugin |
 | The global booking card would repeat the Let's talk section. Preview shows both | Switch the global booking card off for this page in WordPress |
