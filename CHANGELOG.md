@@ -2,6 +2,13 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.4 · 14 Dec 2026
+
+FinTech and insurance page: the Trust check is now the page's Deep Navy section, and Why UXTeam is light with six reasons only.
+- Trust check (trust-check.html, PART W): Deep Navy surface (the services band gradient) with a white eyebrow, heading and intro; the scorecard card stays white with a deeper shadow. It holds the page's audit offer, so it gets the emphasis.
+- Why UXTeam (why-grid.html): the FWD quote is removed, leaving the six reasons. Its CSS (why-quote, why-mark, why-text, why-by, why-logo) is removed from PART W.
+- Figma (Test Pages): "07 Trust check · Deep Navy" in both full pages (3548:7104, 3552:7476); "09 Why UXTeam" swapped back to the light version without the quote; standalone 3558:7783 renamed "09 Why UXTeam · Light, six reasons". The navy Why UXTeam 3558:7693 stays on the canvas as a reference. Docs: COMPONENTS, OPEN-ITEMS.
+
 ## 2.2.3 · 14 Dec 2026
 
 FinTech and insurance page: copy aligned to how ux.team uses words (13 live pages read, plus the brand guide and the developers' homepage).

@@ -208,8 +208,7 @@
     "partials/sections/results-glance.html",
     "partials/sections/stories.html",
     "partials/sections/trust-check.html",
-    "partials/sections/who-for-bento.html",
-    "partials/sections/why-grid.html"
+    "partials/sections/who-for-bento.html"
    ]
   },
   "uxt-subheading": {
@@ -4965,20 +4964,6 @@
     "partials/sections/results-glance.html"
    ]
   },
-  "uxt-fintech-why-text": {
-   "kind": "styled",
-   "sources": [
-    "PART W (new)"
-   ],
-   "scope": ".uxt-fintech",
-   "scopes": [
-    ".uxt-fintech"
-   ],
-   "example": ".uxt-fintech .uxt-fintech-why-text",
-   "usedIn": [
-    "partials/sections/why-grid.html"
-   ]
-  },
   "uxt-fintech-person": {
    "kind": "styled",
    "sources": [
@@ -5128,7 +5113,7 @@
    "scopes": [
     ".uxt-fintech"
    ],
-   "example": ".uxt-fintech .uxt-fintech-check",
+   "example": ".uxt-fintech .uxt-fintech-trust .uxt-fintech-check",
    "usedIn": [
     "partials/sections/trust-check.html"
    ]
@@ -5296,62 +5281,6 @@
    ],
    "example": ".uxt-fintech .uxt-fintech-why-icon",
    "usedIn": []
-  },
-  "uxt-fintech-why-quote": {
-   "kind": "styled",
-   "sources": [
-    "PART W (new)"
-   ],
-   "scope": ".uxt-fintech",
-   "scopes": [
-    ".uxt-fintech"
-   ],
-   "example": ".uxt-fintech .uxt-fintech-why-quote",
-   "usedIn": [
-    "partials/sections/why-grid.html"
-   ]
-  },
-  "uxt-fintech-why-mark": {
-   "kind": "styled",
-   "sources": [
-    "PART W (new)"
-   ],
-   "scope": ".uxt-fintech",
-   "scopes": [
-    ".uxt-fintech"
-   ],
-   "example": ".uxt-fintech .uxt-fintech-why-mark",
-   "usedIn": [
-    "partials/sections/why-grid.html"
-   ]
-  },
-  "uxt-fintech-why-by": {
-   "kind": "styled",
-   "sources": [
-    "PART W (new)"
-   ],
-   "scope": ".uxt-fintech",
-   "scopes": [
-    ".uxt-fintech"
-   ],
-   "example": ".uxt-fintech .uxt-fintech-why-by",
-   "usedIn": [
-    "partials/sections/why-grid.html"
-   ]
-  },
-  "uxt-fintech-why-logo": {
-   "kind": "styled",
-   "sources": [
-    "PART W (new)"
-   ],
-   "scope": ".uxt-fintech",
-   "scopes": [
-    ".uxt-fintech"
-   ],
-   "example": ".uxt-fintech .uxt-fintech-why-logo",
-   "usedIn": [
-    "partials/sections/why-grid.html"
-   ]
   },
   "uxt-fintech-talk": {
    "kind": "styled",

@@ -442,17 +442,18 @@ body{margin:0}
   Use: an industry page's highlighted block (High weight). Copy the block and
   change the heading, card title and the six checks. Keep six checks and one
   button in the closing row.
-  Surface: white fading to a pale sky tint; the card is white with a Steel
-  border and a soft shadow, as in the Figma frame.
+  Surface: Deep Navy (the services band gradient) with a white heading, so
+  the page's one audit offer stands out; the card stays white. Figma: the
+  FinTech page's "07 Trust check · Deep Navy".
   Scope: PART W (src/css/parts/part-w-fintech.css), only inside
   <div class="uxt-home uxt-fintech"> until a second page needs it.
 -->
   <div class="uxt-full uxt-section uxt-fintech-trust">
     <div class="uxt-container">
       <div class="uxt-heading">
-  <p class="uxt-subheading underline-sky-blue">Trust check</p>
-  <h2 class="uxt-h2">What makes a financial product feel safe to&nbsp;use?</h2>
-  <p class="uxt-p">Six things we check on every FinTech and insurance journey we work&nbsp;on.</p>
+  <p class="uxt-subheading underline-sky-blue uxt-white">Trust check</p>
+  <h2 class="uxt-h2 uxt-white">What makes a financial product feel safe to&nbsp;use?</h2>
+  <p class="uxt-p uxt-white">Six things we check on every FinTech and insurance journey we work&nbsp;on.</p>
 </div>
 
       <div class="uxt-fintech-check">
@@ -568,13 +569,12 @@ body{margin:0}
   <!-- ================= 8. WHY UXTEAM (why grid + client quote, PART W) ================= -->
   <!--
   SECTION: Why UXTeam grid. Six reasons in a 3 x 2 grid split by Steel
-  hairlines (Phosphor Light icon, short title, one or two sentences), then one
-  published client quote with a large Sky quote mark and the client logo.
+  hairlines (Phosphor Light icon, short title, one or two sentences). No quote:
+  the page's client quote sits in the results section.
   Figma: B2B SaaS and AI page, "11 Why UXTeam", 3447:31031. First used on the
   FinTech and insurance industry page (src/pages/industry-fintech-insurance.html).
   Use: an industry page's "why us" section. Copy the block and change the
-  title, the six reasons and the quote (word for word, knowledge file
-  section 10; a quote may stop at the end of a sentence).
+  title and the six reasons. Keep six.
   Scope: PART W (src/css/parts/part-w-fintech.css), only inside
   <div class="uxt-home uxt-fintech"> until a second page needs it.
   Tablet: two columns. Mobile: one column.
@@ -618,15 +618,6 @@ body{margin:0}
           <p class="uxt-p uxt-p-sm">Product, website, and AI features designed and built by the same team, so nothing is lost in&nbsp;handoff.</p>
         </li>
       </ul>
-
-      <figure class="uxt-fintech-why-quote">
-        <span class="uxt-fintech-why-mark" aria-hidden="true">“</span>
-        <blockquote class="uxt-fintech-why-text">“UXTeam became a trusted extension of our innovation team, helping us rapidly transform ideas into meaningful digital experiences across multiple&nbsp;markets.”</blockquote>
-        <figcaption class="uxt-fintech-why-by">
-          <img class="uxt-fintech-why-logo" src="https://new.ux.team/wp-content/uploads/2026/10/homepage_banner_logo05_2x.webp" alt="FWD" width="178" height="76" loading="lazy">
-          <span class="uxt-accent">Murtaza Ghulamali Kanchwala, Former Group Head of Innovation, FWD Group &nbsp;·&nbsp; Hong&nbsp;Kong</span>
-        </figcaption>
-      </figure>
     </div>
   </div>
 
