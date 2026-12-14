@@ -30,12 +30,15 @@ Things that are placeholders, pending a decision, or waiting for a file. Remove 
 
 | Item | Until then |
 |---|---|
-| Logos for the story cards: `/wp-content/uploads/2026/12/alfred-holdings-logo.svg` and `/wp-content/uploads/2026/12/enoviq-logo.svg` (FWD reuses the logo strip file) | Paths are set; the logos show once uploaded |
-| Links: the three story cards, the three Learn More buttons in the services band and Start an Audit in the trust check all point to `#` | Set to the story and service page URLs when they exist |
-| Sign off the H1 "Design that makes finance feel safe" (alternative: "UX design for financial products people trust") and the journey, trust check and FAQ copy | Confirm with Chintan |
-| No approved FinTech or insurance result number, so the page has no outcome cards. FWD "19 prototypes across 11 markets" is not approved | Add an outcome when a number is approved (knowledge section 10) |
-| Alfred Holdings quote reused verbatim from the live success story | Confirm permission to show it on an industry page |
-| Agree PART W (`uxt-fintech-*`): the journey strip, trust check and client quote. If another industry page needs them, move the rules to a shared PART | In `dist/css/uxteam-site-additions.css`, not live yet |
+| Images: six hero thumbnails, two case study visuals (InsuranceMarket.ae, FWD prototypes), Hussain Fakhruddin's headshot and `/wp-content/uploads/2026/12/alfred-holdings-logo.svg` | Labeled placeholders show; no client mockups are made up |
+| No approved FinTech or insurance result number. The case cards show "2 platforms" and "Multiple markets" as stand-ins. FWD "19 prototypes across 11 markets" is not approved | Swap in an approved metric (knowledge section 10) |
+| Links: Read Case (both cards), Explore Case Studies, Book a UX Audit and the Learn More buttons in the services band point to `#` | Set to the case study and service page URLs when they exist |
+| Let's talk form (`full_name`, `work_email`, `project_details`) has no handler | Developers connect it to the site's form plugin |
+| The global booking card would repeat the Let's talk section. Preview shows both | Switch the global booking card off for this page in WordPress |
+| Copy to confirm: H1 "Design that makes finance feel safe", "NDA from the first call. No sales team." (from Figma), journey, trust check, why and FAQ copy | Confirm with Chintan |
+| Alfred Holdings quote (full) and FWD quote (first sentence only) reused from the live site | Confirm permission to show them on an industry page |
+| Owner-requested styles outside the usual rules: gradient stats strip, card shadow and gradient check circles in the trust check, page-level Let's talk section, no logo strip | Kept as the Figma shows them; review with the developers |
+| Agree PART W (`uxt-fintech-*`). If another industry page uses the hero split, results, why grid or Let's talk, move the rules to a shared PART | In `dist/css/uxteam-site-additions.css`, not live yet |
 | The subtle Learn More buttons in the services band are 28px tall, under the 44px tap target guideline | Developers' button; raise with them, not changed on the page |
 
 ## Waiting for files

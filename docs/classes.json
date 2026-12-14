@@ -7,7 +7,8 @@
     "PART B",
     "PART C",
     "PART R",
-    "PART V (new)"
+    "PART V (new)",
+    "PART W (new)"
    ],
    "scope": "global",
    "scopes": [],
@@ -15,8 +16,8 @@
    "usedIn": [
     "pages/careers.html",
     "pages/homepage.html",
-    "pages/industry-fintech-insurance.html",
     "pages/what-we-do.html",
+    "partials/sections/hero-split.html",
     "partials/sections/hero.html",
     "starters/page.html"
    ]
@@ -62,8 +63,7 @@
     "PART C",
     "PART M",
     "PART R",
-    "PART V (new)",
-    "PART W (new)"
+    "PART V (new)"
    ],
    "scope": "global",
    "scopes": [],
@@ -77,11 +77,11 @@
     "partials/sections/capabilities.html",
     "partials/sections/engage.html",
     "partials/sections/industries.html",
+    "partials/sections/lets-talk.html",
     "partials/sections/outcomes.html",
     "partials/sections/process.html",
     "partials/sections/services.html",
-    "partials/sections/stories.html",
-    "partials/sections/trust-check.html"
+    "partials/sections/stories.html"
    ]
   },
   "uxt-h3-sm": {
@@ -107,6 +107,7 @@
     "partials/sections/insights.html",
     "partials/sections/journey-strip.html",
     "partials/sections/trust-check.html",
+    "partials/sections/why-grid.html",
     "partials/sections/why.html"
    ]
   },
@@ -139,14 +140,18 @@
     "partials/sections/capabilities.html",
     "partials/sections/engage.html",
     "partials/sections/faq.html",
+    "partials/sections/hero-split.html",
     "partials/sections/hero.html",
     "partials/sections/industries.html",
     "partials/sections/journey-strip.html",
+    "partials/sections/lets-talk.html",
     "partials/sections/logos.html",
     "partials/sections/outcomes.html",
     "partials/sections/process.html",
+    "partials/sections/results-glance.html",
     "partials/sections/services.html",
     "partials/sections/trust-check.html",
+    "partials/sections/why-grid.html",
     "partials/sections/why.html",
     "starters/page.html"
    ]
@@ -164,7 +169,7 @@
    "usedIn": [
     "global/footer-global.html",
     "pages/careers.html",
-    "partials/sections/client-quote.html"
+    "partials/sections/lets-talk.html"
    ]
   },
   "uxt-accent": {
@@ -188,16 +193,18 @@
     "pages/what-we-do.html",
     "partials/sections/approach-stats.html",
     "partials/sections/capabilities.html",
-    "partials/sections/client-quote.html",
     "partials/sections/engage.html",
     "partials/sections/faq.html",
     "partials/sections/industries.html",
     "partials/sections/insights.html",
     "partials/sections/journey-strip.html",
+    "partials/sections/lets-talk.html",
     "partials/sections/outcomes.html",
     "partials/sections/process.html",
+    "partials/sections/results-glance.html",
     "partials/sections/stories.html",
-    "partials/sections/trust-check.html"
+    "partials/sections/trust-check.html",
+    "partials/sections/why-grid.html"
    ]
   },
   "uxt-subheading": {
@@ -205,7 +212,8 @@
    "sources": [
     "PART B",
     "PART C",
-    "PART F"
+    "PART F",
+    "PART W (new)"
    ],
    "scope": "global",
    "scopes": [],
@@ -220,14 +228,15 @@
     "partials/elements/heading.html",
     "partials/sections/approach-stats.html",
     "partials/sections/capabilities.html",
-    "partials/sections/client-quote.html",
     "partials/sections/engage.html",
     "partials/sections/faq.html",
+    "partials/sections/hero-split.html",
     "partials/sections/hero.html",
     "partials/sections/industries.html",
     "partials/sections/insights.html",
     "partials/sections/outcomes.html",
     "partials/sections/process.html",
+    "partials/sections/results-glance.html",
     "partials/sections/services.html",
     "partials/sections/stories.html",
     "partials/sections/why.html",
@@ -255,7 +264,6 @@
    "example": ".uxt-stories .uxt-h3",
    "usedIn": [
     "pages/homepage.html",
-    "pages/industry-fintech-insurance.html",
     "pages/what-we-do.html",
     "partials/sections/stories.html"
    ]
@@ -271,7 +279,6 @@
    "usedIn": [
     "pages/careers.html",
     "pages/homepage.html",
-    "pages/industry-fintech-insurance.html",
     "pages/what-we-do.html",
     "partials/sections/hero.html",
     "starters/page.html"
@@ -296,8 +303,10 @@
     "partials/sections/hero.html",
     "partials/sections/industries.html",
     "partials/sections/journey-strip.html",
+    "partials/sections/lets-talk.html",
     "partials/sections/logos.html",
-    "partials/sections/trust-check.html"
+    "partials/sections/results-glance.html",
+    "partials/sections/why-grid.html"
    ]
   },
   "uxt-p-xs": {
@@ -309,9 +318,14 @@
    "scopes": [],
    "example": ".uxt-p.uxt-p-xs",
    "usedIn": [
+    "pages/industry-fintech-insurance.html",
     "pages/what-we-do.html",
     "partials/elements/placeholder.html",
-    "partials/sections/capabilities.html"
+    "partials/sections/capabilities.html",
+    "partials/sections/hero-split.html",
+    "partials/sections/lets-talk.html",
+    "partials/sections/results-glance.html",
+    "partials/sections/trust-check.html"
    ]
   },
   "underline-sky-blue": {
@@ -329,14 +343,15 @@
     "pages/what-we-do.html",
     "partials/sections/approach-stats.html",
     "partials/sections/capabilities.html",
-    "partials/sections/client-quote.html",
     "partials/sections/engage.html",
     "partials/sections/faq.html",
+    "partials/sections/hero-split.html",
     "partials/sections/hero.html",
     "partials/sections/industries.html",
     "partials/sections/insights.html",
     "partials/sections/outcomes.html",
     "partials/sections/process.html",
+    "partials/sections/results-glance.html",
     "partials/sections/services.html",
     "partials/sections/stories.html",
     "partials/sections/why.html",
@@ -373,7 +388,9 @@
     "pages/homepage.html",
     "pages/industry-fintech-insurance.html",
     "pages/what-we-do.html",
+    "partials/sections/hero-split.html",
     "partials/sections/hero.html",
+    "partials/sections/lets-talk.html",
     "partials/sections/outcomes.html",
     "partials/sections/services.html",
     "partials/sections/stories.html",
@@ -407,18 +424,21 @@
     "pages/what-we-do.html",
     "partials/sections/approach-stats.html",
     "partials/sections/capabilities.html",
-    "partials/sections/client-quote.html",
     "partials/sections/engage.html",
     "partials/sections/faq.html",
+    "partials/sections/hero-split.html",
     "partials/sections/hero.html",
     "partials/sections/industries.html",
     "partials/sections/insights.html",
     "partials/sections/journey-strip.html",
+    "partials/sections/lets-talk.html",
     "partials/sections/outcomes.html",
     "partials/sections/process.html",
+    "partials/sections/results-glance.html",
     "partials/sections/services.html",
     "partials/sections/stories.html",
     "partials/sections/trust-check.html",
+    "partials/sections/why-grid.html",
     "partials/sections/why.html",
     "starters/page.html"
    ]
@@ -460,18 +480,21 @@
     "pages/what-we-do.html",
     "partials/sections/approach-stats.html",
     "partials/sections/capabilities.html",
-    "partials/sections/client-quote.html",
     "partials/sections/engage.html",
     "partials/sections/faq.html",
+    "partials/sections/hero-split.html",
     "partials/sections/hero.html",
     "partials/sections/industries.html",
     "partials/sections/insights.html",
     "partials/sections/journey-strip.html",
+    "partials/sections/lets-talk.html",
     "partials/sections/outcomes.html",
     "partials/sections/process.html",
+    "partials/sections/results-glance.html",
     "partials/sections/services.html",
     "partials/sections/stories.html",
     "partials/sections/trust-check.html",
+    "partials/sections/why-grid.html",
     "partials/sections/why.html",
     "starters/page.html"
    ]
@@ -502,18 +525,21 @@
     "pages/what-we-do.html",
     "partials/sections/approach-stats.html",
     "partials/sections/capabilities.html",
-    "partials/sections/client-quote.html",
     "partials/sections/engage.html",
     "partials/sections/faq.html",
+    "partials/sections/hero-split.html",
     "partials/sections/hero.html",
     "partials/sections/industries.html",
     "partials/sections/insights.html",
     "partials/sections/journey-strip.html",
+    "partials/sections/lets-talk.html",
     "partials/sections/outcomes.html",
     "partials/sections/process.html",
+    "partials/sections/results-glance.html",
     "partials/sections/services.html",
     "partials/sections/stories.html",
     "partials/sections/trust-check.html",
+    "partials/sections/why-grid.html",
     "partials/sections/why.html",
     "starters/page.html"
    ]
@@ -651,6 +677,7 @@
    "usedIn": [
     "global/footer-global.html",
     "pages/homepage.html",
+    "pages/industry-fintech-insurance.html",
     "pages/what-we-do.html",
     "partials/elements/button-icon.html",
     "partials/elements/button-in-card.html",
@@ -660,6 +687,7 @@
     "partials/sections/hero.html",
     "partials/sections/industries.html",
     "partials/sections/insights.html",
+    "partials/sections/lets-talk.html",
     "partials/sections/outcomes.html",
     "partials/sections/services.html",
     "partials/sections/stories.html"
@@ -677,12 +705,14 @@
    "usedIn": [
     "global/footer-global.html",
     "pages/homepage.html",
+    "pages/industry-fintech-insurance.html",
     "pages/what-we-do.html",
     "partials/elements/button-in-card.html",
     "partials/elements/button.html",
     "partials/sections/capabilities.html",
     "partials/sections/engage.html",
     "partials/sections/hero.html",
+    "partials/sections/lets-talk.html",
     "partials/sections/outcomes.html",
     "partials/sections/services.html",
     "partials/sections/stories.html"
@@ -701,7 +731,8 @@
     "pages/homepage.html",
     "pages/what-we-do.html",
     "partials/sections/capabilities.html",
-    "partials/sections/hero.html"
+    "partials/sections/hero.html",
+    "partials/sections/lets-talk.html"
    ]
   },
   "uxt-button-circle": {
@@ -715,6 +746,7 @@
    "usedIn": [
     "global/footer-global.html",
     "pages/homepage.html",
+    "pages/industry-fintech-insurance.html",
     "pages/what-we-do.html",
     "partials/elements/button-icon.html",
     "partials/elements/button-in-card.html",
@@ -724,6 +756,7 @@
     "partials/sections/hero.html",
     "partials/sections/industries.html",
     "partials/sections/insights.html",
+    "partials/sections/lets-talk.html",
     "partials/sections/outcomes.html",
     "partials/sections/services.html",
     "partials/sections/stories.html"
@@ -741,6 +774,7 @@
    "usedIn": [
     "global/footer-global.html",
     "pages/homepage.html",
+    "pages/industry-fintech-insurance.html",
     "pages/what-we-do.html",
     "partials/elements/button-icon.html",
     "partials/elements/button-in-card.html",
@@ -750,6 +784,7 @@
     "partials/sections/hero.html",
     "partials/sections/industries.html",
     "partials/sections/insights.html",
+    "partials/sections/lets-talk.html",
     "partials/sections/outcomes.html",
     "partials/sections/services.html",
     "partials/sections/stories.html"
@@ -765,7 +800,6 @@
    "example": ".uxt-button-trigger:hover .uxt-button-arrow:nth-of-type(1)",
    "usedIn": [
     "pages/homepage.html",
-    "pages/industry-fintech-insurance.html",
     "pages/what-we-do.html",
     "partials/sections/industries.html",
     "partials/sections/insights.html",
@@ -792,6 +826,7 @@
    "example": ".uxt-button-primary.uxt-button-dark",
    "usedIn": [
     "pages/homepage.html",
+    "pages/industry-fintech-insurance.html",
     "pages/what-we-do.html",
     "partials/sections/hero.html",
     "partials/sections/outcomes.html"
@@ -808,6 +843,7 @@
    "example": ".uxt-button-secondary",
    "usedIn": [
     "pages/homepage.html",
+    "pages/industry-fintech-insurance.html",
     "pages/what-we-do.html",
     "partials/sections/capabilities.html",
     "partials/sections/engage.html",
@@ -890,8 +926,8 @@
    "example": ".uxt-home .uxt-hero",
    "usedIn": [
     "pages/homepage.html",
-    "pages/industry-fintech-insurance.html",
     "pages/what-we-do.html",
+    "partials/sections/hero-split.html",
     "partials/sections/hero.html",
     "starters/page.html"
    ]
@@ -908,7 +944,6 @@
    "example": ".uxt-home .uxt-hero-content",
    "usedIn": [
     "pages/homepage.html",
-    "pages/industry-fintech-insurance.html",
     "pages/what-we-do.html",
     "partials/sections/hero.html",
     "starters/page.html"
@@ -1044,6 +1079,7 @@
    "example": ".uxt-home .uxt-case-grid",
    "usedIn": [
     "pages/homepage.html",
+    "pages/industry-fintech-insurance.html",
     "pages/what-we-do.html",
     "partials/sections/outcomes.html"
    ]
@@ -1060,6 +1096,7 @@
    "example": ".uxt-home .uxt-case-card",
    "usedIn": [
     "pages/homepage.html",
+    "pages/industry-fintech-insurance.html",
     "pages/what-we-do.html",
     "partials/sections/outcomes.html"
    ]
@@ -1076,6 +1113,7 @@
    "example": ".uxt-home .uxt-case-top",
    "usedIn": [
     "pages/homepage.html",
+    "pages/industry-fintech-insurance.html",
     "pages/what-we-do.html",
     "partials/sections/outcomes.html"
    ]
@@ -1083,15 +1121,18 @@
   "uxt-case-logo": {
    "kind": "styled",
    "sources": [
-    "PART C"
+    "PART C",
+    "PART W (new)"
    ],
    "scope": ".uxt-home",
    "scopes": [
+    ".uxt-fintech",
     ".uxt-home"
    ],
    "example": ".uxt-home .uxt-case-logo",
    "usedIn": [
     "pages/homepage.html",
+    "pages/industry-fintech-insurance.html",
     "pages/what-we-do.html",
     "partials/sections/outcomes.html"
    ]
@@ -1108,6 +1149,7 @@
    "example": ".uxt-home .uxt-case-title",
    "usedIn": [
     "pages/homepage.html",
+    "pages/industry-fintech-insurance.html",
     "pages/what-we-do.html",
     "partials/sections/outcomes.html"
    ]
@@ -1124,6 +1166,7 @@
    "example": ".uxt-home .uxt-case-visual",
    "usedIn": [
     "pages/homepage.html",
+    "pages/industry-fintech-insurance.html",
     "pages/what-we-do.html",
     "partials/sections/outcomes.html"
    ]
@@ -1140,6 +1183,7 @@
    "example": ".uxt-home .uxt-case-green .uxt-case-visual",
    "usedIn": [
     "pages/homepage.html",
+    "pages/industry-fintech-insurance.html",
     "pages/what-we-do.html",
     "partials/sections/outcomes.html"
    ]
@@ -1156,6 +1200,7 @@
    "example": ".uxt-home .uxt-case-purple .uxt-case-visual",
    "usedIn": [
     "pages/homepage.html",
+    "pages/industry-fintech-insurance.html",
     "pages/what-we-do.html",
     "partials/sections/outcomes.html"
    ]
@@ -1188,6 +1233,7 @@
    "example": ".uxt-home .uxt-case-stat",
    "usedIn": [
     "pages/homepage.html",
+    "pages/industry-fintech-insurance.html",
     "pages/what-we-do.html",
     "partials/sections/outcomes.html"
    ]
@@ -1221,6 +1267,7 @@
    "example": ".uxt-home .uxt-case-metric",
    "usedIn": [
     "pages/homepage.html",
+    "pages/industry-fintech-insurance.html",
     "pages/what-we-do.html",
     "partials/sections/outcomes.html"
    ]
@@ -1237,6 +1284,7 @@
    "example": ".uxt-home .uxt-case-suffix",
    "usedIn": [
     "pages/homepage.html",
+    "pages/industry-fintech-insurance.html",
     "pages/what-we-do.html",
     "partials/sections/outcomes.html"
    ]
@@ -1403,7 +1451,6 @@
    "example": ".uxt-home .uxt-story-grid",
    "usedIn": [
     "pages/homepage.html",
-    "pages/industry-fintech-insurance.html",
     "pages/what-we-do.html",
     "partials/sections/stories.html"
    ]
@@ -1423,7 +1470,6 @@
    "example": ".uxt-home .uxt-story-card",
    "usedIn": [
     "pages/homepage.html",
-    "pages/industry-fintech-insurance.html",
     "pages/what-we-do.html",
     "partials/sections/stories.html"
    ]
@@ -1440,7 +1486,6 @@
    "example": ".uxt-home .uxt-story-card-logo",
    "usedIn": [
     "pages/homepage.html",
-    "pages/industry-fintech-insurance.html",
     "pages/what-we-do.html",
     "partials/sections/stories.html"
    ]
@@ -1457,7 +1502,6 @@
    "example": ".uxt-home .uxt-story-card-logo.uxt-logo-wide",
    "usedIn": [
     "pages/homepage.html",
-    "pages/industry-fintech-insurance.html",
     "pages/what-we-do.html",
     "partials/sections/stories.html"
    ]
@@ -1473,7 +1517,6 @@
    "example": ".uxt-home .uxt-approach",
    "usedIn": [
     "pages/homepage.html",
-    "pages/industry-fintech-insurance.html",
     "partials/sections/approach-stats.html"
    ]
   },
@@ -1489,7 +1532,6 @@
    "example": ".uxt-home .uxt-approach-grid",
    "usedIn": [
     "pages/homepage.html",
-    "pages/industry-fintech-insurance.html",
     "partials/sections/approach-stats.html"
    ]
   },
@@ -1505,7 +1547,6 @@
    "example": ".uxt-home .uxt-approach-item",
    "usedIn": [
     "pages/homepage.html",
-    "pages/industry-fintech-insurance.html",
     "partials/sections/approach-stats.html"
    ]
   },
@@ -1523,7 +1564,6 @@
    "example": ".uxt-home .uxt-stats",
    "usedIn": [
     "pages/homepage.html",
-    "pages/industry-fintech-insurance.html",
     "partials/sections/approach-stats.html"
    ]
   },
@@ -1539,7 +1579,6 @@
    "example": ".uxt-home .uxt-stat-item",
    "usedIn": [
     "pages/homepage.html",
-    "pages/industry-fintech-insurance.html",
     "partials/sections/approach-stats.html"
    ]
   },
@@ -1554,7 +1593,6 @@
    "example": ".uxt-home .uxt-stat-num",
    "usedIn": [
     "pages/homepage.html",
-    "pages/industry-fintech-insurance.html",
     "partials/sections/approach-stats.html"
    ]
   },
@@ -1570,7 +1608,6 @@
    "example": ".uxt-home .uxt-stat-text",
    "usedIn": [
     "pages/homepage.html",
-    "pages/industry-fintech-insurance.html",
     "partials/sections/approach-stats.html"
    ]
   },
@@ -2673,7 +2710,6 @@
    "example": ".uxt-home a.uxt-story-link",
    "usedIn": [
     "pages/homepage.html",
-    "pages/industry-fintech-insurance.html",
     "pages/what-we-do.html",
     "partials/sections/stories.html"
    ]
@@ -3874,7 +3910,9 @@
    "scopes": [],
    "example": ".uxt-placeholder",
    "usedIn": [
-    "partials/elements/placeholder.html"
+    "pages/industry-fintech-insurance.html",
+    "partials/elements/placeholder.html",
+    "partials/sections/hero-split.html"
    ]
   },
   "uxt-placeholder-square": {
@@ -3918,7 +3956,9 @@
    ],
    "example": ".uxt-placeholder .uxt-placeholder-label",
    "usedIn": [
-    "partials/elements/placeholder.html"
+    "pages/industry-fintech-insurance.html",
+    "partials/elements/placeholder.html",
+    "partials/sections/hero-split.html"
    ]
   },
   "uxt-nowrap": {
@@ -4539,6 +4579,160 @@
     "partials/sections/trust-check.html"
    ]
   },
+  "uxt-fintech-why": {
+   "kind": "styled",
+   "sources": [
+    "PART W (new)"
+   ],
+   "scope": ".uxt-fintech",
+   "scopes": [
+    ".uxt-fintech"
+   ],
+   "example": ".uxt-fintech .uxt-fintech-why .uxt-heading",
+   "usedIn": [
+    "partials/sections/why-grid.html"
+   ]
+  },
+  "uxt-fintech-cases": {
+   "kind": "styled",
+   "sources": [
+    "PART W (new)"
+   ],
+   "scope": ".uxt-fintech",
+   "scopes": [
+    ".uxt-fintech"
+   ],
+   "example": ".uxt-fintech .uxt-fintech-cases .uxt-heading",
+   "usedIn": [
+    "pages/industry-fintech-insurance.html"
+   ]
+  },
+  "uxt-fintech-hero": {
+   "kind": "styled",
+   "sources": [
+    "PART W (new)"
+   ],
+   "scope": ".uxt-fintech",
+   "scopes": [
+    ".uxt-fintech"
+   ],
+   "example": ".uxt-fintech .uxt-fintech-hero",
+   "usedIn": [
+    "partials/sections/hero-split.html"
+   ]
+  },
+  "uxt-fintech-hero-grid": {
+   "kind": "styled",
+   "sources": [
+    "PART W (new)"
+   ],
+   "scope": ".uxt-fintech",
+   "scopes": [
+    ".uxt-fintech"
+   ],
+   "example": ".uxt-fintech .uxt-fintech-hero-grid",
+   "usedIn": [
+    "partials/sections/hero-split.html"
+   ]
+  },
+  "uxt-fintech-hero-text": {
+   "kind": "styled",
+   "sources": [
+    "PART W (new)"
+   ],
+   "scope": ".uxt-fintech",
+   "scopes": [
+    ".uxt-fintech"
+   ],
+   "example": ".uxt-fintech .uxt-fintech-hero-text",
+   "usedIn": [
+    "partials/sections/hero-split.html"
+   ]
+  },
+  "uxt-fintech-hero-media": {
+   "kind": "styled",
+   "sources": [
+    "PART W (new)"
+   ],
+   "scope": ".uxt-fintech",
+   "scopes": [
+    ".uxt-fintech"
+   ],
+   "example": ".uxt-fintech .uxt-fintech-hero-media",
+   "usedIn": [
+    "partials/sections/hero-split.html"
+   ]
+  },
+  "uxt-fintech-hero-col": {
+   "kind": "styled",
+   "sources": [
+    "PART W (new)"
+   ],
+   "scope": ".uxt-fintech",
+   "scopes": [
+    ".uxt-fintech"
+   ],
+   "example": ".uxt-fintech .uxt-fintech-hero-col",
+   "usedIn": [
+    "partials/sections/hero-split.html"
+   ]
+  },
+  "uxt-fintech-hero-thumb": {
+   "kind": "styled",
+   "sources": [
+    "PART W (new)"
+   ],
+   "scope": ".uxt-fintech",
+   "scopes": [
+    ".uxt-fintech"
+   ],
+   "example": ".uxt-fintech .uxt-fintech-hero-thumb",
+   "usedIn": [
+    "partials/sections/hero-split.html"
+   ]
+  },
+  "uxt-fintech-thumb-a": {
+   "kind": "styled",
+   "sources": [
+    "PART W (new)"
+   ],
+   "scope": ".uxt-fintech",
+   "scopes": [
+    ".uxt-fintech"
+   ],
+   "example": ".uxt-fintech .uxt-fintech-thumb-a",
+   "usedIn": [
+    "partials/sections/hero-split.html"
+   ]
+  },
+  "uxt-fintech-thumb-b": {
+   "kind": "styled",
+   "sources": [
+    "PART W (new)"
+   ],
+   "scope": ".uxt-fintech",
+   "scopes": [
+    ".uxt-fintech"
+   ],
+   "example": ".uxt-fintech .uxt-fintech-thumb-b",
+   "usedIn": [
+    "partials/sections/hero-split.html"
+   ]
+  },
+  "uxt-fintech-thumb-d": {
+   "kind": "styled",
+   "sources": [
+    "PART W (new)"
+   ],
+   "scope": ".uxt-fintech",
+   "scopes": [
+    ".uxt-fintech"
+   ],
+   "example": ".uxt-fintech .uxt-fintech-thumb-d",
+   "usedIn": [
+    "partials/sections/hero-split.html"
+   ]
+  },
   "uxt-fintech-journey": {
    "kind": "styled",
    "sources": [
@@ -4567,6 +4761,202 @@
     "partials/sections/journey-strip.html"
    ]
   },
+  "uxt-fintech-results": {
+   "kind": "styled",
+   "sources": [
+    "PART W (new)"
+   ],
+   "scope": ".uxt-fintech",
+   "scopes": [
+    ".uxt-fintech"
+   ],
+   "example": ".uxt-fintech .uxt-fintech-results",
+   "usedIn": [
+    "partials/sections/results-glance.html"
+   ]
+  },
+  "uxt-fintech-results-quote": {
+   "kind": "styled",
+   "sources": [
+    "PART W (new)"
+   ],
+   "scope": ".uxt-fintech",
+   "scopes": [
+    ".uxt-fintech"
+   ],
+   "example": ".uxt-fintech .uxt-fintech-results-quote",
+   "usedIn": [
+    "partials/sections/results-glance.html"
+   ]
+  },
+  "uxt-fintech-results-text": {
+   "kind": "styled",
+   "sources": [
+    "PART W (new)"
+   ],
+   "scope": ".uxt-fintech",
+   "scopes": [
+    ".uxt-fintech"
+   ],
+   "example": ".uxt-fintech .uxt-fintech-results-text",
+   "usedIn": [
+    "partials/sections/results-glance.html"
+   ]
+  },
+  "uxt-fintech-why-text": {
+   "kind": "styled",
+   "sources": [
+    "PART W (new)"
+   ],
+   "scope": ".uxt-fintech",
+   "scopes": [
+    ".uxt-fintech"
+   ],
+   "example": ".uxt-fintech .uxt-fintech-why-text",
+   "usedIn": [
+    "partials/sections/why-grid.html"
+   ]
+  },
+  "uxt-fintech-person": {
+   "kind": "styled",
+   "sources": [
+    "PART W (new)"
+   ],
+   "scope": ".uxt-fintech",
+   "scopes": [
+    ".uxt-fintech"
+   ],
+   "example": ".uxt-fintech .uxt-fintech-person",
+   "usedIn": [
+    "partials/sections/results-glance.html"
+   ]
+  },
+  "uxt-fintech-person-photo": {
+   "kind": "styled",
+   "sources": [
+    "PART W (new)"
+   ],
+   "scope": ".uxt-fintech",
+   "scopes": [
+    ".uxt-fintech"
+   ],
+   "example": ".uxt-fintech .uxt-fintech-person-photo",
+   "usedIn": [
+    "partials/sections/results-glance.html"
+   ]
+  },
+  "uxt-fintech-person-text": {
+   "kind": "styled",
+   "sources": [
+    "PART W (new)"
+   ],
+   "scope": ".uxt-fintech",
+   "scopes": [
+    ".uxt-fintech"
+   ],
+   "example": ".uxt-fintech .uxt-fintech-person-text",
+   "usedIn": [
+    "partials/sections/results-glance.html"
+   ]
+  },
+  "uxt-fintech-person-role": {
+   "kind": "styled",
+   "sources": [
+    "PART W (new)"
+   ],
+   "scope": ".uxt-fintech",
+   "scopes": [
+    ".uxt-fintech"
+   ],
+   "example": ".uxt-fintech .uxt-fintech-person-role",
+   "usedIn": [
+    "partials/sections/results-glance.html"
+   ]
+  },
+  "uxt-fintech-stats": {
+   "kind": "styled",
+   "sources": [
+    "PART W (new)"
+   ],
+   "scope": ".uxt-fintech",
+   "scopes": [
+    ".uxt-fintech"
+   ],
+   "example": ".uxt-fintech .uxt-fintech-stats",
+   "usedIn": [
+    "partials/sections/results-glance.html"
+   ]
+  },
+  "uxt-fintech-stat": {
+   "kind": "styled",
+   "sources": [
+    "PART W (new)"
+   ],
+   "scope": ".uxt-fintech",
+   "scopes": [
+    ".uxt-fintech"
+   ],
+   "example": ".uxt-fintech .uxt-fintech-stat",
+   "usedIn": [
+    "partials/sections/results-glance.html"
+   ]
+  },
+  "uxt-fintech-stat-num": {
+   "kind": "styled",
+   "sources": [
+    "PART W (new)"
+   ],
+   "scope": ".uxt-fintech",
+   "scopes": [
+    ".uxt-fintech"
+   ],
+   "example": ".uxt-fintech .uxt-fintech-stat-num",
+   "usedIn": [
+    "partials/sections/results-glance.html"
+   ]
+  },
+  "uxt-fintech-case-ph": {
+   "kind": "styled",
+   "sources": [
+    "PART W (new)"
+   ],
+   "scope": ".uxt-fintech",
+   "scopes": [
+    ".uxt-fintech"
+   ],
+   "example": ".uxt-fintech .uxt-fintech-case-ph",
+   "usedIn": [
+    "pages/industry-fintech-insurance.html"
+   ]
+  },
+  "uxt-fintech-logo-tile": {
+   "kind": "styled",
+   "sources": [
+    "PART W (new)"
+   ],
+   "scope": ".uxt-fintech",
+   "scopes": [
+    ".uxt-fintech"
+   ],
+   "example": ".uxt-fintech .uxt-case-logo.uxt-fintech-logo-tile",
+   "usedIn": [
+    "pages/industry-fintech-insurance.html"
+   ]
+  },
+  "uxt-fintech-cases-cta": {
+   "kind": "styled",
+   "sources": [
+    "PART W (new)"
+   ],
+   "scope": ".uxt-fintech",
+   "scopes": [
+    ".uxt-fintech"
+   ],
+   "example": ".uxt-fintech .uxt-fintech-cases-cta",
+   "usedIn": [
+    "pages/industry-fintech-insurance.html"
+   ]
+  },
   "uxt-fintech-check": {
    "kind": "styled",
    "sources": [
@@ -4591,6 +4981,20 @@
     ".uxt-fintech"
    ],
    "example": ".uxt-fintech .uxt-fintech-check-head",
+   "usedIn": [
+    "partials/sections/trust-check.html"
+   ]
+  },
+  "uxt-fintech-check-count": {
+   "kind": "styled",
+   "sources": [
+    "PART W (new)"
+   ],
+   "scope": ".uxt-fintech",
+   "scopes": [
+    ".uxt-fintech"
+   ],
+   "example": ".uxt-fintech .uxt-fintech-check-count",
    "usedIn": [
     "partials/sections/trust-check.html"
    ]
@@ -4623,7 +5027,7 @@
     "partials/sections/trust-check.html"
    ]
   },
-  "uxt-fintech-check-icon": {
+  "uxt-fintech-check-mark": {
    "kind": "styled",
    "sources": [
     "PART W (new)"
@@ -4632,7 +5036,21 @@
    "scopes": [
     ".uxt-fintech"
    ],
-   "example": ".uxt-fintech .uxt-fintech-check-icon",
+   "example": ".uxt-fintech .uxt-fintech-check-mark",
+   "usedIn": [
+    "partials/sections/trust-check.html"
+   ]
+  },
+  "uxt-fintech-check-tick": {
+   "kind": "styled",
+   "sources": [
+    "PART W (new)"
+   ],
+   "scope": ".uxt-fintech",
+   "scopes": [
+    ".uxt-fintech"
+   ],
+   "example": ".uxt-fintech .uxt-fintech-check-tick",
    "usedIn": []
   },
   "uxt-fintech-check-text": {
@@ -4645,6 +5063,20 @@
     ".uxt-fintech"
    ],
    "example": ".uxt-fintech .uxt-fintech-check-text",
+   "usedIn": [
+    "partials/sections/trust-check.html"
+   ]
+  },
+  "uxt-fintech-check-foot-text": {
+   "kind": "styled",
+   "sources": [
+    "PART W (new)"
+   ],
+   "scope": ".uxt-fintech",
+   "scopes": [
+    ".uxt-fintech"
+   ],
+   "example": ".uxt-fintech .uxt-fintech-check-foot-text .uxt-p",
    "usedIn": [
     "partials/sections/trust-check.html"
    ]
@@ -4663,7 +5095,7 @@
     "partials/sections/trust-check.html"
    ]
   },
-  "uxt-fintech-check-foot-text": {
+  "uxt-fintech-why-grid": {
    "kind": "styled",
    "sources": [
     "PART W (new)"
@@ -4672,12 +5104,12 @@
    "scopes": [
     ".uxt-fintech"
    ],
-   "example": ".uxt-fintech .uxt-fintech-check-foot-text",
+   "example": ".uxt-fintech .uxt-fintech-why-grid",
    "usedIn": [
-    "partials/sections/trust-check.html"
+    "partials/sections/why-grid.html"
    ]
   },
-  "uxt-fintech-quote": {
+  "uxt-fintech-why-item": {
    "kind": "styled",
    "sources": [
     "PART W (new)"
@@ -4686,12 +5118,12 @@
    "scopes": [
     ".uxt-fintech"
    ],
-   "example": ".uxt-fintech .uxt-fintech-quote",
+   "example": ".uxt-fintech .uxt-fintech-why-item",
    "usedIn": [
-    "partials/sections/client-quote.html"
+    "partials/sections/why-grid.html"
    ]
   },
-  "uxt-fintech-quote-inner": {
+  "uxt-fintech-why-icon": {
    "kind": "styled",
    "sources": [
     "PART W (new)"
@@ -4700,12 +5132,24 @@
    "scopes": [
     ".uxt-fintech"
    ],
-   "example": ".uxt-fintech .uxt-fintech-quote-inner",
+   "example": ".uxt-fintech .uxt-fintech-why-icon",
+   "usedIn": []
+  },
+  "uxt-fintech-why-quote": {
+   "kind": "styled",
+   "sources": [
+    "PART W (new)"
+   ],
+   "scope": ".uxt-fintech",
+   "scopes": [
+    ".uxt-fintech"
+   ],
+   "example": ".uxt-fintech .uxt-fintech-why-quote",
    "usedIn": [
-    "partials/sections/client-quote.html"
+    "partials/sections/why-grid.html"
    ]
   },
-  "uxt-fintech-quote-figure": {
+  "uxt-fintech-why-mark": {
    "kind": "styled",
    "sources": [
     "PART W (new)"
@@ -4714,12 +5158,12 @@
    "scopes": [
     ".uxt-fintech"
    ],
-   "example": ".uxt-fintech .uxt-fintech-quote-figure",
+   "example": ".uxt-fintech .uxt-fintech-why-mark",
    "usedIn": [
-    "partials/sections/client-quote.html"
+    "partials/sections/why-grid.html"
    ]
   },
-  "uxt-fintech-quote-text": {
+  "uxt-fintech-why-by": {
    "kind": "styled",
    "sources": [
     "PART W (new)"
@@ -4728,12 +5172,12 @@
    "scopes": [
     ".uxt-fintech"
    ],
-   "example": ".uxt-fintech .uxt-fintech-quote-text",
+   "example": ".uxt-fintech .uxt-fintech-why-by",
    "usedIn": [
-    "partials/sections/client-quote.html"
+    "partials/sections/why-grid.html"
    ]
   },
-  "uxt-fintech-quote-person": {
+  "uxt-fintech-why-logo": {
    "kind": "styled",
    "sources": [
     "PART W (new)"
@@ -4742,9 +5186,205 @@
    "scopes": [
     ".uxt-fintech"
    ],
-   "example": ".uxt-fintech .uxt-fintech-quote-person",
+   "example": ".uxt-fintech .uxt-fintech-why-logo",
    "usedIn": [
-    "partials/sections/client-quote.html"
+    "partials/sections/why-grid.html"
+   ]
+  },
+  "uxt-fintech-talk": {
+   "kind": "styled",
+   "sources": [
+    "PART W (new)"
+   ],
+   "scope": ".uxt-fintech",
+   "scopes": [
+    ".uxt-fintech"
+   ],
+   "example": ".uxt-fintech .uxt-fintech-talk",
+   "usedIn": [
+    "partials/sections/lets-talk.html"
+   ]
+  },
+  "uxt-fintech-talk-cards": {
+   "kind": "styled",
+   "sources": [
+    "PART W (new)"
+   ],
+   "scope": ".uxt-fintech",
+   "scopes": [
+    ".uxt-fintech"
+   ],
+   "example": ".uxt-fintech .uxt-fintech-talk-cards",
+   "usedIn": [
+    "partials/sections/lets-talk.html"
+   ]
+  },
+  "uxt-fintech-talk-founder": {
+   "kind": "styled",
+   "sources": [
+    "PART W (new)"
+   ],
+   "scope": ".uxt-fintech",
+   "scopes": [
+    ".uxt-fintech"
+   ],
+   "example": ".uxt-fintech .uxt-fintech-talk-founder",
+   "usedIn": [
+    "partials/sections/lets-talk.html"
+   ]
+  },
+  "uxt-fintech-talk-write": {
+   "kind": "styled",
+   "sources": [
+    "PART W (new)"
+   ],
+   "scope": ".uxt-fintech",
+   "scopes": [
+    ".uxt-fintech"
+   ],
+   "example": ".uxt-fintech .uxt-fintech-talk-write",
+   "usedIn": [
+    "partials/sections/lets-talk.html"
+   ]
+  },
+  "uxt-fintech-talk-copy": {
+   "kind": "styled",
+   "sources": [
+    "PART W (new)"
+   ],
+   "scope": ".uxt-fintech",
+   "scopes": [
+    ".uxt-fintech"
+   ],
+   "example": ".uxt-fintech .uxt-fintech-talk-copy",
+   "usedIn": [
+    "partials/sections/lets-talk.html"
+   ]
+  },
+  "uxt-fintech-talk-person": {
+   "kind": "styled",
+   "sources": [
+    "PART W (new)"
+   ],
+   "scope": ".uxt-fintech",
+   "scopes": [
+    ".uxt-fintech"
+   ],
+   "example": ".uxt-fintech .uxt-fintech-talk-person",
+   "usedIn": [
+    "partials/sections/lets-talk.html"
+   ]
+  },
+  "uxt-fintech-talk-title": {
+   "kind": "styled",
+   "sources": [
+    "PART W (new)"
+   ],
+   "scope": ".uxt-fintech",
+   "scopes": [
+    ".uxt-fintech"
+   ],
+   "example": ".uxt-fintech .uxt-fintech-talk-title",
+   "usedIn": [
+    "partials/sections/lets-talk.html"
+   ]
+  },
+  "uxt-fintech-talk-name": {
+   "kind": "styled",
+   "sources": [
+    "PART W (new)"
+   ],
+   "scope": ".uxt-fintech",
+   "scopes": [
+    ".uxt-fintech"
+   ],
+   "example": ".uxt-fintech .uxt-fintech-talk-name",
+   "usedIn": [
+    "partials/sections/lets-talk.html"
+   ]
+  },
+  "uxt-fintech-talk-photo": {
+   "kind": "styled",
+   "sources": [
+    "PART W (new)"
+   ],
+   "scope": ".uxt-fintech",
+   "scopes": [
+    ".uxt-fintech"
+   ],
+   "example": ".uxt-fintech .uxt-fintech-talk-photo",
+   "usedIn": [
+    "partials/sections/lets-talk.html"
+   ]
+  },
+  "uxt-fintech-talk-form": {
+   "kind": "styled",
+   "sources": [
+    "PART W (new)"
+   ],
+   "scope": ".uxt-fintech",
+   "scopes": [
+    ".uxt-fintech"
+   ],
+   "example": ".uxt-fintech .uxt-fintech-talk-form",
+   "usedIn": [
+    "partials/sections/lets-talk.html"
+   ]
+  },
+  "uxt-fintech-talk-row": {
+   "kind": "styled",
+   "sources": [
+    "PART W (new)"
+   ],
+   "scope": ".uxt-fintech",
+   "scopes": [
+    ".uxt-fintech"
+   ],
+   "example": ".uxt-fintech .uxt-fintech-talk-row",
+   "usedIn": [
+    "partials/sections/lets-talk.html"
+   ]
+  },
+  "uxt-fintech-talk-field": {
+   "kind": "styled",
+   "sources": [
+    "PART W (new)"
+   ],
+   "scope": ".uxt-fintech",
+   "scopes": [
+    ".uxt-fintech"
+   ],
+   "example": ".uxt-fintech .uxt-fintech-talk-field",
+   "usedIn": [
+    "partials/sections/lets-talk.html"
+   ]
+  },
+  "uxt-fintech-talk-actions": {
+   "kind": "styled",
+   "sources": [
+    "PART W (new)"
+   ],
+   "scope": ".uxt-fintech",
+   "scopes": [
+    ".uxt-fintech"
+   ],
+   "example": ".uxt-fintech .uxt-fintech-talk-actions",
+   "usedIn": [
+    "partials/sections/lets-talk.html"
+   ]
+  },
+  "uxt-fintech-talk-note": {
+   "kind": "styled",
+   "sources": [
+    "PART W (new)"
+   ],
+   "scope": ".uxt-fintech",
+   "scopes": [
+    ".uxt-fintech"
+   ],
+   "example": ".uxt-fintech .uxt-fintech-talk-note",
+   "usedIn": [
+    "partials/sections/lets-talk.html"
    ]
   },
   "uxt-insights": {

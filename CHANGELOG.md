@@ -2,6 +2,16 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.1 · 14 Dec 2026
+
+FinTech and insurance page restructured to the B2B, SaaS and AI frame (Figma 3440:13000):
+- New story order: hero · Where trust breaks · Results at a glance · What we design · Case studies · Trust check · How we work · Why UXTeam · FAQs · Let's talk.
+- New hero variation (`hero-split.html`, Figma 3440:13830): text on the left, project thumbnails on the right. The logo strip is removed.
+- New sections: `results-glance.html` (Alfred Holdings quote and three safe stats, 3463:31852), case studies (outcome cards with image placeholders, 3446:7736), `why-grid.html` (six reasons and the FWD quote, 3447:31031) and `lets-talk.html` (founder card and contact form, 3447:31364).
+- Trust check restyled to the Figma checklist (3470:33573): card head with count, gradient check circles.
+- Removed: story cards, approach and stats, `client-quote.html`.
+- PART W rewritten; registry regenerated. Docs: COMPONENTS, OPEN-ITEMS, FIGMA-MAP.
+
 ## 2.2.0 · 14 Dec 2026
 
 New page: FinTech and insurance (`src/pages/industry-fintech-insurance.html`), an industry page coded directly from the system (reference: B2B, SaaS and AI, Figma 3440:13000).

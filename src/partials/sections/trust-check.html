@@ -1,14 +1,16 @@
 <!--
   SECTION: Trust check. What we check on every journey in one industry, as a
-  single white card: a header row with the count, six checks in two columns
-  (Phosphor Light icon, short title, one sentence), and a Mist closing row
-  with the audit as the section's one action. First used on the FinTech and
-  insurance industry page (src/pages/industry-fintech-insurance.html).
+  single white scorecard: a header row with the count, six checks in two
+  columns (a check mark in a soft gradient circle, short title, one
+  sentence), and a Mist closing row with the audit as the section's one
+  action. Figma: B2B SaaS and AI page, "08 Adoption checklist", 3470:33573.
+  First used on the FinTech and insurance industry page
+  (src/pages/industry-fintech-insurance.html).
   Use: an industry page's highlighted block (High weight). Copy the block and
-  change the heading, card title, the six checks and their icons. Keep six
-  checks, all stock Phosphor Light (one approach per section, docs/GRAPHICS.md
-  4.5), and one button in the closing row.
-  Surface: white section. The card is white with a Steel border, no shadow.
+  change the heading, card title and the six checks. Keep six checks and one
+  button in the closing row.
+  Surface: white fading to a pale sky tint; the card is white with a Steel
+  border and a soft shadow, as in the Figma frame.
   Scope: PART W (src/css/parts/part-w-fintech.css), only inside
   <div class="uxt-home uxt-fintech"> until a second page needs it.
 -->
@@ -18,59 +20,59 @@
 
       <div class="uxt-fintech-check">
         <div class="uxt-fintech-check-head">
-          <h3 class="uxt-h3">The FinTech and insurance trust check</h3>
-          <span class="uxt-accent">6 checks</span>
+          <h3 class="uxt-h3-sm">FinTech and insurance trust check</h3>
+          <span class="uxt-accent uxt-fintech-check-count">6 checks</span>
         </div>
         <ul class="uxt-fintech-check-grid">
           <li class="uxt-fintech-check-item">
-            <!-- @icon receipt size="32" class="uxt-fintech-check-icon" -->
+            <span class="uxt-fintech-check-mark"><!-- @icon check size="16" class="uxt-fintech-check-tick" --></span>
             <div class="uxt-fintech-check-text">
               <h4 class="uxt-h3-sm">The full cost shows before&nbsp;commitment</h4>
-              <p class="uxt-p uxt-p-sm">Fees, premiums and terms appear before the customer commits, not&nbsp;after.</p>
+              <p class="uxt-p uxt-p-xs">Fees, premiums and terms appear before the customer commits, not&nbsp;after.</p>
             </div>
           </li>
           <li class="uxt-fintech-check-item">
-            <!-- @icon identification-card size="32" class="uxt-fintech-check-icon" -->
+            <span class="uxt-fintech-check-mark"><!-- @icon check size="16" class="uxt-fintech-check-tick" --></span>
             <div class="uxt-fintech-check-text">
               <h4 class="uxt-h3-sm">Every data request says&nbsp;why</h4>
-              <p class="uxt-p uxt-p-sm">People know why each detail or document is needed and how it's&nbsp;protected.</p>
+              <p class="uxt-p uxt-p-xs">People know why each detail or document is needed and how it's&nbsp;protected.</p>
             </div>
           </li>
           <li class="uxt-fintech-check-item">
-            <!-- @icon file-text size="32" class="uxt-fintech-check-icon" -->
+            <span class="uxt-fintech-check-mark"><!-- @icon check size="16" class="uxt-fintech-check-tick" --></span>
             <div class="uxt-fintech-check-text">
               <h4 class="uxt-h3-sm">Key terms sit where decisions&nbsp;happen</h4>
-              <p class="uxt-p uxt-p-sm">Disclosures are readable at the moment they matter, not buried in a&nbsp;PDF.</p>
+              <p class="uxt-p uxt-p-xs">Disclosures are readable at the moment they matter, not buried in a&nbsp;PDF.</p>
             </div>
           </li>
           <li class="uxt-fintech-check-item">
-            <!-- @icon floppy-disk size="32" class="uxt-fintech-check-icon" -->
+            <span class="uxt-fintech-check-mark"><!-- @icon check size="16" class="uxt-fintech-check-tick" --></span>
             <div class="uxt-fintech-check-text">
               <h4 class="uxt-h3-sm">Applications save progress</h4>
-              <p class="uxt-p uxt-p-sm">People can pause and come back, so a missing document doesn't mean starting&nbsp;over.</p>
+              <p class="uxt-p uxt-p-xs">People can pause and come back, so a missing document doesn't mean starting&nbsp;over.</p>
             </div>
           </li>
           <li class="uxt-fintech-check-item">
-            <!-- @icon eye size="32" class="uxt-fintech-check-icon" -->
+            <span class="uxt-fintech-check-mark"><!-- @icon check size="16" class="uxt-fintech-check-tick" --></span>
             <div class="uxt-fintech-check-text">
               <h4 class="uxt-h3-sm">Status is always visible</h4>
-              <p class="uxt-p uxt-p-sm">Customers see where a claim, transfer or payout stands without&nbsp;calling.</p>
+              <p class="uxt-p uxt-p-xs">Customers see where a claim, transfer or payout stands without&nbsp;calling.</p>
             </div>
           </li>
           <li class="uxt-fintech-check-item">
-            <!-- @icon sparkle size="32" class="uxt-fintech-check-icon" -->
+            <span class="uxt-fintech-check-mark"><!-- @icon check size="16" class="uxt-fintech-check-tick" --></span>
             <div class="uxt-fintech-check-text">
               <h4 class="uxt-h3-sm">AI decisions can be&nbsp;explained</h4>
-              <p class="uxt-p uxt-p-sm">When AI scores, flags or recommends, people see why and can reach a&nbsp;person.</p>
+              <p class="uxt-p uxt-p-xs">When AI scores, flags or recommends, people see why and can reach a&nbsp;person.</p>
             </div>
           </li>
         </ul>
         <div class="uxt-fintech-check-foot">
           <div class="uxt-fintech-check-foot-text">
-            <h3 class="uxt-h3">See how your journey scores</h3>
-            <p class="uxt-p uxt-p-sm">Our UX audit checks all six, plus your key flows, and gives you a prioritized report in about 3 days once we have analytics&nbsp;access.</p>
+            <h3 class="uxt-h3-sm">See how your journey scores</h3>
+            <p class="uxt-p uxt-p-xs">Our UX audit checks all six, plus your key flows, and gives you a prioritized report in about 3 days once we have analytics&nbsp;access.</p>
           </div>
-          <!-- @include partials/elements/button.html type="primary" label="Start an Audit" href="#" -->
+          <!-- @include partials/elements/button.html type="primary" label="Book a UX Audit" href="#" -->
         </div>
       </div>
     </div>

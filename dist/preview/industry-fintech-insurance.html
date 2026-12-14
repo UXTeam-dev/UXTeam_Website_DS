@@ -18,37 +18,58 @@ body{margin:0}
 <header class="preview-header"><a href="#" class="preview-logo">UXTeam</a><nav><a href="#">What We Do</a><a href="#">UXAudit</a><a href="#">Work</a><a href="#">About</a><a href="#">Insights</a><a href="#">Contact</a></nav></header>
 <p class="preview-note">Preview. Images load from https://new.ux.team. Aeonik shows only where it is installed. Header and FAQ script are stand-ins.</p>
 <!-- ============================================================
-     UXTEAM: FINTECH AND INSURANCE INDUSTRY PAGE  (no Figma frame yet;
-     the story follows the B2B SaaS and AI page, Figma 3440:13000,
-     rebuilt from the approved sections in this repo)
+     UXTEAM: FINTECH AND INSURANCE INDUSTRY PAGE
+     Layout follows the B2B SaaS and AI page, Figma 3440:13000
+     ("Page variation 3 · Problem first"), with FinTech and insurance copy.
      URL (proposed): /industries/fintech-insurance/
      Paste into one Salient "Raw HTML" element (page body only).
-     Header, "Book a Discovery Call" and footer come from the global
-     sections, so they are not in this file.
-     CSS: uxteam-site.css (Part C: hero, logo strip, services band,
-     story cards, process, approach and stats, FAQ) + PART W
-     (src/css/parts/part-w-fintech.css: journey strip, trust check,
-     client quote).
-     Story order: claim (hero) > tension (where trust breaks) > answer
-     (what we design) > proof (client stories) > point of view (trust
-     check, audit action) > method (process) > why us (approach and
-     facts) > client voice > objections (FAQ) > ask (booking card).
-     Bands: Deep Navy = what we design; Warm Glow = why UXTeam.
+     The header and footer come from the global sections. This page ends
+     with its own Let's talk section, so switch the global "Book a
+     Discovery Call" card off for this page (WordPress setting).
+     CSS: uxteam-site.css (Part C: services band, outcome cards, process,
+     FAQ) + PART W (src/css/parts/part-w-fintech.css: split hero, journey
+     strip, results, case study band visual, trust check, why grid,
+     let's talk).
+     Story order: claim (split hero) > tension (where trust breaks) >
+     proof (results at a glance) > answer (what we design) > evidence
+     (case studies) > point of view and first step (trust check, UX
+     audit) > method (how we work) > why us (why grid, client quote) >
+     objections (FAQ) > ask (let's talk).
+     Bands: Deep Navy = what we design. Tints: results strip and let's
+     talk form card (Sky to Peach), trust check section (white to pale
+     sky).
      Images to upload to /wp-content/uploads/2026/12/:
-     alfred-holdings-logo.svg, enoviq-logo.svg (story card logos).
+     alfred-holdings-logo.svg (case card), six hero project thumbnails,
+     two case study visuals, a headshot of Hussain Fakhruddin.
      FWD uses the logo strip file homepage_banner_logo05_2x.webp.
-     Links still to set: story cards, Learn More, Start an Audit (#).
+     Links still to set: Learn More, Read Case, Explore Case Studies,
+     Book a UX Audit (#). The Let's talk form needs the developers'
+     form handler.
      ============================================================ -->
 <div class="uxt-home uxt-fintech">
 
-  <!-- ================= 1. HERO + LOGO STRIP ================= -->
-  <div class="uxt-full uxt-section uxt-hero">
-    <div class="uxt-container">
-      <div class="uxt-hero-content">
+  <!-- ================= 1. HERO (split hero, PART W; no logo strip) ================= -->
+  <!--
+  SECTION: Split hero (hero variation 2). Dark display hero (Hero Dusk) with
+  the copy on the left and a column of project thumbnails on the right that
+  fade into the page. No logo strip. Figma: B2B SaaS and AI page,
+  "01 Hero (from hero frame 3)", 3440:13830. First used on the FinTech and
+  insurance industry page (src/pages/industry-fintech-insurance.html).
+  Use: an industry or service page hero. Copy the block and change the
+  eyebrow, H1, intro and the six thumbnails. Keep one CTA.
+  Thumbnails: labeled placeholders (PART S) until real project images are
+  supplied. Never a mockup that was not delivered.
+  Scope: PART W (src/css/parts/part-w-fintech.css), only inside
+  <div class="uxt-home uxt-fintech"> until a second page needs it.
+  Tablet and mobile: copy first, thumbnails below in a shorter strip.
+-->
+  <div class="uxt-full uxt-section uxt-hero uxt-fintech-hero">
+    <div class="uxt-container uxt-fintech-hero-grid">
+      <div class="uxt-fintech-hero-text">
         <p class="uxt-subheading underline-sky-blue uxt-white">FinTech and insurance</p>
         <h1 class="uxt-h1 uxt-white">Design that makes<br> finance feel&nbsp;safe</h1>
-        <p class="uxt-p uxt-p-lg uxt-white">We help FinTech and insurance teams design quotes, onboarding and claims that customers finish, with trust and compliance built in from the first&nbsp;screen.</p>
-        <a href="#book-call" class="uxt-button uxt-button-primary uxt-button-dark">
+        <p class="uxt-p uxt-white">We help FinTech and insurance teams design quotes, onboarding and claims that customers finish, with trust and compliance built in from the first&nbsp;screen.</p>
+        <a href="#lets-talk" class="uxt-button uxt-button-primary uxt-button-dark">
   <span class="uxt-button-label">Book a Discovery Call</span>
   <span class="uxt-button-circle">
     <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -56,41 +77,19 @@ body{margin:0}
   </span>
 </a>
       </div>
+      <div class="uxt-fintech-hero-media">
+        <div class="uxt-fintech-hero-col">
+          <div class="uxt-placeholder uxt-fintech-hero-thumb uxt-fintech-thumb-a" role="img" aria-label="Image to come: insurance quote flow"><p class="uxt-p uxt-p-xs uxt-placeholder-label">[Image: insurance quote flow]</p></div>
+          <div class="uxt-placeholder uxt-fintech-hero-thumb" role="img" aria-label="Image to come: claims status screen"><p class="uxt-p uxt-p-xs uxt-placeholder-label">[Image: claims status screen]</p></div>
+          <div class="uxt-placeholder uxt-fintech-hero-thumb" role="img" aria-label="Image to come: advisor portal"><p class="uxt-p uxt-p-xs uxt-placeholder-label">[Image: advisor portal]</p></div>
+        </div>
+        <div class="uxt-fintech-hero-col">
+          <div class="uxt-placeholder uxt-fintech-hero-thumb uxt-fintech-thumb-b" role="img" aria-label="Image to come: investment dashboard"><p class="uxt-p uxt-p-xs uxt-placeholder-label">[Image: investment dashboard]</p></div>
+          <div class="uxt-placeholder uxt-fintech-hero-thumb uxt-fintech-thumb-d" role="img" aria-label="Image to come: onboarding and identity check"><p class="uxt-p uxt-p-xs uxt-placeholder-label">[Image: onboarding and identity check]</p></div>
+          <div class="uxt-placeholder uxt-fintech-hero-thumb" role="img" aria-label="Image to come: policy comparison page"><p class="uxt-p uxt-p-xs uxt-placeholder-label">[Image: policy comparison page]</p></div>
+        </div>
+      </div>
     </div>
-    <div class="uxt-logos">
-        <p class="uxt-p uxt-p-sm uxt-logos-title">Trusted by B2B companies worldwide</p>
-
-        <div class="uxt-logos-track">
-            <div class="uxt-logos-list">
-            <div class="uxt-logo-item"><img src="https://new.ux.team/wp-content/uploads/2026/10/homepage_banner_logo01_2x.webp" alt="SLAPS"></div>
-            <div class="uxt-logo-item"><img src="https://new.ux.team/wp-content/uploads/2026/10/homepage_banner_logo02_2x.webp" alt="RBBi"></div>
-            <div class="uxt-logo-item"><img src="https://new.ux.team/wp-content/uploads/2026/10/homepage_banner_logo03_2x.webp" alt="Section"></div>
-            <div class="uxt-logo-item"><img src="https://new.ux.team/wp-content/uploads/2026/10/homepage_banner_logo04_2x.webp" alt="DS Live"></div>
-            <div class="uxt-logo-item"><img src="https://new.ux.team/wp-content/uploads/2026/10/homepage_banner_logo05_2x.webp" alt="FWD"></div>
-            <div class="uxt-logo-item"><img src="https://new.ux.team/wp-content/uploads/2026/10/homepage_banner_logo06_2x.webp" alt="Trescon"></div>
-            <div class="uxt-logo-item"><img src="https://new.ux.team/wp-content/uploads/2026/10/homepage_banner_logo07_2x.webp" alt="The Squaircle"></div>
-            <div class="uxt-logo-item uxt-logo-dark"><img src="https://new.ux.team/wp-content/uploads/2026/10/homepage_banner_logo08_2x.webp" alt="Terrapinn"></div>
-            <div class="uxt-logo-item uxt-logo-raw"><img src="https://new.ux.team/wp-content/uploads/2026/10/homepage_banner_logo09_2x.webp" alt="Client logo"></div>
-            <div class="uxt-logo-item uxt-logo-dark"><img src="https://new.ux.team/wp-content/uploads/2026/10/homepage_banner_logo10_2x.webp" alt="Alta DX"></div>
-            <div class="uxt-logo-item"><img src="https://new.ux.team/wp-content/uploads/2026/10/homepage_banner_logo11_2x.webp" alt="Atomic North"></div>
-            </div>
-
-            <!-- Duplicate list for seamless scrolling -->
-            <div class="uxt-logos-list" aria-hidden="true">
-            <div class="uxt-logo-item"><img src="https://new.ux.team/wp-content/uploads/2026/10/homepage_banner_logo01_2x.webp" alt=""></div>
-            <div class="uxt-logo-item"><img src="https://new.ux.team/wp-content/uploads/2026/10/homepage_banner_logo02_2x.webp" alt=""></div>
-            <div class="uxt-logo-item"><img src="https://new.ux.team/wp-content/uploads/2026/10/homepage_banner_logo03_2x.webp" alt=""></div>
-            <div class="uxt-logo-item"><img src="https://new.ux.team/wp-content/uploads/2026/10/homepage_banner_logo04_2x.webp" alt=""></div>
-            <div class="uxt-logo-item"><img src="https://new.ux.team/wp-content/uploads/2026/10/homepage_banner_logo05_2x.webp" alt=""></div>
-            <div class="uxt-logo-item"><img src="https://new.ux.team/wp-content/uploads/2026/10/homepage_banner_logo06_2x.webp" alt=""></div>
-            <div class="uxt-logo-item"><img src="https://new.ux.team/wp-content/uploads/2026/10/homepage_banner_logo07_2x.webp" alt=""></div>
-            <div class="uxt-logo-item uxt-logo-dark"><img src="https://new.ux.team/wp-content/uploads/2026/10/homepage_banner_logo08_2x.webp" alt=""></div>
-            <div class="uxt-logo-item uxt-logo-raw"><img src="https://new.ux.team/wp-content/uploads/2026/10/homepage_banner_logo09_2x.webp" alt=""></div>
-            <div class="uxt-logo-item uxt-logo-dark"><img src="https://new.ux.team/wp-content/uploads/2026/10/homepage_banner_logo10_2x.webp" alt=""></div>
-            <div class="uxt-logo-item"><img src="https://new.ux.team/wp-content/uploads/2026/10/homepage_banner_logo11_2x.webp" alt=""></div>
-            </div>
-        </div>
-        </div>
   </div>
 
   <!-- ================= 2. WHERE TRUST BREAKS (journey strip, PART W) ================= -->
@@ -145,7 +144,39 @@ body{margin:0}
     </div>
   </div>
 
-  <!-- ================= 3. WHAT WE DESIGN (Deep Navy; the services section, Part C, copy for this industry) ================= -->
+  <!-- ================= 3. RESULTS AT A GLANCE (client quote + three numbers, PART W) ================= -->
+  <div class="uxt-full uxt-section uxt-fintech-results">
+    <div class="uxt-container">
+      <figure class="uxt-fintech-results-quote">
+        <p class="uxt-subheading underline-sky-blue">Results at a glance</p>
+        <blockquote class="uxt-fintech-results-text">“UXTeam helped us improve complex insurance and investment journeys into more intuitive, conversion focused experiences driven by UX strategy and structured execution, while maintaining clarity and trust for end&nbsp;users.”</blockquote>
+        <figcaption class="uxt-fintech-person">
+          <span class="uxt-fintech-person-photo" role="img" aria-label="Photo to come: Hussain Fakhruddin"></span>
+          <span class="uxt-fintech-person-text">
+            <span class="uxt-accent">Hussain Fakhruddin</span>
+            <span class="uxt-p uxt-p-xs uxt-fintech-person-role">Group CTO, Alfred Holdings · Insurance and investment</span>
+          </span>
+        </figcaption>
+      </figure>
+
+      <div class="uxt-fintech-stats">
+        <div class="uxt-fintech-stat">
+          <p class="uxt-fintech-stat-num">3 days</p>
+          <p class="uxt-p uxt-p-sm">Turnaround for a UX audit report</p>
+        </div>
+        <div class="uxt-fintech-stat">
+          <p class="uxt-fintech-stat-num">450+</p>
+          <p class="uxt-p uxt-p-sm">Projects designed, including insurance and investment&nbsp;platforms</p>
+        </div>
+        <div class="uxt-fintech-stat">
+          <p class="uxt-fintech-stat-num">8+</p>
+          <p class="uxt-p uxt-p-sm">Years in business, with offices in the UAE, India and the&nbsp;USA</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= 4. WHAT WE DESIGN (Deep Navy; the services section, Part C, copy for this industry) ================= -->
   <div class="uxt-full uxt-section uxt-services">
     <div class="uxt-container">
       <div class="uxt-heading">
@@ -170,7 +201,7 @@ body{margin:0}
             <div class="uxt-service-card">
               <h3 class="uxt-h3 uxt-white">UX strategy workshop</h3>
               <p class="uxt-p uxt-white">A working session with your product, risk and compliance leads that ends in a prioritized&nbsp;roadmap.</p>
-              <a href="#book-call" class="uxt-button uxt-button-subtle">
+              <a href="#lets-talk" class="uxt-button uxt-button-subtle">
   <span class="uxt-button-label">Book a Discovery Call</span>
   <span class="uxt-button-circle">
     <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -228,66 +259,87 @@ body{margin:0}
     </div>
   </div>
 
-  <!-- ================= 4. CLIENT STORIES (the story cards, Part C) ================= -->
-  <div class="uxt-full uxt-section uxt-stories">
+  <!-- ================= 5. CASE STUDIES (the outcome cards, Part C, with a labeled placeholder for the product visual) ================= -->
+  <div class="uxt-full uxt-section uxt-fintech-cases">
     <div class="uxt-container">
       <div class="uxt-heading">
-        <p class="uxt-subheading underline-sky-blue">Client stories</p>
-        <h2 class="uxt-h2">How we've helped insurers and FinTech&nbsp;teams</h2>
+  <p class="uxt-subheading underline-sky-blue">Case studies</p>
+  <h2 class="uxt-h2">How we've helped insurers and investment&nbsp;platforms</h2>
+  <p class="uxt-p">Recent work for an insurance marketplace and a pan-Asian&nbsp;insurer.</p>
+</div>
+
+      <div class="uxt-case-grid">
+        <div class="uxt-case-card uxt-case-green">
+          <div class="uxt-case-top">
+            <img class="uxt-case-logo" src="https://new.ux.team/wp-content/uploads/2026/12/alfred-holdings-logo.svg" alt="Alfred Holdings">
+            <span class="uxt-accent">Insurance and investment &nbsp;·&nbsp; Dubai</span>
+          </div>
+          <h3 class="uxt-h3 uxt-case-title">Audited and redesigned the key journeys on InsuranceMarket.ae and InvestmentMarket.ae.</h3>
+          <div class="uxt-case-visual">
+            <div class="uxt-placeholder uxt-fintech-case-ph" role="img" aria-label="Image to come: InsuranceMarket.ae screens"><p class="uxt-p uxt-p-xs uxt-placeholder-label">[Image: InsuranceMarket.ae screens]</p></div>
+            <div class="uxt-case-stat">
+              <p class="uxt-h3 uxt-white uxt-case-metric">2 platforms</p>
+              <p class="uxt-p uxt-white uxt-case-suffix">clearer decisions,<br> less friction</p>
+              <a href="#" class="uxt-button uxt-button-secondary uxt-button-dark">
+                <span class="uxt-button-label">Read Case</span>
+                <span class="uxt-button-circle">
+                  <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="uxt-case-card uxt-case-purple">
+          <div class="uxt-case-top">
+            <img class="uxt-case-logo uxt-fintech-logo-tile" src="https://new.ux.team/wp-content/uploads/2026/10/homepage_banner_logo05_2x.webp" alt="FWD">
+            <span class="uxt-accent">Insurance &nbsp;·&nbsp; Hong Kong</span>
+          </div>
+          <h3 class="uxt-h3 uxt-case-title">Turned new insurance ideas into prototypes with FWD Group's innovation&nbsp;team.</h3>
+          <div class="uxt-case-visual">
+            <div class="uxt-placeholder uxt-fintech-case-ph" role="img" aria-label="Image to come: FWD prototype screens"><p class="uxt-p uxt-p-xs uxt-placeholder-label">[Image: FWD prototype screens]</p></div>
+            <div class="uxt-case-stat">
+              <p class="uxt-h3 uxt-white uxt-case-metric">Multiple markets</p>
+              <p class="uxt-p uxt-white uxt-case-suffix">across Asia</p>
+              <a href="#" class="uxt-button uxt-button-secondary uxt-button-dark">
+                <span class="uxt-button-label">Read Case</span>
+                <span class="uxt-button-circle">
+                  <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </span>
+              </a>
+            </div>
+          </div>
+        </div>
       </div>
-      <div class="uxt-story-grid">
-        <a href="#" class="uxt-story-card uxt-story-link uxt-button-trigger" aria-label="Read the Alfred Holdings story">
-          <img class="uxt-story-card-logo" src="https://new.ux.team/wp-content/uploads/2026/12/alfred-holdings-logo.svg" alt="Alfred Holdings" width="64" height="64" loading="lazy">
-          <h3 class="uxt-h3">Driving UX Strategy and Conversion-Focused Design Across Its Platforms</h3>
-          <span class="uxt-accent">Insurance and investment platforms<br>Dubai, UAE</span>
-          <span class="uxt-button uxt-button-secondary" aria-hidden="true">
-  <span class="uxt-button-label">Read Story</span>
+
+      <div class="uxt-fintech-cases-cta">
+        <a href="#" class="uxt-button uxt-button-primary">
+  <span class="uxt-button-label">Explore Case Studies</span>
   <span class="uxt-button-circle">
     <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
     <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
   </span>
-</span>
-        </a>
-        <a href="#" class="uxt-story-card uxt-story-link uxt-button-trigger" aria-label="Read the FWD Group story">
-          <img class="uxt-story-card-logo uxt-logo-wide" src="https://new.ux.team/wp-content/uploads/2026/10/homepage_banner_logo05_2x.webp" alt="FWD" width="131" height="44" loading="lazy">
-          <h3 class="uxt-h3">Helping a Leading Asian Insurer Accelerate Innovation Through Strategic UX</h3>
-          <span class="uxt-accent">Insurance<br>Hong Kong</span>
-          <span class="uxt-button uxt-button-secondary" aria-hidden="true">
-  <span class="uxt-button-label">Read Story</span>
-  <span class="uxt-button-circle">
-    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-  </span>
-</span>
-        </a>
-        <a href="#" class="uxt-story-card uxt-story-link uxt-button-trigger" aria-label="Read the Enoviq story">
-          <img class="uxt-story-card-logo" src="https://new.ux.team/wp-content/uploads/2026/12/enoviq-logo.svg" alt="Enoviq" width="64" height="64" loading="lazy">
-          <h3 class="uxt-h3">Helping an InsurTech Company Simplify Complex Ideas With Presentation Design</h3>
-          <span class="uxt-accent">InsurTech<br>Singapore</span>
-          <span class="uxt-button uxt-button-secondary" aria-hidden="true">
-  <span class="uxt-button-label">Read Story</span>
-  <span class="uxt-button-circle">
-    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-  </span>
-</span>
-        </a>
+</a>
       </div>
     </div>
   </div>
 
-  <!-- ================= 5. TRUST CHECK (High; PART W) ================= -->
+  <!-- ================= 6. TRUST CHECK (High; PART W) ================= -->
   <!--
   SECTION: Trust check. What we check on every journey in one industry, as a
-  single white card: a header row with the count, six checks in two columns
-  (Phosphor Light icon, short title, one sentence), and a Mist closing row
-  with the audit as the section's one action. First used on the FinTech and
-  insurance industry page (src/pages/industry-fintech-insurance.html).
+  single white scorecard: a header row with the count, six checks in two
+  columns (a check mark in a soft gradient circle, short title, one
+  sentence), and a Mist closing row with the audit as the section's one
+  action. Figma: B2B SaaS and AI page, "08 Adoption checklist", 3470:33573.
+  First used on the FinTech and insurance industry page
+  (src/pages/industry-fintech-insurance.html).
   Use: an industry page's highlighted block (High weight). Copy the block and
-  change the heading, card title, the six checks and their icons. Keep six
-  checks, all stock Phosphor Light (one approach per section, docs/GRAPHICS.md
-  4.5), and one button in the closing row.
-  Surface: white section. The card is white with a Steel border, no shadow.
+  change the heading, card title and the six checks. Keep six checks and one
+  button in the closing row.
+  Surface: white fading to a pale sky tint; the card is white with a Steel
+  border and a soft shadow, as in the Figma frame.
   Scope: PART W (src/css/parts/part-w-fintech.css), only inside
   <div class="uxt-home uxt-fintech"> until a second page needs it.
 -->
@@ -301,60 +353,60 @@ body{margin:0}
 
       <div class="uxt-fintech-check">
         <div class="uxt-fintech-check-head">
-          <h3 class="uxt-h3">The FinTech and insurance trust check</h3>
-          <span class="uxt-accent">6 checks</span>
+          <h3 class="uxt-h3-sm">FinTech and insurance trust check</h3>
+          <span class="uxt-accent uxt-fintech-check-count">6 checks</span>
         </div>
         <ul class="uxt-fintech-check-grid">
           <li class="uxt-fintech-check-item">
-            <svg class="uxt-fintech-check-icon" width="32" height="32" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M182,104a6,6,0,0,1-6,6H80a6,6,0,0,1,0-12h96A6,6,0,0,1,182,104Zm-6,26H80a6,6,0,0,0,0,12h96a6,6,0,0,0,0-12Zm54-74V208a6,6,0,0,1-2.85,5.1,5.93,5.93,0,0,1-3.15.9,6,6,0,0,1-2.68-.63L192,198.71l-29.32,14.66a6,6,0,0,1-5.36,0L128,198.71,98.68,213.37a6,6,0,0,1-5.36,0L64,198.71,34.68,213.37A6,6,0,0,1,26,208V56A14,14,0,0,1,40,42H216A14,14,0,0,1,230,56Zm-12,0a2,2,0,0,0-2-2H40a2,2,0,0,0-2,2V198.29l23.32-11.66a6,6,0,0,1,5.36,0L96,201.29l29.32-14.66a6,6,0,0,1,5.36,0L160,201.29l29.32-14.66a6,6,0,0,1,5.36,0L218,198.29Z"/></svg>
+            <span class="uxt-fintech-check-mark"><svg class="uxt-fintech-check-tick" width="16" height="16" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M228.24,76.24l-128,128a6,6,0,0,1-8.48,0l-56-56a6,6,0,0,1,8.48-8.48L96,191.51,219.76,67.76a6,6,0,0,1,8.48,8.48Z"/></svg></span>
             <div class="uxt-fintech-check-text">
               <h4 class="uxt-h3-sm">The full cost shows before&nbsp;commitment</h4>
-              <p class="uxt-p uxt-p-sm">Fees, premiums and terms appear before the customer commits, not&nbsp;after.</p>
+              <p class="uxt-p uxt-p-xs">Fees, premiums and terms appear before the customer commits, not&nbsp;after.</p>
             </div>
           </li>
           <li class="uxt-fintech-check-item">
-            <svg class="uxt-fintech-check-icon" width="32" height="32" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M198,112a6,6,0,0,1-6,6H152a6,6,0,0,1,0-12h40A6,6,0,0,1,198,112Zm-6,26H152a6,6,0,0,0,0,12h40a6,6,0,0,0,0-12Zm38-82V200a14,14,0,0,1-14,14H40a14,14,0,0,1-14-14V56A14,14,0,0,1,40,42H216A14,14,0,0,1,230,56Zm-12,0a2,2,0,0,0-2-2H40a2,2,0,0,0-2,2V200a2,2,0,0,0,2,2H216a2,2,0,0,0,2-2ZM133.81,166.51a6,6,0,0,1-11.62,3C119.34,158.38,108.08,150,96,150s-23.33,8.38-26.19,19.5a6,6,0,0,1-11.62-3A38,38,0,0,1,76.78,143a30,30,0,1,1,38.45,0A38,38,0,0,1,133.81,166.51ZM96,138a18,18,0,1,0-18-18A18,18,0,0,0,96,138Z"/></svg>
+            <span class="uxt-fintech-check-mark"><svg class="uxt-fintech-check-tick" width="16" height="16" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M228.24,76.24l-128,128a6,6,0,0,1-8.48,0l-56-56a6,6,0,0,1,8.48-8.48L96,191.51,219.76,67.76a6,6,0,0,1,8.48,8.48Z"/></svg></span>
             <div class="uxt-fintech-check-text">
               <h4 class="uxt-h3-sm">Every data request says&nbsp;why</h4>
-              <p class="uxt-p uxt-p-sm">People know why each detail or document is needed and how it's&nbsp;protected.</p>
+              <p class="uxt-p uxt-p-xs">People know why each detail or document is needed and how it's&nbsp;protected.</p>
             </div>
           </li>
           <li class="uxt-fintech-check-item">
-            <svg class="uxt-fintech-check-icon" width="32" height="32" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M212.24,83.76l-56-56A6,6,0,0,0,152,26H56A14,14,0,0,0,42,40V216a14,14,0,0,0,14,14H200a14,14,0,0,0,14-14V88A6,6,0,0,0,212.24,83.76ZM158,46.48,193.52,82H158ZM200,218H56a2,2,0,0,1-2-2V40a2,2,0,0,1,2-2h90V88a6,6,0,0,0,6,6h50V216A2,2,0,0,1,200,218Zm-34-82a6,6,0,0,1-6,6H96a6,6,0,0,1,0-12h64A6,6,0,0,1,166,136Zm0,32a6,6,0,0,1-6,6H96a6,6,0,0,1,0-12h64A6,6,0,0,1,166,168Z"/></svg>
+            <span class="uxt-fintech-check-mark"><svg class="uxt-fintech-check-tick" width="16" height="16" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M228.24,76.24l-128,128a6,6,0,0,1-8.48,0l-56-56a6,6,0,0,1,8.48-8.48L96,191.51,219.76,67.76a6,6,0,0,1,8.48,8.48Z"/></svg></span>
             <div class="uxt-fintech-check-text">
               <h4 class="uxt-h3-sm">Key terms sit where decisions&nbsp;happen</h4>
-              <p class="uxt-p uxt-p-sm">Disclosures are readable at the moment they matter, not buried in a&nbsp;PDF.</p>
+              <p class="uxt-p uxt-p-xs">Disclosures are readable at the moment they matter, not buried in a&nbsp;PDF.</p>
             </div>
           </li>
           <li class="uxt-fintech-check-item">
-            <svg class="uxt-fintech-check-icon" width="32" height="32" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M217.9,73.42,182.58,38.1a13.9,13.9,0,0,0-9.89-4.1H48A14,14,0,0,0,34,48V208a14,14,0,0,0,14,14H208a14,14,0,0,0,14-14V83.31A13.9,13.9,0,0,0,217.9,73.42ZM170,210H86V152a2,2,0,0,1,2-2h80a2,2,0,0,1,2,2Zm40-2a2,2,0,0,1-2,2H182V152a14,14,0,0,0-14-14H88a14,14,0,0,0-14,14v58H48a2,2,0,0,1-2-2V48a2,2,0,0,1,2-2H172.69a2,2,0,0,1,1.41.58L209.42,81.9a2,2,0,0,1,.58,1.41ZM158,72a6,6,0,0,1-6,6H96a6,6,0,0,1,0-12h56A6,6,0,0,1,158,72Z"/></svg>
+            <span class="uxt-fintech-check-mark"><svg class="uxt-fintech-check-tick" width="16" height="16" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M228.24,76.24l-128,128a6,6,0,0,1-8.48,0l-56-56a6,6,0,0,1,8.48-8.48L96,191.51,219.76,67.76a6,6,0,0,1,8.48,8.48Z"/></svg></span>
             <div class="uxt-fintech-check-text">
               <h4 class="uxt-h3-sm">Applications save progress</h4>
-              <p class="uxt-p uxt-p-sm">People can pause and come back, so a missing document doesn't mean starting&nbsp;over.</p>
+              <p class="uxt-p uxt-p-xs">People can pause and come back, so a missing document doesn't mean starting&nbsp;over.</p>
             </div>
           </li>
           <li class="uxt-fintech-check-item">
-            <svg class="uxt-fintech-check-icon" width="32" height="32" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M245.48,125.57c-.34-.78-8.66-19.23-27.24-37.81C201,70.54,171.38,50,128,50S55,70.54,37.76,87.76c-18.58,18.58-26.9,37-27.24,37.81a6,6,0,0,0,0,4.88c.34.77,8.66,19.22,27.24,37.8C55,185.47,84.62,206,128,206s73-20.53,90.24-37.75c18.58-18.58,26.9-37,27.24-37.8A6,6,0,0,0,245.48,125.57ZM128,194c-31.38,0-58.78-11.42-81.45-33.93A134.77,134.77,0,0,1,22.69,128,134.56,134.56,0,0,1,46.55,95.94C69.22,73.42,96.62,62,128,62s58.78,11.42,81.45,33.94A134.56,134.56,0,0,1,233.31,128C226.94,140.21,195,194,128,194Zm0-112a46,46,0,1,0,46,46A46.06,46.06,0,0,0,128,82Zm0,80a34,34,0,1,1,34-34A34,34,0,0,1,128,162Z"/></svg>
+            <span class="uxt-fintech-check-mark"><svg class="uxt-fintech-check-tick" width="16" height="16" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M228.24,76.24l-128,128a6,6,0,0,1-8.48,0l-56-56a6,6,0,0,1,8.48-8.48L96,191.51,219.76,67.76a6,6,0,0,1,8.48,8.48Z"/></svg></span>
             <div class="uxt-fintech-check-text">
               <h4 class="uxt-h3-sm">Status is always visible</h4>
-              <p class="uxt-p uxt-p-sm">Customers see where a claim, transfer or payout stands without&nbsp;calling.</p>
+              <p class="uxt-p uxt-p-xs">Customers see where a claim, transfer or payout stands without&nbsp;calling.</p>
             </div>
           </li>
           <li class="uxt-fintech-check-item">
-            <svg class="uxt-fintech-check-icon" width="32" height="32" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M196.89,130.94,144.4,111.6,125.06,59.11a13.92,13.92,0,0,0-26.12,0L79.6,111.6,27.11,130.94a13.92,13.92,0,0,0,0,26.12L79.6,176.4l19.34,52.49a13.92,13.92,0,0,0,26.12,0L144.4,176.4l52.49-19.34a13.92,13.92,0,0,0,0-26.12Zm-4.15,14.86-55.08,20.3a6,6,0,0,0-3.56,3.56l-20.3,55.08a1.92,1.92,0,0,1-3.6,0L89.9,169.66a6,6,0,0,0-3.56-3.56L31.26,145.8a1.92,1.92,0,0,1,0-3.6l55.08-20.3a6,6,0,0,0,3.56-3.56l20.3-55.08a1.92,1.92,0,0,1,3.6,0l20.3,55.08a6,6,0,0,0,3.56,3.56l55.08,20.3a1.92,1.92,0,0,1,0,3.6ZM146,40a6,6,0,0,1,6-6h18V16a6,6,0,0,1,12,0V34h18a6,6,0,0,1,0,12H182V64a6,6,0,0,1-12,0V46H152A6,6,0,0,1,146,40ZM246,88a6,6,0,0,1-6,6H230v10a6,6,0,0,1-12,0V94H208a6,6,0,0,1,0-12h10V72a6,6,0,0,1,12,0V82h10A6,6,0,0,1,246,88Z"/></svg>
+            <span class="uxt-fintech-check-mark"><svg class="uxt-fintech-check-tick" width="16" height="16" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M228.24,76.24l-128,128a6,6,0,0,1-8.48,0l-56-56a6,6,0,0,1,8.48-8.48L96,191.51,219.76,67.76a6,6,0,0,1,8.48,8.48Z"/></svg></span>
             <div class="uxt-fintech-check-text">
               <h4 class="uxt-h3-sm">AI decisions can be&nbsp;explained</h4>
-              <p class="uxt-p uxt-p-sm">When AI scores, flags or recommends, people see why and can reach a&nbsp;person.</p>
+              <p class="uxt-p uxt-p-xs">When AI scores, flags or recommends, people see why and can reach a&nbsp;person.</p>
             </div>
           </li>
         </ul>
         <div class="uxt-fintech-check-foot">
           <div class="uxt-fintech-check-foot-text">
-            <h3 class="uxt-h3">See how your journey scores</h3>
-            <p class="uxt-p uxt-p-sm">Our UX audit checks all six, plus your key flows, and gives you a prioritized report in about 3 days once we have analytics&nbsp;access.</p>
+            <h3 class="uxt-h3-sm">See how your journey scores</h3>
+            <p class="uxt-p uxt-p-xs">Our UX audit checks all six, plus your key flows, and gives you a prioritized report in about 3 days once we have analytics&nbsp;access.</p>
           </div>
           <a href="#" class="uxt-button uxt-button-primary">
-  <span class="uxt-button-label">Start an Audit</span>
+  <span class="uxt-button-label">Book a UX Audit</span>
   <span class="uxt-button-circle">
     <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
     <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -365,7 +417,7 @@ body{margin:0}
     </div>
   </div>
 
-  <!-- ================= 6. HOW WE WORK (the approved process section, unchanged) ================= -->
+  <!-- ================= 7. HOW WE WORK (the approved process section, unchanged) ================= -->
   <!-- ================= 6. HOW WE WORK ================= -->
   <div class="uxt-full uxt-section uxt-process">
     <div class="uxt-container">
@@ -409,51 +461,68 @@ body{margin:0}
     </div>
   </div>
 
-  <!-- ================= 7. WHY UXTEAM (Warm Glow; approach + stats, Part C, copy for this industry) ================= -->
-  <div class="uxt-full uxt-section uxt-approach">
+  <!-- ================= 8. WHY UXTEAM (why grid + client quote, PART W) ================= -->
+  <!--
+  SECTION: Why UXTeam grid. Six reasons in a 3 x 2 grid split by Steel
+  hairlines (Phosphor Light icon, short title, one or two sentences), then one
+  published client quote with a large Sky quote mark and the client logo.
+  Figma: B2B SaaS and AI page, "11 Why UXTeam", 3447:31031. First used on the
+  FinTech and insurance industry page (src/pages/industry-fintech-insurance.html).
+  Use: an industry page's "why us" section. Copy the block and change the
+  title, the six reasons and the quote (word for word, knowledge file
+  section 10; a quote may stop at the end of a sentence).
+  Scope: PART W (src/css/parts/part-w-fintech.css), only inside
+  <div class="uxt-home uxt-fintech"> until a second page needs it.
+  Tablet: two columns. Mobile: one column.
+-->
+  <div class="uxt-full uxt-section uxt-fintech-why">
     <div class="uxt-container">
       <div class="uxt-heading">
-        <p class="uxt-subheading underline-sky-blue">Why UXTeam</p>
-        <h2 class="uxt-h2">Why FinTech and insurance teams choose&nbsp;UXTeam</h2>
-      </div>
-      <div class="uxt-approach-grid">
-        <div class="uxt-approach-item">
-          <span class="uxt-accent uxt-accent-strong">Industry experience</span>
-          <h3 class="uxt-h3">We've designed for insurers and investment&nbsp;platforms.</h3>
-          <p class="uxt-p">From InsuranceMarket.ae and InvestmentMarket.ae to innovation work across FWD Group's markets in&nbsp;Asia.</p>
-        </div>
-        <div class="uxt-approach-item">
-          <span class="uxt-accent uxt-accent-strong">Strategy first</span>
-          <h3 class="uxt-h3">We start with the metric, not the&nbsp;screen.</h3>
-          <p class="uxt-p">We agree one metric up front, such as quote completion or claims calls, and report against&nbsp;it.</p>
-        </div>
-        <div class="uxt-approach-item">
-          <span class="uxt-accent uxt-accent-strong">Confidential by default</span>
-          <h3 class="uxt-h3">Your data stays&nbsp;yours.</h3>
-          <p class="uxt-p">A mutual NDA, full IP ownership, and your data used only for the project, on every&nbsp;engagement.</p>
-        </div>
-      </div>
-      <div class="uxt-stats">
-        <div class="uxt-stat-item"><p class="uxt-h2 uxt-stat-num">8+</p><p class="uxt-h3 uxt-stat-text">Years in Business</p></div>
-        <div class="uxt-stat-item"><p class="uxt-h2 uxt-stat-num">450+</p><p class="uxt-h3 uxt-stat-text">Projects Designed</p></div>
-        <div class="uxt-stat-item"><p class="uxt-h2 uxt-stat-num">3</p><p class="uxt-h3 uxt-stat-text">Offices: UAE, India, USA</p></div>
-      </div>
-    </div>
-  </div>
+  <p class="uxt-subheading underline-sky-blue">Why UXTeam</p>
+  <h2 class="uxt-h2">Why FinTech and insurance teams choose&nbsp;UXTeam</h2>
+</div>
 
-  <!-- ================= 8. CLIENT QUOTE (PART W) ================= -->
-  <div class="uxt-full uxt-section uxt-fintech-quote">
-    <div class="uxt-container">
-      <div class="uxt-fintech-quote-inner">
-        <p class="uxt-subheading underline-sky-blue">In our client's words</p>
-        <figure class="uxt-fintech-quote-figure">
-          <blockquote class="uxt-fintech-quote-text">&ldquo;UXTeam helped us improve complex insurance and investment journeys into more intuitive, conversion focused experiences driven by UX strategy and structured execution, while maintaining clarity and trust for end users.&rdquo;</blockquote>
-          <figcaption class="uxt-fintech-quote-person">
-            <span class="uxt-label">Hussain Fakhruddin</span>
-            <span class="uxt-accent">Group CTO, Alfred Holdings</span>
-          </figcaption>
-        </figure>
-      </div>
+      <ul class="uxt-fintech-why-grid">
+        <li class="uxt-fintech-why-item">
+          <svg class="uxt-fintech-why-icon" width="36" height="36" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M229.18,173a6,6,0,0,1-2.16,8.2l-96,56a6,6,0,0,1-6,0l-96-56a6,6,0,0,1,6-10.36l93,54.23,93-54.23A6,6,0,0,1,229.18,173ZM221,122.82l-93,54.23L35,122.82a6,6,0,0,0-6,10.36l96,56a6,6,0,0,0,6,0l96-56a6,6,0,0,0-6-10.36ZM26,80a6,6,0,0,1,3-5.18l96-56a6,6,0,0,1,6,0l96,56a6,6,0,0,1,0,10.36l-96,56a6,6,0,0,1-6,0l-96-56A6,6,0,0,1,26,80Zm17.91,0L128,129.05,212.09,80,128,31Z"/></svg>
+          <h3 class="uxt-h3-sm">Used to regulated products</h3>
+          <p class="uxt-p uxt-p-sm">Disclosures, consent, identity checks and compliance reviews are part of the brief, not a&nbsp;surprise.</p>
+        </li>
+        <li class="uxt-fintech-why-item">
+          <svg class="uxt-fintech-why-icon" width="36" height="36" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M220.06,84a102.06,102.06,0,1,1-24.31-32.27l24-24a6,6,0,0,1,8.48,8.49l-96,96a6,6,0,1,1-8.48-8.49l29.39-29.4a42,42,0,1,0,16.78,31.24,6,6,0,1,1,12-.68A54,54,0,1,1,161.7,85.83l25.54-25.55a89.91,89.91,0,1,0,22,28.93A6,6,0,1,1,220.06,84Z"/></svg>
+          <h3 class="uxt-h3-sm">Tied to your numbers</h3>
+          <p class="uxt-p uxt-p-sm">We agree one metric up front, such as quote completion or claims calls, and report on it after&nbsp;launch.</p>
+        </li>
+        <li class="uxt-fintech-why-item">
+          <svg class="uxt-fintech-why-icon" width="36" height="36" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M243.6,148.8a6,6,0,0,1-8.4-1.2A53.58,53.58,0,0,0,192,126a6,6,0,0,1,0-12,26,26,0,1,0-25.18-32.5,6,6,0,0,1-11.62-3,38,38,0,1,1,59.91,39.63A65.69,65.69,0,0,1,244.8,140.4,6,6,0,0,1,243.6,148.8ZM189.19,213a6,6,0,0,1-2.19,8.2,5.9,5.9,0,0,1-3,.81,6,6,0,0,1-5.2-3,59,59,0,0,0-101.62,0,6,6,0,1,1-10.38-6A70.1,70.1,0,0,1,103,182.55a46,46,0,1,1,50.1,0A70.1,70.1,0,0,1,189.19,213ZM128,178a34,34,0,1,0-34-34A34,34,0,0,0,128,178ZM70,120a6,6,0,0,0-6-6A26,26,0,1,1,89.18,81.49a6,6,0,1,0,11.62-3,38,38,0,1,0-59.91,39.63A65.69,65.69,0,0,0,11.2,140.4a6,6,0,1,0,9.6,7.2A53.58,53.58,0,0,1,64,126,6,6,0,0,0,70,120Z"/></svg>
+          <h3 class="uxt-h3-sm">Built to fit your team</h3>
+          <p class="uxt-p uxt-p-sm">We work inside your tools and sprint rhythm, alongside your product, risk and compliance&nbsp;leads.</p>
+        </li>
+        <li class="uxt-fintech-why-item">
+          <svg class="uxt-fintech-why-icon" width="36" height="36" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M196.89,130.94,144.4,111.6,125.06,59.11a13.92,13.92,0,0,0-26.12,0L79.6,111.6,27.11,130.94a13.92,13.92,0,0,0,0,26.12L79.6,176.4l19.34,52.49a13.92,13.92,0,0,0,26.12,0L144.4,176.4l52.49-19.34a13.92,13.92,0,0,0,0-26.12Zm-4.15,14.86-55.08,20.3a6,6,0,0,0-3.56,3.56l-20.3,55.08a1.92,1.92,0,0,1-3.6,0L89.9,169.66a6,6,0,0,0-3.56-3.56L31.26,145.8a1.92,1.92,0,0,1,0-3.6l55.08-20.3a6,6,0,0,0,3.56-3.56l20.3-55.08a1.92,1.92,0,0,1,3.6,0l20.3,55.08a6,6,0,0,0,3.56,3.56l55.08,20.3a1.92,1.92,0,0,1,0,3.6ZM146,40a6,6,0,0,1,6-6h18V16a6,6,0,0,1,12,0V34h18a6,6,0,0,1,0,12H182V64a6,6,0,0,1-12,0V46H152A6,6,0,0,1,146,40ZM246,88a6,6,0,0,1-6,6H230v10a6,6,0,0,1-12,0V94H208a6,6,0,0,1,0-12h10V72a6,6,0,0,1,12,0V82h10A6,6,0,0,1,246,88Z"/></svg>
+          <h3 class="uxt-h3-sm">Faster where technology helps. Better where experience&nbsp;matters.</h3>
+          <p class="uxt-p uxt-p-sm">Our AI tools speed up research and analysis. Experienced designers make the&nbsp;decisions.</p>
+        </li>
+        <li class="uxt-fintech-why-item">
+          <svg class="uxt-fintech-why-icon" width="36" height="36" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M208,42H48A14,14,0,0,0,34,56v56c0,51.94,25.12,83.4,46.2,100.64,22.73,18.6,45.27,24.89,46.22,25.15a6,6,0,0,0,3.16,0c.95-.26,23.49-6.55,46.22-25.15C196.88,195.4,222,163.94,222,112V56A14,14,0,0,0,208,42Zm2,70c0,37.76-13.94,68.39-41.44,91.06A131.17,131.17,0,0,1,128,225.72a130.94,130.94,0,0,1-40.56-22.66C59.94,180.39,46,149.76,46,112V56a2,2,0,0,1,2-2H208a2,2,0,0,1,2,2ZM172.24,99.76a6,6,0,0,1,0,8.48l-56,56a6,6,0,0,1-8.48,0l-24-24a6,6,0,0,1,8.48-8.48L112,151.51l51.76-51.75A6,6,0,0,1,172.24,99.76Z"/></svg>
+          <h3 class="uxt-h3-sm">Confidential by default</h3>
+          <p class="uxt-p uxt-p-sm">A mutual NDA, full IP ownership, and your data used only for the&nbsp;project.</p>
+        </li>
+        <li class="uxt-fintech-why-item">
+          <svg class="uxt-fintech-why-icon" width="36" height="36" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M213.34,122.73a6,6,0,1,0-10.68-5.46,81.79,81.79,0,0,1-35.81,35.36l-18.14-40.8A38,38,0,0,0,134,42.48V24a6,6,0,0,0-12,0V42.48a38,38,0,0,0-14.71,69.35L58.52,221.56a6,6,0,1,0,11,4.88l25.9-58.26A93.37,93.37,0,0,0,128,174a97,97,0,0,0,32.68-5.69l25.84,58.13a6,6,0,1,0,11-4.88l-25.77-58A93.92,93.92,0,0,0,213.34,122.73ZM128,54a26,26,0,1,1-26,26A26,26,0,0,1,128,54Zm0,108a81.51,81.51,0,0,1-27.73-4.83l18-40.45a37.85,37.85,0,0,0,19.52,0l18,40.6A85.34,85.34,0,0,1,128,162Z"/></svg>
+          <h3 class="uxt-h3-sm">One partner, start to finish</h3>
+          <p class="uxt-p uxt-p-sm">Product, website and AI features designed by the same&nbsp;team.</p>
+        </li>
+      </ul>
+
+      <figure class="uxt-fintech-why-quote">
+        <span class="uxt-fintech-why-mark" aria-hidden="true">“</span>
+        <blockquote class="uxt-fintech-why-text">“UXTeam became a trusted extension of our innovation team, helping us rapidly transform ideas into meaningful digital experiences across multiple&nbsp;markets.”</blockquote>
+        <figcaption class="uxt-fintech-why-by">
+          <img class="uxt-fintech-why-logo" src="https://new.ux.team/wp-content/uploads/2026/10/homepage_banner_logo05_2x.webp" alt="FWD" width="178" height="76" loading="lazy">
+          <span class="uxt-accent">Murtaza Ghulamali Kanchwala, Former Group Head of Innovation, FWD&nbsp;Group</span>
+        </figcaption>
+      </figure>
     </div>
   </div>
 
@@ -519,8 +588,73 @@ body{margin:0}
     </div>
   </div>
 
-  <!-- Book a Discovery Call and the footer come from the footer global section
-       (src/global/footer-global.html). Buttons with href="#book-call" scroll to it. -->
+  <!-- ================= 10. LET'S TALK (PART W; stands in for the global booking card on this page) ================= -->
+  <!--
+  SECTION: Let's talk. Two cards side by side: a dark founder card with the
+  Book a Discovery Call button and the founder photo, and a gradient card
+  with a short message form. Figma: B2B SaaS and AI page, "Section · Let's
+  talk", 3447:31364. First used on the FinTech and insurance industry page
+  (src/pages/industry-fintech-insurance.html), as the page's closing ask.
+  This page section stands in for the global booking card: switch the
+  global "Book a Discovery Call" off for pages that use it (WordPress
+  setting, as for Insights), or the page shows two booking blocks.
+  Form: the developers connect it to the form handler (field names below);
+  until then it does not send.
+  Scope: PART W (src/css/parts/part-w-fintech.css), only inside
+  <div class="uxt-home uxt-fintech"> until a second page needs it.
+  Tablet and mobile: the cards stack, founder card first.
+-->
+  <div class="uxt-full uxt-section uxt-fintech-talk" id="lets-talk">
+    <div class="uxt-container">
+      <div class="uxt-heading">
+  <p class="uxt-subheading underline-sky-blue">Let's talk</p>
+  <h2 class="uxt-h2">Let's make your product feel safe to&nbsp;use</h2>
+</div>
+
+      <div class="uxt-fintech-talk-cards">
+        <div class="uxt-fintech-talk-founder">
+          <div class="uxt-fintech-talk-copy">
+            <h3 class="uxt-h3 uxt-white uxt-fintech-talk-title">Talk to the founder<br> about your product</h3>
+            <p class="uxt-p uxt-white">NDA from the first call. No sales team.</p>
+            <a href="https://calendly.com/chintanuxteam" class="uxt-button uxt-button-primary uxt-button-dark">
+  <span class="uxt-button-label">Book a Discovery Call</span>
+  <span class="uxt-button-circle">
+    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </span>
+</a>
+          </div>
+          <div class="uxt-fintech-talk-person">
+            <p class="uxt-accent uxt-white uxt-fintech-talk-name">Chintan Bhatt</p>
+            <p class="uxt-p uxt-p-xs uxt-white">Founder, UXTeam</p>
+          </div>
+          <img class="uxt-fintech-talk-photo" src="https://new.ux.team/wp-content/uploads/2026/10/chintan_bhatt_founder_uxteam-web.webp" alt="Chintan Bhatt, Founder of UXTeam" loading="lazy">
+        </div>
+
+        <div class="uxt-fintech-talk-write">
+          <h3 class="uxt-h3 uxt-fintech-talk-title">Prefer to write?</h3>
+          <p class="uxt-p uxt-p-sm">Tell us where your customers drop off, and we'll recommend the right place to&nbsp;start.</p>
+          <form class="uxt-fintech-talk-form" novalidate>
+            <div class="uxt-fintech-talk-row">
+              <label class="uxt-fintech-talk-field"><span class="uxt-label">Name*</span><input type="text" name="full_name" placeholder="Full name" autocomplete="name" maxlength="100" required></label>
+              <label class="uxt-fintech-talk-field"><span class="uxt-label">Work email*</span><input type="email" name="work_email" placeholder="name@company.com" autocomplete="email" maxlength="150" required></label>
+            </div>
+            <label class="uxt-fintech-talk-field"><span class="uxt-label">What's the project?*</span><textarea name="project_details" rows="4" placeholder="A few lines on your product, website or project" maxlength="2000" required></textarea></label>
+            <div class="uxt-fintech-talk-actions">
+              <button type="submit" class="uxt-button uxt-button-primary">
+                <span class="uxt-button-label">Send Message</span>
+                <span class="uxt-button-circle">
+                  <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </span>
+              </button>
+              <p class="uxt-p uxt-p-xs uxt-fintech-talk-note">By sending the message,<br> you agree to our <a href="/privacy-policy/">Privacy&nbsp;Policy</a>.</p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
 
 </div>
 

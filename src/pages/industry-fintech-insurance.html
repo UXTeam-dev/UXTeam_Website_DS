@@ -1,44 +1,44 @@
 <!-- ============================================================
-     UXTEAM: FINTECH AND INSURANCE INDUSTRY PAGE  (no Figma frame yet;
-     the story follows the B2B SaaS and AI page, Figma 3440:13000,
-     rebuilt from the approved sections in this repo)
+     UXTEAM: FINTECH AND INSURANCE INDUSTRY PAGE
+     Layout follows the B2B SaaS and AI page, Figma 3440:13000
+     ("Page variation 3 · Problem first"), with FinTech and insurance copy.
      URL (proposed): /industries/fintech-insurance/
      Paste into one Salient "Raw HTML" element (page body only).
-     Header, "Book a Discovery Call" and footer come from the global
-     sections, so they are not in this file.
-     CSS: uxteam-site.css (Part C: hero, logo strip, services band,
-     story cards, process, approach and stats, FAQ) + PART W
-     (src/css/parts/part-w-fintech.css: journey strip, trust check,
-     client quote).
-     Story order: claim (hero) > tension (where trust breaks) > answer
-     (what we design) > proof (client stories) > point of view (trust
-     check, audit action) > method (process) > why us (approach and
-     facts) > client voice > objections (FAQ) > ask (booking card).
-     Bands: Deep Navy = what we design; Warm Glow = why UXTeam.
+     The header and footer come from the global sections. This page ends
+     with its own Let's talk section, so switch the global "Book a
+     Discovery Call" card off for this page (WordPress setting).
+     CSS: uxteam-site.css (Part C: services band, outcome cards, process,
+     FAQ) + PART W (src/css/parts/part-w-fintech.css: split hero, journey
+     strip, results, case study band visual, trust check, why grid,
+     let's talk).
+     Story order: claim (split hero) > tension (where trust breaks) >
+     proof (results at a glance) > answer (what we design) > evidence
+     (case studies) > point of view and first step (trust check, UX
+     audit) > method (how we work) > why us (why grid, client quote) >
+     objections (FAQ) > ask (let's talk).
+     Bands: Deep Navy = what we design. Tints: results strip and let's
+     talk form card (Sky to Peach), trust check section (white to pale
+     sky).
      Images to upload to /wp-content/uploads/2026/12/:
-     alfred-holdings-logo.svg, enoviq-logo.svg (story card logos).
+     alfred-holdings-logo.svg (case card), six hero project thumbnails,
+     two case study visuals, a headshot of Hussain Fakhruddin.
      FWD uses the logo strip file homepage_banner_logo05_2x.webp.
-     Links still to set: story cards, Learn More, Start an Audit (#).
+     Links still to set: Learn More, Read Case, Explore Case Studies,
+     Book a UX Audit (#). The Let's talk form needs the developers'
+     form handler.
      ============================================================ -->
 <div class="uxt-home uxt-fintech">
 
-  <!-- ================= 1. HERO + LOGO STRIP ================= -->
-  <div class="uxt-full uxt-section uxt-hero">
-    <div class="uxt-container">
-      <div class="uxt-hero-content">
-        <p class="uxt-subheading underline-sky-blue uxt-white">FinTech and insurance</p>
-        <h1 class="uxt-h1 uxt-white">Design that makes<br> finance feel&nbsp;safe</h1>
-        <p class="uxt-p uxt-p-lg uxt-white">We help FinTech and insurance teams design quotes, onboarding and claims that customers finish, with trust and compliance built in from the first&nbsp;screen.</p>
-        <!-- @include partials/elements/button.html type="primary" mod="uxt-button-dark" label="Book a Discovery Call" href="#book-call" -->
-      </div>
-    </div>
-    <!-- @include partials/sections/logos.html -->
-  </div>
+  <!-- ================= 1. HERO (split hero, PART W; no logo strip) ================= -->
+  <!-- @include partials/sections/hero-split.html -->
 
   <!-- ================= 2. WHERE TRUST BREAKS (journey strip, PART W) ================= -->
   <!-- @include partials/sections/journey-strip.html -->
 
-  <!-- ================= 3. WHAT WE DESIGN (Deep Navy; the services section, Part C, copy for this industry) ================= -->
+  <!-- ================= 3. RESULTS AT A GLANCE (client quote + three numbers, PART W) ================= -->
+  <!-- @include partials/sections/results-glance.html -->
+
+  <!-- ================= 4. WHAT WE DESIGN (Deep Navy; the services section, Part C, copy for this industry) ================= -->
   <div class="uxt-full uxt-section uxt-services">
     <div class="uxt-container">
       <div class="uxt-heading">
@@ -57,7 +57,7 @@
             <div class="uxt-service-card">
               <h3 class="uxt-h3 uxt-white">UX strategy workshop</h3>
               <p class="uxt-p uxt-white">A working session with your product, risk and compliance leads that ends in a prioritized&nbsp;roadmap.</p>
-              <!-- @include partials/elements/button.html type="subtle" label="Book a Discovery Call" href="#book-call" -->
+              <!-- @include partials/elements/button.html type="subtle" label="Book a Discovery Call" href="#lets-talk" -->
             </div>
           </div>
         </div>
@@ -97,76 +97,71 @@
     </div>
   </div>
 
-  <!-- ================= 4. CLIENT STORIES (the story cards, Part C) ================= -->
-  <div class="uxt-full uxt-section uxt-stories">
+  <!-- ================= 5. CASE STUDIES (the outcome cards, Part C, with a labeled placeholder for the product visual) ================= -->
+  <div class="uxt-full uxt-section uxt-fintech-cases">
     <div class="uxt-container">
-      <div class="uxt-heading">
-        <p class="uxt-subheading underline-sky-blue">Client stories</p>
-        <h2 class="uxt-h2">How we've helped insurers and FinTech&nbsp;teams</h2>
+      <!-- @include partials/elements/heading-intro.html sub="Case studies" title="How we've helped insurers and investment&nbsp;platforms" intro="Recent work for an insurance marketplace and a pan-Asian&nbsp;insurer." -->
+
+      <div class="uxt-case-grid">
+        <div class="uxt-case-card uxt-case-green">
+          <div class="uxt-case-top">
+            <img class="uxt-case-logo" src="/wp-content/uploads/2026/12/alfred-holdings-logo.svg" alt="Alfred Holdings">
+            <span class="uxt-accent">Insurance and investment &nbsp;·&nbsp; Dubai</span>
+          </div>
+          <h3 class="uxt-h3 uxt-case-title">Audited and redesigned the key journeys on InsuranceMarket.ae and InvestmentMarket.ae.</h3>
+          <div class="uxt-case-visual">
+            <div class="uxt-placeholder uxt-fintech-case-ph" role="img" aria-label="Image to come: InsuranceMarket.ae screens"><p class="uxt-p uxt-p-xs uxt-placeholder-label">[Image: InsuranceMarket.ae screens]</p></div>
+            <div class="uxt-case-stat">
+              <p class="uxt-h3 uxt-white uxt-case-metric">2 platforms</p>
+              <p class="uxt-p uxt-white uxt-case-suffix">clearer decisions,<br> less friction</p>
+              <a href="#" class="uxt-button uxt-button-secondary uxt-button-dark">
+                <span class="uxt-button-label">Read Case</span>
+                <span class="uxt-button-circle">
+                  <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="uxt-case-card uxt-case-purple">
+          <div class="uxt-case-top">
+            <img class="uxt-case-logo uxt-fintech-logo-tile" src="/wp-content/uploads/2026/10/homepage_banner_logo05_2x.webp" alt="FWD">
+            <span class="uxt-accent">Insurance &nbsp;·&nbsp; Hong Kong</span>
+          </div>
+          <h3 class="uxt-h3 uxt-case-title">Turned new insurance ideas into prototypes with FWD Group's innovation&nbsp;team.</h3>
+          <div class="uxt-case-visual">
+            <div class="uxt-placeholder uxt-fintech-case-ph" role="img" aria-label="Image to come: FWD prototype screens"><p class="uxt-p uxt-p-xs uxt-placeholder-label">[Image: FWD prototype screens]</p></div>
+            <div class="uxt-case-stat">
+              <p class="uxt-h3 uxt-white uxt-case-metric">Multiple markets</p>
+              <p class="uxt-p uxt-white uxt-case-suffix">across Asia</p>
+              <a href="#" class="uxt-button uxt-button-secondary uxt-button-dark">
+                <span class="uxt-button-label">Read Case</span>
+                <span class="uxt-button-circle">
+                  <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </span>
+              </a>
+            </div>
+          </div>
+        </div>
       </div>
-      <div class="uxt-story-grid">
-        <a href="#" class="uxt-story-card uxt-story-link uxt-button-trigger" aria-label="Read the Alfred Holdings story">
-          <img class="uxt-story-card-logo" src="/wp-content/uploads/2026/12/alfred-holdings-logo.svg" alt="Alfred Holdings" width="64" height="64" loading="lazy">
-          <h3 class="uxt-h3">Driving UX Strategy and Conversion-Focused Design Across Its Platforms</h3>
-          <span class="uxt-accent">Insurance and investment platforms<br>Dubai, UAE</span>
-          <!-- @include partials/elements/button-in-card.html label="Read Story" -->
-        </a>
-        <a href="#" class="uxt-story-card uxt-story-link uxt-button-trigger" aria-label="Read the FWD Group story">
-          <img class="uxt-story-card-logo uxt-logo-wide" src="/wp-content/uploads/2026/10/homepage_banner_logo05_2x.webp" alt="FWD" width="131" height="44" loading="lazy">
-          <h3 class="uxt-h3">Helping a Leading Asian Insurer Accelerate Innovation Through Strategic UX</h3>
-          <span class="uxt-accent">Insurance<br>Hong Kong</span>
-          <!-- @include partials/elements/button-in-card.html label="Read Story" -->
-        </a>
-        <a href="#" class="uxt-story-card uxt-story-link uxt-button-trigger" aria-label="Read the Enoviq story">
-          <img class="uxt-story-card-logo" src="/wp-content/uploads/2026/12/enoviq-logo.svg" alt="Enoviq" width="64" height="64" loading="lazy">
-          <h3 class="uxt-h3">Helping an InsurTech Company Simplify Complex Ideas With Presentation Design</h3>
-          <span class="uxt-accent">InsurTech<br>Singapore</span>
-          <!-- @include partials/elements/button-in-card.html label="Read Story" -->
-        </a>
+
+      <div class="uxt-fintech-cases-cta">
+        <!-- @include partials/elements/button.html type="primary" label="Explore Case Studies" href="#" -->
       </div>
     </div>
   </div>
 
-  <!-- ================= 5. TRUST CHECK (High; PART W) ================= -->
+  <!-- ================= 6. TRUST CHECK (High; PART W) ================= -->
   <!-- @include partials/sections/trust-check.html -->
 
-  <!-- ================= 6. HOW WE WORK (the approved process section, unchanged) ================= -->
+  <!-- ================= 7. HOW WE WORK (the approved process section, unchanged) ================= -->
   <!-- @include partials/sections/process.html -->
 
-  <!-- ================= 7. WHY UXTEAM (Warm Glow; approach + stats, Part C, copy for this industry) ================= -->
-  <div class="uxt-full uxt-section uxt-approach">
-    <div class="uxt-container">
-      <div class="uxt-heading">
-        <p class="uxt-subheading underline-sky-blue">Why UXTeam</p>
-        <h2 class="uxt-h2">Why FinTech and insurance teams choose&nbsp;UXTeam</h2>
-      </div>
-      <div class="uxt-approach-grid">
-        <div class="uxt-approach-item">
-          <span class="uxt-accent uxt-accent-strong">Industry experience</span>
-          <h3 class="uxt-h3">We've designed for insurers and investment&nbsp;platforms.</h3>
-          <p class="uxt-p">From InsuranceMarket.ae and InvestmentMarket.ae to innovation work across FWD Group's markets in&nbsp;Asia.</p>
-        </div>
-        <div class="uxt-approach-item">
-          <span class="uxt-accent uxt-accent-strong">Strategy first</span>
-          <h3 class="uxt-h3">We start with the metric, not the&nbsp;screen.</h3>
-          <p class="uxt-p">We agree one metric up front, such as quote completion or claims calls, and report against&nbsp;it.</p>
-        </div>
-        <div class="uxt-approach-item">
-          <span class="uxt-accent uxt-accent-strong">Confidential by default</span>
-          <h3 class="uxt-h3">Your data stays&nbsp;yours.</h3>
-          <p class="uxt-p">A mutual NDA, full IP ownership, and your data used only for the project, on every&nbsp;engagement.</p>
-        </div>
-      </div>
-      <div class="uxt-stats">
-        <div class="uxt-stat-item"><p class="uxt-h2 uxt-stat-num">8+</p><p class="uxt-h3 uxt-stat-text">Years in Business</p></div>
-        <div class="uxt-stat-item"><p class="uxt-h2 uxt-stat-num">450+</p><p class="uxt-h3 uxt-stat-text">Projects Designed</p></div>
-        <div class="uxt-stat-item"><p class="uxt-h2 uxt-stat-num">3</p><p class="uxt-h3 uxt-stat-text">Offices: UAE, India, USA</p></div>
-      </div>
-    </div>
-  </div>
-
-  <!-- ================= 8. CLIENT QUOTE (PART W) ================= -->
-  <!-- @include partials/sections/client-quote.html -->
+  <!-- ================= 8. WHY UXTEAM (why grid + client quote, PART W) ================= -->
+  <!-- @include partials/sections/why-grid.html -->
 
   <!-- ================= 9. FAQ (Part C; approved heading, two groups) ================= -->
   <div class="uxt-full uxt-section uxt-faq">
@@ -200,7 +195,7 @@
     </div>
   </div>
 
-  <!-- Book a Discovery Call and the footer come from the footer global section
-       (src/global/footer-global.html). Buttons with href="#book-call" scroll to it. -->
+  <!-- ================= 10. LET'S TALK (PART W; stands in for the global booking card on this page) ================= -->
+  <!-- @include partials/sections/lets-talk.html -->
 
 </div>

@@ -1,0 +1,57 @@
+<!--
+  SECTION: Let's talk. Two cards side by side: a dark founder card with the
+  Book a Discovery Call button and the founder photo, and a gradient card
+  with a short message form. Figma: B2B SaaS and AI page, "Section · Let's
+  talk", 3447:31364. First used on the FinTech and insurance industry page
+  (src/pages/industry-fintech-insurance.html), as the page's closing ask.
+  This page section stands in for the global booking card: switch the
+  global "Book a Discovery Call" off for pages that use it (WordPress
+  setting, as for Insights), or the page shows two booking blocks.
+  Form: the developers connect it to the form handler (field names below);
+  until then it does not send.
+  Scope: PART W (src/css/parts/part-w-fintech.css), only inside
+  <div class="uxt-home uxt-fintech"> until a second page needs it.
+  Tablet and mobile: the cards stack, founder card first.
+-->
+  <div class="uxt-full uxt-section uxt-fintech-talk" id="lets-talk">
+    <div class="uxt-container">
+      <!-- @include partials/elements/heading.html sub="Let's talk" title="Let's make your product feel safe to&nbsp;use" -->
+
+      <div class="uxt-fintech-talk-cards">
+        <div class="uxt-fintech-talk-founder">
+          <div class="uxt-fintech-talk-copy">
+            <h3 class="uxt-h3 uxt-white uxt-fintech-talk-title">Talk to the founder<br> about your product</h3>
+            <p class="uxt-p uxt-white">NDA from the first call. No sales team.</p>
+            <!-- @include partials/elements/button.html type="primary" mod="uxt-button-dark" label="Book a Discovery Call" href="https://calendly.com/chintanuxteam" -->
+          </div>
+          <div class="uxt-fintech-talk-person">
+            <p class="uxt-accent uxt-white uxt-fintech-talk-name">Chintan Bhatt</p>
+            <p class="uxt-p uxt-p-xs uxt-white">Founder, UXTeam</p>
+          </div>
+          <img class="uxt-fintech-talk-photo" src="/wp-content/uploads/2026/10/chintan_bhatt_founder_uxteam-web.webp" alt="Chintan Bhatt, Founder of UXTeam" loading="lazy">
+        </div>
+
+        <div class="uxt-fintech-talk-write">
+          <h3 class="uxt-h3 uxt-fintech-talk-title">Prefer to write?</h3>
+          <p class="uxt-p uxt-p-sm">Tell us where your customers drop off, and we'll recommend the right place to&nbsp;start.</p>
+          <form class="uxt-fintech-talk-form" novalidate>
+            <div class="uxt-fintech-talk-row">
+              <label class="uxt-fintech-talk-field"><span class="uxt-label">Name*</span><input type="text" name="full_name" placeholder="Full name" autocomplete="name" maxlength="100" required></label>
+              <label class="uxt-fintech-talk-field"><span class="uxt-label">Work email*</span><input type="email" name="work_email" placeholder="name@company.com" autocomplete="email" maxlength="150" required></label>
+            </div>
+            <label class="uxt-fintech-talk-field"><span class="uxt-label">What's the project?*</span><textarea name="project_details" rows="4" placeholder="A few lines on your product, website or project" maxlength="2000" required></textarea></label>
+            <div class="uxt-fintech-talk-actions">
+              <button type="submit" class="uxt-button uxt-button-primary">
+                <span class="uxt-button-label">Send Message</span>
+                <span class="uxt-button-circle">
+                  <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </span>
+              </button>
+              <p class="uxt-p uxt-p-xs uxt-fintech-talk-note">By sending the message,<br> you agree to our <a href="/privacy-policy/">Privacy&nbsp;Policy</a>.</p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
