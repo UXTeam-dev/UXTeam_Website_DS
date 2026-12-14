@@ -33,13 +33,15 @@ Things that are placeholders, pending a decision, or waiting for a file. Remove 
 | Images: six hero thumbnails, two case study visuals (InsuranceMarket.ae, FWD prototypes), Hussain Fakhruddin's headshot and `/wp-content/uploads/2026/12/alfred-holdings-logo.svg` | Labeled placeholders show; no client mockups are made up |
 | No approved FinTech or insurance result number. The case cards show "2 platforms" and "Multiple markets" as stand-ins. FWD "19 prototypes across 11 markets" is not approved | Swap in an approved metric (knowledge section 10) |
 | Who we design for: confirm the six segments. Insurers (FWD), marketplaces (Alfred Holdings) and InsurTech startups (Enoviq) have approved proof; wealth platforms, banks and lenders, and payments have none, so their tiles carry no "Recent work" line | Confirm with Chintan; drop a tile or add proof |
-| Links: Read Case (both cards), Explore Case Studies, Book a UX Audit and the Learn More buttons in the services band point to `#` | Set to the case study and service page URLs when they exist |
+| Links: Read Case (both cards), Read All Success Stories, Start an Audit and the Learn More buttons in the services band point to `#` | Set to the case study and service page URLs when they exist |
 | Let's talk form (`full_name`, `work_email`, `project_details`) has no handler | Developers connect it to the site's form plugin |
 | The global booking card would repeat the Let's talk section. Preview shows both | Switch the global booking card off for this page in WordPress |
 | Copy to confirm: H1 "Design that makes finance feel safe", "NDA from the first call. No sales team." (from Figma), journey, trust check, why and FAQ copy | Confirm with Chintan |
 | Alfred Holdings quote (full) and FWD quote (first sentence only) reused from the live site | Confirm permission to show them on an industry page |
 | Owner-requested styles outside the usual rules: gradient stats strip, card shadow and gradient check circles in the trust check, page-level Let's talk section, no logo strip | Kept as the Figma shows them; review with the developers |
 | Agree PART W (`uxt-fintech-*`). If another industry page uses the hero split, results, why grid or Let's talk, move the rules to a shared PART | In `dist/css/uxteam-site-additions.css`, not live yet |
+| Copy aligned to the live site's wording (14 Dec 2026). Two choices follow the live site, not the brand guide: Title Case buttons ("Start an Audit", "Read All Success Stories") and the audit button label ("Start an Audit", brand guide: "Start with an audit") | Confirm with Chintan which wins |
+| FWD Group location: shown as Hong Kong (case card, Who we design for, quote caption). The live site lists FWD as Singapore on the listing and Hong Kong on the story (knowledge section 12) | Confirm with Chintan |
 | The subtle Learn More buttons in the services band are 28px tall, under the 44px tap target guideline | Developers' button; raise with them, not changed on the page |
 
 ## Waiting for files

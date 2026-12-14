@@ -2,6 +2,20 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.3 · 14 Dec 2026
+
+FinTech and insurance page: copy aligned to how ux.team uses words (13 live pages read, plus the brand guide and the developers' homepage).
+- Serial comma throughout ("quotes, onboarding, and claims"), as on the live site and in the brand guide.
+- Card titles are short sentences ending in a period (journey stages, trust checks, Why UXTeam reasons), like the homepage process steps and approach cards.
+- Section labels follow the homepage: "What we do", "Success stories", "Why choose UXTeam", "Partner with us"; services heading "Services built for FinTech and insurance teams".
+- Hero intro in the homepage pattern: "Product, web, and app design for FinTech and insurance teams, starting with where your customers lose trust."
+- Service lines reuse the homepage wording where it fits (UX audit "before you redesign", workshop "tied to your growth metrics", conversion "tested and measured").
+- Proof lines in the live "Company · Location" format; case card tags in the "Sector · descriptor" format.
+- Why UXTeam: the AI reason uses the approved pillar ("AI speeds the work. People make the call.").
+- FAQs: groups "Our approach" and "Working together"; shared questions and answers now match the live site word for word.
+- Buttons: "Start an Audit" (was "Book a UX Audit"), "Read All Success Stories" (was "Explore Case Studies"). Founder caption "Founder, UXTeam, 20+ years in design" (approved wording).
+- Same copy applied in Figma (Test Pages: both full pages, the hero and bento frames, Why UXTeam Deep Navy 3558:7693). Docs: OPEN-ITEMS.
+
 ## 2.2.2 · 14 Dec 2026
 
 FinTech and insurance page: new Who we design for section after the hero (`who-for-bento.html`, PART W), a bento grid the site has not used before.
