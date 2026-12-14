@@ -40,8 +40,11 @@ Icons: `<!-- @icon name size="32" class="uxt-…" -->` inlines a Phosphor Light 
 | `faq.html` | FAQ, two columns | `.uxt-home` | `uxt-faq-col`, `uxt-faq-item` (use `elements/faq-item.html`) |
 | `capabilities.html` | Sticky tabs + stacked capability cards | `.uxt-wwd` only | `uxt-cap-tab`, `uxt-cap-card`. Needs `capabilities-script.html` once at the end of the page |
 | `why.html` | Why choose UXTeam, four icon columns | `.uxt-wwd` only | `uxt-why-item`, `uxt-why-icon` |
+| `journey-strip.html` | Where trust breaks: five journey stages on a dashed path (vertical below 1000px). New in PART W | `.uxt-fintech` only | `uxt-fintech-journey-section`, `uxt-fintech-journey`, `uxt-fintech-stage` |
+| `trust-check.html` | Trust check: one white card, six checks with icons, Mist footer row with one Primary button. New in PART W | `.uxt-fintech` only | `uxt-fintech-trust`, `uxt-fintech-check`, `uxt-fintech-check-item`, `uxt-fintech-check-foot` |
+| `client-quote.html` | One client quote, Besley italic, centered, with name and role. New in PART W | `.uxt-fintech` only | `uxt-fintech-quote`, `uxt-fintech-quote-text`, `uxt-fintech-quote-person` |
 
-A section that works only inside `.uxt-wwd` or `.uxt-about` is used on another page only after its styles move to a shared PART (CSS-GUIDE 5.4).
+The FinTech and insurance page uses only the three story cards from `stories.html` (no featured video story), because the cards are the stories for that industry. A section that works only inside `.uxt-wwd`, `.uxt-about` or `.uxt-fintech` is used on another page only after its styles move to a shared PART (CSS-GUIDE 5.4).
 
 ## Global (`src/global/`)
 

@@ -1,6 +1,6 @@
 # Figma map
 
-> The coded pages and paths below are from the old system in `legacy/` (paths relative to `legacy/src/`). The Figma nodes are current. Live uxt- code: homepage (`src/pages/homepage.html`, Figma 1968:7235) and What we do (`src/pages/what-we-do.html`, Figma 1852:10874). New PARTs name their Figma node in their header.
+> The coded pages and paths below are from the old system in `legacy/` (paths relative to `legacy/src/`). The Figma nodes are current. Live uxt- code: homepage (`src/pages/homepage.html`, Figma 1968:7235) and What we do (`src/pages/what-we-do.html`, Figma 1852:10874). New PARTs name their Figma node in their header. FinTech and insurance (`src/pages/industry-fintech-insurance.html`, PART W) was coded without its own Figma frame; the B2B, SaaS and AI page (3440:13000) was the reference.
 
 Where each coded piece comes from in the Figma file **UXTeam Website 2026** (file key `9JQFLWC1KBelhUEaEZ6I1C`). Open a node with:
 

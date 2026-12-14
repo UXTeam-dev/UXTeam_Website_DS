@@ -1,0 +1,46 @@
+<!--
+  SECTION: Journey strip. Where a customer journey breaks, five stages on a
+  dashed path with a node per stage. First used on the FinTech and insurance
+  industry page (src/pages/industry-fintech-insurance.html).
+  Use: an industry page's problem section. Copy the block and change the
+  heading and the five stages (stage label, short title, one sentence).
+  Keep five stages, titles of two to six words, one sentence each.
+  A diagram of the problem, never a mockup.
+  Scope: PART W (src/css/parts/part-w-fintech.css), only inside
+  <div class="uxt-home uxt-fintech"> until a second page needs it
+  (then move the styles to a shared PART, docs/CSS-GUIDE.md 5.4).
+  Tablet and mobile: the path turns vertical.
+-->
+  <div class="uxt-full uxt-section uxt-fintech-journey-section">
+    <div class="uxt-container">
+      <!-- @include partials/elements/heading-intro.html sub="Where trust breaks" title="Where financial journeys lose&nbsp;people" intro="Every screen in finance asks for trust. When a step feels unclear or risky, people stop, and few come&nbsp;back." -->
+
+      <ol class="uxt-fintech-journey">
+        <li class="uxt-fintech-stage">
+          <span class="uxt-accent">01&nbsp; Compare</span>
+          <h3 class="uxt-h3-sm">Plans nobody can compare</h3>
+          <p class="uxt-p uxt-p-sm">Jargon and fine print hide the real difference, so the decision gets put&nbsp;off.</p>
+        </li>
+        <li class="uxt-fintech-stage">
+          <span class="uxt-accent">02&nbsp; Quote</span>
+          <h3 class="uxt-h3-sm">Long forms before a&nbsp;price</h3>
+          <p class="uxt-p uxt-p-sm">Too many questions up front, and people leave before they see a&nbsp;number.</p>
+        </li>
+        <li class="uxt-fintech-stage">
+          <span class="uxt-accent">03&nbsp; Verify</span>
+          <h3 class="uxt-h3-sm">Checks that feel like a&nbsp;wall</h3>
+          <p class="uxt-p uxt-p-sm">ID and document steps with no word on why, how long or what comes&nbsp;next.</p>
+        </li>
+        <li class="uxt-fintech-stage">
+          <span class="uxt-accent">04&nbsp; Pay</span>
+          <h3 class="uxt-h3-sm">Fees that show up&nbsp;late</h3>
+          <p class="uxt-p uxt-p-sm">A cost revealed at the last step breaks trust, even when the price is&nbsp;fair.</p>
+        </li>
+        <li class="uxt-fintech-stage">
+          <span class="uxt-accent">05&nbsp; Claim</span>
+          <h3 class="uxt-h3-sm">Claims that go&nbsp;quiet</h3>
+          <p class="uxt-p uxt-p-sm">No visible status means more calls, more complaints and fewer&nbsp;renewals.</p>
+        </li>
+      </ol>
+    </div>
+  </div>

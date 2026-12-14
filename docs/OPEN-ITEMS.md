@@ -26,6 +26,18 @@ Things that are placeholders, pending a decision, or waiting for a file. Remove 
 | Salient header in light mode for this page, as on About | Developer setting in WordPress |
 | The booking card ("Book a Discovery Call") is global, so it also shows on Careers | Decide whether Careers should end with the footer only, like Insights |
 
+## FinTech and insurance page (`src/pages/industry-fintech-insurance.html`)
+
+| Item | Until then |
+|---|---|
+| Logos for the story cards: `/wp-content/uploads/2026/12/alfred-holdings-logo.svg` and `/wp-content/uploads/2026/12/enoviq-logo.svg` (FWD reuses the logo strip file) | Paths are set; the logos show once uploaded |
+| Links: the three story cards, the three Learn More buttons in the services band and Start an Audit in the trust check all point to `#` | Set to the story and service page URLs when they exist |
+| Sign off the H1 "Design that makes finance feel safe" (alternative: "UX design for financial products people trust") and the journey, trust check and FAQ copy | Confirm with Chintan |
+| No approved FinTech or insurance result number, so the page has no outcome cards. FWD "19 prototypes across 11 markets" is not approved | Add an outcome when a number is approved (knowledge section 10) |
+| Alfred Holdings quote reused verbatim from the live success story | Confirm permission to show it on an industry page |
+| Agree PART W (`uxt-fintech-*`): the journey strip, trust check and client quote. If another industry page needs them, move the rules to a shared PART | In `dist/css/uxteam-site-additions.css`, not live yet |
+| The subtle Learn More buttons in the services band are 28px tall, under the 44px tap target guideline | Developers' button; raise with them, not changed on the page |
+
 ## Waiting for files
 
 | Item | Where it goes | Until then |

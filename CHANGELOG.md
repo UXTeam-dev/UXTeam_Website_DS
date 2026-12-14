@@ -2,6 +2,13 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.0 · 14 Dec 2026
+
+New page: FinTech and insurance (`src/pages/industry-fintech-insurance.html`), an industry page coded directly from the system (reference: B2B, SaaS and AI, Figma 3440:13000).
+- Story order: hero (one claim, one CTA, logo strip) · Where trust breaks (five journey stages) · What we design (the services band on Deep Navy, FinTech copy for all seven services) · Client stories (Alfred Holdings, FWD Group, Enoviq) · Trust check (six checks, ends with Start an Audit) · How we work (approved process, unchanged) · Why UXTeam with stats (Warm Glow) · Alfred Holdings quote · FAQs (two groups).
+- New PART W (`src/css/parts/part-w-fintech.css`, scoped to `.uxt-fintech`) and three section partials: `journey-strip.html`, `trust-check.html`, `client-quote.html`. Imported in `uxteam-site-additions.css`; registry regenerated.
+- Docs: COMPONENTS (new partials), OPEN-ITEMS (logos, links, copy sign-off, no approved FinTech number, PART W), FIGMA-MAP.
+
 ## 2.1.13 · 7 Dec 2026
 
 Careers hero photo strip: the photos no longer use `loading="lazy"` (now `decoding="async"`). In the moving strip the browser did not always notice a lazy photo coming into view, so the last photo showed as a blank grey box. The strip is in the hero, so loading it straight away is also right for speed.
