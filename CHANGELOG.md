@@ -2,6 +2,12 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.1.23 · 15 Dec 2026
+
+Real estate platforms, version 3 (Figma only, Test Pages, node 3590:7567, "Real Estate Platforms · Full page · v3 (FinTech approach)"):
+- Built on the FinTech and insurance page (3548:7104), section for section: split hero with six real estate screen placeholders, "Where property journeys lose people" journey strip, results at a glance (Karim Belcaid's full quote and the gradient stats strip: VORO onboarding 21% to 30.7%, 450+, 3 days), why UXTeam (six reasons), success stories (VORO, AgentSelect), platform check on Warm Glow (six checks and Start with an Audit), services on Deep Navy, how we work, FAQ (nine real estate answers), let's talk, footer.
+- Copy follows `docs/content/industry-real-estate.md` (version 1), which already mapped each FinTech section; local text styles, color variables and components only. No HTML change.
+
 ## 2.1.22 · 15 Dec 2026
 
 Real estate platforms, version 2:
