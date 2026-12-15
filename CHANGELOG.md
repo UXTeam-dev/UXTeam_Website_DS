@@ -2,6 +2,14 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.1.19 · 15 Dec 2026
+
+Real estate platforms, version 2 rebuilt: more sections, less in each, following the FinTech and insurance page's section types one for one with a different treatment.
+- Order: centered hero; who we design for (bento: six platform types, one line each, a tall Deep Navy tile with VORO and AgentSelect); "Five questions decide every deal" (the journey as the questions people ask, on a line); results at a glance (three results between hairlines, one client sentence); services; success stories (the outcome cards); platform check (five yes-or-no questions beside the audit button, Warm Glow); process; why UXTeam (six reasons and the VORO quote); FAQ.
+- Removed the hero results row, success stories in depth, AI on property platforms and the comparison table, with their partials and styles. The AI point of view stays in the FAQ and the services.
+- New partials: `hero-center-realty.html`, `who-for-bento-realty.html`, `questions-line.html`, `results-wins.html`, `platform-ready.html`.
+- Standalone files regenerated.
+
 ## 2.1.18 · 15 Dec 2026
 
 Real estate platforms: a second version of the page, and standalone files for review.
