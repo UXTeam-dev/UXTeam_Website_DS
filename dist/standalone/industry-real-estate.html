@@ -9585,11 +9585,14 @@ body .nectar-cta.ss-e2m-btn .link_text:focus-visible::after {
     list-style: none !important;
 }
 
+/* Soft Aqua to Peach fill: the G4 colors as a tint (about 55% and 75%
+   on white), as on the FinTech page's stats strip. Labels, not buttons:
+   no border, no hover, no arrow. */
 .uxt-realty .uxt-realty-for-tags > li {
     margin: 0 !important;
     padding: 6px 14px !important;
-    border: 1px solid var(--uxt-color-border);
     border-radius: 100px;
+    background: linear-gradient(90deg, rgba(169, 251, 255, 0.55) 0%, rgba(254, 223, 186, 0.75) 100%), #ffffff;
     color: var(--uxt-color-navy) !important;
     list-style: none !important;
 }

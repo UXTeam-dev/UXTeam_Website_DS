@@ -2,6 +2,11 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.1.22 · 15 Dec 2026
+
+Real estate platforms, version 2:
+- The tags in Who we design for take the soft Aqua to Peach fill of the FinTech page's stats strip (the G4 colors as a tint, about 55% and 75% on white), with no border. Still pill shaped; LLM.md 13.5 keeps pills for clickable things, so radius 8 is the fallback if that rule wins.
+
 ## 2.1.21 · 15 Dec 2026
 
 Real estate platforms, version 2:
