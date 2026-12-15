@@ -1,17 +1,19 @@
 <!--
-  SECTION: Who we design for, as a bento (Real estate platforms page,
-  version 2; the idea of the FinTech page's bento, lighter).
-  Use: six kinds of platform, each an icon, a title and one line. The
-  tall Deep Navy tile is first and carries the only proof line; the
-  second and fifth tiles are wide Mist tiles; the rest are white cards.
-  Tablet: two columns. Mobile: one column.
+  SECTION: Who we design for, as a bento of three tiles (Real estate
+  platforms page, version 2; the idea of the FinTech page's bento, lighter).
+  Use: three kinds of platform. A tall Deep Navy tile on the left carries
+  the only proof line; two wide tiles stack on the right (Mist, then
+  white). Each tile: an icon, a title, one line and three outlined tags
+  for what we design. Grid 5 to 7.
+  Tablet: the navy tile across the top, the other two side by side.
+  Mobile: one column.
   Keep every class and the structure as they are. Classes: docs/CLASS-REGISTRY.md.
   Scope: PART AA (src/css/parts/part-aa-realty.css, the "Version 2" sections),
   only inside <div class="uxt-home uxt-realty">. When a second page uses it,
   move its rules to a shared scope first (docs/CSS-GUIDE.md 5.4).
 -->
-  <!-- ================= 2. WHO WE DESIGN FOR (bento, PART AA): six kinds of platform, one line
-       each; one tall Deep Navy tile with the proof, two wide Mist tiles ================= -->
+  <!-- ================= 2. WHO WE DESIGN FOR (bento, PART AA): three kinds of platform; a tall
+       Deep Navy tile with the proof, two wide tiles stacked beside it (Mist, then white) ================= -->
   <div class="uxt-full uxt-section">
     <div class="uxt-container">
       <!-- @include partials/elements/heading-intro.html sub="Who we design for" title="Built for every side of the property&nbsp;market" intro="Different platforms, one job: help people find the right place and act on&nbsp;it." -->
@@ -22,32 +24,32 @@
           <!-- @icon house-line size="240" class="uxt-realty-for-mark" -->
           <h3 class="uxt-h3 uxt-white">Brokerages and agent platforms</h3>
           <p class="uxt-p uxt-white">Websites that win agents, and tools that help them win&nbsp;listings.</p>
+          <ul class="uxt-realty-for-tags" aria-label="What we design for brokerages">
+            <li class="uxt-p uxt-p-xs uxt-white">Agent sign-up</li>
+            <li class="uxt-p uxt-p-xs uxt-white">Agent dashboards</li>
+            <li class="uxt-p uxt-p-xs uxt-white">Lead generation</li>
+          </ul>
           <p class="uxt-p uxt-p-xs uxt-white uxt-realty-for-proof"><span class="uxt-accent uxt-white">Recent work</span> VORO &nbsp;·&nbsp; AgentSelect</p>
         </li>
-        <li class="uxt-realty-for-tile is-wide">
+        <li class="uxt-realty-for-tile is-wide is-mist">
           <!-- @icon map-trifold size="32" class="uxt-realty-for-icon" -->
           <h3 class="uxt-h3-sm">Property portals and marketplaces</h3>
           <p class="uxt-p uxt-p-sm">Search, maps, and listings people trust enough to&nbsp;inquire.</p>
-        </li>
-        <li class="uxt-realty-for-tile">
-          <!-- @icon key size="32" class="uxt-realty-for-icon" -->
-          <h3 class="uxt-h3-sm">Rental platforms</h3>
-          <p class="uxt-p uxt-p-sm">Applications renters finish, on any&nbsp;phone.</p>
-        </li>
-        <li class="uxt-realty-for-tile">
-          <!-- @icon buildings size="32" class="uxt-realty-for-icon" -->
-          <h3 class="uxt-h3-sm">Property management</h3>
-          <p class="uxt-p uxt-p-sm">Rent, requests, and updates, for landlords and tenants in one&nbsp;place.</p>
+          <ul class="uxt-realty-for-tags" aria-label="What we design for portals">
+            <li class="uxt-p uxt-p-xs">Search and maps</li>
+            <li class="uxt-p uxt-p-xs">Listing pages</li>
+            <li class="uxt-p uxt-p-xs">Inquiries and tours</li>
+          </ul>
         </li>
         <li class="uxt-realty-for-tile is-wide">
-          <!-- @icon calculator size="32" class="uxt-realty-for-icon" -->
-          <h3 class="uxt-h3-sm">Home buying and mortgage tools</h3>
-          <p class="uxt-p uxt-p-sm">Costs and next steps made plain before anyone&nbsp;commits.</p>
-        </li>
-        <li class="uxt-realty-for-tile">
-          <!-- @icon building-office size="32" class="uxt-realty-for-icon" -->
-          <h3 class="uxt-h3-sm">Commercial real estate</h3>
-          <p class="uxt-p uxt-p-sm">Space search and leasing for teams that compare many&nbsp;options.</p>
+          <!-- @icon key size="32" class="uxt-realty-for-icon" -->
+          <h3 class="uxt-h3-sm">Rental and property management</h3>
+          <p class="uxt-p uxt-p-sm">Applications renters finish, and one place for rent, requests, and&nbsp;updates.</p>
+          <ul class="uxt-realty-for-tags" aria-label="What we design for rental platforms">
+            <li class="uxt-p uxt-p-xs">Applications</li>
+            <li class="uxt-p uxt-p-xs">Rent and payments</li>
+            <li class="uxt-p uxt-p-xs">Maintenance requests</li>
+          </ul>
         </li>
       </ul>
     </div>

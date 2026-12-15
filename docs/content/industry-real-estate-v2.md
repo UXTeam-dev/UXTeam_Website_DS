@@ -17,7 +17,7 @@ Rule for every section: one idea, read in five seconds. No section has more than
 | # | FinTech and insurance | Real estate, version 2 | What is lighter or different |
 |---|---|---|---|
 | 1 | Split hero with product screens | Centered hero, "Make every visit you pay for count", logo strip | No images; one line under the H1 |
-| 2 | Who we design for (bento, tags per tile) | Six platform types, icon, title, one line; one Deep Navy tile with VORO and AgentSelect | No journey tags; proof on one tile only |
+| 2 | Who we design for (bento of six, tags per tile) | Three tiles: a tall Deep Navy tile (brokerages, with VORO and AgentSelect) and two wide tiles stacked beside it (portals; rental and property management), each with three tags | Three tiles instead of six; proof on one tile only |
 | 3 | Where trust breaks (journey strip) | "Five questions decide every deal": each stage is the question people ask, in their words | One short question per stage, no explanation lines |
 | 4 | Results at a glance (quote, then numbers on a gradient strip) | Three real estate results between hairlines, then one client sentence | Numbers first; no gradient strip |
 | 5 | Services (Deep Navy) | The same services band, real estate copy | Same |
@@ -25,7 +25,8 @@ Rule for every section: one idea, read in five seconds. No section has more than
 | 7 | Trust check (scorecard of six checks on navy) | Platform check: five yes-or-no questions beside the audit button, on Warm Glow | Questions only, no descriptions |
 | 8 | How we work | The approved process, unchanged | Same |
 | 9 | Why UXTeam (six reasons) | Six reasons, then the VORO quote with its logo | Same shape |
-| 10 | FAQ | FAQ, version 1 answers | Same |
+| 10 | (the B2B SaaS and AI page's ways to work) | The approved ways to work section, unchanged: UX Audit, Fixed-Cost Project, Retainership | Added: answers "how do we start?" before the FAQ |
+| 11 | FAQ | FAQ, version 1 answers | Same |
 | – | Let's talk | The global booking card | Repo rule |
 
 Bands: Deep Navy (services), Warm Glow (platform check).
@@ -40,12 +41,11 @@ Bands: Deep Navy (services), Warm Glow (platform check).
 
 ### Who we design for
 - H2: Built for every side of the property market · Intro: Different platforms, one job: help people find the right place and act on it.
-- Brokerages and agent platforms (feature): Websites that win agents, and tools that help them win listings. Recent work: VORO · AgentSelect
-- Property portals and marketplaces: Search, maps, and listings people trust enough to inquire.
-- Rental platforms: Applications renters finish, on any phone.
-- Property management: Rent, requests, and updates, for landlords and tenants in one place.
-- Home buying and mortgage tools: Costs and next steps made plain before anyone commits.
-- Commercial real estate: Space search and leasing for teams that compare many options.
+- Brokerages and agent platforms (tall, Deep Navy): Websites that win agents, and tools that help them win listings. Tags: Agent sign-up · Agent dashboards · Lead generation. Recent work: VORO · AgentSelect
+- Property portals and marketplaces (wide, Mist): Search, maps, and listings people trust enough to inquire. Tags: Search and maps · Listing pages · Inquiries and tours
+- Rental and property management (wide, white): Applications renters finish, and one place for rent, requests, and updates. Tags: Applications · Rent and payments · Maintenance requests
+
+Why three: the two types with the most in common merge (rental platforms and property management), and the three with the weakest fit for this page (home buying and mortgage tools, commercial real estate) go. The FAQ's first answer still lists them.
 
 ### Where deals stall
 - H2: Five questions decide every deal · Intro: When a platform answers them on screen, people move forward. When it doesn't, they pick up the phone or leave.
@@ -62,6 +62,9 @@ Bands: Deep Navy (services), Warm Glow (platform check).
 - Questions: Can a renter see the full monthly cost on the listing? · Can someone book a viewing without a phone call? · Can people save an application and come back? · Can an agent post a listing from their phone? · Does every inquiry get a fast reply from a named person?
 - CTA: Start with an Audit
 
+### Ways to work
+The approved section, unchanged (`partials/sections/engage.html`).
+
 Services, success stories, process, why UXTeam and FAQ: as version 1 (`docs/content/industry-real-estate.md`).
 
 ## 4. Claims check
@@ -74,5 +77,5 @@ Services, success stories, process, why UXTeam and FAQ: as version 1 (`docs/cont
 ## 5. Open questions
 
 1. Version 1, version 2, or a mix?
-2. Is listing five platform types without named work acceptable? The owner found a similar section low value in version 1; this one is lighter and follows the FinTech bento.
+2. Can portals and rental platforms show without named work? Only the brokerages tile carries proof.
 3. Is one sentence from Karim's quote acceptable?

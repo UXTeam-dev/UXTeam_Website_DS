@@ -2,6 +2,13 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.1.20 · 15 Dec 2026
+
+Real estate platforms, version 2:
+- Who we design for now has three tiles: a tall Deep Navy tile (brokerages and agent platforms, with VORO and AgentSelect) and two wide tiles stacked beside it (property portals and marketplaces on Mist; rental and property management on white), each with three outlined tags. Grid 5 to 7; on tablet the navy tile runs across the top.
+- Added the approved ways to work section (UX Audit, Fixed-Cost Project, Retainership) before the FAQ, so the page answers "how do we start?".
+- Standalone file regenerated.
+
 ## 2.1.19 · 15 Dec 2026
 
 Real estate platforms, version 2 rebuilt: more sections, less in each, following the FinTech and insurance page's section types one for one with a different treatment.
