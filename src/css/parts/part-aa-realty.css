@@ -29,9 +29,8 @@
    Text sizes set here are type roles PART B has no class for: the inner
    page H1 (64), the quotes (28 and 24), the quote names, the numbers.
    Version 2 (src/pages/industry-real-estate-v2.html), sections V1 to V5
-   at the end of this part: a centered hero, who we design for (a bento
-   of three tiles),
-   five questions on a line, results at a glance on hairlines, and a
+   at the end of this part: a centered hero, who we design for (three
+   platform types in one hairline row), five questions on a line, results at a glance on hairlines, and a
    short platform check on the Warm Glow band. It reuses version 1's
    shared rules, numbers, quote, check mark, stories and reasons.
    Letter AA: S to Z are taken on main or on other branches.
@@ -766,97 +765,64 @@
     max-width: 720px;
 }
 
-/* ---------- V2. Who we design for: bento ---------- */
+/* ---------- V2. Who we design for: one row of three on hairlines ---------- */
+/* The open hairline grid of the Why section, in a single row: no cards */
 .uxt-realty .uxt-realty-for {
     display: grid;
-    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
-    gap: 24px;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     margin: 0 !important;
     padding: 0 !important;
+    border-top: 1px solid #acb5c2;
+    border-bottom: 1px solid #acb5c2;
     list-style: none !important;
 }
 
-/* A white content card: Steel border, radius 8, no shadow */
-.uxt-realty .uxt-realty-for-tile {
+.uxt-realty .uxt-realty-for-item {
     display: flex;
     flex-direction: column;
     align-items: flex-start;
     gap: 12px;
     margin: 0 !important;
-    padding: 32px !important;
-    border: 1px solid var(--uxt-color-border);
-    border-radius: 8px;
-    background: #ffffff;
+    padding: 32px 32px 40px !important;
     list-style: none !important;
 }
 
-.uxt-realty .uxt-realty-for-tile .uxt-h3,
-.uxt-realty .uxt-realty-for-tile .uxt-h3-sm,
-.uxt-realty .uxt-realty-for-tile .uxt-p {
+.uxt-realty .uxt-realty-for-item:first-child {
+    padding-left: 0 !important;
+}
+
+.uxt-realty .uxt-realty-for-item:last-child {
+    padding-right: 0 !important;
+}
+
+.uxt-realty .uxt-realty-for-item + .uxt-realty-for-item {
+    border-left: 1px solid #acb5c2;
+}
+
+.uxt-realty .uxt-realty-for-item .uxt-h3-sm,
+.uxt-realty .uxt-realty-for-item .uxt-p {
     margin: 0 !important;
 }
 
-.uxt-realty .uxt-realty-for-tile .uxt-h3-sm {
+.uxt-realty .uxt-realty-for-item .uxt-h3-sm {
     color: var(--uxt-color-navy) !important;
+    text-wrap: balance;
 }
 
 .uxt-realty .uxt-realty-for-icon {
     flex: none;
-    margin-bottom: 8px;
+    margin-bottom: 2px;
     color: var(--uxt-color-navy);
 }
 
-/* Wide tiles: the right column, stacked beside the tall tile */
-.uxt-realty .uxt-realty-for-tile.is-wide {
-    grid-column: 2;
-}
-
-.uxt-realty .uxt-realty-for-tile.is-mist {
-    border-color: #f2f3f8;
-    background: #f2f3f8;
-}
-
-/* The tall tile: Deep Navy, with the proof at its foot */
-.uxt-realty .uxt-realty-for-tile.is-feature {
-    position: relative;
-    overflow: hidden;
-    grid-row: span 2;
-    padding: 40px !important;
-    border-color: var(--uxt-color-navy);
-    background: var(--uxt-color-navy);
-}
-
-.uxt-realty .uxt-realty-for-tile.is-feature .uxt-realty-for-icon {
-    color: #a5ecff;
-}
-
-.uxt-realty .uxt-realty-for-tile.is-feature > .uxt-p {
-    color: rgba(255, 255, 255, 0.85) !important;
-}
-
-/* Large faint house in the open space of the tall tile (decorative) */
-.uxt-realty .uxt-realty-for-mark {
-    position: absolute;
-    right: -56px;
-    bottom: 64px;
-    width: 180px;
-    height: 180px;
-    color: #a5ecff;
-    opacity: 0.1;
-    pointer-events: none;
-}
-
-.uxt-realty .uxt-realty-for-tile.is-feature > :not(.uxt-realty-for-mark) {
-    position: relative;
-}
-
-/* What we design for each kind of platform, as outlined tags */
+/* What we design for each kind of platform, as outlined tags at the foot,
+   so the three rows of tags line up */
 .uxt-realty .uxt-realty-for-tags {
     display: flex;
     flex-wrap: wrap;
     gap: 8px;
-    margin: 8px 0 0 !important;
-    padding: 0 !important;
+    margin: auto 0 0 !important;
+    padding: 8px 0 0 !important;
     list-style: none !important;
 }
 
@@ -867,21 +833,6 @@
     border-radius: 100px;
     color: var(--uxt-color-navy) !important;
     list-style: none !important;
-}
-
-.uxt-realty .uxt-realty-for-tile.is-feature .uxt-realty-for-tags > li {
-    border-color: rgba(255, 255, 255, 0.35);
-    color: #ffffff !important;
-}
-
-.uxt-realty .uxt-realty-for-tile .uxt-realty-for-proof {
-    align-self: stretch;
-    display: flex;
-    flex-wrap: wrap;
-    gap: 4px 12px;
-    margin-top: auto !important;
-    padding-top: 18px;
-    border-top: 1px solid rgba(255, 255, 255, 0.25);
 }
 
 /* ---------- V3. Five questions on a line ---------- */
@@ -1082,24 +1033,44 @@
         font-size: 48px !important;
     }
 
+    /* One platform per row: icon and title on the left, the line and tags beside them */
     .uxt-realty .uxt-realty-for {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-columns: minmax(0, 1fr);
     }
 
-    .uxt-realty .uxt-realty-for-tile.is-feature {
-        grid-column: span 2;
-        grid-row: auto;
-        min-height: 280px;
+    .uxt-realty .uxt-realty-for-item {
+        display: grid;
+        grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+        align-items: start;
+        gap: 12px 32px;
+        padding: 32px 0 !important;
     }
 
-    /* The tile is wide and short here, so the house would sit on the text */
-    .uxt-realty .uxt-realty-for-mark {
-        display: none;
+    .uxt-realty .uxt-realty-for-item + .uxt-realty-for-item {
+        border-top: 1px solid #acb5c2;
+        border-left: 0;
     }
 
-    /* Two columns: the navy tile across the top, the other two side by side */
-    .uxt-realty .uxt-realty-for-tile.is-wide {
-        grid-column: auto;
+    .uxt-realty .uxt-realty-for-icon {
+        grid-column: 1;
+        grid-row: 1;
+    }
+
+    .uxt-realty .uxt-realty-for-item .uxt-h3-sm {
+        grid-column: 1;
+        grid-row: 2;
+    }
+
+    .uxt-realty .uxt-realty-for-item > .uxt-p {
+        grid-column: 2;
+        grid-row: 2;
+    }
+
+    .uxt-realty .uxt-realty-for-tags {
+        grid-column: 2;
+        grid-row: 3;
+        margin: 0 !important;
+        padding: 0 !important;
     }
 
     .uxt-realty .uxt-realty-win .uxt-realty-stat-num {
@@ -1113,16 +1084,13 @@
         font-size: 40px !important;
     }
 
-    .uxt-realty .uxt-realty-for {
-        grid-template-columns: minmax(0, 1fr);
-        gap: 16px;
+    .uxt-realty .uxt-realty-for-item {
+        display: flex;
+        padding: 28px 0 32px !important;
     }
 
-    .uxt-realty .uxt-realty-for-tile,
-    .uxt-realty .uxt-realty-for-tile.is-wide,
-    .uxt-realty .uxt-realty-for-tile.is-feature {
-        grid-column: auto;
-        padding: 28px 24px !important;
+    .uxt-realty .uxt-realty-for-tags {
+        padding-top: 8px !important;
     }
 
     .uxt-realty .uxt-realty-wins {

@@ -44,7 +44,7 @@ Things that are placeholders, pending a decision, or waiting for a file. Remove 
 |---|---|
 | Which version goes live: version 1, version 2 or a mix | Both built; strategy in `docs/content/industry-real-estate-v2.md` |
 | Using one sentence from Karim Belcaid's published quote in results at a glance | One full sentence, word for word |
-| "Who we design for" has three tiles; only brokerages and agent platforms carry proof (VORO, AgentSelect). Confirm portals and rental can show without named work | Shown, no proof line |
+| "Who we design for" now uses the same hairline layout as "Why UXTeam" further down the page. Confirm both can share it, or give one of them another layout | Both on hairlines |
 | AgentSelect logo and website image in its outcome card | `[Logo: AgentSelect]` and a labeled image box |
 | Links: Read Case, Read All Success Stories, Learn More, Start with an Audit, Start an Audit (ways to work) | `#` |
 

@@ -2,6 +2,13 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.1.21 · 15 Dec 2026
+
+Real estate platforms, version 2:
+- Who we design for moves to the open hairline layout of the FinTech page's Why section: the three platform types in one row, no cards, each with an icon, a title, one line and three outlined tags at the foot. Tablet: one per row, title left, line and tags right. Mobile: one column.
+- The bento styles (`uxt-realty-for-tile`, `is-feature`, `is-wide`, `is-mist`, the house mark and proof line) are removed; new `uxt-realty-for-item`.
+- Partial renamed: `who-for-bento-realty.html` is now `who-for-realty.html`.
+
 ## 2.1.20 · 15 Dec 2026
 
 Real estate platforms, version 2:

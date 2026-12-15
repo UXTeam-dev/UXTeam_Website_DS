@@ -68,7 +68,6 @@
     "PART C",
     "PART M",
     "PART R",
-    "PART AA (new)",
     "PART V (new)"
    ],
    "scope": "global",
@@ -87,8 +86,7 @@
     "partials/sections/outcomes.html",
     "partials/sections/process.html",
     "partials/sections/services.html",
-    "partials/sections/stories.html",
-    "partials/sections/who-for-bento-realty.html"
+    "partials/sections/stories.html"
    ]
   },
   "uxt-h3-sm": {
@@ -117,7 +115,7 @@
     "partials/sections/journey-goal.html",
     "partials/sections/platform-check.html",
     "partials/sections/reasons-grid.html",
-    "partials/sections/who-for-bento-realty.html",
+    "partials/sections/who-for-realty.html",
     "partials/sections/why.html"
    ]
   },
@@ -165,7 +163,7 @@
     "partials/sections/results-glance-realty.html",
     "partials/sections/results-wins.html",
     "partials/sections/services.html",
-    "partials/sections/who-for-bento-realty.html",
+    "partials/sections/who-for-realty.html",
     "partials/sections/why.html",
     "starters/page.html"
    ]
@@ -226,8 +224,7 @@
     "partials/sections/reasons-grid.html",
     "partials/sections/results-glance-realty.html",
     "partials/sections/results-wins.html",
-    "partials/sections/stories.html",
-    "partials/sections/who-for-bento-realty.html"
+    "partials/sections/stories.html"
    ]
   },
   "uxt-subheading": {
@@ -336,8 +333,7 @@
     "partials/sections/industries.html",
     "partials/sections/logos.html",
     "partials/sections/results-glance-realty.html",
-    "partials/sections/results-wins.html",
-    "partials/sections/who-for-bento-realty.html"
+    "partials/sections/results-wins.html"
    ]
   },
   "uxt-p-xs": {
@@ -357,7 +353,7 @@
     "partials/sections/journey-goal.html",
     "partials/sections/platform-check.html",
     "partials/sections/reasons-grid.html",
-    "partials/sections/who-for-bento-realty.html"
+    "partials/sections/who-for-realty.html"
    ]
   },
   "underline-sky-blue": {
@@ -430,7 +426,6 @@
     "partials/sections/outcomes.html",
     "partials/sections/services.html",
     "partials/sections/stories.html",
-    "partials/sections/who-for-bento-realty.html",
     "starters/page.html"
    ]
   },
@@ -480,7 +475,7 @@
     "partials/sections/results-wins.html",
     "partials/sections/services.html",
     "partials/sections/stories.html",
-    "partials/sections/who-for-bento-realty.html",
+    "partials/sections/who-for-realty.html",
     "partials/sections/why.html",
     "starters/page.html"
    ]
@@ -542,7 +537,7 @@
     "partials/sections/results-wins.html",
     "partials/sections/services.html",
     "partials/sections/stories.html",
-    "partials/sections/who-for-bento-realty.html",
+    "partials/sections/who-for-realty.html",
     "partials/sections/why.html",
     "starters/page.html"
    ]
@@ -592,7 +587,7 @@
     "partials/sections/results-wins.html",
     "partials/sections/services.html",
     "partials/sections/stories.html",
-    "partials/sections/who-for-bento-realty.html",
+    "partials/sections/who-for-realty.html",
     "partials/sections/why.html",
     "starters/page.html"
    ]
@@ -4672,10 +4667,10 @@
    "example": ".uxt-realty .uxt-realty-for",
    "usedIn": [
     "pages/industry-real-estate-v2.html",
-    "partials/sections/who-for-bento-realty.html"
+    "partials/sections/who-for-realty.html"
    ]
   },
-  "uxt-realty-for-tile": {
+  "uxt-realty-for-item": {
    "kind": "styled",
    "sources": [
     "PART AA (new)"
@@ -4684,10 +4679,10 @@
    "scopes": [
     ".uxt-realty"
    ],
-   "example": ".uxt-realty .uxt-realty-for-tile",
+   "example": ".uxt-realty .uxt-realty-for-item",
    "usedIn": [
     "pages/industry-real-estate-v2.html",
-    "partials/sections/who-for-bento-realty.html"
+    "partials/sections/who-for-realty.html"
    ]
   },
   "uxt-realty-for-icon": {
@@ -4702,63 +4697,6 @@
    "example": ".uxt-realty .uxt-realty-for-icon",
    "usedIn": []
   },
-  "is-wide": {
-   "kind": "styled",
-   "sources": [
-    "PART AA (new)"
-   ],
-   "scope": ".uxt-realty",
-   "scopes": [
-    ".uxt-realty"
-   ],
-   "example": ".uxt-realty .uxt-realty-for-tile.is-wide",
-   "usedIn": [
-    "pages/industry-real-estate-v2.html",
-    "partials/sections/who-for-bento-realty.html"
-   ]
-  },
-  "is-mist": {
-   "kind": "styled",
-   "sources": [
-    "PART AA (new)"
-   ],
-   "scope": ".uxt-realty",
-   "scopes": [
-    ".uxt-realty"
-   ],
-   "example": ".uxt-realty .uxt-realty-for-tile.is-mist",
-   "usedIn": [
-    "pages/industry-real-estate-v2.html",
-    "partials/sections/who-for-bento-realty.html"
-   ]
-  },
-  "is-feature": {
-   "kind": "styled",
-   "sources": [
-    "PART AA (new)"
-   ],
-   "scope": ".uxt-realty",
-   "scopes": [
-    ".uxt-realty"
-   ],
-   "example": ".uxt-realty .uxt-realty-for-tile.is-feature",
-   "usedIn": [
-    "pages/industry-real-estate-v2.html",
-    "partials/sections/who-for-bento-realty.html"
-   ]
-  },
-  "uxt-realty-for-mark": {
-   "kind": "styled",
-   "sources": [
-    "PART AA (new)"
-   ],
-   "scope": ".uxt-realty",
-   "scopes": [
-    ".uxt-realty"
-   ],
-   "example": ".uxt-realty .uxt-realty-for-mark",
-   "usedIn": []
-  },
   "uxt-realty-for-tags": {
    "kind": "styled",
    "sources": [
@@ -4771,22 +4709,7 @@
    "example": ".uxt-realty .uxt-realty-for-tags",
    "usedIn": [
     "pages/industry-real-estate-v2.html",
-    "partials/sections/who-for-bento-realty.html"
-   ]
-  },
-  "uxt-realty-for-proof": {
-   "kind": "styled",
-   "sources": [
-    "PART AA (new)"
-   ],
-   "scope": ".uxt-realty",
-   "scopes": [
-    ".uxt-realty"
-   ],
-   "example": ".uxt-realty .uxt-realty-for-tile .uxt-realty-for-proof",
-   "usedIn": [
-    "pages/industry-real-estate-v2.html",
-    "partials/sections/who-for-bento-realty.html"
+    "partials/sections/who-for-realty.html"
    ]
   },
   "uxt-realty-asks": {
