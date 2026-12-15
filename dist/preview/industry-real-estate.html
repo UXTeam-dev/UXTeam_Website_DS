@@ -28,13 +28,14 @@ body{margin:0}
      services band, outcome cards, process and FAQ) + PART AA
      (src/css/parts/part-aa-realty.css).
      Content strategy and copy notes: docs/content/industry-real-estate.md.
-     Story: answer (hero) -> who it is for (six kinds of platform) ->
-     tension (where platforms leak, on the listing and search sides) ->
-     how (services) -> proof (success stories, client quote, numbers) ->
-     process -> why us -> objections (FAQ) -> ask (global booking card).
-     Placeholders (docs/OPEN-ITEMS.md): the AgentSelect logo and website
-     image in its outcome card, and the links on Read Case, Read All
-     Success Stories, Learn More and Start with an Audit (#).
+     Story: answer (hero) -> a concrete first step (the real estate UX
+     audit) -> trust (client voices, numbers) -> how (services) -> proof
+     (success stories) -> process -> why us -> objections (FAQ) -> ask
+     (global booking card).
+     Placeholders (docs/OPEN-ITEMS.md): the sample audit report page, the
+     AgentSelect logo and website image in its outcome card, and the links
+     on Start with an Audit, Read Case, Read All Success Stories and Learn
+     More (#).
      No script: the FAQ toggle is the site wide script.
      ============================================================ -->
 <div class="uxt-home uxt-realty">
@@ -91,144 +92,92 @@ body{margin:0}
         </div>
   </div>
 
-  <!-- ================= 2. WHO WE DESIGN FOR (new, PART AA): six kinds of real estate
-       platform as white tiles, each with an icon, what we design, and who uses it ================= -->
+  <!-- ================= 2. REAL ESTATE UX AUDIT (new, PART AA): the audit as a preview. Left a
+       labeled image box for a sample report page; right the six things we check on a property
+       platform; below, what you get on hairlines and one centered Primary ================= -->
   <div class="uxt-full uxt-section">
     <div class="uxt-container">
       <div class="uxt-heading">
-  <p class="uxt-subheading underline-sky-blue">Who we design for</p>
-  <h2 class="uxt-h2">Built for every kind of property&nbsp;platform</h2>
-  <p class="uxt-p">Each has two sides to serve, and each loses people in its own&nbsp;way.</p>
+  <p class="uxt-subheading underline-sky-blue">Real estate UX audit</p>
+  <h2 class="uxt-h2">See where your platform loses people, in about 3&nbsp;days</h2>
+  <p class="uxt-p">We review both sides of your platform against your analytics, then hand you a prioritized report your team can act&nbsp;on.</p>
 </div>
 
-      <ul class="uxt-realty-types">
-        <li class="uxt-realty-type">
-          <span class="uxt-realty-type-tile"><svg width="32" height="32" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M240,210H222V131.17l5.76,5.76a6,6,0,0,0,8.48-8.49L137.9,30.09a14,14,0,0,0-19.8,0L19.76,128.44a6,6,0,0,0,8.48,8.49L34,131.17V210H16a6,6,0,0,0,0,12H240a6,6,0,0,0,0-12ZM46,119.17l80.58-80.59a2,2,0,0,1,2.84,0L210,119.17V210H158V152a6,6,0,0,0-6-6H104a6,6,0,0,0-6,6v58H46ZM146,210H110V158h36Z"/></svg></span>
-          <h3 class="uxt-h3-sm">Property portals and marketplaces</h3>
-          <p class="uxt-p uxt-p-xs">Search, listing pages, and inquiries that help people choose a home and get in&nbsp;touch.</p>
-          <p class="uxt-accent uxt-realty-type-for">Buyers, renters, and&nbsp;sellers</p>
-        </li>
-        <li class="uxt-realty-type">
-          <span class="uxt-realty-type-tile"><svg width="32" height="32" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M198,112a6,6,0,0,1-6,6H152a6,6,0,0,1,0-12h40A6,6,0,0,1,198,112Zm-6,26H152a6,6,0,0,0,0,12h40a6,6,0,0,0,0-12Zm38-82V200a14,14,0,0,1-14,14H40a14,14,0,0,1-14-14V56A14,14,0,0,1,40,42H216A14,14,0,0,1,230,56Zm-12,0a2,2,0,0,0-2-2H40a2,2,0,0,0-2,2V200a2,2,0,0,0,2,2H216a2,2,0,0,0,2-2ZM133.81,166.51a6,6,0,0,1-11.62,3C119.34,158.38,108.08,150,96,150s-23.33,8.38-26.19,19.5a6,6,0,0,1-11.62-3A38,38,0,0,1,76.78,143a30,30,0,1,1,38.45,0A38,38,0,0,1,133.81,166.51ZM96,138a18,18,0,1,0-18-18A18,18,0,0,0,96,138Z"/></svg></span>
-          <h3 class="uxt-h3-sm">Brokerage and agent platforms</h3>
-          <p class="uxt-p uxt-p-xs">Recruiting sites, onboarding, and the CRMs and dashboards agents use all&nbsp;day.</p>
-          <p class="uxt-accent uxt-realty-type-for">Agents, brokers, and&nbsp;teams</p>
-        </li>
-        <li class="uxt-realty-type">
-          <span class="uxt-realty-type-tile"><svg width="32" height="32" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M215.15,40.85A78,78,0,0,0,86.2,121.31l-56.1,56.1a13.94,13.94,0,0,0-4.1,9.9V216a14,14,0,0,0,14,14H72a6,6,0,0,0,6-6V206H96a6,6,0,0,0,6-6V182h18a6,6,0,0,0,4.24-1.76l10.45-10.44A77.59,77.59,0,0,0,160,174h.1A78,78,0,0,0,215.15,40.85ZM226,98.16c-1.12,35.16-30.67,63.8-65.88,63.84a65.93,65.93,0,0,1-24.51-4.67,6,6,0,0,0-6.64,1.26L117.51,170H96a6,6,0,0,0-6,6v18H72a6,6,0,0,0-6,6v18H40a2,2,0,0,1-2-2V187.31a2,2,0,0,1,.58-1.41l58.83-58.83a6,6,0,0,0,1.26-6.64A65.61,65.61,0,0,1,94,95.92C94,60.71,122.68,31.16,157.83,30A66,66,0,0,1,226,98.16ZM190,76a10,10,0,1,1-10-10A10,10,0,0,1,190,76Z"/></svg></span>
-          <h3 class="uxt-h3-sm">Rental and property management</h3>
-          <p class="uxt-p uxt-p-xs">Applications, leases, rent payments, and maintenance requests in one&nbsp;place.</p>
-          <p class="uxt-accent uxt-realty-type-for">Tenants, landlords, and&nbsp;managers</p>
-        </li>
-        <li class="uxt-realty-type">
-          <span class="uxt-realty-type-tile"><svg width="32" height="32" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M240,210H222V96a14,14,0,0,0-14-14H142V32a14,14,0,0,0-21.77-11.64l-80,53.33A14,14,0,0,0,34,85.34V210H16a6,6,0,0,0,0,12H240a6,6,0,0,0,0-12ZM208,94a2,2,0,0,1,2,2V210H142V94ZM46,85.34a2,2,0,0,1,.89-1.66l80-53.34A2,2,0,0,1,130,32V210H46ZM110,112v16a6,6,0,0,1-12,0V112a6,6,0,0,1,12,0Zm-32,0v16a6,6,0,0,1-12,0V112a6,6,0,0,1,12,0Zm0,56v16a6,6,0,0,1-12,0V168a6,6,0,0,1,12,0Zm32,0v16a6,6,0,0,1-12,0V168a6,6,0,0,1,12,0Z"/></svg></span>
-          <h3 class="uxt-h3-sm">Commercial real estate</h3>
-          <p class="uxt-p uxt-p-xs">Space search, deal rooms, and portfolio views for long, complex&nbsp;deals.</p>
-          <p class="uxt-accent uxt-realty-type-for">Occupiers, brokers, and&nbsp;owners</p>
-        </li>
-        <li class="uxt-realty-type">
-          <span class="uxt-realty-type-tile"><svg width="32" height="32" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M230,208a6,6,0,0,1-6,6H32a6,6,0,0,1-6-6V48a6,6,0,0,1,12,0V161.52l53.76-53.76a6,6,0,0,1,8.48,0L128,135.51,185.52,78H160a6,6,0,0,1,0-12h40a6,6,0,0,1,6,6v40a6,6,0,0,1-12,0V86.48l-61.76,61.76a6,6,0,0,1-8.48,0L96,120.49l-58,58V202H224A6,6,0,0,1,230,208Z"/></svg></span>
-          <h3 class="uxt-h3-sm">Real estate investment</h3>
-          <p class="uxt-p uxt-p-xs">Onboarding, due diligence, and returns dashboards that investors can&nbsp;trust.</p>
-          <p class="uxt-accent uxt-realty-type-for">Investors and fund&nbsp;managers</p>
-        </li>
-        <li class="uxt-realty-type">
-          <span class="uxt-realty-type-tile"><svg width="32" height="32" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M176,58H80a6,6,0,0,0-6,6v48a6,6,0,0,0,6,6h96a6,6,0,0,0,6-6V64A6,6,0,0,0,176,58Zm-6,48H86V70h84Zm30-80H56A14,14,0,0,0,42,40V216a14,14,0,0,0,14,14H200a14,14,0,0,0,14-14V40A14,14,0,0,0,200,26Zm2,190a2,2,0,0,1-2,2H56a2,2,0,0,1-2-2V40a2,2,0,0,1,2-2H200a2,2,0,0,1,2,2ZM98,148a10,10,0,1,1-10-10A10,10,0,0,1,98,148Zm40,0a10,10,0,1,1-10-10A10,10,0,0,1,138,148Zm40,0a10,10,0,1,1-10-10A10,10,0,0,1,178,148ZM98,188a10,10,0,1,1-10-10A10,10,0,0,1,98,188Zm40,0a10,10,0,1,1-10-10A10,10,0,0,1,138,188Zm40,0a10,10,0,1,1-10-10A10,10,0,0,1,178,188Z"/></svg></span>
-          <h3 class="uxt-h3-sm">Home buying and mortgage&nbsp;tools</h3>
-          <p class="uxt-p uxt-p-xs">Affordability, pre-approval, offers, and closing, explained one step at a&nbsp;time.</p>
-          <p class="uxt-accent uxt-realty-type-for">First-time buyers and&nbsp;lenders</p>
-        </li>
-      </ul>
-    </div>
-  </div>
-
-  <!-- ================= 3. WHERE PLATFORMS LEAK (new, PART AA): two lanes, the listing side
-       and the search side, that meet at the deal; each stop names the metric it moves.
-       Closes with a Mist CTA band for the audit (LLM.md 13.9) ================= -->
-  <div class="uxt-full uxt-section uxt-realty-sides">
-    <div class="uxt-container">
-      <div class="uxt-heading">
-  <p class="uxt-subheading underline-sky-blue">Where platforms leak</p>
-  <h2 class="uxt-h2">Every deal needs two&nbsp;yeses</h2>
-  <p class="uxt-p">Every platform has people who list and people who look. They drop off at different moments, and each moment has a metric we can&nbsp;move.</p>
+      <div class="uxt-realty-audit">
+        <div class="uxt-realty-audit-visual">
+          <div class="uxt-placeholder uxt-placeholder-square" role="img" aria-label="Image to come: Sample page from a real estate UX audit report">
+  <p class="uxt-p uxt-p-xs uxt-placeholder-label">[Image: Sample page from a real estate UX audit report]</p>
 </div>
-
-      <div class="uxt-realty-map">
-        <div class="uxt-realty-lane is-listing">
-          <div class="uxt-realty-lane-head">
-            <h3 class="uxt-h3">Listing side</h3>
-            <p class="uxt-p uxt-p-xs">Agents, landlords, and property managers</p>
-          </div>
-          <ol class="uxt-realty-stops">
-            <li class="uxt-realty-stop">
-              <span class="uxt-accent">01&nbsp; Join</span>
-              <h4 class="uxt-h3-sm">The pitch hides what it&nbsp;costs.</h4>
-              <p class="uxt-p uxt-p-xs">Listers weigh fees, commission, and tools first. Bury them and they go&nbsp;elsewhere.</p>
-              <p class="uxt-accent uxt-realty-metric"><svg class="uxt-realty-metric-icon" width="20" height="20" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M220.06,84a102.06,102.06,0,1,1-24.31-32.27l24-24a6,6,0,0,1,8.48,8.49l-96,96a6,6,0,1,1-8.48-8.49l29.39-29.4a42,42,0,1,0,16.78,31.24,6,6,0,1,1,12-.68A54,54,0,1,1,161.7,85.83l25.54-25.55a89.91,89.91,0,1,0,22,28.93A6,6,0,1,1,220.06,84Z"/></svg>Sign-up rate</p>
-              <span class="uxt-realty-node" aria-hidden="true"></span>
-            </li>
-            <li class="uxt-realty-stop">
-              <span class="uxt-accent">02&nbsp; List</span>
-              <h4 class="uxt-h3-sm">The first listing takes too&nbsp;long.</h4>
-              <p class="uxt-p uxt-p-xs">Long forms and photo uploads on a phone stall new accounts before anything goes&nbsp;live.</p>
-              <p class="uxt-accent uxt-realty-metric"><svg class="uxt-realty-metric-icon" width="20" height="20" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M220.06,84a102.06,102.06,0,1,1-24.31-32.27l24-24a6,6,0,0,1,8.48,8.49l-96,96a6,6,0,1,1-8.48-8.49l29.39-29.4a42,42,0,1,0,16.78,31.24,6,6,0,1,1,12-.68A54,54,0,1,1,161.7,85.83l25.54-25.55a89.91,89.91,0,1,0,22,28.93A6,6,0,1,1,220.06,84Z"/></svg>Time to first listing</p>
-              <span class="uxt-realty-node" aria-hidden="true"></span>
-            </li>
-            <li class="uxt-realty-stop">
-              <span class="uxt-accent">03&nbsp; Respond</span>
-              <h4 class="uxt-h3-sm">Leads land where no one is&nbsp;looking.</h4>
-              <p class="uxt-p uxt-p-xs">Inquiries, messages, and tour requests sit in different inboxes, so replies come&nbsp;late.</p>
-              <p class="uxt-accent uxt-realty-metric"><svg class="uxt-realty-metric-icon" width="20" height="20" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M220.06,84a102.06,102.06,0,1,1-24.31-32.27l24-24a6,6,0,0,1,8.48,8.49l-96,96a6,6,0,1,1-8.48-8.49l29.39-29.4a42,42,0,1,0,16.78,31.24,6,6,0,1,1,12-.68A54,54,0,1,1,161.7,85.83l25.54-25.55a89.91,89.91,0,1,0,22,28.93A6,6,0,1,1,220.06,84Z"/></svg>Lead response time</p>
-              <span class="uxt-realty-node" aria-hidden="true"></span>
-            </li>
-          </ol>
         </div>
 
-        <div class="uxt-realty-deal">
-          <svg class="uxt-realty-deal-lines" width="200" height="110" viewBox="0 0 200 110" fill="none" aria-hidden="true"><path d="M0 0C46 0 34 55 68 55M0 110C46 110 34 55 68 55" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 4"/></svg>
-          <span class="uxt-realty-deal-node"><svg width="32" height="32" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M252.51,108.8,227,57.75a14,14,0,0,0-18.78-6.27L182.66,64.26,129.53,50.2a6.1,6.1,0,0,0-3.06,0L73.34,64.26,47.79,51.48A14,14,0,0,0,29,57.75L3.49,108.8a14,14,0,0,0,6.26,18.78L36.9,141.16l55.61,39.72a6,6,0,0,0,2,.94l64,16A6.08,6.08,0,0,0,160,198a6,6,0,0,0,4.24-1.76l55.31-55.31,26.7-13.35a14,14,0,0,0,6.26-18.78Zm-53,35.16-35.8-28.68a6,6,0,0,0-8,.45c-18.65,18.79-39.5,16.42-52.79,7.92a2,2,0,0,1-.94-1.5,1.9,1.9,0,0,1,.51-1.55L146.43,78h33.86l28.41,56.82ZM14.11,115.69a2,2,0,0,1,.11-1.52L39.74,63.11a2,2,0,0,1,1.8-1.1,2,2,0,0,1,.89.21l22.21,11.1L37.32,128l-22.21-11.1A2,2,0,0,1,14.11,115.69Zm144.05,69.67-59.6-14.9L47.66,134.1,76.84,75.75,128,62.21l14.8,3.92a5.92,5.92,0,0,0-3,1.57L94.1,112.05a14,14,0,0,0,2.39,21.72c20.22,12.92,44.75,10.49,63.8-5.89L191,152.5Zm83.73-69.67a2,2,0,0,1-1,1.16L218.68,128,191.36,73.32l22.21-11.1a2,2,0,0,1,1.53-.11,2,2,0,0,1,1.16,1l25.52,51.06A2,2,0,0,1,241.89,115.69Zm-112,101.76a6,6,0,0,1-7.27,4.37L80.89,211.39a5.88,5.88,0,0,1-2-.94L52.52,191.64a6,6,0,1,1,7-9.77L84.91,200l40.61,10.15A6,6,0,0,1,129.88,217.45Z"/></svg></span>
-          <div class="uxt-realty-deal-text">
-            <p class="uxt-h3-sm">The deal</p>
-            <p class="uxt-p uxt-p-xs">Both sides say&nbsp;yes.</p>
-          </div>
-        </div>
-
-        <div class="uxt-realty-lane is-search">
-          <div class="uxt-realty-lane-head">
-            <h3 class="uxt-h3">Search side</h3>
-            <p class="uxt-p uxt-p-xs">Buyers, renters, and&nbsp;investors</p>
-          </div>
-          <ol class="uxt-realty-stops">
-            <li class="uxt-realty-stop">
-              <span class="uxt-realty-node" aria-hidden="true"></span>
-              <span class="uxt-accent">01&nbsp; Search</span>
-              <h4 class="uxt-h3-sm">The filters don't match how people&nbsp;choose.</h4>
-              <p class="uxt-p uxt-p-xs">People shop by budget, commute, and schools, not only by beds and&nbsp;baths.</p>
-              <p class="uxt-accent uxt-realty-metric"><svg class="uxt-realty-metric-icon" width="20" height="20" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M220.06,84a102.06,102.06,0,1,1-24.31-32.27l24-24a6,6,0,0,1,8.48,8.49l-96,96a6,6,0,1,1-8.48-8.49l29.39-29.4a42,42,0,1,0,16.78,31.24,6,6,0,1,1,12-.68A54,54,0,1,1,161.7,85.83l25.54-25.55a89.91,89.91,0,1,0,22,28.93A6,6,0,1,1,220.06,84Z"/></svg>Search to listing view</p>
+        <div class="uxt-realty-audit-checks">
+          <h3 class="uxt-h3">What we check</h3>
+          <ul class="uxt-realty-checks">
+            <li class="uxt-realty-check">
+              <svg class="uxt-realty-check-icon" width="24" height="24" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M228.24,219.76l-51.38-51.38a86.15,86.15,0,1,0-8.48,8.48l51.38,51.38a6,6,0,0,0,8.48-8.48ZM38,112a74,74,0,1,1,74,74A74.09,74.09,0,0,1,38,112Z"/></svg>
+              <div>
+                <p class="uxt-label uxt-realty-check-title">Search and filters</p>
+                <p class="uxt-p uxt-p-xs">Do filters match how people choose: budget, commute, and&nbsp;schools?</p>
+              </div>
             </li>
-            <li class="uxt-realty-stop">
-              <span class="uxt-realty-node" aria-hidden="true"></span>
-              <span class="uxt-accent">02&nbsp; Decide</span>
-              <h4 class="uxt-h3-sm">Listings raise more questions than they&nbsp;answer.</h4>
-              <p class="uxt-p uxt-p-xs">Missing fees, floor plans, or move-in dates send people to another&nbsp;site.</p>
-              <p class="uxt-accent uxt-realty-metric"><svg class="uxt-realty-metric-icon" width="20" height="20" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M220.06,84a102.06,102.06,0,1,1-24.31-32.27l24-24a6,6,0,0,1,8.48,8.49l-96,96a6,6,0,1,1-8.48-8.49l29.39-29.4a42,42,0,1,0,16.78,31.24,6,6,0,1,1,12-.68A54,54,0,1,1,161.7,85.83l25.54-25.55a89.91,89.91,0,1,0,22,28.93A6,6,0,1,1,220.06,84Z"/></svg>Listing to inquiry</p>
+            <li class="uxt-realty-check">
+              <svg class="uxt-realty-check-icon" width="24" height="24" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M240,210H222V131.17l5.76,5.76a6,6,0,0,0,8.48-8.49L137.9,30.09a14,14,0,0,0-19.8,0L19.76,128.44a6,6,0,0,0,8.48,8.49L34,131.17V210H16a6,6,0,0,0,0,12H240a6,6,0,0,0,0-12ZM46,119.17l80.58-80.59a2,2,0,0,1,2.84,0L210,119.17V210H158V152a6,6,0,0,0-6-6H104a6,6,0,0,0-6,6v58H46ZM146,210H110V158h36Z"/></svg>
+              <div>
+                <p class="uxt-label uxt-realty-check-title">Listing pages</p>
+                <p class="uxt-p uxt-p-xs">Are fees, photos, floor plans, and availability where people look for&nbsp;them?</p>
+              </div>
             </li>
-            <li class="uxt-realty-stop">
-              <span class="uxt-realty-node" aria-hidden="true"></span>
-              <span class="uxt-accent">03&nbsp; Reach out</span>
-              <h4 class="uxt-h3-sm">The contact form feels like a&nbsp;trap.</h4>
-              <p class="uxt-p uxt-p-xs">People fear a flood of calls, so they never press&nbsp;send.</p>
-              <p class="uxt-accent uxt-realty-metric"><svg class="uxt-realty-metric-icon" width="20" height="20" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M220.06,84a102.06,102.06,0,1,1-24.31-32.27l24-24a6,6,0,0,1,8.48,8.49l-96,96a6,6,0,1,1-8.48-8.49l29.39-29.4a42,42,0,1,0,16.78,31.24,6,6,0,1,1,12-.68A54,54,0,1,1,161.7,85.83l25.54-25.55a89.91,89.91,0,1,0,22,28.93A6,6,0,1,1,220.06,84Z"/></svg>Cost per lead</p>
+            <li class="uxt-realty-check">
+              <svg class="uxt-realty-check-icon" width="24" height="24" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M208,34H182V24a6,6,0,0,0-12,0V34H86V24a6,6,0,0,0-12,0V34H48A14,14,0,0,0,34,48V208a14,14,0,0,0,14,14H208a14,14,0,0,0,14-14V48A14,14,0,0,0,208,34ZM48,46H74V56a6,6,0,0,0,12,0V46h84V56a6,6,0,0,0,12,0V46h26a2,2,0,0,1,2,2V82H46V48A2,2,0,0,1,48,46ZM208,210H48a2,2,0,0,1-2-2V94H210V208A2,2,0,0,1,208,210Zm-39.76-86.24a6,6,0,0,1,0,8.48l-48,48a6,6,0,0,1-8.48,0l-24-24a6,6,0,0,1,8.48-8.48L116,167.51l43.76-43.75A6,6,0,0,1,168.24,123.76Z"/></svg>
+              <div>
+                <p class="uxt-label uxt-realty-check-title">Inquiries and tour booking</p>
+                <p class="uxt-p uxt-p-xs">Can people reach out or book a viewing without fearing a flood of&nbsp;calls?</p>
+              </div>
             </li>
-          </ol>
+            <li class="uxt-realty-check">
+              <svg class="uxt-realty-check-icon" width="24" height="24" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M254,136a6,6,0,0,1-6,6H230v18a6,6,0,0,1-12,0V142H200a6,6,0,0,1,0-12h18V112a6,6,0,0,1,12,0v18h18A6,6,0,0,1,254,136Zm-57.41,60.14a6,6,0,1,1-9.18,7.72C166.9,179.45,138.69,166,108,166s-58.89,13.45-79.41,37.86a6,6,0,0,1-9.18-7.72C35.14,177.41,55,164.48,77,158.25a66,66,0,1,1,62,0C161,164.48,180.86,177.41,196.59,196.14ZM108,154a54,54,0,1,0-54-54A54.06,54.06,0,0,0,108,154Z"/></svg>
+              <div>
+                <p class="uxt-label uxt-realty-check-title">Lister onboarding</p>
+                <p class="uxt-p uxt-p-xs">How fast can an agent or landlord get a first listing&nbsp;live?</p>
+              </div>
+            </li>
+            <li class="uxt-realty-check">
+              <svg class="uxt-realty-check-icon" width="24" height="24" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M228.24,188.24l-32,32a6,6,0,0,1-8.48,0l-32-32a6,6,0,0,1,8.48-8.48L186,201.51v-63l-58-58-58,58v63l21.76-21.75a6,6,0,0,1,8.48,8.48l-32,32a6,6,0,0,1-8.48,0l-32-32a6,6,0,0,1,8.48-8.48L58,201.51V136a6,6,0,0,1,1.76-4.24L122,69.51V24a6,6,0,0,1,12,0V69.51l62.24,62.25A6,6,0,0,1,198,136v65.51l21.76-21.75a6,6,0,0,1,8.48,8.48Z"/></svg>
+              <div>
+                <p class="uxt-label uxt-realty-check-title">Lead routing</p>
+                <p class="uxt-p uxt-p-xs">Do leads reach the right person, and how fast do people hear&nbsp;back?</p>
+              </div>
+            </li>
+            <li class="uxt-realty-check">
+              <svg class="uxt-realty-check-icon" width="24" height="24" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M176,18H80A22,22,0,0,0,58,40V216a22,22,0,0,0,22,22h96a22,22,0,0,0,22-22V40A22,22,0,0,0,176,18ZM70,62H186V194H70ZM80,30h96a10,10,0,0,1,10,10V50H70V40A10,10,0,0,1,80,30Zm96,196H80a10,10,0,0,1-10-10V206H186v10A10,10,0,0,1,176,226Z"/></svg>
+              <div>
+                <p class="uxt-label uxt-realty-check-title">Mobile</p>
+                <p class="uxt-p uxt-p-xs">Does every key step work on a phone, where most searches&nbsp;start?</p>
+              </div>
+            </li>
+          </ul>
         </div>
       </div>
 
-      <div class="uxt-realty-band">
-        <div class="uxt-realty-band-text">
-          <h3 class="uxt-h3">Not sure which side is&nbsp;leaking?</h3>
-          <p class="uxt-p uxt-p-sm">A UX audit shows you where, in a prioritized report about 3 days after analytics&nbsp;access.</p>
+      <div class="uxt-realty-gets">
+        <div class="uxt-realty-get">
+          <span class="uxt-accent">What you get</span>
+          <h3 class="uxt-h3-sm">A prioritized report</h3>
+          <p class="uxt-p uxt-p-xs">Every issue ranked by its effect on sign-ups, inquiries, and&nbsp;leads.</p>
         </div>
+        <div class="uxt-realty-get">
+          <span class="uxt-accent">How fast</span>
+          <h3 class="uxt-h3-sm">In about 3 days</h3>
+          <p class="uxt-p uxt-p-xs">From the day we get analytics access. A fixed fee, quoted after one&nbsp;call.</p>
+        </div>
+        <div class="uxt-realty-get">
+          <span class="uxt-accent">What happens next</span>
+          <h3 class="uxt-h3-sm">A clear first step</h3>
+          <p class="uxt-p uxt-p-xs">Quick wins your team can ship now, and the bigger fixes to plan&nbsp;for.</p>
+        </div>
+      </div>
+
+      <div class="uxt-realty-center">
         <a href="#" class="uxt-button uxt-button-primary">
   <span class="uxt-button-label">Start with an Audit</span>
   <span class="uxt-button-circle">
@@ -236,6 +185,59 @@ body{margin:0}
     <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
   </span>
 </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= 3. CLIENT VOICES (new, PART AA): three quotes from real estate clients
+       as equal white cards, then three safe numbers on hairlines ================= -->
+  <div class="uxt-full uxt-section">
+    <div class="uxt-container">
+      <div class="uxt-heading">
+  <p class="uxt-subheading underline-sky-blue">Client voices</p>
+  <h2 class="uxt-h2">What real estate teams say about working with&nbsp;us</h2>
+</div>
+
+      <div class="uxt-realty-voices">
+        <figure class="uxt-realty-voice">
+          <blockquote class="uxt-realty-voice-text">&ldquo;UXTeam understands the commercial aspect of business. They communicate efficiently, deliver on time, maintain consistency in quality, and help us move from ideation to activation much&nbsp;faster.&rdquo;</blockquote>
+          <figcaption class="uxt-realty-voice-person">
+            <span class="uxt-label uxt-realty-voice-name">Karim Belcaid</span>
+            <span class="uxt-accent">COO, AgentSelect</span>
+            <span class="uxt-accent">Melbourne, Australia</span>
+          </figcaption>
+        </figure>
+        <figure class="uxt-realty-voice">
+          <blockquote class="uxt-realty-voice-text">&ldquo;UXTeam has been a reliable and professional partner that consistently delivers high-quality work while integrating seamlessly with our team. They've made scaling and execution significantly easier for&nbsp;us.&rdquo;</blockquote>
+          <figcaption class="uxt-realty-voice-person">
+            <span class="uxt-label uxt-realty-voice-name">Daniel Shamooil</span>
+            <span class="uxt-accent">Founder and CEO, VORO</span>
+            <span class="uxt-accent">New York, USA</span>
+          </figcaption>
+        </figure>
+        <figure class="uxt-realty-voice">
+          <blockquote class="uxt-realty-voice-text">&ldquo;UXTeam has been a reliable white-label partner, supporting both design execution and strategic input as we scale our&nbsp;delivery.&rdquo;</blockquote>
+          <figcaption class="uxt-realty-voice-person">
+            <span class="uxt-label uxt-realty-voice-name">Karim Belcaid</span>
+            <span class="uxt-accent">COO, AgentSelect</span>
+            <span class="uxt-accent">Melbourne, Australia</span>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="uxt-realty-numbers">
+        <div class="uxt-realty-number">
+          <p class="uxt-realty-number-value">450+</p>
+          <p class="uxt-p uxt-p-sm">Projects designed, across B2B and consumer&nbsp;products</p>
+        </div>
+        <div class="uxt-realty-number">
+          <p class="uxt-realty-number-value">8+</p>
+          <p class="uxt-p uxt-p-sm">Years in business, with offices in India, the UAE, and the&nbsp;USA</p>
+        </div>
+        <div class="uxt-realty-number">
+          <p class="uxt-realty-number-value">20+</p>
+          <p class="uxt-p uxt-p-sm">Years in design behind our founder, Chintan&nbsp;Bhatt</p>
+        </div>
       </div>
     </div>
   </div>
@@ -401,37 +403,7 @@ body{margin:0}
     </div>
   </div>
 
-  <!-- ================= 6. IN THEIR WORDS (new, PART AA): the AgentSelect quote, then three
-       safe numbers on hairlines ================= -->
-  <div class="uxt-full uxt-section">
-    <div class="uxt-container">
-      <figure class="uxt-realty-quote">
-        <p class="uxt-subheading underline-sky-blue">In their words</p>
-        <blockquote class="uxt-realty-quote-text">&ldquo;UXTeam understands the commercial aspect of business. They communicate efficiently, deliver on time, maintain consistency in quality, and help us move from ideation to activation much&nbsp;faster.&rdquo;</blockquote>
-        <figcaption class="uxt-realty-quote-person">
-          <span class="uxt-label uxt-realty-quote-name">Karim Belcaid</span>
-          <span class="uxt-accent">COO, AgentSelect &nbsp;·&nbsp; Melbourne,&nbsp;Australia</span>
-        </figcaption>
-      </figure>
-
-      <div class="uxt-realty-numbers">
-        <div class="uxt-realty-number">
-          <p class="uxt-realty-number-value">450+</p>
-          <p class="uxt-p uxt-p-sm">Projects designed, across B2B and consumer&nbsp;products</p>
-        </div>
-        <div class="uxt-realty-number">
-          <p class="uxt-realty-number-value">8+</p>
-          <p class="uxt-p uxt-p-sm">Years in business, with offices in India, the UAE, and the&nbsp;USA</p>
-        </div>
-        <div class="uxt-realty-number">
-          <p class="uxt-realty-number-value">3 days</p>
-          <p class="uxt-p uxt-p-sm">Typical time to a UX audit report, after analytics&nbsp;access</p>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- ================= 7. HOW WE WORK (the approved process section, unchanged) ================= -->
+  <!-- ================= 6. HOW WE WORK (the approved process section, unchanged) ================= -->
   <!-- ================= 6. HOW WE WORK ================= -->
   <div class="uxt-full uxt-section uxt-process">
     <div class="uxt-container">
@@ -475,7 +447,7 @@ body{margin:0}
     </div>
   </div>
 
-  <!-- ================= 8. WHY UXTEAM (the page's Warm Glow band; six reasons on hairlines,
+  <!-- ================= 7. WHY UXTEAM (the page's Warm Glow band; six reasons on hairlines,
        Phosphor Light icons, PART AA) ================= -->
   <div class="uxt-full uxt-section uxt-realty-why">
     <div class="uxt-container">
@@ -519,7 +491,7 @@ body{margin:0}
     </div>
   </div>
 
-  <!-- ================= 9. FAQ (Part C; approved heading and groups, answers for real estate) ================= -->
+  <!-- ================= 8. FAQ (Part C; approved heading and groups, answers for real estate) ================= -->
   <div class="uxt-full uxt-section uxt-faq">
     <div class="uxt-container">
       <div class="uxt-heading">

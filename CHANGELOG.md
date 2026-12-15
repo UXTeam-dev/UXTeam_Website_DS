@@ -2,6 +2,14 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.1.16 · 15 Dec 2026
+
+Real estate platforms page: sections 2 and 3 replaced with two that do more for the reader.
+- New "Real estate UX audit" ("See where your platform loses people, in about 3 days"): an image box for a sample report page, the six things we check on a property platform (search and filters, listing pages, inquiries and tour booking, lister onboarding, lead routing, mobile), what you get (a prioritized report, in about 3 days, a clear first step) and Start with an Audit. Partial: `industry-audit.html`.
+- New "Client voices": three published quotes (Karim Belcaid of AgentSelect twice, Daniel Shamooil of VORO) as equal white cards, then 450+ projects, 8+ years and the founder's 20+ years in design. It replaces the single quote section lower down. Partial: `client-voices.html`.
+- Removed "Who we design for" and "Where platforms leak", their partials and their styles.
+- Order now: hero, audit, client voices, services, success stories, process, why UXTeam, FAQ.
+
 ## 2.1.15 · 15 Dec 2026
 
 Real estate platforms page, reframed around the industry instead of our two clients (as the FinTech and insurance page is):

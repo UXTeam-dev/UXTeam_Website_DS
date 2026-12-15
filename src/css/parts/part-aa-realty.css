@@ -4,31 +4,27 @@
    insurance frame, Figma 3548:7104)
    HTML: src/pages/industry-real-estate.html, wrapped in
          <div class="uxt-home uxt-realty">
-         Section partials: src/partials/sections/platform-types.html,
-         two-sided-journey.html, client-quote-numbers.html, reasons-grid.html
+         Section partials: src/partials/sections/industry-audit.html,
+         client-voices.html, reasons-grid.html
    Scope: .uxt-realty
    Reuses the homepage styles (Part C) for the hero, logo strip, services
    band, outcome cards, process and FAQ. This part adds only:
      1. Hero: the homepage hero with the inner page H1 (Aeonik Medium
         64, LLM.md 8.4).
-     2. Who we design for (new): six kinds of platform as white cards,
-        each with a Navy icon tile (docs/GRAPHICS.md 4.2, audiences),
-        what we design and who uses it.
-     3. Where platforms leak (new): two lanes, the listing side and the
-        search side, on dashed paths that meet at one node, the deal.
-        Text sits on the outside of each lane so the two paths run close
-        together and one fixed size SVG can join them. Each stop names
-        the metric it moves. Below 1000px each lane is a vertical
-        timeline. Closes with a Mist CTA band (LLM.md 13.9).
+     2. Real estate UX audit (new): the audit as a preview (BRAND-GUIDE,
+        UXAudit row). A labeled image box for a sample report page beside
+        the six things we check (Phosphor Light 24, on hairlines), then
+        what you get in three hairline cells and one centered Primary.
+     3. Client voices (new): three quotes as equal white cards (Besley
+        Italic 20), then three Besley numerals on hairlines.
      5. Success stories: the outcome cards (Part C) with a labeled
         placeholder in the AgentSelect band, a claims note and one
         centered Primary.
-     6. In their words (new): a client quote (Besley Italic 28, LLM.md
-        8.4) and three Besley numerals on hairlines.
-     8. Why UXTeam: the page's Warm Glow band (as Careers' How we hire),
+     7. Why UXTeam: the page's Warm Glow band (as Careers' How we hire),
         six reasons in a 3 by 2 hairline grid with Phosphor Light icons.
    Text sizes set here are type roles PART B has no class for: the inner
-   page H1 (64), the quote (28), the numerals (60) and the quote name.
+   page H1 (64), the card quotes (20), the quote names and the numerals
+   (60).
    Letter AA: S to Z are taken on main or on other branches.
    When a second industry page uses these sections, move them to a
    shared scope (docs/CSS-GUIDE.md 5.4).
@@ -54,276 +50,147 @@
     line-height: 1.1 !important;
 }
 
-/* ---------- 2. Who we design for: six platform cards ---------- */
-.uxt-realty .uxt-realty-types {
+/* ---------- 2. Real estate UX audit ---------- */
+.uxt-realty .uxt-realty-audit {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 24px;
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+    gap: 64px;
+    align-items: start;
+}
+
+.uxt-realty .uxt-realty-audit-checks .uxt-h3 {
+    margin: 0 0 8px !important;
+    color: var(--uxt-color-navy) !important;
+}
+
+.uxt-realty .uxt-realty-checks {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0 40px;
     margin: 0 !important;
     padding: 0 !important;
     list-style: none !important;
 }
 
-.uxt-realty .uxt-realty-type {
+.uxt-realty .uxt-realty-check {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    margin: 0 !important;
+    padding: 24px 0 !important;
+    border-bottom: 1px solid #acb5c2;
+    list-style: none !important;
+}
+
+.uxt-realty .uxt-realty-check-icon {
+    flex: none;
+    margin-top: 2px;
+    color: var(--uxt-color-navy);
+}
+
+.uxt-realty .uxt-realty-check-title {
+    display: block;
+    margin: 0 0 4px !important;
+    color: var(--uxt-color-navy) !important;
+}
+
+.uxt-realty .uxt-realty-check .uxt-p {
+    margin: 0 !important;
+}
+
+/* What you get: three cells on hairlines */
+.uxt-realty .uxt-realty-gets {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    margin-top: 64px;
+    border-top: 1px solid #acb5c2;
+    border-bottom: 1px solid #acb5c2;
+}
+
+.uxt-realty .uxt-realty-get {
     display: flex;
     flex-direction: column;
-    align-items: flex-start;
-    gap: 12px;
+    gap: 8px;
+    padding: 32px;
+}
+
+.uxt-realty .uxt-realty-get:first-child {
+    padding-left: 0;
+}
+
+.uxt-realty .uxt-realty-get:last-child {
+    padding-right: 0;
+}
+
+.uxt-realty .uxt-realty-get + .uxt-realty-get {
+    border-left: 1px solid #acb5c2;
+}
+
+.uxt-realty .uxt-realty-get .uxt-h3-sm {
     margin: 0 !important;
+    color: var(--uxt-color-navy) !important;
+}
+
+.uxt-realty .uxt-realty-get .uxt-p {
+    margin: 0 !important;
+}
+
+/* ---------- 3. Client voices: quote cards and numbers ---------- */
+.uxt-realty .uxt-realty-voices {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.uxt-realty .uxt-realty-voice {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    margin: 0;
     padding: 32px;
     border: 1px solid var(--uxt-color-border);
     border-radius: 8px;
     background: #ffffff;
-    list-style: none !important;
 }
 
-/* Navy icon tile, the audience tile (docs/GRAPHICS.md 4.2) */
-.uxt-realty .uxt-realty-type-tile {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    width: 60px;
-    height: 60px;
-    margin-bottom: 12px;
-    border-radius: 7px;
-    background: var(--uxt-color-navy);
-    color: #ffffff;
-}
-
-.uxt-realty .uxt-realty-type .uxt-h3-sm {
-    margin: 0 !important;
-    color: var(--uxt-color-navy) !important;
-}
-
-.uxt-realty .uxt-realty-type .uxt-p {
-    margin: 0 !important;
-}
-
-/* Who uses it: a Besley label under a hairline, at the card's foot */
-.uxt-realty .uxt-realty-type-for {
-    align-self: stretch;
-    margin: auto 0 0 !important;
-    padding: 16px 0 0 !important;
-    border-top: 1px solid #acb5c2;
-}
-
-/* ---------- 3. Where platforms leak: two lanes and the deal ---------- */
-.uxt-realty .uxt-realty-sides .uxt-heading {
-    margin-bottom: 64px;
-}
-
-.uxt-realty .uxt-realty-map {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) 200px;
-    grid-template-rows: auto 96px auto;
-}
-
-.uxt-realty .uxt-realty-lane {
-    grid-column: 1;
-    display: grid;
-    grid-template-columns: 200px minmax(0, 1fr);
-    gap: 0 32px;
-}
-
-.uxt-realty .uxt-realty-lane.is-listing {
-    grid-row: 1;
-    align-items: end;
-}
-
-.uxt-realty .uxt-realty-lane.is-search {
-    grid-row: 3;
-    align-items: start;
-}
-
-/* Lane name: the group title, stronger than the stop titles (13.3) */
-.uxt-realty .uxt-realty-lane-head {
-    display: flex;
-    flex-direction: column;
-    gap: 4px;
-}
-
-.uxt-realty .uxt-realty-lane-head .uxt-h3 {
-    margin: 0 !important;
-    color: var(--uxt-color-navy) !important;
-}
-
-.uxt-realty .uxt-realty-lane-head .uxt-p {
-    margin: 0 !important;
-    color: #516076 !important;
-}
-
-.uxt-realty .uxt-realty-stops {
-    position: relative;
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 32px;
+/* Quote: Besley Italic 20. Salient styles blockquotes, so its border,
+   background and quote marks are reset here. */
+.uxt-realty .uxt-realty-voice-text {
     margin: 0 !important;
     padding: 0 !important;
-    list-style: none !important;
-}
-
-/* The dashed path (4 on, 4 off, as GRAPHICS.md 2), through the nodes */
-.uxt-realty .uxt-realty-stops::after {
-    content: "";
-    position: absolute;
-    left: 0;
-    right: 0;
-    height: 1.5px;
-    background: repeating-linear-gradient(90deg, #6f7680 0 4px, transparent 4px 8px);
-}
-
-.uxt-realty .uxt-realty-lane.is-listing .uxt-realty-stops::after {
-    bottom: 6px;
-}
-
-.uxt-realty .uxt-realty-lane.is-search .uxt-realty-stops::after {
-    top: 6px;
-}
-
-.uxt-realty .uxt-realty-stop {
-    position: relative;
-    z-index: 1;
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 8px;
-    margin: 0 !important;
-    padding: 0 !important;
-    list-style: none !important;
-}
-
-.uxt-realty .uxt-realty-stop .uxt-h3-sm {
-    margin: 0 !important;
+    border: 0 !important;
+    background: none !important;
+    font-family: var(--uxt-font-besley) !important;
+    font-style: italic !important;
+    font-weight: 400 !important;
+    font-size: 20px !important;
+    line-height: 1.5 !important;
     color: var(--uxt-color-navy) !important;
+    quotes: none;
 }
 
-.uxt-realty .uxt-realty-stop .uxt-p {
-    margin: 0 !important;
+.uxt-realty .uxt-realty-voice-text::before,
+.uxt-realty .uxt-realty-voice-text::after {
+    content: none !important;
+    display: none !important;
 }
 
-/* The metric each stop moves: a Besley label under a hairline */
-.uxt-realty .uxt-realty-metric {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    align-self: stretch;
-    margin: 8px 0 0 !important;
-    padding: 12px 0 0 !important;
-    border-top: 1px solid #acb5c2;
-}
-
-.uxt-realty .uxt-realty-metric-icon {
-    flex: none;
-}
-
-/* Stop node: a white circle with a Navy ring, on the path */
-.uxt-realty .uxt-realty-node {
-    flex: none;
-    width: 14px;
-    height: 14px;
-    box-sizing: border-box;
-    border: 1.5px solid var(--uxt-color-navy);
-    border-radius: 50%;
-    background: #ffffff;
-}
-
-/* Listing side: text above, node on the path at the bottom */
-.uxt-realty .uxt-realty-lane.is-listing .uxt-realty-node {
-    margin-top: auto;
-}
-
-.uxt-realty .uxt-realty-lane.is-listing .uxt-realty-metric {
-    margin-bottom: 24px !important;
-}
-
-/* Search side: node on the path at the top, text below */
-.uxt-realty .uxt-realty-lane.is-search .uxt-realty-node {
-    margin-bottom: 16px;
-}
-
-/* The deal: both paths curve into one node (the page's one G4 shape in
-   this graphic). The SVG is a fixed 200 x 110: its top line meets the
-   agent path, its bottom line the customer path. */
-.uxt-realty .uxt-realty-deal {
-    position: relative;
-    grid-column: 2;
-    grid-row: 2;
-    color: #6f7680;
-}
-
-.uxt-realty .uxt-realty-deal-lines {
-    position: absolute;
-    top: -7px;
-    left: 0;
-    display: block;
-    width: 200px;
-    height: 110px;
-    overflow: visible;
-}
-
-.uxt-realty .uxt-realty-deal-node {
-    position: absolute;
-    top: 12px;
-    left: 68px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    width: 72px;
-    height: 72px;
-    border-radius: 50%;
-    background: linear-gradient(135deg, #a9fbff 0%, #fedfba 100%);
-    color: var(--uxt-color-navy);
-}
-
-.uxt-realty .uxt-realty-deal-text {
-    position: absolute;
-    top: 96px;
-    left: 34px;
-    width: 140px;
+.uxt-realty .uxt-realty-voice-person {
     display: flex;
     flex-direction: column;
     gap: 2px;
-    text-align: center;
+    margin-top: auto;
+    padding-top: 20px;
+    border-top: 1px solid #acb5c2;
 }
 
-.uxt-realty .uxt-realty-deal-text .uxt-h3-sm {
-    margin: 0 !important;
+/* Name in Besley, as a small serif title (as the Careers quotes) */
+.uxt-realty .uxt-realty-voice-name {
+    font-family: var(--uxt-font-besley) !important;
+    font-weight: 600 !important;
+    font-size: 20px !important;
+    line-height: 1.3 !important;
     color: var(--uxt-color-navy) !important;
-}
-
-.uxt-realty .uxt-realty-deal-text .uxt-p {
-    margin: 0 !important;
-}
-
-/* Closing CTA band: Mist panel, heading and line left, button right */
-.uxt-realty .uxt-realty-band {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 32px;
-    margin-top: 100px;
-    padding: 48px 56px;
-    border-radius: 8px;
-    background: #f2f3f8;
-}
-
-.uxt-realty .uxt-realty-band-text {
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
-}
-
-.uxt-realty .uxt-realty-band .uxt-h3,
-.uxt-realty .uxt-realty-band .uxt-p {
-    margin: 0 !important;
-}
-
-.uxt-realty .uxt-realty-band .uxt-h3 {
-    color: var(--uxt-color-navy) !important;
-}
-
-.uxt-realty .uxt-realty-band .uxt-button {
-    flex-shrink: 0;
 }
 
 /* ---------- 5. Success stories: outcome cards (Part C) ---------- */
@@ -348,62 +215,11 @@
     color: #516076 !important;
 }
 
-/* ---------- 6. In their words: quote and numbers ---------- */
-.uxt-realty .uxt-realty-quote {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 32px;
-    max-width: 920px;
-    margin: 0 auto;
-    padding: 0;
-    text-align: center;
-}
-
-/* Quote: Besley Italic 28 (LLM.md 8.4). Salient styles blockquotes, so
-   its border, background and quote marks are reset here. */
-.uxt-realty .uxt-realty-quote-text {
-    margin: 0 !important;
-    padding: 0 !important;
-    border: 0 !important;
-    background: none !important;
-    font-family: var(--uxt-font-besley) !important;
-    font-style: italic !important;
-    font-weight: 400 !important;
-    font-size: 28px !important;
-    line-height: 1.5 !important;
-    letter-spacing: -0.01em !important;
-    color: var(--uxt-color-navy) !important;
-    text-wrap: balance;
-    quotes: none;
-}
-
-.uxt-realty .uxt-realty-quote-text::before,
-.uxt-realty .uxt-realty-quote-text::after {
-    content: none !important;
-    display: none !important;
-}
-
-.uxt-realty .uxt-realty-quote-person {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 2px;
-}
-
-/* Name in Besley, as a small serif title (as the Careers quotes) */
-.uxt-realty .uxt-realty-quote-name {
-    font-family: var(--uxt-font-besley) !important;
-    font-weight: 600 !important;
-    font-size: 22px !important;
-    line-height: 1.3 !important;
-    color: var(--uxt-color-navy) !important;
-}
 
 .uxt-realty .uxt-realty-numbers {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
-    margin-top: 80px;
+    margin-top: 64px;
     border-top: 1px solid #acb5c2;
     border-bottom: 1px solid #acb5c2;
 }
@@ -439,7 +255,8 @@
     font-variant-numeric: tabular-nums;
 }
 
-/* ---------- 8. Why UXTeam (Warm Glow) ---------- */
+
+/* ---------- 7. Why UXTeam (Warm Glow) ---------- */
 .uxt-realty .uxt-realty-why {
     background: radial-gradient(95.5% 100% at 50% 100%, #ffecbc 0%, #edfdff 42.8%, #ffffff 100%);
 }
@@ -490,121 +307,36 @@
     margin: 0 !important;
 }
 
-/* ---------- Laptop ---------- */
-@media (max-width: 1280px) {
-    .uxt-realty .uxt-realty-map {
-        grid-template-columns: minmax(0, 1fr) 180px;
-    }
-
-    /* Lane names move to the outer edge of each lane: above the listing
-       stops, below the search stops, so the stops keep the width */
-    .uxt-realty .uxt-realty-lane {
-        grid-template-columns: minmax(0, 1fr);
-        gap: 24px 0;
-    }
-
-    .uxt-realty .uxt-realty-lane-head {
-        flex-direction: row;
-        flex-wrap: wrap;
-        align-items: baseline;
-        gap: 4px 16px;
-    }
-
-    .uxt-realty .uxt-realty-lane.is-search .uxt-realty-lane-head {
-        order: 1;
-    }
-
-    .uxt-realty .uxt-realty-stops {
-        gap: 24px;
-    }
-}
-
 /* ---------- Tablet ---------- */
 @media (max-width: 999px) {
     .uxt-realty .uxt-hero .uxt-h1 {
         font-size: 48px !important;
     }
 
-    /* Each lane becomes a vertical timeline; the deal sits between */
-    .uxt-realty .uxt-realty-map {
-        display: flex;
-        flex-direction: column;
-    }
-
-    .uxt-realty .uxt-realty-lane {
-        display: flex;
-        flex-direction: column;
-        gap: 32px;
-    }
-
-    .uxt-realty .uxt-realty-lane.is-listing,
-    .uxt-realty .uxt-realty-lane.is-search {
-        align-items: stretch;
-    }
-
-    .uxt-realty .uxt-realty-lane.is-search .uxt-realty-lane-head {
-        order: 0;
-    }
-
-    .uxt-realty .uxt-realty-stops {
+    .uxt-realty .uxt-realty-audit {
         grid-template-columns: minmax(0, 1fr);
         gap: 40px;
-        padding-left: 40px !important;
     }
 
-    .uxt-realty .uxt-realty-lane.is-listing .uxt-realty-stops::after,
-    .uxt-realty .uxt-realty-lane.is-search .uxt-realty-stops::after {
-        top: 14px;
-        bottom: 0;
-        left: 6px;
-        right: auto;
-        width: 1.5px;
-        height: auto;
-        background: repeating-linear-gradient(180deg, #6f7680 0 4px, transparent 4px 8px);
+    .uxt-realty .uxt-realty-audit-visual {
+        max-width: 420px;
     }
 
-    .uxt-realty .uxt-realty-lane.is-listing .uxt-realty-node,
-    .uxt-realty .uxt-realty-lane.is-search .uxt-realty-node {
-        position: absolute;
-        top: 7px;
-        left: -40px;
-        margin: 0;
+    .uxt-realty .uxt-realty-gets {
+        grid-template-columns: minmax(0, 1fr);
     }
 
-    .uxt-realty .uxt-realty-lane.is-listing .uxt-realty-metric {
-        margin-bottom: 0 !important;
-    }
-
-    .uxt-realty .uxt-realty-deal {
-        display: flex;
-        align-items: center;
-        gap: 20px;
-        margin: 48px 0;
+    .uxt-realty .uxt-realty-get:nth-child(n) {
         padding: 24px 0;
+        border-left: 0;
+    }
+
+    .uxt-realty .uxt-realty-get + .uxt-realty-get {
         border-top: 1px solid #acb5c2;
-        border-bottom: 1px solid #acb5c2;
     }
 
-    .uxt-realty .uxt-realty-deal-lines {
-        display: none;
-    }
-
-    .uxt-realty .uxt-realty-deal-node,
-    .uxt-realty .uxt-realty-deal-text {
-        position: static;
-        width: auto;
-        text-align: left;
-    }
-
-    .uxt-realty .uxt-realty-deal-node {
-        flex: none;
-        width: 64px;
-        height: 64px;
-    }
-
-    .uxt-realty .uxt-realty-band {
-        margin-top: 80px;
-        padding: 40px;
+    .uxt-realty .uxt-realty-voices {
+        grid-template-columns: minmax(0, 1fr);
     }
 
     .uxt-realty .uxt-realty-case-shot {
@@ -612,15 +344,10 @@
         bottom: 24px;
     }
 
-    .uxt-realty .uxt-realty-quote-text {
-        font-size: 24px !important;
-    }
-
     .uxt-realty .uxt-realty-number-value {
         font-size: 48px !important;
     }
 
-    .uxt-realty .uxt-realty-types,
     .uxt-realty .uxt-realty-reasons {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
@@ -646,16 +373,24 @@
         font-size: 40px !important;
     }
 
-    .uxt-realty .uxt-realty-sides .uxt-heading,
     .uxt-realty .uxt-realty-why .uxt-heading {
         margin-bottom: 40px;
     }
 
-    .uxt-realty .uxt-realty-band {
-        flex-direction: column;
-        align-items: flex-start;
-        margin-top: 64px;
-        padding: 32px 24px;
+    .uxt-realty .uxt-realty-audit-visual {
+        max-width: none;
+    }
+
+    .uxt-realty .uxt-realty-checks {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .uxt-realty .uxt-realty-check:last-child {
+        border-bottom: 0;
+    }
+
+    .uxt-realty .uxt-realty-voice {
+        padding: 24px;
     }
 
     .uxt-realty .uxt-realty-case-shot {
@@ -664,17 +399,9 @@
         width: 40%;
     }
 
-    .uxt-realty .uxt-realty-quote {
-        gap: 24px;
-    }
-
-    .uxt-realty .uxt-realty-quote-text {
-        font-size: 21px !important;
-    }
-
     .uxt-realty .uxt-realty-numbers {
         grid-template-columns: minmax(0, 1fr);
-        margin-top: 56px;
+        margin-top: 48px;
     }
 
     .uxt-realty .uxt-realty-number {
@@ -686,13 +413,8 @@
         border-top: 1px solid #acb5c2;
     }
 
-    .uxt-realty .uxt-realty-types,
     .uxt-realty .uxt-realty-reasons {
         grid-template-columns: minmax(0, 1fr);
-    }
-
-    .uxt-realty .uxt-realty-type {
-        padding: 24px;
     }
 
     .uxt-realty .uxt-realty-reason:nth-child(n) {
