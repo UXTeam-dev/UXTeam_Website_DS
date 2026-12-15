@@ -2,6 +2,18 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.1.17 · 15 Dec 2026
+
+Real estate platforms page: sections modeled on the FinTech and insurance page, each with a real estate twist instead of a copy.
+- Split hero: copy on the left, two columns of six labeled screen placeholders that fade out on the right (a mask, so it fades on any part of Hero Dusk), the logo strip below. Partial: `hero-split-realty.html`.
+- "Where deals stall": five stages (search, compare, tour, apply, close) on a dashed path that ends at the page's one G4 node, a key: "Keys in hand". Vertical at 1024 and below. Partial: `journey-goal.html`.
+- "Results at a glance": Karim Belcaid's quote, then 21% to 30.7% VORO onboarding, 450+ projects and 3 days to an audit report on a Mist panel (no gradient strip). Partial: `results-glance-realty.html`.
+- "Platform check" on the page's Warm Glow band (the FinTech trust check sits on navy; here navy is already the services band): a white scorecard of six checks tagged "For searchers" or "For listers", with the audit in a Mist closing row. No shadows. Partial: `platform-check.html`.
+- Why UXTeam now on white, closing with Daniel Shamooil's quote beside the VORO logo. Partial: `reasons-grid.html`.
+- FAQ: new "How is real estate platform design different?".
+- Removed the real estate UX audit and client voices sections, their partials and their styles. The global booking card stays in place of a page-level "Let's talk".
+- Order now: hero, where deals stall, results at a glance, services, success stories, platform check, process, why UXTeam, FAQ.
+
 ## 2.1.16 · 15 Dec 2026
 
 Real estate platforms page: sections 2 and 3 replaced with two that do more for the reader.

@@ -40,9 +40,11 @@ Icons: `<!-- @icon name size="32" class="uxt-…" -->` inlines a Phosphor Light 
 | `faq.html` | FAQ, two columns | `.uxt-home` | `uxt-faq-col`, `uxt-faq-item` (use `elements/faq-item.html`) |
 | `capabilities.html` | Sticky tabs + stacked capability cards | `.uxt-wwd` only | `uxt-cap-tab`, `uxt-cap-card`. Needs `capabilities-script.html` once at the end of the page |
 | `why.html` | Why choose UXTeam, four icon columns | `.uxt-wwd` only | `uxt-why-item`, `uxt-why-icon` |
-| `industry-audit.html` | Industry UX audit preview: image box for a sample report page, six things we check, three "what you get" cells, Start with an Audit | `.uxt-realty` only (PART AA) | `uxt-realty-audit`, `uxt-realty-check`, `uxt-realty-gets`, `uxt-realty-get` |
-| `client-voices.html` | Three client quotes as equal white cards, then three numbers on hairlines | `.uxt-realty` only (PART AA) | `uxt-realty-voices`, `uxt-realty-voice`, `uxt-realty-numbers`, `uxt-realty-number-value` |
-| `reasons-grid.html` | Why UXTeam on the Warm Glow band: six reasons with icons, 3 by 2 on hairlines | `.uxt-realty` only (PART AA) | `uxt-realty-reasons`, `uxt-realty-reason`, `uxt-realty-reason-icon` |
+| `hero-split-realty.html` | Industry split hero: eyebrow, inner page H1, one line and the main CTA on the left; two columns of six labeled screen placeholders that fade out on the right; the logo strip below | `.uxt-realty` only (PART AA) | `uxt-realty-hero`, `uxt-realty-hero-grid`, `uxt-realty-hero-media`, `uxt-realty-hero-thumb` |
+| `journey-goal.html` | Five stages on a dashed path that ends at one G4 node with an icon and the goal; vertical at 1024 and below | `.uxt-realty` only (PART AA) | `uxt-realty-journey`, `uxt-realty-stage`, `uxt-realty-goal-node` |
+| `results-glance-realty.html` | Results at a glance: one client quote in Besley Italic with name and role, then three numbers on a Mist panel split by hairlines | `.uxt-realty` only (PART AA) | `uxt-realty-quote`, `uxt-realty-person`, `uxt-realty-stats`, `uxt-realty-stat-num` |
+| `platform-check.html` | Platform check on the Warm Glow band: a white scorecard with a head row, six checks in two columns tagged by who they are for, and a Mist closing row with Start with an Audit | `.uxt-realty` only (PART AA) | `uxt-realty-check-section`, `uxt-realty-scorecard`, `uxt-realty-check`, `uxt-realty-check-mark` |
+| `reasons-grid.html` | Why UXTeam on white: six reasons with icons, 3 by 2 on hairlines, then one client quote beside the client's logo | `.uxt-realty` only (PART AA) | `uxt-realty-reasons`, `uxt-realty-reason`, `uxt-realty-why-quote` |
 
 A section that works only inside `.uxt-wwd`, `.uxt-about` or `.uxt-realty` is used on another page only after its styles move to a shared PART (CSS-GUIDE 5.4).
 

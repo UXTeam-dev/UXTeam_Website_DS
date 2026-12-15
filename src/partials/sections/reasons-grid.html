@@ -1,17 +1,17 @@
 <!--
-  SECTION: Why UXTeam, six reasons on the Warm Glow band (new on the Real estate platforms industry page,
-  src/pages/industry-real-estate.html).
-  Use: six reasons, each with a Phosphor Light icon, a label-style title
-  (no full stop) and one line. This is the page's one Warm Glow band.
-  The four-column why.html needs the What we do scope (.uxt-wwd), so it
-  cannot be used on an industry page.
+  SECTION: Why UXTeam, six reasons and a client quote (new on the Real
+  estate platforms industry page).
+  Use: six reasons, each with a Phosphor Light icon, a short title and one
+  line, in a 3 by 2 hairline grid on white; then one verbatim client quote
+  beside the client's logo. The four-column why.html needs the What we do
+  scope (.uxt-wwd), so it cannot be used on an industry page.
   Keep every class and the structure as they are. Classes: docs/CLASS-REGISTRY.md.
   Scope: PART AA (src/css/parts/part-aa-realty.css), only inside
   <div class="uxt-home uxt-realty">. When a second page uses it, move its
   rules to a shared scope first (docs/CSS-GUIDE.md 5.4).
 -->
-  <!-- ================= 7. WHY UXTEAM (the page's Warm Glow band; six reasons on hairlines,
-       Phosphor Light icons, PART AA) ================= -->
+  <!-- ================= 8. WHY UXTEAM (PART AA): six reasons on hairlines with Phosphor Light
+       icons, then one client quote beside the client's logo ================= -->
   <div class="uxt-full uxt-section uxt-realty-why">
     <div class="uxt-container">
       <!-- @include partials/elements/heading.html sub="Why UXTeam" title="Why real estate teams choose&nbsp;UXTeam" -->
@@ -48,5 +48,16 @@
           <p class="uxt-p uxt-p-xs">A mutual NDA, full IP ownership, and your data used only for the&nbsp;project.</p>
         </div>
       </div>
+
+      <figure class="uxt-realty-why-quote">
+        <img class="uxt-realty-why-logo" src="/wp-content/uploads/2026/10/voro-homepage.svg" alt="VORO" width="120" height="30">
+        <div class="uxt-realty-why-quote-body">
+          <blockquote class="uxt-realty-quote-text uxt-realty-quote-sm">&ldquo;UXTeam has been a reliable and professional partner that consistently delivers high-quality work while integrating seamlessly with our team. They've made scaling and execution significantly easier for&nbsp;us.&rdquo;</blockquote>
+          <figcaption class="uxt-realty-person is-left">
+            <span class="uxt-label uxt-realty-person-name">Daniel Shamooil</span>
+            <span class="uxt-accent">Founder and CEO, VORO &nbsp;·&nbsp; New&nbsp;York,&nbsp;USA</span>
+          </figcaption>
+        </div>
+      </figure>
     </div>
   </div>

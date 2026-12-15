@@ -30,14 +30,13 @@ Things that are placeholders, pending a decision, or waiting for a file. Remove 
 
 | Item | Until then |
 |---|---|
-| A sample page from a real estate UX audit report (generic or anonymized, never a named company that did not ask for an audit) | Labeled square image box in the audit section |
-| What the audit report contains. The page says "every issue ranked by its effect on sign-ups, inquiries, and leads" and "quick wins and bigger fixes"; the knowledge file lists the audit contents as an open question for Chintan | Shown as written |
+| Six hero screens from real estate client work (property search with a map, listing page, tour booking, rental application, agent dashboard, landlord portal), cleared to show | Six labeled image boxes in the hero |
 | AgentSelect logo (SVG, as `voro-homepage.svg`) and a website image for its outcome card (their site and landing pages on a laptop, as the VORO image) | `[Logo: AgentSelect]` and a labeled image box |
-| Links: Start with an Audit, Read Case on both outcome cards, Read All Success Stories, Learn More on the services | `#` |
-| Permission to name AgentSelect and VORO and quote Karim Belcaid and Daniel Shamooil on this page (all on the live site) | Shown as on the live site |
-| Copy sign-off from Chintan, above all the six audit checks and the FAQ answers | Shown as written; strategy and notes in `docs/content/industry-real-estate.md` |
+| Links: Start with an Audit (platform check), Read Case on both outcome cards, Read All Success Stories, Learn More on the services | `#` |
+| Permission to name AgentSelect and VORO and quote Karim Belcaid (results at a glance) and Daniel Shamooil (why UXTeam) on this page (all on the live site) | Shown as on the live site |
+| Copy sign-off from Chintan, above all the five journey stages, the six platform checks and the FAQ answers | Shown as written; strategy and notes in `docs/content/industry-real-estate.md` |
 | Figma frame for the page | Built in code from the system; FinTech and insurance (3548:7104) was a reference only |
-| The FinTech and insurance and B2B SaaS and AI industry pages sit on other branches, each with its own PART W. When they merge, give them different letters and move the shared industry sections (industry audit, client voices, reasons grid) into one shared industry PART (CSS-GUIDE 5.4) | This page uses PART AA, scoped to `.uxt-realty` |
+| The FinTech and insurance and B2B SaaS and AI industry pages sit on other branches, each with its own PART W. When they merge, give them different letters and move the shared industry sections (split hero, journey, results at a glance, platform or trust check, reasons grid) into one shared industry PART (CSS-GUIDE 5.4) | This page uses PART AA, scoped to `.uxt-realty` |
 
 ## Waiting for files
 

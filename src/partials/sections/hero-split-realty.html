@@ -1,0 +1,38 @@
+<!--
+  SECTION: Split hero (new on the Real estate platforms industry page,
+  src/pages/industry-real-estate.html; the same idea as the FinTech split hero).
+  Use: an industry page hero. Eyebrow, inner page H1, one line, the main CTA
+  on the left; two columns of six labeled screen placeholders on the right
+  that fade out at the bottom; the logo strip below. On tablet and mobile the
+  screens drop below the copy as a shorter strip.
+  Swap each placeholder for a real client screen (docs/OPEN-ITEMS.md).
+  Keep every class and the structure as they are. Classes: docs/CLASS-REGISTRY.md.
+  Scope: PART AA (src/css/parts/part-aa-realty.css), only inside
+  <div class="uxt-home uxt-realty">. When a second page uses it, move its
+  rules to a shared scope first (docs/CSS-GUIDE.md 5.4).
+-->
+  <!-- ================= 1. HERO (split hero, PART AA, on the homepage hero base, Part C): copy
+       left, two columns of labeled screen placeholders right that fade out; logo strip below ================= -->
+  <div class="uxt-full uxt-section uxt-hero uxt-realty-hero">
+    <div class="uxt-container uxt-realty-hero-grid">
+      <div class="uxt-realty-hero-text">
+        <p class="uxt-subheading underline-sky-blue uxt-white">Real estate platforms</p>
+        <h1 class="uxt-h1 uxt-white">Design that turns property searches into&nbsp;deals</h1>
+        <p class="uxt-p uxt-p-lg uxt-white">Product, web, and app design for property portals, brokerages, rental platforms, and PropTech teams, starting with where people stop short of getting in&nbsp;touch.</p>
+        <!-- @include partials/elements/button.html type="primary" mod="uxt-button-dark" label="Book a Discovery Call" href="#book-call" -->
+      </div>
+      <div class="uxt-realty-hero-media">
+        <div class="uxt-realty-hero-col">
+          <!-- @include partials/elements/placeholder.html label="property search with a map" ratio="uxt-realty-hero-thumb is-tall" -->
+          <!-- @include partials/elements/placeholder.html label="tour booking" ratio="uxt-realty-hero-thumb" -->
+          <!-- @include partials/elements/placeholder.html label="rental application" ratio="uxt-realty-hero-thumb" -->
+        </div>
+        <div class="uxt-realty-hero-col">
+          <!-- @include partials/elements/placeholder.html label="listing page" ratio="uxt-realty-hero-thumb" -->
+          <!-- @include partials/elements/placeholder.html label="agent dashboard" ratio="uxt-realty-hero-thumb is-mid" -->
+          <!-- @include partials/elements/placeholder.html label="landlord portal" ratio="uxt-realty-hero-thumb" -->
+        </div>
+      </div>
+    </div>
+    <!-- @include partials/sections/logos.html -->
+  </div>
