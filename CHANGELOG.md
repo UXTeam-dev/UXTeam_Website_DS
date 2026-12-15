@@ -2,6 +2,13 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.1.18 · 15 Dec 2026
+
+Real estate platforms: a second version of the page, and standalone files for review.
+- New page `src/pages/industry-real-estate-v2.html`, more commercial than version 1: a centered hero ("Make every visit you pay for count") with two results under the CTA; success stories in depth (VORO and AgentSelect as the problem, what we changed, how we measured, what it moved, and one client sentence); AI on property platforms (four features, each with the line that keeps a person in control); the services band; Why UXTeam as a comparison table on the Warm Glow band; the approved ways to work section; FAQ. Strategy: `docs/content/industry-real-estate-v2.md`.
+- New partials: `hero-proof-realty.html`, `case-depth.html`, `ai-control.html`, `compare-table.html`. Styles added to PART AA as its "Version 2" sections; the Warm Glow rule is shared with the platform check.
+- New `npm run standalone`: writes one self-contained HTML file per built page to `dist/standalone/`, with both stylesheets inlined and `/wp-content/` paths pointing at the live site. For review and sharing only.
+
 ## 2.1.17 · 15 Dec 2026
 
 Real estate platforms page: sections modeled on the FinTech and insurance page, each with a real estate twist instead of a copy.

@@ -19,6 +19,7 @@ npm run build     # builds dist/
 npm run classes   # rebuilds the class registry (after any CSS change)
 npm run check     # the mandatory check for pages and CSS (run after build)
 npm run serve     # http://localhost:4321/preview/homepage.html
+npm run standalone # one self-contained HTML file per page in dist/standalone/ (after build)
 npm run dev       # build, check, then serve
 ```
 

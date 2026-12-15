@@ -1,0 +1,750 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Industry real estate v2 | UXTeam preview</title>
+<link rel="stylesheet" href="../css/uxteam-site.css">
+<link rel="stylesheet" href="../css/uxteam-site-additions.css">
+<style>/* PREVIEW ONLY. Not part of uxteam-site.css. */
+body{margin:0}
+.preview-header{position:sticky;top:0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:18px 120px;background:#0a1b33;font:500 16px/1 'Manrope',sans-serif}
+.preview-header a{color:#fff;text-decoration:none;margin-left:28px}.preview-logo{margin-left:0!important;font-weight:600;font-size:20px}
+.preview-note{font:13px/1.4 'Manrope',sans-serif;background:#fedfba;color:#0a1b33;padding:8px 120px}
+@media (max-width:999px){.preview-header,.preview-note{padding-left:24px;padding-right:24px}.preview-header nav{display:none}}</style>
+</head>
+<body>
+<!-- PREVIEW ONLY: stand-in for Salient's native header. Not part of the page. -->
+<header class="preview-header"><a href="#" class="preview-logo">UXTeam</a><nav><a href="#">What We Do</a><a href="#">UXAudit</a><a href="#">Work</a><a href="#">About</a><a href="#">Insights</a><a href="#">Contact</a></nav></header>
+<p class="preview-note">Preview. Images load from https://new.ux.team. Aeonik shows only where it is installed. Header and FAQ script are stand-ins.</p>
+<!-- ============================================================
+     UXTEAM: REAL ESTATE PLATFORMS INDUSTRY PAGE, VERSION 2
+     (an alternative to industry-real-estate.html; no Figma frame yet,
+     built in code from the system)
+     Paste into one Salient "Raw HTML" element (page body only).
+     Header, "Book a Discovery Call" and footer come from the global
+     sections, so they are not in this file.
+     CSS: uxteam-site.css (homepage Part C for the hero, logo strip,
+     services band, ways to work and FAQ) + PART AA
+     (src/css/parts/part-aa-realty.css, the "Version 2" sections).
+     Content strategy: docs/content/industry-real-estate-v2.md.
+     Story: claim with proof (hero: the cost of paid visits, two results)
+     -> evidence in depth (two case studies: problem, change, measure,
+     result) -> point of view (AI with a person in control) -> answer
+     (services) -> why us (comparison) -> how to start (ways to work)
+     -> objections (FAQ) -> ask (global booking card).
+     Bands: Deep Navy = services. Warm Glow = comparison.
+     Placeholders (docs/OPEN-ITEMS.md): the AgentSelect logo, and the
+     links on Read Case, Learn More and Start an Audit (#).
+     No script: the FAQ toggle is the site wide script.
+     ============================================================ -->
+<div class="uxt-home uxt-realty">
+
+  <!-- ================= 1. HERO (centered homepage hero, Part C, inner page H1; two results
+       under the CTA on hairlines, PART AA; logo strip below) ================= -->
+  <div class="uxt-full uxt-section uxt-hero uxt-realty-hero-center">
+    <div class="uxt-container">
+      <div class="uxt-hero-content">
+        <p class="uxt-subheading underline-sky-blue uxt-white">Real estate platforms</p>
+        <h1 class="uxt-h1 uxt-white">Make every visit you pay for&nbsp;count</h1>
+        <p class="uxt-p uxt-p-lg uxt-white">Product, web, and app design for property portals, brokerages, rental platforms, and PropTech teams. We find where searchers and agents drop off, design the fix, and measure&nbsp;it.</p>
+        <a href="#book-call" class="uxt-button uxt-button-primary uxt-button-dark">
+  <span class="uxt-button-label">Book a Discovery Call</span>
+  <span class="uxt-button-circle">
+    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </span>
+</a>
+        <ul class="uxt-realty-proof" aria-label="Recent real estate results">
+          <li class="uxt-realty-proof-item">
+            <p class="uxt-realty-proof-num">4.0% &rarr; 5.4%</p>
+            <p class="uxt-p uxt-p-xs uxt-white">VORO agent sign-ups, in a 4&#8209;week A/B&nbsp;test</p>
+          </li>
+          <li class="uxt-realty-proof-item">
+            <p class="uxt-realty-proof-num">+20 to 30%</p>
+            <p class="uxt-p uxt-p-xs uxt-white">AgentSelect lead generation, after&nbsp;launch</p>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div class="uxt-logos">
+        <p class="uxt-p uxt-p-sm uxt-logos-title">Trusted by B2B companies worldwide</p>
+
+        <div class="uxt-logos-track">
+            <div class="uxt-logos-list">
+            <div class="uxt-logo-item"><img src="https://new.ux.team/wp-content/uploads/2026/10/homepage_banner_logo01_2x.webp" alt="SLAPS"></div>
+            <div class="uxt-logo-item"><img src="https://new.ux.team/wp-content/uploads/2026/10/homepage_banner_logo02_2x.webp" alt="RBBi"></div>
+            <div class="uxt-logo-item"><img src="https://new.ux.team/wp-content/uploads/2026/10/homepage_banner_logo03_2x.webp" alt="Section"></div>
+            <div class="uxt-logo-item"><img src="https://new.ux.team/wp-content/uploads/2026/10/homepage_banner_logo04_2x.webp" alt="DS Live"></div>
+            <div class="uxt-logo-item"><img src="https://new.ux.team/wp-content/uploads/2026/10/homepage_banner_logo05_2x.webp" alt="FWD"></div>
+            <div class="uxt-logo-item"><img src="https://new.ux.team/wp-content/uploads/2026/10/homepage_banner_logo06_2x.webp" alt="Trescon"></div>
+            <div class="uxt-logo-item"><img src="https://new.ux.team/wp-content/uploads/2026/10/homepage_banner_logo07_2x.webp" alt="The Squaircle"></div>
+            <div class="uxt-logo-item uxt-logo-dark"><img src="https://new.ux.team/wp-content/uploads/2026/10/homepage_banner_logo08_2x.webp" alt="Terrapinn"></div>
+            <div class="uxt-logo-item uxt-logo-raw"><img src="https://new.ux.team/wp-content/uploads/2026/10/homepage_banner_logo09_2x.webp" alt="Client logo"></div>
+            <div class="uxt-logo-item uxt-logo-dark"><img src="https://new.ux.team/wp-content/uploads/2026/10/homepage_banner_logo10_2x.webp" alt="Alta DX"></div>
+            <div class="uxt-logo-item"><img src="https://new.ux.team/wp-content/uploads/2026/10/homepage_banner_logo11_2x.webp" alt="Atomic North"></div>
+            </div>
+
+            <!-- Duplicate list for seamless scrolling -->
+            <div class="uxt-logos-list" aria-hidden="true">
+            <div class="uxt-logo-item"><img src="https://new.ux.team/wp-content/uploads/2026/10/homepage_banner_logo01_2x.webp" alt=""></div>
+            <div class="uxt-logo-item"><img src="https://new.ux.team/wp-content/uploads/2026/10/homepage_banner_logo02_2x.webp" alt=""></div>
+            <div class="uxt-logo-item"><img src="https://new.ux.team/wp-content/uploads/2026/10/homepage_banner_logo03_2x.webp" alt=""></div>
+            <div class="uxt-logo-item"><img src="https://new.ux.team/wp-content/uploads/2026/10/homepage_banner_logo04_2x.webp" alt=""></div>
+            <div class="uxt-logo-item"><img src="https://new.ux.team/wp-content/uploads/2026/10/homepage_banner_logo05_2x.webp" alt=""></div>
+            <div class="uxt-logo-item"><img src="https://new.ux.team/wp-content/uploads/2026/10/homepage_banner_logo06_2x.webp" alt=""></div>
+            <div class="uxt-logo-item"><img src="https://new.ux.team/wp-content/uploads/2026/10/homepage_banner_logo07_2x.webp" alt=""></div>
+            <div class="uxt-logo-item uxt-logo-dark"><img src="https://new.ux.team/wp-content/uploads/2026/10/homepage_banner_logo08_2x.webp" alt=""></div>
+            <div class="uxt-logo-item uxt-logo-raw"><img src="https://new.ux.team/wp-content/uploads/2026/10/homepage_banner_logo09_2x.webp" alt=""></div>
+            <div class="uxt-logo-item uxt-logo-dark"><img src="https://new.ux.team/wp-content/uploads/2026/10/homepage_banner_logo10_2x.webp" alt=""></div>
+            <div class="uxt-logo-item"><img src="https://new.ux.team/wp-content/uploads/2026/10/homepage_banner_logo11_2x.webp" alt=""></div>
+            </div>
+        </div>
+        </div>
+  </div>
+
+  <!-- ================= 2. SUCCESS STORIES IN DEPTH (PART AA): each case as the problem, what
+       we changed and how we measured it, beside what it moved and the client's words ================= -->
+  <div class="uxt-full uxt-section">
+    <div class="uxt-container">
+      <div class="uxt-heading">
+  <p class="uxt-subheading underline-sky-blue">Success stories</p>
+  <h2 class="uxt-h2">What we changed, and what it&nbsp;moved</h2>
+  <p class="uxt-p">Two real estate platforms, two measured results. Here is the work behind each&nbsp;number.</p>
+</div>
+
+      <div class="uxt-realty-cases">
+        <article class="uxt-realty-case">
+          <div class="uxt-realty-case-main">
+            <div class="uxt-realty-case-top">
+              <img class="uxt-realty-case-logo" src="https://new.ux.team/wp-content/uploads/2026/10/voro-homepage.svg" alt="VORO" width="120" height="30">
+              <span class="uxt-accent">PropTech &nbsp;·&nbsp; Brokerage platform &nbsp;·&nbsp; New&nbsp;York</span>
+            </div>
+            <h3 class="uxt-h3 uxt-realty-case-title">A new brokerage model, explained so agents sign&nbsp;up</h3>
+            <ol class="uxt-realty-steps">
+            <li class="uxt-realty-step">
+              <span class="uxt-accent">01&nbsp; The problem</span>
+              <p class="uxt-p uxt-p-sm">VORO is a cloud brokerage for independent agents. Its homepage had to explain a new model and turn agent visits into&nbsp;sign-ups.</p>
+            </li>
+            <li class="uxt-realty-step">
+              <span class="uxt-accent">02&nbsp; What we changed</span>
+              <p class="uxt-p uxt-p-sm">We audited the website, rewrote the messaging around what agents gain, and made each feature clear. We also design VORO&rsquo;s agent dashboards and marketing as an ongoing&nbsp;partner.</p>
+            </li>
+            <li class="uxt-realty-step">
+              <span class="uxt-accent">03&nbsp; How we measured</span>
+              <p class="uxt-p uxt-p-sm">A 4-week A/B test of the new homepage against the old one, with about 600K visitors per&nbsp;variant.</p>
+            </li>
+            </ol>
+          </div>
+          <div class="uxt-realty-case-side">
+            <p class="uxt-accent uxt-accent-strong">What it moved</p>
+            <div class="uxt-realty-result">
+              <p class="uxt-realty-result-num">4.0% &rarr; 5.4%</p>
+              <p class="uxt-p uxt-p-sm">agent sign-ups</p>
+            </div>
+            <div class="uxt-realty-result">
+              <p class="uxt-realty-result-num">21% &rarr; 30.7%</p>
+              <p class="uxt-p uxt-p-sm">agent onboarding</p>
+            </div>
+            <figure class="uxt-realty-case-quote">
+              <blockquote class="uxt-realty-quote-text uxt-realty-quote-xs">&ldquo;They&rsquo;ve made scaling and execution significantly easier for&nbsp;us.&rdquo;</blockquote>
+              <figcaption class="uxt-realty-person is-left">
+                <span class="uxt-label uxt-realty-person-name">Daniel Shamooil</span>
+                <span class="uxt-accent">Founder and CEO,&nbsp;VORO</span>
+              </figcaption>
+            </figure>
+            <a href="#" class="uxt-button uxt-button-secondary">
+  <span class="uxt-button-label">Read Case</span>
+  <span class="uxt-button-circle">
+    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </span>
+</a>
+          </div>
+        </article>
+
+        <article class="uxt-realty-case">
+          <div class="uxt-realty-case-main">
+            <div class="uxt-realty-case-top">
+              <span class="uxt-accent uxt-realty-logo-slot">[Logo: AgentSelect]</span>
+              <span class="uxt-accent">Real estate &nbsp;·&nbsp; Agent matching &nbsp;·&nbsp; Melbourne</span>
+            </div>
+            <h3 class="uxt-h3 uxt-realty-case-title">Paid traffic was growing. Leads were&nbsp;not.</h3>
+            <ol class="uxt-realty-steps">
+            <li class="uxt-realty-step">
+              <span class="uxt-accent">01&nbsp; The problem</span>
+              <p class="uxt-p uxt-p-sm">AgentSelect matches homeowners with real estate agents. Visits from Google Ads and Facebook grew, but conversions did not&nbsp;follow.</p>
+            </li>
+            <li class="uxt-realty-step">
+              <span class="uxt-accent">02&nbsp; What we changed</span>
+              <p class="uxt-p uxt-p-sm">UX discovery and conversion analysis first. Then new landing pages, a restructured website, and clearer journeys from ad to inquiry, with ongoing support after&nbsp;launch.</p>
+            </li>
+            <li class="uxt-realty-step">
+              <span class="uxt-accent">03&nbsp; How we measured</span>
+              <p class="uxt-p uxt-p-sm">Lead generation and conversion, tracked after the new pages went&nbsp;live.</p>
+            </li>
+            </ol>
+          </div>
+          <div class="uxt-realty-case-side">
+            <p class="uxt-accent uxt-accent-strong">What it moved</p>
+            <div class="uxt-realty-result">
+              <p class="uxt-realty-result-num">+20 to 30%</p>
+              <p class="uxt-p uxt-p-sm">lead generation and conversion, within weeks of&nbsp;launch</p>
+            </div>
+            <figure class="uxt-realty-case-quote">
+              <blockquote class="uxt-realty-quote-text uxt-realty-quote-xs">&ldquo;UXTeam understands the commercial aspect of&nbsp;business.&rdquo;</blockquote>
+              <figcaption class="uxt-realty-person is-left">
+                <span class="uxt-label uxt-realty-person-name">Karim Belcaid</span>
+                <span class="uxt-accent">COO,&nbsp;AgentSelect</span>
+              </figcaption>
+            </figure>
+            <a href="#" class="uxt-button uxt-button-secondary">
+  <span class="uxt-button-label">Read Case</span>
+  <span class="uxt-button-circle">
+    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </span>
+</a>
+          </div>
+        </article>
+      </div>
+
+      <div class="uxt-realty-center">
+        <a href="#book-call" class="uxt-button uxt-button-primary">
+  <span class="uxt-button-label">Book a Discovery Call</span>
+  <span class="uxt-button-circle">
+    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </span>
+</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= 3. AI ON PROPERTY PLATFORMS (PART AA): four places AI helps, each with
+       the line that keeps a person in control; white cards, 2 by 2 ================= -->
+  <div class="uxt-full uxt-section">
+    <div class="uxt-container">
+      <div class="uxt-heading">
+  <p class="uxt-subheading underline-sky-blue">AI on property platforms</p>
+  <h2 class="uxt-h2">AI that helps people decide, with a person in&nbsp;control</h2>
+  <p class="uxt-p">Where AI earns its place on a real estate platform, and how we keep it honest. We use AI. We don&rsquo;t outsource the&nbsp;decision.</p>
+</div>
+
+      <div class="uxt-realty-ai">
+        <div class="uxt-realty-ai-item">
+          <svg class="uxt-realty-reason-icon" width="32" height="32" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M228.24,219.76l-51.38-51.38a86.15,86.15,0,1,0-8.48,8.48l51.38,51.38a6,6,0,0,0,8.48-8.48ZM38,112a74,74,0,1,1,74,74A74.09,74.09,0,0,1,38,112Z"/></svg>
+          <h3 class="uxt-h3-sm">Search in plain words</h3>
+          <p class="uxt-p uxt-p-xs">People type &ldquo;two bedrooms near a good school, under $3,000 a month&rdquo; and see it turn into&nbsp;filters.</p>
+          <p class="uxt-p uxt-p-xs uxt-realty-ai-control"><span class="uxt-realty-ai-mark"><svg width="14" height="14" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M228.24,76.24l-128,128a6,6,0,0,1-8.48,0l-56-56a6,6,0,0,1,8.48-8.48L96,191.51,219.76,67.76a6,6,0,0,1,8.48,8.48Z"/></svg></span>Every filter shows, and every filter can be&nbsp;changed.</p>
+        </div>
+        <div class="uxt-realty-ai-item">
+          <svg class="uxt-realty-reason-icon" width="32" height="32" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M225.91,74.79,181.22,30.1a14,14,0,0,0-19.8,0L38.1,153.41a13.94,13.94,0,0,0-4.1,9.9V208a14,14,0,0,0,14,14H216a6,6,0,0,0,0-12H110.49L225.91,94.59A14,14,0,0,0,225.91,74.79ZM93.52,210H48a2,2,0,0,1-2-2V163.31a2,2,0,0,1,.59-1.41L136,72.49,183.52,120ZM217.42,86.1,192,111.52,144.49,64,169.9,38.59a2,2,0,0,1,2.83,0l44.69,44.68A2,2,0,0,1,217.42,86.1Z"/></svg>
+          <h3 class="uxt-h3-sm">Listing drafts for agents</h3>
+          <p class="uxt-p uxt-p-xs">A first description from the photos and details, written in the agent&rsquo;s own&nbsp;tone.</p>
+          <p class="uxt-p uxt-p-xs uxt-realty-ai-control"><span class="uxt-realty-ai-mark"><svg width="14" height="14" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M228.24,76.24l-128,128a6,6,0,0,1-8.48,0l-56-56a6,6,0,0,1,8.48-8.48L96,191.51,219.76,67.76a6,6,0,0,1,8.48,8.48Z"/></svg></span>Nothing goes live until the agent approves&nbsp;it.</p>
+        </div>
+        <div class="uxt-realty-ai-item">
+          <svg class="uxt-realty-reason-icon" width="32" height="32" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M198,136a6,6,0,0,1-6,6H64a6,6,0,0,1,0-12H192A6,6,0,0,1,198,136Zm34-54H24a6,6,0,0,0,0,12H232a6,6,0,0,0,0-12Zm-80,96H104a6,6,0,0,0,0,12h48a6,6,0,0,0,0-12Z"/></svg>
+          <h3 class="uxt-h3-sm">Lead triage</h3>
+          <p class="uxt-p uxt-p-xs">New inquiries sorted by intent, so agents call the people who are ready to move&nbsp;first.</p>
+          <p class="uxt-p uxt-p-xs uxt-realty-ai-control"><span class="uxt-realty-ai-mark"><svg width="14" height="14" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M228.24,76.24l-128,128a6,6,0,0,1-8.48,0l-56-56a6,6,0,0,1,8.48-8.48L96,191.51,219.76,67.76a6,6,0,0,1,8.48,8.48Z"/></svg></span>Agents see why a lead was ranked, and can move&nbsp;it.</p>
+        </div>
+        <div class="uxt-realty-ai-item">
+          <svg class="uxt-realty-reason-icon" width="32" height="32" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M230,208a6,6,0,0,1-6,6H32a6,6,0,0,1-6-6V48a6,6,0,0,1,12,0V161.52l53.76-53.76a6,6,0,0,1,8.48,0L128,135.51,185.52,78H160a6,6,0,0,1,0-12h40a6,6,0,0,1,6,6v40a6,6,0,0,1-12,0V86.48l-61.76,61.76a6,6,0,0,1-8.48,0L96,120.49l-58,58V202H224A6,6,0,0,1,230,208Z"/></svg>
+          <h3 class="uxt-h3-sm">Price estimates that explain themselves</h3>
+          <p class="uxt-p uxt-p-xs">Estimates that show the recent sales and features behind the&nbsp;number.</p>
+          <p class="uxt-p uxt-p-xs uxt-realty-ai-control"><span class="uxt-realty-ai-mark"><svg width="14" height="14" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M228.24,76.24l-128,128a6,6,0,0,1-8.48,0l-56-56a6,6,0,0,1,8.48-8.48L96,191.51,219.76,67.76a6,6,0,0,1,8.48,8.48Z"/></svg></span>A range and its sources show, not a single&nbsp;figure.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= 4. WHAT WE DO (Deep Navy; the services section, Part C, with copy
+       for real estate platforms; the seven services under the same three buyer questions) ================= -->
+  <div class="uxt-full uxt-section uxt-services">
+    <div class="uxt-container">
+      <div class="uxt-heading">
+  <p class="uxt-subheading underline-sky-blue uxt-white">What we do</p>
+  <h2 class="uxt-h2 uxt-white">Services built for real estate&nbsp;platforms</h2>
+</div>
+
+      <div class="uxt-service-groups">
+        <div class="uxt-service-row">
+          <p class="uxt-h3 uxt-white uxt-service-question">Not sure what's wrong?</p>
+          <div class="uxt-service-stack">
+            <div class="uxt-service-card">
+              <h3 class="uxt-h3 uxt-white">UX audit</h3>
+              <p class="uxt-p uxt-white">Find where searches, listings, and inquiries lose people, before you redesign.</p>
+              <a href="#" class="uxt-button uxt-button-subtle">
+  <span class="uxt-button-label">Learn More</span>
+  <span class="uxt-button-circle">
+    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </span>
+</a>
+            </div>
+            <div class="uxt-service-card">
+              <h3 class="uxt-h3 uxt-white">UX strategy workshop</h3>
+              <p class="uxt-p uxt-white">A working session with your product, growth, and sales leads that ends in a prioritized roadmap tied to your growth metrics.</p>
+              <a href="#book-call" class="uxt-button uxt-button-subtle">
+  <span class="uxt-button-label">Book a Discovery Call</span>
+  <span class="uxt-button-circle">
+    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </span>
+</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="uxt-service-row">
+          <p class="uxt-h3 uxt-white uxt-service-question">Ready to build?</p>
+          <div class="uxt-service-stack">
+            <div class="uxt-service-card">
+              <h3 class="uxt-h3 uxt-white">Product and app design</h3>
+              <p class="uxt-p uxt-white">Search, listing pages, tenant and agent portals, and the dashboards people use every day.</p>
+            </div>
+            <div class="uxt-service-card">
+              <h3 class="uxt-h3 uxt-white">Web and marketing design</h3>
+              <p class="uxt-p uxt-white">Websites that explain your platform to both sides and turn visits into sign-ups and inquiries, built in Webflow or WordPress.</p>
+            </div>
+            <div class="uxt-service-card">
+              <h3 class="uxt-h3 uxt-white">AI design for B2B products</h3>
+              <p class="uxt-p uxt-white">Search assistants, valuation tools, and lead routing that show their reasoning and keep a person in control.</p>
+              <a href="#" class="uxt-button uxt-button-subtle">
+  <span class="uxt-button-label">Learn More</span>
+  <span class="uxt-button-circle">
+    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </span>
+</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="uxt-service-row">
+          <p class="uxt-h3 uxt-white uxt-service-question">Want it to perform and scale?</p>
+          <div class="uxt-service-stack">
+            <div class="uxt-service-card">
+              <h3 class="uxt-h3 uxt-white">Conversion optimization</h3>
+              <p class="uxt-p uxt-white">Sign-up, listing, inquiry, and application funnels, tested and measured.</p>
+              <a href="#" class="uxt-button uxt-button-subtle">
+  <span class="uxt-button-label">Learn More</span>
+  <span class="uxt-button-circle">
+    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </span>
+</a>
+            </div>
+            <div class="uxt-service-card">
+              <h3 class="uxt-h3 uxt-white">Design systems</h3>
+              <p class="uxt-p uxt-white">One system for every product, market, and team shipping your platform.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= 5. WHY UXTEAM (the page's Warm Glow band, PART AA): a comparison table
+       in a white card; rows stack as small cards on mobile ================= -->
+  <div class="uxt-full uxt-section uxt-realty-compare-section">
+    <div class="uxt-container">
+      <div class="uxt-heading">
+  <p class="uxt-subheading underline-sky-blue">Why UXTeam</p>
+  <h2 class="uxt-h2">What changes when we design your&nbsp;platform</h2>
+  <p class="uxt-p">How a project with us differs from a typical design project, line by&nbsp;line.</p>
+</div>
+
+      <div class="uxt-realty-compare">
+        <table class="uxt-realty-compare-table">
+          <thead>
+            <tr>
+              <th scope="col"><span class="uxt-accent">What matters</span></th>
+              <th scope="col" class="is-typical"><span class="uxt-accent">A typical design project</span></th>
+              <th scope="col" class="is-us"><span class="uxt-label">With UXTeam</span></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Where it starts</th>
+              <td class="is-typical" data-label="A typical design project"><span class="uxt-realty-compare-cell"><span class="uxt-realty-compare-mark"><svg width="14" height="14" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M222,128a6,6,0,0,1-6,6H40a6,6,0,0,1,0-12H216A6,6,0,0,1,222,128Z"/></svg></span><span>A brief and a moodboard</span></span></td>
+              <td class="is-us" data-label="With UXTeam"><span class="uxt-realty-compare-cell"><span class="uxt-realty-compare-mark"><svg width="14" height="14" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M228.24,76.24l-128,128a6,6,0,0,1-8.48,0l-56-56a6,6,0,0,1,8.48-8.48L96,191.51,219.76,67.76a6,6,0,0,1,8.48,8.48Z"/></svg></span><span>Your numbers: sign-ups, inquiries, and&nbsp;leads</span></span></td>
+            </tr>
+            <tr>
+              <th scope="row">Who it designs for</th>
+              <td class="is-typical" data-label="A typical design project"><span class="uxt-realty-compare-cell"><span class="uxt-realty-compare-mark"><svg width="14" height="14" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M222,128a6,6,0,0,1-6,6H40a6,6,0,0,1,0-12H216A6,6,0,0,1,222,128Z"/></svg></span><span>One kind of user</span></span></td>
+              <td class="is-us" data-label="With UXTeam"><span class="uxt-realty-compare-cell"><span class="uxt-realty-compare-mark"><svg width="14" height="14" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M228.24,76.24l-128,128a6,6,0,0,1-8.48,0l-56-56a6,6,0,0,1,8.48-8.48L96,191.51,219.76,67.76a6,6,0,0,1,8.48,8.48Z"/></svg></span><span>Both sides of the deal, each measured on its&nbsp;own</span></span></td>
+            </tr>
+            <tr>
+              <th scope="row">Who does the work</th>
+              <td class="is-typical" data-label="A typical design project"><span class="uxt-realty-compare-cell"><span class="uxt-realty-compare-mark"><svg width="14" height="14" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M222,128a6,6,0,0,1-6,6H40a6,6,0,0,1,0-12H216A6,6,0,0,1,222,128Z"/></svg></span><span>Designers who rotate between&nbsp;projects</span></span></td>
+              <td class="is-us" data-label="With UXTeam"><span class="uxt-realty-compare-cell"><span class="uxt-realty-compare-mark"><svg width="14" height="14" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M228.24,76.24l-128,128a6,6,0,0,1-8.48,0l-56-56a6,6,0,0,1,8.48-8.48L96,191.51,219.76,67.76a6,6,0,0,1,8.48,8.48Z"/></svg></span><span>Senior designers, guided by a founder with 20+ years in&nbsp;design</span></span></td>
+            </tr>
+            <tr>
+              <th scope="row">From design to code</th>
+              <td class="is-typical" data-label="A typical design project"><span class="uxt-realty-compare-cell"><span class="uxt-realty-compare-mark"><svg width="14" height="14" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M222,128a6,6,0,0,1-6,6H40a6,6,0,0,1,0-12H216A6,6,0,0,1,222,128Z"/></svg></span><span>Files handed over at the&nbsp;end</span></span></td>
+              <td class="is-us" data-label="With UXTeam"><span class="uxt-realty-compare-cell"><span class="uxt-realty-compare-mark"><svg width="14" height="14" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M228.24,76.24l-128,128a6,6,0,0,1-8.48,0l-56-56a6,6,0,0,1,8.48-8.48L96,191.51,219.76,67.76a6,6,0,0,1,8.48,8.48Z"/></svg></span><span>Design and build together, with our in&#8209;house&nbsp;developers</span></span></td>
+            </tr>
+            <tr>
+              <th scope="row">AI</th>
+              <td class="is-typical" data-label="A typical design project"><span class="uxt-realty-compare-cell"><span class="uxt-realty-compare-mark"><svg width="14" height="14" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M222,128a6,6,0,0,1-6,6H40a6,6,0,0,1,0-12H216A6,6,0,0,1,222,128Z"/></svg></span><span>Added late, if at&nbsp;all</span></span></td>
+              <td class="is-us" data-label="With UXTeam"><span class="uxt-realty-compare-cell"><span class="uxt-realty-compare-mark"><svg width="14" height="14" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M228.24,76.24l-128,128a6,6,0,0,1-8.48,0l-56-56a6,6,0,0,1,8.48-8.48L96,191.51,219.76,67.76a6,6,0,0,1,8.48,8.48Z"/></svg></span><span>Designed in from the start, with a person in&nbsp;control</span></span></td>
+            </tr>
+            <tr>
+              <th scope="row">How you know it worked</th>
+              <td class="is-typical" data-label="A typical design project"><span class="uxt-realty-compare-cell"><span class="uxt-realty-compare-mark"><svg width="14" height="14" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M222,128a6,6,0,0,1-6,6H40a6,6,0,0,1,0-12H216A6,6,0,0,1,222,128Z"/></svg></span><span>A launch&nbsp;date</span></span></td>
+              <td class="is-us" data-label="With UXTeam"><span class="uxt-realty-compare-cell"><span class="uxt-realty-compare-mark"><svg width="14" height="14" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M228.24,76.24l-128,128a6,6,0,0,1-8.48,0l-56-56a6,6,0,0,1,8.48-8.48L96,191.51,219.76,67.76a6,6,0,0,1,8.48,8.48Z"/></svg></span><span>One metric agreed up front, then reported&nbsp;against</span></span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= 6. WAYS TO WORK WITH US (the approved section, unchanged) ================= -->
+  <!-- ================= 8. WAYS TO WORK WITH US ================= -->
+  <div class="uxt-full uxt-section uxt-engage">
+    <div class="uxt-container">
+      <div class="uxt-heading">
+        <p class="uxt-subheading underline-sky-blue">Ways to work with us</p>
+        <h2 class="uxt-h2">Hire our judgment, not just our hands</h2>
+      </div>
+
+      <div class="uxt-engage-grid">
+        <div class="uxt-engage-item">
+          <span class="uxt-accent uxt-accent-strong">Clarity before you commit</span>
+          <h3 class="uxt-h3">UX Audit</h3>
+          <p class="uxt-p">Best for teams unsure what's holding growth back.</p>
+          <a href="#" class="uxt-button uxt-button-secondary">
+            <span class="uxt-button-label">Start an Audit</span>
+            <span class="uxt-button-circle">
+              <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+          </a>
+        </div>
+        <div class="uxt-engage-item">
+          <span class="uxt-accent uxt-accent-strong">A defined piece of work</span>
+          <h3 class="uxt-h3">Fixed-Cost Project</h3>
+          <p class="uxt-p">Best for a clear goal and scope: a redesign, a launch, or a build.</p>
+          <a href="#book-call" class="uxt-button uxt-button-secondary">
+            <span class="uxt-button-label">Book a Discovery Call</span>
+            <span class="uxt-button-circle">
+              <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+          </a>
+        </div>
+        <div class="uxt-engage-item">
+          <span class="uxt-accent uxt-accent-strong">Ongoing design + strategy support</span>
+          <h3 class="uxt-h3">Retainership</h3>
+          <p class="uxt-p">Best for teams that need senior design and testing every month.</p>
+          <a href="#book-call" class="uxt-button uxt-button-secondary">
+            <span class="uxt-button-label">Book a Discovery Call</span>
+            <span class="uxt-button-circle">
+              <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= 7. FAQ (Part C; approved heading and groups, answers for real estate) ================= -->
+  <div class="uxt-full uxt-section uxt-faq">
+    <div class="uxt-container">
+      <div class="uxt-heading">
+  <p class="uxt-subheading underline-sky-blue">FAQs</p>
+  <h2 class="uxt-h2">What we observe, think, and learn</h2>
+</div>
+
+      <div class="uxt-faq-grid">
+        <div class="uxt-faq-col">
+          <span class="uxt-accent uxt-accent-strong">Our approach</span>
+          <div class="uxt-faq-list">
+            <div class="uxt-faq-item">
+  <button type="button" class="uxt-faq-question" aria-controls="uxt-faq-answer-1" aria-expanded="false"><h3 class="uxt-h3-sm">What kinds of real estate platforms do you work with?</h3><span class="uxt-faq-icon"></span></button>
+  <div class="uxt-faq-panel" id="uxt-faq-answer-1" inert><div class="uxt-faq-panel-inner"><p class="uxt-p uxt-p-sm">Property portals and marketplaces, brokerage and agent platforms, rental and property management, commercial real estate, investment platforms, and home buying tools. Recent work includes a PropTech brokerage and a platform that matches homeowners with agents.</p></div></div>
+</div>
+            <div class="uxt-faq-item">
+  <button type="button" class="uxt-faq-question" aria-controls="uxt-faq-answer-2" aria-expanded="false"><h3 class="uxt-h3-sm">How is real estate platform design different?</h3><span class="uxt-faq-icon"></span></button>
+  <div class="uxt-faq-panel" id="uxt-faq-answer-2" inert><div class="uxt-faq-panel-inner"><p class="uxt-p uxt-p-sm">Every deal needs two sides to act, and the stakes are high for both. So we design for the people who list and the people who look, and measure each side on its own.</p></div></div>
+</div>
+            <div class="uxt-faq-item">
+  <button type="button" class="uxt-faq-question" aria-controls="uxt-faq-answer-3" aria-expanded="false"><h3 class="uxt-h3-sm">Can you design for both sides of a platform at once?</h3><span class="uxt-faq-icon"></span></button>
+  <div class="uxt-faq-panel" id="uxt-faq-answer-3" inert><div class="uxt-faq-panel-inner"><p class="uxt-p uxt-p-sm">Yes, and we usually do. A listing needs someone to post it and someone to act on it, so we map both journeys first and agree which metric matters most.</p></div></div>
+</div>
+            <div class="uxt-faq-item">
+  <button type="button" class="uxt-faq-question" aria-controls="uxt-faq-answer-4" aria-expanded="false"><h3 class="uxt-h3-sm">Do you use AI?</h3><span class="uxt-faq-icon"></span></button>
+  <div class="uxt-faq-panel" id="uxt-faq-answer-4" inert><div class="uxt-faq-panel-inner"><p class="uxt-p uxt-p-sm">Yes, for first-pass analysis, drafts, and audits at volume. Our people frame the problem and own the recommendation. We use AI. We don't outsource the decision.</p></div></div>
+</div>
+            <div class="uxt-faq-item">
+  <button type="button" class="uxt-faq-question" aria-controls="uxt-faq-answer-5" aria-expanded="false"><h3 class="uxt-h3-sm">Do you guarantee results?</h3><span class="uxt-faq-icon"></span></button>
+  <div class="uxt-faq-panel" id="uxt-faq-answer-5" inert><div class="uxt-faq-panel-inner"><p class="uxt-p uxt-p-sm">No. We agree one metric at the start, such as sign-ups, inquiries, or leads, then design toward it and report against it honestly.</p></div></div>
+</div>
+          </div>
+        </div>
+
+        <div class="uxt-faq-col">
+          <span class="uxt-accent uxt-accent-strong">Working together</span>
+          <div class="uxt-faq-list">
+            <div class="uxt-faq-item is-expanded">
+  <button type="button" class="uxt-faq-question" aria-controls="uxt-faq-answer-6" aria-expanded="true"><h3 class="uxt-h3-sm">How do we get started?</h3><span class="uxt-faq-icon"></span></button>
+  <div class="uxt-faq-panel" id="uxt-faq-answer-6"><div class="uxt-faq-panel-inner"><p class="uxt-p uxt-p-sm">Book a discovery call. If you're not sure what's holding growth back, we usually start with a UX audit: a prioritized report in about 3 days after we get analytics access.</p></div></div>
+</div>
+            <div class="uxt-faq-item">
+  <button type="button" class="uxt-faq-question" aria-controls="uxt-faq-answer-7" aria-expanded="false"><h3 class="uxt-h3-sm">How much does it cost?</h3><span class="uxt-faq-icon"></span></button>
+  <div class="uxt-faq-panel" id="uxt-faq-answer-7" inert><div class="uxt-faq-panel-inner"><p class="uxt-p uxt-p-sm">The UX audit is a fixed fee, quoted after one call. Projects and partnerships are scoped to the work, so we quote once we understand it.</p></div></div>
+</div>
+            <div class="uxt-faq-item">
+  <button type="button" class="uxt-faq-question" aria-controls="uxt-faq-answer-8" aria-expanded="false"><h3 class="uxt-h3-sm">Can you work with our developers?</h3><span class="uxt-faq-icon"></span></button>
+  <div class="uxt-faq-panel" id="uxt-faq-answer-8" inert><div class="uxt-faq-panel-inner"><p class="uxt-p uxt-p-sm">Yes. Our own developers can build what we design, or we hand your team documented files and specs and stay close while they build.</p></div></div>
+</div>
+            <div class="uxt-faq-item">
+  <button type="button" class="uxt-faq-question" aria-controls="uxt-faq-answer-9" aria-expanded="false"><h3 class="uxt-h3-sm">How do NDA and IP ownership&nbsp;work?</h3><span class="uxt-faq-icon"></span></button>
+  <div class="uxt-faq-panel" id="uxt-faq-answer-9" inert><div class="uxt-faq-panel-inner"><p class="uxt-p uxt-p-sm">Every engagement starts with a mutual NDA. You own the IP in full, and your data is used only for the project.</p></div></div>
+</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Book a Discovery Call and the footer come from the footer global section
+       (src/global/footer-global.html). Buttons with href="#book-call" scroll to it. -->
+
+</div>
+
+<!-- ============================================================
+     UXTEAM FOOTER GLOBAL SECTION
+     Paste this whole file into one Salient "Raw HTML" element in
+     your footer global section. It holds two parts:
+       1. Book a Discovery Call (shows above the footer on every page)
+       2. Main footer
+     CSS: uxteam-site.css, PART E (Book a call) and PART D (footer).
+     The form sends through uxteam-discovery-form.php.
+     ============================================================ -->
+
+<!-- ================= 1. BOOK A DISCOVERY CALL ================= -->
+<section class="uxt-full uxt-section uxt-cta" id="book-call">
+  <div class="uxt-container">
+    <div class="uxt-cta-box">
+
+      <!-- TOP: heading -->
+      <div class="cta-top">
+        <div class="uxt-heading uxt-cta-heading">
+          <p class="uxt-subheading underline-white">Book a discovery call</p>
+          <h2 class="uxt-h2">Skip the layers, talk to the founder.</h2>
+        </div>
+      </div>
+
+      <!-- BOTTOM: left photo, right facts and form -->
+      <div class="cta-bottom">
+
+        <!-- Left: large founder photo (desktop only), bottom aligned -->
+        <div class="cta-bottom-left">
+          <img class="uxt-cta-founder" src="https://new.ux.team/wp-content/uploads/2026/10/chintan_bhatt_founder_uxteam-web.webp" alt="Chintan Bhatt, Founder of UXTeam" loading="lazy">
+        </div>
+
+        <!-- Right: founder name, facts and form -->
+        <div class="cta-bottom-right uxt-cta-body">
+
+          <!-- Founder name and facts -->
+          <div class="uxt-cta-info">
+            <!-- Small founder photo, tablet and mobile only -->
+            <div class="uxt-cta-photo"><img src="https://new.ux.team/wp-content/uploads/2026/10/chintan_bhatt_founder_uxteam-web.webp" alt="" aria-hidden="true" loading="lazy"></div>
+            <div class="uxt-cta-person">
+              <p class="uxt-cta-name">Chintan Bhatt</p>
+              <span class="uxt-cta-role">Founder, UXTeam</span>
+            </div>
+              <p class="uxt-cta-description">
+                Tell us about your product, your website, or the experience you want to improve, and we'll recommend the right place to start.
+              </p>
+          </div>
+
+          <!-- Form, then success message after sending -->
+          <div class="uxt-cta-form-wrap">
+            <form class="uxt-cta-form" id="uxt-discovery-form" novalidate="">
+              <label><span class="uxt-label">Full name</span><input type="text" name="full_name" placeholder="John Anderson" autocomplete="name" maxlength="100"></label>
+              <label><span class="uxt-label">Work email*</span><input type="email" name="work_email" placeholder="johna@agencywebsite.com" autocomplete="email" maxlength="150" required=""></label>
+              <label><span class="uxt-label">Company website</span><input type="text" name="company_website" placeholder="www.agencywebsite.com" autocomplete="url" maxlength="200"></label>
+              <!-- Spam trap, keep it hidden -->
+              <input type="text" name="uxt_hp" class="uxt-cta-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+              <p class="uxt-cta-error" role="alert" aria-live="polite"></p>
+              <button type="submit" class="uxt-button uxt-button-primary">
+                <span class="uxt-button-label">Book a Discovery Call</span>
+                <span class="uxt-button-circle">
+                  <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+                  <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+                </span>
+              </button>
+            </form>
+
+            <div class="uxt-cta-success" hidden="">
+              <svg class="uxt-cta-success-icon" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="24" fill="#0d1315"></circle><path d="M15 24.5l6 6 12-13" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+              <p class="uxt-label">Your request has been submitted.<br>We’ll get back to you shortly.</p>
+              <!-- Shown while we move to Calendly; also works as a direct link -->
+              <a class="uxt-cta-cal-link" href="https://calendly.com/chintanuxteam">Taking you to Calendly to pick a time</a>
+              <button type="button" class="uxt-button uxt-button-primary uxt-cta-again">
+                <span class="uxt-button-label">Book Another Discovery Call</span>
+                <span class="uxt-button-circle">
+                  <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+                  <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+                </span>
+              </button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+/* Discovery call form: sends to WordPress, shows the success message
+   for 2 seconds, then goes to Calendly in the same tab */
+(function () {
+  var CALENDLY_URL = 'https://calendly.com/chintanuxteam';
+  var REDIRECT_DELAY = 2000; /* 2 seconds on the success message */
+  var form = document.getElementById('uxt-discovery-form');
+  if (!form) return;
+  var wrap = form.parentNode;
+  var success = wrap.querySelector('.uxt-cta-success');
+  var error = form.querySelector('.uxt-cta-error');
+  var button = form.querySelector('button[type="submit"]');
+  var label = button.querySelector('.uxt-button-label');
+  var email = form.elements.work_email;
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    error.textContent = '';
+    email.classList.remove('is-invalid');
+    var value = email.value.trim();
+    if (!value || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value)) {
+      email.classList.add('is-invalid');
+      error.textContent = 'Please enter a valid work email.';
+      email.focus();
+      return;
+    }
+    var data = new FormData(form);
+    data.append('action', 'uxt_discovery_call');
+    button.disabled = true;
+    label.textContent = 'Sending...';
+    fetch('/wp-admin/admin-ajax.php', { method: 'POST', body: data, credentials: 'same-origin' })
+      .then(function (r) { return r.json(); })
+      .then(function (res) {
+        if (res && res.success) {
+          form.reset();
+          form.hidden = true;
+          success.hidden = false;
+          /* Show the message first, then go to Calendly in this tab */
+          setTimeout(function () { window.location.href = CALENDLY_URL; }, REDIRECT_DELAY);
+        } else {
+          error.textContent = (res && res.data && res.data.message) || 'Something went wrong. Please try again.';
+        }
+      })
+      .catch(function () { error.textContent = 'Something went wrong. Please try again.'; })
+      .then(function () { button.disabled = false; label.textContent = 'Book a Discovery Call'; });
+  });
+
+  wrap.querySelector('.uxt-cta-again').addEventListener('click', function () {
+    success.hidden = true;
+    form.hidden = false;
+    form.elements.full_name.focus();
+  });
+})();
+</script>
+
+<!-- ================= 2. MAIN FOOTER ================= -->
+<footer class="uxt-full uxt-main-footer">
+  <div class="uxt-container uxt-main-footer-inner">
+
+    <!-- Top row: logo, tagline and the three offices -->
+    <div class="uxt-main-footer-top">
+      <div class="uxt-main-footer-brand">
+        <a href="https://new.ux.team/" class="uxt-main-footer-logo" aria-label="UXTeam home">
+          <img src="https://new.ux.team/wp-content/uploads/2026/10/UX-Team-Gray-logo.svg" alt="UXTeam" width="156" height="38">
+        </a>
+        <p class="uxt-main-footer-tagline">A UX strategy and design studio for B2B teams</p>
+      </div>
+
+      <div class="uxt-main-footer-offices">
+        <div class="uxt-main-footer-office">
+          <p class="uxt-accent uxt-white">UAE</p>
+          <address class="uxt-main-footer-address">
+            3206, The One Tower<br>
+            Barsha Heights<br>
+            Sheikh Zayed Road<br>
+            Dubai, United Arab Emirates
+          </address>
+        </div>
+        <div class="uxt-main-footer-office">
+          <p class="uxt-accent uxt-white">INDIA</p>
+          <address class="uxt-main-footer-address">
+            B-1304, Sankalp Iconic Tower<br>
+            Ambli Road, Sanidhya<br>
+            Ahmedabad 380054<br>
+            Gujarat, India
+          </address>
+        </div>
+        <div class="uxt-main-footer-office">
+          <p class="uxt-accent uxt-white">USA</p>
+          <address class="uxt-main-footer-address">
+            101 Edison Glen Terrace<br>
+            Edison, New Jersey 08837<br>
+            United States
+          </address>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom row: social icons, line, links -->
+    <div class="uxt-main-footer-bottom">
+      <div class="uxt-main-footer-social">
+        <a href="https://in.linkedin.com/company/uxteam" target="_blank" rel="noopener" aria-label="UXTeam on LinkedIn">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5.34 3.5a2.09 2.09 0 1 1 0 4.18 2.09 2.09 0 0 1 0-4.18ZM3.54 9.27h3.6V20.5h-3.6V9.27Zm5.86 0h3.45v1.54h.05c.48-.91 1.66-1.87 3.41-1.87 3.65 0 4.32 2.4 4.32 5.52v6.04h-3.6v-5.36c0-1.28-.02-2.92-1.78-2.92-1.78 0-2.05 1.39-2.05 2.83v5.45H9.4V9.27Z"></path></svg>
+        </a>
+        <a href="https://www.instagram.com/uxteam_studio/" target="_blank" rel="noopener" aria-label="UXTeam on Instagram">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M7.5 3h9A4.5 4.5 0 0 1 21 7.5v9a4.5 4.5 0 0 1-4.5 4.5h-9A4.5 4.5 0 0 1 3 16.5v-9A4.5 4.5 0 0 1 7.5 3Z"></path><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"></circle><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor"></circle></svg>
+        </a>
+        <a href="https://dribbble.com/uxteam_studio" target="_blank" rel="noopener" aria-label="UXTeam on Dribbble">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"></circle><path fill="none" stroke="currentColor" stroke-width="1.8" d="M8.3 3.8c3.4 4.2 5.9 9.6 7 16.3M3.1 10.6c5.6.4 10.5-.6 15.1-4.4M5.5 18.3c3.3-4.7 8-6.6 15.4-4.9"></path></svg>
+        </a>
+      </div>
+
+      <span class="uxt-main-footer-line" aria-hidden="true"></span>
+
+      <div class="uxt-main-footer-links">
+        <a href="https://new.ux.team/careers/">Careers</a>
+        <a href="https://new.ux.team/privacy-policy/">Privacy Policy</a>
+        <p>©2026 UXTeam. All rights reserved</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Large "uxteam" shape at the bottom -->
+  <div class="uxt-container uxt-main-footer-shape" aria-hidden="true">
+    <div class="uxt-main-footer-shape-box">
+      <img src="https://new.ux.team/wp-content/uploads/2026/10/UX-Team-bg-shape.svg" alt="">
+    </div>
+  </div>
+</footer>
+
+<!-- PREVIEW ONLY: stand-in FAQ toggle. The live site uses its own global script. -->
+<script>
+document.querySelectorAll('.uxt-faq-question').forEach(function (b) {
+  b.addEventListener('click', function () {
+    var item = b.closest('.uxt-faq-item'), panel = document.getElementById(b.getAttribute('aria-controls'));
+    var open = b.getAttribute('aria-expanded') === 'true';
+    b.setAttribute('aria-expanded', String(!open));
+    item.classList.toggle('is-expanded', !open);
+    if (panel) { if (open) panel.setAttribute('inert', ''); else panel.removeAttribute('inert'); }
+  });
+});
+</script>
+</body>
+</html>

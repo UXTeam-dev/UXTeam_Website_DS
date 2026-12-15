@@ -6,6 +6,7 @@
   "type": "module",
   "scripts": {
     "build": "node scripts/build.mjs",
+    "standalone": "node scripts/standalone.mjs",
     "classes": "node scripts/classes.mjs",
     "check": "node scripts/check.mjs",
     "serve": "node scripts/serve.mjs",

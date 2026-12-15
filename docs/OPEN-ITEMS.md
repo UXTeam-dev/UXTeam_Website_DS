@@ -38,6 +38,16 @@ Things that are placeholders, pending a decision, or waiting for a file. Remove 
 | Figma frame for the page | Built in code from the system; FinTech and insurance (3548:7104) was a reference only |
 | The FinTech and insurance and B2B SaaS and AI industry pages sit on other branches, each with its own PART W. When they merge, give them different letters and move the shared industry sections (split hero, journey, results at a glance, platform or trust check, reasons grid) into one shared industry PART (CSS-GUIDE 5.4) | This page uses PART AA, scoped to `.uxt-realty` |
 
+## Real estate platforms page, version 2 (`src/pages/industry-real-estate-v2.html`)
+
+| Item | Until then |
+|---|---|
+| Which version goes live: version 1, version 2 or a mix | Both built; strategy in `docs/content/industry-real-estate-v2.md` |
+| Using one sentence from each client quote (Daniel Shamooil, Karim Belcaid) in the case cards | One full sentence each, word for word |
+| VORO's problem line ("its homepage had to explain a new model") checked with Chintan | Shown as written |
+| AgentSelect logo | `[Logo: AgentSelect]` |
+| Links: Read Case on both cases, Learn More on the services, Start an Audit in ways to work | `#` |
+
 ## Waiting for files
 
 | Item | Where it goes | Until then |

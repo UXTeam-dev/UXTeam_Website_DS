@@ -771,6 +771,11 @@
         Light icons, then one client quote beside the client's logo.
    Text sizes set here are type roles PART B has no class for: the inner
    page H1 (64), the quotes (28 and 24), the quote names, the numbers.
+   Version 2 (src/pages/industry-real-estate-v2.html), sections V1 to V5
+   at the end of this part: a centered hero with two results, success
+   stories in depth, AI on property platforms, a comparison on the Warm
+   Glow band. It reuses the shared rules, the quote and person styles and
+   the reason icon from version 1.
    Letter AA: S to Z are taken on main or on other branches.
    When a second industry page uses these sections, move them to a
    shared scope (docs/CSS-GUIDE.md 5.4).
@@ -1068,7 +1073,8 @@
 }
 
 /* ---------- 6. Platform check (Warm Glow) ---------- */
-.uxt-realty .uxt-realty-check-section {
+.uxt-realty .uxt-realty-check-section,
+.uxt-realty .uxt-realty-compare-section {
     background: radial-gradient(95.5% 100% at 50% 100%, #ffecbc 0%, #edfdff 42.8%, #ffffff 100%);
 }
 
@@ -1483,6 +1489,434 @@
     .uxt-realty .uxt-realty-reason:nth-child(n) {
         padding: 32px 0;
         border-left: 0;
+    }
+}
+
+
+/* =====================================================================
+   VERSION 2 SECTIONS (src/pages/industry-real-estate-v2.html)
+   ===================================================================== */
+
+/* ---------- V1. Centered hero with two results ---------- */
+.uxt-realty .uxt-realty-hero-center .uxt-h1 {
+    max-width: 900px;
+    font-size: 64px !important;
+    font-weight: 500 !important;
+    line-height: 1.1 !important;
+}
+
+.uxt-realty .uxt-realty-hero-center .uxt-hero-content > .uxt-p {
+    max-width: 760px;
+}
+
+.uxt-realty .uxt-realty-proof {
+    display: flex;
+    justify-content: center;
+    margin: 48px 0 0 !important;
+    padding: 0 !important;
+    list-style: none !important;
+}
+
+.uxt-realty .uxt-realty-proof-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    margin: 0 !important;
+    padding: 0 40px !important;
+    list-style: none !important;
+}
+
+.uxt-realty .uxt-realty-proof-item + .uxt-realty-proof-item {
+    border-left: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+.uxt-realty .uxt-realty-proof-item .uxt-p {
+    margin: 0 !important;
+}
+
+.uxt-realty .uxt-realty-proof-num {
+    margin: 0 !important;
+    font-family: var(--uxt-font-besley) !important;
+    font-weight: 700 !important;
+    font-size: 36px !important;
+    line-height: 1.1 !important;
+    color: #ffffff !important;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+}
+
+/* ---------- V2. Success stories in depth ---------- */
+.uxt-realty .uxt-realty-cases {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+
+/* A white content card: Steel border, radius 8, no shadow */
+.uxt-realty .uxt-realty-case {
+    display: grid;
+    grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+    overflow: hidden;
+    border: 1px solid var(--uxt-color-border);
+    border-radius: 8px;
+    background: #ffffff;
+}
+
+.uxt-realty .uxt-realty-case-main {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    padding: 48px;
+}
+
+.uxt-realty .uxt-realty-case-top {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px 24px;
+}
+
+.uxt-realty .uxt-realty-case-logo {
+    width: 120px;
+    height: auto;
+}
+
+.uxt-realty .uxt-realty-case-title {
+    margin: 0 !important;
+    color: var(--uxt-color-navy) !important;
+    text-wrap: balance;
+}
+
+.uxt-realty .uxt-realty-steps {
+    margin: 0 !important;
+    padding: 0 !important;
+    list-style: none !important;
+    border-top: 1px solid #acb5c2;
+}
+
+.uxt-realty .uxt-realty-step {
+    display: grid;
+    grid-template-columns: 200px minmax(0, 1fr);
+    gap: 24px;
+    margin: 0 !important;
+    padding: 20px 0 !important;
+    border-bottom: 1px solid #acb5c2;
+    list-style: none !important;
+}
+
+.uxt-realty .uxt-realty-step .uxt-p {
+    margin: 0 !important;
+    text-wrap: pretty;
+}
+
+/* What it moved: a Mist panel with the numbers and the client's words */
+.uxt-realty .uxt-realty-case-side {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 24px;
+    padding: 48px;
+    border-left: 1px solid #acb5c2;
+    background: #f2f3f8;
+}
+
+.uxt-realty .uxt-realty-case-side > .uxt-accent {
+    margin: 0 !important;
+}
+
+.uxt-realty .uxt-realty-result {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.uxt-realty .uxt-realty-result .uxt-p {
+    margin: 0 !important;
+}
+
+.uxt-realty .uxt-realty-result-num {
+    margin: 0 !important;
+    font-family: var(--uxt-font-besley) !important;
+    font-weight: 700 !important;
+    font-size: 44px !important;
+    line-height: 1.1 !important;
+    letter-spacing: -0.02em !important;
+    color: var(--uxt-color-navy) !important;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+}
+
+.uxt-realty .uxt-realty-case-quote {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin: auto 0 0;
+    padding: 24px 0 0;
+    border-top: 1px solid #acb5c2;
+}
+
+.uxt-realty .uxt-realty-quote-text.uxt-realty-quote-xs {
+    font-size: 20px !important;
+    text-wrap: pretty;
+}
+
+/* ---------- V3. AI on property platforms ---------- */
+.uxt-realty .uxt-realty-ai {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.uxt-realty .uxt-realty-ai-item {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 40px;
+    border: 1px solid var(--uxt-color-border);
+    border-radius: 8px;
+    background: #ffffff;
+}
+
+.uxt-realty .uxt-realty-ai-item .uxt-h3-sm {
+    margin: 0 !important;
+    color: var(--uxt-color-navy) !important;
+}
+
+.uxt-realty .uxt-realty-ai-item .uxt-p {
+    margin: 0 !important;
+}
+
+/* The control line: what keeps a person in charge, under a hairline */
+.uxt-realty .uxt-realty-ai-item .uxt-realty-ai-control {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    width: 100%;
+    margin-top: auto !important;
+    padding-top: 16px !important;
+    border-top: 1px solid #acb5c2;
+    color: var(--uxt-color-navy) !important;
+    font-weight: 500 !important;
+}
+
+.uxt-realty .uxt-realty-ai-mark,
+.uxt-realty .uxt-realty-compare-mark {
+    flex: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 24px;
+    height: 24px;
+    box-sizing: border-box;
+    border: 1.5px solid var(--uxt-color-navy);
+    border-radius: 50%;
+    color: var(--uxt-color-navy);
+}
+
+/* ---------- V4. Why UXTeam: comparison (Warm Glow band) ---------- */
+.uxt-realty .uxt-realty-compare {
+    overflow: hidden;
+    border: 1px solid var(--uxt-color-border);
+    border-radius: 8px;
+    background: #ffffff;
+}
+
+.uxt-realty .uxt-realty-compare-table {
+    width: 100%;
+    margin: 0 !important;
+    border: 0 !important;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+.uxt-realty .uxt-realty-compare-table th,
+.uxt-realty .uxt-realty-compare-table td {
+    padding: 24px 32px !important;
+    border: 0 !important;
+    border-bottom: 1px solid #acb5c2 !important;
+    background: none !important;
+    font-family: var(--uxt-font-manrope);
+    font-size: 16px;
+    line-height: 1.5;
+    text-align: left;
+    vertical-align: top;
+}
+
+.uxt-realty .uxt-realty-compare-table tbody tr:last-child th,
+.uxt-realty .uxt-realty-compare-table tbody tr:last-child td {
+    border-bottom: 0 !important;
+}
+
+.uxt-realty .uxt-realty-compare-table thead th {
+    padding-top: 20px !important;
+    padding-bottom: 20px !important;
+}
+
+.uxt-realty .uxt-realty-compare-table thead th:first-child {
+    width: 24%;
+}
+
+.uxt-realty .uxt-realty-compare-table tbody th {
+    font-weight: 600;
+    color: var(--uxt-color-navy);
+}
+
+.uxt-realty .uxt-realty-compare-table td {
+    display: table-cell;
+}
+
+.uxt-realty .uxt-realty-compare-table td.is-typical {
+    color: #516076;
+}
+
+.uxt-realty .uxt-realty-compare-table td.is-typical .uxt-realty-compare-mark {
+    border-color: #acb5c2;
+    color: #516076;
+}
+
+/* The UXTeam column sits on Mist, so the eye reads down it */
+.uxt-realty .uxt-realty-compare-table .is-us {
+    background: #f2f3f8 !important;
+    color: var(--uxt-color-navy);
+    font-weight: 500;
+}
+
+.uxt-realty .uxt-realty-compare-table thead .is-us .uxt-label {
+    color: var(--uxt-color-navy) !important;
+}
+
+.uxt-realty .uxt-realty-compare-cell {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+/* ---------- Version 2: laptop ---------- */
+@media (max-width: 1280px) {
+    .uxt-realty .uxt-realty-step {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 8px;
+    }
+}
+
+/* ---------- Version 2: tablet ---------- */
+@media (max-width: 999px) {
+    .uxt-realty .uxt-realty-hero-center .uxt-h1 {
+        font-size: 48px !important;
+    }
+
+    .uxt-realty .uxt-realty-case {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .uxt-realty .uxt-realty-case-main,
+    .uxt-realty .uxt-realty-case-side {
+        padding: 40px 32px;
+    }
+
+    .uxt-realty .uxt-realty-case-side {
+        border-left: 0;
+        border-top: 1px solid #acb5c2;
+    }
+
+    .uxt-realty .uxt-realty-ai-item {
+        padding: 32px 24px;
+    }
+}
+
+/* ---------- Version 2: mobile ---------- */
+@media (max-width: 767px) {
+    .uxt-realty .uxt-realty-hero-center .uxt-h1 {
+        font-size: 40px !important;
+    }
+
+    .uxt-realty .uxt-realty-proof {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .uxt-realty .uxt-realty-proof-item {
+        padding: 0 !important;
+    }
+
+    .uxt-realty .uxt-realty-proof-item + .uxt-realty-proof-item {
+        padding-top: 20px !important;
+        border-left: 0;
+        border-top: 1px solid rgba(255, 255, 255, 0.4);
+    }
+
+    .uxt-realty .uxt-realty-case-main,
+    .uxt-realty .uxt-realty-case-side {
+        padding: 32px 20px;
+    }
+
+    .uxt-realty .uxt-realty-step {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 8px;
+    }
+
+    .uxt-realty .uxt-realty-result-num {
+        font-size: 36px !important;
+    }
+
+    .uxt-realty .uxt-realty-ai {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 16px;
+    }
+
+    /* The table becomes one small block per row, each cell labeled */
+    .uxt-realty .uxt-realty-compare-table thead {
+        display: none;
+    }
+
+    .uxt-realty .uxt-realty-compare-table,
+    .uxt-realty .uxt-realty-compare-table tbody,
+    .uxt-realty .uxt-realty-compare-table tr,
+    .uxt-realty .uxt-realty-compare-table th,
+    .uxt-realty .uxt-realty-compare-table td {
+        display: block;
+        width: auto;
+    }
+
+    .uxt-realty .uxt-realty-compare-table tr {
+        border-bottom: 1px solid #acb5c2;
+    }
+
+    .uxt-realty .uxt-realty-compare-table tbody tr:last-child {
+        border-bottom: 0;
+    }
+
+    .uxt-realty .uxt-realty-compare-table th,
+    .uxt-realty .uxt-realty-compare-table td {
+        padding: 16px 20px !important;
+        border-bottom: 0 !important;
+    }
+
+    .uxt-realty .uxt-realty-compare-table tbody th {
+        padding-top: 24px !important;
+        padding-bottom: 4px !important;
+    }
+
+    .uxt-realty .uxt-realty-compare-table td::before {
+        content: attr(data-label);
+        display: block;
+        margin-bottom: 6px;
+        font-family: var(--uxt-font-besley) !important;
+        font-weight: 400;
+        font-size: 14px;
+        color: #516076;
+    }
+
+    .uxt-realty .uxt-realty-compare-table td.is-us {
+        margin: 0 20px 24px;
+        padding: 16px !important;
+        border-radius: 8px;
+    }
+
+    .uxt-realty .uxt-realty-compare-table td.is-typical {
+        padding-bottom: 12px !important;
     }
 }
 

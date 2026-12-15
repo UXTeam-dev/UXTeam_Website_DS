@@ -45,6 +45,10 @@ Icons: `<!-- @icon name size="32" class="uxt-…" -->` inlines a Phosphor Light 
 | `results-glance-realty.html` | Results at a glance: one client quote in Besley Italic with name and role, then three numbers on a Mist panel split by hairlines | `.uxt-realty` only (PART AA) | `uxt-realty-quote`, `uxt-realty-person`, `uxt-realty-stats`, `uxt-realty-stat-num` |
 | `platform-check.html` | Platform check on the Warm Glow band: a white scorecard with a head row, six checks in two columns tagged by who they are for, and a Mist closing row with Start with an Audit | `.uxt-realty` only (PART AA) | `uxt-realty-check-section`, `uxt-realty-scorecard`, `uxt-realty-check`, `uxt-realty-check-mark` |
 | `reasons-grid.html` | Why UXTeam on white: six reasons with icons, 3 by 2 on hairlines, then one client quote beside the client's logo | `.uxt-realty` only (PART AA) | `uxt-realty-reasons`, `uxt-realty-reason`, `uxt-realty-why-quote` |
+| `hero-proof-realty.html` | Centered homepage hero with an inner page H1, the main CTA and two approved results under it on a hairline; logo strip below (real estate version 2) | `.uxt-realty` only (PART AA) | `uxt-realty-hero-center`, `uxt-realty-proof`, `uxt-realty-proof-num` |
+| `case-depth.html` | Success stories in depth: per case a white card with the problem, what we changed and how we measured, beside a Mist panel with the results, one client sentence and Read Case | `.uxt-realty` only (PART AA) | `uxt-realty-cases`, `uxt-realty-case`, `uxt-realty-steps`, `uxt-realty-result-num` |
+| `ai-control.html` | Four AI features as white cards 2 by 2, each with the line that keeps a person in control | `.uxt-realty` only (PART AA) | `uxt-realty-ai`, `uxt-realty-ai-item`, `uxt-realty-ai-control` |
+| `compare-table.html` | Why UXTeam as a six-row comparison table on the Warm Glow band; rows stack on mobile | `.uxt-realty` only (PART AA) | `uxt-realty-compare-section`, `uxt-realty-compare-table`, `uxt-realty-compare-cell` |
 
 A section that works only inside `.uxt-wwd`, `.uxt-about` or `.uxt-realty` is used on another page only after its styles move to a shared PART (CSS-GUIDE 5.4).
 
