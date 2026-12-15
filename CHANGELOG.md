@@ -2,6 +2,13 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.1.24 · 15 Dec 2026
+
+Real estate platforms, version 4 (Figma only, Test Pages, node 3593:7698, "Real Estate Platforms · Full page · v4 (v1 + v2 mix, new sections)"):
+- Mix of versions 1 and 2: split hero with the v2 headline "Make every visit you pay for count", v2 who we design for, v1 journey strip, results at a glance, services, success stories, platform check, how we work, v2 why UXTeam with the VORO quote, v2 ways to work, FAQ, global booking card.
+- Two new sections: "What we measure" (five metrics on hairlines, for searchers, listers and growth) after the journey, and "What your UX audit report looks like" (an example finding card on a Mist panel, with the audit button) after the platform check.
+- Content strategy: `docs/content/industry-real-estate-v4.md`. No HTML change.
+
 ## 2.1.23 · 15 Dec 2026
 
 Real estate platforms, version 3 (Figma only, Test Pages, node 3590:7567, "Real Estate Platforms · Full page · v3 (FinTech approach)"):
