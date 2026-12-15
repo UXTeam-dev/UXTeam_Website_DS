@@ -1,9 +1,9 @@
 <!--
   SECTION: Where platforms leak, a two-sided journey (new on the Real estate platforms industry page,
   src/pages/industry-real-estate.html).
-  Use: for a market with two sides that must both act (agents and customers,
-  hosts and guests). Change the lane names, the three stops in each lane,
-  their metrics and the CTA band. Keep three stops per lane.
+  Use: for a market with two sides that must both act (people who list and
+  people who look, hosts and guests). Change the lane names, the three stops
+  in each lane, their metrics and the CTA band. Keep three stops per lane.
   Keep every class and the structure as they are. Classes: docs/CLASS-REGISTRY.md.
   Scope: PART AA (src/css/parts/part-aa-realty.css), only inside
   <div class="uxt-home uxt-realty">. When a second page uses it, move its
@@ -11,39 +11,39 @@
   Desktop: two lanes on dashed paths that meet at one G4 node. Below 1000px
   each lane is a vertical timeline and the node sits between them.
 -->
-  <!-- ================= 2. WHERE PLATFORMS LEAK (new, PART AA): two lanes, agents and
-       customers, that meet at the deal; each stop names the metric it moves.
+  <!-- ================= 3. WHERE PLATFORMS LEAK (new, PART AA): two lanes, the listing side
+       and the search side, that meet at the deal; each stop names the metric it moves.
        Closes with a Mist CTA band for the audit (LLM.md 13.9) ================= -->
   <div class="uxt-full uxt-section uxt-realty-sides">
     <div class="uxt-container">
-      <!-- @include partials/elements/heading-intro.html sub="Where platforms leak" title="Every deal needs two&nbsp;yeses" intro="Agents and customers drop off at different moments. We design for both, and track the metric each stop&nbsp;moves." -->
+      <!-- @include partials/elements/heading-intro.html sub="Where platforms leak" title="Every deal needs two&nbsp;yeses" intro="Every platform has people who list and people who look. They drop off at different moments, and each moment has a metric we can&nbsp;move." -->
 
       <div class="uxt-realty-map">
-        <div class="uxt-realty-lane is-agent">
+        <div class="uxt-realty-lane is-listing">
           <div class="uxt-realty-lane-head">
-            <h3 class="uxt-h3">Agent side</h3>
-            <p class="uxt-p uxt-p-xs">Agents, brokers, and teams</p>
+            <h3 class="uxt-h3">Listing side</h3>
+            <p class="uxt-p uxt-p-xs">Agents, landlords, and property managers</p>
           </div>
           <ol class="uxt-realty-stops">
             <li class="uxt-realty-stop">
               <span class="uxt-accent">01&nbsp; Join</span>
-              <h4 class="uxt-h3-sm">The pitch skips the money&nbsp;question.</h4>
-              <p class="uxt-p uxt-p-xs">Agents weigh splits, fees, and tools first. Bury them and they&nbsp;leave.</p>
-              <p class="uxt-accent uxt-realty-metric"><!-- @icon target size="20" class="uxt-realty-metric-icon" -->Agent sign-up rate</p>
+              <h4 class="uxt-h3-sm">The pitch hides what it&nbsp;costs.</h4>
+              <p class="uxt-p uxt-p-xs">Listers weigh fees, commission, and tools first. Bury them and they go&nbsp;elsewhere.</p>
+              <p class="uxt-accent uxt-realty-metric"><!-- @icon target size="20" class="uxt-realty-metric-icon" -->Sign-up rate</p>
               <span class="uxt-realty-node" aria-hidden="true"></span>
             </li>
             <li class="uxt-realty-stop">
-              <span class="uxt-accent">02&nbsp; Set up</span>
-              <h4 class="uxt-h3-sm">Setup stalls before the&nbsp;first&nbsp;listing.</h4>
-              <p class="uxt-p uxt-p-xs">Paperwork comes first and the payoff comes late, so new agents go&nbsp;quiet.</p>
-              <p class="uxt-accent uxt-realty-metric"><!-- @icon target size="20" class="uxt-realty-metric-icon" -->Onboarding rate</p>
+              <span class="uxt-accent">02&nbsp; List</span>
+              <h4 class="uxt-h3-sm">The first listing takes too&nbsp;long.</h4>
+              <p class="uxt-p uxt-p-xs">Long forms and photo uploads on a phone stall new accounts before anything goes&nbsp;live.</p>
+              <p class="uxt-accent uxt-realty-metric"><!-- @icon target size="20" class="uxt-realty-metric-icon" -->Time to first listing</p>
               <span class="uxt-realty-node" aria-hidden="true"></span>
             </li>
             <li class="uxt-realty-stop">
-              <span class="uxt-accent">03&nbsp; Work</span>
-              <h4 class="uxt-h3-sm">The tools add work to a full&nbsp;day.</h4>
-              <p class="uxt-p uxt-p-xs">Leads, listings, and clients live in different places, and the phone view is an&nbsp;afterthought.</p>
-              <p class="uxt-accent uxt-realty-metric"><!-- @icon target size="20" class="uxt-realty-metric-icon" -->Weekly active agents</p>
+              <span class="uxt-accent">03&nbsp; Respond</span>
+              <h4 class="uxt-h3-sm">Leads land where no one is&nbsp;looking.</h4>
+              <p class="uxt-p uxt-p-xs">Inquiries, messages, and tour requests sit in different inboxes, so replies come&nbsp;late.</p>
+              <p class="uxt-accent uxt-realty-metric"><!-- @icon target size="20" class="uxt-realty-metric-icon" -->Lead response time</p>
               <span class="uxt-realty-node" aria-hidden="true"></span>
             </li>
           </ol>
@@ -58,10 +58,10 @@
           </div>
         </div>
 
-        <div class="uxt-realty-lane is-customer">
+        <div class="uxt-realty-lane is-search">
           <div class="uxt-realty-lane-head">
-            <h3 class="uxt-h3">Customer side</h3>
-            <p class="uxt-p uxt-p-xs">Buyers, sellers, and renters</p>
+            <h3 class="uxt-h3">Search side</h3>
+            <p class="uxt-p uxt-p-xs">Buyers, renters, and&nbsp;investors</p>
           </div>
           <ol class="uxt-realty-stops">
             <li class="uxt-realty-stop">
@@ -75,7 +75,7 @@
               <span class="uxt-realty-node" aria-hidden="true"></span>
               <span class="uxt-accent">02&nbsp; Decide</span>
               <h4 class="uxt-h3-sm">Listings raise more questions than they&nbsp;answer.</h4>
-              <p class="uxt-p uxt-p-xs">Missing fees, floor plans, or dates send people back to the&nbsp;portal.</p>
+              <p class="uxt-p uxt-p-xs">Missing fees, floor plans, or move-in dates send people to another&nbsp;site.</p>
               <p class="uxt-accent uxt-realty-metric"><!-- @icon target size="20" class="uxt-realty-metric-icon" -->Listing to inquiry</p>
             </li>
             <li class="uxt-realty-stop">
@@ -98,4 +98,3 @@
       </div>
     </div>
   </div>
-

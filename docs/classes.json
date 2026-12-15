@@ -106,6 +106,7 @@
     "partials/sections/capabilities.html",
     "partials/sections/faq.html",
     "partials/sections/insights.html",
+    "partials/sections/platform-types.html",
     "partials/sections/reasons-grid.html",
     "partials/sections/two-sided-journey.html",
     "partials/sections/why.html"
@@ -145,6 +146,7 @@
     "partials/sections/industries.html",
     "partials/sections/logos.html",
     "partials/sections/outcomes.html",
+    "partials/sections/platform-types.html",
     "partials/sections/process.html",
     "partials/sections/reasons-grid.html",
     "partials/sections/services.html",
@@ -196,6 +198,7 @@
     "partials/sections/industries.html",
     "partials/sections/insights.html",
     "partials/sections/outcomes.html",
+    "partials/sections/platform-types.html",
     "partials/sections/process.html",
     "partials/sections/stories.html",
     "partials/sections/two-sided-journey.html"
@@ -314,6 +317,7 @@
     "pages/what-we-do.html",
     "partials/elements/placeholder.html",
     "partials/sections/capabilities.html",
+    "partials/sections/platform-types.html",
     "partials/sections/reasons-grid.html",
     "partials/sections/two-sided-journey.html"
    ]
@@ -418,6 +422,7 @@
     "partials/sections/industries.html",
     "partials/sections/insights.html",
     "partials/sections/outcomes.html",
+    "partials/sections/platform-types.html",
     "partials/sections/process.html",
     "partials/sections/reasons-grid.html",
     "partials/sections/services.html",
@@ -471,6 +476,7 @@
     "partials/sections/industries.html",
     "partials/sections/insights.html",
     "partials/sections/outcomes.html",
+    "partials/sections/platform-types.html",
     "partials/sections/process.html",
     "partials/sections/reasons-grid.html",
     "partials/sections/services.html",
@@ -513,6 +519,7 @@
     "partials/sections/industries.html",
     "partials/sections/insights.html",
     "partials/sections/outcomes.html",
+    "partials/sections/platform-types.html",
     "partials/sections/process.html",
     "partials/sections/reasons-grid.html",
     "partials/sections/services.html",
@@ -3896,6 +3903,66 @@
     "pages/industry-real-estate.html"
    ]
   },
+  "uxt-realty-types": {
+   "kind": "styled",
+   "sources": [
+    "PART AA (new)"
+   ],
+   "scope": ".uxt-realty",
+   "scopes": [
+    ".uxt-realty"
+   ],
+   "example": ".uxt-realty .uxt-realty-types",
+   "usedIn": [
+    "pages/industry-real-estate.html",
+    "partials/sections/platform-types.html"
+   ]
+  },
+  "uxt-realty-type": {
+   "kind": "styled",
+   "sources": [
+    "PART AA (new)"
+   ],
+   "scope": ".uxt-realty",
+   "scopes": [
+    ".uxt-realty"
+   ],
+   "example": ".uxt-realty .uxt-realty-type",
+   "usedIn": [
+    "pages/industry-real-estate.html",
+    "partials/sections/platform-types.html"
+   ]
+  },
+  "uxt-realty-type-tile": {
+   "kind": "styled",
+   "sources": [
+    "PART AA (new)"
+   ],
+   "scope": ".uxt-realty",
+   "scopes": [
+    ".uxt-realty"
+   ],
+   "example": ".uxt-realty .uxt-realty-type-tile",
+   "usedIn": [
+    "pages/industry-real-estate.html",
+    "partials/sections/platform-types.html"
+   ]
+  },
+  "uxt-realty-type-for": {
+   "kind": "styled",
+   "sources": [
+    "PART AA (new)"
+   ],
+   "scope": ".uxt-realty",
+   "scopes": [
+    ".uxt-realty"
+   ],
+   "example": ".uxt-realty .uxt-realty-type-for",
+   "usedIn": [
+    "pages/industry-real-estate.html",
+    "partials/sections/platform-types.html"
+   ]
+  },
   "uxt-realty-sides": {
    "kind": "styled",
    "sources": [
@@ -3941,7 +4008,7 @@
     "partials/sections/two-sided-journey.html"
    ]
   },
-  "is-agent": {
+  "is-listing": {
    "kind": "styled",
    "sources": [
     "PART AA (new)"
@@ -3950,13 +4017,13 @@
    "scopes": [
     ".uxt-realty"
    ],
-   "example": ".uxt-realty .uxt-realty-lane.is-agent",
+   "example": ".uxt-realty .uxt-realty-lane.is-listing",
    "usedIn": [
     "pages/industry-real-estate.html",
     "partials/sections/two-sided-journey.html"
    ]
   },
-  "is-customer": {
+  "is-search": {
    "kind": "styled",
    "sources": [
     "PART AA (new)"
@@ -3965,7 +4032,7 @@
    "scopes": [
     ".uxt-realty"
    ],
-   "example": ".uxt-realty .uxt-realty-lane.is-customer",
+   "example": ".uxt-realty .uxt-realty-lane.is-search",
    "usedIn": [
     "pages/industry-real-estate.html",
     "partials/sections/two-sided-journey.html"

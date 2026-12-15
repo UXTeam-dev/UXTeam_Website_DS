@@ -2,6 +2,16 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.1.15 · 15 Dec 2026
+
+Real estate platforms page, reframed around the industry instead of our two clients (as the FinTech and insurance page is):
+- Hero: "Design that turns property searches into deals", for portals, brokerages, rental platforms and PropTech teams.
+- New section after the hero, "Who we design for": six kinds of platform (portals and marketplaces, brokerage and agent platforms, rental and property management, commercial real estate, investment, home buying and mortgage tools) as white cards with Navy icon tiles. Partial: `platform-types.html`.
+- Where platforms leak: the lanes are now the listing side (agents, landlords, property managers: Join, List, Respond) and the search side (buyers, renters, investors), not agents and customers.
+- VORO and AgentSelect moved below the services as "Success stories" ("How we've helped real estate platforms"), tagged by platform type, closing with Read All Success Stories.
+- Services, why UXTeam and FAQ copy rewritten for all real estate platforms.
+- PART AA: tile styles added; lane modifiers renamed `is-listing` and `is-search`.
+
 ## 2.1.14 · 15 Dec 2026
 
 New page: Real estate platforms industry page (`src/pages/industry-real-estate.html`), built in code from the system with the FinTech and insurance frame (Figma 3548:7104) as a reference only. Strategy, structure and copy: `docs/content/industry-real-estate.md`.

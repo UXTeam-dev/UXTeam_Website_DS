@@ -25,15 +25,16 @@ body{margin:0}
      Header, "Book a Discovery Call" and footer come from the global
      sections, so they are not in this file.
      CSS: uxteam-site.css (homepage Part C for the hero, logo strip,
-     outcome cards, services band, process and FAQ) + PART AA
+     services band, outcome cards, process and FAQ) + PART AA
      (src/css/parts/part-aa-realty.css).
      Content strategy and copy notes: docs/content/industry-real-estate.md.
-     Story: answer (hero) -> tension (two sides of the deal) -> proof
-     (VORO, AgentSelect, the client quote) -> how (services, process)
-     -> why us -> objections (FAQ) -> ask (global booking card).
+     Story: answer (hero) -> who it is for (six kinds of platform) ->
+     tension (where platforms leak, on the listing and search sides) ->
+     how (services) -> proof (success stories, client quote, numbers) ->
+     process -> why us -> objections (FAQ) -> ask (global booking card).
      Placeholders (docs/OPEN-ITEMS.md): the AgentSelect logo and website
-     image in its outcome card, and the links on Read Case, Learn More
-     and Start with an Audit (#).
+     image in its outcome card, and the links on Read Case, Read All
+     Success Stories, Learn More and Start with an Audit (#).
      No script: the FAQ toggle is the site wide script.
      ============================================================ -->
 <div class="uxt-home uxt-realty">
@@ -43,8 +44,8 @@ body{margin:0}
     <div class="uxt-container">
       <div class="uxt-hero-content">
         <p class="uxt-subheading underline-sky-blue uxt-white">Real estate platforms</p>
-        <h1 class="uxt-h1 uxt-white">We design for both sides<br> of the deal</h1>
-        <p class="uxt-p uxt-p-lg uxt-white">Product, web, and app design for real estate platforms, starting with where agents drop off and where buyers, sellers, and renters stop short of reaching&nbsp;out.</p>
+        <h1 class="uxt-h1 uxt-white">Design that turns property<br> searches into deals</h1>
+        <p class="uxt-p uxt-p-lg uxt-white">Product, web, and app design for property portals, brokerages, rental platforms, and PropTech teams, starting with where people stop short of getting in&nbsp;touch.</p>
         <a href="#book-call" class="uxt-button uxt-button-primary uxt-button-dark">
   <span class="uxt-button-label">Book a Discovery Call</span>
   <span class="uxt-button-circle">
@@ -90,43 +91,94 @@ body{margin:0}
         </div>
   </div>
 
-  <!-- ================= 2. WHERE PLATFORMS LEAK (new, PART AA): two lanes, agents and
-       customers, that meet at the deal; each stop names the metric it moves.
+  <!-- ================= 2. WHO WE DESIGN FOR (new, PART AA): six kinds of real estate
+       platform as white tiles, each with an icon, what we design, and who uses it ================= -->
+  <div class="uxt-full uxt-section">
+    <div class="uxt-container">
+      <div class="uxt-heading">
+  <p class="uxt-subheading underline-sky-blue">Who we design for</p>
+  <h2 class="uxt-h2">Built for every kind of property&nbsp;platform</h2>
+  <p class="uxt-p">Each has two sides to serve, and each loses people in its own&nbsp;way.</p>
+</div>
+
+      <ul class="uxt-realty-types">
+        <li class="uxt-realty-type">
+          <span class="uxt-realty-type-tile"><svg width="32" height="32" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M240,210H222V131.17l5.76,5.76a6,6,0,0,0,8.48-8.49L137.9,30.09a14,14,0,0,0-19.8,0L19.76,128.44a6,6,0,0,0,8.48,8.49L34,131.17V210H16a6,6,0,0,0,0,12H240a6,6,0,0,0,0-12ZM46,119.17l80.58-80.59a2,2,0,0,1,2.84,0L210,119.17V210H158V152a6,6,0,0,0-6-6H104a6,6,0,0,0-6,6v58H46ZM146,210H110V158h36Z"/></svg></span>
+          <h3 class="uxt-h3-sm">Property portals and marketplaces</h3>
+          <p class="uxt-p uxt-p-xs">Search, listing pages, and inquiries that help people choose a home and get in&nbsp;touch.</p>
+          <p class="uxt-accent uxt-realty-type-for">Buyers, renters, and&nbsp;sellers</p>
+        </li>
+        <li class="uxt-realty-type">
+          <span class="uxt-realty-type-tile"><svg width="32" height="32" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M198,112a6,6,0,0,1-6,6H152a6,6,0,0,1,0-12h40A6,6,0,0,1,198,112Zm-6,26H152a6,6,0,0,0,0,12h40a6,6,0,0,0,0-12Zm38-82V200a14,14,0,0,1-14,14H40a14,14,0,0,1-14-14V56A14,14,0,0,1,40,42H216A14,14,0,0,1,230,56Zm-12,0a2,2,0,0,0-2-2H40a2,2,0,0,0-2,2V200a2,2,0,0,0,2,2H216a2,2,0,0,0,2-2ZM133.81,166.51a6,6,0,0,1-11.62,3C119.34,158.38,108.08,150,96,150s-23.33,8.38-26.19,19.5a6,6,0,0,1-11.62-3A38,38,0,0,1,76.78,143a30,30,0,1,1,38.45,0A38,38,0,0,1,133.81,166.51ZM96,138a18,18,0,1,0-18-18A18,18,0,0,0,96,138Z"/></svg></span>
+          <h3 class="uxt-h3-sm">Brokerage and agent platforms</h3>
+          <p class="uxt-p uxt-p-xs">Recruiting sites, onboarding, and the CRMs and dashboards agents use all&nbsp;day.</p>
+          <p class="uxt-accent uxt-realty-type-for">Agents, brokers, and&nbsp;teams</p>
+        </li>
+        <li class="uxt-realty-type">
+          <span class="uxt-realty-type-tile"><svg width="32" height="32" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M215.15,40.85A78,78,0,0,0,86.2,121.31l-56.1,56.1a13.94,13.94,0,0,0-4.1,9.9V216a14,14,0,0,0,14,14H72a6,6,0,0,0,6-6V206H96a6,6,0,0,0,6-6V182h18a6,6,0,0,0,4.24-1.76l10.45-10.44A77.59,77.59,0,0,0,160,174h.1A78,78,0,0,0,215.15,40.85ZM226,98.16c-1.12,35.16-30.67,63.8-65.88,63.84a65.93,65.93,0,0,1-24.51-4.67,6,6,0,0,0-6.64,1.26L117.51,170H96a6,6,0,0,0-6,6v18H72a6,6,0,0,0-6,6v18H40a2,2,0,0,1-2-2V187.31a2,2,0,0,1,.58-1.41l58.83-58.83a6,6,0,0,0,1.26-6.64A65.61,65.61,0,0,1,94,95.92C94,60.71,122.68,31.16,157.83,30A66,66,0,0,1,226,98.16ZM190,76a10,10,0,1,1-10-10A10,10,0,0,1,190,76Z"/></svg></span>
+          <h3 class="uxt-h3-sm">Rental and property management</h3>
+          <p class="uxt-p uxt-p-xs">Applications, leases, rent payments, and maintenance requests in one&nbsp;place.</p>
+          <p class="uxt-accent uxt-realty-type-for">Tenants, landlords, and&nbsp;managers</p>
+        </li>
+        <li class="uxt-realty-type">
+          <span class="uxt-realty-type-tile"><svg width="32" height="32" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M240,210H222V96a14,14,0,0,0-14-14H142V32a14,14,0,0,0-21.77-11.64l-80,53.33A14,14,0,0,0,34,85.34V210H16a6,6,0,0,0,0,12H240a6,6,0,0,0,0-12ZM208,94a2,2,0,0,1,2,2V210H142V94ZM46,85.34a2,2,0,0,1,.89-1.66l80-53.34A2,2,0,0,1,130,32V210H46ZM110,112v16a6,6,0,0,1-12,0V112a6,6,0,0,1,12,0Zm-32,0v16a6,6,0,0,1-12,0V112a6,6,0,0,1,12,0Zm0,56v16a6,6,0,0,1-12,0V168a6,6,0,0,1,12,0Zm32,0v16a6,6,0,0,1-12,0V168a6,6,0,0,1,12,0Z"/></svg></span>
+          <h3 class="uxt-h3-sm">Commercial real estate</h3>
+          <p class="uxt-p uxt-p-xs">Space search, deal rooms, and portfolio views for long, complex&nbsp;deals.</p>
+          <p class="uxt-accent uxt-realty-type-for">Occupiers, brokers, and&nbsp;owners</p>
+        </li>
+        <li class="uxt-realty-type">
+          <span class="uxt-realty-type-tile"><svg width="32" height="32" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M230,208a6,6,0,0,1-6,6H32a6,6,0,0,1-6-6V48a6,6,0,0,1,12,0V161.52l53.76-53.76a6,6,0,0,1,8.48,0L128,135.51,185.52,78H160a6,6,0,0,1,0-12h40a6,6,0,0,1,6,6v40a6,6,0,0,1-12,0V86.48l-61.76,61.76a6,6,0,0,1-8.48,0L96,120.49l-58,58V202H224A6,6,0,0,1,230,208Z"/></svg></span>
+          <h3 class="uxt-h3-sm">Real estate investment</h3>
+          <p class="uxt-p uxt-p-xs">Onboarding, due diligence, and returns dashboards that investors can&nbsp;trust.</p>
+          <p class="uxt-accent uxt-realty-type-for">Investors and fund&nbsp;managers</p>
+        </li>
+        <li class="uxt-realty-type">
+          <span class="uxt-realty-type-tile"><svg width="32" height="32" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M176,58H80a6,6,0,0,0-6,6v48a6,6,0,0,0,6,6h96a6,6,0,0,0,6-6V64A6,6,0,0,0,176,58Zm-6,48H86V70h84Zm30-80H56A14,14,0,0,0,42,40V216a14,14,0,0,0,14,14H200a14,14,0,0,0,14-14V40A14,14,0,0,0,200,26Zm2,190a2,2,0,0,1-2,2H56a2,2,0,0,1-2-2V40a2,2,0,0,1,2-2H200a2,2,0,0,1,2,2ZM98,148a10,10,0,1,1-10-10A10,10,0,0,1,98,148Zm40,0a10,10,0,1,1-10-10A10,10,0,0,1,138,148Zm40,0a10,10,0,1,1-10-10A10,10,0,0,1,178,148ZM98,188a10,10,0,1,1-10-10A10,10,0,0,1,98,188Zm40,0a10,10,0,1,1-10-10A10,10,0,0,1,138,188Zm40,0a10,10,0,1,1-10-10A10,10,0,0,1,178,188Z"/></svg></span>
+          <h3 class="uxt-h3-sm">Home buying and mortgage&nbsp;tools</h3>
+          <p class="uxt-p uxt-p-xs">Affordability, pre-approval, offers, and closing, explained one step at a&nbsp;time.</p>
+          <p class="uxt-accent uxt-realty-type-for">First-time buyers and&nbsp;lenders</p>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- ================= 3. WHERE PLATFORMS LEAK (new, PART AA): two lanes, the listing side
+       and the search side, that meet at the deal; each stop names the metric it moves.
        Closes with a Mist CTA band for the audit (LLM.md 13.9) ================= -->
   <div class="uxt-full uxt-section uxt-realty-sides">
     <div class="uxt-container">
       <div class="uxt-heading">
   <p class="uxt-subheading underline-sky-blue">Where platforms leak</p>
   <h2 class="uxt-h2">Every deal needs two&nbsp;yeses</h2>
-  <p class="uxt-p">Agents and customers drop off at different moments. We design for both, and track the metric each stop&nbsp;moves.</p>
+  <p class="uxt-p">Every platform has people who list and people who look. They drop off at different moments, and each moment has a metric we can&nbsp;move.</p>
 </div>
 
       <div class="uxt-realty-map">
-        <div class="uxt-realty-lane is-agent">
+        <div class="uxt-realty-lane is-listing">
           <div class="uxt-realty-lane-head">
-            <h3 class="uxt-h3">Agent side</h3>
-            <p class="uxt-p uxt-p-xs">Agents, brokers, and teams</p>
+            <h3 class="uxt-h3">Listing side</h3>
+            <p class="uxt-p uxt-p-xs">Agents, landlords, and property managers</p>
           </div>
           <ol class="uxt-realty-stops">
             <li class="uxt-realty-stop">
               <span class="uxt-accent">01&nbsp; Join</span>
-              <h4 class="uxt-h3-sm">The pitch skips the money&nbsp;question.</h4>
-              <p class="uxt-p uxt-p-xs">Agents weigh splits, fees, and tools first. Bury them and they&nbsp;leave.</p>
-              <p class="uxt-accent uxt-realty-metric"><svg class="uxt-realty-metric-icon" width="20" height="20" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M220.06,84a102.06,102.06,0,1,1-24.31-32.27l24-24a6,6,0,0,1,8.48,8.49l-96,96a6,6,0,1,1-8.48-8.49l29.39-29.4a42,42,0,1,0,16.78,31.24,6,6,0,1,1,12-.68A54,54,0,1,1,161.7,85.83l25.54-25.55a89.91,89.91,0,1,0,22,28.93A6,6,0,1,1,220.06,84Z"/></svg>Agent sign-up rate</p>
+              <h4 class="uxt-h3-sm">The pitch hides what it&nbsp;costs.</h4>
+              <p class="uxt-p uxt-p-xs">Listers weigh fees, commission, and tools first. Bury them and they go&nbsp;elsewhere.</p>
+              <p class="uxt-accent uxt-realty-metric"><svg class="uxt-realty-metric-icon" width="20" height="20" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M220.06,84a102.06,102.06,0,1,1-24.31-32.27l24-24a6,6,0,0,1,8.48,8.49l-96,96a6,6,0,1,1-8.48-8.49l29.39-29.4a42,42,0,1,0,16.78,31.24,6,6,0,1,1,12-.68A54,54,0,1,1,161.7,85.83l25.54-25.55a89.91,89.91,0,1,0,22,28.93A6,6,0,1,1,220.06,84Z"/></svg>Sign-up rate</p>
               <span class="uxt-realty-node" aria-hidden="true"></span>
             </li>
             <li class="uxt-realty-stop">
-              <span class="uxt-accent">02&nbsp; Set up</span>
-              <h4 class="uxt-h3-sm">Setup stalls before the&nbsp;first&nbsp;listing.</h4>
-              <p class="uxt-p uxt-p-xs">Paperwork comes first and the payoff comes late, so new agents go&nbsp;quiet.</p>
-              <p class="uxt-accent uxt-realty-metric"><svg class="uxt-realty-metric-icon" width="20" height="20" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M220.06,84a102.06,102.06,0,1,1-24.31-32.27l24-24a6,6,0,0,1,8.48,8.49l-96,96a6,6,0,1,1-8.48-8.49l29.39-29.4a42,42,0,1,0,16.78,31.24,6,6,0,1,1,12-.68A54,54,0,1,1,161.7,85.83l25.54-25.55a89.91,89.91,0,1,0,22,28.93A6,6,0,1,1,220.06,84Z"/></svg>Onboarding rate</p>
+              <span class="uxt-accent">02&nbsp; List</span>
+              <h4 class="uxt-h3-sm">The first listing takes too&nbsp;long.</h4>
+              <p class="uxt-p uxt-p-xs">Long forms and photo uploads on a phone stall new accounts before anything goes&nbsp;live.</p>
+              <p class="uxt-accent uxt-realty-metric"><svg class="uxt-realty-metric-icon" width="20" height="20" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M220.06,84a102.06,102.06,0,1,1-24.31-32.27l24-24a6,6,0,0,1,8.48,8.49l-96,96a6,6,0,1,1-8.48-8.49l29.39-29.4a42,42,0,1,0,16.78,31.24,6,6,0,1,1,12-.68A54,54,0,1,1,161.7,85.83l25.54-25.55a89.91,89.91,0,1,0,22,28.93A6,6,0,1,1,220.06,84Z"/></svg>Time to first listing</p>
               <span class="uxt-realty-node" aria-hidden="true"></span>
             </li>
             <li class="uxt-realty-stop">
-              <span class="uxt-accent">03&nbsp; Work</span>
-              <h4 class="uxt-h3-sm">The tools add work to a full&nbsp;day.</h4>
-              <p class="uxt-p uxt-p-xs">Leads, listings, and clients live in different places, and the phone view is an&nbsp;afterthought.</p>
-              <p class="uxt-accent uxt-realty-metric"><svg class="uxt-realty-metric-icon" width="20" height="20" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M220.06,84a102.06,102.06,0,1,1-24.31-32.27l24-24a6,6,0,0,1,8.48,8.49l-96,96a6,6,0,1,1-8.48-8.49l29.39-29.4a42,42,0,1,0,16.78,31.24,6,6,0,1,1,12-.68A54,54,0,1,1,161.7,85.83l25.54-25.55a89.91,89.91,0,1,0,22,28.93A6,6,0,1,1,220.06,84Z"/></svg>Weekly active agents</p>
+              <span class="uxt-accent">03&nbsp; Respond</span>
+              <h4 class="uxt-h3-sm">Leads land where no one is&nbsp;looking.</h4>
+              <p class="uxt-p uxt-p-xs">Inquiries, messages, and tour requests sit in different inboxes, so replies come&nbsp;late.</p>
+              <p class="uxt-accent uxt-realty-metric"><svg class="uxt-realty-metric-icon" width="20" height="20" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M220.06,84a102.06,102.06,0,1,1-24.31-32.27l24-24a6,6,0,0,1,8.48,8.49l-96,96a6,6,0,1,1-8.48-8.49l29.39-29.4a42,42,0,1,0,16.78,31.24,6,6,0,1,1,12-.68A54,54,0,1,1,161.7,85.83l25.54-25.55a89.91,89.91,0,1,0,22,28.93A6,6,0,1,1,220.06,84Z"/></svg>Lead response time</p>
               <span class="uxt-realty-node" aria-hidden="true"></span>
             </li>
           </ol>
@@ -141,10 +193,10 @@ body{margin:0}
           </div>
         </div>
 
-        <div class="uxt-realty-lane is-customer">
+        <div class="uxt-realty-lane is-search">
           <div class="uxt-realty-lane-head">
-            <h3 class="uxt-h3">Customer side</h3>
-            <p class="uxt-p uxt-p-xs">Buyers, sellers, and renters</p>
+            <h3 class="uxt-h3">Search side</h3>
+            <p class="uxt-p uxt-p-xs">Buyers, renters, and&nbsp;investors</p>
           </div>
           <ol class="uxt-realty-stops">
             <li class="uxt-realty-stop">
@@ -158,7 +210,7 @@ body{margin:0}
               <span class="uxt-realty-node" aria-hidden="true"></span>
               <span class="uxt-accent">02&nbsp; Decide</span>
               <h4 class="uxt-h3-sm">Listings raise more questions than they&nbsp;answer.</h4>
-              <p class="uxt-p uxt-p-xs">Missing fees, floor plans, or dates send people back to the&nbsp;portal.</p>
+              <p class="uxt-p uxt-p-xs">Missing fees, floor plans, or move-in dates send people to another&nbsp;site.</p>
               <p class="uxt-accent uxt-realty-metric"><svg class="uxt-realty-metric-icon" width="20" height="20" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M220.06,84a102.06,102.06,0,1,1-24.31-32.27l24-24a6,6,0,0,1,8.48,8.49l-96,96a6,6,0,1,1-8.48-8.49l29.39-29.4a42,42,0,1,0,16.78,31.24,6,6,0,1,1,12-.68A54,54,0,1,1,161.7,85.83l25.54-25.55a89.91,89.91,0,1,0,22,28.93A6,6,0,1,1,220.06,84Z"/></svg>Listing to inquiry</p>
             </li>
             <li class="uxt-realty-stop">
@@ -188,21 +240,108 @@ body{margin:0}
     </div>
   </div>
 
-  <!-- ================= 3. RESULTS ON BOTH SIDES (the outcome cards, Part C; VORO's approved
-       image, a labeled placeholder for AgentSelect; claims note and one closing Primary, PART AA) ================= -->
+  <!-- ================= 4. WHAT WE DO (Deep Navy; the services section, Part C, with copy
+       for real estate platforms; the seven services under the same three buyer questions) ================= -->
+  <div class="uxt-full uxt-section uxt-services">
+    <div class="uxt-container">
+      <div class="uxt-heading">
+  <p class="uxt-subheading underline-sky-blue uxt-white">What we do</p>
+  <h2 class="uxt-h2 uxt-white">Services built for real estate&nbsp;platforms</h2>
+</div>
+
+      <div class="uxt-service-groups">
+        <div class="uxt-service-row">
+          <p class="uxt-h3 uxt-white uxt-service-question">Not sure what's wrong?</p>
+          <div class="uxt-service-stack">
+            <div class="uxt-service-card">
+              <h3 class="uxt-h3 uxt-white">UX audit</h3>
+              <p class="uxt-p uxt-white">Find where searches, listings, and inquiries lose people, before you redesign.</p>
+              <a href="#" class="uxt-button uxt-button-subtle">
+  <span class="uxt-button-label">Learn More</span>
+  <span class="uxt-button-circle">
+    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </span>
+</a>
+            </div>
+            <div class="uxt-service-card">
+              <h3 class="uxt-h3 uxt-white">UX strategy workshop</h3>
+              <p class="uxt-p uxt-white">A working session with your product, growth, and sales leads that ends in a prioritized roadmap tied to your growth metrics.</p>
+              <a href="#book-call" class="uxt-button uxt-button-subtle">
+  <span class="uxt-button-label">Book a Discovery Call</span>
+  <span class="uxt-button-circle">
+    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </span>
+</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="uxt-service-row">
+          <p class="uxt-h3 uxt-white uxt-service-question">Ready to build?</p>
+          <div class="uxt-service-stack">
+            <div class="uxt-service-card">
+              <h3 class="uxt-h3 uxt-white">Product and app design</h3>
+              <p class="uxt-p uxt-white">Search, listing pages, tenant and agent portals, and the dashboards people use every day.</p>
+            </div>
+            <div class="uxt-service-card">
+              <h3 class="uxt-h3 uxt-white">Web and marketing design</h3>
+              <p class="uxt-p uxt-white">Websites that explain your platform to both sides and turn visits into sign-ups and inquiries, built in Webflow or WordPress.</p>
+            </div>
+            <div class="uxt-service-card">
+              <h3 class="uxt-h3 uxt-white">AI design for B2B products</h3>
+              <p class="uxt-p uxt-white">Search assistants, valuation tools, and lead routing that show their reasoning and keep a person in control.</p>
+              <a href="#" class="uxt-button uxt-button-subtle">
+  <span class="uxt-button-label">Learn More</span>
+  <span class="uxt-button-circle">
+    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </span>
+</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="uxt-service-row">
+          <p class="uxt-h3 uxt-white uxt-service-question">Want it to perform and scale?</p>
+          <div class="uxt-service-stack">
+            <div class="uxt-service-card">
+              <h3 class="uxt-h3 uxt-white">Conversion optimization</h3>
+              <p class="uxt-p uxt-white">Sign-up, listing, inquiry, and application funnels, tested and measured.</p>
+              <a href="#" class="uxt-button uxt-button-subtle">
+  <span class="uxt-button-label">Learn More</span>
+  <span class="uxt-button-circle">
+    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </span>
+</a>
+            </div>
+            <div class="uxt-service-card">
+              <h3 class="uxt-h3 uxt-white">Design systems</h3>
+              <p class="uxt-p uxt-white">One system for every product, market, and team shipping your platform.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= 5. SUCCESS STORIES (the outcome cards, Part C; VORO's approved image,
+       a labeled placeholder for AgentSelect; claims note and one closing Primary, PART AA) ================= -->
   <div class="uxt-full uxt-section">
     <div class="uxt-container">
       <div class="uxt-heading">
-  <p class="uxt-subheading underline-sky-blue">Measured results</p>
-  <h2 class="uxt-h2">Results on both sides of the&nbsp;market</h2>
-  <p class="uxt-p">One platform needed more agents, the other more homeowners reaching&nbsp;out.</p>
+  <p class="uxt-subheading underline-sky-blue">Success stories</p>
+  <h2 class="uxt-h2">How we've helped real estate&nbsp;platforms</h2>
+  <p class="uxt-p">Recent work for a PropTech brokerage and an agent matching&nbsp;platform.</p>
 </div>
 
       <div class="uxt-case-grid">
         <div class="uxt-case-card uxt-case-purple">
           <div class="uxt-case-top">
             <img class="uxt-case-logo" src="https://new.ux.team/wp-content/uploads/2026/10/voro-homepage.svg" alt="VORO">
-            <span class="uxt-accent">PropTech &nbsp;·&nbsp; Agent side</span>
+            <span class="uxt-accent">PropTech &nbsp;·&nbsp; Brokerage platform</span>
           </div>
           <h3 class="uxt-h3 uxt-case-title">Redesigned the website and app for independent agents. Sign-ups and onboarding both&nbsp;rose.</h3>
           <div class="uxt-case-visual">
@@ -224,7 +363,7 @@ body{margin:0}
         <div class="uxt-case-card uxt-case-green">
           <div class="uxt-case-top">
             <span class="uxt-accent uxt-realty-logo-slot">[Logo: AgentSelect]</span>
-            <span class="uxt-accent">Real estate &nbsp;·&nbsp; Customer side</span>
+            <span class="uxt-accent">Real estate &nbsp;·&nbsp; Agent matching</span>
           </div>
           <h3 class="uxt-h3 uxt-case-title">Restructured the website that matches homeowners with agents. More paid visits became&nbsp;leads.</h3>
           <div class="uxt-case-visual">
@@ -251,8 +390,8 @@ body{margin:0}
       <p class="uxt-p uxt-p-xs uxt-realty-note">VORO: agent sign-ups rose from 4.0% to 5.4% and onboarding from 21% to 30.7% in a 4-week A/B test of the new homepage, with about 600K visitors per variant. AgentSelect: lead generation and conversion measured after&nbsp;launch.</p>
 
       <div class="uxt-realty-center">
-        <a href="#book-call" class="uxt-button uxt-button-primary">
-  <span class="uxt-button-label">Book a Discovery Call</span>
+        <a href="#" class="uxt-button uxt-button-primary">
+  <span class="uxt-button-label">Read All Success Stories</span>
   <span class="uxt-button-circle">
     <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
     <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -262,7 +401,7 @@ body{margin:0}
     </div>
   </div>
 
-  <!-- ================= 4. IN THEIR WORDS (new, PART AA): the AgentSelect quote, then three
+  <!-- ================= 6. IN THEIR WORDS (new, PART AA): the AgentSelect quote, then three
        safe numbers on hairlines ================= -->
   <div class="uxt-full uxt-section">
     <div class="uxt-container">
@@ -292,94 +431,7 @@ body{margin:0}
     </div>
   </div>
 
-  <!-- ================= 5. WHAT WE DO (Deep Navy; the services section, Part C, with copy
-       for real estate platforms; the seven services under the same three buyer questions) ================= -->
-  <div class="uxt-full uxt-section uxt-services">
-    <div class="uxt-container">
-      <div class="uxt-heading">
-  <p class="uxt-subheading underline-sky-blue uxt-white">What we do</p>
-  <h2 class="uxt-h2 uxt-white">Services built for real estate&nbsp;platforms</h2>
-</div>
-
-      <div class="uxt-service-groups">
-        <div class="uxt-service-row">
-          <p class="uxt-h3 uxt-white uxt-service-question">Not sure what's wrong?</p>
-          <div class="uxt-service-stack">
-            <div class="uxt-service-card">
-              <h3 class="uxt-h3 uxt-white">UX audit</h3>
-              <p class="uxt-p uxt-white">Find where agents drop off and where listings stop turning into leads, before you redesign.</p>
-              <a href="#" class="uxt-button uxt-button-subtle">
-  <span class="uxt-button-label">Learn More</span>
-  <span class="uxt-button-circle">
-    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-  </span>
-</a>
-            </div>
-            <div class="uxt-service-card">
-              <h3 class="uxt-h3 uxt-white">UX strategy workshop</h3>
-              <p class="uxt-p uxt-white">A working session with your product, growth, and brokerage leads that ends in a prioritized roadmap tied to your growth metrics.</p>
-              <a href="#book-call" class="uxt-button uxt-button-subtle">
-  <span class="uxt-button-label">Book a Discovery Call</span>
-  <span class="uxt-button-circle">
-    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-  </span>
-</a>
-            </div>
-          </div>
-        </div>
-
-        <div class="uxt-service-row">
-          <p class="uxt-h3 uxt-white uxt-service-question">Ready to build?</p>
-          <div class="uxt-service-stack">
-            <div class="uxt-service-card">
-              <h3 class="uxt-h3 uxt-white">Product and app design</h3>
-              <p class="uxt-p uxt-white">Agent dashboards, onboarding, and the search and listing flows people use every day.</p>
-            </div>
-            <div class="uxt-service-card">
-              <h3 class="uxt-h3 uxt-white">Web and marketing design</h3>
-              <p class="uxt-p uxt-white">Websites that win agents and turn visits into inquiries, built in Webflow or WordPress.</p>
-            </div>
-            <div class="uxt-service-card">
-              <h3 class="uxt-h3 uxt-white">AI design for B2B products</h3>
-              <p class="uxt-p uxt-white">Search assistants, listing tools, and lead routing that show their reasoning and keep an agent in control.</p>
-              <a href="#" class="uxt-button uxt-button-subtle">
-  <span class="uxt-button-label">Learn More</span>
-  <span class="uxt-button-circle">
-    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-  </span>
-</a>
-            </div>
-          </div>
-        </div>
-
-        <div class="uxt-service-row">
-          <p class="uxt-h3 uxt-white uxt-service-question">Want it to perform and scale?</p>
-          <div class="uxt-service-stack">
-            <div class="uxt-service-card">
-              <h3 class="uxt-h3 uxt-white">Conversion optimization</h3>
-              <p class="uxt-p uxt-white">Agent sign-up, inquiry, and lead funnels, tested and measured.</p>
-              <a href="#" class="uxt-button uxt-button-subtle">
-  <span class="uxt-button-label">Learn More</span>
-  <span class="uxt-button-circle">
-    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-  </span>
-</a>
-            </div>
-            <div class="uxt-service-card">
-              <h3 class="uxt-h3 uxt-white">Design systems</h3>
-              <p class="uxt-p uxt-white">One system for your website, your apps, and every market you list in.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- ================= 6. HOW WE WORK (the approved process section, unchanged) ================= -->
+  <!-- ================= 7. HOW WE WORK (the approved process section, unchanged) ================= -->
   <!-- ================= 6. HOW WE WORK ================= -->
   <div class="uxt-full uxt-section uxt-process">
     <div class="uxt-container">
@@ -423,7 +475,7 @@ body{margin:0}
     </div>
   </div>
 
-  <!-- ================= 7. WHY UXTEAM (the page's Warm Glow band; six reasons on hairlines,
+  <!-- ================= 8. WHY UXTEAM (the page's Warm Glow band; six reasons on hairlines,
        Phosphor Light icons, PART AA) ================= -->
   <div class="uxt-full uxt-section uxt-realty-why">
     <div class="uxt-container">
@@ -434,14 +486,14 @@ body{margin:0}
 
       <div class="uxt-realty-reasons">
         <div class="uxt-realty-reason">
-          <svg class="uxt-realty-reason-icon" width="32" height="32" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M212.24,171.76a6,6,0,0,1,0,8.48l-32,32a6,6,0,0,1-8.48-8.48L193.51,182H48a6,6,0,0,1,0-12H193.51l-21.75-21.76a6,6,0,0,1,8.48-8.48ZM75.76,116.24a6,6,0,0,0,8.48-8.48L62.49,86H208a6,6,0,0,0,0-12H62.49L84.24,52.24a6,6,0,0,0-8.48-8.48l-32,32a6,6,0,0,0,0,8.48Z"/></svg>
-          <h3 class="uxt-h3-sm">We've worked both sides</h3>
-          <p class="uxt-p uxt-p-xs">A brokerage winning agents and a platform winning homeowners, each with a measured&nbsp;result.</p>
+          <svg class="uxt-realty-reason-icon" width="32" height="32" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M240,210H222V131.17l5.76,5.76a6,6,0,0,0,8.48-8.49L137.9,30.09a14,14,0,0,0-19.8,0L19.76,128.44a6,6,0,0,0,8.48,8.49L34,131.17V210H16a6,6,0,0,0,0,12H240a6,6,0,0,0,0-12ZM46,119.17l80.58-80.59a2,2,0,0,1,2.84,0L210,119.17V210H158V152a6,6,0,0,0-6-6H104a6,6,0,0,0-6,6v58H46ZM146,210H110V158h36Z"/></svg>
+          <h3 class="uxt-h3-sm">We design for both sides</h3>
+          <p class="uxt-p uxt-p-xs">The people who list and the people who look are both in the brief from the first&nbsp;day.</p>
         </div>
         <div class="uxt-realty-reason">
           <svg class="uxt-realty-reason-icon" width="32" height="32" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M220.06,84a102.06,102.06,0,1,1-24.31-32.27l24-24a6,6,0,0,1,8.48,8.49l-96,96a6,6,0,1,1-8.48-8.49l29.39-29.4a42,42,0,1,0,16.78,31.24,6,6,0,1,1,12-.68A54,54,0,1,1,161.7,85.83l25.54-25.55a89.91,89.91,0,1,0,22,28.93A6,6,0,1,1,220.06,84Z"/></svg>
           <h3 class="uxt-h3-sm">We start with your numbers</h3>
-          <p class="uxt-p uxt-p-xs">We agree one metric up front, like agent sign-ups or cost per lead, and report against&nbsp;it.</p>
+          <p class="uxt-p uxt-p-xs">We agree one metric up front, like sign-ups, inquiries, or cost per lead, and report against&nbsp;it.</p>
         </div>
         <div class="uxt-realty-reason">
           <svg class="uxt-realty-reason-icon" width="32" height="32" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M221.68,106.08a6,6,0,0,0-4.92,6.91A91.66,91.66,0,0,1,218,128a89.65,89.65,0,0,1-24.49,61.64,77.53,77.53,0,0,0-40-31.38,46,46,0,1,0-51,0,77.53,77.53,0,0,0-40,31.38A89.95,89.95,0,0,1,128,38a91.57,91.57,0,0,1,15,1.24,6,6,0,1,0,2-11.83,101.9,101.9,0,1,0,83.6,83.6A6,6,0,0,0,221.68,106.08ZM94,120a34,34,0,1,1,34,34A34,34,0,0,1,94,120ZM71.44,198a66,66,0,0,1,113.12,0,89.8,89.8,0,0,1-113.12,0ZM236.24,44.24l-32,32a6,6,0,0,1-8.48,0l-16-16a6,6,0,0,1,8.48-8.48L200,63.51l27.76-27.75a6,6,0,0,1,8.48,8.48Z"/></svg>
@@ -467,7 +519,7 @@ body{margin:0}
     </div>
   </div>
 
-  <!-- ================= 8. FAQ (Part C; approved heading and groups, answers for real estate) ================= -->
+  <!-- ================= 9. FAQ (Part C; approved heading and groups, answers for real estate) ================= -->
   <div class="uxt-full uxt-section uxt-faq">
     <div class="uxt-container">
       <div class="uxt-heading">
@@ -480,12 +532,12 @@ body{margin:0}
           <span class="uxt-accent uxt-accent-strong">Our approach</span>
           <div class="uxt-faq-list">
             <div class="uxt-faq-item">
-  <button type="button" class="uxt-faq-question" aria-controls="uxt-faq-answer-1" aria-expanded="false"><h3 class="uxt-h3-sm">Which real estate platforms do you work with?</h3><span class="uxt-faq-icon"></span></button>
-  <div class="uxt-faq-panel" id="uxt-faq-answer-1" inert><div class="uxt-faq-panel-inner"><p class="uxt-p uxt-p-sm">Our real estate work includes VORO, a cloud brokerage for independent agents, and AgentSelect, which matches homeowners with agents. The same approach fits listing portals, agent tools, and rental platforms.</p></div></div>
+  <button type="button" class="uxt-faq-question" aria-controls="uxt-faq-answer-1" aria-expanded="false"><h3 class="uxt-h3-sm">What kinds of real estate platforms do you work with?</h3><span class="uxt-faq-icon"></span></button>
+  <div class="uxt-faq-panel" id="uxt-faq-answer-1" inert><div class="uxt-faq-panel-inner"><p class="uxt-p uxt-p-sm">Property portals and marketplaces, brokerage and agent platforms, rental and property management, commercial real estate, investment platforms, and home buying tools. Recent work includes a PropTech brokerage and a platform that matches homeowners with agents.</p></div></div>
 </div>
             <div class="uxt-faq-item">
-  <button type="button" class="uxt-faq-question" aria-controls="uxt-faq-answer-2" aria-expanded="false"><h3 class="uxt-h3-sm">Can you design for agents and customers at once?</h3><span class="uxt-faq-icon"></span></button>
-  <div class="uxt-faq-panel" id="uxt-faq-answer-2" inert><div class="uxt-faq-panel-inner"><p class="uxt-p uxt-p-sm">Yes, and we usually do. A platform needs both sides to move, so we map both journeys first and agree which metric matters most.</p></div></div>
+  <button type="button" class="uxt-faq-question" aria-controls="uxt-faq-answer-2" aria-expanded="false"><h3 class="uxt-h3-sm">Can you design for both sides of a platform at once?</h3><span class="uxt-faq-icon"></span></button>
+  <div class="uxt-faq-panel" id="uxt-faq-answer-2" inert><div class="uxt-faq-panel-inner"><p class="uxt-p uxt-p-sm">Yes, and we usually do. A listing needs someone to post it and someone to act on it, so we map both journeys first and agree which metric matters most.</p></div></div>
 </div>
             <div class="uxt-faq-item">
   <button type="button" class="uxt-faq-question" aria-controls="uxt-faq-answer-3" aria-expanded="false"><h3 class="uxt-h3-sm">Do you use AI?</h3><span class="uxt-faq-icon"></span></button>
@@ -493,7 +545,7 @@ body{margin:0}
 </div>
             <div class="uxt-faq-item">
   <button type="button" class="uxt-faq-question" aria-controls="uxt-faq-answer-4" aria-expanded="false"><h3 class="uxt-h3-sm">Do you guarantee results?</h3><span class="uxt-faq-icon"></span></button>
-  <div class="uxt-faq-panel" id="uxt-faq-answer-4" inert><div class="uxt-faq-panel-inner"><p class="uxt-p uxt-p-sm">No. We agree one metric at the start, such as agent sign-ups or leads, then design toward it and report against it honestly.</p></div></div>
+  <div class="uxt-faq-panel" id="uxt-faq-answer-4" inert><div class="uxt-faq-panel-inner"><p class="uxt-p uxt-p-sm">No. We agree one metric at the start, such as sign-ups, inquiries, or leads, then design toward it and report against it honestly.</p></div></div>
 </div>
           </div>
         </div>
