@@ -1,0 +1,101 @@
+<!--
+  SECTION: Where platforms leak, a two-sided journey (new on the Real estate platforms industry page,
+  src/pages/industry-real-estate.html).
+  Use: for a market with two sides that must both act (agents and customers,
+  hosts and guests). Change the lane names, the three stops in each lane,
+  their metrics and the CTA band. Keep three stops per lane.
+  Keep every class and the structure as they are. Classes: docs/CLASS-REGISTRY.md.
+  Scope: PART AA (src/css/parts/part-aa-realty.css), only inside
+  <div class="uxt-home uxt-realty">. When a second page uses it, move its
+  rules to a shared scope first (docs/CSS-GUIDE.md 5.4).
+  Desktop: two lanes on dashed paths that meet at one G4 node. Below 1000px
+  each lane is a vertical timeline and the node sits between them.
+-->
+  <!-- ================= 2. WHERE PLATFORMS LEAK (new, PART AA): two lanes, agents and
+       customers, that meet at the deal; each stop names the metric it moves.
+       Closes with a Mist CTA band for the audit (LLM.md 13.9) ================= -->
+  <div class="uxt-full uxt-section uxt-realty-sides">
+    <div class="uxt-container">
+      <!-- @include partials/elements/heading-intro.html sub="Where platforms leak" title="Every deal needs two&nbsp;yeses" intro="Agents and customers drop off at different moments. We design for both, and track the metric each stop&nbsp;moves." -->
+
+      <div class="uxt-realty-map">
+        <div class="uxt-realty-lane is-agent">
+          <div class="uxt-realty-lane-head">
+            <h3 class="uxt-h3">Agent side</h3>
+            <p class="uxt-p uxt-p-xs">Agents, brokers, and teams</p>
+          </div>
+          <ol class="uxt-realty-stops">
+            <li class="uxt-realty-stop">
+              <span class="uxt-accent">01&nbsp; Join</span>
+              <h4 class="uxt-h3-sm">The pitch skips the money&nbsp;question.</h4>
+              <p class="uxt-p uxt-p-xs">Agents weigh splits, fees, and tools first. Bury them and they&nbsp;leave.</p>
+              <p class="uxt-accent uxt-realty-metric"><!-- @icon target size="20" class="uxt-realty-metric-icon" -->Agent sign-up rate</p>
+              <span class="uxt-realty-node" aria-hidden="true"></span>
+            </li>
+            <li class="uxt-realty-stop">
+              <span class="uxt-accent">02&nbsp; Set up</span>
+              <h4 class="uxt-h3-sm">Setup stalls before the&nbsp;first&nbsp;listing.</h4>
+              <p class="uxt-p uxt-p-xs">Paperwork comes first and the payoff comes late, so new agents go&nbsp;quiet.</p>
+              <p class="uxt-accent uxt-realty-metric"><!-- @icon target size="20" class="uxt-realty-metric-icon" -->Onboarding rate</p>
+              <span class="uxt-realty-node" aria-hidden="true"></span>
+            </li>
+            <li class="uxt-realty-stop">
+              <span class="uxt-accent">03&nbsp; Work</span>
+              <h4 class="uxt-h3-sm">The tools add work to a full&nbsp;day.</h4>
+              <p class="uxt-p uxt-p-xs">Leads, listings, and clients live in different places, and the phone view is an&nbsp;afterthought.</p>
+              <p class="uxt-accent uxt-realty-metric"><!-- @icon target size="20" class="uxt-realty-metric-icon" -->Weekly active agents</p>
+              <span class="uxt-realty-node" aria-hidden="true"></span>
+            </li>
+          </ol>
+        </div>
+
+        <div class="uxt-realty-deal">
+          <svg class="uxt-realty-deal-lines" width="200" height="110" viewBox="0 0 200 110" fill="none" aria-hidden="true"><path d="M0 0C46 0 34 55 68 55M0 110C46 110 34 55 68 55" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 4"/></svg>
+          <span class="uxt-realty-deal-node"><!-- @icon handshake size="32" --></span>
+          <div class="uxt-realty-deal-text">
+            <p class="uxt-h3-sm">The deal</p>
+            <p class="uxt-p uxt-p-xs">Both sides say&nbsp;yes.</p>
+          </div>
+        </div>
+
+        <div class="uxt-realty-lane is-customer">
+          <div class="uxt-realty-lane-head">
+            <h3 class="uxt-h3">Customer side</h3>
+            <p class="uxt-p uxt-p-xs">Buyers, sellers, and renters</p>
+          </div>
+          <ol class="uxt-realty-stops">
+            <li class="uxt-realty-stop">
+              <span class="uxt-realty-node" aria-hidden="true"></span>
+              <span class="uxt-accent">01&nbsp; Search</span>
+              <h4 class="uxt-h3-sm">The filters don't match how people&nbsp;choose.</h4>
+              <p class="uxt-p uxt-p-xs">People shop by budget, commute, and schools, not only by beds and&nbsp;baths.</p>
+              <p class="uxt-accent uxt-realty-metric"><!-- @icon target size="20" class="uxt-realty-metric-icon" -->Search to listing view</p>
+            </li>
+            <li class="uxt-realty-stop">
+              <span class="uxt-realty-node" aria-hidden="true"></span>
+              <span class="uxt-accent">02&nbsp; Decide</span>
+              <h4 class="uxt-h3-sm">Listings raise more questions than they&nbsp;answer.</h4>
+              <p class="uxt-p uxt-p-xs">Missing fees, floor plans, or dates send people back to the&nbsp;portal.</p>
+              <p class="uxt-accent uxt-realty-metric"><!-- @icon target size="20" class="uxt-realty-metric-icon" -->Listing to inquiry</p>
+            </li>
+            <li class="uxt-realty-stop">
+              <span class="uxt-realty-node" aria-hidden="true"></span>
+              <span class="uxt-accent">03&nbsp; Reach out</span>
+              <h4 class="uxt-h3-sm">The contact form feels like a&nbsp;trap.</h4>
+              <p class="uxt-p uxt-p-xs">People fear a flood of calls, so they never press&nbsp;send.</p>
+              <p class="uxt-accent uxt-realty-metric"><!-- @icon target size="20" class="uxt-realty-metric-icon" -->Cost per lead</p>
+            </li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="uxt-realty-band">
+        <div class="uxt-realty-band-text">
+          <h3 class="uxt-h3">Not sure which side is&nbsp;leaking?</h3>
+          <p class="uxt-p uxt-p-sm">A UX audit shows you where, in a prioritized report about 3 days after analytics&nbsp;access.</p>
+        </div>
+        <!-- @include partials/elements/button.html type="primary" label="Start with an Audit" href="#" -->
+      </div>
+    </div>
+  </div>
+

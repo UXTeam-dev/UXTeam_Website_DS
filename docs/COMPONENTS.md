@@ -40,8 +40,11 @@ Icons: `<!-- @icon name size="32" class="uxt-…" -->` inlines a Phosphor Light 
 | `faq.html` | FAQ, two columns | `.uxt-home` | `uxt-faq-col`, `uxt-faq-item` (use `elements/faq-item.html`) |
 | `capabilities.html` | Sticky tabs + stacked capability cards | `.uxt-wwd` only | `uxt-cap-tab`, `uxt-cap-card`. Needs `capabilities-script.html` once at the end of the page |
 | `why.html` | Why choose UXTeam, four icon columns | `.uxt-wwd` only | `uxt-why-item`, `uxt-why-icon` |
+| `two-sided-journey.html` | Where platforms leak: two lanes of three stops (agents, customers) meeting at one deal node, then a Mist CTA band | `.uxt-realty` only (PART AA) | `uxt-realty-map`, `uxt-realty-lane` + `is-agent` or `is-customer`, `uxt-realty-stop`, `uxt-realty-deal` |
+| `client-quote-numbers.html` | One client quote in Besley Italic, then three numbers on hairlines | `.uxt-realty` only (PART AA) | `uxt-realty-quote`, `uxt-realty-numbers`, `uxt-realty-number-value` |
+| `reasons-grid.html` | Why UXTeam on the Warm Glow band: six reasons with icons, 3 by 2 on hairlines | `.uxt-realty` only (PART AA) | `uxt-realty-reasons`, `uxt-realty-reason`, `uxt-realty-reason-icon` |
 
-A section that works only inside `.uxt-wwd` or `.uxt-about` is used on another page only after its styles move to a shared PART (CSS-GUIDE 5.4).
+A section that works only inside `.uxt-wwd`, `.uxt-about` or `.uxt-realty` is used on another page only after its styles move to a shared PART (CSS-GUIDE 5.4).
 
 ## Global (`src/global/`)
 

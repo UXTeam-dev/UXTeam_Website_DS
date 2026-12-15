@@ -2,6 +2,15 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.1.14 · 15 Dec 2026
+
+New page: Real estate platforms industry page (`src/pages/industry-real-estate.html`), built in code from the system with the FinTech and insurance frame (Figma 3548:7104) as a reference only. Strategy, structure and copy: `docs/content/industry-real-estate.md`.
+- Story: answer (hero) → tension (two sides of the deal) → proof (VORO, AgentSelect, the client quote) → how (services, process) → why us → objections (FAQ) → the global booking card.
+- Reused as they are: hero and logo strip, outcome cards, services band (copy for real estate), process, FAQ (approved heading and groups).
+- New sections, each a partial: `two-sided-journey.html` (agents and customers as two lanes that meet at the deal, with the metric each stop moves, and a Mist CTA band), `client-quote-numbers.html` and `reasons-grid.html` (the page's Warm Glow band).
+- New CSS: PART AA (`src/css/parts/part-aa-realty.css`), scoped to `.uxt-realty`, imported in `uxteam-site-additions.css`. AA because S to Z are taken on main or on other branches.
+- Handover for the developers: add PART AA to the stylesheet and paste the page body into one Raw HTML element. Placeholders and links to fill are in `docs/OPEN-ITEMS.md`.
+
 ## 2.1.13 · 7 Dec 2026
 
 Careers hero photo strip: the photos no longer use `loading="lazy"` (now `decoding="async"`). In the moving strip the browser did not always notice a lazy photo coming into view, so the last photo showed as a blank grey box. The strip is in the hero, so loading it straight away is also right for speed.

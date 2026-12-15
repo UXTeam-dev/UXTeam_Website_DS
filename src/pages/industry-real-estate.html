@@ -1,0 +1,339 @@
+<!-- ============================================================
+     UXTEAM: REAL ESTATE PLATFORMS INDUSTRY PAGE  (no Figma frame yet;
+     built in code from the system, with the FinTech and insurance frame,
+     Figma 3548:7104, as a reference only)
+     Paste into one Salient "Raw HTML" element (page body only).
+     Header, "Book a Discovery Call" and footer come from the global
+     sections, so they are not in this file.
+     CSS: uxteam-site.css (homepage Part C for the hero, logo strip,
+     outcome cards, services band, process and FAQ) + PART AA
+     (src/css/parts/part-aa-realty.css).
+     Content strategy and copy notes: docs/content/industry-real-estate.md.
+     Story: answer (hero) -> tension (two sides of the deal) -> proof
+     (VORO, AgentSelect, the client quote) -> how (services, process)
+     -> why us -> objections (FAQ) -> ask (global booking card).
+     Placeholders (docs/OPEN-ITEMS.md): the AgentSelect logo and website
+     image in its outcome card, and the links on Read Case, Learn More
+     and Start with an Audit (#).
+     No script: the FAQ toggle is the site wide script.
+     ============================================================ -->
+<div class="uxt-home uxt-realty">
+
+  <!-- ================= 1. HERO (the homepage hero, Part C; inner page H1 at 64, PART AA) ================= -->
+  <div class="uxt-full uxt-section uxt-hero">
+    <div class="uxt-container">
+      <div class="uxt-hero-content">
+        <p class="uxt-subheading underline-sky-blue uxt-white">Real estate platforms</p>
+        <h1 class="uxt-h1 uxt-white">We design for both sides<br> of the deal</h1>
+        <p class="uxt-p uxt-p-lg uxt-white">Product, web, and app design for real estate platforms, starting with where agents drop off and where buyers, sellers, and renters stop short of reaching&nbsp;out.</p>
+        <!-- @include partials/elements/button.html type="primary" mod="uxt-button-dark" label="Book a Discovery Call" href="#book-call" -->
+      </div>
+    </div>
+    <!-- @include partials/sections/logos.html -->
+  </div>
+
+  <!-- ================= 2. WHERE PLATFORMS LEAK (new, PART AA): two lanes, agents and
+       customers, that meet at the deal; each stop names the metric it moves.
+       Closes with a Mist CTA band for the audit (LLM.md 13.9) ================= -->
+  <div class="uxt-full uxt-section uxt-realty-sides">
+    <div class="uxt-container">
+      <!-- @include partials/elements/heading-intro.html sub="Where platforms leak" title="Every deal needs two&nbsp;yeses" intro="Agents and customers drop off at different moments. We design for both, and track the metric each stop&nbsp;moves." -->
+
+      <div class="uxt-realty-map">
+        <div class="uxt-realty-lane is-agent">
+          <div class="uxt-realty-lane-head">
+            <h3 class="uxt-h3">Agent side</h3>
+            <p class="uxt-p uxt-p-xs">Agents, brokers, and teams</p>
+          </div>
+          <ol class="uxt-realty-stops">
+            <li class="uxt-realty-stop">
+              <span class="uxt-accent">01&nbsp; Join</span>
+              <h4 class="uxt-h3-sm">The pitch skips the money&nbsp;question.</h4>
+              <p class="uxt-p uxt-p-xs">Agents weigh splits, fees, and tools first. Bury them and they&nbsp;leave.</p>
+              <p class="uxt-accent uxt-realty-metric"><!-- @icon target size="20" class="uxt-realty-metric-icon" -->Agent sign-up rate</p>
+              <span class="uxt-realty-node" aria-hidden="true"></span>
+            </li>
+            <li class="uxt-realty-stop">
+              <span class="uxt-accent">02&nbsp; Set up</span>
+              <h4 class="uxt-h3-sm">Setup stalls before the&nbsp;first&nbsp;listing.</h4>
+              <p class="uxt-p uxt-p-xs">Paperwork comes first and the payoff comes late, so new agents go&nbsp;quiet.</p>
+              <p class="uxt-accent uxt-realty-metric"><!-- @icon target size="20" class="uxt-realty-metric-icon" -->Onboarding rate</p>
+              <span class="uxt-realty-node" aria-hidden="true"></span>
+            </li>
+            <li class="uxt-realty-stop">
+              <span class="uxt-accent">03&nbsp; Work</span>
+              <h4 class="uxt-h3-sm">The tools add work to a full&nbsp;day.</h4>
+              <p class="uxt-p uxt-p-xs">Leads, listings, and clients live in different places, and the phone view is an&nbsp;afterthought.</p>
+              <p class="uxt-accent uxt-realty-metric"><!-- @icon target size="20" class="uxt-realty-metric-icon" -->Weekly active agents</p>
+              <span class="uxt-realty-node" aria-hidden="true"></span>
+            </li>
+          </ol>
+        </div>
+
+        <div class="uxt-realty-deal">
+          <svg class="uxt-realty-deal-lines" width="200" height="110" viewBox="0 0 200 110" fill="none" aria-hidden="true"><path d="M0 0C46 0 34 55 68 55M0 110C46 110 34 55 68 55" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 4"/></svg>
+          <span class="uxt-realty-deal-node"><!-- @icon handshake size="32" --></span>
+          <div class="uxt-realty-deal-text">
+            <p class="uxt-h3-sm">The deal</p>
+            <p class="uxt-p uxt-p-xs">Both sides say&nbsp;yes.</p>
+          </div>
+        </div>
+
+        <div class="uxt-realty-lane is-customer">
+          <div class="uxt-realty-lane-head">
+            <h3 class="uxt-h3">Customer side</h3>
+            <p class="uxt-p uxt-p-xs">Buyers, sellers, and renters</p>
+          </div>
+          <ol class="uxt-realty-stops">
+            <li class="uxt-realty-stop">
+              <span class="uxt-realty-node" aria-hidden="true"></span>
+              <span class="uxt-accent">01&nbsp; Search</span>
+              <h4 class="uxt-h3-sm">The filters don't match how people&nbsp;choose.</h4>
+              <p class="uxt-p uxt-p-xs">People shop by budget, commute, and schools, not only by beds and&nbsp;baths.</p>
+              <p class="uxt-accent uxt-realty-metric"><!-- @icon target size="20" class="uxt-realty-metric-icon" -->Search to listing view</p>
+            </li>
+            <li class="uxt-realty-stop">
+              <span class="uxt-realty-node" aria-hidden="true"></span>
+              <span class="uxt-accent">02&nbsp; Decide</span>
+              <h4 class="uxt-h3-sm">Listings raise more questions than they&nbsp;answer.</h4>
+              <p class="uxt-p uxt-p-xs">Missing fees, floor plans, or dates send people back to the&nbsp;portal.</p>
+              <p class="uxt-accent uxt-realty-metric"><!-- @icon target size="20" class="uxt-realty-metric-icon" -->Listing to inquiry</p>
+            </li>
+            <li class="uxt-realty-stop">
+              <span class="uxt-realty-node" aria-hidden="true"></span>
+              <span class="uxt-accent">03&nbsp; Reach out</span>
+              <h4 class="uxt-h3-sm">The contact form feels like a&nbsp;trap.</h4>
+              <p class="uxt-p uxt-p-xs">People fear a flood of calls, so they never press&nbsp;send.</p>
+              <p class="uxt-accent uxt-realty-metric"><!-- @icon target size="20" class="uxt-realty-metric-icon" -->Cost per lead</p>
+            </li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="uxt-realty-band">
+        <div class="uxt-realty-band-text">
+          <h3 class="uxt-h3">Not sure which side is&nbsp;leaking?</h3>
+          <p class="uxt-p uxt-p-sm">A UX audit shows you where, in a prioritized report about 3 days after analytics&nbsp;access.</p>
+        </div>
+        <!-- @include partials/elements/button.html type="primary" label="Start with an Audit" href="#" -->
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= 3. RESULTS ON BOTH SIDES (the outcome cards, Part C; VORO's approved
+       image, a labeled placeholder for AgentSelect; claims note and one closing Primary, PART AA) ================= -->
+  <div class="uxt-full uxt-section">
+    <div class="uxt-container">
+      <!-- @include partials/elements/heading-intro.html sub="Measured results" title="Results on both sides of the&nbsp;market" intro="One platform needed more agents, the other more homeowners reaching&nbsp;out." -->
+
+      <div class="uxt-case-grid">
+        <div class="uxt-case-card uxt-case-purple">
+          <div class="uxt-case-top">
+            <img class="uxt-case-logo" src="/wp-content/uploads/2026/10/voro-homepage.svg" alt="VORO">
+            <span class="uxt-accent">PropTech &nbsp;·&nbsp; Agent side</span>
+          </div>
+          <h3 class="uxt-h3 uxt-case-title">Redesigned the website and app for independent agents. Sign-ups and onboarding both&nbsp;rose.</h3>
+          <div class="uxt-case-visual">
+            <img class="uxt-case-img" src="/wp-content/uploads/2026/10/Redesigned-the-website-and-app-img2.webp" alt="VORO website on a laptop" loading="lazy">
+            <div class="uxt-case-stat">
+              <p class="uxt-h3 uxt-white uxt-case-metric">4.0%<span class="uxt-case-arrow"><img src="https://new.ux.team/wp-content/uploads/2026/10/after-launch-arrow-icon.svg" alt="to" width="32" height="32"></span>5.4%</p>
+              <p class="uxt-p uxt-white uxt-case-suffix">agent sign-ups</p>
+              <!-- @include partials/elements/button.html type="secondary" mod="uxt-button-dark" label="Read Case" href="#" -->
+            </div>
+          </div>
+        </div>
+
+        <div class="uxt-case-card uxt-case-green">
+          <div class="uxt-case-top">
+            <span class="uxt-accent uxt-realty-logo-slot">[Logo: AgentSelect]</span>
+            <span class="uxt-accent">Real estate &nbsp;·&nbsp; Customer side</span>
+          </div>
+          <h3 class="uxt-h3 uxt-case-title">Restructured the website that matches homeowners with agents. More paid visits became&nbsp;leads.</h3>
+          <div class="uxt-case-visual">
+            <div class="uxt-realty-case-shot">
+              <!-- @include partials/elements/placeholder.html label="AgentSelect website and landing pages on a laptop" ratio="uxt-placeholder-square" -->
+            </div>
+            <div class="uxt-case-stat">
+              <p class="uxt-h3 uxt-white uxt-case-metric">+20 to 30%</p>
+              <p class="uxt-p uxt-white uxt-case-suffix">lead generation</p>
+              <!-- @include partials/elements/button.html type="secondary" mod="uxt-button-dark" label="Read Case" href="#" -->
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <p class="uxt-p uxt-p-xs uxt-realty-note">VORO: agent sign-ups rose from 4.0% to 5.4% and onboarding from 21% to 30.7% in a 4-week A/B test of the new homepage, with about 600K visitors per variant. AgentSelect: lead generation and conversion measured after&nbsp;launch.</p>
+
+      <div class="uxt-realty-center">
+        <!-- @include partials/elements/button.html type="primary" label="Book a Discovery Call" href="#book-call" -->
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= 4. IN THEIR WORDS (new, PART AA): the AgentSelect quote, then three
+       safe numbers on hairlines ================= -->
+  <div class="uxt-full uxt-section">
+    <div class="uxt-container">
+      <figure class="uxt-realty-quote">
+        <p class="uxt-subheading underline-sky-blue">In their words</p>
+        <blockquote class="uxt-realty-quote-text">&ldquo;UXTeam understands the commercial aspect of business. They communicate efficiently, deliver on time, maintain consistency in quality, and help us move from ideation to activation much&nbsp;faster.&rdquo;</blockquote>
+        <figcaption class="uxt-realty-quote-person">
+          <span class="uxt-label uxt-realty-quote-name">Karim Belcaid</span>
+          <span class="uxt-accent">COO, AgentSelect &nbsp;·&nbsp; Melbourne,&nbsp;Australia</span>
+        </figcaption>
+      </figure>
+
+      <div class="uxt-realty-numbers">
+        <div class="uxt-realty-number">
+          <p class="uxt-realty-number-value">450+</p>
+          <p class="uxt-p uxt-p-sm">Projects designed, across B2B and consumer&nbsp;products</p>
+        </div>
+        <div class="uxt-realty-number">
+          <p class="uxt-realty-number-value">8+</p>
+          <p class="uxt-p uxt-p-sm">Years in business, with offices in India, the UAE, and the&nbsp;USA</p>
+        </div>
+        <div class="uxt-realty-number">
+          <p class="uxt-realty-number-value">3 days</p>
+          <p class="uxt-p uxt-p-sm">Typical time to a UX audit report, after analytics&nbsp;access</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= 5. WHAT WE DO (Deep Navy; the services section, Part C, with copy
+       for real estate platforms; the seven services under the same three buyer questions) ================= -->
+  <div class="uxt-full uxt-section uxt-services">
+    <div class="uxt-container">
+      <!-- @include partials/elements/heading.html sub="What we do" title="Services built for real estate&nbsp;platforms" underline="sky-blue" white="uxt-white" -->
+
+      <div class="uxt-service-groups">
+        <div class="uxt-service-row">
+          <p class="uxt-h3 uxt-white uxt-service-question">Not sure what's wrong?</p>
+          <div class="uxt-service-stack">
+            <div class="uxt-service-card">
+              <h3 class="uxt-h3 uxt-white">UX audit</h3>
+              <p class="uxt-p uxt-white">Find where agents drop off and where listings stop turning into leads, before you redesign.</p>
+              <!-- @include partials/elements/button.html type="subtle" label="Learn More" href="#" -->
+            </div>
+            <div class="uxt-service-card">
+              <h3 class="uxt-h3 uxt-white">UX strategy workshop</h3>
+              <p class="uxt-p uxt-white">A working session with your product, growth, and brokerage leads that ends in a prioritized roadmap tied to your growth metrics.</p>
+              <!-- @include partials/elements/button.html type="subtle" label="Book a Discovery Call" href="#book-call" -->
+            </div>
+          </div>
+        </div>
+
+        <div class="uxt-service-row">
+          <p class="uxt-h3 uxt-white uxt-service-question">Ready to build?</p>
+          <div class="uxt-service-stack">
+            <div class="uxt-service-card">
+              <h3 class="uxt-h3 uxt-white">Product and app design</h3>
+              <p class="uxt-p uxt-white">Agent dashboards, onboarding, and the search and listing flows people use every day.</p>
+            </div>
+            <div class="uxt-service-card">
+              <h3 class="uxt-h3 uxt-white">Web and marketing design</h3>
+              <p class="uxt-p uxt-white">Websites that win agents and turn visits into inquiries, built in Webflow or WordPress.</p>
+            </div>
+            <div class="uxt-service-card">
+              <h3 class="uxt-h3 uxt-white">AI design for B2B products</h3>
+              <p class="uxt-p uxt-white">Search assistants, listing tools, and lead routing that show their reasoning and keep an agent in control.</p>
+              <!-- @include partials/elements/button.html type="subtle" label="Learn More" href="#" -->
+            </div>
+          </div>
+        </div>
+
+        <div class="uxt-service-row">
+          <p class="uxt-h3 uxt-white uxt-service-question">Want it to perform and scale?</p>
+          <div class="uxt-service-stack">
+            <div class="uxt-service-card">
+              <h3 class="uxt-h3 uxt-white">Conversion optimization</h3>
+              <p class="uxt-p uxt-white">Agent sign-up, inquiry, and lead funnels, tested and measured.</p>
+              <!-- @include partials/elements/button.html type="subtle" label="Learn More" href="#" -->
+            </div>
+            <div class="uxt-service-card">
+              <h3 class="uxt-h3 uxt-white">Design systems</h3>
+              <p class="uxt-p uxt-white">One system for your website, your apps, and every market you list in.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= 6. HOW WE WORK (the approved process section, unchanged) ================= -->
+  <!-- @include partials/sections/process.html -->
+
+  <!-- ================= 7. WHY UXTEAM (the page's Warm Glow band; six reasons on hairlines,
+       Phosphor Light icons, PART AA) ================= -->
+  <div class="uxt-full uxt-section uxt-realty-why">
+    <div class="uxt-container">
+      <!-- @include partials/elements/heading.html sub="Why UXTeam" title="Why real estate teams choose&nbsp;UXTeam" -->
+
+      <div class="uxt-realty-reasons">
+        <div class="uxt-realty-reason">
+          <!-- @icon arrows-left-right size="32" class="uxt-realty-reason-icon" -->
+          <h3 class="uxt-h3-sm">We've worked both sides</h3>
+          <p class="uxt-p uxt-p-xs">A brokerage winning agents and a platform winning homeowners, each with a measured&nbsp;result.</p>
+        </div>
+        <div class="uxt-realty-reason">
+          <!-- @icon target size="32" class="uxt-realty-reason-icon" -->
+          <h3 class="uxt-h3-sm">We start with your numbers</h3>
+          <p class="uxt-p uxt-p-xs">We agree one metric up front, like agent sign-ups or cost per lead, and report against&nbsp;it.</p>
+        </div>
+        <div class="uxt-realty-reason">
+          <!-- @icon user-circle-check size="32" class="uxt-realty-reason-icon" -->
+          <h3 class="uxt-h3-sm">Senior people lead</h3>
+          <p class="uxt-p uxt-p-xs">Experienced designers and strategists, guided by a founder with 20+ years in&nbsp;design.</p>
+        </div>
+        <div class="uxt-realty-reason">
+          <!-- @icon code size="32" class="uxt-realty-reason-icon" -->
+          <h3 class="uxt-h3-sm">Design and build together</h3>
+          <p class="uxt-p uxt-p-xs">Our in-house developers build what we design, so nothing is lost in&nbsp;handoff.</p>
+        </div>
+        <div class="uxt-realty-reason">
+          <!-- @icon sparkle size="32" class="uxt-realty-reason-icon" -->
+          <h3 class="uxt-h3-sm">AI speeds the work</h3>
+          <p class="uxt-p uxt-p-xs">AI handles first-pass analysis and drafts. Our people frame the problem and make the&nbsp;call.</p>
+        </div>
+        <div class="uxt-realty-reason">
+          <!-- @icon shield-check size="32" class="uxt-realty-reason-icon" -->
+          <h3 class="uxt-h3-sm">Confidential from the first call</h3>
+          <p class="uxt-p uxt-p-xs">A mutual NDA, full IP ownership, and your data used only for the&nbsp;project.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= 8. FAQ (Part C; approved heading and groups, answers for real estate) ================= -->
+  <div class="uxt-full uxt-section uxt-faq">
+    <div class="uxt-container">
+      <!-- @include partials/elements/heading.html sub="FAQs" title="What we observe, think, and learn" -->
+
+      <div class="uxt-faq-grid">
+        <div class="uxt-faq-col">
+          <span class="uxt-accent uxt-accent-strong">Our approach</span>
+          <div class="uxt-faq-list">
+            <!-- @include partials/elements/faq-item.html n="1" q="Which real estate platforms do you work with?" a="Our real estate work includes VORO, a cloud brokerage for independent agents, and AgentSelect, which matches homeowners with agents. The same approach fits listing portals, agent tools, and rental platforms." -->
+            <!-- @include partials/elements/faq-item.html n="2" q="Can you design for agents and customers at once?" a="Yes, and we usually do. A platform needs both sides to move, so we map both journeys first and agree which metric matters most." -->
+            <!-- @include partials/elements/faq-item.html n="3" q="Do you use AI?" a="Yes, for first-pass analysis, drafts, and audits at volume. Our people frame the problem and own the recommendation. We use AI. We don't outsource the decision." -->
+            <!-- @include partials/elements/faq-item.html n="4" q="Do you guarantee results?" a="No. We agree one metric at the start, such as agent sign-ups or leads, then design toward it and report against it honestly." -->
+          </div>
+        </div>
+
+        <div class="uxt-faq-col">
+          <span class="uxt-accent uxt-accent-strong">Working together</span>
+          <div class="uxt-faq-list">
+            <!-- @include partials/elements/faq-item-open.html n="5" q="How do we get started?" a="Book a discovery call. If you're not sure what's holding growth back, we usually start with a UX audit: a prioritized report in about 3 days after we get analytics access." -->
+            <!-- @include partials/elements/faq-item.html n="6" q="How much does it cost?" a="The UX audit is a fixed fee, quoted after one call. Projects and partnerships are scoped to the work, so we quote once we understand it." -->
+            <!-- @include partials/elements/faq-item.html n="7" q="Can you work with our developers?" a="Yes. Our own developers can build what we design, or we hand your team documented files and specs and stay close while they build." -->
+            <!-- @include partials/elements/faq-item.html n="8" q="How do NDA and IP ownership&nbsp;work?" a="Every engagement starts with a mutual NDA. You own the IP in full, and your data is used only for the project." -->
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Book a Discovery Call and the footer come from the footer global section
+       (src/global/footer-global.html). Buttons with href="#book-call" scroll to it. -->
+
+</div>

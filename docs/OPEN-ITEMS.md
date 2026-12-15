@@ -26,6 +26,17 @@ Things that are placeholders, pending a decision, or waiting for a file. Remove 
 | Salient header in light mode for this page, as on About | Developer setting in WordPress |
 | The booking card ("Book a Discovery Call") is global, so it also shows on Careers | Decide whether Careers should end with the footer only, like Insights |
 
+## Real estate platforms page (`src/pages/industry-real-estate.html`)
+
+| Item | Until then |
+|---|---|
+| AgentSelect logo (SVG, as `voro-homepage.svg`) and a website image for its outcome card (their site and landing pages on a laptop, as the VORO image) | `[Logo: AgentSelect]` and a labeled image box |
+| Links: Read Case on both outcome cards, Learn More on the services, Start with an Audit in the CTA band | `#` |
+| Permission to name AgentSelect and quote Karim Belcaid on this page (both are on the live site) | Shown as on the live site |
+| Copy sign-off from Chintan, above all the six stops in "Where platforms leak" (our view of where platforms lose people, not client data) and the FAQ answers | Shown as written; strategy and notes in `docs/content/industry-real-estate.md` |
+| Figma frame for the page | Built in code from the system; FinTech and insurance (3548:7104) was a reference only |
+| The FinTech and insurance and B2B SaaS and AI industry pages sit on other branches, each with its own PART W. When they merge, give them different letters and move the shared industry sections (two-sided journey, quote and numbers, reasons grid) into one shared industry PART (CSS-GUIDE 5.4) | This page uses PART AA, scoped to `.uxt-realty` |
+
 ## Waiting for files
 
 | Item | Where it goes | Until then |
