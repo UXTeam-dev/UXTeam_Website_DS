@@ -2,6 +2,14 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.1.26 · 16 Dec 2026
+
+Figma stand-in images, opaque only (FinTech and insurance, node 3548:7104; Real Estate Platforms, node 3586:19720):
+- Every image was tested at pixel level (rendered over black and over white; identical renders mean no transparency). Only opaque images are used.
+- Real estate: the exported homepage industry cards (transparent rounded corners) and the VORO laptop cut-outs are replaced with VORO page captures, a VORO laptop shot on black, agent and client photos, a home furniture site audit and a building facade.
+- FinTech: hero placeholders filled with a finance website, two UX audit slides, a team photo, the Dream First Bank app and a payments website; case studies with the InsuranceMarket app screen and a workshop wall. Hussain Fakhruddin's empty circle shows initials (HF).
+- Every layer is named "temp: …" with the screen it should become. The Chintan founder cut-out on both pages is left as designed. The Alfred Holdings and AgentSelect logo placeholders are unchanged.
+
 ## 2.1.25 · 16 Dec 2026
 
 Real estate platforms, merged Figma page (Test Pages, node 3586:19720, "Real Estate Platforms"):
