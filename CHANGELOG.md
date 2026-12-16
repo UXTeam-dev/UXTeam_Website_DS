@@ -2,6 +2,14 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.1.27 · 16 Dec 2026
+
+Figma stand-in images shown inside device mockups (FinTech and insurance, node 3548:7104; Real Estate Platforms, node 3586:19720):
+- Every hero tile and case-study image is now a mockup built from shapes: a phone, a browser window or a laptop holding the screen, on an opaque gradient or wave background. Screens are cropped from the top, so the page header always shows.
+- Real estate hero: three browser windows and three laptops with VORO pages and the agent dashboard. Success stories: VORO in a browser, the agent dashboard in a laptop (replace with AgentSelect).
+- FinTech hero: two phones (InsuranceMarket and Dream First Bank), two browsers (finance website, UX audit slide) and two laptops (UX audit slide, payments website). Case studies: the InsuranceMarket app in a phone (Alfred Holdings), a UX audit slide in a laptop (FWD).
+- The agent dashboard image has a thin transparent edge; it sits on a white screen inside the laptop, so nothing shows through. Layers stay named "temp mockup: …". Founder cut-outs and logo placeholders are unchanged.
+
 ## 2.1.26 · 16 Dec 2026
 
 Figma stand-in images, opaque only (FinTech and insurance, node 3548:7104; Real Estate Platforms, node 3586:19720):
