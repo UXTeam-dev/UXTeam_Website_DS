@@ -2,6 +2,12 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.1.25 · 16 Dec 2026
+
+Real estate platforms, merged Figma page (Test Pages, node 3586:19720, "Real Estate Platforms"):
+- Image placeholders replaced with images already in the file, as stand-ins until real estate screens are ready. Hero: the homepage FinTech, SaaS and AI, eCommerce and B2B events industry cards, the UX audit screen and the VORO laptop. AgentSelect card: the laptop-on-a-desk UX audit image. Each layer is named "temp: …" with the screen it should become.
+- The client quote shows initials (DS, Daniel Shamooil) instead of an empty circle; there is no photo of him in the file. "[Logo: AgentSelect]" stays: no logo in the file.
+
 ## 2.1.24 · 15 Dec 2026
 
 Real estate platforms, version 4 (Figma only, Test Pages, node 3593:7698, "Real Estate Platforms · Full page · v4 (v1 + v2 mix, new sections)"):
