@@ -42,9 +42,11 @@ Icons: `<!-- @icon name size="32" class="uxt-…" -->` inlines a Phosphor Light 
 | `why.html` | Why choose UXTeam, four icon columns | `.uxt-wwd` only | `uxt-why-item`, `uxt-why-icon` |
 | `decision-questions.html` | Four customer questions, each with a drawn scene, our answer and a metric | `.uxt-finance` only | `uxt-finance-question`, `uxt-finance-scene`, `uxt-finance-metric` |
 | `industry-segments.html` | Six kinds of company, each with a spot illustration | `.uxt-finance` only | `uxt-finance-segment`, `uxt-finance-segment-art` |
+| `industry-capabilities.html` | Six capabilities, a small line drawing beside each | `.uxt-finance` only | `uxt-finance-cap`, `uxt-finance-cap-art` |
+| `target-outcomes.html` | Four target outcomes in one panel, today dashed against the target solid | `.uxt-finance` only | `uxt-finance-outcome`, `uxt-finance-outcome-panel` |
 | `industry-cases.html` | One row a client: story left, bento right (numbers, impact, drawn screens, quote) | `.uxt-finance` only | `uxt-finance-client`, `uxt-finance-bento`, `uxt-finance-tile` |
 | `rule-and-experience.html` | Regulated moments in rows: how it often shows up, how we design it. Deep Navy | `.uxt-finance` only | `uxt-finance-rule`, `uxt-finance-rule-usual`, `uxt-finance-rule-ours` |
-| `team-platforms.html` | Three role projects: name and description, numbered captions, then the screen; panels stack on scroll | `.uxt-finance` only | `uxt-finance-platform`, `uxt-finance-steps`, `uxt-finance-app` |
+| `team-platforms.html` | Three capability cards: platform type, the project behind it, one screen | `.uxt-finance` only | `uxt-finance-platform`, `uxt-finance-platform-example`, `uxt-finance-app` |
 | `what-to-expect.html` | Four promises and the stats row. Warm Glow | `.uxt-finance` only | `uxt-finance-expect-item` |
 
 A section that works only inside `.uxt-wwd`, `.uxt-about` or `.uxt-finance` is used on another page only after its styles move to a shared PART (CSS-GUIDE 5.4).
@@ -56,7 +58,9 @@ Drawn SVG, all illustrative (docs/GRAPHICS.md 5 and 6). Used inside `.uxt-financ
 | Partial | Shows |
 |---|---|
 | `scene-compare.html`, `scene-loan.html`, `scene-address.html`, `scene-claim.html` | One customer moment each, 585 x 400. The cards sit inside x 126 to 458, so narrow screens crop the sides and the text keeps its size |
-| `app-underwriting.html`, `app-claims.html`, `app-agency.html` | A team tool as three zones, 360 x 336 each, one under each numbered caption. Tablet shows the last two, mobile the last one |
+| `app-underwriting.html`, `app-claims.html`, `app-operations.html` | One screen of a team tool, 360 x 336 |
+| `cap-*.html` | What each capability delivers, 176 x 132 line drawings |
+| `out-*.html` | Target outcomes, 240 x 140, dashed for today and solid for the target. No numbers |
 | `shot-insurance.html`, `shot-investment.html`, `shot-pocket-pal.html`, `shot-dashboard.html`, `shot-presentation.html` | Screens for the client work bento, drawn from the published project descriptions, never the client's own screens |
 | `spot-*.html` | Inline copies of the spot illustrations in `assets/graphics/spot/` |
 

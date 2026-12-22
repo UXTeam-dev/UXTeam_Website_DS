@@ -4,129 +4,165 @@
      Paste into one Salient "Raw HTML" element (page body only).
      Header, "Book a Discovery Call" and footer come from the global
      sections, so they are not in this file.
-     CSS: uxteam-site.css (homepage Part C: hero, logos,
-     process, ways to work, stats, FAQ) + PART AC (src/css/parts/part-ac-finance.css).
-     Idea: every financial screen is a decision someone has to make.
-     Story order: the industry (hero, segments) > the decisions customers
-     face (questions) > proof (client work) > regulated moments (rules) >
-     the decisions teams face (team platforms) > method (process) > how to
-     start (ways to work) > terms of trust (expectations, stats) >
-     objections (FAQ) > ask (global booking card).
-     Bands: Deep Navy = rules. Warm Glow = what to expect.
+     CSS: uxteam-site.css (homepage Part C: hero, process, ways to work,
+     stats, FAQ) + PART AC (src/css/parts/part-ac-finance.css).
+     Copy: given by the team, 22 Dec 2026, edited for house style.
+     Story order: promise (hero, clients) > who (segments) > what (capabilities) >
+     the customer's moments (challenges) > what they are worth (outcomes) >
+     proof (client work) > regulation > internal tools > process >
+     how to start (engagement) > why us > FAQ > ask (close, booking card).
+     Bands: Deep Navy = regulation. Warm Glow = why UXTeam.
      Images: all already in the media library (/wp-content/uploads/2026/09/
      and 2026/10/). Nothing new to upload. No script.
      ============================================================ -->
 <div class="uxt-home uxt-finance">
 
-  <!-- ================= 1. HERO ================= -->
+  <!-- ================= 1. HERO + 2. TRUSTED BY (Part C hero; two buttons and the industry logo row were asked for by the team, 22 Dec 2026) ================= -->
   <div class="uxt-full uxt-section uxt-hero">
     <div class="uxt-container">
       <div class="uxt-hero-content">
-        <p class="uxt-subheading underline-sky-blue uxt-white">Finance and insurance</p>
-        <h1 class="uxt-h1 uxt-white">We design how people<br> insure, borrow, and invest</h1>
-        <p class="uxt-p uxt-p-lg uxt-white">UX for insurers, banks, lenders, and investment platforms. Clearer for your customers, and easier for your&nbsp;teams.</p>
-        <!-- @include partials/elements/button.html type="primary" mod="uxt-button-dark" label="Book a Discovery Call" href="#book-call" -->
+        <p class="uxt-subheading underline-sky-blue uxt-white">Finance &amp; insurance UX design</p>
+        <h1 class="uxt-h1 uxt-white">Designing financial experiences people can understand, trust, and act&nbsp;on</h1>
+        <p class="uxt-p uxt-p-lg uxt-white">We help insurers, banks, lenders, and fintech companies simplify complex digital journeys, improve conversions, and build better experiences for customers and internal&nbsp;teams.</p>
+        <div class="uxt-finance-hero-actions">
+          <!-- @include partials/elements/button.html type="primary" mod="uxt-button-dark" label="Book a Discovery Call" href="#book-call" -->
+          <!-- @include partials/elements/button.html type="secondary" mod="uxt-button-dark" label="Explore Our Work" href="#client-work" -->
+        </div>
+      </div>
+      <div class="uxt-finance-trust">
+        <p class="uxt-p uxt-p-sm uxt-finance-trust-title">Trusted by teams across finance, insurance, and&nbsp;InsurTech</p>
+        <ul class="uxt-finance-trust-list">
+          <li class="uxt-finance-trust-logo"><img src="/wp-content/uploads/2026/09/Alfred-Holdings-featured-logo.png" alt="Alfred Holdings" width="560" height="256"></li>
+          <li class="uxt-finance-trust-logo"><img src="/wp-content/uploads/2026/09/FWD-featured-logo.png" alt="FWD Group" width="372" height="256"></li>
+          <li class="uxt-finance-trust-logo"><img src="/wp-content/uploads/2026/09/EnoviQ-featured-logo.png" alt="Enoviq" width="368" height="256"></li>
+        </ul>
       </div>
     </div>
-    <!-- @include partials/sections/logos.html -->
   </div>
 
-  <!-- ================= 2. WHO WE DESIGN FOR (PART AC) ================= -->
+  <!-- ================= 3. WHO WE DESIGN FOR (PART AC) ================= -->
   <!-- @include partials/sections/industry-segments.html -->
 
-  <!-- ================= 3. FOUR QUESTIONS (High; PART AC) ================= -->
+  <!-- ================= 4. OUR DESIGN CAPABILITIES (High; PART AC) ================= -->
+  <!-- @include partials/sections/industry-capabilities.html -->
+
+  <!-- ================= 5. CUSTOMER CHALLENGES (High; PART AC) ================= -->
   <!-- @include partials/sections/decision-questions.html -->
 
-  <!-- ================= 4. CLIENT WORK (High; PART AC) ================= -->
+  <!-- ================= 6. BUSINESS OUTCOMES (PART AC) ================= -->
+  <!-- @include partials/sections/target-outcomes.html -->
+
+  <!-- ================= 7. CLIENT WORK (High; PART AC) ================= -->
   <!-- @include partials/sections/industry-cases.html -->
 
-  <!-- ================= 5. KEEP THE RULE, FIX THE EXPERIENCE (High; Deep Navy, PART AC) ================= -->
+  <!-- ================= 8. DESIGNING FOR REGULATION (High; Deep Navy, PART AC) ================= -->
   <!-- @include partials/sections/rule-and-experience.html -->
 
-  <!-- ================= 6. TOOLS FOR YOUR TEAMS (High; PART AC) ================= -->
+  <!-- ================= 9. INTERNAL TOOLS AND ENTERPRISE UX (High; PART AC) ================= -->
   <!-- @include partials/sections/team-platforms.html -->
 
-  <!-- ================= 7. HOW WE WORK (approved section, unchanged) ================= -->
-  <!-- @include partials/sections/process.html -->
+  <!-- ================= 10. HOW WE WORK (Part C layout and icons; copy for this industry) ================= -->
+  <div class="uxt-full uxt-section uxt-process">
+    <div class="uxt-container">
+      <!-- @include partials/elements/heading.html sub="How we work" title="A design process built around complex financial&nbsp;journeys" -->
+      <div class="uxt-steps">
+        <div class="uxt-step">
+          <div class="uxt-step-icon"><img src="/wp-content/uploads/2026/10/Evidence.svg" alt="" width="64" height="64"></div>
+          <span class="uxt-accent">1.</span>
+          <h3 class="uxt-h3">Discover</h3>
+          <p class="uxt-p">Understand business goals, user needs, and regulatory constraints.</p>
+        </div>
+        <div class="uxt-step">
+          <div class="uxt-step-icon"><img src="/wp-content/uploads/2026/10/Audit.svg" alt="" width="64" height="64"></div>
+          <span class="uxt-accent">2.</span>
+          <h3 class="uxt-h3">Diagnose</h3>
+          <p class="uxt-p">Identify friction through UX research, audits, and behavioral data.</p>
+        </div>
+        <div class="uxt-step">
+          <div class="uxt-step-icon"><img src="/wp-content/uploads/2026/10/Journey.svg" alt="" width="64" height="64"></div>
+          <span class="uxt-accent">3.</span>
+          <h3 class="uxt-h3">Design</h3>
+          <p class="uxt-p">Simplify workflows and create intuitive, accessible experiences.</p>
+        </div>
+        <div class="uxt-step">
+          <div class="uxt-step-icon"><img src="/wp-content/uploads/2026/10/Build.svg" alt="" width="64" height="64"></div>
+          <span class="uxt-accent">4.</span>
+          <h3 class="uxt-h3">Validate</h3>
+          <p class="uxt-p">Test with users, and involve the right business and compliance people.</p>
+        </div>
+        <div class="uxt-step">
+          <div class="uxt-step-icon"><img src="/wp-content/uploads/2026/10/Proof.svg" alt="" width="64" height="64"></div>
+          <span class="uxt-accent">5.</span>
+          <h3 class="uxt-h3">Optimize</h3>
+          <p class="uxt-p">Measure performance and keep improving the experience.</p>
+        </div>
+      </div>
+    </div>
+  </div>
 
-  <!-- ================= 8. WAYS TO WORK WITH US (approved section, Part C; only the audit link is set) ================= -->
+  <!-- ================= 11. ENGAGEMENT MODELS (Part C layout) ================= -->
   <div class="uxt-full uxt-section uxt-engage">
     <div class="uxt-container">
-      <div class="uxt-heading">
-        <p class="uxt-subheading underline-sky-blue">Ways to work with us</p>
-        <h2 class="uxt-h2">Hire our judgment, not just our hands</h2>
-      </div>
-
+      <!-- @include partials/elements/heading.html sub="Engagement models" title="The right design partnership for your&nbsp;business" -->
       <div class="uxt-engage-grid">
         <div class="uxt-engage-item">
           <span class="uxt-accent uxt-accent-strong">Clarity before you commit</span>
           <h3 class="uxt-h3">UX Audit</h3>
-          <p class="uxt-p">Best for teams unsure what's holding growth back.</p>
-          <a href="#book-call" class="uxt-button uxt-button-secondary">
-            <span class="uxt-button-label">Start an Audit</span>
-            <span class="uxt-button-circle">
-              <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-              <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </span>
-          </a>
+          <p class="uxt-p">Identify what&rsquo;s holding your existing product back.</p>
+          <!-- @include partials/elements/button.html type="secondary" label="Start with an audit" href="#book-call" -->
         </div>
         <div class="uxt-engage-item">
           <span class="uxt-accent uxt-accent-strong">A defined piece of work</span>
-          <h3 class="uxt-h3">Fixed-Cost Project</h3>
-          <p class="uxt-p">Best for a clear goal and scope: a redesign, a launch, or a build.</p>
-          <a href="#book-call" class="uxt-button uxt-button-secondary">
-            <span class="uxt-button-label">Book a Discovery Call</span>
-            <span class="uxt-button-circle">
-              <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-              <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </span>
-          </a>
+          <h3 class="uxt-h3">Project-Based Engagement</h3>
+          <p class="uxt-p">Design or redesign a defined product or digital experience.</p>
+          <!-- @include partials/elements/button.html type="secondary" label="Book a Discovery Call" href="#book-call" -->
         </div>
         <div class="uxt-engage-item">
-          <span class="uxt-accent uxt-accent-strong">Ongoing design + strategy support</span>
-          <h3 class="uxt-h3">Retainership</h3>
-          <p class="uxt-p">Best for teams that need senior design and testing every month.</p>
-          <a href="#book-call" class="uxt-button uxt-button-secondary">
-            <span class="uxt-button-label">Book a Discovery Call</span>
-            <span class="uxt-button-circle">
-              <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-              <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </span>
-          </a>
+          <span class="uxt-accent uxt-accent-strong">Ongoing design and strategy support</span>
+          <h3 class="uxt-h3">Ongoing Design Partnership</h3>
+          <p class="uxt-p">Extend your team with experienced design and strategy specialists.</p>
+          <!-- @include partials/elements/button.html type="secondary" label="Book a Discovery Call" href="#book-call" -->
         </div>
       </div>
     </div>
   </div>
 
-  <!-- ================= 9. WHAT TO EXPECT + STATS (Warm Glow, PART AC) ================= -->
+  <!-- ================= 12. WHY UXTEAM + STATS (Warm Glow, PART AC) ================= -->
   <!-- @include partials/sections/what-to-expect.html -->
 
-  <!-- ================= 10. FAQ (Part C; approved heading and two groups) ================= -->
+  <!-- ================= 13. FAQ (Part C) ================= -->
   <div class="uxt-full uxt-section uxt-faq">
     <div class="uxt-container">
-      <!-- @include partials/elements/heading.html sub="FAQs" title="What we observe, think, and learn" -->
+      <!-- @include partials/elements/heading.html sub="FAQs" title="Frequently asked questions" -->
       <div class="uxt-faq-grid">
         <div class="uxt-faq-col">
-          <span class="uxt-accent uxt-accent-strong">Our approach</span>
+          <span class="uxt-accent uxt-accent-strong">What we do</span>
           <div class="uxt-faq-list">
-            <!-- @include partials/elements/faq-item-open.html n="1" q="Which finance and insurance companies do you design for?" a="Insurers, InsurTech companies, and insurance and investment platforms, including Alfred Holdings, FWD Group, and Enoviq. The same approach fits banking, lending, and payments products." -->
-            <!-- @include partials/elements/faq-item.html n="2" q="Can you work with our compliance and legal teams?" a="Yes. We plan their reviews into the project from the audit on, and they keep the final say on every&nbsp;screen." -->
-            <!-- @include partials/elements/faq-item.html n="3" q="Do we need a full redesign?" a="Often not. The audit shows which steps lose the most people, so you can fix those&nbsp;first." -->
-            <!-- @include partials/elements/faq-item.html n="4" q="Do you use AI?" a="Yes, for first-pass analysis, drafts, and audits. Our people frame the problem and own the recommendation. We use AI. We don&rsquo;t outsource the&nbsp;decision." -->
-            <!-- @include partials/elements/faq-item.html n="5" q="Do you guarantee results?" a="No. We agree one metric at the start, design toward it, and report what happened, including what didn&rsquo;t&nbsp;work." -->
+            <!-- @include partials/elements/faq-item-open.html n="1" q="Which financial services and insurance companies do you work with?" a="Insurers, InsurTech companies, and insurance and investment platforms, including Alfred Holdings, FWD Group, and Enoviq. The same approach fits banking, lending, and payments&nbsp;products." -->
+            <!-- @include partials/elements/faq-item.html n="2" q="Can you improve our existing platform without a complete redesign?" a="Yes. An audit shows which steps lose the most people, so you can fix those first and keep what already&nbsp;works." -->
+            <!-- @include partials/elements/faq-item.html n="3" q="Can you work alongside our compliance and legal teams?" a="Yes. We plan their reviews into the project from the start, and they keep the final say on what the rules&nbsp;require." -->
+            <!-- @include partials/elements/faq-item.html n="4" q="Do you design internal tools as well as customer-facing applications?" a="Yes. Our work with FWD Group included prototypes for underwriting, claims tracking, and agent management, alongside apps for its&nbsp;customers." -->
+            <!-- @include partials/elements/faq-item.html n="5" q="Can you support legacy financial system modernization?" a="Yes, on the experience side. We map how people use the current system, redesign it one workflow at a time, and plan each step with your engineering&nbsp;team." -->
           </div>
         </div>
         <div class="uxt-faq-col">
           <span class="uxt-accent uxt-accent-strong">Working together</span>
           <div class="uxt-faq-list">
-            <!-- @include partials/elements/faq-item.html n="6" q="How do NDA and IP ownership work?" a="Every engagement has a mutual NDA. You own the full IP, and your data is used only for the&nbsp;project." -->
-            <!-- @include partials/elements/faq-item.html n="7" q="How do we get started?" a="Usually with a UX audit. It has a fixed fee, quoted after one call, and you get the report in about 3 days after we have access to your&nbsp;analytics." -->
-            <!-- @include partials/elements/faq-item.html n="8" q="How much does it cost?" a="It depends on what you need. An audit is a fixed fee. Projects and ongoing partnerships are scoped to the work, and we quote after a discovery&nbsp;call." -->
-            <!-- @include partials/elements/faq-item.html n="9" q="Can you work with our own developers?" a="Yes. We can design and build with our in-house developers, or hand over clear design files and documentation to&nbsp;yours." -->
-            <!-- @include partials/elements/faq-item.html n="10" q="How do you measure success?" a="Against the metric we agreed at the start, such as applications completed or accounts opened. Where there&rsquo;s enough traffic, we A/B&nbsp;test." -->
+            <!-- @include partials/elements/faq-item.html n="6" q="How do you handle confidential financial information?" a="Every engagement has a mutual NDA, and your data is used only for the project. We don&rsquo;t need real customer records to design. Sample or masked data is&nbsp;enough." -->
+            <!-- @include partials/elements/faq-item.html n="7" q="Can you work with our existing development and product teams?" a="Yes. We work with your product team throughout, then hand over clear design files and documentation. Our in-house developers can also build it with&nbsp;you." -->
+            <!-- @include partials/elements/faq-item.html n="8" q="How do you measure the success of a design engagement?" a="Against a metric we agree on at the start, such as applications completed or accounts opened. Where there&rsquo;s enough traffic, we A/B test. We report what worked and what&nbsp;didn&rsquo;t." -->
+            <!-- @include partials/elements/faq-item.html n="9" q="How much does a UX design engagement cost?" a="It depends on what you need. An audit is a fixed fee. Projects and ongoing partnerships are scoped to the work, and we quote after a discovery&nbsp;call." -->
+            <!-- @include partials/elements/faq-item.html n="10" q="How do we get started?" a="Book a discovery call. We&rsquo;ll talk through your product and recommend the right place to start, which is often a UX audit. You get that report in about 3 days after we have access to your&nbsp;analytics." -->
           </div>
         </div>
       </div>
+    </div>
+  </div>
+
+  <!-- ================= 14. FINAL CTA (leads into the global booking card, which holds the button) ================= -->
+  <div class="uxt-full uxt-section uxt-finance-close">
+    <div class="uxt-container">
+      <!-- @include partials/elements/heading-intro.html sub="Start here" title="Let&rsquo;s make your next financial experience&nbsp;better" intro="Whether you&rsquo;re improving an existing platform, launching a new product, or simplifying a complex workflow, let&rsquo;s find the right place to&nbsp;start." -->
     </div>
   </div>
 

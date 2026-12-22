@@ -59,6 +59,10 @@ Each is built as a partial with a new PART the first time a page needs it (LLM.m
 - **Two versions exist.** This page and "FinTech and insurance" on `claude/modest-hopper-13bbz0` cover the same topic. Pick one; publish only one.
 - **Client permission: approved 22 Dec 2026.** The Alfred Holdings, FWD Group and Enoviq names, the Alfred Holdings quote and Hussain Fakhruddin's photo may be used on this page.
 - **FWD Group projects.** AI for Group Underwriting, End-to-End Tracking System, Next Alpha and Pocket Pal are named and described from the live FWD story, where the column is still headed "Description (Draft)". Confirm the wording and that the names may be used here.
+- **Hero exceptions.** Two actions and an industry logo row, asked for by the team on 22 Dec 2026, differ from LLM.md 12.5 and 13.1. The hero gradient also stays dark for longer so the second action is readable. This page only.
+- **Closing heading.** The final CTA copy sits above the global booking card, which keeps its own headline and button. To put the copy inside the card, the developers need a per page version of the card.
+- **New FAQ answers.** Legacy modernization (we cover the experience, engineering covers the system) and confidential data (sample or masked data is enough) are not on the live site. Confirm both.
+- **Rajat Chaturvedi quote (Enoviq).** Published on the live story, now used here without a photo.
 - **FWD Group numbers.** 19 prototypes and 11 markets are on the live story, but the knowledge file (section 10) says to ask first. They show with [confirm] in the bento.
 - **Alfred Holdings numbers.** No measured result is published, so the tiles use "2 platforms" and outcomes in words. A real figure would go in the impact tile.
 - **FWD Group location.** The story page says Hong Kong, the listing says Singapore. The page now only says "in Asia".
@@ -66,7 +70,6 @@ Each is built as a partial with a new PART the first time a page needs it (LLM.m
 - **Metrics.** The four "We'd measure" metrics are proposals, not results.
 - **Client screens.** The bento uses drawn screens and says so under the section. Swap in real project shots if the clients allow it.
 - **Segments.** Banks, lenders and payments are listed as who we design for; the published work is in insurance and investment only. Confirm Chintan is happy with that.
-- **Sticky panels in WordPress.** "Tools for your teams" uses CSS sticky. Salient's `body { overflow: hidden }` stops it unless the page gets the same fix as What we do (`body.uxt-wwd-page` in uxteam-site.css). Without it the panels simply follow each other. For the developers.
 - **URL and menu.** `/industries/finance-insurance/` is proposed. There is no Industries item in the current menu.
 - **Figma and CSS.** No Figma frame yet. PART AC to be agreed with the developers.
 

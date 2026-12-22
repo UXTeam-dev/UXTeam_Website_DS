@@ -2,6 +2,17 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.1.19 · 22 Dec 2026
+
+Finance and insurance page, full copy pass with the content given by the team:
+- All 14 parts use the new copy, edited for house style (sentence case, serial commas, no "seamless").
+- Hero: new headline, a second action ("Explore Our Work", to the client work) and a row with the three industry client logos in place of the general logo strip. Both were asked for by the team for this page only.
+- New: "Our design capabilities" (`industry-capabilities.html`, `cap-*.html`) and "Business outcomes" (`target-outcomes.html`, `out-*.html`), shown as targets, not results.
+- Client work: new titles and texts, "View Case Study", Enoviq's published quote in place of the "0 extra in-house designers" tile.
+- Regulation: accessibility, data privacy and risk disclosure added.
+- Internal tools (`team-platforms.html`): three compact capability cards with one FWD project each, no more stacking panels. `app-agency.html` became `app-operations.html`.
+- Process, engagement models, Why UXTeam and FAQ rewritten; a closing heading leads into the global booking card.
+
 ## 2.1.18 · 22 Dec 2026
 
 Finance and insurance page, second review round:
