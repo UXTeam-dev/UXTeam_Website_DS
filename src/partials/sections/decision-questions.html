@@ -1,11 +1,11 @@
 <!--
   SECTION: Decision questions. Four questions customers ask before they
-  commit, each with a drawn screen that answers it, what we design, and the
-  metric we would track. First used on the finance and insurance page
-  (src/pages/industry-finance-insurance.html).
+  commit, each shown as one real moment: a drawn screen that answers it, the
+  person's situation, and the metric we would track. First used on the
+  finance and insurance page (src/pages/industry-finance-insurance.html).
   Use: an industry page's lead section (High weight). Copy the block and
   change the questions, copy, metrics and scenes. Keep four equal cards.
-  Scenes: src/partials/graphics/, family 4 (docs/GRAPHICS.md 6).
+  Scenes: src/partials/graphics/scene-*.html. Numbers in them must add up.
   Scope: PART AC (.uxt-finance) until a second page needs it, then move the
   styles to a shared PART (docs/CSS-GUIDE.md 5.4).
   Tablet: two columns. Mobile: one.
@@ -17,36 +17,36 @@
       <li class="uxt-finance-question">
         <!-- @include partials/graphics/scene-compare.html -->
         <div class="uxt-finance-question-body">
-          <span class="uxt-accent">Compare and choose</span>
+          <span class="uxt-accent">Health insurance</span>
           <h3 class="uxt-h3">&ldquo;Which one is right for me?&rdquo;</h3>
-          <p class="uxt-p uxt-p-sm">Plan and product comparisons that show the real differences first, in words your customers already&nbsp;use.</p>
+          <p class="uxt-p uxt-p-sm">A parent is choosing cover for a family of four. We lead with what differs and what it means for them, not a 40-row&nbsp;table.</p>
           <p class="uxt-finance-metric"><span class="uxt-accent">We&rsquo;d measure</span><span class="uxt-label">Quote starts</span></p>
         </div>
       </li>
       <li class="uxt-finance-question">
-        <!-- @include partials/graphics/scene-price.html -->
+        <!-- @include partials/graphics/scene-loan.html -->
         <div class="uxt-finance-question-body">
-          <span class="uxt-accent">Quote and apply</span>
+          <span class="uxt-accent">Home loans</span>
           <h3 class="uxt-h3">&ldquo;What will it really cost?&rdquo;</h3>
-          <p class="uxt-p uxt-p-sm">Quotes and applications that show the full price early, explain what makes it up, and say what would change&nbsp;it.</p>
+          <p class="uxt-p uxt-p-sm">A first-time buyer has an offer to accept. We show the full cost, and what happens if rates rise, before they&nbsp;commit.</p>
           <p class="uxt-finance-metric"><span class="uxt-accent">We&rsquo;d measure</span><span class="uxt-label">Applications completed</span></p>
         </div>
       </li>
       <li class="uxt-finance-question">
-        <!-- @include partials/graphics/scene-verify.html -->
+        <!-- @include partials/graphics/scene-address.html -->
         <div class="uxt-finance-question-body">
-          <span class="uxt-accent">Open and verify</span>
+          <span class="uxt-accent">Investment accounts</span>
           <h3 class="uxt-h3">&ldquo;Why do you need this from me?&rdquo;</h3>
-          <p class="uxt-p uxt-p-sm">Onboarding and identity checks that ask for one thing at a time, give the reason, and save every&nbsp;step.</p>
+          <p class="uxt-p uxt-p-sm">A new investor uploads an old bill. We say what&rsquo;s wrong, what will work, and why it&rsquo;s needed, while they&rsquo;re still on the&nbsp;page.</p>
           <p class="uxt-finance-metric"><span class="uxt-accent">We&rsquo;d measure</span><span class="uxt-label">Accounts opened</span></p>
         </div>
       </li>
       <li class="uxt-finance-question">
         <!-- @include partials/graphics/scene-claim.html -->
         <div class="uxt-finance-question-body">
-          <span class="uxt-accent">Manage and claim</span>
+          <span class="uxt-accent">Auto insurance</span>
           <h3 class="uxt-h3">&ldquo;What happens next?&rdquo;</h3>
-          <p class="uxt-p uxt-p-sm">Dashboards, renewals, and claims that show where things stand, who has them, and when to expect an&nbsp;answer.</p>
+          <p class="uxt-p uxt-p-sm">A driver is waiting for a repair. We show what&rsquo;s approved, where the car is, and who to ask, so they don&rsquo;t have to&nbsp;call.</p>
           <p class="uxt-finance-metric"><span class="uxt-accent">We&rsquo;d measure</span><span class="uxt-label">Status calls to support</span></p>
         </div>
       </li>

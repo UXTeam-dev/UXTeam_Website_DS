@@ -2,6 +2,16 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.1.17 · 22 Dec 2026
+
+Finance and insurance page, first review round:
+- Hero: the H1 now names the industry ("UX design for the finance and insurance industry"), with a new eyebrow and intro.
+- New "Who we design for" section (`industry-segments.html`): six kinds of company, each with a new spot illustration (`assets/graphics/spot/`: insurers, insurtech, banks, lenders, wealth, payments).
+- Where people hesitate: the four screens and texts are now real situations (a family comparing health plans, a home loan offer, an out of date proof of address, a car repair claim). The numbers in each add up.
+- Client work redesigned (`industry-cases.html`, replaces `client-voice.html`): homepage case cards with a concept drawing each, and the Alfred Holdings quote in the wide card.
+- Tools for your teams redesigned (`team-platforms.html`, replaces `team-tools.html`): three full-width platforms, one a role, that stack on scroll. Intro copy changed as requested.
+- Added the approved "Ways to work with us" section after the process, with its audit link pointing to the booking card.
+
 ## 2.1.16 · 22 Dec 2026
 
 Finance and insurance page: use of the Alfred Holdings quote and Hussain Fakhruddin's photo is approved. `docs/OPEN-ITEMS.md` updated; no change to the page.

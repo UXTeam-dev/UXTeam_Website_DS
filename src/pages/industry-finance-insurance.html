@@ -4,13 +4,14 @@
      Paste into one Salient "Raw HTML" element (page body only).
      Header, "Book a Discovery Call" and footer come from the global
      sections, so they are not in this file.
-     CSS: uxteam-site.css (homepage Part C: hero, logos, story cards,
-     process, stats, FAQ) + PART AC (src/css/parts/part-ac-finance.css).
+     CSS: uxteam-site.css (homepage Part C: hero, logos, case cards,
+     process, ways to work, stats, FAQ) + PART AC (src/css/parts/part-ac-finance.css).
      Idea: every financial screen is a decision someone has to make.
-     Story order: claim (hero) > the decisions customers face (questions)
-     > proof (client work) > regulated moments (rules) > the decisions
-     teams face (team tools) > method (process) > terms of trust
-     (expectations, stats) > objections (FAQ) > ask (global booking card).
+     Story order: the industry (hero, segments) > the decisions customers
+     face (questions) > proof (client work) > regulated moments (rules) >
+     the decisions teams face (team platforms) > method (process) > how to
+     start (ways to work) > terms of trust (expectations, stats) >
+     objections (FAQ) > ask (global booking card).
      Bands: Deep Navy = rules. Warm Glow = what to expect.
      Images: all already in the media library (/wp-content/uploads/2026/09/
      and 2026/10/). Nothing new to upload. No script.
@@ -21,34 +22,86 @@
   <div class="uxt-full uxt-section uxt-hero">
     <div class="uxt-container">
       <div class="uxt-hero-content">
-        <p class="uxt-subheading underline-sky-blue uxt-white">UX for finance and insurance</p>
-        <h1 class="uxt-h1 uxt-white">Big financial decisions,<br> made&nbsp;clear</h1>
-        <p class="uxt-p uxt-p-lg uxt-white">We find where your customers hesitate, redesign that step with your compliance team, and measure what&nbsp;changes.</p>
+        <p class="uxt-subheading underline-sky-blue uxt-white">Finance and insurance</p>
+        <h1 class="uxt-h1 uxt-white">UX design for the finance<br> and insurance industry</h1>
+        <p class="uxt-p uxt-p-lg uxt-white">We make big financial decisions clear for your customers, and easier for the teams behind&nbsp;them.</p>
         <!-- @include partials/elements/button.html type="primary" mod="uxt-button-dark" label="Book a Discovery Call" href="#book-call" -->
       </div>
     </div>
     <!-- @include partials/sections/logos.html -->
   </div>
 
-  <!-- ================= 2. FOUR QUESTIONS (High; new, PART AC) ================= -->
+  <!-- ================= 2. WHO WE DESIGN FOR (PART AC) ================= -->
+  <!-- @include partials/sections/industry-segments.html -->
+
+  <!-- ================= 3. FOUR QUESTIONS (High; PART AC) ================= -->
   <!-- @include partials/sections/decision-questions.html -->
 
-  <!-- ================= 3. CLIENT WORK (quote PART AC, story cards Part C) ================= -->
-  <!-- @include partials/sections/client-voice.html -->
+  <!-- ================= 4. CLIENT WORK (High; case cards Part C, drawings and quote PART AC) ================= -->
+  <!-- @include partials/sections/industry-cases.html -->
 
-  <!-- ================= 4. KEEP THE RULE, FIX THE EXPERIENCE (High; Deep Navy, PART AC) ================= -->
+  <!-- ================= 5. KEEP THE RULE, FIX THE EXPERIENCE (High; Deep Navy, PART AC) ================= -->
   <!-- @include partials/sections/rule-and-experience.html -->
 
-  <!-- ================= 5. TOOLS FOR YOUR TEAMS (PART AC) ================= -->
-  <!-- @include partials/sections/team-tools.html -->
+  <!-- ================= 6. TOOLS FOR YOUR TEAMS (High; PART AC) ================= -->
+  <!-- @include partials/sections/team-platforms.html -->
 
-  <!-- ================= 6. HOW WE WORK (approved section, unchanged) ================= -->
+  <!-- ================= 7. HOW WE WORK (approved section, unchanged) ================= -->
   <!-- @include partials/sections/process.html -->
 
-  <!-- ================= 7. WHAT TO EXPECT + STATS (Warm Glow, PART AC) ================= -->
+  <!-- ================= 8. WAYS TO WORK WITH US (approved section, Part C; only the audit link is set) ================= -->
+  <div class="uxt-full uxt-section uxt-engage">
+    <div class="uxt-container">
+      <div class="uxt-heading">
+        <p class="uxt-subheading underline-sky-blue">Ways to work with us</p>
+        <h2 class="uxt-h2">Hire our judgment, not just our hands</h2>
+      </div>
+
+      <div class="uxt-engage-grid">
+        <div class="uxt-engage-item">
+          <span class="uxt-accent uxt-accent-strong">Clarity before you commit</span>
+          <h3 class="uxt-h3">UX Audit</h3>
+          <p class="uxt-p">Best for teams unsure what's holding growth back.</p>
+          <a href="#book-call" class="uxt-button uxt-button-secondary">
+            <span class="uxt-button-label">Start an Audit</span>
+            <span class="uxt-button-circle">
+              <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+          </a>
+        </div>
+        <div class="uxt-engage-item">
+          <span class="uxt-accent uxt-accent-strong">A defined piece of work</span>
+          <h3 class="uxt-h3">Fixed-Cost Project</h3>
+          <p class="uxt-p">Best for a clear goal and scope: a redesign, a launch, or a build.</p>
+          <a href="#book-call" class="uxt-button uxt-button-secondary">
+            <span class="uxt-button-label">Book a Discovery Call</span>
+            <span class="uxt-button-circle">
+              <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+          </a>
+        </div>
+        <div class="uxt-engage-item">
+          <span class="uxt-accent uxt-accent-strong">Ongoing design + strategy support</span>
+          <h3 class="uxt-h3">Retainership</h3>
+          <p class="uxt-p">Best for teams that need senior design and testing every month.</p>
+          <a href="#book-call" class="uxt-button uxt-button-secondary">
+            <span class="uxt-button-label">Book a Discovery Call</span>
+            <span class="uxt-button-circle">
+              <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= 9. WHAT TO EXPECT + STATS (Warm Glow, PART AC) ================= -->
   <!-- @include partials/sections/what-to-expect.html -->
 
-  <!-- ================= 8. FAQ (Part C; approved heading and two groups) ================= -->
+  <!-- ================= 10. FAQ (Part C; approved heading and two groups) ================= -->
   <div class="uxt-full uxt-section uxt-faq">
     <div class="uxt-container">
       <!-- @include partials/elements/heading.html sub="FAQs" title="What we observe, think, and learn" -->

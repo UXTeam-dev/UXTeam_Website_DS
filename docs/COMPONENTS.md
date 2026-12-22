@@ -41,24 +41,24 @@ Icons: `<!-- @icon name size="32" class="uxt-…" -->` inlines a Phosphor Light 
 | `capabilities.html` | Sticky tabs + stacked capability cards | `.uxt-wwd` only | `uxt-cap-tab`, `uxt-cap-card`. Needs `capabilities-script.html` once at the end of the page |
 | `why.html` | Why choose UXTeam, four icon columns | `.uxt-wwd` only | `uxt-why-item`, `uxt-why-icon` |
 | `decision-questions.html` | Four customer questions, each with a drawn scene, our answer and a metric | `.uxt-finance` only | `uxt-finance-question`, `uxt-finance-scene`, `uxt-finance-metric` |
-| `client-voice.html` | One published client quote with its facts, then three story cards | `.uxt-finance` only | `uxt-finance-voice`, `uxt-finance-quote`, `uxt-finance-facts` |
+| `industry-segments.html` | Six kinds of company, each with a spot illustration | `.uxt-finance` only | `uxt-finance-segment`, `uxt-finance-segment-art` |
+| `industry-cases.html` | One wide case with a published quote, two cases below; concept drawings | `.uxt-finance` only | `uxt-case-card` + `uxt-finance-case`, `uxt-finance-case-art`, `uxt-finance-voice` |
 | `rule-and-experience.html` | Regulated moments in rows: how it often shows up, how we design it. Deep Navy | `.uxt-finance` only | `uxt-finance-rule`, `uxt-finance-rule-usual`, `uxt-finance-rule-ours` |
-| `team-tools.html` | Three internal roles beside one tall scene | `.uxt-finance` only | `uxt-finance-role`, `uxt-finance-scene-tall` |
+| `team-platforms.html` | Three full-width role platforms that stack on scroll | `.uxt-finance` only | `uxt-finance-platform`, `uxt-finance-app` |
 | `what-to-expect.html` | Four promises and the stats row. Warm Glow | `.uxt-finance` only | `uxt-finance-expect-item` |
 
 A section that works only inside `.uxt-wwd`, `.uxt-about` or `.uxt-finance` is used on another page only after its styles move to a shared PART (CSS-GUIDE 5.4).
 
 ## Graphics (`src/partials/graphics/`)
 
-Drawn scenes, family 4 (docs/GRAPHICS.md 6). The main card sits inside x 125 to 460, so narrow screens crop the sides and the text keeps its size. All work inside `.uxt-finance` only.
+Drawn SVG, all illustrative (docs/GRAPHICS.md 5 and 6). Used inside `.uxt-finance` only for now.
 
 | Partial | Shows |
 |---|---|
-| `scene-compare.html` | Two plans, only what differs, and why one fits |
-| `scene-price.html` | A full monthly price, what makes it up, what would lower it |
-| `scene-verify.html` | One identity request, the reason, the time left, progress saved |
-| `scene-claim.html` | Claim status, who has it, what is next and when |
-| `scene-underwriting.html` | Tall scene: an application, an AI suggestion with reasons and source, a person decides |
+| `scene-compare.html`, `scene-loan.html`, `scene-address.html`, `scene-claim.html` | One customer moment each, 585 x 400. The cards sit inside x 126 to 458, so narrow screens crop the sides and the text keeps its size |
+| `app-underwriting.html`, `app-claims.html`, `app-advisor.html` | A full team platform, 1120 x 500. The decision panel sits at the right, x 764 to 1086, and is what mobile shows |
+| `case-alfred.html` (and `-small`), `case-fwd.html`, `case-enoviq.html` | What the work did for a client, as a concept drawing, never the client's screens |
+| `spot-*.html` | Inline copies of the spot illustrations in `assets/graphics/spot/` |
 
 ## Global (`src/global/`)
 

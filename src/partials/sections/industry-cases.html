@@ -1,0 +1,60 @@
+<!--
+  SECTION: Client work for one industry. One wide case with the client's
+  published quote, then two cases side by side. Same card as the homepage
+  outcomes (Part C: uxt-case-card, uxt-case-top, uxt-case-title); each has a
+  concept drawing of what the work did, never a client screen
+  (docs/GRAPHICS.md 8). First used on the finance and insurance page
+  (src/pages/industry-finance-insurance.html).
+  Use: proof on an industry page. Quotes are word for word from the published
+  story; facts come from the same story. No numbers unless they are on the
+  safe list (knowledge file, section 10).
+  Scope: PART AC (.uxt-finance) for the drawings and the quote.
+  Tablet and mobile: one column; the wide drawing swaps to its small version.
+-->
+<div class="uxt-full uxt-section uxt-finance-work">
+  <div class="uxt-container">
+    <!-- @include partials/elements/heading.html sub="Client work" title="Insurance and investment teams we&rsquo;ve&nbsp;designed&nbsp;for" -->
+
+    <div class="uxt-finance-cases">
+      <article class="uxt-case-card uxt-finance-case uxt-finance-case-wide">
+        <div class="uxt-case-top">
+          <img class="uxt-finance-logo" src="/wp-content/uploads/2026/09/Alfred-Holdings-featured-logo.png" alt="Alfred Holdings" width="560" height="256" loading="lazy">
+          <span class="uxt-accent">Insurance and investment, Dubai</span>
+        </div>
+        <h3 class="uxt-h3 uxt-case-title">Two platforms full of hard choices. We audited both, then redesigned the key journeys around one clear next&nbsp;step.</h3>
+        <!-- @include partials/graphics/case-alfred.html -->
+        <!-- @include partials/graphics/case-alfred-small.html -->
+        <div class="uxt-finance-voice">
+          <blockquote class="uxt-finance-quote">&ldquo;UXTeam helped us improve complex insurance and investment journeys into more intuitive, conversion focused experiences driven by UX strategy and structured execution, while maintaining clarity and trust for end&nbsp;users.&rdquo;</blockquote>
+          <div class="uxt-finance-voice-side">
+            <div class="uxt-finance-person">
+              <img src="/wp-content/uploads/2026/09/alfred_holdings_owner_img.webp" alt="" width="64" height="64" loading="lazy">
+              <span class="uxt-finance-person-name"><span class="uxt-label">Hussain Fakhruddin</span><span class="uxt-accent">Group CTO,<br>Alfred Holdings</span></span>
+            </div>
+            <!-- @include partials/elements/button.html type="secondary" label="Read Story" href="/success-story/driving-ux-strategy-conversion-focused-design-across-alfred-holdings-platforms/" -->
+          </div>
+        </div>
+      </article>
+
+      <a href="/success-story/helping-a-leading-asian-insurer-accelerate-innovation-through-strategic-ux/" class="uxt-case-card uxt-finance-case uxt-button-trigger">
+        <div class="uxt-case-top">
+          <img class="uxt-finance-logo" src="/wp-content/uploads/2026/09/FWD-featured-logo.png" alt="FWD Group" width="372" height="256" loading="lazy">
+          <span class="uxt-accent">Life and health insurance, Hong Kong</span>
+        </div>
+        <h3 class="uxt-h3 uxt-case-title">Early ideas from an insurer&rsquo;s innovation teams, turned into prototypes leaders could&nbsp;discuss.</h3>
+        <!-- @include partials/graphics/case-fwd.html -->
+        <div class="uxt-finance-case-foot"><!-- @include partials/elements/button-in-card.html label="Read Story" --></div>
+      </a>
+
+      <a href="/success-story/helping-an-insurtech-company-simplify-complex-ideas-with-presentation-design/" class="uxt-case-card uxt-finance-case uxt-button-trigger">
+        <div class="uxt-case-top">
+          <img class="uxt-finance-logo" src="/wp-content/uploads/2026/09/EnoviQ-featured-logo.png" alt="Enoviq" width="368" height="256" loading="lazy">
+          <span class="uxt-accent">InsurTech, Singapore</span>
+        </div>
+        <h3 class="uxt-h3 uxt-case-title">A complex InsurTech product, turned into a presentation that makes the idea easy to&nbsp;follow.</h3>
+        <!-- @include partials/graphics/case-enoviq.html -->
+        <div class="uxt-finance-case-foot"><!-- @include partials/elements/button-in-card.html label="Read Story" --></div>
+      </a>
+    </div>
+  </div>
+</div>
