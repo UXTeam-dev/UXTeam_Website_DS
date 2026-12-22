@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.1.16 · 22 Dec 2026
+
+Finance and insurance page: use of the Alfred Holdings quote and Hussain Fakhruddin's photo is approved. `docs/OPEN-ITEMS.md` updated; no change to the page.
+
 ## 2.1.15 · 22 Dec 2026
 
 Finance and insurance page: use of the Alfred Holdings, FWD Group and Enoviq names is approved. `docs/OPEN-ITEMS.md` updated; no change to the page.
