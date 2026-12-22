@@ -57,7 +57,8 @@ Each is built as a partial with a new PART the first time a page needs it (LLM.m
 ## Finance and insurance page: to confirm with Chintan before publishing
 
 - **Two versions exist.** This page and "FinTech and insurance" on `claude/modest-hopper-13bbz0` cover the same topic. Pick one; publish only one.
-- **Client permission** to use the Alfred Holdings quote, name and photo, and the FWD Group and Enoviq names, on an industry page. All are already public on the success stories.
+- **Client names: approved 22 Dec 2026.** Alfred Holdings, FWD Group and Enoviq may be named on this page.
+- **Quote and photo.** Confirm the Alfred Holdings quote and Hussain Fakhruddin's photo may be used here too. Both are already public on the success story.
 - **FWD Group projects.** The three prototypes named under "Tools for your teams" come from the live FWD story, where some project text is still marked "Description (Draft)". Confirm the wording.
 - **FWD Group location.** The story page says Hong Kong (used here); the listing says Singapore.
 - **Compliance reviews.** The hero and FAQ say we work with the client's compliance team and plan their reviews from the audit on. Confirm this is how projects run.
