@@ -1,0 +1,37 @@
+<!--
+  GRAPHIC: Identity check. One request, the reason, the time left, progress saved.
+  Family 4 drawn scene (docs/GRAPHICS.md 6). Illustrative, no client data.
+  First used on the finance and insurance page. Type classes and the frame:
+  PART AC (.uxt-finance). The main card stays inside x 125 to 460, so on
+  narrow screens the sides crop and the text keeps its size.
+-->
+<div class="uxt-finance-scene" role="img" aria-label="Illustrative identity check: step 2 of 3 with the time left, the reason for the request, and a note that progress is saved.">
+  <svg viewBox="0 0 585 330" preserveAspectRatio="xMidYMid slice" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+    <defs>
+      <filter id="uxt-fin-verify-blur" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="60"/></filter>
+      <filter id="uxt-fin-verify-card" filterUnits="userSpaceOnUse" x="0" y="0" width="585" height="330"><feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#000" flood-opacity="0.24"/></filter>
+      <linearGradient id="uxt-fin-verify-g4" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#A9FBFF"/><stop offset="1" stop-color="#FEDFBA"/></linearGradient>
+    </defs>
+    <rect width="585" height="330" fill="#0A1B33"/>
+    <circle cx="80" cy="300" r="150" fill="#A5ECFF" fill-opacity="0.2" filter="url(#uxt-fin-verify-blur)"/>
+    <circle cx="520" cy="20" r="140" fill="#00BFF2" fill-opacity="0.2" filter="url(#uxt-fin-verify-blur)"/>
+    <g filter="url(#uxt-fin-verify-card)"><rect x="128" y="26" width="328" height="234" rx="12" fill="#FFFFFF"/></g>
+    <text class="uxt-finance-type-b" x="148" y="55" font-size="13" fill="#6F7680">Step 2 of 3</text>
+    <text class="uxt-finance-type-bb" x="436" y="55" font-size="12" fill="#0A1B33" text-anchor="end">About 2 minutes left</text>
+    <rect x="148" y="66" width="92" height="5" rx="2.5" fill="#0A1B33"/>
+    <rect x="246" y="66" width="92" height="5" rx="2.5" fill="url(#uxt-fin-verify-g4)"/>
+    <rect x="344" y="66" width="92" height="5" rx="2.5" fill="#E6EAEE"/>
+    <text class="uxt-finance-type-h" x="148" y="102" font-size="19" fill="#0A1B33">Add your photo ID</text>
+    <rect x="148" y="116" width="288" height="62" rx="8" fill="#F2F3F8"/>
+    <circle cx="169" cy="147" r="10" stroke="#0A1B33" stroke-width="1.5"/><path d="M169 146v5" stroke="#0A1B33" stroke-width="1.5" stroke-linecap="round"/><circle cx="169" cy="142.5" r="1" fill="#0A1B33"/>
+    <text class="uxt-finance-type-bb" x="190" y="142" font-size="13" fill="#0A1B33">Why we ask</text>
+    <text class="uxt-finance-type-b" x="190" y="161" font-size="13" fill="#0A1B33">The law asks us to check who you are.</text>
+    <rect x="148" y="192" width="130" height="48" rx="24" fill="#0A1B33"/>
+    <text class="uxt-finance-type-bb" x="213" y="221" font-size="14" fill="#FFFFFF" text-anchor="middle">Take a photo</text>
+    <text class="uxt-finance-type-bb" x="298" y="221" font-size="14" fill="#0A1B33">Upload a file</text>
+    <g filter="url(#uxt-fin-verify-card)"><rect x="186" y="272" width="270" height="40" rx="12" fill="#FFFFFF"/></g>
+    <circle cx="208" cy="292" r="9" fill="#E4F5D4"/><path d="M204.2 292.2l2.6 2.6 5-5.4" stroke="#22661A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <text class="uxt-finance-type-bb" x="226" y="296.5" font-size="13" fill="#0A1B33">Saved. You can finish this later.</text>
+
+  </svg>
+</div>

@@ -54,6 +54,17 @@ Each is built as a partial with a new PART the first time a page needs it (LLM.m
 
 - New sections never get real client mockups or screenshots, only labeled placeholders (`partials/elements/placeholder.html`, docs/GRAPHICS.md section 8). The team adds images later.
 
+## Finance and insurance page: to confirm with Chintan before publishing
+
+- **Two versions exist.** This page and "FinTech and insurance" on `claude/modest-hopper-13bbz0` cover the same topic. Pick one; publish only one.
+- **Client permission** to use the Alfred Holdings quote, name and photo, and the FWD Group and Enoviq names, on an industry page. All are already public on the success stories.
+- **FWD Group projects.** The three prototypes named under "Tools for your teams" come from the live FWD story, where some project text is still marked "Description (Draft)". Confirm the wording.
+- **FWD Group location.** The story page says Hong Kong (used here); the listing says Singapore.
+- **Compliance reviews.** The hero and FAQ say we work with the client's compliance team and plan their reviews from the audit on. Confirm this is how projects run.
+- **Metrics.** The four "We'd measure" metrics are proposals, not results.
+- **URL and menu.** `/industries/finance-insurance/` is proposed. There is no Industries item in the current menu.
+- **Figma and CSS.** No Figma frame yet. PART AC to be agreed with the developers.
+
 ## To confirm
 
 - The no gradient cards rule (LLM.md 8.5) keeps the G6 rows on the approved Success Story detail page as they are. Confirm, or switch them to white cards.

@@ -1,0 +1,47 @@
+<!--
+  GRAPHIC: Compare screen. Two plans, only the differences, and why one fits.
+  Family 4 drawn scene (docs/GRAPHICS.md 6). Illustrative, no client data.
+  First used on the finance and insurance page. Type classes and the frame:
+  PART AC (.uxt-finance). The main card stays inside x 125 to 460, so on
+  narrow screens the sides crop and the text keeps its size.
+-->
+<div class="uxt-finance-scene" role="img" aria-label="Illustrative comparison screen: two plans side by side showing only what differs, with the better match explained in plain words.">
+  <svg viewBox="0 0 585 330" preserveAspectRatio="xMidYMid slice" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+    <defs>
+      <filter id="uxt-fin-compare-blur" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="60"/></filter>
+      <filter id="uxt-fin-compare-card" filterUnits="userSpaceOnUse" x="0" y="0" width="585" height="330"><feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#000" flood-opacity="0.24"/></filter>
+      <linearGradient id="uxt-fin-compare-g4" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#A9FBFF"/><stop offset="1" stop-color="#FEDFBA"/></linearGradient>
+    </defs>
+    <rect width="585" height="330" fill="#0A1B33"/>
+    <circle cx="60" cy="20" r="150" fill="#A5ECFF" fill-opacity="0.2" filter="url(#uxt-fin-compare-blur)"/>
+    <circle cx="530" cy="300" r="140" fill="#00BFF2" fill-opacity="0.2" filter="url(#uxt-fin-compare-blur)"/>
+    <g filter="url(#uxt-fin-compare-card)"><rect x="128" y="28" width="328" height="222" rx="12" fill="#FFFFFF"/></g>
+    <text class="uxt-finance-type-h" x="148" y="58" font-size="17" fill="#0A1B33">What’s different</text>
+    <rect x="414" y="46" width="24" height="14" rx="7" fill="#0A1B33"/>
+    <circle cx="431" cy="53" r="5" fill="#FFFFFF"/>
+    <text class="uxt-finance-type-b" x="408" y="57.5" font-size="12" fill="#6F7680" text-anchor="end">Hide the same</text>
+    <rect x="346" y="72" width="96" height="166" rx="8" fill="#FFFFFF" stroke="url(#uxt-fin-compare-g4)" stroke-width="3"/>
+    <text class="uxt-finance-type-bb" x="250" y="94" font-size="13" fill="#0A1B33">Essential</text>
+    <text class="uxt-finance-type-bb" x="358" y="94" font-size="13" fill="#0A1B33">Plus</text>
+    <path d="M148 106H338" stroke="#E6EAEE"/><path d="M356 106H432" stroke="#E6EAEE"/>
+    <text class="uxt-finance-type-b" x="148" y="127" font-size="13" fill="#6F7680">Hospital</text>
+    <text class="uxt-finance-type-b" x="250" y="127" font-size="13" fill="#0A1B33">Shared room</text>
+    <text class="uxt-finance-type-bb" x="358" y="127" font-size="13" fill="#0A1B33">Own room</text>
+    <path d="M148 139H338" stroke="#E6EAEE"/><path d="M356 139H432" stroke="#E6EAEE"/>
+    <text class="uxt-finance-type-b" x="148" y="160" font-size="13" fill="#6F7680">Dental</text>
+    <text class="uxt-finance-type-b" x="250" y="160" font-size="13" fill="#0A1B33">Not covered</text>
+    <text class="uxt-finance-type-bb" x="358" y="160" font-size="13" fill="#0A1B33">Covered</text>
+    <path d="M148 172H338" stroke="#E6EAEE"/><path d="M356 172H432" stroke="#E6EAEE"/>
+    <text class="uxt-finance-type-b" x="148" y="193" font-size="13" fill="#6F7680">You pay first</text>
+    <text class="uxt-finance-type-b" x="250" y="193" font-size="13" fill="#0A1B33">$1,000</text>
+    <text class="uxt-finance-type-bb" x="358" y="193" font-size="13" fill="#0A1B33">$500</text>
+    <path d="M148 205H338" stroke="#E6EAEE"/><path d="M356 205H432" stroke="#E6EAEE"/>
+    <text class="uxt-finance-type-b" x="148" y="226" font-size="13" fill="#6F7680">Each month</text>
+    <text class="uxt-finance-type-b" x="250" y="226" font-size="13" fill="#0A1B33">$48</text>
+    <text class="uxt-finance-type-bb" x="358" y="226" font-size="13" fill="#0A1B33">$72</text>
+    <g filter="url(#uxt-fin-compare-card)"><rect x="156" y="262" width="300" height="46" rx="12" fill="#FFFFFF"/></g>
+    <circle cx="180" cy="285" r="9" fill="#E4F5D4"/><path d="M176.2 285.2l2.6 2.6 5-5.4" stroke="#22661A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <text class="uxt-finance-type-bb" x="198" y="289.5" font-size="13" fill="#0A1B33">You asked for dental. Plus includes it.</text>
+
+  </svg>
+</div>

@@ -1,0 +1,58 @@
+<!--
+  GRAPHIC: Underwriting review. The case, the AI suggestion with reasons and source, and the person who decides.
+  Family 4 drawn scene (docs/GRAPHICS.md 6). Illustrative, no client data.
+  First used on the finance and insurance page. Type classes and the frame:
+  PART AC (.uxt-finance). The main card stays inside x 125 to 460, so on
+  narrow screens the sides crop and the text keeps its size.
+-->
+<div class="uxt-finance-scene uxt-finance-scene-tall" role="img" aria-label="Illustrative underwriting screen: a group health application, an AI price suggestion with its reasons and source, and a person choosing to change or approve it.">
+  <svg viewBox="0 0 585 600" preserveAspectRatio="xMidYMid slice" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+    <defs>
+      <filter id="uxt-fin-underwriting-blur" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="60"/></filter>
+      <filter id="uxt-fin-underwriting-card" filterUnits="userSpaceOnUse" x="0" y="0" width="585" height="600"><feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#000" flood-opacity="0.24"/></filter>
+      <linearGradient id="uxt-fin-underwriting-g4" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#A9FBFF"/><stop offset="1" stop-color="#FEDFBA"/></linearGradient>
+    </defs>
+    <rect width="585" height="600" fill="#0A1B33"/>
+    <circle cx="60" cy="60" r="150" fill="#A5ECFF" fill-opacity="0.2" filter="url(#uxt-fin-underwriting-blur)"/>
+    <circle cx="530" cy="560" r="140" fill="#00BFF2" fill-opacity="0.2" filter="url(#uxt-fin-underwriting-blur)"/>
+    <g filter="url(#uxt-fin-underwriting-card)"><path d="M88 72a12 12 0 0 1 12-12h384a12 12 0 0 1 12 12V620H88z" fill="#FFFFFF"/></g>
+    <circle cx="131" cy="77" r="3" fill="#C9D3DC"/>
+    <circle cx="142" cy="77" r="3" fill="#C9D3DC"/>
+    <circle cx="153" cy="77" r="3" fill="#C9D3DC"/>
+    <path d="M88 94H496" stroke="#E6EAEE"/>
+    <text class="uxt-finance-type-b" x="128" y="138" font-size="13" fill="#6F7680">Group health application</text>
+    <text class="uxt-finance-type-h" x="128" y="164" font-size="21" fill="#0A1B33">A team of 240 people</text>
+    <rect x="128" y="182" width="328" height="1" rx="0" fill="#E6EAEE"/>
+    <text class="uxt-finance-type-b" x="128" y="210" font-size="14" fill="#0A1B33">Age mix</text>
+    <rect x="222" y="201" width="150" height="8" rx="4" fill="#F2F3F8"/>
+    <rect x="222" y="201" width="56.0" height="8" rx="4" fill="#0A1B33"/>
+    <text class="uxt-finance-type-b" x="456" y="210" font-size="13" fill="#6F7680" text-anchor="end">Low risk</text>
+    <text class="uxt-finance-type-b" x="128" y="244" font-size="14" fill="#0A1B33">Sector</text>
+    <rect x="222" y="235" width="150" height="8" rx="4" fill="#F2F3F8"/>
+    <rect x="222" y="235" width="67.2" height="8" rx="4" fill="#0A1B33"/>
+    <text class="uxt-finance-type-b" x="456" y="244" font-size="13" fill="#6F7680" text-anchor="end">Low risk</text>
+    <text class="uxt-finance-type-b" x="128" y="278" font-size="14" fill="#0A1B33">Past claims</text>
+    <rect x="222" y="269" width="150" height="8" rx="4" fill="#F2F3F8"/>
+    <rect x="222" y="269" width="120.0" height="8" rx="4" fill="url(#uxt-fin-underwriting-g4)"/>
+    <text class="uxt-finance-type-bb" x="456" y="278" font-size="13" fill="#0A1B33" text-anchor="end">Check this</text>
+    <g filter="url(#uxt-fin-underwriting-card)"><rect x="128" y="306" width="328" height="200" rx="12" fill="#FFFFFF"/></g>
+    <path d="M156 332l2.2 5.8 5.8 2.2-5.8 2.2-2.2 5.8-2.2-5.8-5.8-2.2 5.8-2.2z" fill="url(#uxt-fin-underwriting-g4)" stroke="#0A1B33" stroke-width="1.2" stroke-linejoin="round"/>
+    <text class="uxt-finance-type-bb" x="174" y="345" font-size="13" fill="#6F7680">AI suggestion</text>
+    <text class="uxt-finance-type-h" x="148" y="374" font-size="20" fill="#0A1B33">Raise the price by 6%</text>
+    <text class="uxt-finance-type-bb" x="148" y="400" font-size="13" fill="#0A1B33">Why</text>
+    <circle cx="151" cy="418" r="2" fill="#0A1B33"/><circle cx="151" cy="440" r="2" fill="#0A1B33"/>
+    <text class="uxt-finance-type-b" x="162" y="422.5" font-size="13" fill="#0A1B33">Claims went up two years in a row</text>
+    <text class="uxt-finance-type-b" x="162" y="444.5" font-size="13" fill="#0A1B33">Two large claims are still open</text>
+    <path d="M148 458H436" stroke="#E6EAEE"/>
+    <text class="uxt-finance-type-b" x="148" y="484" font-size="13" fill="#6F7680">Sources</text>
+    <text class="uxt-finance-type-bb" x="206" y="484" font-size="13" fill="#0A1B33">Claims report, page 4</text>
+    <path d="M206 488.5H337" stroke="#0A1B33" stroke-opacity="0.35"/>
+    <g filter="url(#uxt-fin-underwriting-card)"><rect x="140" y="522" width="312" height="54" rx="27" fill="#FFFFFF"/></g>
+    <text class="uxt-finance-type-bb" x="166" y="554" font-size="14" fill="#0A1B33">Your call</text>
+    <rect x="250" y="530" width="92" height="38" rx="19" fill="#F2F3F8"/>
+    <text class="uxt-finance-type-bb" x="296" y="554" font-size="13" fill="#0A1B33" text-anchor="middle">Change</text>
+    <rect x="350" y="530" width="94" height="38" rx="19" fill="#0A1B33"/>
+    <text class="uxt-finance-type-bb" x="397" y="554" font-size="13" fill="#FFFFFF" text-anchor="middle">Approve</text>
+
+  </svg>
+</div>

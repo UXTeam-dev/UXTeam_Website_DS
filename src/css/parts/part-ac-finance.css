@@ -1,0 +1,511 @@
+/* =====================================================================
+   PART AC | FINANCE AND INSURANCE PAGE  (no Figma frame yet)
+   HTML: src/pages/industry-finance-insurance.html, wrapped in
+         <div class="uxt-home uxt-finance">
+   Scope: .uxt-finance
+   Reuses the homepage styles (Part C) for the hero, logo strip, story
+   cards, process, stats and FAQ. This part only adds what is new:
+     1. Four questions: 2 x 2 cards, a drawn scene on top, a metric below.
+     2. Client work: one published quote with its facts, over hairlines.
+     3. Rules: the page's Deep Navy band (as the services band, Part C),
+        five rows with the "How we design it" column in one gradient stroke.
+     4. Team tools: three roles beside one tall drawn scene.
+     5. What to expect: the page's Warm Glow band (as the homepage
+        approach band, Part C), four columns, then the Part C stats row.
+   Letter AC: S to AB are used on main or on other branches.
+   ===================================================================== */
+
+/* ---------- Shared on this page ---------- */
+.uxt-finance .uxt-h2:not(.uxt-white),
+.uxt-finance .uxt-h3:not(.uxt-white),
+.uxt-finance .uxt-h3-sm:not(.uxt-white) {
+    color: var(--uxt-color-navy) !important;
+}
+
+.uxt-finance .uxt-h2 {
+    text-wrap: balance;
+}
+
+.uxt-finance .uxt-h3,
+.uxt-finance .uxt-h3-sm,
+.uxt-finance .uxt-heading > .uxt-p {
+    text-wrap: balance;
+}
+
+.uxt-finance .uxt-p {
+    text-wrap: pretty;
+}
+
+.uxt-finance .uxt-heading > .uxt-p {
+    max-width: 720px;
+    margin: 6px auto 0 !important;
+}
+
+/* Labels stay at full contrast on this page */
+.uxt-finance .uxt-accent {
+    opacity: 0.8;
+}
+
+/* Drawn scenes: the SVG keeps its height and crops at the sides, so the
+   text inside never shrinks below its drawn size on small screens */
+.uxt-finance .uxt-finance-scene {
+    height: 330px;
+    overflow: hidden;
+    background: var(--uxt-color-navy);
+}
+
+.uxt-finance .uxt-finance-scene > svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+.uxt-finance .uxt-finance-scene.uxt-finance-scene-tall {
+    height: 100%;
+    min-height: 600px;
+    border-radius: 8px;
+}
+
+.uxt-finance .uxt-finance-type-h {
+    font-family: var(--uxt-font-aeonik);
+    font-weight: 500;
+}
+
+.uxt-finance .uxt-finance-type-b {
+    font-family: var(--uxt-font-manrope);
+    font-weight: 400;
+}
+
+.uxt-finance .uxt-finance-type-bb {
+    font-family: var(--uxt-font-manrope);
+    font-weight: 600;
+}
+
+/* ---------- 1. Four questions ---------- */
+.uxt-finance .uxt-finance-question-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px;
+}
+
+.uxt-finance .uxt-finance-question {
+    display: flex;
+    flex-direction: column;
+    margin: 0 !important;
+    border: 1px solid var(--uxt-color-border);
+    border-radius: 8px;
+    background: #ffffff;
+    overflow: hidden;
+}
+
+.uxt-finance .uxt-finance-question-body {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    padding: 34px 40px 28px;
+}
+
+.uxt-finance .uxt-finance-question-body .uxt-h3 {
+    margin: 10px 0 14px !important;
+}
+
+.uxt-finance .uxt-finance-question-body .uxt-p {
+    margin-bottom: 28px !important;
+}
+
+.uxt-finance .uxt-finance-metric {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 4px 16px;
+    margin: auto 0 0 !important;
+    padding: 20px 0 0 !important;
+    border-top: 1px solid var(--uxt-color-border);
+}
+
+/* ---------- 2. Client work ---------- */
+.uxt-finance .uxt-finance-work {
+    padding-top: 20px;
+}
+
+.uxt-finance .uxt-finance-voice {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 380px;
+    gap: 80px;
+    margin-bottom: 60px;
+    padding: 50px 0;
+    border-top: 1px solid var(--uxt-color-border);
+    border-bottom: 1px solid var(--uxt-color-border);
+}
+
+.uxt-finance .uxt-finance-voice-quote {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 40px;
+    margin: 0 !important;
+}
+
+.uxt-finance .uxt-finance-quote {
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+    color: var(--uxt-color-navy) !important;
+    font-family: var(--uxt-font-besley) !important;
+    font-size: 28px !important;
+    font-style: italic !important;
+    font-weight: 400 !important;
+    line-height: 1.5 !important;
+    letter-spacing: 0 !important;
+    text-wrap: pretty;
+}
+
+.uxt-finance .uxt-finance-person {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.uxt-finance .uxt-finance-person img {
+    width: 64px !important;
+    height: 64px !important;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.uxt-finance .uxt-finance-person-name {
+    display: flex;
+    flex-direction: column;
+}
+
+.uxt-finance .uxt-finance-facts {
+    display: flex;
+    flex-direction: column;
+    margin: 0 !important;
+}
+
+.uxt-finance .uxt-finance-fact {
+    padding: 20px 0;
+    border-top: 1px solid var(--uxt-color-border);
+}
+
+.uxt-finance .uxt-finance-fact:first-child {
+    padding-top: 0;
+    border-top: 0;
+}
+
+.uxt-finance .uxt-finance-fact:last-child {
+    padding-bottom: 0;
+}
+
+.uxt-finance .uxt-finance-fact .uxt-p {
+    margin-top: 4px !important;
+}
+
+.uxt-finance .uxt-story-card-logo.uxt-finance-logo {
+    width: auto !important;
+    max-width: 150px;
+    height: 64px !important;
+    align-self: flex-start;
+}
+
+/* ---------- 3. Rules (Deep Navy) ---------- */
+.uxt-finance .uxt-finance-rules {
+    padding: 164px 0 167px;
+    background: linear-gradient(180deg, #0d1315 0%, rgba(10, 27, 51, 0.9) 98.24%);
+}
+
+.uxt-finance .uxt-finance-rules .uxt-heading > .uxt-p,
+.uxt-finance .uxt-finance-rules-close-text .uxt-p {
+    color: #e4f0ff !important;
+}
+
+.uxt-finance .uxt-finance-rule-table {
+    position: relative;
+}
+
+/* One gradient stroke around the whole "How we design it" column */
+.uxt-finance .uxt-finance-rule-table::after {
+    content: '';
+    position: absolute;
+    inset: 0 0 0 auto;
+    width: 480px;
+    padding: 1px;
+    border-radius: 8px;
+    background: linear-gradient(135deg, #a9fbff 0%, #fedfba 100%);
+    -webkit-mask: linear-gradient(#ffffff 0 0) content-box, linear-gradient(#ffffff 0 0);
+    -webkit-mask-composite: xor;
+    mask: linear-gradient(#ffffff 0 0) content-box exclude, linear-gradient(#ffffff 0 0);
+    pointer-events: none;
+}
+
+.uxt-finance .uxt-finance-rule {
+    display: grid;
+    grid-template-columns: minmax(0, 330px) minmax(0, 1fr) 480px;
+    align-items: center;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.uxt-finance .uxt-finance-rule.uxt-finance-rule-head {
+    border-top: 0;
+}
+
+.uxt-finance .uxt-finance-rule-head .uxt-accent {
+    padding: 24px 40px 20px 0 !important;
+}
+
+.uxt-finance .uxt-finance-rule-head .uxt-accent:last-child {
+    padding-left: 40px !important;
+    opacity: 1;
+}
+
+.uxt-finance .uxt-finance-rule-name {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 30px 24px 30px 0 !important;
+}
+
+.uxt-finance .uxt-finance-rule-icon {
+    flex-shrink: 0;
+    color: var(--uxt-color-peach);
+}
+
+.uxt-finance .uxt-finance-rule-usual {
+    padding: 30px 40px 30px 0;
+}
+
+.uxt-finance .uxt-finance-rule-usual .uxt-p {
+    color: #acb5c2 !important;
+}
+
+.uxt-finance .uxt-finance-rule-ours {
+    padding: 30px 40px;
+}
+
+.uxt-finance .uxt-finance-rule-label {
+    display: none;
+    color: #e4f0ff !important;
+}
+
+.uxt-finance .uxt-finance-rules-close {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    margin-top: 80px;
+}
+
+.uxt-finance .uxt-finance-rules-close-text .uxt-p {
+    margin-top: 8px !important;
+}
+
+.uxt-finance .uxt-finance-rules-close .uxt-button {
+    flex-shrink: 0;
+}
+
+/* ---------- 4. Team tools ---------- */
+.uxt-finance .uxt-finance-teams {
+    padding-top: 160px;
+}
+
+.uxt-finance .uxt-finance-teams-row {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 60px;
+    align-items: stretch;
+}
+
+.uxt-finance .uxt-finance-roles {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.uxt-finance .uxt-finance-role {
+    display: grid;
+    grid-template-columns: 32px minmax(0, 1fr);
+    gap: 24px;
+    margin: 0 !important;
+    padding: 32px 0;
+    border-top: 1px solid var(--uxt-color-border);
+}
+
+.uxt-finance .uxt-finance-role:last-child {
+    border-bottom: 1px solid var(--uxt-color-border);
+}
+
+.uxt-finance .uxt-finance-role-icon {
+    margin-top: 2px;
+    color: var(--uxt-color-navy);
+}
+
+.uxt-finance .uxt-finance-role .uxt-h3 {
+    margin-bottom: 10px !important;
+}
+
+.uxt-finance .uxt-finance-role-proof {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    margin: 16px 0 0 !important;
+    padding: 0 !important;
+}
+
+/* ---------- 5. What to expect (Warm Glow) ---------- */
+.uxt-finance .uxt-finance-expect {
+    background: radial-gradient(70% 60% at 50% 100%, rgba(255, 252, 192, 0.9) 0%, rgba(237, 253, 255, 0.6) 55%, rgba(255, 255, 255, 0) 100%), #ffffff;
+}
+
+.uxt-finance .uxt-finance-expect-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 30px;
+}
+
+.uxt-finance .uxt-finance-expect-item {
+    margin: 0 !important;
+    padding-top: 32px;
+    border-top: 1px solid var(--uxt-color-border);
+}
+
+.uxt-finance .uxt-finance-expect-icon {
+    display: block;
+    color: var(--uxt-color-navy);
+}
+
+.uxt-finance .uxt-finance-expect-item .uxt-h3-sm {
+    margin: 20px 0 8px !important;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 1280px) {
+    .uxt-finance .uxt-finance-voice {
+        grid-template-columns: minmax(0, 1fr) 320px;
+        gap: 60px;
+    }
+    .uxt-finance .uxt-finance-rule {
+        grid-template-columns: minmax(0, 280px) minmax(0, 1fr) 400px;
+    }
+    .uxt-finance .uxt-finance-rule-table::after {
+        width: 400px;
+    }
+}
+
+@media (max-width: 999px) {
+    .uxt-finance .uxt-finance-question-grid {
+        gap: 24px;
+    }
+    .uxt-finance .uxt-finance-question-body {
+        padding: 28px 24px 24px;
+    }
+    .uxt-finance .uxt-finance-metric {
+        flex-direction: column;
+    }
+    .uxt-finance .uxt-finance-voice {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        margin-bottom: 40px;
+        padding: 40px 0;
+    }
+
+    .uxt-finance .uxt-finance-rules {
+        padding: 120px 0;
+    }
+    .uxt-finance .uxt-finance-rule-table::after,
+    .uxt-finance .uxt-finance-rule.uxt-finance-rule-head {
+        display: none;
+    }
+    .uxt-finance .uxt-finance-rule {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px 32px;
+        align-items: start;
+        padding: 32px 0;
+    }
+    .uxt-finance .uxt-finance-rule:last-child {
+        border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    }
+    .uxt-finance .uxt-finance-rule-name {
+        grid-column: 1 / -1;
+        padding: 0 !important;
+    }
+    .uxt-finance .uxt-finance-rule-usual {
+        padding: 0;
+    }
+    /* The gradient stroke becomes a rule beside each of our answers */
+    .uxt-finance .uxt-finance-rule-ours {
+        position: relative;
+        padding: 0 0 0 20px;
+    }
+    .uxt-finance .uxt-finance-rule-ours::before {
+        content: '';
+        position: absolute;
+        inset: 0 auto 0 0;
+        width: 2px;
+        background: linear-gradient(180deg, #a9fbff 0%, #fedfba 100%);
+    }
+    .uxt-finance .uxt-finance-rule-label {
+        display: block;
+        margin-bottom: 6px !important;
+    }
+    .uxt-finance .uxt-finance-rules-close {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 24px;
+        margin-top: 56px;
+    }
+
+    .uxt-finance .uxt-finance-teams {
+        padding-top: 110px;
+    }
+    .uxt-finance .uxt-finance-teams-row {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+    .uxt-finance .uxt-finance-expect-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 40px 30px;
+    }
+}
+
+@media (max-width: 767px) {
+    .uxt-finance .uxt-finance-question-grid {
+        grid-template-columns: 1fr;
+    }
+    .uxt-finance .uxt-finance-question-body {
+        padding: 26px 22px 22px;
+    }
+    .uxt-finance .uxt-finance-quote {
+        font-size: 22px !important;
+    }
+
+    .uxt-finance .uxt-finance-rules {
+        padding: 80px 0;
+    }
+    .uxt-finance .uxt-finance-rule {
+        grid-template-columns: 1fr;
+    }
+    .uxt-finance .uxt-finance-rule-name {
+        gap: 14px;
+    }
+
+    .uxt-finance .uxt-finance-teams {
+        padding-top: 72px;
+    }
+    .uxt-finance .uxt-finance-role {
+        gap: 16px;
+        padding: 26px 0;
+    }
+    /* The drawn window fills the width here, so the frame gets an edge */
+    .uxt-finance .uxt-finance-scene.uxt-finance-scene-tall {
+        border: 1px solid var(--uxt-color-border);
+        background: #ffffff;
+    }
+    .uxt-finance .uxt-finance-expect-grid {
+        grid-template-columns: 1fr;
+        gap: 32px;
+    }
+    .uxt-finance .uxt-finance-expect-item {
+        padding-top: 26px;
+    }
+}

@@ -40,8 +40,25 @@ Icons: `<!-- @icon name size="32" class="uxt-…" -->` inlines a Phosphor Light 
 | `faq.html` | FAQ, two columns | `.uxt-home` | `uxt-faq-col`, `uxt-faq-item` (use `elements/faq-item.html`) |
 | `capabilities.html` | Sticky tabs + stacked capability cards | `.uxt-wwd` only | `uxt-cap-tab`, `uxt-cap-card`. Needs `capabilities-script.html` once at the end of the page |
 | `why.html` | Why choose UXTeam, four icon columns | `.uxt-wwd` only | `uxt-why-item`, `uxt-why-icon` |
+| `decision-questions.html` | Four customer questions, each with a drawn scene, our answer and a metric | `.uxt-finance` only | `uxt-finance-question`, `uxt-finance-scene`, `uxt-finance-metric` |
+| `client-voice.html` | One published client quote with its facts, then three story cards | `.uxt-finance` only | `uxt-finance-voice`, `uxt-finance-quote`, `uxt-finance-facts` |
+| `rule-and-experience.html` | Regulated moments in rows: how it often shows up, how we design it. Deep Navy | `.uxt-finance` only | `uxt-finance-rule`, `uxt-finance-rule-usual`, `uxt-finance-rule-ours` |
+| `team-tools.html` | Three internal roles beside one tall scene | `.uxt-finance` only | `uxt-finance-role`, `uxt-finance-scene-tall` |
+| `what-to-expect.html` | Four promises and the stats row. Warm Glow | `.uxt-finance` only | `uxt-finance-expect-item` |
 
-A section that works only inside `.uxt-wwd` or `.uxt-about` is used on another page only after its styles move to a shared PART (CSS-GUIDE 5.4).
+A section that works only inside `.uxt-wwd`, `.uxt-about` or `.uxt-finance` is used on another page only after its styles move to a shared PART (CSS-GUIDE 5.4).
+
+## Graphics (`src/partials/graphics/`)
+
+Drawn scenes, family 4 (docs/GRAPHICS.md 6). The main card sits inside x 125 to 460, so narrow screens crop the sides and the text keeps its size. All work inside `.uxt-finance` only.
+
+| Partial | Shows |
+|---|---|
+| `scene-compare.html` | Two plans, only what differs, and why one fits |
+| `scene-price.html` | A full monthly price, what makes it up, what would lower it |
+| `scene-verify.html` | One identity request, the reason, the time left, progress saved |
+| `scene-claim.html` | Claim status, who has it, what is next and when |
+| `scene-underwriting.html` | Tall scene: an application, an AI suggestion with reasons and source, a person decides |
 
 ## Global (`src/global/`)
 

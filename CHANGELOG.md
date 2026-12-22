@@ -2,6 +2,14 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.1.14 · 22 Dec 2026
+
+New page: Finance and insurance (`src/pages/industry-finance-insurance.html`, proposed URL `/industries/finance-insurance/`). No Figma frame and no content file, so the copy was written from `docs/BRAND-GUIDE.md`, the knowledge file and the published Alfred Holdings, FWD Group and Enoviq stories.
+- New sections (partials): `decision-questions.html`, `client-voice.html`, `rule-and-experience.html`, `team-tools.html`, `what-to-expect.html`. The hero, logo strip, story cards, process, stats and FAQ are the approved homepage styles.
+- New `src/partials/graphics/` with five drawn scenes (GRAPHICS.md 6, family 4): compare, price, verify, claim, underwriting. All illustrative, no client data.
+- New CSS: PART AC (`part-ac-finance.css`), scope `.uxt-finance`. S to AB are used on `main` or on other branches.
+- Started fresh on request. The 14 Dec page on `claude/modest-hopper-13bbz0` is a separate version and was not changed.
+
 ## 2.1.13 · 7 Dec 2026
 
 Careers hero photo strip: the photos no longer use `loading="lazy"` (now `decoding="async"`). In the moving strip the browser did not always notice a lazy photo coming into view, so the last photo showed as a blank grey box. The strip is in the hero, so loading it straight away is also right for speed.

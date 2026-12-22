@@ -1,0 +1,41 @@
+<!--
+  GRAPHIC: Claim tracker. What is done, who has it now, what is next, and when.
+  Family 4 drawn scene (docs/GRAPHICS.md 6). Illustrative, no client data.
+  First used on the finance and insurance page. Type classes and the frame:
+  PART AC (.uxt-finance). The main card stays inside x 125 to 460, so on
+  narrow screens the sides crop and the text keeps its size.
+-->
+<div class="uxt-finance-scene" role="img" aria-label="Illustrative claim tracker: two steps done, a named person reviewing it today, payment next, and a date for the answer.">
+  <svg viewBox="0 0 585 330" preserveAspectRatio="xMidYMid slice" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+    <defs>
+      <filter id="uxt-fin-claim-blur" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="60"/></filter>
+      <filter id="uxt-fin-claim-card" filterUnits="userSpaceOnUse" x="0" y="0" width="585" height="330"><feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#000" flood-opacity="0.24"/></filter>
+      <linearGradient id="uxt-fin-claim-g4" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#A9FBFF"/><stop offset="1" stop-color="#FEDFBA"/></linearGradient>
+    </defs>
+    <rect width="585" height="330" fill="#0A1B33"/>
+    <circle cx="520" cy="300" r="150" fill="#A5ECFF" fill-opacity="0.2" filter="url(#uxt-fin-claim-blur)"/>
+    <circle cx="60" cy="20" r="140" fill="#00BFF2" fill-opacity="0.2" filter="url(#uxt-fin-claim-blur)"/>
+    <g filter="url(#uxt-fin-claim-card)"><rect x="128" y="24" width="328" height="238" rx="12" fill="#FFFFFF"/></g>
+    <text class="uxt-finance-type-h" x="148" y="54" font-size="17" fill="#0A1B33">Your claim</text>
+    <rect x="352" y="38" width="84" height="24" rx="12" fill="#E4F5D4"/>
+    <text class="uxt-finance-type-bb" x="394" y="54.5" font-size="12" fill="#22661A" text-anchor="middle">On track</text>
+    <path d="M158 88V226" stroke="#C9D3DC" stroke-width="1.5"/><path d="M158 88V180" stroke="#0A1B33" stroke-width="1.5"/>
+    <circle cx="158" cy="88" r="10" fill="#E4F5D4"/><path d="M154.2 88.2l2.6 2.6 5-5.4" stroke="#22661A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <text class="uxt-finance-type-b" x="182" y="92.5" font-size="14" fill="#0A1B33">We have your claim</text>
+    <text class="uxt-finance-type-b" x="436" y="92.5" font-size="13" fill="#6F7680" text-anchor="end">Mon</text>
+    <circle cx="158" cy="130" r="10" fill="#E4F5D4"/><path d="M154.2 130.2l2.6 2.6 5-5.4" stroke="#22661A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <text class="uxt-finance-type-b" x="182" y="134.5" font-size="14" fill="#0A1B33">Documents checked</text>
+    <text class="uxt-finance-type-b" x="436" y="134.5" font-size="13" fill="#6F7680" text-anchor="end">Tue</text>
+    <rect x="140" y="149" width="304" height="46" rx="8" fill="#FFFFFF" stroke="url(#uxt-fin-claim-g4)" stroke-width="3"/>
+    <circle cx="158" cy="172" r="10" fill="#0A1B33"/><circle cx="158" cy="172" r="3.5" fill="#FFFFFF"/>
+    <text class="uxt-finance-type-bb" x="182" y="176.5" font-size="14" fill="#0A1B33">Maya is reviewing it</text>
+    <text class="uxt-finance-type-bb" x="436" y="176.5" font-size="13" fill="#0A1B33" text-anchor="end">Today</text>
+    <circle cx="158" cy="226" r="9" fill="#FFFFFF" stroke="#C9D3DC" stroke-width="1.5"/>
+    <text class="uxt-finance-type-b" x="182" y="230.5" font-size="14" fill="#6F7680">Payment</text>
+    <text class="uxt-finance-type-b" x="436" y="230.5" font-size="13" fill="#6F7680" text-anchor="end">Next</text>
+    <g filter="url(#uxt-fin-claim-card)"><rect x="128" y="272" width="296" height="40" rx="12" fill="#FFFFFF"/></g>
+    <circle cx="150" cy="292" r="9" fill="#E4F5D4"/><path d="M146.2 292.2l2.6 2.6 5-5.4" stroke="#22661A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <text class="uxt-finance-type-bb" x="168" y="296.5" font-size="13" fill="#0A1B33">You’ll have an answer by Thursday.</text>
+
+  </svg>
+</div>
