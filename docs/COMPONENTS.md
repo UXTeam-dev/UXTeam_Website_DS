@@ -42,9 +42,9 @@ Icons: `<!-- @icon name size="32" class="uxt-…" -->` inlines a Phosphor Light 
 | `why.html` | Why choose UXTeam, four icon columns | `.uxt-wwd` only | `uxt-why-item`, `uxt-why-icon` |
 | `decision-questions.html` | Four customer questions, each with a drawn scene, our answer and a metric | `.uxt-finance` only | `uxt-finance-question`, `uxt-finance-scene`, `uxt-finance-metric` |
 | `industry-segments.html` | Six kinds of company, each with a spot illustration | `.uxt-finance` only | `uxt-finance-segment`, `uxt-finance-segment-art` |
-| `industry-cases.html` | One wide case with a published quote, two cases below; concept drawings | `.uxt-finance` only | `uxt-case-card` + `uxt-finance-case`, `uxt-finance-case-art`, `uxt-finance-voice` |
+| `industry-cases.html` | One row a client: story left, bento right (numbers, impact, drawn screens, quote) | `.uxt-finance` only | `uxt-finance-client`, `uxt-finance-bento`, `uxt-finance-tile` |
 | `rule-and-experience.html` | Regulated moments in rows: how it often shows up, how we design it. Deep Navy | `.uxt-finance` only | `uxt-finance-rule`, `uxt-finance-rule-usual`, `uxt-finance-rule-ours` |
-| `team-platforms.html` | Three full-width role platforms that stack on scroll | `.uxt-finance` only | `uxt-finance-platform`, `uxt-finance-app` |
+| `team-platforms.html` | Three role projects: name and description, numbered captions, then the screen; panels stack on scroll | `.uxt-finance` only | `uxt-finance-platform`, `uxt-finance-steps`, `uxt-finance-app` |
 | `what-to-expect.html` | Four promises and the stats row. Warm Glow | `.uxt-finance` only | `uxt-finance-expect-item` |
 
 A section that works only inside `.uxt-wwd`, `.uxt-about` or `.uxt-finance` is used on another page only after its styles move to a shared PART (CSS-GUIDE 5.4).
@@ -56,8 +56,8 @@ Drawn SVG, all illustrative (docs/GRAPHICS.md 5 and 6). Used inside `.uxt-financ
 | Partial | Shows |
 |---|---|
 | `scene-compare.html`, `scene-loan.html`, `scene-address.html`, `scene-claim.html` | One customer moment each, 585 x 400. The cards sit inside x 126 to 458, so narrow screens crop the sides and the text keeps its size |
-| `app-underwriting.html`, `app-claims.html`, `app-advisor.html` | A full team platform, 1120 x 500. The decision panel sits at the right, x 764 to 1086, and is what mobile shows |
-| `case-alfred.html` (and `-small`), `case-fwd.html`, `case-enoviq.html` | What the work did for a client, as a concept drawing, never the client's screens |
+| `app-underwriting.html`, `app-claims.html`, `app-agency.html` | A team tool as three zones, 360 x 336 each, one under each numbered caption. Tablet shows the last two, mobile the last one |
+| `shot-insurance.html`, `shot-investment.html`, `shot-pocket-pal.html`, `shot-dashboard.html`, `shot-presentation.html` | Screens for the client work bento, drawn from the published project descriptions, never the client's own screens |
 | `spot-*.html` | Inline copies of the spot illustrations in `assets/graphics/spot/` |
 
 ## Global (`src/global/`)

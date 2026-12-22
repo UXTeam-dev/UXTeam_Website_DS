@@ -2,6 +2,14 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.1.18 · 22 Dec 2026
+
+Finance and insurance page, second review round:
+- Hero: new H1 "We design how people insure, borrow, and invest" and a shorter intro.
+- Where people hesitate: the four screens carry less. One card, one message each, larger type, more space.
+- Client work redesigned (`industry-cases.html`): one row a client, story on the left, a bento on the right with numbers, impact, drawn screens (`shot-*.html`) and the Alfred Holdings quote. Facts come from the published stories. FWD's 19 and 11 are marked [confirm].
+- Tools for your teams (`team-platforms.html`): the project name and description lead, three numbered captions explain the screen below. Each panel now shows the FWD project it names; the advisor screen was replaced by Next Alpha (`app-agency.html`).
+
 ## 2.1.17 · 22 Dec 2026
 
 Finance and insurance page, first review round:

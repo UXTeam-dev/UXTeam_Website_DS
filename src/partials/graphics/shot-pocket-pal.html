@@ -1,0 +1,35 @@
+<!--
+  GRAPHIC: FWD Group, Pocket Pal finance tracker. Drawn from the published description, not the client’s screen.
+  Drawn for the finance and insurance page (docs/GRAPHICS.md 6). Illustrative:
+  invented names and numbers, no client data. Frame and type: PART AC.
+-->
+<div class="uxt-finance-shot" role="img" aria-label="Illustrative finance tracker: money left this month, what was spent and invested, and which insurance is missing.">
+  <svg viewBox="0 0 250 472" width="250" height="472" preserveAspectRatio="xMidYMax meet" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+    <defs>
+      <filter id="uxt-fin-pocket-pal-blur" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="60"/></filter>
+      <filter id="uxt-fin-pocket-pal-card" filterUnits="userSpaceOnUse" x="0" y="0" width="250" height="472"><feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#000" flood-opacity="0.2"/></filter>
+      <linearGradient id="uxt-fin-pocket-pal-g4" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#A9FBFF"/><stop offset="1" stop-color="#FEDFBA"/></linearGradient>
+    </defs>
+    <g filter="url(#uxt-fin-pocket-pal-card)"><rect x="20" y="28" width="210" height="520" rx="26" fill="#0A1B33"/></g>
+    <rect x="26" y="34" width="198" height="508" rx="21" fill="#FFFFFF"/>
+    <text class="uxt-finance-type-b" x="44" y="80" font-size="14" fill="#6F7680">This month</text>
+    <text class="uxt-finance-type-h" x="44" y="114" font-size="27" fill="#0A1B33">$640 left</text>
+    <rect x="44" y="134" width="162" height="9" rx="4.5" fill="#E6EAEE"/>
+    <rect x="44" y="134" width="106" height="9" rx="4.5" fill="#0A1B33"/>
+    <text class="uxt-finance-type-b" x="44" y="180" font-size="14" fill="#0A1B33">Spent</text>
+    <text class="uxt-finance-type-bb" x="206" y="180" font-size="14" fill="#0A1B33" text-anchor="end">$1,820</text>
+    <text class="uxt-finance-type-b" x="44" y="210" font-size="14" fill="#0A1B33">Invested</text>
+    <text class="uxt-finance-type-bb" x="206" y="210" font-size="14" fill="#0A1B33" text-anchor="end">$300</text>
+    <path d="M44 236H206" stroke="#E6EAEE"/>
+    <text class="uxt-finance-type-bb" x="44" y="272" font-size="15" fill="#0A1B33">Your cover</text>
+    <circle cx="54" cy="303" r="10" fill="#E4F5D4"/>
+    <path d="M50.2 303.2l2.6 2.6 5-5.4" stroke="#22661A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <text class="uxt-finance-type-b" x="76" y="308" font-size="14" fill="#0A1B33">Health</text>
+    <circle cx="54" cy="339" r="10" fill="#E4F5D4"/>
+    <path d="M50.2 339.2l2.6 2.6 5-5.4" stroke="#22661A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <text class="uxt-finance-type-b" x="76" y="344" font-size="14" fill="#0A1B33">Life</text>
+    <rect x="36" y="364" width="178" height="64" rx="8" fill="#FFFFFF" stroke="url(#uxt-fin-pocket-pal-g4)" stroke-width="3"/>
+    <text class="uxt-finance-type-bb" x="50" y="391" font-size="14" fill="#0A1B33">Income cover</text>
+    <text class="uxt-finance-type-b" x="50" y="412" font-size="13.5" fill="#C62F35">Missing</text>
+  </svg>
+</div>

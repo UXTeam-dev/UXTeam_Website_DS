@@ -1,16 +1,16 @@
 <!--
-  SECTION: Team platforms. Three roles inside the business, each with its own
-  full-width platform drawn as a working screen, and one line of published
-  work. First used on the finance and insurance page
-  (src/pages/industry-finance-insurance.html).
+  SECTION: Team platforms. Three real projects, one a role: who it is for, the
+  project name, what it does, then three numbered captions that explain the
+  three zones of the screen below them. First used on the finance and
+  insurance page (src/pages/industry-finance-insurance.html).
   Use: an industry page, for the internal side of the product (High weight).
-  Three equal panels. On desktop each panel holds under the header while the
-  next slides over it (CSS sticky, as the capability cards on What we do), so
-  every role gets the full screen.
-  The "Prototyped for FWD Group" lines come from the published FWD story. The
-  screens are illustrative, and the note under the section says so.
+  The name and description lead; the screen only supports them.
+  On desktop each panel holds under the header while the next slides over it
+  (CSS sticky), so every role gets the full screen.
+  Names and descriptions come from the published FWD story. The screens are
+  illustrative, and the note under the section says so.
   Scope: PART AC (.uxt-finance) until a second page needs it.
-  Tablet and mobile: panels stack; each screen shows its decision panel.
+  Tablet: the last two zones show. Mobile: the last one, where the work is done.
 -->
 <div class="uxt-full uxt-section uxt-finance-teams">
   <div class="uxt-container">
@@ -18,42 +18,69 @@
     <ul class="uxt-finance-platforms">
       <li class="uxt-finance-platform uxt-finance-platform-underwriting">
         <div class="uxt-finance-platform-head">
-          <div>
-            <p class="uxt-accent uxt-accent-strong uxt-white uxt-finance-platform-role"><!-- @icon scales size="24" -->Underwriters</p>
-            <h3 class="uxt-h3 uxt-white">A workbench for the renewal decision</h3>
-          </div>
-          <div>
-            <p class="uxt-p uxt-p-sm uxt-white">The evidence, the AI suggestion, and what it left out, on one screen. The underwriter makes the&nbsp;call.</p>
-            <p class="uxt-finance-platform-proof"><span class="uxt-accent uxt-white">Prototyped for FWD Group</span><span class="uxt-label uxt-white">An AI-assisted pricing tool for group health&nbsp;policies</span></p>
-          </div>
+          <p class="uxt-accent uxt-accent-strong uxt-white uxt-finance-platform-role"><!-- @icon scales size="24" -->Prototyped for FWD Group underwriters</p>
+          <h3 class="uxt-h2 uxt-white">AI for Group Underwriting</h3>
+          <p class="uxt-p uxt-white">An internal tool for quoting group health insurance. AI recommends the price for a company, and the underwriter makes the final&nbsp;call.</p>
         </div>
+        <ol class="uxt-finance-steps">
+          <li class="uxt-finance-step">
+            <span class="uxt-label uxt-finance-step-num">1</span>
+            <span class="uxt-finance-step-text"><span class="uxt-label uxt-white">The request</span><span class="uxt-p uxt-p-sm">Who needs cover, and what they claimed before.</span></span>
+          </li>
+          <li class="uxt-finance-step">
+            <span class="uxt-label uxt-finance-step-num">2</span>
+            <span class="uxt-finance-step-text"><span class="uxt-label uxt-white">The AI suggestion</span><span class="uxt-p uxt-p-sm">A price, the reasons, and what it left out.</span></span>
+          </li>
+          <li class="uxt-finance-step">
+            <span class="uxt-label uxt-finance-step-num">3</span>
+            <span class="uxt-finance-step-text"><span class="uxt-label uxt-white">The underwriter&rsquo;s call</span><span class="uxt-p uxt-p-sm">Approve it, change it, or ask someone senior.</span></span>
+          </li>
+        </ol>
         <!-- @include partials/graphics/app-underwriting.html -->
       </li>
       <li class="uxt-finance-platform uxt-finance-platform-claims">
         <div class="uxt-finance-platform-head">
-          <div>
-            <p class="uxt-accent uxt-accent-strong uxt-white uxt-finance-platform-role"><!-- @icon clipboard-text size="24" -->Claims teams</p>
-            <h3 class="uxt-h3 uxt-white">A claims desk sorted by what can&rsquo;t wait</h3>
-          </div>
-          <div>
-            <p class="uxt-p uxt-p-sm uxt-white">Every open case, its stage, and its evidence in one place, so the next reply goes to the right&nbsp;customer.</p>
-            <p class="uxt-finance-platform-proof"><span class="uxt-accent uxt-white">Prototyped for FWD Group</span><span class="uxt-label uxt-white">A web app that tracks a claim through every&nbsp;phase</span></p>
-          </div>
+          <p class="uxt-accent uxt-accent-strong uxt-white uxt-finance-platform-role"><!-- @icon clipboard-text size="24" -->Prototyped for FWD Group claims teams</p>
+          <h3 class="uxt-h2 uxt-white">End-to-End Tracking System</h3>
+          <p class="uxt-p uxt-white">An in-house web app that follows every insurance claim through its phases, so the team can see where each one stands and what it&nbsp;needs.</p>
         </div>
+        <ol class="uxt-finance-steps">
+          <li class="uxt-finance-step">
+            <span class="uxt-label uxt-finance-step-num">1</span>
+            <span class="uxt-finance-step-text"><span class="uxt-label uxt-white">Every open claim</span><span class="uxt-p uxt-p-sm">Sorted by what is due first.</span></span>
+          </li>
+          <li class="uxt-finance-step">
+            <span class="uxt-label uxt-finance-step-num">2</span>
+            <span class="uxt-finance-step-text"><span class="uxt-label uxt-white">Where it stands</span><span class="uxt-p uxt-p-sm">Each phase, from reported to paid.</span></span>
+          </li>
+          <li class="uxt-finance-step">
+            <span class="uxt-label uxt-finance-step-num">3</span>
+            <span class="uxt-finance-step-text"><span class="uxt-label uxt-white">What to do next</span><span class="uxt-p uxt-p-sm">The evidence and the decision, together.</span></span>
+          </li>
+        </ol>
         <!-- @include partials/graphics/app-claims.html -->
       </li>
-      <li class="uxt-finance-platform uxt-finance-platform-advisor">
+      <li class="uxt-finance-platform uxt-finance-platform-agency">
         <div class="uxt-finance-platform-head">
-          <div>
-            <p class="uxt-accent uxt-accent-strong uxt-white uxt-finance-platform-role"><!-- @icon users size="24" -->Agents and advisors</p>
-            <h3 class="uxt-h3 uxt-white">A client view that&rsquo;s ready before the call</h3>
-          </div>
-          <div>
-            <p class="uxt-p uxt-p-sm uxt-white">The goal, how the plan is doing, and what to raise, without opening five&nbsp;systems.</p>
-            <p class="uxt-finance-platform-proof"><span class="uxt-accent uxt-white">Prototyped for FWD Group</span><span class="uxt-label uxt-white">One platform for agent recruitment, training, and&nbsp;sales</span></p>
-          </div>
+          <p class="uxt-accent uxt-accent-strong uxt-white uxt-finance-platform-role"><!-- @icon users size="24" -->Prototyped for FWD Group agency leaders</p>
+          <h3 class="uxt-h2 uxt-white">Next Alpha</h3>
+          <p class="uxt-p uxt-white">One in-house platform that brings agent recruitment, training, and sales performance together, so leaders can see who needs their&nbsp;help.</p>
         </div>
-        <!-- @include partials/graphics/app-advisor.html -->
+        <ol class="uxt-finance-steps">
+          <li class="uxt-finance-step">
+            <span class="uxt-label uxt-finance-step-num">1</span>
+            <span class="uxt-finance-step-text"><span class="uxt-label uxt-white">Recruitment</span><span class="uxt-p uxt-p-sm">Who applied, and who joined.</span></span>
+          </li>
+          <li class="uxt-finance-step">
+            <span class="uxt-label uxt-finance-step-num">2</span>
+            <span class="uxt-finance-step-text"><span class="uxt-label uxt-white">Training</span><span class="uxt-p uxt-p-sm">Who is ready to sell, and who is not yet.</span></span>
+          </li>
+          <li class="uxt-finance-step">
+            <span class="uxt-label uxt-finance-step-num">3</span>
+            <span class="uxt-finance-step-text"><span class="uxt-label uxt-white">Sales performance</span><span class="uxt-p uxt-p-sm">How the team is doing, and who needs support.</span></span>
+          </li>
+        </ol>
+        <!-- @include partials/graphics/app-agency.html -->
       </li>
     </ul>
     <p class="uxt-p uxt-p-sm uxt-finance-note">Screens are illustrative. Names and numbers are&nbsp;invented.</p>
