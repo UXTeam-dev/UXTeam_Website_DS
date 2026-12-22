@@ -10,25 +10,26 @@
 
 ## 1. The story in one line
 
-> **People, problem, approach, decisions, the work, proof.**
+> **Product, people, problem, approach, decisions, the work, proof.**
 
 The page earns each section before the next one. A reader who only skims the headings still gets the whole story:
 
 1. *How UXTeam helped Profit First App, 4x activation rates* (the result, up front)
 2. *About the project* (what it is, what we did, two headline numbers)
-3. The owners themselves (photos, one persona stamp, no copy)
-4. *The book brought the visitors. The website and app lost most of them.* (the problem, in numbers)
-5. *How we approached it* (four principles)
-6. *Readers arrived. The website let them go.* (website audit)
-7. *Few signed up. Almost none stayed.* (app audit)
-8. *Three decisions that shaped the redesign* (the judgment)
-9. *A new website, strategized, designed, and built for conversion* (the work, visuals first)
-10. *About 400 screens for the web and mobile apps*
-11. *We turned the actions into a habit loop*
-12. *A brand that scales without breaking* (design system)
-13. *Six months, one metric* (how we worked)
-14. *Eight weeks after launch* (results)
-15. *In their words* (client quote), then the global booking card and footer
+3. *Take profit first. Run the business on the rest.* (how the product works, before anything else: the method, the five accounts, where the app comes in, and what "activation" means)
+4. The owners themselves (photos, one persona stamp, no copy)
+5. *The book brought the visitors. The website and app lost most of them.* (the problem, in numbers)
+6. *How we approached it* (four principles)
+7. *Readers arrived. The website let them go.* (website audit)
+8. *Few signed up. Almost none stayed.* (app audit)
+9. *Three decisions that shaped the redesign* (the judgment)
+10. *A new website, strategized, designed, and built for conversion* (the work, visuals first)
+11. *About 400 screens for the web and mobile apps*
+12. *We turned the actions into a habit loop*
+13. *A brand that scales without breaking* (design system)
+14. *Six months, one metric* (how we worked)
+15. *Eight weeks after launch* (results)
+16. *In their words* (client quote), then the global booking card and footer
 
 One thread runs through all of it: **one goal (activation) and one metric**. The hero names it, the approach agrees it first, the decisions are built around it, the timeline is titled after it, and the results measure it. Pick the one goal for every case study before writing a word.
 
@@ -40,6 +41,7 @@ Measured on the Final frame on Dec 11, 2026. Words are the reader-facing copy ou
 |---|---|---|---|---|---|
 | 1 | Hero (335:2982) | The result and the one moment the work was designed around | G8 gradient | 35 | Product shots |
 | 2 | Project overview (298:1726) | Facts (industry, services, result, stage), what the product is, what we did, two stats | Mist | 150 | Two stat cards |
+| 2b | How Profit First works (537:2, added Dec 22, 2026) | Explain the product before the problem: the usual formula against Profit First, the five accounts as a split diagram, three steps, where the app comes in, and a definition of activation | White | about 240 | 2 formula cards, 1 diagram, 1 screen |
 | 3 | Owners at work (298:1763) | Show the people before the problem | Photo | 0 body | 3 photos, 1 stamp |
 | 4 | What we found (298:1769) | The problem as a funnel, each number on its stated base | Mist | 77 | 3 cards, dot meters |
 | 5 | Our approach (330:2840) | Four numbered principles, one sentence each | White | 100 | Numbered list |
@@ -75,6 +77,8 @@ Measured on the Final frame on Dec 11, 2026. Words are the reader-facing copy ou
 8. **Show effort and length visually.** Fifteen onboarding steps are a cascade of phones with a rail labeled "Sign up · 15 steps · Dashboard", not a sentence.
 9. **Treat phases equally on the timeline.** No highlighted bar, no milestone line, no dates on rows, only the month columns and the year in the footer.
 10. **End on proof, then voice.** Four results with short labels, then one client quote.
+11. **Explain the product before the problem (Dec 22, 2026).** A visitor who has never heard of the client must learn what the product is and how it works before the first chart. Show the mechanism as a diagram (for Profit First: income split into accounts by percentage), keep it to one section, and define the metric the case study is measured on in plain words.
+12. **Every chart reads on its own (Dec 22, 2026).** Each chart, map, heatmap or diagram carries a short title saying what it shows and one or two lines saying how to read it: what a dot, color, bar or circle stands for, and the base (for example "of every 100 accounts that signed up"). Behavioral terms (Zeigarnik effect, Peak end rule) get a plain meaning on the card face. Results give the from and to, not only the multiple. Design jargon (tokens, hex, bind) is rewritten for a business reader.
 
 ## 4. Balance of visuals and copy
 

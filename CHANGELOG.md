@@ -2,6 +2,12 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.104
+
+- Profit First case study (Case Studies Figma, Final frame 298:1690): new section 2b "How Profit First works" (537:2) after the overview, so a visitor learns the product before the problem: *Take profit first. Run the business on the rest.*, the usual formula against the Profit First formula, a diagram of income split into four accounts by percentage (an example 5 / 50 / 15 / 30 split for a small business), three steps (open the accounts, split on Allocation Day, raise profit each quarter), where the app comes in, and what "activation" means in this case study.
+- Every chart and graphic now reads on its own for a non-specialist: the website heatmap and the positioning map get a title and a how-to-read line (with a heat color legend), the visits circles name their base (about 2,500 visits over 90 days), the app audit bars say "of every 100 accounts that signed up before the redesign", the old dashboard screen gets a callout, the Why it works cards show a plain meaning on the front, the AI diagram explains how AI was used ("Bind" is now "Link"), the token, spacing and component lines lose their jargon, and each result card gives its from and to (7.7% to 30%, 27% to 65%, 21 to 6 minutes, about 7 to 2 failed tries per 10 banks connected).
+- `docs/CASE-STUDY-REFERENCE.md`: the story line now starts with the product; new storytelling rules 11 (explain the product before the problem) and 12 (every chart reads on its own). Figma map and the Profit First story doc updated.
+
 ## 2.2.103
 
 - Every case study except Profit First re-storied, after UXTeam's review that they had been cloned from one another. New `docs/CASE-STUDY-STORIES.md`: a critique of all five against Profit First (the shared journey row, three [X%] cards, four-step row, Step eyebrows, From → To and Gantt, and why each fails), the new rule, one story per project with what was built from scratch and what was cut, and where the frames are. Section 11 of `docs/CASE-STUDY-REFERENCE.md` is now "The story sets the structure, not a template".

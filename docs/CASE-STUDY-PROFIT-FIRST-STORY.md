@@ -1,5 +1,7 @@
 # Profit First case study: story and content wireframe (v6)
 
+> **Dec 22, 2026:** the Final frame (298:1690) now explains the product before the problem, in a new section "How Profit First works" (537:2): the formula, the five accounts and their split, three steps, where the app comes in and what activation means. Every chart also carries a title and a how-to-read line. See rules 11 and 12 in [CASE-STUDY-REFERENCE.md](CASE-STUDY-REFERENCE.md).
+
 Written 9 Dec 2026 with the `uxteam-page-strategy` skill, before any design. The Figma wireframe of this plan is on page "Profit First · content wireframe v6" in the Case Studies file. Facts come from the project source `knowledge/profit-first-case-study-source.md` (compiled 9 Dec 2026 from the project files, the discovery call and the working sessions) and the coded page `src/pages/case-study-profit-first.html` (early results from the PostHog check in the client's Figma, App Audit 353:2). Lines the source marks **[Internal]** are never published. `[confirm …]` placeholders stay visible.
 
 **Why a new story.** Versions 4 and 5 opened on the bank connection drop-off. That is one finding from the audit, so leading with it made the story feel narrow and jumped into detail before the reader knew who the client was or what they wanted. The new arc starts wide and narrows: the result, the client and their goal, what we found, what we decided, how it looks, what changed.
