@@ -1,17 +1,17 @@
 <!--
   SECTION: Stat cards (Figma "Stats" 3911:8172 on "B2B v1", page "B2B AI & SaaS"
-  3291:12311; layout and look from the person's reference: three cards, each with a
-  title and tag, a big number, a small chart, a line of text and a round arrow).
+  3291:12311; layout from the person's reference: three cards, each with a title
+  and tag, a label, a big number with a small icon, and a small chart).
   Three safe numbers (knowledge section 10), one card each. "8+ years in business"
   is left out on purpose.
-  Use: the strip under the hero and logo strip of an industry page. Change only
-  text and links. Every card is a link: keep uxt-button-trigger on the card and the
-  arrow as the icon button <span>, so hovering the card plays the glide.
+  As the person asked (22 Dec 2026): Aeonik numbers (not Besley), blue accents
+  only, light grey cards without borders, no bottom text and no arrow. The cards
+  are not links.
+  Use: the strip under the hero and logo strip of an industry page. Change only text.
   The charts are decorative SVG shapes (aria-hidden): no axes and no values, the
-  numbers live in the text. Navy 1.5 to 2 lines, G4 Aqua to Peach accents only.
+  numbers live in the text. Blue #1678A1 lines and dots, Sky #A5ECFF soft accents.
   Scope: PART AB (src/css/parts/part-ab-sector-stats.css), inside
   <div class="uxt-home uxt-sector">.
-  Fields: audit_href, agentselect_href, work_href
 -->
 <!-- ================= STAT CARDS (Figma 3911:8172) ================= -->
   <div class="uxt-full uxt-section uxt-sector-proof">
@@ -19,79 +19,65 @@
       <ul class="uxt-sector-proof-grid">
 
         <li class="uxt-sector-proof-item">
-          <a href="{{audit_href|#}}" class="uxt-sector-proof-card uxt-button-trigger">
-            <span class="uxt-sector-proof-head">
-              <span class="uxt-h3-sm">UX audit</span>
+          <div class="uxt-sector-proof-card">
+            <div class="uxt-sector-proof-head">
+              <p class="uxt-h3-sm">UX audit</p>
               <span class="uxt-sector-proof-tag uxt-p uxt-p-xs">Typical</span>
-            </span>
-            <span class="uxt-sector-proof-label uxt-p uxt-p-xs">Report turnaround</span>
-            <span class="uxt-sector-proof-value">3 days<!-- @icon timer size="24" class="uxt-sector-proof-trend" --></span>
+            </div>
+            <p class="uxt-sector-proof-label uxt-p uxt-p-xs">Report turnaround</p>
+            <p class="uxt-sector-proof-value">3 days<!-- @icon timer size="24" class="uxt-sector-proof-trend" --></p>
             <svg class="uxt-sector-proof-chart" viewBox="0 0 316 150" fill="none" aria-hidden="true" focusable="false">
               <defs>
-                <linearGradient id="uxt-proof-a-fill" x1="0" y1="0" x2="316" y2="0" gradientUnits="userSpaceOnUse"><stop stop-color="#A9FBFF"/><stop offset="1" stop-color="#FEDFBA"/></linearGradient>
-                <linearGradient id="uxt-proof-a-fade" x1="0" y1="36" x2="0" y2="150" gradientUnits="userSpaceOnUse"><stop stop-color="#FFFFFF" stop-opacity="0.9"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient>
-                <mask id="uxt-proof-a-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="316" height="150"><rect width="316" height="150" fill="url(#uxt-proof-a-fade)"/></mask>
+                <linearGradient id="uxt-proof-a-fill" x1="0" y1="36" x2="0" y2="150" gradientUnits="userSpaceOnUse"><stop stop-color="#A5ECFF" stop-opacity="0.9"/><stop offset="1" stop-color="#A5ECFF" stop-opacity="0"/></linearGradient>
               </defs>
-              <path d="M1 118 L76 48 Q84 40 96 40 L246 40 L246 150 L1 150 Z" fill="url(#uxt-proof-a-fill)" mask="url(#uxt-proof-a-mask)"/>
-              <path d="M1 118 L76 48 Q84 40 96 40 L246 40" stroke="#0A1B33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-              <path d="M246 20 V150" stroke="#0A1B33" stroke-width="1" stroke-dasharray="3 4" opacity="0.5"/>
-              <circle cx="246" cy="16" r="5" fill="#FEDFBA" stroke="#0A1B33" stroke-width="1.5"/>
+              <path d="M1 118 L76 48 Q84 40 96 40 L246 40 L246 150 L1 150 Z" fill="url(#uxt-proof-a-fill)"/>
+              <path d="M1 118 L76 48 Q84 40 96 40 L246 40" stroke="#1678A1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M246 20 V150" stroke="#1678A1" stroke-width="1" stroke-dasharray="3 4" opacity="0.6"/>
+              <circle cx="246" cy="16" r="5" fill="#1678A1"/>
             </svg>
-            <span class="uxt-sector-proof-foot">
-              <span class="uxt-sector-proof-text uxt-p uxt-p-xs">A prioritized report, about&nbsp;3&nbsp;days after analytics&nbsp;access.</span>
-              <!-- @include partials/elements/button-icon.html -->
-            </span>
-          </a>
+          </div>
         </li>
 
         <li class="uxt-sector-proof-item">
-          <a href="{{agentselect_href|#}}" class="uxt-sector-proof-card uxt-button-trigger">
-            <span class="uxt-sector-proof-head">
-              <span class="uxt-h3-sm">AgentSelect</span>
+          <div class="uxt-sector-proof-card">
+            <div class="uxt-sector-proof-head">
+              <p class="uxt-h3-sm">AgentSelect</p>
               <span class="uxt-sector-proof-tag uxt-p uxt-p-xs">After launch</span>
-            </span>
-            <span class="uxt-sector-proof-label uxt-p uxt-p-xs">Lead generation</span>
-            <span class="uxt-sector-proof-value">20<span class="uxt-sector-proof-to">to</span>30%<!-- @icon arrow-up-right size="24" class="uxt-sector-proof-trend" --></span>
+            </div>
+            <p class="uxt-sector-proof-label uxt-p uxt-p-xs">Lead generation</p>
+            <p class="uxt-sector-proof-value">20<span class="uxt-sector-proof-to">to</span>30%<!-- @icon arrow-up-right size="24" class="uxt-sector-proof-trend" --></p>
             <svg class="uxt-sector-proof-chart" viewBox="0 0 316 150" fill="none" aria-hidden="true" focusable="false">
               <defs>
-                <linearGradient id="uxt-proof-b-band" x1="0" y1="0" x2="316" y2="0" gradientUnits="userSpaceOnUse"><stop stop-color="#A9FBFF" stop-opacity="0"/><stop offset="0.3" stop-color="#A9FBFF"/><stop offset="0.75" stop-color="#FEDFBA"/><stop offset="1" stop-color="#FEDFBA" stop-opacity="0"/></linearGradient>
-                <linearGradient id="uxt-proof-b-line" x1="0" y1="0" x2="316" y2="0" gradientUnits="userSpaceOnUse"><stop stop-color="#0A1B33" stop-opacity="0"/><stop offset="0.22" stop-color="#0A1B33"/><stop offset="0.85" stop-color="#0A1B33"/><stop offset="1" stop-color="#0A1B33" stop-opacity="0"/></linearGradient>
+                <linearGradient id="uxt-proof-b-band" x1="0" y1="0" x2="316" y2="0" gradientUnits="userSpaceOnUse"><stop stop-color="#A5ECFF" stop-opacity="0"/><stop offset="0.3" stop-color="#A5ECFF"/><stop offset="0.75" stop-color="#A5ECFF"/><stop offset="1" stop-color="#A5ECFF" stop-opacity="0"/></linearGradient>
+                <linearGradient id="uxt-proof-b-line" x1="0" y1="0" x2="316" y2="0" gradientUnits="userSpaceOnUse"><stop stop-color="#1678A1" stop-opacity="0"/><stop offset="0.22" stop-color="#1678A1"/><stop offset="0.85" stop-color="#1678A1"/><stop offset="1" stop-color="#1678A1" stop-opacity="0"/></linearGradient>
               </defs>
               <path d="M0 104 C24 104 36 122 68 122 C108 122 128 34 170 34 C210 34 236 60 316 58" stroke="url(#uxt-proof-b-band)" stroke-width="12" stroke-linecap="round"/>
               <path d="M0 104 C24 104 36 122 68 122 C108 122 128 34 170 34 C210 34 236 60 316 58" stroke="url(#uxt-proof-b-line)" stroke-width="2" stroke-linecap="round"/>
-              <circle cx="170" cy="34" r="14" fill="#A9FBFF" opacity="0.6"/>
-              <circle cx="170" cy="34" r="6" fill="#FFFFFF" stroke="#0A1B33" stroke-width="2"/>
+              <circle cx="170" cy="34" r="14" fill="#A5ECFF" opacity="0.8"/>
+              <circle cx="170" cy="34" r="6" fill="#FFFFFF" stroke="#1678A1" stroke-width="2"/>
             </svg>
-            <span class="uxt-sector-proof-foot">
-              <span class="uxt-sector-proof-text uxt-p uxt-p-xs">More leads after the redesign, within weeks of&nbsp;launch.</span>
-              <!-- @include partials/elements/button-icon.html -->
-            </span>
-          </a>
+          </div>
         </li>
 
         <li class="uxt-sector-proof-item">
-          <a href="{{work_href|/success-story/}}" class="uxt-sector-proof-card uxt-button-trigger">
-            <span class="uxt-sector-proof-head">
-              <span class="uxt-h3-sm">Our work</span>
+          <div class="uxt-sector-proof-card">
+            <div class="uxt-sector-proof-head">
+              <p class="uxt-h3-sm">Our work</p>
               <span class="uxt-sector-proof-tag uxt-p uxt-p-xs">To date</span>
-            </span>
-            <span class="uxt-sector-proof-label uxt-p uxt-p-xs">Projects designed</span>
-            <span class="uxt-sector-proof-value">450+<!-- @icon arrow-up-right size="24" class="uxt-sector-proof-trend" --></span>
+            </div>
+            <p class="uxt-sector-proof-label uxt-p uxt-p-xs">Projects designed</p>
+            <p class="uxt-sector-proof-value">450+<!-- @icon arrow-up-right size="24" class="uxt-sector-proof-trend" --></p>
             <svg class="uxt-sector-proof-chart" viewBox="0 0 316 150" fill="none" aria-hidden="true" focusable="false">
               <defs>
-                <linearGradient id="uxt-proof-c-band" x1="0" y1="0" x2="290" y2="0" gradientUnits="userSpaceOnUse"><stop stop-color="#A9FBFF" stop-opacity="0"/><stop offset="0.45" stop-color="#A9FBFF" stop-opacity="0.7"/><stop offset="1" stop-color="#FEDFBA"/></linearGradient>
-                <linearGradient id="uxt-proof-c-line" x1="0" y1="0" x2="290" y2="0" gradientUnits="userSpaceOnUse"><stop stop-color="#0A1B33" stop-opacity="0"/><stop offset="0.5" stop-color="#0A1B33" stop-opacity="0.7"/><stop offset="1" stop-color="#0A1B33"/></linearGradient>
+                <linearGradient id="uxt-proof-c-band" x1="0" y1="0" x2="290" y2="0" gradientUnits="userSpaceOnUse"><stop stop-color="#A5ECFF" stop-opacity="0"/><stop offset="1" stop-color="#A5ECFF"/></linearGradient>
+                <linearGradient id="uxt-proof-c-line" x1="0" y1="0" x2="290" y2="0" gradientUnits="userSpaceOnUse"><stop stop-color="#1678A1" stop-opacity="0"/><stop offset="0.5" stop-color="#1678A1" stop-opacity="0.7"/><stop offset="1" stop-color="#1678A1"/></linearGradient>
               </defs>
               <path d="M0 142 C110 140 210 116 286 38" stroke="url(#uxt-proof-c-band)" stroke-width="10" stroke-linecap="round"/>
               <path d="M0 142 C110 140 210 116 286 38" stroke="url(#uxt-proof-c-line)" stroke-width="2" stroke-linecap="round"/>
-              <circle cx="286" cy="38" r="18" fill="#FEDFBA" opacity="0.6"/>
-              <circle cx="286" cy="38" r="7" fill="#FEDFBA" stroke="#0A1B33" stroke-width="2"/>
+              <circle cx="286" cy="38" r="18" fill="#A5ECFF" opacity="0.8"/>
+              <circle cx="286" cy="38" r="7" fill="#1678A1" stroke="#FFFFFF" stroke-width="2"/>
             </svg>
-            <span class="uxt-sector-proof-foot">
-              <span class="uxt-sector-proof-text uxt-p uxt-p-xs">B2B and B2C, including SaaS and AI&nbsp;products.</span>
-              <!-- @include partials/elements/button-icon.html -->
-            </span>
-          </a>
+          </div>
         </li>
 
       </ul>

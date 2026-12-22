@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.1.15 · 22 Dec 2026
+
+Stat cards, second round at the person's request: numbers in Aeonik Regular instead of Besley; blue accents only (#1678A1 lines, dots and icons, Sky #A5ECFF soft fills in the charts, replacing Navy and G4); light grey Mist cards with no border; the bottom text and the arrow are gone, so the cards are no longer links (the `*_href` fields are removed). Labels move to Slate #5C6D85 for 4.5 to 1 contrast on Mist. PART AB updated.
+
 ## 2.1.14 · 22 Dec 2026
 
 New section: stat cards (Figma "Stats" 3911:8172, B2B AI & SaaS page, "B2B v1"), laid out after a reference image from the person: three equal white cards, each a link with a title and a quiet tag, a label, a big Besley number with a small line icon, a decorative chart and one line of text with the round Arrow Glide arrow.

@@ -607,7 +607,6 @@
     "PART G",
     "PART P",
     "PART R",
-    "PART AB (new)",
     "PART V (new)"
    ],
    "scope": "global",
@@ -733,7 +732,6 @@
     "pages/what-we-do.html",
     "partials/sections/industries.html",
     "partials/sections/insights.html",
-    "partials/sections/stat-cards.html",
     "partials/sections/stories.html"
    ]
   },
@@ -3963,34 +3961,6 @@
     ".uxt-sector"
    ],
    "example": ".uxt-sector .uxt-sector-proof-chart",
-   "usedIn": [
-    "partials/sections/stat-cards.html"
-   ]
-  },
-  "uxt-sector-proof-foot": {
-   "kind": "styled",
-   "sources": [
-    "PART AB (new)"
-   ],
-   "scope": ".uxt-sector",
-   "scopes": [
-    ".uxt-sector"
-   ],
-   "example": ".uxt-sector .uxt-sector-proof-foot",
-   "usedIn": [
-    "partials/sections/stat-cards.html"
-   ]
-  },
-  "uxt-sector-proof-text": {
-   "kind": "styled",
-   "sources": [
-    "PART AB (new)"
-   ],
-   "scope": ".uxt-sector",
-   "scopes": [
-    ".uxt-sector"
-   ],
-   "example": ".uxt-sector .uxt-sector-proof-text",
    "usedIn": [
     "partials/sections/stat-cards.html"
    ]

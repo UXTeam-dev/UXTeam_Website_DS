@@ -30,7 +30,7 @@ Things that are placeholders, pending a decision, or waiting for a file. Remove 
 
 | Item | Until then |
 |---|---|
-| Card links: the UXAudit page and the AgentSelect success story have no confirmed URL | `audit_href` and `agentselect_href` default to `#`; `work_href` defaults to `/success-story/` |
+| Off-system choices made at the person's request: Aeonik numbers (LLM.md 8.4 says Besley), Mist cards with no border (8.5 says white with a Steel border), blue #1678A1 accents | Confirm with the developers before PART AB goes live |
 | AgentSelect timeframe (knowledge section 10: "add timeframe when known") | The card says "within weeks of launch", from the success story |
 | Not placed on a page yet: the B2B SaaS and AI page is on another branch (`claude/lucid-noether-coqmiy`) | Include it under the hero and logo strip inside `<div class="uxt-home uxt-sector">` |
 
