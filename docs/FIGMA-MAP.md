@@ -79,3 +79,9 @@ SL numbers are the Section Library ids on Guideline board 10 (2354:659).
 | Page | Live URL | Blueprint |
 |---|---|---|
 | What we do | https://new.ux.team/what-we-do/ | LLM.md 15.4 |
+
+## New uxt- sections
+
+| Partial | Figma node | Note |
+|---|---|---|
+| `src/partials/sections/stat-cards.html` (PART AB) | 3911:8172 ("Stats" on "B2B v1", page B2B AI & SaaS) | Same three numbers as the Figma strip, "8+ years in business" removed; laid out as three cards after a reference image the person supplied |

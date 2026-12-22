@@ -40,6 +40,7 @@ Icons: `<!-- @icon name size="32" class="uxt-…" -->` inlines a Phosphor Light 
 | `faq.html` | FAQ, two columns | `.uxt-home` | `uxt-faq-col`, `uxt-faq-item` (use `elements/faq-item.html`) |
 | `capabilities.html` | Sticky tabs + stacked capability cards | `.uxt-wwd` only | `uxt-cap-tab`, `uxt-cap-card`. Needs `capabilities-script.html` once at the end of the page |
 | `why.html` | Why choose UXTeam, four icon columns | `.uxt-wwd` only | `uxt-why-item`, `uxt-why-icon` |
+| `stat-cards.html` | Three stat cards (title and tag, big Besley number, decorative chart, one line, round arrow). For the strip under an industry page hero. Fields: `audit_href`, `agentselect_href`, `work_href` | `.uxt-sector` (PART AB) | `uxt-sector-proof-card` (a link, with `uxt-button-trigger`) |
 
 A section that works only inside `.uxt-wwd` or `.uxt-about` is used on another page only after its styles move to a shared PART (CSS-GUIDE 5.4).
 

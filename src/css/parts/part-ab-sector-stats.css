@@ -1,0 +1,230 @@
+/* =====================================================================
+   PART AB | INDUSTRY PAGES: STAT CARDS  (Figma "Stats" 3911:8172 on
+   "B2B v1", page "B2B AI & SaaS" 3291:12311)
+   HTML: src/partials/sections/stat-cards.html, inside
+         <div class="uxt-home uxt-sector">
+   Scope: .uxt-sector
+   Three equal stat cards, laid out after the person's reference: a
+   title and a tag, a label, a big Besley number with a small line icon,
+   a decorative chart, then one line of text and the round Arrow Glide
+   icon (Part B). Each card is a link with uxt-button-trigger.
+   House rules kept: white cards, 1px Steel border, radius 8, no shadow,
+   no gradient fill on the card. The G4 Aqua to Peach accent lives only
+   inside the chart SVGs (accent strokes and dots).
+   Wrapper key uxt-sector, the same as the industry pages (Part W on the
+   industry branch); every class here is new (uxt-sector-proof-*), so the
+   two parts never touch each other.
+   Letter AB: S to Z and AA are taken on main or other branches.
+   ===================================================================== */
+
+.uxt-sector .uxt-sector-proof {
+    background: #ffffff;
+    overflow: hidden;
+}
+
+.uxt-sector .uxt-sector-proof-grid {
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 30px;
+    margin: 0 !important;
+    padding: 0 !important;
+    list-style: none !important;
+}
+
+.uxt-sector .uxt-sector-proof-item {
+    display: flex;
+    margin: 0 !important;
+    padding: 0 !important;
+    list-style: none !important;
+}
+
+.uxt-sector .uxt-sector-proof-item::before,
+.uxt-sector .uxt-sector-proof-item::marker {
+    content: none !important;
+}
+
+/* ---------- Card ---------- */
+.uxt-sector .uxt-sector-proof-card {
+    display: flex !important;
+    flex-direction: column;
+    width: 100%;
+    padding: 32px;
+    box-sizing: border-box;
+    border: 1px solid var(--uxt-color-border);
+    border-radius: 8px;
+    background: #ffffff;
+    color: var(--uxt-color-body) !important;
+    text-decoration: none !important;
+    transition: border-color 0.3s ease-out;
+}
+
+.uxt-sector .uxt-sector-proof-card:hover {
+    border-color: var(--uxt-color-navy);
+}
+
+.uxt-sector .uxt-sector-proof-card:focus-visible {
+    outline: 2px solid var(--uxt-color-navy);
+    outline-offset: 4px;
+}
+
+.uxt-sector .uxt-sector-proof-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+}
+
+.uxt-sector .uxt-sector-proof-head .uxt-h3-sm {
+    color: var(--uxt-color-navy) !important;
+}
+
+/* Tag: a quiet Mist chip, no chevron, so it never reads as a control */
+.uxt-sector .uxt-sector-proof-tag {
+    flex: none;
+    padding: 6px 14px !important;
+    border-radius: 100px;
+    background: #f2f3f8;
+    color: var(--uxt-color-navy) !important;
+    line-height: 1.2 !important;
+    white-space: nowrap;
+}
+
+.uxt-sector .uxt-sector-proof-label {
+    display: block;
+    margin-top: 40px !important;
+    color: var(--uxt-color-border) !important;
+}
+
+/* Big number: Besley Medium, as the Figma stats strip (Accent/40/Medium),
+   set larger for the card (LLM.md 8.4: numbers may go bigger in Besley). */
+.uxt-sector .uxt-sector-proof-value {
+    display: flex;
+    align-items: flex-start;
+    gap: 4px;
+    margin-top: 8px;
+    font-family: var(--uxt-font-besley);
+    font-weight: 500;
+    font-size: 64px;
+    line-height: 1;
+    letter-spacing: -0.02em;
+    color: var(--uxt-color-navy);
+    white-space: nowrap;
+    font-variant-numeric: lining-nums;
+}
+
+/* The "to" in a range, smaller and regular, like the "+" in Part C stats */
+.uxt-sector .uxt-sector-proof-to {
+    align-self: center;
+    margin: 6px 10px 0;
+    font-size: 0.42em;
+    font-weight: 400;
+    letter-spacing: 0;
+}
+
+.uxt-sector .uxt-sector-proof-trend {
+    flex: none;
+    margin-top: 2px;
+    color: var(--uxt-color-navy);
+}
+
+.uxt-sector .uxt-sector-proof-chart {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin-top: 32px;
+}
+
+.uxt-sector .uxt-sector-proof-foot {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 24px;
+    margin-top: auto;
+    padding-top: 32px;
+}
+
+.uxt-sector .uxt-sector-proof-text {
+    max-width: 250px;
+    color: var(--uxt-color-border) !important;
+}
+
+.uxt-sector .uxt-sector-proof-foot .uxt-button {
+    flex: none;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 1280px) {
+    .uxt-sector .uxt-sector-proof-card {
+        padding: 28px;
+    }
+    .uxt-sector .uxt-sector-proof-value {
+        font-size: 52px;
+    }
+    .uxt-sector .uxt-sector-proof-tag {
+        padding: 6px 12px !important;
+    }
+}
+
+/* Tablet and mobile: the three cards scroll sideways, each card keeps
+   its desktop proportions; the last card is fully reachable. */
+@media (max-width: 1024px) {
+    .uxt-sector .uxt-sector-proof-grid {
+        display: flex !important;
+        gap: 20px;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        scroll-padding-left: 40px;
+        margin: 0 -40px !important;
+        padding: 0 40px 8px !important;
+        scrollbar-width: none;
+    }
+    .uxt-sector .uxt-sector-proof-grid::-webkit-scrollbar {
+        display: none;
+    }
+    .uxt-sector .uxt-sector-proof-item {
+        flex: 0 0 340px;
+        min-width: 0;
+        scroll-snap-align: start;
+    }
+}
+
+@media (max-width: 999px) {
+    .uxt-sector .uxt-sector-proof-grid {
+        scroll-padding-left: 30px;
+        margin: 0 -30px !important;
+        padding: 0 30px 8px !important;
+    }
+}
+
+@media (max-width: 767px) {
+    .uxt-sector .uxt-sector-proof-grid {
+        gap: 16px;
+        scroll-padding-left: 25px;
+        margin: 0 -25px !important;
+        padding: 0 25px 8px !important;
+    }
+    .uxt-sector .uxt-sector-proof-item {
+        flex-basis: 300px;
+    }
+    .uxt-sector .uxt-sector-proof-card {
+        padding: 24px;
+    }
+    .uxt-sector .uxt-sector-proof-label {
+        margin-top: 32px !important;
+    }
+    .uxt-sector .uxt-sector-proof-value {
+        font-size: 48px;
+    }
+    .uxt-sector .uxt-sector-proof-chart {
+        margin-top: 24px;
+    }
+    .uxt-sector .uxt-sector-proof-foot {
+        padding-top: 24px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .uxt-sector .uxt-sector-proof-card {
+        transition: none;
+    }
+}

@@ -26,6 +26,14 @@ Things that are placeholders, pending a decision, or waiting for a file. Remove 
 | Salient header in light mode for this page, as on About | Developer setting in WordPress |
 | The booking card ("Book a Discovery Call") is global, so it also shows on Careers | Decide whether Careers should end with the footer only, like Insights |
 
+## Stat cards (`src/partials/sections/stat-cards.html`, PART AB)
+
+| Item | Until then |
+|---|---|
+| Card links: the UXAudit page and the AgentSelect success story have no confirmed URL | `audit_href` and `agentselect_href` default to `#`; `work_href` defaults to `/success-story/` |
+| AgentSelect timeframe (knowledge section 10: "add timeframe when known") | The card says "within weeks of launch", from the success story |
+| Not placed on a page yet: the B2B SaaS and AI page is on another branch (`claude/lucid-noether-coqmiy`) | Include it under the hero and logo strip inside `<div class="uxt-home uxt-sector">` |
+
 ## Waiting for files
 
 | Item | Where it goes | Until then |

@@ -2,6 +2,14 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.1.14 · 22 Dec 2026
+
+New section: stat cards (Figma "Stats" 3911:8172, B2B AI & SaaS page, "B2B v1"), laid out after a reference image from the person: three equal white cards, each a link with a title and a quiet tag, a label, a big Besley number with a small line icon, a decorative chart and one line of text with the round Arrow Glide arrow.
+- Numbers: 3 days (UX audit report turnaround), 20 to 30% (AgentSelect lead generation, after launch), 450+ (projects designed). "8+ years in business" is removed, as asked.
+- House rules kept over the reference: no shadows or glows, no purple, blue or orange (charts use Navy lines and G4 Aqua to Peach accents only), no "Weekly" dropdown or carousel dashes (they would look like controls that do nothing), the system's 24px arrow circle.
+- Tablet and mobile: the cards scroll sideways, snapping to each card.
+- New files: `src/partials/sections/stat-cards.html`; PART AB `src/css/parts/part-ab-sector-stats.css` (scope `.uxt-sector`, classes `uxt-sector-proof-*`) for the handover. Not placed on a page yet (the industry page is on another branch).
+
 ## 2.1.13 · 7 Dec 2026
 
 Careers hero photo strip: the photos no longer use `loading="lazy"` (now `decoding="async"`). In the moving strip the browser did not always notice a lazy photo coming into view, so the last photo showed as a blank grey box. The strip is in the hero, so loading it straight away is also right for speed.

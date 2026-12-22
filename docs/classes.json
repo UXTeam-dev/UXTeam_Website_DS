@@ -85,6 +85,7 @@
     "PART B",
     "PART M",
     "PART R",
+    "PART AB (new)",
     "PART V (new)"
    ],
    "scope": "global",
@@ -99,6 +100,7 @@
     "partials/sections/capabilities.html",
     "partials/sections/faq.html",
     "partials/sections/insights.html",
+    "partials/sections/stat-cards.html",
     "partials/sections/why.html"
    ]
   },
@@ -135,6 +137,7 @@
     "partials/sections/outcomes.html",
     "partials/sections/process.html",
     "partials/sections/services.html",
+    "partials/sections/stat-cards.html",
     "partials/sections/why.html",
     "starters/page.html"
    ]
@@ -287,7 +290,8 @@
    "usedIn": [
     "pages/what-we-do.html",
     "partials/elements/placeholder.html",
-    "partials/sections/capabilities.html"
+    "partials/sections/capabilities.html",
+    "partials/sections/stat-cards.html"
    ]
   },
   "underline-sky-blue": {
@@ -387,6 +391,7 @@
     "partials/sections/outcomes.html",
     "partials/sections/process.html",
     "partials/sections/services.html",
+    "partials/sections/stat-cards.html",
     "partials/sections/stories.html",
     "partials/sections/why.html",
     "starters/page.html"
@@ -435,6 +440,7 @@
     "partials/sections/outcomes.html",
     "partials/sections/process.html",
     "partials/sections/services.html",
+    "partials/sections/stat-cards.html",
     "partials/sections/stories.html",
     "partials/sections/why.html",
     "starters/page.html"
@@ -473,6 +479,7 @@
     "partials/sections/outcomes.html",
     "partials/sections/process.html",
     "partials/sections/services.html",
+    "partials/sections/stat-cards.html",
     "partials/sections/stories.html",
     "partials/sections/why.html",
     "starters/page.html"
@@ -600,6 +607,7 @@
     "PART G",
     "PART P",
     "PART R",
+    "PART AB (new)",
     "PART V (new)"
    ],
    "scope": "global",
@@ -725,6 +733,7 @@
     "pages/what-we-do.html",
     "partials/sections/industries.html",
     "partials/sections/insights.html",
+    "partials/sections/stat-cards.html",
     "partials/sections/stories.html"
    ]
   },
@@ -3795,6 +3804,196 @@
    ],
    "example": ".uxt-about .uxt-about-desk-br",
    "usedIn": []
+  },
+  "uxt-sector": {
+   "kind": "styled",
+   "sources": [
+    "PART AB (new)"
+   ],
+   "scope": "global",
+   "scopes": [],
+   "example": ".uxt-sector .uxt-sector-proof",
+   "usedIn": []
+  },
+  "uxt-sector-proof": {
+   "kind": "styled",
+   "sources": [
+    "PART AB (new)"
+   ],
+   "scope": ".uxt-sector",
+   "scopes": [
+    ".uxt-sector"
+   ],
+   "example": ".uxt-sector .uxt-sector-proof",
+   "usedIn": [
+    "partials/sections/stat-cards.html"
+   ]
+  },
+  "uxt-sector-proof-grid": {
+   "kind": "styled",
+   "sources": [
+    "PART AB (new)"
+   ],
+   "scope": ".uxt-sector",
+   "scopes": [
+    ".uxt-sector"
+   ],
+   "example": ".uxt-sector .uxt-sector-proof-grid",
+   "usedIn": [
+    "partials/sections/stat-cards.html"
+   ]
+  },
+  "uxt-sector-proof-item": {
+   "kind": "styled",
+   "sources": [
+    "PART AB (new)"
+   ],
+   "scope": ".uxt-sector",
+   "scopes": [
+    ".uxt-sector"
+   ],
+   "example": ".uxt-sector .uxt-sector-proof-item",
+   "usedIn": [
+    "partials/sections/stat-cards.html"
+   ]
+  },
+  "uxt-sector-proof-card": {
+   "kind": "styled",
+   "sources": [
+    "PART AB (new)"
+   ],
+   "scope": ".uxt-sector",
+   "scopes": [
+    ".uxt-sector"
+   ],
+   "example": ".uxt-sector .uxt-sector-proof-card",
+   "usedIn": [
+    "partials/sections/stat-cards.html"
+   ]
+  },
+  "uxt-sector-proof-head": {
+   "kind": "styled",
+   "sources": [
+    "PART AB (new)"
+   ],
+   "scope": ".uxt-sector",
+   "scopes": [
+    ".uxt-sector"
+   ],
+   "example": ".uxt-sector .uxt-sector-proof-head",
+   "usedIn": [
+    "partials/sections/stat-cards.html"
+   ]
+  },
+  "uxt-sector-proof-tag": {
+   "kind": "styled",
+   "sources": [
+    "PART AB (new)"
+   ],
+   "scope": ".uxt-sector",
+   "scopes": [
+    ".uxt-sector"
+   ],
+   "example": ".uxt-sector .uxt-sector-proof-tag",
+   "usedIn": [
+    "partials/sections/stat-cards.html"
+   ]
+  },
+  "uxt-sector-proof-label": {
+   "kind": "styled",
+   "sources": [
+    "PART AB (new)"
+   ],
+   "scope": ".uxt-sector",
+   "scopes": [
+    ".uxt-sector"
+   ],
+   "example": ".uxt-sector .uxt-sector-proof-label",
+   "usedIn": [
+    "partials/sections/stat-cards.html"
+   ]
+  },
+  "uxt-sector-proof-value": {
+   "kind": "styled",
+   "sources": [
+    "PART AB (new)"
+   ],
+   "scope": ".uxt-sector",
+   "scopes": [
+    ".uxt-sector"
+   ],
+   "example": ".uxt-sector .uxt-sector-proof-value",
+   "usedIn": [
+    "partials/sections/stat-cards.html"
+   ]
+  },
+  "uxt-sector-proof-to": {
+   "kind": "styled",
+   "sources": [
+    "PART AB (new)"
+   ],
+   "scope": ".uxt-sector",
+   "scopes": [
+    ".uxt-sector"
+   ],
+   "example": ".uxt-sector .uxt-sector-proof-to",
+   "usedIn": [
+    "partials/sections/stat-cards.html"
+   ]
+  },
+  "uxt-sector-proof-trend": {
+   "kind": "styled",
+   "sources": [
+    "PART AB (new)"
+   ],
+   "scope": ".uxt-sector",
+   "scopes": [
+    ".uxt-sector"
+   ],
+   "example": ".uxt-sector .uxt-sector-proof-trend",
+   "usedIn": []
+  },
+  "uxt-sector-proof-chart": {
+   "kind": "styled",
+   "sources": [
+    "PART AB (new)"
+   ],
+   "scope": ".uxt-sector",
+   "scopes": [
+    ".uxt-sector"
+   ],
+   "example": ".uxt-sector .uxt-sector-proof-chart",
+   "usedIn": [
+    "partials/sections/stat-cards.html"
+   ]
+  },
+  "uxt-sector-proof-foot": {
+   "kind": "styled",
+   "sources": [
+    "PART AB (new)"
+   ],
+   "scope": ".uxt-sector",
+   "scopes": [
+    ".uxt-sector"
+   ],
+   "example": ".uxt-sector .uxt-sector-proof-foot",
+   "usedIn": [
+    "partials/sections/stat-cards.html"
+   ]
+  },
+  "uxt-sector-proof-text": {
+   "kind": "styled",
+   "sources": [
+    "PART AB (new)"
+   ],
+   "scope": ".uxt-sector",
+   "scopes": [
+    ".uxt-sector"
+   ],
+   "example": ".uxt-sector .uxt-sector-proof-text",
+   "usedIn": [
+    "partials/sections/stat-cards.html"
+   ]
   },
   "uxt-placeholder": {
    "kind": "styled",
