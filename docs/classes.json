@@ -48,6 +48,7 @@
     "partials/sections/engage.html",
     "partials/sections/faq.html",
     "partials/sections/industries.html",
+    "partials/sections/industry-cases-bento.html",
     "partials/sections/industry-cases.html",
     "partials/sections/insights.html",
     "partials/sections/outcomes.html",
@@ -82,6 +83,7 @@
     "partials/sections/decision-questions.html",
     "partials/sections/engage.html",
     "partials/sections/industries.html",
+    "partials/sections/industry-cases-bento.html",
     "partials/sections/industry-cases.html",
     "partials/sections/outcomes.html",
     "partials/sections/process.html",
@@ -111,7 +113,7 @@
     "partials/elements/faq-item.html",
     "partials/sections/capabilities.html",
     "partials/sections/faq.html",
-    "partials/sections/industry-capabilities.html",
+    "partials/sections/industry-cases-bento.html",
     "partials/sections/industry-cases.html",
     "partials/sections/industry-segments.html",
     "partials/sections/insights.html",
@@ -153,7 +155,7 @@
     "partials/sections/faq.html",
     "partials/sections/hero.html",
     "partials/sections/industries.html",
-    "partials/sections/industry-capabilities.html",
+    "partials/sections/industry-cases-bento.html",
     "partials/sections/industry-cases.html",
     "partials/sections/industry-clients.html",
     "partials/sections/industry-segments.html",
@@ -214,6 +216,7 @@
     "partials/sections/engage.html",
     "partials/sections/faq.html",
     "partials/sections/industries.html",
+    "partials/sections/industry-cases-bento.html",
     "partials/sections/industry-cases.html",
     "partials/sections/industry-clients.html",
     "partials/sections/insights.html",
@@ -318,7 +321,7 @@
     "partials/sections/faq.html",
     "partials/sections/hero.html",
     "partials/sections/industries.html",
-    "partials/sections/industry-capabilities.html",
+    "partials/sections/industry-cases-bento.html",
     "partials/sections/industry-cases.html",
     "partials/sections/industry-clients.html",
     "partials/sections/industry-segments.html",
@@ -403,6 +406,7 @@
     "pages/industry-finance-insurance.html",
     "pages/what-we-do.html",
     "partials/sections/hero.html",
+    "partials/sections/industry-cases-bento.html",
     "partials/sections/industry-cases.html",
     "partials/sections/industry-clients.html",
     "partials/sections/outcomes.html",
@@ -445,7 +449,7 @@
     "partials/sections/faq.html",
     "partials/sections/hero.html",
     "partials/sections/industries.html",
-    "partials/sections/industry-capabilities.html",
+    "partials/sections/industry-cases-bento.html",
     "partials/sections/industry-cases.html",
     "partials/sections/industry-clients.html",
     "partials/sections/industry-segments.html",
@@ -504,7 +508,7 @@
     "partials/sections/faq.html",
     "partials/sections/hero.html",
     "partials/sections/industries.html",
-    "partials/sections/industry-capabilities.html",
+    "partials/sections/industry-cases-bento.html",
     "partials/sections/industry-cases.html",
     "partials/sections/industry-clients.html",
     "partials/sections/industry-segments.html",
@@ -552,7 +556,7 @@
     "partials/sections/faq.html",
     "partials/sections/hero.html",
     "partials/sections/industries.html",
-    "partials/sections/industry-capabilities.html",
+    "partials/sections/industry-cases-bento.html",
     "partials/sections/industry-cases.html",
     "partials/sections/industry-clients.html",
     "partials/sections/industry-segments.html",
@@ -1601,6 +1605,7 @@
    "usedIn": [
     "pages/homepage.html",
     "partials/sections/approach-stats.html",
+    "partials/sections/industry-cases-bento.html",
     "partials/sections/industry-cases.html",
     "partials/sections/what-to-expect.html"
    ]
@@ -3957,8 +3962,12 @@
     "partials/graphics/app-claims.html",
     "partials/graphics/app-operations.html",
     "partials/graphics/app-underwriting.html",
+    "partials/graphics/bento-coach.html",
+    "partials/graphics/bento-ideas.html",
+    "partials/graphics/bento-insurance.html",
+    "partials/graphics/bento-investment.html",
+    "partials/graphics/bento-presentation.html",
     "partials/graphics/out-trust.html",
-    "partials/graphics/rules-application.html",
     "partials/graphics/scene-address.html",
     "partials/graphics/scene-claim.html",
     "partials/graphics/scene-compare.html",
@@ -3982,8 +3991,11 @@
     "partials/graphics/app-claims.html",
     "partials/graphics/app-operations.html",
     "partials/graphics/app-underwriting.html",
+    "partials/graphics/bento-coach.html",
+    "partials/graphics/bento-insurance.html",
+    "partials/graphics/bento-investment.html",
+    "partials/graphics/bento-presentation.html",
     "partials/graphics/result-platforms.html",
-    "partials/graphics/rules-application.html",
     "partials/graphics/scene-address.html",
     "partials/graphics/scene-claim.html",
     "partials/graphics/scene-compare.html",
@@ -4007,9 +4019,12 @@
     "partials/graphics/app-claims.html",
     "partials/graphics/app-operations.html",
     "partials/graphics/app-underwriting.html",
-    "partials/graphics/cap-research.html",
+    "partials/graphics/bento-coach.html",
+    "partials/graphics/bento-ideas.html",
+    "partials/graphics/bento-insurance.html",
+    "partials/graphics/bento-investment.html",
+    "partials/graphics/bento-presentation.html",
     "partials/graphics/result-platforms.html",
-    "partials/graphics/rules-application.html",
     "partials/graphics/scene-address.html",
     "partials/graphics/scene-claim.html",
     "partials/graphics/scene-compare.html",
@@ -4297,76 +4312,6 @@
     "partials/sections/industry-segments.html"
    ]
   },
-  "uxt-finance-caps": {
-   "kind": "styled",
-   "sources": [
-    "PART AC (new)"
-   ],
-   "scope": ".uxt-finance",
-   "scopes": [
-    ".uxt-finance"
-   ],
-   "example": ".uxt-finance .uxt-finance-caps",
-   "usedIn": [
-    "partials/sections/industry-capabilities.html"
-   ]
-  },
-  "uxt-finance-cap-grid": {
-   "kind": "styled",
-   "sources": [
-    "PART AC (new)"
-   ],
-   "scope": ".uxt-finance",
-   "scopes": [
-    ".uxt-finance"
-   ],
-   "example": ".uxt-finance .uxt-finance-cap-grid",
-   "usedIn": [
-    "partials/sections/industry-capabilities.html"
-   ]
-  },
-  "uxt-finance-cap": {
-   "kind": "styled",
-   "sources": [
-    "PART AC (new)"
-   ],
-   "scope": ".uxt-finance",
-   "scopes": [
-    ".uxt-finance"
-   ],
-   "example": ".uxt-finance .uxt-finance-cap",
-   "usedIn": [
-    "partials/sections/industry-capabilities.html"
-   ]
-  },
-  "uxt-finance-cap-art": {
-   "kind": "styled",
-   "sources": [
-    "PART AC (new)"
-   ],
-   "scope": ".uxt-finance",
-   "scopes": [
-    ".uxt-finance"
-   ],
-   "example": ".uxt-finance .uxt-finance-cap-art",
-   "usedIn": [
-    "partials/sections/industry-capabilities.html"
-   ]
-  },
-  "uxt-finance-cap-text": {
-   "kind": "styled",
-   "sources": [
-    "PART AC (new)"
-   ],
-   "scope": ".uxt-finance",
-   "scopes": [
-    ".uxt-finance"
-   ],
-   "example": ".uxt-finance .uxt-finance-cap-text .uxt-h3-sm",
-   "usedIn": [
-    "partials/sections/industry-capabilities.html"
-   ]
-  },
   "uxt-finance-question-grid": {
    "kind": "styled",
    "sources": [
@@ -4560,6 +4505,7 @@
    ],
    "example": ".uxt-finance .uxt-finance-work",
    "usedIn": [
+    "partials/sections/industry-cases-bento.html",
     "partials/sections/industry-cases.html"
    ]
   },
@@ -4574,6 +4520,7 @@
    ],
    "example": ".uxt-finance .uxt-finance-clients",
    "usedIn": [
+    "partials/sections/industry-cases-bento.html",
     "partials/sections/industry-cases.html"
    ]
   },
@@ -4588,6 +4535,7 @@
    ],
    "example": ".uxt-finance .uxt-finance-client",
    "usedIn": [
+    "partials/sections/industry-cases-bento.html",
     "partials/sections/industry-cases.html"
    ]
   },
@@ -4602,6 +4550,7 @@
    ],
    "example": ".uxt-finance .uxt-finance-client-alfred",
    "usedIn": [
+    "partials/sections/industry-cases-bento.html",
     "partials/sections/industry-cases.html"
    ]
   },
@@ -4616,6 +4565,7 @@
    ],
    "example": ".uxt-finance .uxt-finance-client-fwd",
    "usedIn": [
+    "partials/sections/industry-cases-bento.html",
     "partials/sections/industry-cases.html"
    ]
   },
@@ -4630,6 +4580,7 @@
    ],
    "example": ".uxt-finance .uxt-finance-client-enoviq",
    "usedIn": [
+    "partials/sections/industry-cases-bento.html",
     "partials/sections/industry-cases.html"
    ]
   },
@@ -4644,6 +4595,7 @@
    ],
    "example": ".uxt-finance .uxt-finance-client-copy",
    "usedIn": [
+    "partials/sections/industry-cases-bento.html",
     "partials/sections/industry-cases.html"
    ]
   },
@@ -4658,6 +4610,7 @@
    ],
    "example": ".uxt-finance .uxt-finance-client-logo",
    "usedIn": [
+    "partials/sections/industry-cases-bento.html",
     "partials/sections/industry-cases.html"
    ]
   },
@@ -4672,6 +4625,7 @@
    ],
    "example": ".uxt-finance .uxt-finance-logo",
    "usedIn": [
+    "partials/sections/industry-cases-bento.html",
     "partials/sections/industry-cases.html"
    ]
   },
@@ -4744,7 +4698,138 @@
    ],
    "example": ".uxt-finance .uxt-finance-confirm",
    "usedIn": [
+    "partials/sections/industry-cases-bento.html",
     "partials/sections/industry-cases.html"
+   ]
+  },
+  "uxt-finance-client-still": {
+   "kind": "styled",
+   "sources": [
+    "PART AC (new)"
+   ],
+   "scope": ".uxt-finance",
+   "scopes": [
+    ".uxt-finance"
+   ],
+   "example": ".uxt-finance .uxt-finance-client-still",
+   "usedIn": [
+    "partials/sections/industry-cases-bento.html"
+   ]
+  },
+  "uxt-finance-bento": {
+   "kind": "styled",
+   "sources": [
+    "PART AC (new)"
+   ],
+   "scope": ".uxt-finance",
+   "scopes": [
+    ".uxt-finance"
+   ],
+   "example": ".uxt-finance .uxt-finance-bento",
+   "usedIn": [
+    "partials/sections/industry-cases-bento.html"
+   ]
+  },
+  "uxt-finance-tile": {
+   "kind": "styled",
+   "sources": [
+    "PART AC (new)"
+   ],
+   "scope": ".uxt-finance",
+   "scopes": [
+    ".uxt-finance"
+   ],
+   "example": ".uxt-finance .uxt-finance-tile",
+   "usedIn": [
+    "partials/sections/industry-cases-bento.html"
+   ]
+  },
+  "uxt-finance-tile-wide": {
+   "kind": "styled",
+   "sources": [
+    "PART AC (new)"
+   ],
+   "scope": ".uxt-finance",
+   "scopes": [
+    ".uxt-finance"
+   ],
+   "example": ".uxt-finance .uxt-finance-tile-wide",
+   "usedIn": [
+    "partials/sections/industry-cases-bento.html"
+   ]
+  },
+  "uxt-finance-tile-tall": {
+   "kind": "styled",
+   "sources": [
+    "PART AC (new)"
+   ],
+   "scope": ".uxt-finance",
+   "scopes": [
+    ".uxt-finance"
+   ],
+   "example": ".uxt-finance .uxt-finance-tile-tall",
+   "usedIn": [
+    "partials/sections/industry-cases-bento.html"
+   ]
+  },
+  "uxt-finance-tile-screen": {
+   "kind": "styled",
+   "sources": [
+    "PART AC (new)"
+   ],
+   "scope": ".uxt-finance",
+   "scopes": [
+    ".uxt-finance"
+   ],
+   "example": ".uxt-finance .uxt-finance-tile-screen",
+   "usedIn": [
+    "partials/sections/industry-cases-bento.html"
+   ]
+  },
+  "uxt-finance-tile-art": {
+   "kind": "styled",
+   "sources": [
+    "PART AC (new)"
+   ],
+   "scope": ".uxt-finance",
+   "scopes": [
+    ".uxt-finance"
+   ],
+   "example": ".uxt-finance .uxt-finance-tile-art > svg",
+   "usedIn": [
+    "partials/graphics/bento-coach.html",
+    "partials/graphics/bento-ideas.html",
+    "partials/graphics/bento-insurance.html",
+    "partials/graphics/bento-investment.html",
+    "partials/graphics/bento-presentation.html"
+   ]
+  },
+  "uxt-finance-tile-number": {
+   "kind": "styled",
+   "sources": [
+    "PART AC (new)"
+   ],
+   "scope": ".uxt-finance",
+   "scopes": [
+    ".uxt-finance"
+   ],
+   "example": ".uxt-finance .uxt-finance-tile-number",
+   "usedIn": [
+    "partials/sections/industry-cases-bento.html"
+   ]
+  },
+  "uxt-finance-tile-impact": {
+   "kind": "styled",
+   "sources": [
+    "PART AC (new)"
+   ],
+   "scope": ".uxt-finance",
+   "scopes": [
+    ".uxt-finance"
+   ],
+   "example": ".uxt-finance .uxt-finance-tile-impact",
+   "usedIn": [
+    "partials/sections/industry-cases-bento.html"
    ]
   },
   "uxt-finance-rules": {
@@ -4789,62 +4874,6 @@
     "partials/sections/rule-and-experience.html"
    ]
   },
-  "uxt-finance-rulescreen": {
-   "kind": "styled",
-   "sources": [
-    "PART AC (new)"
-   ],
-   "scope": ".uxt-finance",
-   "scopes": [
-    ".uxt-finance"
-   ],
-   "example": ".uxt-finance .uxt-finance-rulescreen > svg",
-   "usedIn": [
-    "partials/graphics/rules-application.html"
-   ]
-  },
-  "uxt-finance-rule-side": {
-   "kind": "styled",
-   "sources": [
-    "PART AC (new)"
-   ],
-   "scope": ".uxt-finance",
-   "scopes": [
-    ".uxt-finance"
-   ],
-   "example": ".uxt-finance .uxt-finance-rule-side",
-   "usedIn": [
-    "partials/sections/rule-and-experience.html"
-   ]
-  },
-  "uxt-finance-rule-left": {
-   "kind": "styled",
-   "sources": [
-    "PART AC (new)"
-   ],
-   "scope": ".uxt-finance",
-   "scopes": [
-    ".uxt-finance"
-   ],
-   "example": ".uxt-finance .uxt-finance-rule-left",
-   "usedIn": [
-    "partials/sections/rule-and-experience.html"
-   ]
-  },
-  "uxt-finance-rule-right": {
-   "kind": "styled",
-   "sources": [
-    "PART AC (new)"
-   ],
-   "scope": ".uxt-finance",
-   "scopes": [
-    ".uxt-finance"
-   ],
-   "example": ".uxt-finance .uxt-finance-rule-right",
-   "usedIn": [
-    "partials/sections/rule-and-experience.html"
-   ]
-  },
   "uxt-finance-rule": {
    "kind": "styled",
    "sources": [
@@ -4859,7 +4888,7 @@
     "partials/sections/rule-and-experience.html"
    ]
   },
-  "uxt-finance-rule-num": {
+  "uxt-finance-rule-law": {
    "kind": "styled",
    "sources": [
     "PART AC (new)"
@@ -4868,7 +4897,21 @@
    "scopes": [
     ".uxt-finance"
    ],
-   "example": ".uxt-finance .uxt-finance-rule-num",
+   "example": ".uxt-finance .uxt-finance-rule-law",
+   "usedIn": [
+    "partials/sections/rule-and-experience.html"
+   ]
+  },
+  "uxt-finance-rule-icon": {
+   "kind": "styled",
+   "sources": [
+    "PART AC (new)"
+   ],
+   "scope": ".uxt-finance",
+   "scopes": [
+    ".uxt-finance"
+   ],
+   "example": ".uxt-finance .uxt-finance-rule-icon",
    "usedIn": [
     "partials/sections/rule-and-experience.html"
    ]
@@ -4899,7 +4942,7 @@
    "example": ".uxt-finance .uxt-finance-rule-lock",
    "usedIn": []
   },
-  "uxt-finance-zone": {
+  "uxt-finance-rule-design": {
    "kind": "styled",
    "sources": [
     "PART AC (new)"
@@ -4908,191 +4951,9 @@
    "scopes": [
     ".uxt-finance"
    ],
-   "example": ".uxt-finance .uxt-finance-zone",
-   "usedIn": [
-    "partials/graphics/rules-application.html"
-   ]
-  },
-  "uxt-finance-zone-mark": {
-   "kind": "styled",
-   "sources": [
-    "PART AC (new)"
-   ],
-   "scope": ".uxt-finance",
-   "scopes": [
-    ".uxt-finance"
-   ],
-   "example": ".uxt-finance .uxt-finance-zone-mark",
-   "usedIn": [
-    "partials/graphics/rules-application.html"
-   ]
-  },
-  "uxt-finance-rule-1": {
-   "kind": "styled",
-   "sources": [
-    "PART AC (new)"
-   ],
-   "scope": ".uxt-finance",
-   "scopes": [
-    ".uxt-finance"
-   ],
-   "example": ".uxt-finance .uxt-finance-rulebook:has(.uxt-finance-rule-1:hover) .uxt-finance-zone-1",
+   "example": ".uxt-finance .uxt-finance-rule-design",
    "usedIn": [
     "partials/sections/rule-and-experience.html"
-   ]
-  },
-  "uxt-finance-zone-1": {
-   "kind": "styled",
-   "sources": [
-    "PART AC (new)"
-   ],
-   "scope": ".uxt-finance",
-   "scopes": [
-    ".uxt-finance"
-   ],
-   "example": ".uxt-finance .uxt-finance-rulebook:has(.uxt-finance-rule-1:hover) .uxt-finance-zone-1",
-   "usedIn": [
-    "partials/graphics/rules-application.html"
-   ]
-  },
-  "uxt-finance-rule-2": {
-   "kind": "styled",
-   "sources": [
-    "PART AC (new)"
-   ],
-   "scope": ".uxt-finance",
-   "scopes": [
-    ".uxt-finance"
-   ],
-   "example": ".uxt-finance .uxt-finance-rulebook:has(.uxt-finance-rule-2:hover) .uxt-finance-zone-2",
-   "usedIn": [
-    "partials/sections/rule-and-experience.html"
-   ]
-  },
-  "uxt-finance-zone-2": {
-   "kind": "styled",
-   "sources": [
-    "PART AC (new)"
-   ],
-   "scope": ".uxt-finance",
-   "scopes": [
-    ".uxt-finance"
-   ],
-   "example": ".uxt-finance .uxt-finance-rulebook:has(.uxt-finance-rule-2:hover) .uxt-finance-zone-2",
-   "usedIn": [
-    "partials/graphics/rules-application.html"
-   ]
-  },
-  "uxt-finance-rule-3": {
-   "kind": "styled",
-   "sources": [
-    "PART AC (new)"
-   ],
-   "scope": ".uxt-finance",
-   "scopes": [
-    ".uxt-finance"
-   ],
-   "example": ".uxt-finance .uxt-finance-rulebook:has(.uxt-finance-rule-3:hover) .uxt-finance-zone-3",
-   "usedIn": [
-    "partials/sections/rule-and-experience.html"
-   ]
-  },
-  "uxt-finance-zone-3": {
-   "kind": "styled",
-   "sources": [
-    "PART AC (new)"
-   ],
-   "scope": ".uxt-finance",
-   "scopes": [
-    ".uxt-finance"
-   ],
-   "example": ".uxt-finance .uxt-finance-rulebook:has(.uxt-finance-rule-3:hover) .uxt-finance-zone-3",
-   "usedIn": [
-    "partials/graphics/rules-application.html"
-   ]
-  },
-  "uxt-finance-rule-4": {
-   "kind": "styled",
-   "sources": [
-    "PART AC (new)"
-   ],
-   "scope": ".uxt-finance",
-   "scopes": [
-    ".uxt-finance"
-   ],
-   "example": ".uxt-finance .uxt-finance-rulebook:has(.uxt-finance-rule-4:hover) .uxt-finance-zone-4",
-   "usedIn": [
-    "partials/sections/rule-and-experience.html"
-   ]
-  },
-  "uxt-finance-zone-4": {
-   "kind": "styled",
-   "sources": [
-    "PART AC (new)"
-   ],
-   "scope": ".uxt-finance",
-   "scopes": [
-    ".uxt-finance"
-   ],
-   "example": ".uxt-finance .uxt-finance-rulebook:has(.uxt-finance-rule-4:hover) .uxt-finance-zone-4",
-   "usedIn": [
-    "partials/graphics/rules-application.html"
-   ]
-  },
-  "uxt-finance-rule-5": {
-   "kind": "styled",
-   "sources": [
-    "PART AC (new)"
-   ],
-   "scope": ".uxt-finance",
-   "scopes": [
-    ".uxt-finance"
-   ],
-   "example": ".uxt-finance .uxt-finance-rulebook:has(.uxt-finance-rule-5:hover) .uxt-finance-zone-5",
-   "usedIn": [
-    "partials/sections/rule-and-experience.html"
-   ]
-  },
-  "uxt-finance-zone-5": {
-   "kind": "styled",
-   "sources": [
-    "PART AC (new)"
-   ],
-   "scope": ".uxt-finance",
-   "scopes": [
-    ".uxt-finance"
-   ],
-   "example": ".uxt-finance .uxt-finance-rulebook:has(.uxt-finance-rule-5:hover) .uxt-finance-zone-5",
-   "usedIn": [
-    "partials/graphics/rules-application.html"
-   ]
-  },
-  "uxt-finance-rule-6": {
-   "kind": "styled",
-   "sources": [
-    "PART AC (new)"
-   ],
-   "scope": ".uxt-finance",
-   "scopes": [
-    ".uxt-finance"
-   ],
-   "example": ".uxt-finance .uxt-finance-rulebook:has(.uxt-finance-rule-6:hover) .uxt-finance-zone-6",
-   "usedIn": [
-    "partials/sections/rule-and-experience.html"
-   ]
-  },
-  "uxt-finance-zone-6": {
-   "kind": "styled",
-   "sources": [
-    "PART AC (new)"
-   ],
-   "scope": ".uxt-finance",
-   "scopes": [
-    ".uxt-finance"
-   ],
-   "example": ".uxt-finance .uxt-finance-rulebook:has(.uxt-finance-rule-6:hover) .uxt-finance-zone-6",
-   "usedIn": [
-    "partials/graphics/rules-application.html"
    ]
   },
   "uxt-finance-signoff": {
@@ -5360,6 +5221,7 @@
    ],
    "example": ".uxt-finance .uxt-finance-note",
    "usedIn": [
+    "partials/sections/industry-cases-bento.html",
     "partials/sections/industry-cases.html",
     "partials/sections/team-platforms.html"
    ]
@@ -5445,7 +5307,6 @@
    "usedIn": [
     "partials/graphics/out-trust.html",
     "partials/graphics/result-story.html",
-    "partials/graphics/rules-application.html",
     "partials/graphics/shot-dashboard.html"
    ]
   },
@@ -5500,7 +5361,8 @@
     "partials/graphics/result-platforms.html",
     "partials/graphics/result-prototypes.html",
     "partials/sections/industry-cases.html",
-    "partials/sections/industry-clients.html"
+    "partials/sections/industry-clients.html",
+    "partials/sections/rule-and-experience.html"
    ]
   },
   "uxt-finance-at-2": {
@@ -5630,7 +5492,6 @@
     "partials/graphics/result-platforms.html",
     "partials/graphics/result-prototypes.html",
     "partials/graphics/result-story.html",
-    "partials/graphics/rules-application.html",
     "partials/graphics/shot-dashboard.html",
     "partials/graphics/shot-presentation.html"
    ]
@@ -5883,7 +5744,8 @@
    "example": ".uxt-finance .uxt-finance-rise",
    "usedIn": [
     "partials/sections/industry-cases.html",
-    "partials/sections/industry-clients.html"
+    "partials/sections/industry-clients.html",
+    "partials/sections/rule-and-experience.html"
    ]
   },
   "uxt-placeholder": {

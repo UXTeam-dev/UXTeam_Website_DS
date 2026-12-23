@@ -43,10 +43,10 @@ Icons: `<!-- @icon name size="32" class="uxt-…" -->` inlines a Phosphor Light 
 | `decision-questions.html` | Four customer questions, each with a drawn scene, our answer and a metric | `.uxt-finance` only | `uxt-finance-question`, `uxt-finance-scene`, `uxt-finance-metric` |
 | `industry-segments.html` | Six kinds of company, each with a spot illustration | `.uxt-finance` only | `uxt-finance-segment`, `uxt-finance-segment-art` |
 | `industry-clients.html` | Two to four industry clients, logo tiles; the open one shows what the client said | `.uxt-finance` only | `uxt-finance-voice`, `uxt-finance-voice-said` |
-| `industry-capabilities.html` | Six capabilities, a small line drawing beside each | `.uxt-finance` only | `uxt-finance-cap`, `uxt-finance-cap-art` |
 | `target-outcomes.html` | Four target outcomes in one panel, today dashed against the target solid | `.uxt-finance` only | `uxt-finance-outcome`, `uxt-finance-outcome-panel` |
 | `industry-cases.html` | Client work, one gradient card a client: text, a drawn screen, a result card with a chart | `.uxt-finance` only | `uxt-finance-client`, `uxt-finance-shot`, `uxt-finance-result` |
-| `rule-and-experience.html` | One drawn application with numbered requirement cards around it, then who signs off | `.uxt-finance` only | `uxt-finance-rulebook`, `uxt-finance-rule`, `uxt-finance-signoff` |
+| `industry-cases-bento.html` | Client work, option B: the same card with a still bento (screens, number, impact). Keep one of the two | `.uxt-finance` only | `uxt-finance-client-still`, `uxt-finance-bento`, `uxt-finance-tile` |
+| `rule-and-experience.html` | Six two part cards: the rule dark and locked, the experience white on top; then who signs off. No screens needed | `.uxt-finance` only | `uxt-finance-rulebook`, `uxt-finance-rule`, `uxt-finance-signoff` |
 | `team-platforms.html` | Full-width panels that stack on scroll: one moment from the customer to the team | `.uxt-finance` only | `uxt-finance-platform`, `uxt-finance-step`, `uxt-finance-app` |
 | `what-to-expect.html` | Four promises and the stats row. Warm Glow | `.uxt-finance` only | `uxt-finance-expect-item` |
 
@@ -60,9 +60,8 @@ Drawn SVG, all illustrative (docs/GRAPHICS.md 5 and 6). Used inside `.uxt-financ
 |---|---|
 | `scene-compare.html`, `scene-loan.html`, `scene-address.html`, `scene-claim.html` | One customer moment each, 585 x 400. The cards sit inside x 126 to 458, so narrow screens crop the sides and the text keeps its size |
 | `app-underwriting.html`, `app-claims.html`, `app-operations.html` | One moment in three zones, 360 x 336 each: customer, tool, team |
-| `rules-application.html` | One application with six requirements, 400 x 784, 116px a zone |
 | `result-*.html` | Small charts for the client result card, 240 wide. Draw only the number beside them |
-| `cap-*.html` | What each capability delivers, 176 x 132 line drawings |
+| `bento-*.html` | Still screens for the option B bento: 506 x 260 wide, 245 x 536 tall, 506 x 536 large. Drawn longer than the frame so they fill a taller tile |
 | `out-*.html` | Target outcomes, 264 x 176, dashed for today and solid for the target. No numbers |
 | `shot-insurance.html`, `shot-dashboard.html`, `shot-presentation.html` | Screens for the client work cards, 500 x 500, drawn from the published project descriptions, never the client's own screens |
 | `spot-*.html` | Inline copies of the spot illustrations in `assets/graphics/spot/` |

@@ -2,6 +2,14 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.1.22 · 23 Dec 2026
+
+Finance and insurance page, fourth review round:
+- "Our design capabilities" is removed (`industry-capabilities.html` and `cap-*.html` deleted).
+- Questions: the introduction from 2.1.18 is back; the heading stays.
+- Client work: option B added below the current section (`industry-cases-bento.html`, `bento-*.html`), a still bento on the same cards, for the team to choose from.
+- Regulation: rebuilt without any screen. Six two part cards, the rule dark and locked, what the customer gets white on top. `rules-application.html` deleted.
+
 ## 2.1.21 · 23 Dec 2026
 
 Finance and insurance page: the hero from 2.1.18 is back, as chosen by the team ("We design how people insure, borrow, and invest", one action). The larger headline sizes and the two-button row are removed from PART AC. The industry clients section stays below it.
