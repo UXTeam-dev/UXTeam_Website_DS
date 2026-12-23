@@ -951,13 +951,11 @@
   "uxt-hero-content": {
    "kind": "styled",
    "sources": [
-    "PART C",
-    "PART AC (new)"
+    "PART C"
    ],
    "scope": ".uxt-home",
    "scopes": [
-    ".uxt-home",
-    ".uxt-finance"
+    ".uxt-home"
    ],
    "example": ".uxt-home .uxt-hero-content",
    "usedIn": [
@@ -4032,20 +4030,6 @@
    ],
    "example": ".uxt-finance .uxt-finance-type-a",
    "usedIn": []
-  },
-  "uxt-finance-hero-actions": {
-   "kind": "styled",
-   "sources": [
-    "PART AC (new)"
-   ],
-   "scope": ".uxt-finance",
-   "scopes": [
-    ".uxt-finance"
-   ],
-   "example": ".uxt-finance .uxt-finance-hero-actions",
-   "usedIn": [
-    "pages/industry-finance-insurance.html"
-   ]
   },
   "uxt-finance-voices": {
    "kind": "styled",

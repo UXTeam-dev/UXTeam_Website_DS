@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.1.21 · 23 Dec 2026
+
+Finance and insurance page: the hero from 2.1.18 is back, as chosen by the team ("We design how people insure, borrow, and invest", one action). The larger headline sizes and the two-button row are removed from PART AC. The industry clients section stays below it.
+
 ## 2.1.20 · 23 Dec 2026
 
 Finance and insurance page, third review round:

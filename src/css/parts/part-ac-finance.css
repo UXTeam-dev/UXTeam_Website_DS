@@ -92,29 +92,10 @@
     font-weight: 400;
 }
 
-/* ---------- Hero: longer headline, two actions ---------- */
-/* Part C hero gradient, dark for longer, so the second action stays readable */
+/* ---------- Hero ---------- */
+/* Part C hero gradient, dark for longer, because there is no logo row at the light end */
 .uxt-finance .uxt-hero {
     background: linear-gradient(180deg, #0d1315 0%, rgba(10, 27, 51, 0.9) 42%, #5c6d85 80%, #fffdf7 97%, #ffffff 100%);
-}
-
-.uxt-finance .uxt-hero .uxt-h1 {
-    max-width: 1080px;
-    font-size: 76px !important;
-    line-height: 1.04 !important;
-}
-
-.uxt-finance .uxt-hero .uxt-hero-content > .uxt-p {
-    max-width: 860px;
-    text-wrap: balance;
-}
-
-.uxt-finance .uxt-finance-hero-actions {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    justify-content: center;
-    gap: 16px 32px;
 }
 
 /* ---------- Industry clients: one tile open at a time ---------- */
@@ -1123,10 +1104,6 @@
 
 /* ---------- Responsive ---------- */
 @media (max-width: 1280px) {
-    .uxt-finance .uxt-hero .uxt-h1 {
-        max-width: 860px;
-        font-size: 62px !important;
-    }
     .uxt-finance .uxt-finance-voice {
         flex-basis: 200px;
     }
@@ -1194,9 +1171,6 @@
 }
 
 @media (max-width: 999px) {
-    .uxt-finance .uxt-hero .uxt-h1 {
-        font-size: 54px !important;
-    }
     .uxt-finance .uxt-finance-voice-row {
         flex-direction: column;
         height: auto;
@@ -1321,9 +1295,6 @@
     }
     .uxt-finance .uxt-hero {
         background: linear-gradient(180deg, #0d1315 0%, rgba(10, 27, 51, 0.9) 48%, #5c6d85 90%, #fffdf7 99%, #ffffff 100%);
-    }
-    .uxt-finance .uxt-hero .uxt-h1 {
-        font-size: 42px !important;
     }
     .uxt-finance .uxt-finance-voice {
         flex-direction: column;
