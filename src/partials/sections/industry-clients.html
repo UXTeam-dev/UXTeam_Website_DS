@@ -1,21 +1,26 @@
 <!--
-  SECTION: Industry clients. Logos on top work as tabs; below, the chosen
-  client's own words on the left, and the person with one fact on the right.
-  Used instead of the general logo strip when a page should only show clients
-  from its industry. First used on the finance and insurance page
+  SECTION: Industry clients. Logos on top, one client at a time below: the
+  client's own words on the left, the person's photo filling the panel on the
+  right. Used instead of the general logo strip when a page should only show
+  clients from its industry. First used on the finance and insurance page
   (src/pages/industry-finance-insurance.html).
-  Behavior (CSS only): radio buttons, so a click, a tap or the arrow keys
-  change the client. All panels share one grid cell, so the height never jumps.
+  Behavior (CSS only): the clients follow each other, 8 seconds each, and the
+  line under the logo shows the time. Hover or keyboard focus pauses. Picking a
+  logo (click, tap or arrow keys) stops the rotation on that client. With
+  reduced motion there is no rotation; the logos still work.
+  All panels share one grid cell, so the height never jumps. No radio button is
+  checked at first: that is what lets the rotation run.
   Quotes and photos are published on ux.team; quotes are used word for word.
-  Photos are 214 x 214, so the frame stays near that size. Two to four clients:
-  each needs its own number in PART AC. Scope: PART AC (.uxt-finance).
-  Tablet: smaller photo. Mobile: photo under the words.
+  The photos are not lazy: a waiting panel is off to the side, so a lazy photo
+  would arrive after its panel does.
+  Exactly three clients: the timing in PART AC is one third each.
+  Scope: PART AC (.uxt-finance). Mobile: photo under the words.
 -->
 <div class="uxt-full uxt-section uxt-finance-voices">
   <div class="uxt-container">
     <!-- @include partials/elements/heading.html sub="Industry clients" title="Trusted by teams across finance, insurance, and&nbsp;InsurTech" -->
     <div class="uxt-finance-voice-switch" role="radiogroup" aria-label="Choose a client">
-      <input class="uxt-finance-voice-pick uxt-finance-voice-pick-1" type="radio" name="industry-client" id="client-alfred" checked>
+      <input class="uxt-finance-voice-pick uxt-finance-voice-pick-1" type="radio" name="industry-client" id="client-alfred">
       <input class="uxt-finance-voice-pick uxt-finance-voice-pick-2" type="radio" name="industry-client" id="client-fwd">
       <input class="uxt-finance-voice-pick uxt-finance-voice-pick-3" type="radio" name="industry-client" id="client-enoviq">
       <div class="uxt-finance-voice-tabs">
@@ -31,12 +36,7 @@
             <p class="uxt-finance-person"><span class="uxt-label">Hussain Fakhruddin</span><span class="uxt-accent">Group CTO, Alfred Holdings</span></p>
             <!-- @include partials/elements/button.html type="secondary" label="See the Work" href="#work-alfred" -->
           </div>
-          <div class="uxt-finance-voice-stage uxt-finance-client-alfred">
-            <img class="uxt-finance-face" src="/wp-content/uploads/2026/09/alfred_holdings_owner_img.webp" alt="Hussain Fakhruddin, Alfred Holdings" width="214" height="214" loading="lazy">
-            <div class="uxt-finance-voice-fact">
-              <p class="uxt-p uxt-p-sm"><span class="uxt-h2 uxt-stat-num">2</span> platforms in the&nbsp;UAE</p>
-            </div>
-          </div>
+          <div class="uxt-finance-voice-stage"><img class="uxt-finance-face" src="/wp-content/uploads/2026/09/alfred_holdings_owner_img.webp" alt="Hussain Fakhruddin, Alfred Holdings" width="214" height="214"></div>
         </div>
         <div class="uxt-finance-voice uxt-finance-voice-2">
           <div class="uxt-finance-voice-said">
@@ -45,12 +45,7 @@
             <p class="uxt-finance-person"><span class="uxt-label">Murtaza Ghulamali Kanchwala</span><span class="uxt-accent">Former Group Head of Innovation, FWD&nbsp;Group</span></p>
             <!-- @include partials/elements/button.html type="secondary" label="See the Work" href="#work-fwd" -->
           </div>
-          <div class="uxt-finance-voice-stage uxt-finance-client-fwd">
-            <img class="uxt-finance-face" src="/wp-content/uploads/2026/09/fwd_owner_img.webp" alt="Murtaza Ghulamali Kanchwala, FWD Group" width="214" height="214" loading="lazy">
-            <div class="uxt-finance-voice-fact">
-              <p class="uxt-p uxt-p-sm"><span class="uxt-h2 uxt-stat-num">11</span> <span class="uxt-finance-confirm">[confirm]</span> Asian markets</p>
-            </div>
-          </div>
+          <div class="uxt-finance-voice-stage"><img class="uxt-finance-face" src="/wp-content/uploads/2026/09/fwd_owner_img.webp" alt="Murtaza Ghulamali Kanchwala, FWD Group" width="214" height="214"></div>
         </div>
         <div class="uxt-finance-voice uxt-finance-voice-3">
           <div class="uxt-finance-voice-said">
@@ -59,12 +54,7 @@
             <p class="uxt-finance-person"><span class="uxt-label">Rajat Chaturvedi</span><span class="uxt-accent">Enoviq</span></p>
             <!-- @include partials/elements/button.html type="secondary" label="See the Work" href="#work-enoviq" -->
           </div>
-          <div class="uxt-finance-voice-stage uxt-finance-client-enoviq">
-            <img class="uxt-finance-face" src="/wp-content/uploads/2026/09/enoviq_owner_img.webp" alt="Rajat Chaturvedi, Enoviq" width="214" height="214" loading="lazy">
-            <div class="uxt-finance-voice-fact">
-              <p class="uxt-p uxt-p-sm"><span class="uxt-h2 uxt-stat-num">1</span> company presentation</p>
-            </div>
-          </div>
+          <div class="uxt-finance-voice-stage"><img class="uxt-finance-face" src="/wp-content/uploads/2026/09/enoviq_owner_img.webp" alt="Rajat Chaturvedi, Enoviq" width="214" height="214"></div>
         </div>
       </div>
     </div>

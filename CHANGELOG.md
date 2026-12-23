@@ -2,6 +2,13 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.1.27 · 23 Dec 2026
+
+Finance and insurance page, sixth review round:
+- Industry clients: the three clients now take turns by themselves, 8 seconds each. Hover or focus pauses, picking a logo stops. The photo fills its panel, so there is one background, and the number card is gone.
+- Regulation: the white cards are replaced by a quiet table on the dark band, the rule on the left and what the customer gets on the right.
+- Client work, option B (`industry-cases-steps.html`): the layout of the internal tools section used for the three clients, without motion. It sits below the current section until the team picks one.
+
 ## 2.1.26 · 23 Dec 2026
 
 Finance and insurance page: the intro under "Specialized UX for every corner of financial services" sits on two lines on desktop and tablet.

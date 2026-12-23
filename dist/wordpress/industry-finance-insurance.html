@@ -38,17 +38,22 @@
 
   <!-- ================= 2. TRUSTED BY (industry clients only, instead of the logo strip; PART AC) ================= -->
   <!--
-  SECTION: Industry clients. Logos on top work as tabs; below, the chosen
-  client's own words on the left, and the person with one fact on the right.
-  Used instead of the general logo strip when a page should only show clients
-  from its industry. First used on the finance and insurance page
+  SECTION: Industry clients. Logos on top, one client at a time below: the
+  client's own words on the left, the person's photo filling the panel on the
+  right. Used instead of the general logo strip when a page should only show
+  clients from its industry. First used on the finance and insurance page
   (src/pages/industry-finance-insurance.html).
-  Behavior (CSS only): radio buttons, so a click, a tap or the arrow keys
-  change the client. All panels share one grid cell, so the height never jumps.
+  Behavior (CSS only): the clients follow each other, 8 seconds each, and the
+  line under the logo shows the time. Hover or keyboard focus pauses. Picking a
+  logo (click, tap or arrow keys) stops the rotation on that client. With
+  reduced motion there is no rotation; the logos still work.
+  All panels share one grid cell, so the height never jumps. No radio button is
+  checked at first: that is what lets the rotation run.
   Quotes and photos are published on ux.team; quotes are used word for word.
-  Photos are 214 x 214, so the frame stays near that size. Two to four clients:
-  each needs its own number in PART AC. Scope: PART AC (.uxt-finance).
-  Tablet: smaller photo. Mobile: photo under the words.
+  The photos are not lazy: a waiting panel is off to the side, so a lazy photo
+  would arrive after its panel does.
+  Exactly three clients: the timing in PART AC is one third each.
+  Scope: PART AC (.uxt-finance). Mobile: photo under the words.
 -->
 <div class="uxt-full uxt-section uxt-finance-voices">
   <div class="uxt-container">
@@ -57,7 +62,7 @@
   <h2 class="uxt-h2">Trusted by teams across finance, insurance, and&nbsp;InsurTech</h2>
 </div>
     <div class="uxt-finance-voice-switch" role="radiogroup" aria-label="Choose a client">
-      <input class="uxt-finance-voice-pick uxt-finance-voice-pick-1" type="radio" name="industry-client" id="client-alfred" checked>
+      <input class="uxt-finance-voice-pick uxt-finance-voice-pick-1" type="radio" name="industry-client" id="client-alfred">
       <input class="uxt-finance-voice-pick uxt-finance-voice-pick-2" type="radio" name="industry-client" id="client-fwd">
       <input class="uxt-finance-voice-pick uxt-finance-voice-pick-3" type="radio" name="industry-client" id="client-enoviq">
       <div class="uxt-finance-voice-tabs">
@@ -79,12 +84,7 @@
   </span>
 </a>
           </div>
-          <div class="uxt-finance-voice-stage uxt-finance-client-alfred">
-            <img class="uxt-finance-face" src="/wp-content/uploads/2026/09/alfred_holdings_owner_img.webp" alt="Hussain Fakhruddin, Alfred Holdings" width="214" height="214" loading="lazy">
-            <div class="uxt-finance-voice-fact">
-              <p class="uxt-p uxt-p-sm"><span class="uxt-h2 uxt-stat-num">2</span> platforms in the&nbsp;UAE</p>
-            </div>
-          </div>
+          <div class="uxt-finance-voice-stage"><img class="uxt-finance-face" src="/wp-content/uploads/2026/09/alfred_holdings_owner_img.webp" alt="Hussain Fakhruddin, Alfred Holdings" width="214" height="214"></div>
         </div>
         <div class="uxt-finance-voice uxt-finance-voice-2">
           <div class="uxt-finance-voice-said">
@@ -99,12 +99,7 @@
   </span>
 </a>
           </div>
-          <div class="uxt-finance-voice-stage uxt-finance-client-fwd">
-            <img class="uxt-finance-face" src="/wp-content/uploads/2026/09/fwd_owner_img.webp" alt="Murtaza Ghulamali Kanchwala, FWD Group" width="214" height="214" loading="lazy">
-            <div class="uxt-finance-voice-fact">
-              <p class="uxt-p uxt-p-sm"><span class="uxt-h2 uxt-stat-num">11</span> <span class="uxt-finance-confirm">[confirm]</span> Asian markets</p>
-            </div>
-          </div>
+          <div class="uxt-finance-voice-stage"><img class="uxt-finance-face" src="/wp-content/uploads/2026/09/fwd_owner_img.webp" alt="Murtaza Ghulamali Kanchwala, FWD Group" width="214" height="214"></div>
         </div>
         <div class="uxt-finance-voice uxt-finance-voice-3">
           <div class="uxt-finance-voice-said">
@@ -119,12 +114,7 @@
   </span>
 </a>
           </div>
-          <div class="uxt-finance-voice-stage uxt-finance-client-enoviq">
-            <img class="uxt-finance-face" src="/wp-content/uploads/2026/09/enoviq_owner_img.webp" alt="Rajat Chaturvedi, Enoviq" width="214" height="214" loading="lazy">
-            <div class="uxt-finance-voice-fact">
-              <p class="uxt-p uxt-p-sm"><span class="uxt-h2 uxt-stat-num">1</span> company presentation</p>
-            </div>
-          </div>
+          <div class="uxt-finance-voice-stage"><img class="uxt-finance-face" src="/wp-content/uploads/2026/09/enoviq_owner_img.webp" alt="Rajat Chaturvedi, Enoviq" width="214" height="214"></div>
         </div>
       </div>
     </div>
@@ -827,18 +817,420 @@
   </div>
 </div>
 
+  <!-- ================= 6B. CLIENT WORK, OPTION B (for the team to compare; keep one of 6 and 6B; PART AC) ================= -->
+  <!--
+  SECTION: Client work, option B. The layout of the internal tools section
+  (team-platforms.html) used for client work: one panel a client, with the
+  challenge, what we did, and the result above the three zones of the drawing
+  they explain. An alternative to industry-cases.html. Both are on the finance
+  and insurance page (src/pages/industry-finance-insurance.html) until the team
+  picks one; then delete the other and drop "option B" from the subheading.
+  Facts come from each client's published story. [confirm] marks a published
+  number the knowledge file (section 10) says to check first. Screens are drawn,
+  never the client's own (docs/GRAPHICS.md 6.2); the note says so.
+  No motion, asked for by the team. Scope: PART AC (.uxt-finance).
+  Tablet: the work and the result. Mobile: the work only.
+-->
+<div class="uxt-full uxt-section uxt-finance-cases">
+  <div class="uxt-container">
+    <div class="uxt-heading">
+  <p class="uxt-subheading underline-sky-blue">Client work, option B</p>
+  <h2 class="uxt-h2">Real&nbsp;challenges. Thoughtful&nbsp;design. Meaningful&nbsp;outcomes.</h2>
+</div>
+    <ul class="uxt-finance-platforms">
+      <li class="uxt-finance-platform uxt-finance-client-alfred">
+        <div class="uxt-finance-case-head">
+          <span class="uxt-finance-client-logo"><img class="uxt-finance-logo" src="/wp-content/uploads/2026/09/Alfred-Holdings-featured-logo.png" alt="Alfred Holdings" width="560" height="256" loading="lazy"></span>
+          <h3 class="uxt-h3 uxt-white">Simplifying complex insurance and investment&nbsp;journeys</h3>
+          <a href="/success-story/driving-ux-strategy-conversion-focused-design-across-alfred-holdings-platforms/" class="uxt-button uxt-button-secondary uxt-button-dark">
+  <span class="uxt-button-label">View Case Study</span>
+  <span class="uxt-button-circle">
+    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </span>
+</a>
+        </div>
+        <ol class="uxt-finance-steps">
+          <li class="uxt-finance-step">
+            <span class="uxt-label uxt-finance-step-num">1</span>
+            <span class="uxt-finance-step-text"><span class="uxt-label uxt-white">The challenge</span><span class="uxt-p uxt-p-sm">Complex choices, friction, and uneven paths to a&nbsp;decision.</span></span>
+          </li>
+          <li class="uxt-finance-step">
+            <span class="uxt-label uxt-finance-step-num">2</span>
+            <span class="uxt-finance-step-text"><span class="uxt-label uxt-white">What we did</span><span class="uxt-p uxt-p-sm">A UX audit of each platform, then new key&nbsp;flows.</span></span>
+          </li>
+          <li class="uxt-finance-step">
+            <span class="uxt-label uxt-finance-step-num">3</span>
+            <span class="uxt-finance-step-text"><span class="uxt-label uxt-white">The result</span><span class="uxt-p uxt-p-sm">Clearer decisions on both platforms, with less&nbsp;friction.</span></span>
+          </li>
+        </ol>
+        <div class="uxt-finance-app" role="img" aria-label="Illustrative before and after: a crowded car insurance comparison becomes three plans with the best match marked, on both of the client&rsquo;s platforms.">
+  <svg viewBox="0 0 360 336" width="360" height="336" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+    <text class="uxt-finance-type-h" x="28" y="48" font-size="20" fill="#6F7680">Compare car insurance</text>
+    <text class="uxt-finance-type-b" x="28" y="70" font-size="13.5" fill="#6F7680">Every detail, all at once</text>
+    <rect x="28" y="96" width="52" height="7" rx="3.5" fill="#C9D3DC"/>
+    <rect x="114" y="96" width="44" height="7" rx="3.5" fill="#C9D3DC"/>
+    <rect x="188" y="96" width="44" height="7" rx="3.5" fill="#C9D3DC"/>
+    <path d="M28 116H332" stroke="#E6EAEE" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="28" y="128" width="64" height="6" rx="3" fill="#C9D3DC"/>
+    <rect x="28" y="139" width="38.4" height="5" rx="2.5" fill="#E6EAEE"/>
+    <rect x="114" y="128" width="50" height="6" rx="3" fill="#C9D3DC"/>
+    <rect x="114" y="139" width="30.0" height="5" rx="2.5" fill="#E6EAEE"/>
+    <rect x="188" y="128" width="42" height="6" rx="3" fill="#C9D3DC"/>
+    <rect x="188" y="139" width="25.2" height="5" rx="2.5" fill="#E6EAEE"/>
+    <rect x="274" y="125" width="58" height="24" rx="12" fill="#FFFFFF" stroke="#919C9F" stroke-width="1.5" stroke-dasharray="3 4"/>
+    <text class="uxt-finance-type-b" x="303" y="141.5" font-size="12" fill="#6F7680" text-anchor="middle">Buy</text>
+    <path d="M28 154H332" stroke="#E6EAEE" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="28" y="166" width="48" height="6" rx="3" fill="#C9D3DC"/>
+    <rect x="28" y="177" width="28.799999999999997" height="5" rx="2.5" fill="#E6EAEE"/>
+    <rect x="114" y="166" width="58" height="6" rx="3" fill="#C9D3DC"/>
+    <rect x="114" y="177" width="34.8" height="5" rx="2.5" fill="#E6EAEE"/>
+    <rect x="188" y="166" width="52" height="6" rx="3" fill="#C9D3DC"/>
+    <rect x="188" y="177" width="31.2" height="5" rx="2.5" fill="#E6EAEE"/>
+    <rect x="274" y="163" width="58" height="24" rx="12" fill="#FFFFFF" stroke="#919C9F" stroke-width="1.5" stroke-dasharray="3 4"/>
+    <text class="uxt-finance-type-b" x="303" y="179.5" font-size="12" fill="#6F7680" text-anchor="middle">Buy</text>
+    <path d="M28 192H332" stroke="#E6EAEE" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="28" y="204" width="70" height="6" rx="3" fill="#C9D3DC"/>
+    <rect x="28" y="215" width="42.0" height="5" rx="2.5" fill="#E6EAEE"/>
+    <rect x="114" y="204" width="38" height="6" rx="3" fill="#C9D3DC"/>
+    <rect x="114" y="215" width="22.8" height="5" rx="2.5" fill="#E6EAEE"/>
+    <rect x="188" y="204" width="56" height="6" rx="3" fill="#C9D3DC"/>
+    <rect x="188" y="215" width="33.6" height="5" rx="2.5" fill="#E6EAEE"/>
+    <rect x="274" y="201" width="58" height="24" rx="12" fill="#FFFFFF" stroke="#919C9F" stroke-width="1.5" stroke-dasharray="3 4"/>
+    <text class="uxt-finance-type-b" x="303" y="217.5" font-size="12" fill="#6F7680" text-anchor="middle">Buy</text>
+    <path d="M28 230H332" stroke="#E6EAEE" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="28" y="242" width="56" height="6" rx="3" fill="#C9D3DC"/>
+    <rect x="28" y="253" width="33.6" height="5" rx="2.5" fill="#E6EAEE"/>
+    <rect x="114" y="242" width="54" height="6" rx="3" fill="#C9D3DC"/>
+    <rect x="114" y="253" width="32.4" height="5" rx="2.5" fill="#E6EAEE"/>
+    <rect x="188" y="242" width="34" height="6" rx="3" fill="#C9D3DC"/>
+    <rect x="188" y="253" width="20.4" height="5" rx="2.5" fill="#E6EAEE"/>
+    <rect x="274" y="239" width="58" height="24" rx="12" fill="#FFFFFF" stroke="#919C9F" stroke-width="1.5" stroke-dasharray="3 4"/>
+    <text class="uxt-finance-type-b" x="303" y="255.5" font-size="12" fill="#6F7680" text-anchor="middle">Buy</text>
+    <path d="M28 268H332" stroke="#E6EAEE" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="28" y="280" width="62" height="6" rx="3" fill="#C9D3DC"/>
+    <rect x="28" y="291" width="37.199999999999996" height="5" rx="2.5" fill="#E6EAEE"/>
+    <rect x="114" y="280" width="44" height="6" rx="3" fill="#C9D3DC"/>
+    <rect x="114" y="291" width="26.4" height="5" rx="2.5" fill="#E6EAEE"/>
+    <rect x="188" y="280" width="50" height="6" rx="3" fill="#C9D3DC"/>
+    <rect x="188" y="291" width="30.0" height="5" rx="2.5" fill="#E6EAEE"/>
+    <rect x="274" y="277" width="58" height="24" rx="12" fill="#FFFFFF" stroke="#919C9F" stroke-width="1.5" stroke-dasharray="3 4"/>
+    <text class="uxt-finance-type-b" x="303" y="293.5" font-size="12" fill="#6F7680" text-anchor="middle">Buy</text>
+    <path d="M28 306H332" stroke="#E6EAEE" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="28" y="318" width="50" height="6" rx="3" fill="#C9D3DC"/>
+    <rect x="28" y="329" width="30.0" height="5" rx="2.5" fill="#E6EAEE"/>
+    <rect x="114" y="318" width="56" height="6" rx="3" fill="#C9D3DC"/>
+    <rect x="114" y="329" width="33.6" height="5" rx="2.5" fill="#E6EAEE"/>
+    <rect x="188" y="318" width="44" height="6" rx="3" fill="#C9D3DC"/>
+    <rect x="188" y="329" width="26.4" height="5" rx="2.5" fill="#E6EAEE"/>
+    <rect x="274" y="315" width="58" height="24" rx="12" fill="#FFFFFF" stroke="#919C9F" stroke-width="1.5" stroke-dasharray="3 4"/>
+    <text class="uxt-finance-type-b" x="303" y="331.5" font-size="12" fill="#6F7680" text-anchor="middle">Buy</text>
+  </svg>
+  <svg viewBox="0 0 360 336" width="360" height="336" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+    <defs><linearGradient id="uxt-fin-case-alfred-2-g4" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#A9FBFF"/><stop offset="1" stop-color="#FEDFBA"/></linearGradient></defs>
+    <text class="uxt-finance-type-h" x="28" y="48" font-size="20" fill="#0A1B33">Car insurance for you</text>
+    <text class="uxt-finance-type-b" x="28" y="70" font-size="13.5" fill="#6F7680">Three plans, one clear difference each</text>
+    <rect x="28" y="90" width="304" height="62" rx="8" fill="#FFFFFF" stroke="url(#uxt-fin-case-alfred-2-g4)" stroke-width="3"/>
+    <text class="uxt-finance-type-bb" x="44" y="117" font-size="14" fill="#0A1B33">Plus</text>
+    <text class="uxt-finance-type-bb" x="316" y="117" font-size="14" fill="#0A1B33" text-anchor="end">AED 1,480</text>
+    <text class="uxt-finance-type-b" x="44" y="137" font-size="13" fill="#6F7680">Keeps your own garage</text>
+    <rect x="28" y="164" width="304" height="62" rx="8" fill="#FFFFFF" stroke="#E6EAEE"/>
+    <text class="uxt-finance-type-bb" x="44" y="191" font-size="14" fill="#0A1B33">Essential</text>
+    <text class="uxt-finance-type-bb" x="316" y="191" font-size="14" fill="#0A1B33" text-anchor="end">AED 1,120</text>
+    <text class="uxt-finance-type-b" x="44" y="211" font-size="13" fill="#6F7680">Covers the basics</text>
+    <rect x="28" y="238" width="304" height="62" rx="8" fill="#FFFFFF" stroke="#E6EAEE"/>
+    <text class="uxt-finance-type-bb" x="44" y="265" font-size="14" fill="#0A1B33">Complete</text>
+    <text class="uxt-finance-type-bb" x="316" y="265" font-size="14" fill="#0A1B33" text-anchor="end">AED 1,960</text>
+    <text class="uxt-finance-type-b" x="44" y="285" font-size="13" fill="#6F7680">New parts for 3 years</text>
+    <rect x="90" y="102" width="78" height="22" rx="11" fill="#E4F5D4"/>
+    <text class="uxt-finance-type-bb" x="129" y="117.5" font-size="12" fill="#22661A" text-anchor="middle">Best match</text>
+    <path d="M28 336V322a12 12 0 0 1 12-12H320a12 12 0 0 1 12 12V336" stroke="#E6EAEE" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  </svg>
+  <svg viewBox="0 0 360 336" width="360" height="336" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+    <defs><linearGradient id="uxt-fin-case-alfred-3-g4" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#A9FBFF"/><stop offset="1" stop-color="#FEDFBA"/></linearGradient></defs>
+    <text class="uxt-finance-type-h" x="28" y="48" font-size="20" fill="#0A1B33">Two platforms</text>
+    <text class="uxt-finance-type-b" x="28" y="70" font-size="13.5" fill="#6F7680">From audit to redesign</text>
+    <text class="uxt-finance-type-bb" x="28" y="104" font-size="14" fill="#0A1B33">InsuranceMarket.ae</text>
+    <path d="M36 126H318" stroke="#0A1B33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="36" cy="126" r="6" fill="#0A1B33"/>
+    <circle cx="128" cy="126" r="6" fill="#0A1B33"/>
+    <circle cx="220" cy="126" r="6" fill="#0A1B33"/>
+    <circle cx="320" cy="126" r="10" fill="url(#uxt-fin-case-alfred-3-g4)" stroke="#0A1B33" stroke-width="1.5"/>
+    <path d="M315.8 126.3l2.8 2.8 5-5.6" stroke="#0A1B33" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text class="uxt-finance-type-bb" x="28" y="168" font-size="14" fill="#0A1B33">InvestmentMarket.ae</text>
+    <path d="M36 190H318" stroke="#0A1B33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="36" cy="190" r="6" fill="#0A1B33"/>
+    <circle cx="128" cy="190" r="6" fill="#0A1B33"/>
+    <circle cx="220" cy="190" r="6" fill="#0A1B33"/>
+    <circle cx="320" cy="190" r="10" fill="url(#uxt-fin-case-alfred-3-g4)" stroke="#0A1B33" stroke-width="1.5"/>
+    <path d="M315.8 190.3l2.8 2.8 5-5.6" stroke="#0A1B33" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M28 218H332" stroke="#E6EAEE" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="38" cy="244" r="9" fill="#E4F5D4"/>
+    <path d="M34.2 244.2l2.6 2.6 5-5.4" stroke="#22661A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <text class="uxt-finance-type-b" x="58" y="249" font-size="14" fill="#0A1B33">Clearer decisions</text>
+    <circle cx="38" cy="276" r="9" fill="#E4F5D4"/>
+    <path d="M34.2 276.2l2.6 2.6 5-5.4" stroke="#22661A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <text class="uxt-finance-type-b" x="58" y="281" font-size="14" fill="#0A1B33">Less friction</text>
+    <circle cx="38" cy="308" r="9" fill="#E4F5D4"/>
+    <path d="M34.2 308.2l2.6 2.6 5-5.4" stroke="#22661A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <text class="uxt-finance-type-b" x="58" y="313" font-size="14" fill="#0A1B33">The same standard on both</text>
+  </svg>
+</div>
+      </li>
+      <li class="uxt-finance-platform uxt-finance-client-fwd">
+        <div class="uxt-finance-case-head">
+          <span class="uxt-finance-client-logo"><img class="uxt-finance-logo" src="/wp-content/uploads/2026/09/FWD-featured-logo.png" alt="FWD Group" width="372" height="256" loading="lazy"></span>
+          <h3 class="uxt-h3 uxt-white">Accelerating insurance innovation through strategic&nbsp;UX</h3>
+          <a href="/success-story/helping-a-leading-asian-insurer-accelerate-innovation-through-strategic-ux/" class="uxt-button uxt-button-secondary uxt-button-dark">
+  <span class="uxt-button-label">View Case Study</span>
+  <span class="uxt-button-circle">
+    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </span>
+</a>
+        </div>
+        <ol class="uxt-finance-steps">
+          <li class="uxt-finance-step">
+            <span class="uxt-label uxt-finance-step-num">1</span>
+            <span class="uxt-finance-step-text"><span class="uxt-label uxt-white">The challenge</span><span class="uxt-p uxt-p-sm">Early ideas that leaders needed to see before they could&nbsp;judge.</span></span>
+          </li>
+          <li class="uxt-finance-step">
+            <span class="uxt-label uxt-finance-step-num">2</span>
+            <span class="uxt-finance-step-text"><span class="uxt-label uxt-white">What we did</span><span class="uxt-p uxt-p-sm">19 <span class="uxt-finance-confirm">[confirm]</span> prototypes, and a dashboard for&nbsp;leaders.</span></span>
+          </li>
+          <li class="uxt-finance-step">
+            <span class="uxt-label uxt-finance-step-num">3</span>
+            <span class="uxt-finance-step-text"><span class="uxt-label uxt-white">The result</span><span class="uxt-p uxt-p-sm">Faster agreement on new ideas, in 11 <span class="uxt-finance-confirm">[confirm]</span> Asian&nbsp;markets.</span></span>
+          </li>
+        </ol>
+        <div class="uxt-finance-app" role="img" aria-label="Illustrative before and after: four early ideas become scored prototypes on one dashboard, across several Asian markets.">
+  <svg viewBox="0 0 360 336" width="360" height="336" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+    <text class="uxt-finance-type-h" x="28" y="48" font-size="20" fill="#6F7680">Early ideas</text>
+    <text class="uxt-finance-type-b" x="28" y="70" font-size="13.5" fill="#6F7680">Nothing to try yet</text>
+    <rect x="28" y="92" width="146" height="102" rx="8" fill="none" stroke="#919C9F" stroke-width="1.5" stroke-dasharray="3 4"/>
+    <text class="uxt-finance-type-b" x="42" y="120" font-size="13.5" fill="#6F7680">Education savings</text>
+    <rect x="42" y="136" width="96" height="6" rx="3" fill="#E6EAEE"/>
+    <rect x="42" y="150" width="70" height="6" rx="3" fill="#E6EAEE"/>
+    <text class="uxt-finance-type-h" x="42" y="182" font-size="18" fill="#6F7680">?</text>
+    <rect x="186" y="92" width="146" height="102" rx="8" fill="none" stroke="#919C9F" stroke-width="1.5" stroke-dasharray="3 4"/>
+    <text class="uxt-finance-type-b" x="200" y="120" font-size="13.5" fill="#6F7680">Claims tracking</text>
+    <rect x="200" y="136" width="80" height="6" rx="3" fill="#E6EAEE"/>
+    <rect x="200" y="150" width="92" height="6" rx="3" fill="#E6EAEE"/>
+    <text class="uxt-finance-type-h" x="200" y="182" font-size="18" fill="#6F7680">?</text>
+    <rect x="28" y="208" width="146" height="102" rx="8" fill="none" stroke="#919C9F" stroke-width="1.5" stroke-dasharray="3 4"/>
+    <text class="uxt-finance-type-b" x="42" y="236" font-size="13.5" fill="#6F7680">Money coach</text>
+    <rect x="42" y="252" width="104" height="6" rx="3" fill="#E6EAEE"/>
+    <rect x="42" y="266" width="60" height="6" rx="3" fill="#E6EAEE"/>
+    <text class="uxt-finance-type-h" x="42" y="298" font-size="18" fill="#6F7680">?</text>
+    <rect x="186" y="208" width="146" height="102" rx="8" fill="none" stroke="#919C9F" stroke-width="1.5" stroke-dasharray="3 4"/>
+    <text class="uxt-finance-type-b" x="200" y="236" font-size="13.5" fill="#6F7680">Agent training</text>
+    <rect x="200" y="252" width="72" height="6" rx="3" fill="#E6EAEE"/>
+    <rect x="200" y="266" width="88" height="6" rx="3" fill="#E6EAEE"/>
+    <text class="uxt-finance-type-h" x="200" y="298" font-size="18" fill="#6F7680">?</text>
+  </svg>
+  <svg viewBox="0 0 360 336" width="360" height="336" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+    <defs><linearGradient id="uxt-fin-case-fwd-2-g4" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#A9FBFF"/><stop offset="1" stop-color="#FEDFBA"/></linearGradient></defs>
+    <text class="uxt-finance-type-h" x="28" y="48" font-size="20" fill="#0A1B33">Which ideas to move forward</text>
+    <text class="uxt-finance-type-b" x="28" y="70" font-size="13.5" fill="#6F7680">Scored after people tried the prototype</text>
+    <text class="uxt-finance-type-bb" x="28" y="108" font-size="14" fill="#0A1B33">Education savings</text>
+    <text class="uxt-finance-type-bb" x="332" y="108" font-size="14" fill="#0A1B33" text-anchor="end">86</text>
+    <rect x="28" y="120" width="304" height="9" rx="4.5" fill="#F2F3F8"/>
+    <rect x="28" y="120" width="261" height="9" rx="4.5" fill="url(#uxt-fin-case-fwd-2-g4)"/>
+    <text class="uxt-finance-type-bb" x="28" y="164" font-size="14" fill="#0A1B33">Claims tracking</text>
+    <text class="uxt-finance-type-bb" x="332" y="164" font-size="14" fill="#0A1B33" text-anchor="end">68</text>
+    <rect x="28" y="176" width="304" height="9" rx="4.5" fill="#F2F3F8"/>
+    <rect x="28" y="176" width="207" height="9" rx="4.5" fill="#0A1B33"/>
+    <text class="uxt-finance-type-bb" x="28" y="220" font-size="14" fill="#0A1B33">Money coach</text>
+    <text class="uxt-finance-type-bb" x="332" y="220" font-size="14" fill="#0A1B33" text-anchor="end">61</text>
+    <rect x="28" y="232" width="304" height="9" rx="4.5" fill="#F2F3F8"/>
+    <rect x="28" y="232" width="185" height="9" rx="4.5" fill="#0A1B33"/>
+    <text class="uxt-finance-type-bb" x="28" y="276" font-size="14" fill="#0A1B33">Agent training</text>
+    <text class="uxt-finance-type-bb" x="332" y="276" font-size="14" fill="#0A1B33" text-anchor="end">40</text>
+    <rect x="28" y="288" width="304" height="9" rx="4.5" fill="#F2F3F8"/>
+    <rect x="28" y="288" width="122" height="9" rx="4.5" fill="#0A1B33"/>
+  </svg>
+  <svg viewBox="0 0 360 336" width="360" height="336" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+    <defs><linearGradient id="uxt-fin-case-fwd-3-g4" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#A9FBFF"/><stop offset="1" stop-color="#FEDFBA"/></linearGradient></defs>
+    <text class="uxt-finance-type-h" x="28" y="48" font-size="20" fill="#0A1B33">Ready for leadership</text>
+    <text class="uxt-finance-type-bb" x="28" y="92" font-size="14" fill="#0A1B33">Prototypes</text>
+    <rect x="28" y="106" width="24" height="24" rx="5" fill="#0A1B33"/>
+    <rect x="59" y="106" width="24" height="24" rx="5" fill="#0A1B33"/>
+    <rect x="90" y="106" width="24" height="24" rx="5" fill="#0A1B33"/>
+    <rect x="121" y="106" width="24" height="24" rx="5" fill="#0A1B33"/>
+    <rect x="152" y="106" width="24" height="24" rx="5" fill="#0A1B33"/>
+    <rect x="183" y="106" width="24" height="24" rx="5" fill="#0A1B33"/>
+    <rect x="214" y="106" width="24" height="24" rx="5" fill="#0A1B33"/>
+    <rect x="245" y="106" width="24" height="24" rx="5" fill="#0A1B33"/>
+    <rect x="276" y="106" width="24" height="24" rx="5" fill="#0A1B33"/>
+    <rect x="307" y="106" width="24" height="24" rx="5" fill="#0A1B33"/>
+    <rect x="28" y="137" width="24" height="24" rx="5" fill="#0A1B33"/>
+    <rect x="59" y="137" width="24" height="24" rx="5" fill="#0A1B33"/>
+    <rect x="90" y="137" width="24" height="24" rx="5" fill="#0A1B33"/>
+    <rect x="121" y="137" width="24" height="24" rx="5" fill="#0A1B33"/>
+    <rect x="152" y="137" width="24" height="24" rx="5" fill="#0A1B33"/>
+    <rect x="183" y="137" width="24" height="24" rx="5" fill="#0A1B33"/>
+    <rect x="214" y="137" width="24" height="24" rx="5" fill="#0A1B33"/>
+    <rect x="245" y="137" width="24" height="24" rx="5" fill="#0A1B33"/>
+    <rect x="276" y="137" width="24" height="24" rx="5" fill="url(#uxt-fin-case-fwd-3-g4)"/>
+    <path d="M28 188H332" stroke="#E6EAEE" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <text class="uxt-finance-type-bb" x="28" y="220" font-size="14" fill="#0A1B33">Asian markets</text>
+    <circle cx="38.0" cy="244" r="9" fill="#0A1B33"/>
+    <circle cx="66.4" cy="244" r="9" fill="#0A1B33"/>
+    <circle cx="94.8" cy="244" r="9" fill="#0A1B33"/>
+    <circle cx="123.19999999999999" cy="244" r="9" fill="#0A1B33"/>
+    <circle cx="151.6" cy="244" r="9" fill="#0A1B33"/>
+    <circle cx="180.0" cy="244" r="9" fill="#0A1B33"/>
+    <circle cx="208.39999999999998" cy="244" r="9" fill="#0A1B33"/>
+    <circle cx="236.79999999999998" cy="244" r="9" fill="#0A1B33"/>
+    <circle cx="265.2" cy="244" r="9" fill="#0A1B33"/>
+    <circle cx="293.6" cy="244" r="9" fill="#0A1B33"/>
+    <circle cx="322.0" cy="244" r="9" fill="url(#uxt-fin-case-fwd-3-g4)"/>
+    <path d="M28 276H332" stroke="#E6EAEE" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="38" cy="304" r="9" fill="#E4F5D4"/>
+    <path d="M34.2 304.2l2.6 2.6 5-5.4" stroke="#22661A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <text class="uxt-finance-type-b" x="58" y="309" font-size="14" fill="#0A1B33">One dashboard to decide with</text>
+  </svg>
+</div>
+      </li>
+      <li class="uxt-finance-platform uxt-finance-client-enoviq">
+        <div class="uxt-finance-case-head">
+          <span class="uxt-finance-client-logo"><img class="uxt-finance-logo" src="/wp-content/uploads/2026/09/EnoviQ-featured-logo.png" alt="Enoviq" width="368" height="256" loading="lazy"></span>
+          <h3 class="uxt-h3 uxt-white">Making complex insurance technology easier to&nbsp;understand</h3>
+          <a href="/success-story/helping-an-insurtech-company-simplify-complex-ideas-with-presentation-design/" class="uxt-button uxt-button-secondary uxt-button-dark">
+  <span class="uxt-button-label">View Case Study</span>
+  <span class="uxt-button-circle">
+    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </span>
+</a>
+        </div>
+        <ol class="uxt-finance-steps">
+          <li class="uxt-finance-step">
+            <span class="uxt-label uxt-finance-step-num">1</span>
+            <span class="uxt-finance-step-text"><span class="uxt-label uxt-white">The challenge</span><span class="uxt-p uxt-p-sm">Detailed insurance technology that was hard to&nbsp;explain.</span></span>
+          </li>
+          <li class="uxt-finance-step">
+            <span class="uxt-label uxt-finance-step-num">2</span>
+            <span class="uxt-finance-step-text"><span class="uxt-label uxt-white">What we did</span><span class="uxt-p uxt-p-sm">One clear order, with visuals in place of dense&nbsp;text.</span></span>
+          </li>
+          <li class="uxt-finance-step">
+            <span class="uxt-label uxt-finance-step-num">3</span>
+            <span class="uxt-finance-step-text"><span class="uxt-label uxt-white">The result</span><span class="uxt-p uxt-p-sm">A company presentation that different audiences can&nbsp;follow.</span></span>
+          </li>
+        </ol>
+        <div class="uxt-finance-app" role="img" aria-label="Illustrative before and after: a dense page of technical content becomes one clear slide, then a short company presentation.">
+  <svg viewBox="0 0 360 336" width="360" height="336" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+    <text class="uxt-finance-type-h" x="28" y="48" font-size="20" fill="#6F7680">Detailed content</text>
+    <text class="uxt-finance-type-b" x="28" y="70" font-size="13.5" fill="#6F7680">Everything on one page</text>
+    <rect x="28" y="94" width="146" height="6" rx="3" fill="#C9D3DC"/>
+    <rect x="28" y="111" width="132" height="6" rx="3" fill="#E6EAEE"/>
+    <rect x="28" y="128" width="146" height="6" rx="3" fill="#E6EAEE"/>
+    <rect x="28" y="145" width="120" height="6" rx="3" fill="#E6EAEE"/>
+    <rect x="28" y="162" width="140" height="6" rx="3" fill="#E6EAEE"/>
+    <rect x="28" y="179" width="146" height="6" rx="3" fill="#C9D3DC"/>
+    <rect x="28" y="264" width="120" height="6" rx="3" fill="#C9D3DC"/>
+    <rect x="28" y="281" width="140" height="6" rx="3" fill="#E6EAEE"/>
+    <rect x="28" y="298" width="146" height="6" rx="3" fill="#E6EAEE"/>
+    <rect x="28" y="315" width="110" height="6" rx="3" fill="#E6EAEE"/>
+    <rect x="28" y="332" width="146" height="6" rx="3" fill="#E6EAEE"/>
+    <rect x="186" y="94" width="120" height="6" rx="3" fill="#C9D3DC"/>
+    <rect x="186" y="111" width="140" height="6" rx="3" fill="#E6EAEE"/>
+    <rect x="186" y="196" width="146" height="6" rx="3" fill="#E6EAEE"/>
+    <rect x="186" y="213" width="120" height="6" rx="3" fill="#E6EAEE"/>
+    <rect x="186" y="230" width="140" height="6" rx="3" fill="#E6EAEE"/>
+    <rect x="186" y="247" width="146" height="6" rx="3" fill="#E6EAEE"/>
+    <rect x="186" y="264" width="110" height="6" rx="3" fill="#C9D3DC"/>
+    <rect x="186" y="281" width="146" height="6" rx="3" fill="#E6EAEE"/>
+    <rect x="186" y="298" width="132" height="6" rx="3" fill="#E6EAEE"/>
+    <rect x="186" y="315" width="146" height="6" rx="3" fill="#E6EAEE"/>
+    <rect x="186" y="332" width="120" height="6" rx="3" fill="#E6EAEE"/>
+    <rect x="28" y="194" width="146" height="60" rx="6" fill="none" stroke="#919C9F" stroke-width="1.5" stroke-dasharray="3 4"/>
+    <rect x="40" y="206" width="34" height="14" rx="3" fill="#E6EAEE"/>
+    <rect x="128" y="204" width="34" height="14" rx="3" fill="#E6EAEE"/>
+    <rect x="84" y="230" width="34" height="14" rx="3" fill="#E6EAEE"/>
+    <path d="M74 213H128 M57 220V237H84 M118 237H145V218" stroke="#C9D3DC" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="186" y="126" width="146" height="60" rx="6" fill="none" stroke="#919C9F" stroke-width="1.5" stroke-dasharray="3 4"/>
+    <rect x="198" y="138" width="34" height="14" rx="3" fill="#E6EAEE"/>
+    <rect x="286" y="136" width="34" height="14" rx="3" fill="#E6EAEE"/>
+    <rect x="242" y="162" width="34" height="14" rx="3" fill="#E6EAEE"/>
+    <path d="M232 145H286 M215 152V169H242 M276 169H303V150" stroke="#C9D3DC" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  </svg>
+  <svg viewBox="0 0 360 336" width="360" height="336" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+    <defs><linearGradient id="uxt-fin-case-enoviq-2-g4" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#A9FBFF"/><stop offset="1" stop-color="#FEDFBA"/></linearGradient></defs>
+    <text class="uxt-finance-type-h" x="28" y="48" font-size="20" fill="#0A1B33">From quote to claim</text>
+    <text class="uxt-finance-type-b" x="28" y="70" font-size="13.5" fill="#6F7680">One idea on each slide</text>
+    <rect x="28" y="90" width="304" height="142" rx="10" fill="#FFFFFF" stroke="url(#uxt-fin-case-enoviq-2-g4)" stroke-width="3"/>
+    <path d="M66 142H294" stroke="#0A1B33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="66" cy="142" r="24" fill="#FFFFFF"/>
+    <circle cx="66" cy="142" r="23" fill="url(#uxt-fin-case-enoviq-2-g4)"/>
+    <g transform="translate(66 142) scale(0.85)"><path d="M-9 -11h12l6 6v16h-18z M-4 0h9 M-4 5h9" stroke="#0A1B33" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <text class="uxt-finance-type-bb" x="66" y="192" font-size="13.5" fill="#0A1B33" text-anchor="middle">Quote</text>
+    <circle cx="142" cy="142" r="24" fill="#FFFFFF"/>
+    <circle cx="142" cy="142" r="23" fill="#F2F3F8"/>
+    <g transform="translate(142 142) scale(0.85)"><path d="M0 -12l11 4v8c0 7-5 10-11 13-6-3-11-6-11-13v-8z" stroke="#0A1B33" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <text class="uxt-finance-type-bb" x="142" y="192" font-size="13.5" fill="#0A1B33" text-anchor="middle">Policy</text>
+    <circle cx="218" cy="142" r="24" fill="#FFFFFF"/>
+    <circle cx="218" cy="142" r="23" fill="#F2F3F8"/>
+    <g transform="translate(218 142) scale(0.85)"><path d="M-11 -7h22v16h-22z M-5 -7v-4h10v4" stroke="#0A1B33" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <text class="uxt-finance-type-bb" x="218" y="192" font-size="13.5" fill="#0A1B33" text-anchor="middle">Claim</text>
+    <circle cx="294" cy="142" r="24" fill="#FFFFFF"/>
+    <circle cx="294" cy="142" r="23" fill="#F2F3F8"/>
+    <g transform="translate(294 142) scale(0.85)"><path d="M-9 4a9.5 9.5 0 1 0 2-9 M-9 -10v6h6" stroke="#0A1B33" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <text class="uxt-finance-type-bb" x="294" y="192" font-size="13.5" fill="#0A1B33" text-anchor="middle">Renewal</text>
+    <circle cx="38" cy="262" r="9" fill="#E4F5D4"/>
+    <path d="M34.2 262.2l2.6 2.6 5-5.4" stroke="#22661A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <text class="uxt-finance-type-b" x="58" y="267" font-size="14" fill="#0A1B33">A clear order</text>
+    <circle cx="38" cy="296" r="9" fill="#E4F5D4"/>
+    <path d="M34.2 296.2l2.6 2.6 5-5.4" stroke="#22661A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <text class="uxt-finance-type-b" x="58" y="301" font-size="14" fill="#0A1B33">Pictures before paragraphs</text>
+  </svg>
+  <svg viewBox="0 0 360 336" width="360" height="336" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+    <defs><linearGradient id="uxt-fin-case-enoviq-3-g4" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#A9FBFF"/><stop offset="1" stop-color="#FEDFBA"/></linearGradient></defs>
+    <text class="uxt-finance-type-h" x="28" y="48" font-size="20" fill="#0A1B33">One company story</text>
+    <text class="uxt-finance-type-b" x="28" y="70" font-size="13.5" fill="#6F7680">For customers, partners, and leaders</text>
+    <rect x="28" y="92" width="146" height="96" rx="8" fill="url(#uxt-fin-case-enoviq-3-g4)"/>
+    <rect x="44" y="128" width="84" height="9" rx="4.5" fill="#0A1B33"/>
+    <rect x="44" y="146" width="56" height="6" rx="3" fill="#0A1B33"/>
+    <rect x="186" y="92" width="146" height="96" rx="8" fill="#FFFFFF" stroke="#C9D3DC"/>
+    <rect x="202" y="110" width="60" height="7" rx="3.5" fill="#0A1B33"/>
+    <path d="M214 150H304" stroke="#0A1B33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="214" cy="150" r="9" fill="#FFFFFF" stroke="#0A1B33" stroke-width="1.5"/>
+    <circle cx="259" cy="150" r="9" fill="#FFFFFF" stroke="#0A1B33" stroke-width="1.5"/>
+    <circle cx="304" cy="150" r="9" fill="url(#uxt-fin-case-enoviq-3-g4)" stroke="#0A1B33" stroke-width="1.5"/>
+    <rect x="28" y="202" width="146" height="96" rx="8" fill="#FFFFFF" stroke="#C9D3DC"/>
+    <rect x="44" y="220" width="50" height="7" rx="3.5" fill="#0A1B33"/>
+    <rect x="46" y="266" width="20" height="16" rx="3" fill="#0A1B33"/>
+    <rect x="76" y="256" width="20" height="26" rx="3" fill="#0A1B33"/>
+    <rect x="106" y="246" width="20" height="36" rx="3" fill="#0A1B33"/>
+    <rect x="136" y="236" width="20" height="46" rx="3" fill="url(#uxt-fin-case-enoviq-3-g4)"/>
+    <rect x="186" y="202" width="146" height="96" rx="8" fill="#FFFFFF" stroke="#C9D3DC"/>
+    <rect x="202" y="220" width="66" height="7" rx="3.5" fill="#0A1B33"/>
+    <circle cx="211" cy="248" r="9" fill="#E4F5D4"/>
+    <path d="M207.2 248.2l2.6 2.6 5-5.4" stroke="#22661A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="228" y="245" width="82" height="6" rx="3" fill="#C9D3DC"/>
+    <circle cx="211" cy="272" r="9" fill="#E4F5D4"/>
+    <path d="M207.2 272.2l2.6 2.6 5-5.4" stroke="#22661A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="228" y="269" width="64" height="6" rx="3" fill="#C9D3DC"/>
+  </svg>
+</div>
+      </li>
+    </ul>
+    <p class="uxt-p uxt-p-sm uxt-finance-note">Screens are drawn to explain the work. They are not the clients&rsquo; own&nbsp;screens.</p>
+  </div>
+</div>
+
   <!-- ================= 7. DESIGNING FOR REGULATION (High; Deep Navy, PART AC) ================= -->
   <!--
-  SECTION: Designing for regulation. Six two part cards that draw the title:
-  the dark part is the rule, locked, and stays as it is; the white part is the
-  experience we design on top of it. Below, who signs off, then the audit CTA.
-  Needs no screenshot or drawn screen. First used on the finance and insurance
-  page (src/pages/industry-finance-insurance.html).
+  SECTION: Designing for regulation. A quiet table on the dark band, no cards:
+  each row is one rule on the left (it stays) and the experience we design for
+  it on the right, joined by a thin line. Below, who signs off, then the audit
+  CTA. Needs no screenshot or drawn screen. First used on the finance and
+  insurance page (src/pages/industry-finance-insurance.html).
   Use: trust in a regulated industry (High weight). Requirements are written in
   general words, never as legal advice; the client's compliance team decides.
   Keep the rule to one short line and the experience to one sentence.
   Structure asked for by the team, 23 Dec 2026. Scope: PART AC (.uxt-finance).
-  Tablet: two columns. Mobile: one column.
+  Tablet: the same rows, no line. Mobile: the experience sits under its rule.
 -->
 <div class="uxt-full uxt-section uxt-finance-rules">
   <div class="uxt-container">
@@ -847,72 +1239,58 @@
   <h2 class="uxt-h2 uxt-white">Keep the rule, fix the&nbsp;experience</h2>
   <p class="uxt-p uxt-white">Regulatory requirements shouldn&rsquo;t come at the expense of usability. We work within your compliance framework to make complex requirements clearer, more intuitive, and easier for customers to&nbsp;navigate.</p>
 </div>
+    <div class="uxt-finance-rule-heads">
+      <p class="uxt-accent uxt-finance-rule-head"><svg width="20" height="20" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M208,82H174V56a46,46,0,0,0-92,0V82H48A14,14,0,0,0,34,96V208a14,14,0,0,0,14,14H208a14,14,0,0,0,14-14V96A14,14,0,0,0,208,82ZM94,56a34,34,0,0,1,68,0V82H94ZM210,208a2,2,0,0,1-2,2H48a2,2,0,0,1-2-2V96a2,2,0,0,1,2-2H208a2,2,0,0,1,2,2Zm-82-94a26,26,0,0,0-6,51.29V184a6,6,0,0,0,12,0V165.29A26,26,0,0,0,128,114Zm0,40a14,14,0,1,1,14-14A14,14,0,0,1,128,154Z"/></svg>The rule stays</p>
+      <p class="uxt-accent uxt-finance-rule-head uxt-finance-rule-head-2"><svg width="20" height="20" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M246,92.68a13.94,13.94,0,0,0-4.1-9.9L173.21,14.1a14,14,0,0,0-19.8,0L124.68,42.83,66.22,64.76a14,14,0,0,0-8.9,10.8L34.08,215A6,6,0,0,0,40,222a6.61,6.61,0,0,0,1-.08l139.44-23.24a14,14,0,0,0,10.81-8.9l21.92-58.46,28.74-28.74A13.92,13.92,0,0,0,246,92.68Zm-66,92.89a2,2,0,0,1-1.54,1.27L57.49,207l52.87-52.88a26,26,0,1,0-8.48-8.48L49,198.53l20.17-121A2,2,0,0,1,70.43,76l56.06-21L201,129.51ZM110,132a14,14,0,1,1,14,14A14,14,0,0,1,110,132ZM233.41,94.1,208,119.51,136.48,48,161.9,22.58a2,2,0,0,1,2.83,0l68.68,68.69a2,2,0,0,1,0,2.83Z"/></svg>What your customer gets</p>
+    </div>
     <ul class="uxt-finance-rulebook">
-      <li class="uxt-finance-rule uxt-finance-scroll">
+      <li class="uxt-finance-rule">
+        <span class="uxt-finance-rule-icon"><svg width="32" height="32" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M198,112a6,6,0,0,1-6,6H152a6,6,0,0,1,0-12h40A6,6,0,0,1,198,112Zm-6,26H152a6,6,0,0,0,0,12h40a6,6,0,0,0,0-12Zm38-82V200a14,14,0,0,1-14,14H40a14,14,0,0,1-14-14V56A14,14,0,0,1,40,42H216A14,14,0,0,1,230,56Zm-12,0a2,2,0,0,0-2-2H40a2,2,0,0,0-2,2V200a2,2,0,0,0,2,2H216a2,2,0,0,0,2-2ZM133.81,166.51a6,6,0,0,1-11.62,3C119.34,158.38,108.08,150,96,150s-23.33,8.38-26.19,19.5a6,6,0,0,1-11.62-3A38,38,0,0,1,76.78,143a30,30,0,1,1,38.45,0A38,38,0,0,1,133.81,166.51ZM96,138a18,18,0,1,0-18-18A18,18,0,0,0,96,138Z"/></svg></span>
         <div class="uxt-finance-rule-law">
-          <span class="uxt-finance-rule-icon"><svg width="32" height="32" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M198,112a6,6,0,0,1-6,6H152a6,6,0,0,1,0-12h40A6,6,0,0,1,198,112Zm-6,26H152a6,6,0,0,0,0,12h40a6,6,0,0,0,0-12Zm38-82V200a14,14,0,0,1-14,14H40a14,14,0,0,1-14-14V56A14,14,0,0,1,40,42H216A14,14,0,0,1,230,56Zm-12,0a2,2,0,0,0-2-2H40a2,2,0,0,0-2,2V200a2,2,0,0,0,2,2H216a2,2,0,0,0,2-2ZM133.81,166.51a6,6,0,0,1-11.62,3C119.34,158.38,108.08,150,96,150s-23.33,8.38-26.19,19.5a6,6,0,0,1-11.62-3A38,38,0,0,1,76.78,143a30,30,0,1,1,38.45,0A38,38,0,0,1,133.81,166.51ZM96,138a18,18,0,1,0-18-18A18,18,0,0,0,96,138Z"/></svg></span>
           <h3 class="uxt-h3-sm uxt-white">Identity checks</h3>
-          <p class="uxt-accent uxt-finance-rule-ask"><svg class="uxt-finance-rule-lock" width="20" height="20" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M208,82H174V56a46,46,0,0,0-92,0V82H48A14,14,0,0,0,34,96V208a14,14,0,0,0,14,14H208a14,14,0,0,0,14-14V96A14,14,0,0,0,208,82ZM94,56a34,34,0,0,1,68,0V82H94ZM210,208a2,2,0,0,1-2,2H48a2,2,0,0,1-2-2V96a2,2,0,0,1,2-2H208a2,2,0,0,1,2,2Zm-82-94a26,26,0,0,0-6,51.29V184a6,6,0,0,0,12,0V165.29A26,26,0,0,0,128,114Zm0,40a14,14,0,1,1,14-14A14,14,0,0,1,128,154Z"/></svg>Confirm who the customer&nbsp;is</p>
+          <p class="uxt-p uxt-p-sm">Confirm who the customer&nbsp;is</p>
         </div>
-        <div class="uxt-finance-rule-design uxt-finance-rise uxt-finance-at-1">
-          <span class="uxt-label">What your customer gets</span>
-          <p class="uxt-p">One request, with the reason and the time it&nbsp;takes.</p>
-        </div>
+        <p class="uxt-p uxt-white uxt-finance-rule-design">One request, with the reason and the time it&nbsp;takes.</p>
       </li>
-      <li class="uxt-finance-rule uxt-finance-scroll">
+      <li class="uxt-finance-rule">
+        <span class="uxt-finance-rule-icon"><svg width="32" height="32" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M152,98H104a6,6,0,0,0-6,6v48a6,6,0,0,0,6,6h48a6,6,0,0,0,6-6V104A6,6,0,0,0,152,98Zm-6,48H110V110h36Zm86,0H214V110h18a6,6,0,0,0,0-12H214V56a14,14,0,0,0-14-14H158V24a6,6,0,0,0-12,0V42H110V24a6,6,0,0,0-12,0V42H56A14,14,0,0,0,42,56V98H24a6,6,0,0,0,0,12H42v36H24a6,6,0,0,0,0,12H42v42a14,14,0,0,0,14,14H98v18a6,6,0,0,0,12,0V214h36v18a6,6,0,0,0,12,0V214h42a14,14,0,0,0,14-14V158h18a6,6,0,0,0,0-12Zm-30,54a2,2,0,0,1-2,2H56a2,2,0,0,1-2-2V56a2,2,0,0,1,2-2H200a2,2,0,0,1,2,2Z"/></svg></span>
         <div class="uxt-finance-rule-law">
-          <span class="uxt-finance-rule-icon"><svg width="32" height="32" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M152,98H104a6,6,0,0,0-6,6v48a6,6,0,0,0,6,6h48a6,6,0,0,0,6-6V104A6,6,0,0,0,152,98Zm-6,48H110V110h36Zm86,0H214V110h18a6,6,0,0,0,0-12H214V56a14,14,0,0,0-14-14H158V24a6,6,0,0,0-12,0V42H110V24a6,6,0,0,0-12,0V42H56A14,14,0,0,0,42,56V98H24a6,6,0,0,0,0,12H42v36H24a6,6,0,0,0,0,12H42v42a14,14,0,0,0,14,14H98v18a6,6,0,0,0,12,0V214h36v18a6,6,0,0,0,12,0V214h42a14,14,0,0,0,14-14V158h18a6,6,0,0,0,0-12Zm-30,54a2,2,0,0,1-2,2H56a2,2,0,0,1-2-2V56a2,2,0,0,1,2-2H200a2,2,0,0,1,2,2Z"/></svg></span>
           <h3 class="uxt-h3-sm uxt-white">Automated decisions</h3>
-          <p class="uxt-accent uxt-finance-rule-ask"><svg class="uxt-finance-rule-lock" width="20" height="20" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M208,82H174V56a46,46,0,0,0-92,0V82H48A14,14,0,0,0,34,96V208a14,14,0,0,0,14,14H208a14,14,0,0,0,14-14V96A14,14,0,0,0,208,82ZM94,56a34,34,0,0,1,68,0V82H94ZM210,208a2,2,0,0,1-2,2H48a2,2,0,0,1-2-2V96a2,2,0,0,1,2-2H208a2,2,0,0,1,2,2Zm-82-94a26,26,0,0,0-6,51.29V184a6,6,0,0,0,12,0V165.29A26,26,0,0,0,128,114Zm0,40a14,14,0,1,1,14-14A14,14,0,0,1,128,154Z"/></svg>Explain how a system&nbsp;decided</p>
+          <p class="uxt-p uxt-p-sm">Explain how a system&nbsp;decided</p>
         </div>
-        <div class="uxt-finance-rule-design uxt-finance-rise uxt-finance-at-1">
-          <span class="uxt-label">What your customer gets</span>
-          <p class="uxt-p">Plain reasons beside the result, and a way to reach a&nbsp;person.</p>
-        </div>
+        <p class="uxt-p uxt-white uxt-finance-rule-design">Plain reasons beside the result, and a way to reach a&nbsp;person.</p>
       </li>
-      <li class="uxt-finance-rule uxt-finance-scroll">
+      <li class="uxt-finance-rule">
+        <span class="uxt-finance-rule-icon"><svg width="32" height="32" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M98,136a6,6,0,0,1,6-6h64a6,6,0,0,1,0,12H104A6,6,0,0,1,98,136Zm6-26h64a6,6,0,0,0,0-12H104a6,6,0,0,0,0,12Zm126,82a30,30,0,0,1-30,30H88a30,30,0,0,1-30-30V64a18,18,0,0,0-36,0c0,6.76,5.58,11.19,5.64,11.23A6,6,0,1,1,20.4,84.8C20,84.48,10,76.85,10,64A30,30,0,0,1,40,34H176a30,30,0,0,1,30,30V170h10a6,6,0,0,1,3.6,1.2C220,171.52,230,179.15,230,192Zm-124,0c0-6.76-5.59-11.19-5.64-11.23A6,6,0,0,1,104,170h90V64a18,18,0,0,0-18-18H64a29.82,29.82,0,0,1,6,18V192a18,18,0,0,0,36,0Zm112,0a14.94,14.94,0,0,0-4.34-10H115.88A24.83,24.83,0,0,1,118,192a29.87,29.87,0,0,1-6,18h88A18,18,0,0,0,218,192Z"/></svg></span>
         <div class="uxt-finance-rule-law">
-          <span class="uxt-finance-rule-icon"><svg width="32" height="32" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M98,136a6,6,0,0,1,6-6h64a6,6,0,0,1,0,12H104A6,6,0,0,1,98,136Zm6-26h64a6,6,0,0,0,0-12H104a6,6,0,0,0,0,12Zm126,82a30,30,0,0,1-30,30H88a30,30,0,0,1-30-30V64a18,18,0,0,0-36,0c0,6.76,5.58,11.19,5.64,11.23A6,6,0,1,1,20.4,84.8C20,84.48,10,76.85,10,64A30,30,0,0,1,40,34H176a30,30,0,0,1,30,30V170h10a6,6,0,0,1,3.6,1.2C220,171.52,230,179.15,230,192Zm-124,0c0-6.76-5.59-11.19-5.64-11.23A6,6,0,0,1,104,170h90V64a18,18,0,0,0-18-18H64a29.82,29.82,0,0,1,6,18V192a18,18,0,0,0,36,0Zm112,0a14.94,14.94,0,0,0-4.34-10H115.88A24.83,24.83,0,0,1,118,192a29.87,29.87,0,0,1-6,18h88A18,18,0,0,0,218,192Z"/></svg></span>
           <h3 class="uxt-h3-sm uxt-white">Terms and risk disclosure</h3>
-          <p class="uxt-accent uxt-finance-rule-ask"><svg class="uxt-finance-rule-lock" width="20" height="20" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M208,82H174V56a46,46,0,0,0-92,0V82H48A14,14,0,0,0,34,96V208a14,14,0,0,0,14,14H208a14,14,0,0,0,14-14V96A14,14,0,0,0,208,82ZM94,56a34,34,0,0,1,68,0V82H94ZM210,208a2,2,0,0,1-2,2H48a2,2,0,0,1-2-2V96a2,2,0,0,1,2-2H208a2,2,0,0,1,2,2Zm-82-94a26,26,0,0,0-6,51.29V184a6,6,0,0,0,12,0V165.29A26,26,0,0,0,128,114Zm0,40a14,14,0,1,1,14-14A14,14,0,0,1,128,154Z"/></svg>Make terms and risks&nbsp;clear</p>
+          <p class="uxt-p uxt-p-sm">Make terms and risks&nbsp;clear</p>
         </div>
-        <div class="uxt-finance-rule-design uxt-finance-rise uxt-finance-at-1">
-          <span class="uxt-label">What your customer gets</span>
-          <p class="uxt-p">The terms that matter, beside the choice they&nbsp;affect.</p>
-        </div>
+        <p class="uxt-p uxt-white uxt-finance-rule-design">The terms that matter, beside the choice they&nbsp;affect.</p>
       </li>
-      <li class="uxt-finance-rule uxt-finance-scroll">
+      <li class="uxt-finance-rule">
+        <span class="uxt-finance-rule-icon"><svg width="32" height="32" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M182,104a6,6,0,0,1-6,6H80a6,6,0,0,1,0-12h96A6,6,0,0,1,182,104Zm-6,26H80a6,6,0,0,0,0,12h96a6,6,0,0,0,0-12Zm54-74V208a6,6,0,0,1-2.85,5.1,5.93,5.93,0,0,1-3.15.9,6,6,0,0,1-2.68-.63L192,198.71l-29.32,14.66a6,6,0,0,1-5.36,0L128,198.71,98.68,213.37a6,6,0,0,1-5.36,0L64,198.71,34.68,213.37A6,6,0,0,1,26,208V56A14,14,0,0,1,40,42H216A14,14,0,0,1,230,56Zm-12,0a2,2,0,0,0-2-2H40a2,2,0,0,0-2,2V198.29l23.32-11.66a6,6,0,0,1,5.36,0L96,201.29l29.32-14.66a6,6,0,0,1,5.36,0L160,201.29l29.32-14.66a6,6,0,0,1,5.36,0L218,198.29Z"/></svg></span>
         <div class="uxt-finance-rule-law">
-          <span class="uxt-finance-rule-icon"><svg width="32" height="32" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M182,104a6,6,0,0,1-6,6H80a6,6,0,0,1,0-12h96A6,6,0,0,1,182,104Zm-6,26H80a6,6,0,0,0,0,12h96a6,6,0,0,0,0-12Zm54-74V208a6,6,0,0,1-2.85,5.1,5.93,5.93,0,0,1-3.15.9,6,6,0,0,1-2.68-.63L192,198.71l-29.32,14.66a6,6,0,0,1-5.36,0L128,198.71,98.68,213.37a6,6,0,0,1-5.36,0L64,198.71,34.68,213.37A6,6,0,0,1,26,208V56A14,14,0,0,1,40,42H216A14,14,0,0,1,230,56Zm-12,0a2,2,0,0,0-2-2H40a2,2,0,0,0-2,2V198.29l23.32-11.66a6,6,0,0,1,5.36,0L96,201.29l29.32-14.66a6,6,0,0,1,5.36,0L160,201.29l29.32-14.66a6,6,0,0,1,5.36,0L218,198.29Z"/></svg></span>
           <h3 class="uxt-h3-sm uxt-white">Fees and charges</h3>
-          <p class="uxt-accent uxt-finance-rule-ask"><svg class="uxt-finance-rule-lock" width="20" height="20" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M208,82H174V56a46,46,0,0,0-92,0V82H48A14,14,0,0,0,34,96V208a14,14,0,0,0,14,14H208a14,14,0,0,0,14-14V96A14,14,0,0,0,208,82ZM94,56a34,34,0,0,1,68,0V82H94ZM210,208a2,2,0,0,1-2,2H48a2,2,0,0,1-2-2V96a2,2,0,0,1,2-2H208a2,2,0,0,1,2,2Zm-82-94a26,26,0,0,0-6,51.29V184a6,6,0,0,0,12,0V165.29A26,26,0,0,0,128,114Zm0,40a14,14,0,1,1,14-14A14,14,0,0,1,128,154Z"/></svg>Disclose every&nbsp;cost</p>
+          <p class="uxt-p uxt-p-sm">Disclose every&nbsp;cost</p>
         </div>
-        <div class="uxt-finance-rule-design uxt-finance-rise uxt-finance-at-1">
-          <span class="uxt-label">What your customer gets</span>
-          <p class="uxt-p">The full cost up front, with what could change&nbsp;it.</p>
-        </div>
+        <p class="uxt-p uxt-white uxt-finance-rule-design">The full cost up front, with what could change&nbsp;it.</p>
       </li>
-      <li class="uxt-finance-rule uxt-finance-scroll">
+      <li class="uxt-finance-rule">
+        <span class="uxt-finance-rule-icon"><svg width="32" height="32" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M176,58H80a70,70,0,0,0,0,140h96a70,70,0,0,0,0-140Zm0,128H80A58,58,0,0,1,80,70h96a58,58,0,0,1,0,116Zm0-96a38,38,0,1,0,38,38A38,38,0,0,0,176,90Zm0,64a26,26,0,1,1,26-26A26,26,0,0,1,176,154Z"/></svg></span>
         <div class="uxt-finance-rule-law">
-          <span class="uxt-finance-rule-icon"><svg width="32" height="32" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M176,58H80a70,70,0,0,0,0,140h96a70,70,0,0,0,0-140Zm0,128H80A58,58,0,0,1,80,70h96a58,58,0,0,1,0,116Zm0-96a38,38,0,1,0,38,38A38,38,0,0,0,176,90Zm0,64a26,26,0,1,1,26-26A26,26,0,0,1,176,154Z"/></svg></span>
           <h3 class="uxt-h3-sm uxt-white">Consent and data privacy</h3>
-          <p class="uxt-accent uxt-finance-rule-ask"><svg class="uxt-finance-rule-lock" width="20" height="20" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M208,82H174V56a46,46,0,0,0-92,0V82H48A14,14,0,0,0,34,96V208a14,14,0,0,0,14,14H208a14,14,0,0,0,14-14V96A14,14,0,0,0,208,82ZM94,56a34,34,0,0,1,68,0V82H94ZM210,208a2,2,0,0,1-2,2H48a2,2,0,0,1-2-2V96a2,2,0,0,1,2-2H208a2,2,0,0,1,2,2Zm-82-94a26,26,0,0,0-6,51.29V184a6,6,0,0,0,12,0V165.29A26,26,0,0,0,128,114Zm0,40a14,14,0,1,1,14-14A14,14,0,0,1,128,154Z"/></svg>Get permission to use&nbsp;data</p>
+          <p class="uxt-p uxt-p-sm">Get permission to use&nbsp;data</p>
         </div>
-        <div class="uxt-finance-rule-design uxt-finance-rise uxt-finance-at-1">
-          <span class="uxt-label">What your customer gets</span>
-          <p class="uxt-p">One choice for each use, easy to change&nbsp;later.</p>
-        </div>
+        <p class="uxt-p uxt-white uxt-finance-rule-design">One choice for each use, easy to change&nbsp;later.</p>
       </li>
-      <li class="uxt-finance-rule uxt-finance-scroll">
+      <li class="uxt-finance-rule">
+        <span class="uxt-finance-rule-icon"><svg width="32" height="32" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M176,78a30,30,0,1,0-30-30A30,30,0,0,0,176,78Zm0-48a18,18,0,1,1-18,18A18,18,0,0,1,176,30ZM166,168a62,62,0,1,1-62-62,6,6,0,0,1,0,12,50,50,0,1,0,50,50,6,6,0,0,1,12,0Zm38.64-35.8a6,6,0,0,1,1.24,5l-16,80A6,6,0,0,1,184,222a6.08,6.08,0,0,1-1.19-.12,6,6,0,0,1-4.7-7.06L192.68,142H128a6,6,0,0,1-5.2-9l21.07-36.68a82.05,82.05,0,0,0-92.05,8.41,6,6,0,1,1-7.64-9.25,94,94,0,0,1,111.1-6.28,6,6,0,0,1,1.92,8L138.37,130H200A6,6,0,0,1,204.64,132.2Z"/></svg></span>
         <div class="uxt-finance-rule-law">
-          <span class="uxt-finance-rule-icon"><svg width="32" height="32" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M176,78a30,30,0,1,0-30-30A30,30,0,0,0,176,78Zm0-48a18,18,0,1,1-18,18A18,18,0,0,1,176,30ZM166,168a62,62,0,1,1-62-62,6,6,0,0,1,0,12,50,50,0,1,0,50,50,6,6,0,0,1,12,0Zm38.64-35.8a6,6,0,0,1,1.24,5l-16,80A6,6,0,0,1,184,222a6.08,6.08,0,0,1-1.19-.12,6,6,0,0,1-4.7-7.06L192.68,142H128a6,6,0,0,1-5.2-9l21.07-36.68a82.05,82.05,0,0,0-92.05,8.41,6,6,0,1,1-7.64-9.25,94,94,0,0,1,111.1-6.28,6,6,0,0,1,1.92,8L138.37,130H200A6,6,0,0,1,204.64,132.2Z"/></svg></span>
           <h3 class="uxt-h3-sm uxt-white">Accessibility</h3>
-          <p class="uxt-accent uxt-finance-rule-ask"><svg class="uxt-finance-rule-lock" width="20" height="20" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M208,82H174V56a46,46,0,0,0-92,0V82H48A14,14,0,0,0,34,96V208a14,14,0,0,0,14,14H208a14,14,0,0,0,14-14V96A14,14,0,0,0,208,82ZM94,56a34,34,0,0,1,68,0V82H94ZM210,208a2,2,0,0,1-2,2H48a2,2,0,0,1-2-2V96a2,2,0,0,1,2-2H208a2,2,0,0,1,2,2Zm-82-94a26,26,0,0,0-6,51.29V184a6,6,0,0,0,12,0V165.29A26,26,0,0,0,128,114Zm0,40a14,14,0,1,1,14-14A14,14,0,0,1,128,154Z"/></svg>Work for every&nbsp;customer</p>
+          <p class="uxt-p uxt-p-sm">Work for every&nbsp;customer</p>
         </div>
-        <div class="uxt-finance-rule-design uxt-finance-rise uxt-finance-at-1">
-          <span class="uxt-label">What your customer gets</span>
-          <p class="uxt-p">Screens that work with a keyboard, a screen reader, or low&nbsp;vision.</p>
-        </div>
+        <p class="uxt-p uxt-white uxt-finance-rule-design">Screens that work with a keyboard, a screen reader, or low&nbsp;vision.</p>
       </li>
     </ul>
     <ol class="uxt-finance-signoff uxt-finance-scroll">

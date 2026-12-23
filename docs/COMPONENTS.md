@@ -42,10 +42,11 @@ Icons: `<!-- @icon name size="32" class="uxt-…" -->` inlines a Phosphor Light 
 | `why.html` | Why choose UXTeam, four icon columns | `.uxt-wwd` only | `uxt-why-item`, `uxt-why-icon` |
 | `decision-questions.html` | Four customer questions, each with a drawn scene, our answer and a metric | `.uxt-finance` only | `uxt-finance-question`, `uxt-finance-scene`, `uxt-finance-metric` |
 | `industry-segments.html` | Six kinds of company, each with a spot illustration | `.uxt-finance` only | `uxt-finance-segment`, `uxt-finance-segment-art` |
-| `industry-clients.html` | Two to four industry clients: logos on top as tabs, then the quote, the person and one fact. CSS only (radio buttons) | `.uxt-finance` only | `uxt-finance-voice-tab`, `uxt-finance-voice`, `uxt-finance-voice-stage` |
+| `industry-clients.html` | Exactly three industry clients: logos on top, then the quote and a photo that fills its panel. The clients take turns, 8 seconds each; hover or focus pauses, picking a logo stops. CSS only | `.uxt-finance` only | `uxt-finance-voice-tab`, `uxt-finance-voice`, `uxt-finance-voice-stage` |
 | `target-outcomes.html` | Four target outcomes in one panel, today dashed against the target solid | `.uxt-finance` only | `uxt-finance-outcome`, `uxt-finance-outcome-panel` |
 | `industry-cases.html` | Client work, one gradient card a client: text, a drawn screen, a result card with a chart | `.uxt-finance` only | `uxt-finance-client`, `uxt-finance-shot`, `uxt-finance-result` |
-| `rule-and-experience.html` | Six two part cards: the rule dark and locked, the experience white on top; then who signs off. No screens needed | `.uxt-finance` only | `uxt-finance-rulebook`, `uxt-finance-rule`, `uxt-finance-signoff` |
+| `industry-cases-steps.html` | Client work, option B: one panel a client, with the challenge, what we did, and the result above three drawn zones (`case-*.html`). No motion. Keep this or `industry-cases.html`, not both | `.uxt-finance` only | `uxt-finance-cases`, `uxt-finance-case-head`, `uxt-finance-platform` |
+| `rule-and-experience.html` | A quiet table on the dark band: the rule on the left, the experience on the right; then who signs off. No cards, no screens needed | `.uxt-finance` only | `uxt-finance-rulebook`, `uxt-finance-rule`, `uxt-finance-signoff` |
 | `team-platforms.html` | Full-width panels that stack on scroll: one moment from the customer to the team | `.uxt-finance` only | `uxt-finance-platform`, `uxt-finance-step`, `uxt-finance-app` |
 | `what-to-expect.html` | Four promises and the stats row. Warm Glow | `.uxt-finance` only | `uxt-finance-expect-item` |
 
