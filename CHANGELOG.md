@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.1.26 · 23 Dec 2026
+
+Finance and insurance page: the intro under "Specialized UX for every corner of financial services" sits on two lines on desktop and tablet.
+
 ## 2.1.25 · 23 Dec 2026
 
 Finance and insurance page, fifth review round:

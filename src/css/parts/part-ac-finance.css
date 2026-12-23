@@ -283,6 +283,11 @@
 }
 
 /* ---------- 1. Segments ---------- */
+/* Wide enough for the intro to sit on two lines */
+.uxt-finance .uxt-finance-segments .uxt-heading > .uxt-p {
+    max-width: 900px;
+}
+
 .uxt-finance .uxt-finance-segment-grid {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
