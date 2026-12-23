@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.1.30 · 23 Dec 2026
+
+Finance and insurance page: client work (both options) moves up to follow "Who we design for". Section spacing adjusted to the new neighbors.
+
 ## 2.1.29 · 23 Dec 2026
 
 Finance and insurance page: new section order from the team. Regulation and internal tools move up to follow the customer questions, then business outcomes and client work, then why UXTeam, process, and engagement models. No copy or design changes.

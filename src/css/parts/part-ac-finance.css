@@ -419,7 +419,7 @@
 
 /* ---------- 2b. Target outcomes: today dashed, target solid ---------- */
 .uxt-finance .uxt-finance-outcomes {
-    padding: 90px 0 180px; /* the next section starts 20px down: 200px of space on both sides */
+    padding: 90px 0 100px; /* with its neighbors, about 200px of space above and below */
 }
 
 .uxt-finance .uxt-finance-outcome-panel {
@@ -493,10 +493,6 @@
 }
 
 /* ---------- 3. Client work: one gradient card a client, equal heights ---------- */
-.uxt-finance .uxt-finance-work {
-    padding-top: 20px;
-}
-
 .uxt-finance .uxt-finance-clients {
     display: grid;
     grid-auto-rows: 1fr;
@@ -635,10 +631,6 @@
 }
 
 /* ---------- 3b. Client work, option B: the panels of section 5, standing still ---------- */
-.uxt-finance .uxt-finance-cases {
-    padding-top: 20px;
-}
-
 .uxt-finance .uxt-finance-cases .uxt-finance-platform {
     --uxt-finance-reach: 170%; /* holds the bright end back, so white text stays readable */
     position: relative;
@@ -1200,7 +1192,7 @@
         justify-self: start;
     }
     .uxt-finance .uxt-finance-outcomes {
-        padding: 64px 0 116px;
+        padding: 64px 0 72px;
     }
     .uxt-finance .uxt-finance-voice {
         grid-template-columns: minmax(0, 1fr) 320px;
@@ -1312,7 +1304,7 @@
         grid-column: 1;
     }
     .uxt-finance .uxt-finance-outcomes {
-        padding: 52px 0 92px;
+        padding: 52px 0 60px;
     }
     .uxt-finance .uxt-finance-voices {
         margin-top: -110px;

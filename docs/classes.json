@@ -4595,20 +4595,6 @@
     "partials/sections/target-outcomes.html"
    ]
   },
-  "uxt-finance-work": {
-   "kind": "styled",
-   "sources": [
-    "PART AC (new)"
-   ],
-   "scope": ".uxt-finance",
-   "scopes": [
-    ".uxt-finance"
-   ],
-   "example": ".uxt-finance .uxt-finance-work",
-   "usedIn": [
-    "partials/sections/industry-cases.html"
-   ]
-  },
   "uxt-finance-clients": {
    "kind": "styled",
    "sources": [
@@ -4808,7 +4794,7 @@
    "scopes": [
     ".uxt-finance"
    ],
-   "example": ".uxt-finance .uxt-finance-cases",
+   "example": ".uxt-finance .uxt-finance-cases .uxt-finance-platform",
    "usedIn": [
     "partials/sections/industry-cases-steps.html"
    ]
@@ -5312,6 +5298,20 @@
    "example": ".uxt-finance .uxt-finance-close",
    "usedIn": [
     "pages/industry-finance-insurance.html"
+   ]
+  },
+  "uxt-finance-work": {
+   "kind": "styled",
+   "sources": [
+    "PART AC (new)"
+   ],
+   "scope": ".uxt-finance",
+   "scopes": [
+    ".uxt-finance"
+   ],
+   "example": ".uxt-finance .uxt-finance-work",
+   "usedIn": [
+    "partials/sections/industry-cases.html"
    ]
   },
   "uxt-finance-gx": {
