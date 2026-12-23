@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.1.23 · 23 Dec 2026
+
+Finance and insurance page: the hero uses the homepage gradient and height again, so it fades to white over the same distance. The industry clients section sits on the light end.
+
 ## 2.1.22 · 23 Dec 2026
 
 Finance and insurance page, fourth review round:

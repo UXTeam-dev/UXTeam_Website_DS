@@ -59,7 +59,7 @@ Each is built as a partial with a new PART the first time a page needs it (LLM.m
 - **Two versions exist.** This page and "FinTech and insurance" on `claude/modest-hopper-13bbz0` cover the same topic. Pick one; publish only one.
 - **Client permission: approved 22 Dec 2026.** The Alfred Holdings, FWD Group and Enoviq names, the Alfred Holdings quote and Hussain Fakhruddin's photo may be used on this page.
 - **FWD Group projects.** No longer named on the page (23 Dec 2026). The internal tools section shows general moments instead.
-- **Hero exception.** The logo strip is replaced by the industry clients section below the hero, so the hero gradient stays dark for longer. This page only.
+- **Hero exception.** The logo strip is replaced by the industry clients section below the hero. The hero keeps the homepage gradient and height. This page only.
 - **Closing heading.** The final CTA copy sits above the global booking card, which keeps its own headline and button. To put the copy inside the card, the developers need a per page version of the card.
 - **New FAQ answers.** Legacy modernization (we cover the experience, engineering covers the system) and confidential data (sample or masked data is enough) are not on the live site. Confirm both.
 - **Two more client quotes.** Murtaza Ghulamali Kanchwala (FWD Group, role shown as "Former") and Rajat Chaturvedi (Enoviq) are quoted from the live stories, one full sentence each, without photos. Confirm both may be used here.

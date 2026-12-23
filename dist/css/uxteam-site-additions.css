@@ -748,7 +748,7 @@
    Scope: .uxt-finance
    Reuses the homepage styles (Part C) for the hero, logo strip,
    process, ways to work, stats and FAQ. This part only adds what is new:
-     Hero: only the gradient stops, as there is no logo row.
+     Hero: only the padding, so the fade keeps its homepage length.
      Industry clients: three tiles, one open at a time with the client's words.
      1. Segments: six tiles, a spot illustration on Mist, title and a line.
      2. Questions: 2 x 2 cards, a drawn scene on top, the metric on Mist.
@@ -836,14 +836,18 @@
 }
 
 /* ---------- Hero ---------- */
-/* Part C hero gradient, dark for longer, because there is no logo row at the light end */
+/* Part C hero and gradient. The padding stands in for the logo row, so the fade
+   to white is as long as on the homepage; the clients section sits on its light end */
 .uxt-finance .uxt-hero {
-    background: linear-gradient(180deg, #0d1315 0%, rgba(10, 27, 51, 0.9) 42%, #5c6d85 80%, #fffdf7 97%, #ffffff 100%);
+    padding-bottom: 398px;
 }
 
 /* ---------- Industry clients: one tile open at a time ---------- */
 .uxt-finance .uxt-finance-voices {
+    position: relative;
+    margin-top: -190px;
     padding-bottom: 60px;
+    background: none;
 }
 
 .uxt-finance .uxt-finance-voice-row {
@@ -1989,7 +1993,10 @@
         min-height: 0;
     }
     .uxt-finance .uxt-hero {
-        background: linear-gradient(180deg, #0d1315 0%, rgba(10, 27, 51, 0.9) 48%, #5c6d85 90%, #fffdf7 99%, #ffffff 100%);
+        padding-bottom: 350px;
+    }
+    .uxt-finance .uxt-finance-voices {
+        margin-top: -140px;
     }
     .uxt-finance .uxt-finance-voice {
         flex-direction: column;
