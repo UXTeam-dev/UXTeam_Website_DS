@@ -5,7 +5,7 @@
    Scope: .uxt-finance
    Reuses the homepage styles (Part C) for the hero, logo strip,
    process, ways to work, stats and FAQ. This part only adds what is new:
-     Hero: only the padding, so the fade keeps its homepage length.
+     Hero: a shorter padding and a smoother fade in the Part C colors.
      Industry clients: logos on top, one client at a time, turning by itself.
      1. Segments: six tiles, a spot illustration on Mist, title and a line.
      2. Questions: 2 x 2 cards, a drawn scene on top, the metric on Mist.
@@ -93,12 +93,17 @@
 }
 
 /* ---------- Hero ---------- */
-/* Part C hero and gradient. The padding leaves room for the fade to white,
-   the clients section sits on its light end, and the slate stop is a little lower
-   than in Part C so the white text above it stays readable */
+/* Part C hero, a little shorter. The Part C gradient bends at each color, which
+   showed as a line behind the button. Here the same colors (near black, navy,
+   slate, white) are laid over each other on eased curves, so the fade is one
+   continuous sweep, stays dark behind the white text, and ends in pure white
+   where the clients section starts */
 .uxt-finance .uxt-hero {
     padding-bottom: 250px;
-    background: linear-gradient(180deg, #0d1315 0%, rgba(10, 27, 51, 0.9) 29.47%, #5c6d85 62%, #fffdf7 90.38%, #ffffff 97.26%);
+    background:
+        linear-gradient(180deg, rgba(255, 255, 255, 0.003) 30%, rgba(255, 255, 255, 0.009) 35%, rgba(255, 255, 255, 0.02) 40%, rgba(255, 255, 255, 0.039) 45%, rgba(255, 255, 255, 0.07) 50%, rgba(255, 255, 255, 0.114) 55%, rgba(255, 255, 255, 0.175) 60%, rgba(255, 255, 255, 0.255) 65%, rgba(255, 255, 255, 0.354) 70%, rgba(255, 255, 255, 0.471) 75%, rgba(255, 255, 255, 0.602) 80%, rgba(255, 255, 255, 0.737) 85%, rgba(255, 255, 255, 0.863) 90%, rgba(255, 255, 255, 0.96) 95%, rgba(255, 255, 255, 1) 100%),
+        linear-gradient(180deg, rgba(92, 109, 133, 0) 15%, rgba(92, 109, 133, 0.012) 20%, rgba(92, 109, 133, 0.045) 25%, rgba(92, 109, 133, 0.095) 30%, rgba(92, 109, 133, 0.158) 35%, rgba(92, 109, 133, 0.231) 40%, rgba(92, 109, 133, 0.31) 45%, rgba(92, 109, 133, 0.39) 50%, rgba(92, 109, 133, 0.469) 55%, rgba(92, 109, 133, 0.542) 60%, rgba(92, 109, 133, 0.605) 65%, rgba(92, 109, 133, 0.655) 70%, rgba(92, 109, 133, 0.688) 75%, rgba(92, 109, 133, 0.7) 80%),
+        linear-gradient(180deg, #0d1315 0%, rgba(10, 27, 51, 0.104) 9%, rgba(10, 27, 51, 0.352) 18%, rgba(10, 27, 51, 0.648) 27%, rgba(10, 27, 51, 0.896) 36%, #0a1b33 45%), #0d1315;
 }
 
 /* ---------- Industry clients: logos as tabs, one client at a time ---------- */
@@ -1142,9 +1147,6 @@
 @media (max-width: 1280px) {
     .uxt-finance .uxt-finance-case-head {
         padding: 0;
-    }
-    .uxt-finance .uxt-hero {
-        background: linear-gradient(180deg, #0d1315 0%, rgba(10, 27, 51, 0.9) 29.47%, #5c6d85 68%, #fffdf7 90.38%, #ffffff 97.26%);
     }
     .uxt-finance .uxt-finance-voice {
         grid-template-columns: minmax(0, 1fr) 400px;

@@ -59,7 +59,7 @@ Each is built as a partial with a new PART the first time a page needs it (LLM.m
 - **Two versions exist.** This page and "FinTech and insurance" on `claude/modest-hopper-13bbz0` cover the same topic. Pick one; publish only one.
 - **Client permission: approved 22 Dec 2026.** The Alfred Holdings, FWD Group and Enoviq names, the Alfred Holdings quote and Hussain Fakhruddin's photo may be used on this page.
 - **FWD Group projects.** No longer named on the page (23 Dec 2026). The internal tools section shows general moments instead.
-- **Hero exception.** The logo strip is replaced by the industry clients section below the hero. The hero keeps the homepage gradient, a little shorter. This page only.
+- **Hero exception.** The logo strip is replaced by the industry clients section below the hero. The hero keeps the homepage colors, a little shorter and with a smoother fade. This page only.
 - **Closing heading.** The final CTA copy sits above the global booking card, which keeps its own headline and button. To put the copy inside the card, the developers need a per page version of the card.
 - **New FAQ answers.** Legacy modernization (we cover the experience, engineering covers the system) and confidential data (sample or masked data is enough) are not on the live site. Confirm both.
 - **Choose the client work section.** Both are on the page: `industry-cases.html` and, below it, `industry-cases-steps.html` (subheading "Client work, option B"). Keep one, with its own graphics (`shot-*` and `result-*`, or `case-*`). If option B stays, drop "option B" from the subheading and give its panels the ids `work-alfred`, `work-fwd`, and `work-enoviq`, which the client section links to.

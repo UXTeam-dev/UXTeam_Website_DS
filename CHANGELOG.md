@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.1.28 · 23 Dec 2026
+
+Finance and insurance page: the hero gradient is one continuous fade. The line behind the button, where the old gradient changed speed, is gone. Same colors, same height.
+
 ## 2.1.27 · 23 Dec 2026
 
 Finance and insurance page, sixth review round:
