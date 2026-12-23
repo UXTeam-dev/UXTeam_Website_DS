@@ -11,8 +11,7 @@
      2. Questions: 2 x 2 cards, a drawn scene on top, the metric on Mist.
         2b. Outcomes: one outlined panel, today dashed against target solid.
      3. Client work: one gradient card a client, equal heights: text, a drawn
-        screen, and a result card with a small chart. 3b is option B for the
-        team to compare: the same card with a bento of still tiles.
+        screen, and a result card with a small chart.
      4. Regulation: the page's Deep Navy band. Six two part cards, the rule
         dark and locked, the experience white on top, then who signs off.
      5. Internal tools: three full-width panels that stack on scroll (sticky,
@@ -530,81 +529,6 @@
     vertical-align: middle;
 }
 
-/* ---------- 3b. Client work, option B: the same card with a still bento ---------- */
-.uxt-finance .uxt-finance-client-still {
-    grid-template-columns: 400px minmax(0, 1fr);
-    min-height: 600px;
-    padding-right: 32px;
-}
-
-.uxt-finance .uxt-finance-bento {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    grid-template-rows: repeat(2, minmax(0, 1fr));
-    gap: 16px;
-    padding: 32px 0;
-}
-
-.uxt-finance .uxt-finance-tile {
-    display: flex;
-    flex-direction: column;
-    justify-content: flex-end;
-    min-width: 0;
-    padding: 24px;
-    border-radius: 8px;
-    overflow: hidden;
-}
-
-.uxt-finance .uxt-finance-tile-wide {
-    grid-column: span 2;
-}
-
-.uxt-finance .uxt-finance-tile-tall {
-    grid-row: span 2;
-}
-
-.uxt-finance .uxt-finance-tile-screen {
-    position: relative;
-    padding: 0;
-    background: rgba(255, 255, 255, 0.16);
-}
-
-/* Drawn longer than the tile, so any tile height is filled */
-.uxt-finance .uxt-finance-tile-art > svg {
-    position: absolute;
-    top: 0;
-    left: 0;
-    display: block;
-    width: 100%;
-    height: auto;
-    overflow: visible;
-}
-
-.uxt-finance .uxt-finance-tile-number {
-    gap: 20px;
-    background: linear-gradient(135deg, #a9fbff 0%, #fedfba 100%);
-}
-
-.uxt-finance .uxt-finance-tile-number > .uxt-p {
-    margin: 0 !important;
-}
-
-.uxt-finance .uxt-finance-tile-number .uxt-h2.uxt-stat-num {
-    display: block;
-    font-size: 56px !important;
-    line-height: 1.1 !important;
-}
-
-.uxt-finance .uxt-finance-tile-impact {
-    justify-content: space-between;
-    background: #ffffff;
-}
-
-.uxt-finance .uxt-finance-tile-impact .uxt-h3-sm {
-    margin: 0 !important;
-    line-height: 1.25 !important;
-}
-
 /* ---------- 4. Regulation (Deep Navy) ---------- */
 .uxt-finance .uxt-finance-rules {
     padding: 150px 0;
@@ -1113,21 +1037,6 @@
     .uxt-finance .uxt-finance-result {
         padding: 24px;
     }
-    .uxt-finance .uxt-finance-client-still {
-        grid-template-columns: 320px minmax(0, 1fr);
-        min-height: 560px;
-        padding-right: 24px;
-    }
-    .uxt-finance .uxt-finance-bento {
-        gap: 12px;
-        padding: 24px 0;
-    }
-    .uxt-finance .uxt-finance-tile {
-        padding: 18px;
-    }
-    .uxt-finance .uxt-finance-tile-screen {
-        padding: 0;
-    }
     .uxt-finance .uxt-finance-rulebook {
         gap: 16px;
     }
@@ -1197,17 +1106,6 @@
     }
     .uxt-finance .uxt-finance-rules {
         padding: 110px 0;
-    }
-    .uxt-finance .uxt-finance-client-still {
-        grid-template-columns: 1fr;
-        padding: 0 30px;
-    }
-    .uxt-finance .uxt-finance-client-still .uxt-finance-client-copy {
-        padding-left: 6px;
-    }
-    .uxt-finance .uxt-finance-bento {
-        grid-template-rows: repeat(2, minmax(260px, auto));
-        padding: 36px 0 30px;
     }
     .uxt-finance .uxt-finance-rulebook {
         grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -1355,36 +1253,6 @@
     }
     .uxt-finance .uxt-finance-rules {
         padding: 80px 0;
-    }
-    .uxt-finance .uxt-finance-clients:has(.uxt-finance-client-still) {
-        grid-auto-rows: auto;
-    }
-    /* Numbers and impact share a row; screens run full width */
-    .uxt-finance .uxt-finance-client-still {
-        grid-template-rows: auto 1fr;
-        padding: 0 20px;
-    }
-    .uxt-finance .uxt-finance-client-still .uxt-finance-client-copy {
-        padding-left: 0;
-    }
-    .uxt-finance .uxt-finance-bento {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        grid-template-rows: none;
-        padding: 26px 0 20px;
-    }
-    .uxt-finance .uxt-finance-tile {
-        gap: 16px;
-        min-height: 170px;
-        padding: 16px;
-    }
-    .uxt-finance .uxt-finance-tile-screen {
-        grid-column: 1 / -1;
-        grid-row: auto;
-        min-height: 210px;
-        padding: 0;
-    }
-    .uxt-finance .uxt-finance-tile-number .uxt-h2.uxt-stat-num {
-        font-size: 44px !important;
     }
     .uxt-finance .uxt-finance-rulebook {
         grid-template-columns: 1fr;

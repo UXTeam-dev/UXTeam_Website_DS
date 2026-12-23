@@ -69,7 +69,6 @@ Each is built as a partial with a new PART the first time a page needs it (LLM.m
 - **FWD Group location.** The story page says Hong Kong, the listing says Singapore. The page now only says "in Asia".
 - **Compliance reviews.** The FAQ says we work with the client's compliance team and plan their reviews from the audit on. Confirm this is how projects run.
 - **Metrics.** The four "We'd measure" metrics are proposals, not results.
-- **Two client work sections.** Option A (animated chart) and option B (still bento) are both on the page for the team to compare. Remove one, and the "option B" label, before publishing.
 - **Client screens.** The cards use drawn screens and says so under the section. Swap in real project shots if the clients allow it.
 - **Segments.** Banks, lenders and payments are listed as who we design for; the published work is in insurance and investment only. Confirm Chintan is happy with that.
 - **URL and menu.** `/industries/finance-insurance/` is proposed. There is no Industries item in the current menu.
