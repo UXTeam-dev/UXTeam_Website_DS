@@ -42,7 +42,7 @@ Icons: `<!-- @icon name size="32" class="uxt-…" -->` inlines a Phosphor Light 
 | `why.html` | Why choose UXTeam, four icon columns | `.uxt-wwd` only | `uxt-why-item`, `uxt-why-icon` |
 | `decision-questions.html` | Four customer questions, each with a drawn scene, our answer and a metric | `.uxt-finance` only | `uxt-finance-question`, `uxt-finance-scene`, `uxt-finance-metric` |
 | `industry-segments.html` | Six kinds of company, each with a spot illustration | `.uxt-finance` only | `uxt-finance-segment`, `uxt-finance-segment-art` |
-| `industry-clients.html` | Two to four industry clients, logo tiles; the open one shows what the client said | `.uxt-finance` only | `uxt-finance-voice`, `uxt-finance-voice-said` |
+| `industry-clients.html` | Two to four industry clients: logos on top as tabs, then the quote, the person and one fact. CSS only (radio buttons) | `.uxt-finance` only | `uxt-finance-voice-tab`, `uxt-finance-voice`, `uxt-finance-voice-stage` |
 | `target-outcomes.html` | Four target outcomes in one panel, today dashed against the target solid | `.uxt-finance` only | `uxt-finance-outcome`, `uxt-finance-outcome-panel` |
 | `industry-cases.html` | Client work, one gradient card a client: text, a drawn screen, a result card with a chart | `.uxt-finance` only | `uxt-finance-client`, `uxt-finance-shot`, `uxt-finance-result` |
 | `rule-and-experience.html` | Six two part cards: the rule dark and locked, the experience white on top; then who signs off. No screens needed | `.uxt-finance` only | `uxt-finance-rulebook`, `uxt-finance-rule`, `uxt-finance-signoff` |

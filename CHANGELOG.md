@@ -2,6 +2,13 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.1.25 · 23 Dec 2026
+
+Finance and insurance page, fifth review round:
+- Hero: about 150px shorter on desktop, same gradient colors. The slate stop sits a little lower so the white text stays readable.
+- Industry clients rebuilt from the team's reference: logos on top as tabs with a line under the chosen one, the quote on the left, the person and one fact on the right. CSS only.
+- Business outcomes: more space above and below.
+
 ## 2.1.24 · 23 Dec 2026
 
 Finance and insurance page: client work option B (the still bento) is removed; the team chose the current section. `industry-cases-bento.html` and `bento-*.html` deleted.
