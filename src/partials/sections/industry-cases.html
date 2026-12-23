@@ -1,131 +1,80 @@
 <!--
-  SECTION: Client work for one industry. One row a client: the story on the
-  left (logo, what changed, context, what we did, link), a bento on the right
-  (numbers, impact, drawn screens, a published quote). First used on the
-  finance and insurance page (src/pages/industry-finance-insurance.html).
-  Use: proof on an industry page (High weight). Tiles sit on a three column
-  grid: uxt-finance-tile-wide = 2 columns, -full = 3, uxt-finance-tile-tall = 2 rows.
-  Vary the order of tiles between clients.
-  Facts, outcomes and the quote come from each client's published story.
-  [confirm] marks a published number the knowledge file (section 10) says to
-  check first. Screens are drawn from the published descriptions, never the
-  client's own (docs/GRAPHICS.md 6.2); the note under the section says so.
-  Swap in real project shots when the client allows it.
-  Scope: PART AC (.uxt-finance).
-  Tablet: copy above the bento. Mobile: number tiles in pairs, rest full width.
+  SECTION: Client work for one industry. One gradient card a client, all the
+  same height. Left: logo, what changed, one line, link. Right: one screen and
+  the result card (the impact, a number, a small chart that draws the number).
+  First used on the finance and insurance page (src/pages/industry-finance-insurance.html).
+  Use: proof on an industry page (High weight). Keep the left side to what is
+  needed at a glance; the full story is one click away.
+  Facts come from each client's published story. A chart only draws the number
+  beside it, never a result we have not measured. [confirm] marks a published
+  number the knowledge file (section 10) says to check first.
+  Screens are drawn from the published descriptions, never the client's own
+  (docs/GRAPHICS.md 6.2); the note under the section says so.
+  Motion: the charts play as the card scrolls in and again on hover.
+  Scope: PART AC (.uxt-finance). Tablet: result under the text. Mobile: stacked.
 -->
 <div class="uxt-full uxt-section uxt-finance-work" id="client-work">
   <div class="uxt-container">
     <!-- @include partials/elements/heading.html sub="Client work" title="Real&nbsp;challenges. Thoughtful&nbsp;design. Meaningful&nbsp;outcomes." -->
-
     <div class="uxt-finance-clients">
-      <article class="uxt-finance-client uxt-finance-client-alfred">
+      <article class="uxt-finance-client uxt-finance-client-alfred uxt-finance-scroll" id="work-alfred">
         <div class="uxt-finance-client-copy">
-          <img class="uxt-finance-logo" src="/wp-content/uploads/2026/09/Alfred-Holdings-featured-logo.png" alt="Alfred Holdings" width="560" height="256" loading="lazy">
-          <h3 class="uxt-h3 uxt-finance-client-title">Simplifying complex insurance and investment&nbsp;journeys</h3>
-          <p class="uxt-p uxt-p-sm">We partnered with Alfred Holdings to identify conversion barriers and redesign critical customer journeys across InsuranceMarket.ae and InvestmentMarket.ae.</p>
-          <span class="uxt-accent">What we did</span>
-          <ul class="uxt-finance-client-did">
-            <li class="uxt-label">UX audit</li>
-            <li class="uxt-label">Journey mapping</li>
-            <li class="uxt-label">UX strategy</li>
-            <li class="uxt-label">Product redesign</li>
-          </ul>
-          <!-- @include partials/elements/button.html type="secondary" label="View Case Study" href="/success-story/driving-ux-strategy-conversion-focused-design-across-alfred-holdings-platforms/" -->
+          <span class="uxt-finance-client-logo"><img class="uxt-finance-logo" src="/wp-content/uploads/2026/09/Alfred-Holdings-featured-logo.png" alt="Alfred Holdings" width="560" height="256" loading="lazy"></span>
+          <h3 class="uxt-h3 uxt-white">Simplifying complex insurance and investment&nbsp;journeys</h3>
+          <p class="uxt-p uxt-p-sm uxt-white">A UX audit, strategy, and redesign for two platforms in the&nbsp;UAE.</p>
+          <!-- @include partials/elements/button.html type="secondary" mod="uxt-button-dark" label="View Case Study" href="/success-story/driving-ux-strategy-conversion-focused-design-across-alfred-holdings-platforms/" -->
         </div>
-        <div class="uxt-finance-bento">
-          <div class="uxt-finance-tile uxt-finance-tile-shot uxt-finance-tile-wide uxt-finance-tile-tall">
-            <p class="uxt-label uxt-white">Insurance comparison</p>
-            <!-- @include partials/graphics/shot-insurance.html -->
-          </div>
-          <div class="uxt-finance-tile uxt-finance-tile-number ">
-            <p class="uxt-h2 uxt-stat-num">2</p>
-            <p class="uxt-p uxt-p-sm">platforms audited and redesigned</p>
-          </div>
-          <div class="uxt-finance-tile uxt-finance-tile-impact ">
-            <span class="uxt-accent">The impact</span>
-            <p class="uxt-h3-sm">Clearer decisions</p>
-            <p class="uxt-p uxt-p-sm">Less friction in the hardest steps</p>
-          </div>
-          <div class="uxt-finance-tile uxt-finance-tile-quote uxt-finance-tile-wide">
-            <blockquote class="uxt-finance-quote">&ldquo;UXTeam helped us improve complex insurance and investment journeys into more intuitive, conversion focused experiences driven by UX strategy and structured execution, while maintaining clarity and trust for end&nbsp;users.&rdquo;</blockquote>
-            <div class="uxt-finance-person">
-              <img src="/wp-content/uploads/2026/09/alfred_holdings_owner_img.webp" alt="" width="48" height="48" loading="lazy">
-              <span class="uxt-finance-person-name"><span class="uxt-label">Hussain Fakhruddin</span><span class="uxt-accent">Group CTO, Alfred Holdings</span></span>
+        <!-- @include partials/graphics/shot-insurance.html -->
+        <div class="uxt-finance-result uxt-finance-rise uxt-finance-at-1">
+          <span class="uxt-accent">The impact</span>
+          <p class="uxt-h3-sm">Clearer decisions, less&nbsp;friction</p>
+          <div class="uxt-finance-result-nums">
+            <div class="uxt-finance-result-num">
+              <p class="uxt-p uxt-p-sm"><span class="uxt-h2 uxt-stat-num">2</span> platforms audited and redesigned</p>
+              <!-- @include partials/graphics/result-platforms.html -->
             </div>
           </div>
-          <div class="uxt-finance-tile uxt-finance-tile-shot ">
-            <p class="uxt-label uxt-white">Investment discovery</p>
-            <!-- @include partials/graphics/shot-investment.html -->
+        </div>
+      </article>
+      <article class="uxt-finance-client uxt-finance-client-fwd uxt-finance-scroll" id="work-fwd">
+        <div class="uxt-finance-client-copy">
+          <span class="uxt-finance-client-logo"><img class="uxt-finance-logo" src="/wp-content/uploads/2026/09/FWD-featured-logo.png" alt="FWD Group" width="372" height="256" loading="lazy"></span>
+          <h3 class="uxt-h3 uxt-white">Accelerating insurance innovation through strategic&nbsp;UX</h3>
+          <p class="uxt-p uxt-p-sm uxt-white">Working prototypes that helped innovation teams and leaders evaluate new&nbsp;ideas.</p>
+          <!-- @include partials/elements/button.html type="secondary" mod="uxt-button-dark" label="View Case Study" href="/success-story/helping-a-leading-asian-insurer-accelerate-innovation-through-strategic-ux/" -->
+        </div>
+        <!-- @include partials/graphics/shot-dashboard.html -->
+        <div class="uxt-finance-result uxt-finance-rise uxt-finance-at-1">
+          <span class="uxt-accent">The impact</span>
+          <p class="uxt-h3-sm">Faster agreement on new&nbsp;ideas</p>
+          <div class="uxt-finance-result-nums">
+            <div class="uxt-finance-result-num">
+              <p class="uxt-p uxt-p-sm"><span class="uxt-h2 uxt-stat-num">19</span> <span class="uxt-finance-confirm">[confirm]</span> prototypes</p>
+              <!-- @include partials/graphics/result-prototypes.html -->
+            </div>
+            <div class="uxt-finance-result-num">
+              <p class="uxt-p uxt-p-sm"><span class="uxt-h2 uxt-stat-num">11</span> <span class="uxt-finance-confirm">[confirm]</span> Asian markets</p>
+              <!-- @include partials/graphics/result-markets.html -->
+            </div>
           </div>
         </div>
       </article>
-
-      <article class="uxt-finance-client uxt-finance-client-fwd">
+      <article class="uxt-finance-client uxt-finance-client-enoviq uxt-finance-scroll" id="work-enoviq">
         <div class="uxt-finance-client-copy">
-          <img class="uxt-finance-logo" src="/wp-content/uploads/2026/09/FWD-featured-logo.png" alt="FWD Group" width="372" height="256" loading="lazy">
-          <h3 class="uxt-h3 uxt-finance-client-title">Accelerating insurance innovation through strategic&nbsp;UX</h3>
-          <p class="uxt-p uxt-p-sm">We helped FWD Group translate complex business ideas into tangible digital prototypes, enabling innovation teams and decision-makers to evaluate new concepts more&nbsp;effectively.</p>
-          <span class="uxt-accent">What we did</span>
-          <ul class="uxt-finance-client-did">
-            <li class="uxt-label">User journeys</li>
-            <li class="uxt-label">Prototypes</li>
-            <li class="uxt-label">Leadership dashboard</li>
-            <li class="uxt-label">Pitch decks</li>
-          </ul>
-          <!-- @include partials/elements/button.html type="secondary" label="View Case Study" href="/success-story/helping-a-leading-asian-insurer-accelerate-innovation-through-strategic-ux/" -->
+          <span class="uxt-finance-client-logo"><img class="uxt-finance-logo" src="/wp-content/uploads/2026/09/EnoviQ-featured-logo.png" alt="Enoviq" width="368" height="256" loading="lazy"></span>
+          <h3 class="uxt-h3 uxt-white">Making complex insurance technology easier to&nbsp;understand</h3>
+          <p class="uxt-p uxt-p-sm uxt-white">Detailed technical content, turned into a story people can&nbsp;follow.</p>
+          <!-- @include partials/elements/button.html type="secondary" mod="uxt-button-dark" label="View Case Study" href="/success-story/helping-an-insurtech-company-simplify-complex-ideas-with-presentation-design/" -->
         </div>
-        <div class="uxt-finance-bento">
-          <div class="uxt-finance-tile uxt-finance-tile-number ">
-            <p class="uxt-h2 uxt-stat-num">19 <span class="uxt-finance-confirm">[confirm]</span></p>
-            <p class="uxt-p uxt-p-sm">prototypes&nbsp;designed</p>
-          </div>
-          <div class="uxt-finance-tile uxt-finance-tile-number uxt-finance-tile-wide">
-            <p class="uxt-h2 uxt-stat-num">11 <span class="uxt-finance-confirm">[confirm]</span></p>
-            <p class="uxt-p uxt-p-sm">Asian markets, including Indonesia, Japan, Malaysia, the Philippines, Singapore, Thailand, and&nbsp;Vietnam</p>
-          </div>
-          <div class="uxt-finance-tile uxt-finance-tile-shot uxt-finance-tile-tall">
-            <p class="uxt-label uxt-white">Pocket Pal finance app</p>
-            <!-- @include partials/graphics/shot-pocket-pal.html -->
-          </div>
-          <div class="uxt-finance-tile uxt-finance-tile-shot uxt-finance-tile-wide">
-            <p class="uxt-label uxt-white">Investment dashboard for leaders</p>
-            <!-- @include partials/graphics/shot-dashboard.html -->
-          </div>
-          <div class="uxt-finance-tile uxt-finance-tile-impact uxt-finance-tile-wide">
-            <span class="uxt-accent">The impact</span>
-            <p class="uxt-h3-sm">Faster agreement on new ideas</p>
-            <p class="uxt-p uxt-p-sm">Innovation, business, and design teams could discuss the same working&nbsp;screens</p>
-          </div>
-        </div>
-      </article>
-
-      <article class="uxt-finance-client uxt-finance-client-enoviq">
-        <div class="uxt-finance-client-copy">
-          <img class="uxt-finance-logo" src="/wp-content/uploads/2026/09/EnoviQ-featured-logo.png" alt="Enoviq" width="368" height="256" loading="lazy">
-          <h3 class="uxt-h3 uxt-finance-client-title">Making complex insurance technology easier to&nbsp;understand</h3>
-          <p class="uxt-p uxt-p-sm">We transformed Enoviq&rsquo;s detailed technical offering into a clear, structured company presentation that communicates the product&rsquo;s value to its&nbsp;audience.</p>
-          <span class="uxt-accent">What we did</span>
-          <ul class="uxt-finance-client-did">
-            <li class="uxt-label">Information design</li>
-            <li class="uxt-label">Visual storytelling</li>
-            <li class="uxt-label">Presentation design</li>
-          </ul>
-          <!-- @include partials/elements/button.html type="secondary" label="View Case Study" href="/success-story/helping-an-insurtech-company-simplify-complex-ideas-with-presentation-design/" -->
-        </div>
-        <div class="uxt-finance-bento">
-          <div class="uxt-finance-tile uxt-finance-tile-shot uxt-finance-tile-full">
-            <p class="uxt-label uxt-white">Company presentation</p>
-            <!-- @include partials/graphics/shot-presentation.html -->
-          </div>
-          <div class="uxt-finance-tile uxt-finance-tile-quote uxt-finance-tile-wide">
-            <blockquote class="uxt-finance-quote">&ldquo;UXTeam is an incredibly responsive and flexible design partner. They are patient, accommodating with revisions, and collaborate with you to get the final product exactly right without the typical agency&nbsp;friction.&rdquo;</blockquote>
-            <span class="uxt-finance-person-name"><span class="uxt-label">Rajat Chaturvedi</span><span class="uxt-accent">Enoviq</span></span>
-          </div>
-          <div class="uxt-finance-tile uxt-finance-tile-impact">
-            <span class="uxt-accent">The impact</span>
-            <p class="uxt-h3-sm">A clearer story</p>
-            <p class="uxt-p uxt-p-sm">Complex ideas, made easy to&nbsp;follow</p>
+        <!-- @include partials/graphics/shot-presentation.html -->
+        <div class="uxt-finance-result uxt-finance-rise uxt-finance-at-1">
+          <span class="uxt-accent">The impact</span>
+          <p class="uxt-h3-sm">A clearer story for its&nbsp;audience</p>
+          <div class="uxt-finance-result-nums">
+            <div class="uxt-finance-result-num">
+              <p class="uxt-p uxt-p-sm"><span class="uxt-h2 uxt-stat-num">1</span> company presentation</p>
+              <!-- @include partials/graphics/result-story.html -->
+            </div>
           </div>
         </div>
       </article>

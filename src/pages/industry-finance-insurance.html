@@ -6,8 +6,8 @@
      sections, so they are not in this file.
      CSS: uxteam-site.css (homepage Part C: hero, process, ways to work,
      stats, FAQ) + PART AC (src/css/parts/part-ac-finance.css).
-     Copy: given by the team, 22 Dec 2026, edited for house style.
-     Story order: promise (hero, clients) > who (segments) > what (capabilities) >
+     Copy: given by the team, 22 and 23 Dec 2026, edited for house style.
+     Story order: promise (hero) > trust (clients) > who (segments) > what (capabilities) >
      the customer's moments (challenges) > what they are worth (outcomes) >
      proof (client work) > regulation > internal tools > process >
      how to start (engagement) > why us > FAQ > ask (close, booking card).
@@ -17,7 +17,7 @@
      ============================================================ -->
 <div class="uxt-home uxt-finance">
 
-  <!-- ================= 1. HERO + 2. TRUSTED BY (Part C hero; two buttons and the industry logo row were asked for by the team, 22 Dec 2026) ================= -->
+  <!-- ================= 1. HERO (Part C; two buttons, asked for by the team, 22 Dec 2026) ================= -->
   <div class="uxt-full uxt-section uxt-hero">
     <div class="uxt-container">
       <div class="uxt-hero-content">
@@ -29,16 +29,11 @@
           <!-- @include partials/elements/button.html type="secondary" mod="uxt-button-dark" label="Explore Our Work" href="#client-work" -->
         </div>
       </div>
-      <div class="uxt-finance-trust">
-        <p class="uxt-p uxt-p-sm uxt-finance-trust-title">Trusted by teams across finance, insurance, and&nbsp;InsurTech</p>
-        <ul class="uxt-finance-trust-list">
-          <li class="uxt-finance-trust-logo"><img src="/wp-content/uploads/2026/09/Alfred-Holdings-featured-logo.png" alt="Alfred Holdings" width="560" height="256"></li>
-          <li class="uxt-finance-trust-logo"><img src="/wp-content/uploads/2026/09/FWD-featured-logo.png" alt="FWD Group" width="372" height="256"></li>
-          <li class="uxt-finance-trust-logo"><img src="/wp-content/uploads/2026/09/EnoviQ-featured-logo.png" alt="Enoviq" width="368" height="256"></li>
-        </ul>
-      </div>
     </div>
   </div>
+
+  <!-- ================= 2. TRUSTED BY (industry clients only, instead of the logo strip; PART AC) ================= -->
+  <!-- @include partials/sections/industry-clients.html -->
 
   <!-- ================= 3. WHO WE DESIGN FOR (PART AC) ================= -->
   <!-- @include partials/sections/industry-segments.html -->

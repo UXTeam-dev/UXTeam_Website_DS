@@ -1,54 +1,61 @@
 <!--
-  SECTION: Rule and experience. Regulated moments in a product, how each one
-  often shows up, and how we design it. The right column is framed by one
-  gradient stroke. First used on the finance and insurance page
+  SECTION: Designing for regulation. One drawn application in the middle with
+  six requirements built in. The numbered cards on both sides name each one:
+  the requirement that stays (lock), and how we design it. Below, who signs
+  off, then the audit CTA. First used on the finance and insurance page
   (src/pages/industry-finance-insurance.html).
-  Use: an industry with rules the design has to carry (High weight, the
-  page's one Deep Navy band). Copy the block and change the rows. Keep four
-  to six rows, one short line a side.
-  Scope: PART AC (.uxt-finance) until a second page needs it.
-  Tablet and mobile: each row stacks and shows its own column labels.
+  Use: trust in a regulated industry (High weight). Requirements are written in
+  general words, never as legal advice; the client's compliance team decides.
+  Card n matches zone n of the screen (rules-application.html, 116px a zone).
+  Hovering a card marks its zone. The connectors draw on scroll.
+  Structure asked for by the team, 23 Dec 2026. Scope: PART AC (.uxt-finance).
+  Tablet: screen first, cards in two columns. Mobile: one column.
 -->
 <div class="uxt-full uxt-section uxt-finance-rules">
   <div class="uxt-container">
     <!-- @include partials/elements/heading-intro.html sub="Designing for regulation" title="Keep the rule, fix the&nbsp;experience" intro="Regulatory requirements shouldn&rsquo;t come at the expense of usability. We work within your compliance framework to make complex requirements clearer, more intuitive, and easier for customers to&nbsp;navigate." underline="white" white="uxt-white" -->
-    <div class="uxt-finance-rule-table">
-      <div class="uxt-finance-rule uxt-finance-rule-head" aria-hidden="true">
-        <span class="uxt-accent uxt-white">Where rules apply</span>
-        <span class="uxt-accent uxt-white">How it often shows up</span>
-        <span class="uxt-accent uxt-accent-strong uxt-white">How we design it</span>
-      </div>
-      <div class="uxt-finance-rule">
-        <h3 class="uxt-h3-sm uxt-white uxt-finance-rule-name"><!-- @icon identification-card size="32" class="uxt-finance-rule-icon" -->Identity checks</h3>
-        <div class="uxt-finance-rule-usual"><span class="uxt-accent uxt-finance-rule-label">How it often shows up</span><p class="uxt-p uxt-p-sm">A wall of uploads with no reason&nbsp;given</p></div>
-        <div class="uxt-finance-rule-ours"><span class="uxt-accent uxt-finance-rule-label">How we design it</span><p class="uxt-p uxt-white">One request at a time, with why it&rsquo;s needed and how long it&nbsp;takes</p></div>
-      </div>
-      <div class="uxt-finance-rule">
-        <h3 class="uxt-h3-sm uxt-white uxt-finance-rule-name"><!-- @icon receipt size="32" class="uxt-finance-rule-icon" -->Fees and charges</h3>
-        <div class="uxt-finance-rule-usual"><span class="uxt-accent uxt-finance-rule-label">How it often shows up</span><p class="uxt-p uxt-p-sm">A total that first appears on the last&nbsp;screen</p></div>
-        <div class="uxt-finance-rule-ours"><span class="uxt-accent uxt-finance-rule-label">How we design it</span><p class="uxt-p uxt-white">The full cost up front, with what could change&nbsp;it</p></div>
-      </div>
-      <div class="uxt-finance-rule">
-        <h3 class="uxt-h3-sm uxt-white uxt-finance-rule-name"><!-- @icon file-text size="32" class="uxt-finance-rule-icon" -->Terms and risk disclosure</h3>
-        <div class="uxt-finance-rule-usual"><span class="uxt-accent uxt-finance-rule-label">How it often shows up</span><p class="uxt-p uxt-p-sm">A long PDF to accept and scroll&nbsp;past</p></div>
-        <div class="uxt-finance-rule-ours"><span class="uxt-accent uxt-finance-rule-label">How we design it</span><p class="uxt-p uxt-white">The terms and risks that matter, beside the choice they&nbsp;affect</p></div>
-      </div>
-      <div class="uxt-finance-rule">
-        <h3 class="uxt-h3-sm uxt-white uxt-finance-rule-name"><!-- @icon toggle-right size="32" class="uxt-finance-rule-icon" -->Consent and data privacy</h3>
-        <div class="uxt-finance-rule-usual"><span class="uxt-accent uxt-finance-rule-label">How it often shows up</span><p class="uxt-p uxt-p-sm">One checkbox that covers&nbsp;everything</p></div>
-        <div class="uxt-finance-rule-ours"><span class="uxt-accent uxt-finance-rule-label">How we design it</span><p class="uxt-p uxt-white">Each use of their data in plain words, easy to change&nbsp;later</p></div>
-      </div>
-      <div class="uxt-finance-rule">
-        <h3 class="uxt-h3-sm uxt-white uxt-finance-rule-name"><!-- @icon robot size="32" class="uxt-finance-rule-icon" -->Automated decisions</h3>
-        <div class="uxt-finance-rule-usual"><span class="uxt-accent uxt-finance-rule-label">How it often shows up</span><p class="uxt-p uxt-p-sm">A yes or no with no&nbsp;explanation</p></div>
-        <div class="uxt-finance-rule-ours"><span class="uxt-accent uxt-finance-rule-label">How we design it</span><p class="uxt-p uxt-white">The reasons behind it, and a way to reach a&nbsp;person</p></div>
-      </div>
-      <div class="uxt-finance-rule">
-        <h3 class="uxt-h3-sm uxt-white uxt-finance-rule-name"><!-- @icon person-arms-spread size="32" class="uxt-finance-rule-icon" -->Accessibility</h3>
-        <div class="uxt-finance-rule-usual"><span class="uxt-accent uxt-finance-rule-label">How it often shows up</span><p class="uxt-p uxt-p-sm">A checklist at the end, when changes cost the&nbsp;most</p></div>
-        <div class="uxt-finance-rule-ours"><span class="uxt-accent uxt-finance-rule-label">How we design it</span><p class="uxt-p uxt-white">Contrast, keyboard, and screen reader use, planned from the first&nbsp;screen</p></div>
-      </div>
+    <div class="uxt-finance-rulebook uxt-finance-scroll">
+      <ol class="uxt-finance-rule-side uxt-finance-rule-left">
+        <li class="uxt-finance-rule uxt-finance-rule-1">
+          <h3 class="uxt-h3-sm uxt-white"><span class="uxt-label uxt-finance-rule-num">1</span>Identity checks</h3>
+          <p class="uxt-accent uxt-finance-rule-ask"><!-- @icon lock-key size="20" class="uxt-finance-rule-lock" -->Confirm who the customer is</p>
+          <p class="uxt-p uxt-p-sm uxt-white">We ask once, say why, and show how long it takes.</p>
+        </li>
+        <li class="uxt-finance-rule uxt-finance-rule-3">
+          <h3 class="uxt-h3-sm uxt-white"><span class="uxt-label uxt-finance-rule-num">3</span>Terms and risk disclosure</h3>
+          <p class="uxt-accent uxt-finance-rule-ask"><!-- @icon lock-key size="20" class="uxt-finance-rule-lock" -->Make terms and risks clear</p>
+          <p class="uxt-p uxt-p-sm uxt-white">The ones that matter, beside the choice they affect.</p>
+        </li>
+        <li class="uxt-finance-rule uxt-finance-rule-5">
+          <h3 class="uxt-h3-sm uxt-white"><span class="uxt-label uxt-finance-rule-num">5</span>Consent and data privacy</h3>
+          <p class="uxt-accent uxt-finance-rule-ask"><!-- @icon lock-key size="20" class="uxt-finance-rule-lock" -->Get permission to use data</p>
+          <p class="uxt-p uxt-p-sm uxt-white">One choice for each use, easy to change later.</p>
+        </li>
+      </ol>
+      <!-- @include partials/graphics/rules-application.html -->
+      <ol class="uxt-finance-rule-side uxt-finance-rule-right">
+        <li class="uxt-finance-rule uxt-finance-rule-2">
+          <h3 class="uxt-h3-sm uxt-white"><span class="uxt-label uxt-finance-rule-num">2</span>Automated decisions</h3>
+          <p class="uxt-accent uxt-finance-rule-ask"><!-- @icon lock-key size="20" class="uxt-finance-rule-lock" -->Explain how a system decided</p>
+          <p class="uxt-p uxt-p-sm uxt-white">Plain reasons beside the result, and a way to reach a person.</p>
+        </li>
+        <li class="uxt-finance-rule uxt-finance-rule-4">
+          <h3 class="uxt-h3-sm uxt-white"><span class="uxt-label uxt-finance-rule-num">4</span>Fees and charges</h3>
+          <p class="uxt-accent uxt-finance-rule-ask"><!-- @icon lock-key size="20" class="uxt-finance-rule-lock" -->Disclose every cost</p>
+          <p class="uxt-p uxt-p-sm uxt-white">The full cost up front, with what could change it.</p>
+        </li>
+        <li class="uxt-finance-rule uxt-finance-rule-6">
+          <h3 class="uxt-h3-sm uxt-white"><span class="uxt-label uxt-finance-rule-num">6</span>Accessibility</h3>
+          <p class="uxt-accent uxt-finance-rule-ask"><!-- @icon lock-key size="20" class="uxt-finance-rule-lock" -->Work for every customer</p>
+          <p class="uxt-p uxt-p-sm uxt-white">Contrast, keyboard, and screen reader use, planned from the first screen.</p>
+        </li>
+      </ol>
     </div>
+    <ol class="uxt-finance-signoff uxt-finance-scroll">
+      <li class="uxt-finance-signoff-step"><span class="uxt-finance-signoff-icon"><!-- @icon clipboard-text size="32" --></span><span class="uxt-label uxt-white">Your compliance team sets the&nbsp;requirement</span></li>
+      <li class="uxt-finance-signoff-step"><span class="uxt-finance-signoff-icon"><!-- @icon pen-nib size="32" --></span><span class="uxt-label uxt-white">We design a clear experience around&nbsp;it</span></li>
+      <li class="uxt-finance-signoff-step uxt-finance-signoff-3"><span class="uxt-finance-signoff-icon"><!-- @icon seal-check size="32" --></span><span class="uxt-label uxt-white">They review and approve it before&nbsp;launch</span></li>
+    </ol>
     <div class="uxt-finance-rules-close">
       <div class="uxt-finance-rules-close-text">
         <h3 class="uxt-h3 uxt-white">Which of these is costing you&nbsp;customers?</h3>

@@ -2,6 +2,18 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.1.20 · 23 Dec 2026
+
+Finance and insurance page, third review round:
+- New section "Industry clients" (`industry-clients.html`): three tiles, one open at a time with the client's published words. Replaces the logo row in the hero; the general logo strip stays off this page.
+- Questions: new heading and introduction; the metric sits on a Mist band.
+- Business outcomes: the four drawings are redrawn and play on scroll and hover.
+- Client work: one gradient card a client, all the same height. Text at a glance on the left, a drawn screen and a result card with a small animated chart on the right. The quotes moved to the clients section.
+- Regulation: new structure. One drawn application with six requirements in place, a numbered card for each, and who signs off.
+- Internal tools: the full-width panels are back, now showing one moment from the customer's side and the team's side instead of FWD projects.
+- Why UXTeam: no line above the cards.
+- Motion is CSS only (PART AC, section 8), off for reduced motion. Browsers without scroll timelines show the finished drawings, and hover still plays.
+
 ## 2.1.19 · 22 Dec 2026
 
 Finance and insurance page, full copy pass with the content given by the team:
