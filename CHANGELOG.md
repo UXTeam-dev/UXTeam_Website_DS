@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.1.33 · 24 Dec 2026
+
+Finance and insurance page: three references from the team worked into sections we have. Industry clients is one card with the photo and quote on top and the logos as tabs along the bottom, one phrase of each quote picked out. Why UXTeam opens with a large statement and the company numbers, on the same four columns as the reasons. Engagement models is now `engagement-models.html`: three cards with a drawing each (`way-*.html`).
+
 ## 2.1.32 · 24 Dec 2026
 
 Finance and insurance page: the hero is 40px taller at every size. Same gradient, with a longer fade below the button.

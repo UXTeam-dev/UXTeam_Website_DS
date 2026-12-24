@@ -1,7 +1,9 @@
 <!--
-  SECTION: Why UXTeam. Four reasons to choose us, then the company numbers
-  (the homepage stats row, Part C). First used on the finance and insurance
-  page (src/pages/industry-finance-insurance.html); copy given by the team.
+  SECTION: Why UXTeam. One large statement, the company numbers under it, then
+  four reasons to choose us. All on one four column grid: the eyebrow in the
+  first column, the statement and the three numbers in the other three. First
+  used on the finance and insurance page
+  (src/pages/industry-finance-insurance.html); reasons given by the team.
   Use: trust on an industry page. On a tinted band the icons sit without a
   tile (never a gradient on a gradient, LLM.md 8.5).
   Scope: PART AC (.uxt-finance) until a second page needs it.
@@ -9,7 +11,15 @@
 -->
 <div class="uxt-full uxt-section uxt-finance-expect">
   <div class="uxt-container">
-    <!-- @include partials/elements/heading.html sub="Why UXTeam" title="A design partner invested in your&nbsp;success" -->
+    <div class="uxt-heading uxt-finance-statement">
+      <p class="uxt-subheading underline-sky-blue">Why UXTeam</p>
+      <h2 class="uxt-h2">A design partner invested in your success. <span class="uxt-finance-quiet">You know your products and the rules they follow. We make them clear for the people who use&nbsp;them.</span></h2>
+    </div>
+    <div class="uxt-stats">
+      <div class="uxt-stat-item"><p class="uxt-h2 uxt-stat-num">8+</p><p class="uxt-h3-sm uxt-stat-text">Years in Business</p></div>
+      <div class="uxt-stat-item"><p class="uxt-h2 uxt-stat-num">450+</p><p class="uxt-h3-sm uxt-stat-text">Projects Designed</p></div>
+      <div class="uxt-stat-item"><p class="uxt-h2 uxt-stat-num">3</p><p class="uxt-h3-sm uxt-stat-text">Offices: India, UAE, USA</p></div>
+    </div>
     <ul class="uxt-finance-expect-grid">
       <li class="uxt-finance-expect-item">
         <!-- @icon user-circle size="40" class="uxt-finance-expect-icon" -->
@@ -32,10 +42,5 @@
         <p class="uxt-p uxt-p-sm">Protect your business information and intellectual property throughout the engagement.</p>
       </li>
     </ul>
-    <div class="uxt-stats">
-      <div class="uxt-stat-item"><p class="uxt-h2 uxt-stat-num">8+</p><p class="uxt-h3 uxt-stat-text">Years in Business</p></div>
-      <div class="uxt-stat-item"><p class="uxt-h2 uxt-stat-num">450+</p><p class="uxt-h3 uxt-stat-text">Projects Designed</p></div>
-      <div class="uxt-stat-item"><p class="uxt-h2 uxt-stat-num">3</p><p class="uxt-h3 uxt-stat-text">Offices: India, UAE, USA</p></div>
-    </div>
   </div>
 </div>

@@ -749,7 +749,8 @@
    Reuses the homepage styles (Part C) for the hero, logo strip,
    process, ways to work, stats and FAQ. This part only adds what is new:
      Hero: a shorter padding and a smoother fade in the Part C colors.
-     Industry clients: logos on top, one client at a time, turning by itself.
+     Industry clients: one card, the logos as tabs along its foot, turning by
+     itself.
      1. Segments: six tiles, a spot illustration on Mist, title and a line.
      2. Questions: 2 x 2 cards, a drawn scene on top, the metric on Mist.
         2b. Outcomes: one outlined panel, today dashed against target solid.
@@ -759,7 +760,8 @@
      4. Regulation: the page's Deep Navy band. A quiet table, the rule on the
         left and the experience on the right, then who signs off.
      5. Why UXTeam: the page's Warm Glow band (as the homepage approach
-        band, Part C), four columns, then the Part C stats row.
+        band, Part C). A statement, the numbers, and four reasons on one grid.
+     Engagement models: three cards, a drawing set into each.
      6. Motion: CSS only, no script. Drawings play as they scroll in where
         the browser supports scroll timelines, and again on hover. Text never
         waits for motion. Everywhere else the finished drawing shows.
@@ -846,7 +848,7 @@
         linear-gradient(180deg, #0d1315 0%, rgba(10, 27, 51, 0.104) 9%, rgba(10, 27, 51, 0.352) 18%, rgba(10, 27, 51, 0.648) 27%, rgba(10, 27, 51, 0.896) 36%, #0a1b33 45%), #0d1315;
 }
 
-/* ---------- Industry clients: logos as tabs, one client at a time ---------- */
+/* ---------- Industry clients: one card, the logos as tabs along its foot ---------- */
 .uxt-finance .uxt-finance-voices {
     position: relative;
     margin-top: -150px;
@@ -856,12 +858,16 @@
 
 .uxt-finance .uxt-finance-voice-switch {
     position: relative;
+    border: 1px solid var(--uxt-color-border);
+    border-radius: 8px;
+    background: #ffffff;
+    overflow: clip;
 }
 
 /* The radio buttons stay reachable by keyboard and screen reader */
 .uxt-finance .uxt-finance-voice-pick {
     position: absolute;
-    top: 40px;
+    bottom: 40px;
     left: 50%;
     width: 1px;
     height: 1px;
@@ -873,6 +879,7 @@
 .uxt-finance .uxt-finance-voice-tabs {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
+    border-top: 1px solid var(--uxt-color-border);
 }
 
 .uxt-finance .uxt-finance-voice-tab {
@@ -881,15 +888,19 @@
     align-items: center;
     justify-content: center;
     margin: 0;
-    padding: 20px 16px 28px;
-    border-bottom: 2px solid rgba(10, 27, 51, 0.12);
+    padding: 22px 16px;
+    background: #f2f3f8;
     cursor: pointer;
+}
+
+.uxt-finance .uxt-finance-voice-tab + .uxt-finance-voice-tab {
+    border-left: 1px solid var(--uxt-color-border);
 }
 
 .uxt-finance .uxt-finance-voice-tab::after {
     content: '';
     position: absolute;
-    bottom: -2px;
+    top: -1px;
     left: 0;
     width: 100%;
     height: 2px;
@@ -902,9 +913,10 @@
 .uxt-finance .uxt-finance-voice-img {
     width: auto !important;
     max-width: 100%;
-    height: 72px !important;
+    height: 60px !important;
     margin: 0 !important;
     object-fit: contain;
+    mix-blend-mode: multiply; /* the logo files have a white background */
     filter: grayscale(1);
     opacity: 0.5;
     transition:
@@ -924,6 +936,12 @@
     opacity: 1;
 }
 
+.uxt-finance .uxt-finance-voice-pick-1:checked ~ .uxt-finance-voice-tabs .uxt-finance-voice-tab-1,
+.uxt-finance .uxt-finance-voice-pick-2:checked ~ .uxt-finance-voice-tabs .uxt-finance-voice-tab-2,
+.uxt-finance .uxt-finance-voice-pick-3:checked ~ .uxt-finance-voice-tabs .uxt-finance-voice-tab-3 {
+    background: #ffffff;
+}
+
 .uxt-finance .uxt-finance-voice-pick-1:checked ~ .uxt-finance-voice-tabs .uxt-finance-voice-tab-1::after,
 .uxt-finance .uxt-finance-voice-pick-2:checked ~ .uxt-finance-voice-tabs .uxt-finance-voice-tab-2::after,
 .uxt-finance .uxt-finance-voice-pick-3:checked ~ .uxt-finance-voice-tabs .uxt-finance-voice-tab-3::after {
@@ -934,23 +952,22 @@
 .uxt-finance .uxt-finance-voice-pick-2:focus-visible ~ .uxt-finance-voice-tabs .uxt-finance-voice-tab-2,
 .uxt-finance .uxt-finance-voice-pick-3:focus-visible ~ .uxt-finance-voice-tabs .uxt-finance-voice-tab-3 {
     outline: 2px solid #1678a1;
-    outline-offset: 4px;
+    outline-offset: -6px;
 }
 
 /* All panels share one cell: the tallest sets the height */
 .uxt-finance .uxt-finance-voice-panels {
     display: grid;
-    margin-top: 48px;
     overflow: clip;
-    overflow-clip-margin: 6px; /* room for the focus ring */
 }
 
 .uxt-finance .uxt-finance-voice {
     display: grid;
     grid-area: 1 / 1;
-    grid-template-columns: minmax(0, 1fr) 460px;
-    gap: 100px;
-    align-items: center;
+    grid-template-columns: 280px minmax(0, 1fr);
+    gap: 56px;
+    padding: 48px;
+    background: #ffffff;
     visibility: hidden;
     opacity: 0;
 }
@@ -979,13 +996,30 @@
     align-items: flex-start;
 }
 
+.uxt-finance .uxt-finance-voice-tag.uxt-accent {
+    padding: 5px 12px !important;
+    border-radius: 4px;
+    background: #f2f3f8;
+    opacity: 1;
+}
+
+/* The person and the link sit on the foot of the photo */
+.uxt-finance .uxt-finance-voice-foot {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 24px;
+    width: 100%;
+    margin-top: auto;
+}
+
 .uxt-finance .uxt-finance-quote {
     margin: 20px 0 28px !important;
     padding: 0 !important;
     border: 0 !important;
-    color: var(--uxt-color-navy) !important;
+    color: #5c6d85 !important;
     font-family: var(--uxt-font-aeonik) !important;
-    font-size: 26px !important;
+    font-size: 27px !important;
     font-style: normal !important;
     font-weight: 400 !important;
     line-height: 1.38 !important;
@@ -993,13 +1027,25 @@
     text-wrap: pretty;
 }
 
+/* One phrase a quote, and the first line of the Why UXTeam statement, in Navy;
+   the rest in slate */
+.uxt-finance .uxt-finance-key {
+    color: var(--uxt-color-navy);
+    font-weight: inherit;
+}
+
+.uxt-finance .uxt-finance-quiet {
+    color: #5c6d85;
+}
+
 .uxt-finance .uxt-finance-person {
     display: flex;
     flex-direction: column;
-    margin: 0 0 28px !important;
+    margin: 0 !important;
+    padding: 0 !important;
 }
 
-/* One background only: the photo fills the panel, and is square like its source */
+/* Square like its source, and close to its own size, so it stays sharp */
 .uxt-finance .uxt-finance-voice-stage {
     aspect-ratio: 1;
     border-radius: 8px;
@@ -1032,18 +1078,22 @@
 .uxt-finance .uxt-finance-voice-tab-3 { --uxt-finance-turn: var(--uxt-finance-turn-3); }
 
 .uxt-finance .uxt-finance-voice { animation: uxt-finance-turn 24s var(--uxt-finance-turn) infinite both; opacity: 1; }
+.uxt-finance .uxt-finance-voice-tab { animation: uxt-finance-turn-tab 24s var(--uxt-finance-turn) infinite both; }
 .uxt-finance .uxt-finance-voice-img { animation: uxt-finance-turn-logo 24s var(--uxt-finance-turn) infinite both; }
 .uxt-finance .uxt-finance-voice-tab::after { animation: uxt-finance-turn-line 24s var(--uxt-finance-turn) infinite both; }
 
 .uxt-finance .uxt-finance-voice-switch:hover .uxt-finance-voice,
+.uxt-finance .uxt-finance-voice-switch:hover .uxt-finance-voice-tab,
 .uxt-finance .uxt-finance-voice-switch:hover .uxt-finance-voice-img,
 .uxt-finance .uxt-finance-voice-switch:hover .uxt-finance-voice-tab::after,
 .uxt-finance .uxt-finance-voice-switch:focus-within .uxt-finance-voice,
+.uxt-finance .uxt-finance-voice-switch:focus-within .uxt-finance-voice-tab,
 .uxt-finance .uxt-finance-voice-switch:focus-within .uxt-finance-voice-img,
 .uxt-finance .uxt-finance-voice-switch:focus-within .uxt-finance-voice-tab::after {
     animation-play-state: paused;
 }
 
+.uxt-finance .uxt-finance-voice-pick:checked ~ .uxt-finance-voice-tabs .uxt-finance-voice-tab,
 .uxt-finance .uxt-finance-voice-pick:checked ~ .uxt-finance-voice-tabs .uxt-finance-voice-img,
 .uxt-finance .uxt-finance-voice-pick:checked ~ .uxt-finance-voice-tabs .uxt-finance-voice-tab::after,
 .uxt-finance .uxt-finance-voice-pick:checked ~ .uxt-finance-voice-panels .uxt-finance-voice {
@@ -1058,6 +1108,14 @@
     37% { visibility: visible; transform: translateX(-104%); }
     38% { visibility: hidden; transform: translateX(-104%); }
     100% { visibility: hidden; transform: translateX(104%); }
+}
+
+@keyframes uxt-finance-turn-tab {
+    0% { background-color: #f2f3f8; }
+    3% { background-color: #ffffff; }
+    33% { background-color: #ffffff; }
+    36% { background-color: #f2f3f8; }
+    100% { background-color: #f2f3f8; }
 }
 
 @keyframes uxt-finance-turn-logo {
@@ -1635,6 +1693,50 @@
     background: radial-gradient(70% 60% at 50% 100%, rgba(255, 252, 192, 0.9) 0%, rgba(237, 253, 255, 0.6) 55%, rgba(255, 255, 255, 0) 100%), #ffffff;
 }
 
+/* The eyebrow takes the first of four columns; the statement and the numbers
+   take the other three, so everything lines up with the reasons below */
+.uxt-finance .uxt-finance-statement {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    column-gap: 30px;
+    margin-bottom: 64px;
+    text-align: left;
+}
+
+.uxt-finance .uxt-finance-statement .uxt-subheading {
+    justify-self: start;
+    align-self: start;
+    margin-top: 12px !important;
+}
+
+.uxt-finance .uxt-finance-statement .uxt-h2 {
+    grid-column: 2 / -1;
+    margin: 0 !important;
+    text-align: left !important;
+    text-wrap: pretty;
+}
+
+.uxt-finance .uxt-finance-expect .uxt-stats {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    align-items: stretch;
+    gap: 30px;
+    margin: 0 0 96px;
+    padding: 0;
+}
+
+.uxt-finance .uxt-finance-expect .uxt-stat-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+    padding-left: 24px;
+    border-left: 1px solid var(--uxt-color-border);
+}
+
+.uxt-finance .uxt-finance-expect .uxt-stat-item:first-child {
+    grid-column: 2;
+}
+
 .uxt-finance .uxt-finance-expect-grid {
     display: grid;
     grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -1654,11 +1756,58 @@
     margin: 20px 0 8px !important;
 }
 
-/* ---------- Engagement models: titles of one or two lines share a baseline ---------- */
-.uxt-finance .uxt-engage-item .uxt-h3 {
+/* ---------- Engagement models: three cards, a drawing set into each ---------- */
+.uxt-finance .uxt-finance-ways {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 30px;
+    margin: 0 !important;
+    padding: 0 !important;
+    list-style: none !important;
+}
+
+.uxt-finance .uxt-finance-way {
     display: flex;
-    align-items: flex-end;
-    min-height: 90px;
+    flex-direction: column;
+    margin: 0 !important;
+    padding: 14px !important;
+    border: 1px solid var(--uxt-color-border);
+    border-radius: 8px;
+    background: #ffffff;
+    list-style: none !important;
+}
+
+.uxt-finance .uxt-finance-way-art {
+    height: 250px;
+    border-radius: 6px;
+    background: radial-gradient(circle, rgba(10, 27, 51, 0.16) 1px, rgba(10, 27, 51, 0) 1.5px) 50% 50% / 16px 16px, #f2f3f8;
+    overflow: clip;
+}
+
+.uxt-finance .uxt-finance-way-art > svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+.uxt-finance .uxt-finance-way-body {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 24px 14px 14px;
+}
+
+.uxt-finance .uxt-finance-way-body .uxt-h3-sm {
+    margin: 8px 0 !important;
+}
+
+.uxt-finance .uxt-finance-way-body .uxt-p {
+    margin: 0 0 26px !important;
+}
+
+.uxt-finance .uxt-finance-way-body .uxt-button {
+    margin-top: auto;
 }
 
 /* ---------- 6. Motion ----------
@@ -1669,7 +1818,8 @@
 .uxt-finance .uxt-finance-voices,
 .uxt-finance .uxt-finance-outcomes,
 .uxt-finance .uxt-finance-work,
-.uxt-finance .uxt-finance-rules {
+.uxt-finance .uxt-finance-rules,
+.uxt-finance .uxt-engage {
     overflow: clip !important;
 }
 
@@ -1817,11 +1967,12 @@
         padding: 0;
     }
     .uxt-finance .uxt-finance-voice {
-        grid-template-columns: minmax(0, 1fr) 400px;
-        gap: 56px;
+        grid-template-columns: 260px minmax(0, 1fr);
+        gap: 44px;
+        padding: 40px;
     }
     .uxt-finance .uxt-finance-quote {
-        font-size: 23px !important;
+        font-size: 24px !important;
     }
     .uxt-finance .uxt-finance-outcome {
         padding: 28px 22px 30px !important;
@@ -1871,8 +2022,9 @@
         padding: 110px 0 72px;
     }
     .uxt-finance .uxt-finance-voice {
-        grid-template-columns: minmax(0, 1fr) 320px;
+        grid-template-columns: 200px minmax(0, 1fr);
         gap: 32px;
+        padding: 30px;
     }
     .uxt-finance .uxt-finance-quote {
         font-size: 20px !important;
@@ -1943,6 +2095,32 @@
     .uxt-finance .uxt-finance-cases .uxt-finance-app > svg:first-child {
         display: none;
     }
+    .uxt-finance .uxt-finance-statement {
+        grid-template-columns: 1fr;
+        row-gap: 14px;
+        margin-bottom: 48px;
+    }
+    .uxt-finance .uxt-finance-statement .uxt-h2 {
+        grid-column: 1;
+    }
+    .uxt-finance .uxt-finance-statement .uxt-subheading {
+        margin-top: 0 !important;
+    }
+    .uxt-finance .uxt-finance-expect .uxt-stats {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        margin-bottom: 72px;
+    }
+    .uxt-finance .uxt-finance-expect .uxt-stat-item:first-child {
+        grid-column: 1;
+    }
+    .uxt-finance .uxt-finance-ways {
+        grid-template-columns: 1fr;
+    }
+    .uxt-finance .uxt-finance-way {
+        display: grid;
+        grid-template-columns: 320px minmax(0, 1fr);
+        gap: 20px;
+    }
     .uxt-finance .uxt-finance-expect-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 40px 30px;
@@ -1981,22 +2159,44 @@
         padding-bottom: 60px;
     }
     .uxt-finance .uxt-finance-voice-tab {
-        padding: 12px 8px 18px;
+        padding: 14px 10px;
     }
     .uxt-finance .uxt-finance-voice-img {
-        height: 46px !important;
-    }
-    .uxt-finance .uxt-finance-voice-panels {
-        margin-top: 28px;
+        height: 42px !important;
     }
     .uxt-finance .uxt-finance-voice {
         grid-template-columns: minmax(0, 1fr);
-        grid-template-rows: 1fr auto;
-        align-items: start;
-        gap: 28px;
+        grid-template-rows: auto 1fr;
+        gap: 24px;
+        padding: 24px;
     }
-    .uxt-finance .uxt-engage-item .uxt-h3 {
-        min-height: 0;
+    .uxt-finance .uxt-finance-voice-stage {
+        width: 120px;
+    }
+    .uxt-finance .uxt-finance-voice-foot {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 18px;
+    }
+    .uxt-finance .uxt-finance-way {
+        display: flex;
+        gap: 0;
+    }
+    .uxt-finance .uxt-finance-way-art {
+        height: 230px;
+    }
+    .uxt-finance .uxt-finance-expect .uxt-stats {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        margin-bottom: 52px;
+    }
+    .uxt-finance .uxt-finance-expect .uxt-stat-item {
+        flex-direction: row;
+        align-items: center;
+        gap: 14px;
+        padding: 9px 0 9px 18px;
     }
     .uxt-finance .uxt-hero {
         padding-bottom: 280px;
@@ -2120,9 +2320,13 @@
 
 @media (prefers-reduced-motion: reduce) {
     .uxt-finance .uxt-finance-voice,
+    .uxt-finance .uxt-finance-voice-tab,
     .uxt-finance .uxt-finance-voice-img,
     .uxt-finance .uxt-finance-voice-tab::after {
         animation: none !important;
+    }
+    .uxt-finance .uxt-finance-voice-switch:not(:has(:checked)) .uxt-finance-voice-tab-1 {
+        background: #ffffff;
     }
     .uxt-finance .uxt-finance-voice-switch:not(:has(:checked)) .uxt-finance-voice-tab-1 .uxt-finance-voice-img {
         filter: none;
