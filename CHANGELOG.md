@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.1.32 · 24 Dec 2026
+
+Finance and insurance page: the hero is 40px taller at every size. Same gradient, with a longer fade below the button.
+
 ## 2.1.31 · 24 Dec 2026
 
 Finance and insurance page: two sections removed, asked for by the team. "Internal and enterprise UX" (`team-platforms.html` and its `app-*.html` graphics are deleted) and the "Start here" heading; the FAQ now leads straight into the booking card. More space above business outcomes, which now follows the dark band.
