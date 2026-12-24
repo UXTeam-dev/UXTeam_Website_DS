@@ -1,40 +1,21 @@
-<!--
-  GRAPHIC: Health insurance, comparing plans. Three differences and what they mean for this family.
-  Drawn for the finance and insurance page (docs/GRAPHICS.md 6). Illustrative:
-  invented names and numbers, no client data. Frame and type: PART AC.
--->
-<div class="uxt-finance-scene" role="img" aria-label="Illustrative health plan comparison for a family: monthly cost, specialist visits, and whether their doctor is included, with the difference in one sentence.">
-  <svg viewBox="0 0 585 400" width="585" height="400" preserveAspectRatio="xMidYMid slice" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
-    <defs>
-      <filter id="uxt-fin-compare-blur" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="60"/></filter>
-      <filter id="uxt-fin-compare-card" filterUnits="userSpaceOnUse" x="0" y="0" width="585" height="400"><feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#000" flood-opacity="0.2"/></filter>
-      <linearGradient id="uxt-fin-compare-g4" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#A9FBFF"/><stop offset="1" stop-color="#FEDFBA"/></linearGradient>
-    </defs>
-    <rect width="585" height="400" fill="#0A1B33"/>
-    <circle cx="60" cy="20" r="170" fill="#A5ECFF" fill-opacity="0.22" filter="url(#uxt-fin-compare-blur)"/>
-    <circle cx="530" cy="380" r="160" fill="#00BFF2" fill-opacity="0.2" filter="url(#uxt-fin-compare-blur)"/>
-    <g filter="url(#uxt-fin-compare-card)"><rect x="126" y="36" width="332" height="240" rx="12" fill="#FFFFFF"/></g>
-    <text class="uxt-finance-type-h" x="154" y="74" font-size="20" fill="#0A1B33">Family health cover</text>
-    <rect x="342" y="92" width="100" height="168" rx="8" fill="#FFFFFF" stroke="url(#uxt-fin-compare-g4)" stroke-width="3"/>
-    <text class="uxt-finance-type-bb" x="258" y="118" font-size="14" fill="#0A1B33">Essential</text>
-    <text class="uxt-finance-type-bb" x="356" y="118" font-size="14" fill="#0A1B33">Plus</text>
-    <path d="M154 134H330" stroke="#E6EAEE"/>
-    <path d="M354 134H430" stroke="#E6EAEE"/>
-    <text class="uxt-finance-type-b" x="154" y="161" font-size="13" fill="#6F7680">Monthly cost</text>
-    <text class="uxt-finance-type-b" x="258" y="161" font-size="14" fill="#0A1B33">$412</text>
-    <text class="uxt-finance-type-bb" x="356" y="161" font-size="14" fill="#0A1B33">$486</text>
-    <path d="M154 176H330" stroke="#E6EAEE"/>
-    <path d="M354 176H430" stroke="#E6EAEE"/>
-    <text class="uxt-finance-type-b" x="154" y="203" font-size="13" fill="#6F7680">Specialist visit</text>
-    <text class="uxt-finance-type-b" x="258" y="203" font-size="14" fill="#0A1B33">$60</text>
-    <text class="uxt-finance-type-bb" x="356" y="203" font-size="14" fill="#0A1B33">$25</text>
-    <path d="M154 218H330" stroke="#E6EAEE"/>
-    <path d="M354 218H430" stroke="#E6EAEE"/>
-    <text class="uxt-finance-type-b" x="154" y="245" font-size="13" fill="#6F7680">Kids’ doctor</text>
-    <text class="uxt-finance-type-b" x="258" y="245" font-size="14" fill="#0A1B33">No</text>
-    <text class="uxt-finance-type-bb" x="356" y="245" font-size="14" fill="#0A1B33">Yes</text>
-    <g filter="url(#uxt-fin-compare-card)"><rect x="126" y="292" width="332" height="72" rx="12" fill="#FFFFFF"/></g>
-    <text class="uxt-finance-type-b" x="154" y="322" font-size="13" fill="#6F7680">For $74 more a month</text>
-    <text class="uxt-finance-type-bb" x="154" y="345" font-size="15" fill="#0A1B33">You keep your children’s doctor</text>
-  </svg>
-</div>
+<!-- GRAPHIC: Health insurance, two plans and the three things that differ. Drawn for the finance and insurance page (docs/GRAPHICS.md 6). Illustrative: invented names and numbers. Everything sits inside x 132 to 425, so narrow screens crop the sides and the text keeps its size. -->
+<svg viewBox="0 0 557 300" width="557" height="300" preserveAspectRatio="xMidYMid slice" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustrative health plan comparison for a family: monthly cost, specialist visits, and whether their doctor is included.">
+<defs><linearGradient id="uxt-fin-compare-g4" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#A9FBFF"/><stop offset="1" stop-color="#FEDFBA"/></linearGradient></defs>
+    <rect x="132.5" y="28.5" width="292" height="243" rx="12" fill="#FFFFFF" stroke="#E6EAEE"/>
+    <text class="uxt-finance-type-h" x="154" y="64" font-size="17" fill="#0A1B33" text-anchor="start">Family health cover</text>
+    <g class="uxt-finance-fade uxt-finance-at-3"><rect x="338" y="82" width="72" height="172" rx="8" fill="#FFFFFF" stroke="url(#uxt-fin-compare-g4)" stroke-width="3"/></g>
+    <text class="uxt-finance-type-bb" x="298" y="108" font-size="13" fill="#0A1B33" text-anchor="middle">Essential</text>
+    <text class="uxt-finance-type-bb" x="374" y="108" font-size="13" fill="#0A1B33" text-anchor="middle">Plus</text>
+    <path d="M154 124H328" stroke="#E6EAEE" stroke-linecap="round"/><path d="M350 124H398" stroke="#E6EAEE" stroke-linecap="round"/>
+    <text class="uxt-finance-type-b" x="154" y="150" font-size="13" fill="#6F7680" text-anchor="start">Monthly cost</text>
+    <text class="uxt-finance-type-b" x="298" y="150" font-size="14" fill="#0A1B33" text-anchor="middle">$412</text>
+    <g class="uxt-finance-pop uxt-finance-at-4"><text class="uxt-finance-type-bb" x="374" y="150" font-size="14" fill="#0A1B33" text-anchor="middle">$486</text></g>
+    <path d="M154 167H328" stroke="#E6EAEE" stroke-linecap="round"/><path d="M350 167H398" stroke="#E6EAEE" stroke-linecap="round"/>
+    <text class="uxt-finance-type-b" x="154" y="193" font-size="13" fill="#6F7680" text-anchor="start">Specialist visit</text>
+    <text class="uxt-finance-type-b" x="298" y="193" font-size="14" fill="#0A1B33" text-anchor="middle">$60</text>
+    <g class="uxt-finance-pop uxt-finance-at-6"><text class="uxt-finance-type-bb" x="374" y="193" font-size="14" fill="#0A1B33" text-anchor="middle">$25</text></g>
+    <path d="M154 210H328" stroke="#E6EAEE" stroke-linecap="round"/><path d="M350 210H398" stroke="#E6EAEE" stroke-linecap="round"/>
+    <text class="uxt-finance-type-b" x="154" y="236" font-size="13" fill="#6F7680" text-anchor="start">Kids’ doctor</text>
+    <text class="uxt-finance-type-b" x="298" y="236" font-size="14" fill="#0A1B33" text-anchor="middle">No</text>
+    <g class="uxt-finance-pop uxt-finance-at-8"><text class="uxt-finance-type-bb" x="374" y="236" font-size="14" fill="#0A1B33" text-anchor="middle">Yes</text></g>
+</svg>

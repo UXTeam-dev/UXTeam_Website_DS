@@ -1,34 +1,19 @@
-<!--
-  GRAPHIC: Home loan offer. The monthly payment, the full cost, and what happens if rates rise. 25 years, 5.40% fixed for 5, $1,500 fee.
-  Drawn for the finance and insurance page (docs/GRAPHICS.md 6). Illustrative:
-  invented names and numbers, no client data. Frame and type: PART AC.
--->
-<div class="uxt-finance-scene" role="img" aria-label="Illustrative home loan offer: the monthly payment, what is borrowed, interest and fees, the total to pay back, and the payment if rates rise.">
-  <svg viewBox="0 0 585 400" width="585" height="400" preserveAspectRatio="xMidYMid slice" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
-    <defs>
-      <filter id="uxt-fin-loan-blur" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="60"/></filter>
-      <filter id="uxt-fin-loan-card" filterUnits="userSpaceOnUse" x="0" y="0" width="585" height="400"><feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#000" flood-opacity="0.2"/></filter>
-      <linearGradient id="uxt-fin-loan-g4" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#A9FBFF"/><stop offset="1" stop-color="#FEDFBA"/></linearGradient>
-    </defs>
-    <rect width="585" height="400" fill="#0A1B33"/>
-    <circle cx="520" cy="20" r="170" fill="#A5ECFF" fill-opacity="0.22" filter="url(#uxt-fin-loan-blur)"/>
-    <circle cx="60" cy="380" r="160" fill="#00BFF2" fill-opacity="0.2" filter="url(#uxt-fin-loan-blur)"/>
-    <g filter="url(#uxt-fin-loan-card)"><rect x="126" y="36" width="332" height="240" rx="12" fill="#FFFFFF"/></g>
-    <text class="uxt-finance-type-h" x="154" y="74" font-size="20" fill="#0A1B33">Your home loan</text>
-    <text class="uxt-finance-type-h" x="154" y="130" font-size="40" fill="#0A1B33">$1,946</text>
-    <text class="uxt-finance-type-b" x="290" y="130" font-size="15" fill="#6F7680">a month</text>
-    <rect x="154" y="154" width="149" height="12" rx="6" fill="#0A1B33"/>
-    <rect x="307" y="154" width="123" height="12" rx="6" fill="url(#uxt-fin-loan-g4)"/>
-    <circle cx="159" cy="191.5" r="5" fill="#0A1B33"/>
-    <text class="uxt-finance-type-b" x="174" y="196" font-size="14" fill="#0A1B33">You borrow</text>
-    <text class="uxt-finance-type-b" x="430" y="196" font-size="14" fill="#0A1B33" text-anchor="end">$320,000</text>
-    <circle cx="159" cy="217.5" r="5" fill="url(#uxt-fin-loan-g4)"/>
-    <text class="uxt-finance-type-b" x="174" y="222" font-size="14" fill="#0A1B33">Interest and fees</text>
-    <text class="uxt-finance-type-b" x="430" y="222" font-size="14" fill="#0A1B33" text-anchor="end">$265,304</text>
-    <text class="uxt-finance-type-bb" x="154" y="254" font-size="14" fill="#0A1B33">You pay back</text>
-    <text class="uxt-finance-type-bb" x="430" y="254" font-size="14" fill="#0A1B33" text-anchor="end">$585,304</text>
-    <g filter="url(#uxt-fin-loan-card)"><rect x="126" y="292" width="332" height="72" rx="12" fill="#FFFFFF"/></g>
-    <text class="uxt-finance-type-b" x="154" y="322" font-size="13" fill="#6F7680">If rates rise 2 points after year 5</text>
-    <text class="uxt-finance-type-bb" x="154" y="345" font-size="15" fill="#0A1B33">$2,280 a month</text>
-  </svg>
-</div>
+<!-- GRAPHIC: Home loan offer: the payment, the full cost, and the payment if rates rise. 25 years, 5.40% fixed for 5, $1,500 fee. Drawn for the finance and insurance page (docs/GRAPHICS.md 6). Illustrative: invented names and numbers. Everything sits inside x 132 to 425, so narrow screens crop the sides and the text keeps its size. -->
+<svg viewBox="0 0 557 300" width="557" height="300" preserveAspectRatio="xMidYMid slice" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustrative home loan offer: the monthly payment, what is borrowed, interest and fees, the total to pay back, and the payment if rates rise.">
+<defs><linearGradient id="uxt-fin-loan-g4" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#A9FBFF"/><stop offset="1" stop-color="#FEDFBA"/></linearGradient></defs>
+    <rect x="132.5" y="28.5" width="292" height="243" rx="12" fill="#FFFFFF" stroke="#E6EAEE"/>
+    <text class="uxt-finance-type-h" x="154" y="82" font-size="36" fill="#0A1B33" text-anchor="start">$1,946</text>
+    <text class="uxt-finance-type-b" x="278" y="82" font-size="14" fill="#6F7680" text-anchor="start">a month</text>
+    <rect class="uxt-finance-gx uxt-finance-at-3" x="154" y="102" width="134" height="10" rx="5" fill="#0A1B33"/><rect class="uxt-finance-gx uxt-finance-at-6" x="292" y="102" width="111" height="10" rx="5" fill="url(#uxt-fin-loan-g4)"/>
+    <circle cx="159" cy="138.5" r="5" fill="#0A1B33"/>
+    <text class="uxt-finance-type-b" x="174" y="143" font-size="14" fill="#0A1B33" text-anchor="start">You borrow</text>
+    <text class="uxt-finance-type-b" x="403" y="143" font-size="14" fill="#0A1B33" text-anchor="end">$320,000</text>
+    <circle cx="159" cy="164.5" r="5" fill="url(#uxt-fin-loan-g4)"/>
+    <text class="uxt-finance-type-b" x="174" y="169" font-size="14" fill="#0A1B33" text-anchor="start">Interest and fees</text>
+    <text class="uxt-finance-type-b" x="403" y="169" font-size="14" fill="#0A1B33" text-anchor="end">$265,304</text>
+    <text class="uxt-finance-type-bb" x="154" y="195" font-size="14" fill="#0A1B33" text-anchor="start">You pay back</text>
+    <text class="uxt-finance-type-bb" x="403" y="195" font-size="14" fill="#0A1B33" text-anchor="end">$585,304</text>
+    <path d="M154 214H403" stroke="#E6EAEE" stroke-linecap="round"/>
+    <text class="uxt-finance-type-b" x="154" y="243" font-size="14" fill="#6F7680" text-anchor="start">If rates rise 2 points</text>
+    <text class="uxt-finance-type-bb" x="403" y="243" font-size="14" fill="#0A1B33" text-anchor="end">$2,280 a month</text>
+</svg>

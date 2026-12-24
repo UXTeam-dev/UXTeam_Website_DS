@@ -1,33 +1,15 @@
-<!--
-  GRAPHIC: Investment account, identity check. Catches the wrong document at once and says what will work.
-  Drawn for the finance and insurance page (docs/GRAPHICS.md 6). Illustrative:
-  invented names and numbers, no client data. Frame and type: PART AC.
--->
-<div class="uxt-finance-scene" role="img" aria-label="Illustrative identity check: an old electricity bill is caught at once, with the documents that will work and the reason the address is needed.">
-  <svg viewBox="0 0 585 400" width="585" height="400" preserveAspectRatio="xMidYMid slice" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
-    <defs>
-      <filter id="uxt-fin-address-blur" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="60"/></filter>
-      <filter id="uxt-fin-address-card" filterUnits="userSpaceOnUse" x="0" y="0" width="585" height="400"><feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#000" flood-opacity="0.2"/></filter>
-      <linearGradient id="uxt-fin-address-g4" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#A9FBFF"/><stop offset="1" stop-color="#FEDFBA"/></linearGradient>
-    </defs>
-    <rect width="585" height="400" fill="#0A1B33"/>
-    <circle cx="80" cy="380" r="170" fill="#A5ECFF" fill-opacity="0.22" filter="url(#uxt-fin-address-blur)"/>
-    <circle cx="520" cy="20" r="160" fill="#00BFF2" fill-opacity="0.2" filter="url(#uxt-fin-address-blur)"/>
-    <g filter="url(#uxt-fin-address-card)"><rect x="126" y="36" width="332" height="240" rx="12" fill="#FFFFFF"/></g>
-    <text class="uxt-finance-type-h" x="154" y="74" font-size="20" fill="#0A1B33">Proof of address</text>
-    <rect x="154" y="94" width="276" height="76" rx="8" fill="#FFFFFF" stroke="#C62F35" stroke-width="1.2"/>
-    <path d="M170 113h11l6 6v17h-17z M181 113v6h6" stroke="#0A1B33" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
-    <text class="uxt-finance-type-bb" x="200" y="126" font-size="14" fill="#0A1B33">Electricity bill</text>
-    <text class="uxt-finance-type-b" x="200" y="148" font-size="13.5" fill="#C62F35">Older than 3 months</text>
-    <text class="uxt-finance-type-bb" x="154" y="202" font-size="14" fill="#0A1B33">These will work</text>
-    <circle cx="162" cy="222" r="8" fill="#E4F5D4"/>
-    <path d="M158.2 222.2l2.6 2.6 5-5.4" stroke="#22661A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-    <text class="uxt-finance-type-b" x="180" y="227" font-size="14" fill="#0A1B33">A recent bank statement</text>
-    <circle cx="162" cy="248" r="8" fill="#E4F5D4"/>
-    <path d="M158.2 248.2l2.6 2.6 5-5.4" stroke="#22661A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-    <text class="uxt-finance-type-b" x="180" y="253" font-size="14" fill="#0A1B33">A recent utility bill</text>
-    <g filter="url(#uxt-fin-address-card)"><rect x="126" y="292" width="332" height="72" rx="12" fill="#FFFFFF"/></g>
-    <text class="uxt-finance-type-b" x="154" y="322" font-size="13" fill="#6F7680">Why we ask</text>
-    <text class="uxt-finance-type-bb" x="154" y="345" font-size="15" fill="#0A1B33">The law requires a current address</text>
-  </svg>
-</div>
+<!-- GRAPHIC: Investment account: the wrong document is caught at once, with what will work. Drawn for the finance and insurance page (docs/GRAPHICS.md 6). Illustrative: invented names and numbers. Everything sits inside x 132 to 425, so narrow screens crop the sides and the text keeps its size. -->
+<svg viewBox="0 0 557 300" width="557" height="300" preserveAspectRatio="xMidYMid slice" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustrative identity check: an old electricity bill is caught at once, with the documents that will work and the reason the address is needed.">
+<defs><linearGradient id="uxt-fin-address-g4" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#A9FBFF"/><stop offset="1" stop-color="#FEDFBA"/></linearGradient></defs>
+    <rect x="132.5" y="28.5" width="292" height="243" rx="12" fill="#FFFFFF" stroke="#E6EAEE"/>
+    <text class="uxt-finance-type-h" x="154" y="64" font-size="17" fill="#0A1B33" text-anchor="start">Proof of address</text>
+    <text class="uxt-finance-type-b" x="154" y="85" font-size="13" fill="#6F7680" text-anchor="start">The law requires a current one</text>
+    <rect x="154" y="102" width="249" height="62" rx="8" fill="#FFFFFF" stroke="#C62F35" stroke-width="1.2"/><path d="M170 121h11l6 6v17h-17z M181 121v6h6" stroke="#0A1B33" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text class="uxt-finance-type-bb" x="202" y="128" font-size="14" fill="#0A1B33" text-anchor="start">Electricity bill</text>
+    <text class="uxt-finance-type-b" x="202" y="148" font-size="13" fill="#C62F35" text-anchor="start">Older than 3 months</text>
+    <text class="uxt-finance-type-bb" x="154" y="195" font-size="14" fill="#0A1B33" text-anchor="start">These will work</text>
+    <g class="uxt-finance-pop uxt-finance-at-4"><circle cx="163" cy="217" r="9" fill="#E4F5D4"/><path d="M159.2 217.2l2.6 2.6 5-5.4" stroke="#22661A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <text class="uxt-finance-type-b" x="182" y="221.8" font-size="14" fill="#0A1B33" text-anchor="start">A recent bank statement</text>
+    <g class="uxt-finance-pop uxt-finance-at-7"><circle cx="163" cy="244" r="9" fill="#E4F5D4"/><path d="M159.2 244.2l2.6 2.6 5-5.4" stroke="#22661A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <text class="uxt-finance-type-b" x="182" y="248.8" font-size="14" fill="#0A1B33" text-anchor="start">A recent utility bill</text>
+</svg>

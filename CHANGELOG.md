@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.1.34 · 24 Dec 2026
+
+Finance and insurance page, team feedback. Client logos sit on top of the card again and the "See the Work" links are gone. A line between the four reasons in Why UXTeam. The customer questions take the card design tried on the engagement models: a light dotted panel set into each card, with simpler drawings. Engagement models is back to its earlier layout (`engagement-models.html` and `way-*.html` are deleted).
+
 ## 2.1.33 · 24 Dec 2026
 
 Finance and insurance page: three references from the team worked into sections we have. Industry clients is one card with the photo and quote on top and the logos as tabs along the bottom, one phrase of each quote picked out. Why UXTeam opens with a large statement and the company numbers, on the same four columns as the reasons. Engagement models is now `engagement-models.html`: three cards with a drawing each (`way-*.html`).

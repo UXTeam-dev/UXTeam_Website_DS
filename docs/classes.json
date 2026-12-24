@@ -109,7 +109,6 @@
     "partials/elements/faq-item-open.html",
     "partials/elements/faq-item.html",
     "partials/sections/capabilities.html",
-    "partials/sections/engagement-models.html",
     "partials/sections/faq.html",
     "partials/sections/industry-cases.html",
     "partials/sections/industry-segments.html",
@@ -149,7 +148,6 @@
     "partials/sections/capabilities.html",
     "partials/sections/decision-questions.html",
     "partials/sections/engage.html",
-    "partials/sections/engagement-models.html",
     "partials/sections/faq.html",
     "partials/sections/hero.html",
     "partials/sections/industries.html",
@@ -210,7 +208,6 @@
     "partials/sections/capabilities.html",
     "partials/sections/decision-questions.html",
     "partials/sections/engage.html",
-    "partials/sections/engagement-models.html",
     "partials/sections/faq.html",
     "partials/sections/industries.html",
     "partials/sections/industry-cases.html",
@@ -315,7 +312,6 @@
     "partials/elements/faq-item.html",
     "partials/sections/capabilities.html",
     "partials/sections/decision-questions.html",
-    "partials/sections/engagement-models.html",
     "partials/sections/faq.html",
     "partials/sections/hero.html",
     "partials/sections/industries.html",
@@ -441,7 +437,6 @@
     "partials/sections/capabilities.html",
     "partials/sections/decision-questions.html",
     "partials/sections/engage.html",
-    "partials/sections/engagement-models.html",
     "partials/sections/faq.html",
     "partials/sections/hero.html",
     "partials/sections/industries.html",
@@ -500,7 +495,6 @@
     "partials/sections/capabilities.html",
     "partials/sections/decision-questions.html",
     "partials/sections/engage.html",
-    "partials/sections/engagement-models.html",
     "partials/sections/faq.html",
     "partials/sections/hero.html",
     "partials/sections/industries.html",
@@ -548,7 +542,6 @@
     "partials/sections/capabilities.html",
     "partials/sections/decision-questions.html",
     "partials/sections/engage.html",
-    "partials/sections/engagement-models.html",
     "partials/sections/faq.html",
     "partials/sections/hero.html",
     "partials/sections/industries.html",
@@ -1945,19 +1938,17 @@
   "uxt-engage": {
    "kind": "styled",
    "sources": [
-    "PART C",
-    "PART AC (new)"
+    "PART C"
    ],
    "scope": ".uxt-home",
    "scopes": [
-    ".uxt-home",
-    ".uxt-finance"
+    ".uxt-home"
    ],
    "example": ".uxt-home .uxt-engage .uxt-heading",
    "usedIn": [
     "pages/homepage.html",
-    "partials/sections/engage.html",
-    "partials/sections/engagement-models.html"
+    "pages/industry-finance-insurance.html",
+    "partials/sections/engage.html"
    ]
   },
   "uxt-engage-grid": {
@@ -1972,21 +1963,25 @@
    "example": ".uxt-home .uxt-engage-grid",
    "usedIn": [
     "pages/homepage.html",
+    "pages/industry-finance-insurance.html",
     "partials/sections/engage.html"
    ]
   },
   "uxt-engage-item": {
    "kind": "styled",
    "sources": [
-    "PART C"
+    "PART C",
+    "PART AC (new)"
    ],
    "scope": ".uxt-home",
    "scopes": [
-    ".uxt-home"
+    ".uxt-home",
+    ".uxt-finance"
    ],
    "example": ".uxt-home .uxt-engage-item",
    "usedIn": [
     "pages/homepage.html",
+    "pages/industry-finance-insurance.html",
     "partials/sections/engage.html"
    ]
   },
@@ -3927,23 +3922,6 @@
     "pages/industry-finance-insurance.html"
    ]
   },
-  "uxt-finance-scene": {
-   "kind": "styled",
-   "sources": [
-    "PART AC (new)"
-   ],
-   "scope": ".uxt-finance",
-   "scopes": [
-    ".uxt-finance"
-   ],
-   "example": ".uxt-finance .uxt-finance-scene",
-   "usedIn": [
-    "partials/graphics/scene-address.html",
-    "partials/graphics/scene-claim.html",
-    "partials/graphics/scene-compare.html",
-    "partials/graphics/scene-loan.html"
-   ]
-  },
   "uxt-finance-type-h": {
    "kind": "styled",
    "sources": [
@@ -3965,9 +3943,7 @@
     "partials/graphics/scene-loan.html",
     "partials/graphics/shot-dashboard.html",
     "partials/graphics/shot-insurance.html",
-    "partials/graphics/shot-presentation.html",
-    "partials/graphics/way-audit.html",
-    "partials/graphics/way-project.html"
+    "partials/graphics/shot-presentation.html"
    ]
   },
   "uxt-finance-type-b": {
@@ -4015,10 +3991,7 @@
     "partials/graphics/scene-loan.html",
     "partials/graphics/shot-dashboard.html",
     "partials/graphics/shot-insurance.html",
-    "partials/graphics/shot-presentation.html",
-    "partials/graphics/way-audit.html",
-    "partials/graphics/way-partner.html",
-    "partials/graphics/way-project.html"
+    "partials/graphics/shot-presentation.html"
    ]
   },
   "uxt-finance-type-a": {
@@ -4299,20 +4272,6 @@
     "partials/sections/industry-clients.html"
    ]
   },
-  "uxt-finance-voice-foot": {
-   "kind": "styled",
-   "sources": [
-    "PART AC (new)"
-   ],
-   "scope": ".uxt-finance",
-   "scopes": [
-    ".uxt-finance"
-   ],
-   "example": ".uxt-finance .uxt-finance-voice-foot",
-   "usedIn": [
-    "partials/sections/industry-clients.html"
-   ]
-  },
   "uxt-finance-quote": {
    "kind": "styled",
    "sources": [
@@ -4491,6 +4450,20 @@
     ".uxt-finance"
    ],
    "example": ".uxt-finance .uxt-finance-question",
+   "usedIn": [
+    "partials/sections/decision-questions.html"
+   ]
+  },
+  "uxt-finance-question-art": {
+   "kind": "styled",
+   "sources": [
+    "PART AC (new)"
+   ],
+   "scope": ".uxt-finance",
+   "scopes": [
+    ".uxt-finance"
+   ],
+   "example": ".uxt-finance .uxt-finance-question-art",
    "usedIn": [
     "partials/sections/decision-questions.html"
    ]
@@ -5260,62 +5233,6 @@
    "example": ".uxt-finance .uxt-finance-expect-icon",
    "usedIn": []
   },
-  "uxt-finance-ways": {
-   "kind": "styled",
-   "sources": [
-    "PART AC (new)"
-   ],
-   "scope": ".uxt-finance",
-   "scopes": [
-    ".uxt-finance"
-   ],
-   "example": ".uxt-finance .uxt-finance-ways",
-   "usedIn": [
-    "partials/sections/engagement-models.html"
-   ]
-  },
-  "uxt-finance-way": {
-   "kind": "styled",
-   "sources": [
-    "PART AC (new)"
-   ],
-   "scope": ".uxt-finance",
-   "scopes": [
-    ".uxt-finance"
-   ],
-   "example": ".uxt-finance .uxt-finance-way",
-   "usedIn": [
-    "partials/sections/engagement-models.html"
-   ]
-  },
-  "uxt-finance-way-art": {
-   "kind": "styled",
-   "sources": [
-    "PART AC (new)"
-   ],
-   "scope": ".uxt-finance",
-   "scopes": [
-    ".uxt-finance"
-   ],
-   "example": ".uxt-finance .uxt-finance-way-art",
-   "usedIn": [
-    "partials/sections/engagement-models.html"
-   ]
-  },
-  "uxt-finance-way-body": {
-   "kind": "styled",
-   "sources": [
-    "PART AC (new)"
-   ],
-   "scope": ".uxt-finance",
-   "scopes": [
-    ".uxt-finance"
-   ],
-   "example": ".uxt-finance .uxt-finance-way-body",
-   "usedIn": [
-    "partials/sections/engagement-models.html"
-   ]
-  },
   "uxt-finance-work": {
    "kind": "styled",
    "sources": [
@@ -5328,6 +5245,20 @@
    "example": ".uxt-finance .uxt-finance-work",
    "usedIn": [
     "partials/sections/industry-cases.html"
+   ]
+  },
+  "uxt-finance-questions": {
+   "kind": "styled",
+   "sources": [
+    "PART AC (new)"
+   ],
+   "scope": ".uxt-finance",
+   "scopes": [
+    ".uxt-finance"
+   ],
+   "example": ".uxt-finance .uxt-finance-questions",
+   "usedIn": [
+    "partials/sections/decision-questions.html"
    ]
   },
   "uxt-finance-gx": {
@@ -5343,8 +5274,8 @@
    "usedIn": [
     "partials/graphics/out-trust.html",
     "partials/graphics/result-story.html",
-    "partials/graphics/shot-dashboard.html",
-    "partials/graphics/way-project.html"
+    "partials/graphics/scene-loan.html",
+    "partials/graphics/shot-dashboard.html"
    ]
   },
   "uxt-finance-gy": {
@@ -5380,9 +5311,10 @@
     "partials/graphics/result-platforms.html",
     "partials/graphics/result-prototypes.html",
     "partials/graphics/result-story.html",
-    "partials/graphics/shot-presentation.html",
-    "partials/graphics/way-audit.html",
-    "partials/graphics/way-partner.html"
+    "partials/graphics/scene-address.html",
+    "partials/graphics/scene-claim.html",
+    "partials/graphics/scene-compare.html",
+    "partials/graphics/shot-presentation.html"
    ]
   },
   "uxt-finance-at-1": {
@@ -5399,7 +5331,6 @@
     "partials/graphics/out-conversion.html",
     "partials/graphics/result-platforms.html",
     "partials/graphics/result-prototypes.html",
-    "partials/graphics/way-partner.html",
     "partials/sections/industry-cases.html"
    ]
   },
@@ -5419,9 +5350,9 @@
     "partials/graphics/out-trust.html",
     "partials/graphics/result-platforms.html",
     "partials/graphics/result-prototypes.html",
+    "partials/graphics/scene-claim.html",
     "partials/graphics/shot-dashboard.html",
-    "partials/graphics/shot-presentation.html",
-    "partials/graphics/way-project.html"
+    "partials/graphics/shot-presentation.html"
    ]
   },
   "uxt-finance-at-3": {
@@ -5438,8 +5369,8 @@
     "partials/graphics/out-conversion.html",
     "partials/graphics/out-trust.html",
     "partials/graphics/result-prototypes.html",
-    "partials/graphics/way-audit.html",
-    "partials/graphics/way-partner.html"
+    "partials/graphics/scene-compare.html",
+    "partials/graphics/scene-loan.html"
    ]
   },
   "uxt-finance-at-4": {
@@ -5456,8 +5387,10 @@
     "partials/graphics/result-platforms.html",
     "partials/graphics/result-prototypes.html",
     "partials/graphics/result-story.html",
-    "partials/graphics/shot-dashboard.html",
-    "partials/graphics/way-project.html"
+    "partials/graphics/scene-address.html",
+    "partials/graphics/scene-claim.html",
+    "partials/graphics/scene-compare.html",
+    "partials/graphics/shot-dashboard.html"
    ]
   },
   "uxt-finance-at-5": {
@@ -5476,9 +5409,7 @@
     "partials/graphics/out-trust.html",
     "partials/graphics/result-platforms.html",
     "partials/graphics/result-prototypes.html",
-    "partials/graphics/shot-presentation.html",
-    "partials/graphics/way-partner.html",
-    "partials/graphics/way-project.html"
+    "partials/graphics/shot-presentation.html"
    ]
   },
   "uxt-finance-at-6": {
@@ -5497,10 +5428,11 @@
     "partials/graphics/result-platforms.html",
     "partials/graphics/result-prototypes.html",
     "partials/graphics/result-story.html",
+    "partials/graphics/scene-claim.html",
+    "partials/graphics/scene-compare.html",
+    "partials/graphics/scene-loan.html",
     "partials/graphics/shot-dashboard.html",
-    "partials/graphics/shot-presentation.html",
-    "partials/graphics/way-audit.html",
-    "partials/graphics/way-partner.html"
+    "partials/graphics/shot-presentation.html"
    ]
   },
   "uxt-finance-at-7": {
@@ -5517,8 +5449,7 @@
     "partials/graphics/out-conversion.html",
     "partials/graphics/result-markets.html",
     "partials/graphics/result-prototypes.html",
-    "partials/graphics/way-partner.html",
-    "partials/graphics/way-project.html"
+    "partials/graphics/scene-address.html"
    ]
   },
   "uxt-finance-at-8": {
@@ -5538,9 +5469,9 @@
     "partials/graphics/result-platforms.html",
     "partials/graphics/result-prototypes.html",
     "partials/graphics/result-story.html",
+    "partials/graphics/scene-compare.html",
     "partials/graphics/shot-dashboard.html",
-    "partials/graphics/shot-presentation.html",
-    "partials/graphics/way-project.html"
+    "partials/graphics/shot-presentation.html"
    ]
   },
   "uxt-finance-at-9": {
@@ -5558,9 +5489,7 @@
     "partials/graphics/out-trust.html",
     "partials/graphics/result-markets.html",
     "partials/graphics/result-prototypes.html",
-    "partials/graphics/result-story.html",
-    "partials/graphics/way-audit.html",
-    "partials/graphics/way-partner.html"
+    "partials/graphics/result-story.html"
    ]
   },
   "uxt-finance-at-10": {
@@ -5579,9 +5508,7 @@
     "partials/graphics/result-platforms.html",
     "partials/graphics/result-prototypes.html",
     "partials/graphics/result-story.html",
-    "partials/graphics/shot-presentation.html",
-    "partials/graphics/way-partner.html",
-    "partials/graphics/way-project.html"
+    "partials/graphics/shot-presentation.html"
    ]
   },
   "uxt-finance-at-11": {
@@ -5598,9 +5525,7 @@
     "partials/graphics/result-markets.html",
     "partials/graphics/result-prototypes.html",
     "partials/graphics/result-story.html",
-    "partials/graphics/shot-presentation.html",
-    "partials/graphics/way-partner.html",
-    "partials/graphics/way-project.html"
+    "partials/graphics/shot-presentation.html"
    ]
   },
   "uxt-finance-at-12": {
@@ -5633,8 +5558,7 @@
    "usedIn": [
     "partials/graphics/result-markets.html",
     "partials/graphics/result-prototypes.html",
-    "partials/graphics/result-story.html",
-    "partials/graphics/way-project.html"
+    "partials/graphics/result-story.html"
    ]
   },
   "uxt-finance-at-14": {
@@ -5649,8 +5573,7 @@
    "example": ".uxt-finance .uxt-finance-at-14",
    "usedIn": [
     "partials/graphics/result-markets.html",
-    "partials/graphics/result-prototypes.html",
-    "partials/graphics/way-partner.html"
+    "partials/graphics/result-prototypes.html"
    ]
   },
   "uxt-finance-at-15": {
@@ -5748,7 +5671,7 @@
    ],
    "example": ".uxt-finance .uxt-finance-scroll",
    "usedIn": [
-    "partials/sections/engagement-models.html",
+    "partials/sections/decision-questions.html",
     "partials/sections/industry-cases.html",
     "partials/sections/rule-and-experience.html",
     "partials/sections/target-outcomes.html"
@@ -5769,8 +5692,8 @@
     "partials/graphics/out-support.html",
     "partials/graphics/result-platforms.html",
     "partials/graphics/result-story.html",
-    "partials/graphics/shot-presentation.html",
-    "partials/graphics/way-partner.html"
+    "partials/graphics/scene-claim.html",
+    "partials/graphics/shot-presentation.html"
    ]
   },
   "uxt-finance-fade": {
@@ -5785,8 +5708,8 @@
    "example": ".uxt-finance .uxt-finance-fade",
    "usedIn": [
     "partials/graphics/out-support.html",
-    "partials/graphics/way-partner.html",
-    "partials/graphics/way-project.html"
+    "partials/graphics/scene-claim.html",
+    "partials/graphics/scene-compare.html"
    ]
   },
   "uxt-finance-rise": {

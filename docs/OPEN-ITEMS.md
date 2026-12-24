@@ -66,7 +66,7 @@ Each is built as a partial with a new PART the first time a page needs it (LLM.m
 - **Larger client photos.** The three published photos are 214 x 214 and look soft at 460px, where they now fill the panel. Ask for originals of at least 560 x 560.
 - **Motion.** CSS only, but it goes past LLM.md 13.12 (more than two moving things, longer than 450ms in total), asked for by the team on 23 Dec 2026. Scroll motion needs a browser with scroll timelines; others show the finished drawings. Agree with the developers with PART AC.
 - **FWD Group numbers.** 19 prototypes and 11 markets are on the live story, but the knowledge file (section 10) says to ask first. They show with [confirm] in the result card.
-- **Why UXTeam statement.** The second part of the heading ("You know your products and the rules they follow…") is new copy, 24 Dec 2026. The team needs to approve it. The label on the third engagement card was shortened to "Design and strategy support".
+- **Why UXTeam statement.** The second part of the heading ("You know your products and the rules they follow…") is new copy, 24 Dec 2026. The team needs to approve it.
 - **Emphasis in client quotes.** One phrase a quote is set darker. The words are unchanged, but the emphasis is ours; show it to the clients with the quotes.
 - **Alfred Holdings numbers.** No measured result is published, so the result card uses "2 platforms" and an outcome in words. A real figure would go there.
 - **FWD Group location.** The story page says Hong Kong, the listing says Singapore. The page now only says "in Asia".

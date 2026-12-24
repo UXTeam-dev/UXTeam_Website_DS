@@ -23,8 +23,8 @@ body{margin:0}
      Paste into one Salient "Raw HTML" element (page body only).
      Header, "Book a Discovery Call" and footer come from the global
      sections, so they are not in this file.
-     CSS: uxteam-site.css (homepage Part C: hero, process, engage
-     padding, stats, FAQ) + PART AC (src/css/parts/part-ac-finance.css).
+     CSS: uxteam-site.css (homepage Part C: hero, process, ways to work,
+     stats, FAQ) + PART AC (src/css/parts/part-ac-finance.css).
      Copy: given by the team, 22 and 23 Dec 2026, edited for house style.
      The hero is the version the team chose to keep (23 Dec 2026).
      Story order, set by the team 23 and 24 Dec 2026: promise (hero) > trust
@@ -58,12 +58,12 @@ body{margin:0}
 
   <!-- ================= 2. TRUSTED BY (industry clients only, instead of the logo strip; PART AC) ================= -->
   <!--
-  SECTION: Industry clients. One card: the person and their words on top, the
-  client logos as tabs along the bottom. Used instead of the general logo strip
+  SECTION: Industry clients. One card: the client logos as tabs on
+  top, the person and their words below. Used instead of the general logo strip
   when a page should only show clients from its industry. First used on the
   finance and insurance page (src/pages/industry-finance-insurance.html).
   Behavior (CSS only): the clients follow each other, 8 seconds each, and the
-  line over the logo shows the time. Hover or keyboard focus pauses. Picking a
+  line under the logo shows the time. Hover or keyboard focus pauses. Picking a
   logo (click, tap or arrow keys) stops the rotation on that client. With
   reduced motion there is no rotation; the logos still work.
   All panels share one grid cell, so the height never jumps. No radio button is
@@ -85,22 +85,18 @@ body{margin:0}
       <input class="uxt-finance-voice-pick uxt-finance-voice-pick-1" type="radio" name="industry-client" id="client-alfred">
       <input class="uxt-finance-voice-pick uxt-finance-voice-pick-2" type="radio" name="industry-client" id="client-fwd">
       <input class="uxt-finance-voice-pick uxt-finance-voice-pick-3" type="radio" name="industry-client" id="client-enoviq">
+      <div class="uxt-finance-voice-tabs">
+        <label class="uxt-finance-voice-tab uxt-finance-voice-tab-1" for="client-alfred"><img class="uxt-finance-voice-img" src="https://new.ux.team/wp-content/uploads/2026/09/Alfred-Holdings-featured-logo.png" alt="Alfred Holdings" width="560" height="256" loading="lazy"></label>
+        <label class="uxt-finance-voice-tab uxt-finance-voice-tab-2" for="client-fwd"><img class="uxt-finance-voice-img" src="https://new.ux.team/wp-content/uploads/2026/09/FWD-featured-logo.png" alt="FWD Group" width="372" height="256" loading="lazy"></label>
+        <label class="uxt-finance-voice-tab uxt-finance-voice-tab-3" for="client-enoviq"><img class="uxt-finance-voice-img" src="https://new.ux.team/wp-content/uploads/2026/09/EnoviQ-featured-logo.png" alt="Enoviq" width="368" height="256" loading="lazy"></label>
+      </div>
       <div class="uxt-finance-voice-panels">
         <div class="uxt-finance-voice uxt-finance-voice-1">
           <div class="uxt-finance-voice-stage"><img class="uxt-finance-face" src="https://new.ux.team/wp-content/uploads/2026/09/alfred_holdings_owner_img.webp" alt="Hussain Fakhruddin, Alfred Holdings" width="214" height="214"></div>
           <div class="uxt-finance-voice-said">
             <span class="uxt-accent uxt-finance-voice-tag">Insurance and investment platforms, UAE</span>
             <blockquote class="uxt-finance-quote">&ldquo;UXTeam helped us improve complex insurance and investment journeys into <strong class="uxt-finance-key">more intuitive, conversion focused experiences</strong> driven by UX strategy and structured execution, while maintaining clarity and trust for end&nbsp;users.&rdquo;</blockquote>
-            <div class="uxt-finance-voice-foot">
-              <p class="uxt-finance-person"><span class="uxt-label">Hussain Fakhruddin</span><span class="uxt-accent">Group CTO, Alfred Holdings</span></p>
-              <a href="#work-alfred" class="uxt-button uxt-button-secondary">
-  <span class="uxt-button-label">See the Work</span>
-  <span class="uxt-button-circle">
-    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-  </span>
-</a>
-            </div>
+            <p class="uxt-finance-person"><span class="uxt-label">Hussain Fakhruddin</span><span class="uxt-accent">Group CTO, Alfred Holdings</span></p>
           </div>
         </div>
         <div class="uxt-finance-voice uxt-finance-voice-2">
@@ -108,16 +104,7 @@ body{margin:0}
           <div class="uxt-finance-voice-said">
             <span class="uxt-accent uxt-finance-voice-tag">Life and health insurance, Asia</span>
             <blockquote class="uxt-finance-quote">&ldquo;Their strategic thinking, responsiveness, and ability to consistently deliver high-quality prototypes made them <strong class="uxt-finance-key">an invaluable partner throughout our innovation&nbsp;journey.</strong>&rdquo;</blockquote>
-            <div class="uxt-finance-voice-foot">
-              <p class="uxt-finance-person"><span class="uxt-label">Murtaza Ghulamali Kanchwala</span><span class="uxt-accent">Former Group Head of Innovation, FWD&nbsp;Group</span></p>
-              <a href="#work-fwd" class="uxt-button uxt-button-secondary">
-  <span class="uxt-button-label">See the Work</span>
-  <span class="uxt-button-circle">
-    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-  </span>
-</a>
-            </div>
+            <p class="uxt-finance-person"><span class="uxt-label">Murtaza Ghulamali Kanchwala</span><span class="uxt-accent">Former Group Head of Innovation, FWD&nbsp;Group</span></p>
           </div>
         </div>
         <div class="uxt-finance-voice uxt-finance-voice-3">
@@ -125,23 +112,9 @@ body{margin:0}
           <div class="uxt-finance-voice-said">
             <span class="uxt-accent uxt-finance-voice-tag">InsurTech, Singapore</span>
             <blockquote class="uxt-finance-quote">&ldquo;They are patient, accommodating with revisions, and collaborate with you to get <strong class="uxt-finance-key">the final product exactly right</strong> without the typical agency&nbsp;friction.&rdquo;</blockquote>
-            <div class="uxt-finance-voice-foot">
-              <p class="uxt-finance-person"><span class="uxt-label">Rajat Chaturvedi</span><span class="uxt-accent">Enoviq</span></p>
-              <a href="#work-enoviq" class="uxt-button uxt-button-secondary">
-  <span class="uxt-button-label">See the Work</span>
-  <span class="uxt-button-circle">
-    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-  </span>
-</a>
-            </div>
+            <p class="uxt-finance-person"><span class="uxt-label">Rajat Chaturvedi</span><span class="uxt-accent">Enoviq</span></p>
           </div>
         </div>
-      </div>
-      <div class="uxt-finance-voice-tabs">
-        <label class="uxt-finance-voice-tab uxt-finance-voice-tab-1" for="client-alfred"><img class="uxt-finance-voice-img" src="https://new.ux.team/wp-content/uploads/2026/09/Alfred-Holdings-featured-logo.png" alt="Alfred Holdings" width="560" height="256" loading="lazy"></label>
-        <label class="uxt-finance-voice-tab uxt-finance-voice-tab-2" for="client-fwd"><img class="uxt-finance-voice-img" src="https://new.ux.team/wp-content/uploads/2026/09/FWD-featured-logo.png" alt="FWD Group" width="372" height="256" loading="lazy"></label>
-        <label class="uxt-finance-voice-tab uxt-finance-voice-tab-3" for="client-enoviq"><img class="uxt-finance-voice-img" src="https://new.ux.team/wp-content/uploads/2026/09/EnoviQ-featured-logo.png" alt="Enoviq" width="368" height="256" loading="lazy"></label>
       </div>
     </div>
   </div>
@@ -957,7 +930,7 @@ body{margin:0}
   <!-- ================= 5. CUSTOMER CHALLENGES (High; PART AC) ================= -->
   <!--
   SECTION: Decision questions. Questions customers ask before they
-  commit, each shown as one real moment: a drawn screen that answers it, the
+  commit, each shown as one real moment: a drawn screen set into the card, the
   person's situation, and the metric we would track. First used on the
   finance and insurance page (src/pages/industry-finance-insurance.html).
   Use: an industry page's lead section (High weight). Copy the block and
@@ -967,7 +940,7 @@ body{margin:0}
   styles to a shared PART (docs/CSS-GUIDE.md 5.4).
   Tablet: two columns. Mobile: one.
 -->
-<div class="uxt-full uxt-section">
+<div class="uxt-full uxt-section uxt-finance-questions">
   <div class="uxt-container">
     <div class="uxt-heading">
   <p class="uxt-subheading underline-sky-blue">Where people hesitate</p>
@@ -975,42 +948,29 @@ body{margin:0}
   <p class="uxt-p">When a screen doesn&rsquo;t answer them, people pause, call, or leave. We design the answer into the&nbsp;product.</p>
 </div>
     <ul class="uxt-finance-question-grid">
-      <li class="uxt-finance-question">
-        <div class="uxt-finance-scene" role="img" aria-label="Illustrative health plan comparison for a family: monthly cost, specialist visits, and whether their doctor is included, with the difference in one sentence.">
-  <svg viewBox="0 0 585 400" width="585" height="400" preserveAspectRatio="xMidYMid slice" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
-    <defs>
-      <filter id="uxt-fin-compare-blur" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="60"/></filter>
-      <filter id="uxt-fin-compare-card" filterUnits="userSpaceOnUse" x="0" y="0" width="585" height="400"><feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#000" flood-opacity="0.2"/></filter>
-      <linearGradient id="uxt-fin-compare-g4" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#A9FBFF"/><stop offset="1" stop-color="#FEDFBA"/></linearGradient>
-    </defs>
-    <rect width="585" height="400" fill="#0A1B33"/>
-    <circle cx="60" cy="20" r="170" fill="#A5ECFF" fill-opacity="0.22" filter="url(#uxt-fin-compare-blur)"/>
-    <circle cx="530" cy="380" r="160" fill="#00BFF2" fill-opacity="0.2" filter="url(#uxt-fin-compare-blur)"/>
-    <g filter="url(#uxt-fin-compare-card)"><rect x="126" y="36" width="332" height="240" rx="12" fill="#FFFFFF"/></g>
-    <text class="uxt-finance-type-h" x="154" y="74" font-size="20" fill="#0A1B33">Family health cover</text>
-    <rect x="342" y="92" width="100" height="168" rx="8" fill="#FFFFFF" stroke="url(#uxt-fin-compare-g4)" stroke-width="3"/>
-    <text class="uxt-finance-type-bb" x="258" y="118" font-size="14" fill="#0A1B33">Essential</text>
-    <text class="uxt-finance-type-bb" x="356" y="118" font-size="14" fill="#0A1B33">Plus</text>
-    <path d="M154 134H330" stroke="#E6EAEE"/>
-    <path d="M354 134H430" stroke="#E6EAEE"/>
-    <text class="uxt-finance-type-b" x="154" y="161" font-size="13" fill="#6F7680">Monthly cost</text>
-    <text class="uxt-finance-type-b" x="258" y="161" font-size="14" fill="#0A1B33">$412</text>
-    <text class="uxt-finance-type-bb" x="356" y="161" font-size="14" fill="#0A1B33">$486</text>
-    <path d="M154 176H330" stroke="#E6EAEE"/>
-    <path d="M354 176H430" stroke="#E6EAEE"/>
-    <text class="uxt-finance-type-b" x="154" y="203" font-size="13" fill="#6F7680">Specialist visit</text>
-    <text class="uxt-finance-type-b" x="258" y="203" font-size="14" fill="#0A1B33">$60</text>
-    <text class="uxt-finance-type-bb" x="356" y="203" font-size="14" fill="#0A1B33">$25</text>
-    <path d="M154 218H330" stroke="#E6EAEE"/>
-    <path d="M354 218H430" stroke="#E6EAEE"/>
-    <text class="uxt-finance-type-b" x="154" y="245" font-size="13" fill="#6F7680">Kids’ doctor</text>
-    <text class="uxt-finance-type-b" x="258" y="245" font-size="14" fill="#0A1B33">No</text>
-    <text class="uxt-finance-type-bb" x="356" y="245" font-size="14" fill="#0A1B33">Yes</text>
-    <g filter="url(#uxt-fin-compare-card)"><rect x="126" y="292" width="332" height="72" rx="12" fill="#FFFFFF"/></g>
-    <text class="uxt-finance-type-b" x="154" y="322" font-size="13" fill="#6F7680">For $74 more a month</text>
-    <text class="uxt-finance-type-bb" x="154" y="345" font-size="15" fill="#0A1B33">You keep your children’s doctor</text>
-  </svg>
-</div>
+      <li class="uxt-finance-question uxt-finance-scroll">
+        <div class="uxt-finance-question-art">
+          <svg viewBox="0 0 557 300" width="557" height="300" preserveAspectRatio="xMidYMid slice" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustrative health plan comparison for a family: monthly cost, specialist visits, and whether their doctor is included.">
+<defs><linearGradient id="uxt-fin-compare-g4" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#A9FBFF"/><stop offset="1" stop-color="#FEDFBA"/></linearGradient></defs>
+    <rect x="132.5" y="28.5" width="292" height="243" rx="12" fill="#FFFFFF" stroke="#E6EAEE"/>
+    <text class="uxt-finance-type-h" x="154" y="64" font-size="17" fill="#0A1B33" text-anchor="start">Family health cover</text>
+    <g class="uxt-finance-fade uxt-finance-at-3"><rect x="338" y="82" width="72" height="172" rx="8" fill="#FFFFFF" stroke="url(#uxt-fin-compare-g4)" stroke-width="3"/></g>
+    <text class="uxt-finance-type-bb" x="298" y="108" font-size="13" fill="#0A1B33" text-anchor="middle">Essential</text>
+    <text class="uxt-finance-type-bb" x="374" y="108" font-size="13" fill="#0A1B33" text-anchor="middle">Plus</text>
+    <path d="M154 124H328" stroke="#E6EAEE" stroke-linecap="round"/><path d="M350 124H398" stroke="#E6EAEE" stroke-linecap="round"/>
+    <text class="uxt-finance-type-b" x="154" y="150" font-size="13" fill="#6F7680" text-anchor="start">Monthly cost</text>
+    <text class="uxt-finance-type-b" x="298" y="150" font-size="14" fill="#0A1B33" text-anchor="middle">$412</text>
+    <g class="uxt-finance-pop uxt-finance-at-4"><text class="uxt-finance-type-bb" x="374" y="150" font-size="14" fill="#0A1B33" text-anchor="middle">$486</text></g>
+    <path d="M154 167H328" stroke="#E6EAEE" stroke-linecap="round"/><path d="M350 167H398" stroke="#E6EAEE" stroke-linecap="round"/>
+    <text class="uxt-finance-type-b" x="154" y="193" font-size="13" fill="#6F7680" text-anchor="start">Specialist visit</text>
+    <text class="uxt-finance-type-b" x="298" y="193" font-size="14" fill="#0A1B33" text-anchor="middle">$60</text>
+    <g class="uxt-finance-pop uxt-finance-at-6"><text class="uxt-finance-type-bb" x="374" y="193" font-size="14" fill="#0A1B33" text-anchor="middle">$25</text></g>
+    <path d="M154 210H328" stroke="#E6EAEE" stroke-linecap="round"/><path d="M350 210H398" stroke="#E6EAEE" stroke-linecap="round"/>
+    <text class="uxt-finance-type-b" x="154" y="236" font-size="13" fill="#6F7680" text-anchor="start">Kids’ doctor</text>
+    <text class="uxt-finance-type-b" x="298" y="236" font-size="14" fill="#0A1B33" text-anchor="middle">No</text>
+    <g class="uxt-finance-pop uxt-finance-at-8"><text class="uxt-finance-type-bb" x="374" y="236" font-size="14" fill="#0A1B33" text-anchor="middle">Yes</text></g>
+</svg>
+        </div>
         <div class="uxt-finance-question-body">
           <span class="uxt-accent">Health insurance</span>
           <h3 class="uxt-h3">&ldquo;Which one is right for me?&rdquo;</h3>
@@ -1018,36 +978,27 @@ body{margin:0}
           <p class="uxt-finance-metric"><span class="uxt-accent">We&rsquo;d measure</span><span class="uxt-label">Quote starts</span></p>
         </div>
       </li>
-      <li class="uxt-finance-question">
-        <div class="uxt-finance-scene" role="img" aria-label="Illustrative home loan offer: the monthly payment, what is borrowed, interest and fees, the total to pay back, and the payment if rates rise.">
-  <svg viewBox="0 0 585 400" width="585" height="400" preserveAspectRatio="xMidYMid slice" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
-    <defs>
-      <filter id="uxt-fin-loan-blur" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="60"/></filter>
-      <filter id="uxt-fin-loan-card" filterUnits="userSpaceOnUse" x="0" y="0" width="585" height="400"><feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#000" flood-opacity="0.2"/></filter>
-      <linearGradient id="uxt-fin-loan-g4" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#A9FBFF"/><stop offset="1" stop-color="#FEDFBA"/></linearGradient>
-    </defs>
-    <rect width="585" height="400" fill="#0A1B33"/>
-    <circle cx="520" cy="20" r="170" fill="#A5ECFF" fill-opacity="0.22" filter="url(#uxt-fin-loan-blur)"/>
-    <circle cx="60" cy="380" r="160" fill="#00BFF2" fill-opacity="0.2" filter="url(#uxt-fin-loan-blur)"/>
-    <g filter="url(#uxt-fin-loan-card)"><rect x="126" y="36" width="332" height="240" rx="12" fill="#FFFFFF"/></g>
-    <text class="uxt-finance-type-h" x="154" y="74" font-size="20" fill="#0A1B33">Your home loan</text>
-    <text class="uxt-finance-type-h" x="154" y="130" font-size="40" fill="#0A1B33">$1,946</text>
-    <text class="uxt-finance-type-b" x="290" y="130" font-size="15" fill="#6F7680">a month</text>
-    <rect x="154" y="154" width="149" height="12" rx="6" fill="#0A1B33"/>
-    <rect x="307" y="154" width="123" height="12" rx="6" fill="url(#uxt-fin-loan-g4)"/>
-    <circle cx="159" cy="191.5" r="5" fill="#0A1B33"/>
-    <text class="uxt-finance-type-b" x="174" y="196" font-size="14" fill="#0A1B33">You borrow</text>
-    <text class="uxt-finance-type-b" x="430" y="196" font-size="14" fill="#0A1B33" text-anchor="end">$320,000</text>
-    <circle cx="159" cy="217.5" r="5" fill="url(#uxt-fin-loan-g4)"/>
-    <text class="uxt-finance-type-b" x="174" y="222" font-size="14" fill="#0A1B33">Interest and fees</text>
-    <text class="uxt-finance-type-b" x="430" y="222" font-size="14" fill="#0A1B33" text-anchor="end">$265,304</text>
-    <text class="uxt-finance-type-bb" x="154" y="254" font-size="14" fill="#0A1B33">You pay back</text>
-    <text class="uxt-finance-type-bb" x="430" y="254" font-size="14" fill="#0A1B33" text-anchor="end">$585,304</text>
-    <g filter="url(#uxt-fin-loan-card)"><rect x="126" y="292" width="332" height="72" rx="12" fill="#FFFFFF"/></g>
-    <text class="uxt-finance-type-b" x="154" y="322" font-size="13" fill="#6F7680">If rates rise 2 points after year 5</text>
-    <text class="uxt-finance-type-bb" x="154" y="345" font-size="15" fill="#0A1B33">$2,280 a month</text>
-  </svg>
-</div>
+      <li class="uxt-finance-question uxt-finance-scroll">
+        <div class="uxt-finance-question-art">
+          <svg viewBox="0 0 557 300" width="557" height="300" preserveAspectRatio="xMidYMid slice" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustrative home loan offer: the monthly payment, what is borrowed, interest and fees, the total to pay back, and the payment if rates rise.">
+<defs><linearGradient id="uxt-fin-loan-g4" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#A9FBFF"/><stop offset="1" stop-color="#FEDFBA"/></linearGradient></defs>
+    <rect x="132.5" y="28.5" width="292" height="243" rx="12" fill="#FFFFFF" stroke="#E6EAEE"/>
+    <text class="uxt-finance-type-h" x="154" y="82" font-size="36" fill="#0A1B33" text-anchor="start">$1,946</text>
+    <text class="uxt-finance-type-b" x="278" y="82" font-size="14" fill="#6F7680" text-anchor="start">a month</text>
+    <rect class="uxt-finance-gx uxt-finance-at-3" x="154" y="102" width="134" height="10" rx="5" fill="#0A1B33"/><rect class="uxt-finance-gx uxt-finance-at-6" x="292" y="102" width="111" height="10" rx="5" fill="url(#uxt-fin-loan-g4)"/>
+    <circle cx="159" cy="138.5" r="5" fill="#0A1B33"/>
+    <text class="uxt-finance-type-b" x="174" y="143" font-size="14" fill="#0A1B33" text-anchor="start">You borrow</text>
+    <text class="uxt-finance-type-b" x="403" y="143" font-size="14" fill="#0A1B33" text-anchor="end">$320,000</text>
+    <circle cx="159" cy="164.5" r="5" fill="url(#uxt-fin-loan-g4)"/>
+    <text class="uxt-finance-type-b" x="174" y="169" font-size="14" fill="#0A1B33" text-anchor="start">Interest and fees</text>
+    <text class="uxt-finance-type-b" x="403" y="169" font-size="14" fill="#0A1B33" text-anchor="end">$265,304</text>
+    <text class="uxt-finance-type-bb" x="154" y="195" font-size="14" fill="#0A1B33" text-anchor="start">You pay back</text>
+    <text class="uxt-finance-type-bb" x="403" y="195" font-size="14" fill="#0A1B33" text-anchor="end">$585,304</text>
+    <path d="M154 214H403" stroke="#E6EAEE" stroke-linecap="round"/>
+    <text class="uxt-finance-type-b" x="154" y="243" font-size="14" fill="#6F7680" text-anchor="start">If rates rise 2 points</text>
+    <text class="uxt-finance-type-bb" x="403" y="243" font-size="14" fill="#0A1B33" text-anchor="end">$2,280 a month</text>
+</svg>
+        </div>
         <div class="uxt-finance-question-body">
           <span class="uxt-accent">Home loans</span>
           <h3 class="uxt-h3">&ldquo;What will it really cost?&rdquo;</h3>
@@ -1055,35 +1006,23 @@ body{margin:0}
           <p class="uxt-finance-metric"><span class="uxt-accent">We&rsquo;d measure</span><span class="uxt-label">Applications completed</span></p>
         </div>
       </li>
-      <li class="uxt-finance-question">
-        <div class="uxt-finance-scene" role="img" aria-label="Illustrative identity check: an old electricity bill is caught at once, with the documents that will work and the reason the address is needed.">
-  <svg viewBox="0 0 585 400" width="585" height="400" preserveAspectRatio="xMidYMid slice" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
-    <defs>
-      <filter id="uxt-fin-address-blur" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="60"/></filter>
-      <filter id="uxt-fin-address-card" filterUnits="userSpaceOnUse" x="0" y="0" width="585" height="400"><feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#000" flood-opacity="0.2"/></filter>
-      <linearGradient id="uxt-fin-address-g4" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#A9FBFF"/><stop offset="1" stop-color="#FEDFBA"/></linearGradient>
-    </defs>
-    <rect width="585" height="400" fill="#0A1B33"/>
-    <circle cx="80" cy="380" r="170" fill="#A5ECFF" fill-opacity="0.22" filter="url(#uxt-fin-address-blur)"/>
-    <circle cx="520" cy="20" r="160" fill="#00BFF2" fill-opacity="0.2" filter="url(#uxt-fin-address-blur)"/>
-    <g filter="url(#uxt-fin-address-card)"><rect x="126" y="36" width="332" height="240" rx="12" fill="#FFFFFF"/></g>
-    <text class="uxt-finance-type-h" x="154" y="74" font-size="20" fill="#0A1B33">Proof of address</text>
-    <rect x="154" y="94" width="276" height="76" rx="8" fill="#FFFFFF" stroke="#C62F35" stroke-width="1.2"/>
-    <path d="M170 113h11l6 6v17h-17z M181 113v6h6" stroke="#0A1B33" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
-    <text class="uxt-finance-type-bb" x="200" y="126" font-size="14" fill="#0A1B33">Electricity bill</text>
-    <text class="uxt-finance-type-b" x="200" y="148" font-size="13.5" fill="#C62F35">Older than 3 months</text>
-    <text class="uxt-finance-type-bb" x="154" y="202" font-size="14" fill="#0A1B33">These will work</text>
-    <circle cx="162" cy="222" r="8" fill="#E4F5D4"/>
-    <path d="M158.2 222.2l2.6 2.6 5-5.4" stroke="#22661A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-    <text class="uxt-finance-type-b" x="180" y="227" font-size="14" fill="#0A1B33">A recent bank statement</text>
-    <circle cx="162" cy="248" r="8" fill="#E4F5D4"/>
-    <path d="M158.2 248.2l2.6 2.6 5-5.4" stroke="#22661A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-    <text class="uxt-finance-type-b" x="180" y="253" font-size="14" fill="#0A1B33">A recent utility bill</text>
-    <g filter="url(#uxt-fin-address-card)"><rect x="126" y="292" width="332" height="72" rx="12" fill="#FFFFFF"/></g>
-    <text class="uxt-finance-type-b" x="154" y="322" font-size="13" fill="#6F7680">Why we ask</text>
-    <text class="uxt-finance-type-bb" x="154" y="345" font-size="15" fill="#0A1B33">The law requires a current address</text>
-  </svg>
-</div>
+      <li class="uxt-finance-question uxt-finance-scroll">
+        <div class="uxt-finance-question-art">
+          <svg viewBox="0 0 557 300" width="557" height="300" preserveAspectRatio="xMidYMid slice" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustrative identity check: an old electricity bill is caught at once, with the documents that will work and the reason the address is needed.">
+<defs><linearGradient id="uxt-fin-address-g4" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#A9FBFF"/><stop offset="1" stop-color="#FEDFBA"/></linearGradient></defs>
+    <rect x="132.5" y="28.5" width="292" height="243" rx="12" fill="#FFFFFF" stroke="#E6EAEE"/>
+    <text class="uxt-finance-type-h" x="154" y="64" font-size="17" fill="#0A1B33" text-anchor="start">Proof of address</text>
+    <text class="uxt-finance-type-b" x="154" y="85" font-size="13" fill="#6F7680" text-anchor="start">The law requires a current one</text>
+    <rect x="154" y="102" width="249" height="62" rx="8" fill="#FFFFFF" stroke="#C62F35" stroke-width="1.2"/><path d="M170 121h11l6 6v17h-17z M181 121v6h6" stroke="#0A1B33" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text class="uxt-finance-type-bb" x="202" y="128" font-size="14" fill="#0A1B33" text-anchor="start">Electricity bill</text>
+    <text class="uxt-finance-type-b" x="202" y="148" font-size="13" fill="#C62F35" text-anchor="start">Older than 3 months</text>
+    <text class="uxt-finance-type-bb" x="154" y="195" font-size="14" fill="#0A1B33" text-anchor="start">These will work</text>
+    <g class="uxt-finance-pop uxt-finance-at-4"><circle cx="163" cy="217" r="9" fill="#E4F5D4"/><path d="M159.2 217.2l2.6 2.6 5-5.4" stroke="#22661A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <text class="uxt-finance-type-b" x="182" y="221.8" font-size="14" fill="#0A1B33" text-anchor="start">A recent bank statement</text>
+    <g class="uxt-finance-pop uxt-finance-at-7"><circle cx="163" cy="244" r="9" fill="#E4F5D4"/><path d="M159.2 244.2l2.6 2.6 5-5.4" stroke="#22661A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <text class="uxt-finance-type-b" x="182" y="248.8" font-size="14" fill="#0A1B33" text-anchor="start">A recent utility bill</text>
+</svg>
+        </div>
         <div class="uxt-finance-question-body">
           <span class="uxt-accent">Investment accounts</span>
           <h3 class="uxt-h3">&ldquo;Why do you need this from me?&rdquo;</h3>
@@ -1091,41 +1030,30 @@ body{margin:0}
           <p class="uxt-finance-metric"><span class="uxt-accent">We&rsquo;d measure</span><span class="uxt-label">Accounts opened</span></p>
         </div>
       </li>
-      <li class="uxt-finance-question">
-        <div class="uxt-finance-scene" role="img" aria-label="Illustrative auto claim tracker: repair approved, car at the garage and ready Thursday, the amount to pay at pickup, and the named claim handler.">
-  <svg viewBox="0 0 585 400" width="585" height="400" preserveAspectRatio="xMidYMid slice" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
-    <defs>
-      <filter id="uxt-fin-claim-blur" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="60"/></filter>
-      <filter id="uxt-fin-claim-card" filterUnits="userSpaceOnUse" x="0" y="0" width="585" height="400"><feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#000" flood-opacity="0.2"/></filter>
-      <linearGradient id="uxt-fin-claim-g4" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#A9FBFF"/><stop offset="1" stop-color="#FEDFBA"/></linearGradient>
-    </defs>
-    <rect width="585" height="400" fill="#0A1B33"/>
-    <circle cx="520" cy="380" r="170" fill="#A5ECFF" fill-opacity="0.22" filter="url(#uxt-fin-claim-blur)"/>
-    <circle cx="60" cy="20" r="160" fill="#00BFF2" fill-opacity="0.2" filter="url(#uxt-fin-claim-blur)"/>
-    <g filter="url(#uxt-fin-claim-card)"><rect x="126" y="36" width="332" height="240" rx="12" fill="#FFFFFF"/></g>
-    <text class="uxt-finance-type-h" x="154" y="74" font-size="20" fill="#0A1B33">Your car repair</text>
-    <rect x="352" y="54" width="78" height="28" rx="14.0" fill="#E4F5D4"/>
-    <text class="uxt-finance-type-bb" x="391.0" y="72.375" font-size="12.5" fill="#22661A" text-anchor="middle">On track</text>
-    <path d="M165 116V236" stroke="#C9D3DC" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-    <path d="M165 116V164" stroke="#0A1B33" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-    <circle cx="165" cy="116" r="11" fill="#E4F5D4"/>
-    <path d="M161.2 116.2l2.6 2.6 5-5.4" stroke="#22661A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-    <text class="uxt-finance-type-bb" x="192" y="121" font-size="14" fill="#0A1B33">Repair approved</text>
-    <rect x="142" y="142" width="300" height="60" rx="8" fill="#FFFFFF" stroke="url(#uxt-fin-claim-g4)" stroke-width="3"/>
-    <circle cx="165" cy="172" r="11" fill="#0A1B33"/>
-    <circle cx="165" cy="172" r="4" fill="#FFFFFF"/>
-    <text class="uxt-finance-type-bb" x="192" y="168" font-size="14" fill="#0A1B33">At the garage</text>
-    <text class="uxt-finance-type-b" x="192" y="188" font-size="13.5" fill="#0A1B33">Ready Thursday</text>
-    <circle cx="165" cy="236" r="10" fill="#FFFFFF" stroke="#C9D3DC" stroke-width="1.5"/>
-    <text class="uxt-finance-type-bb" x="192" y="234" font-size="14" fill="#0A1B33">Collect your car</text>
-    <text class="uxt-finance-type-b" x="192" y="253" font-size="13.5" fill="#6F7680">You pay $250 there</text>
-    <g filter="url(#uxt-fin-claim-card)"><rect x="126" y="292" width="332" height="72" rx="12" fill="#FFFFFF"/></g>
-    <circle cx="170" cy="328" r="17" fill="#0A1B33"/>
-    <text class="uxt-finance-type-bb" x="170" y="332" font-size="12" fill="#FFFFFF" text-anchor="middle">PN</text>
-    <text class="uxt-finance-type-bb" x="200" y="323" font-size="15" fill="#0A1B33">Priya Nair</text>
-    <text class="uxt-finance-type-b" x="200" y="344" font-size="13" fill="#6F7680">Your claim handler</text>
-  </svg>
-</div>
+      <li class="uxt-finance-question uxt-finance-scroll">
+        <div class="uxt-finance-question-art">
+          <svg viewBox="0 0 557 300" width="557" height="300" preserveAspectRatio="xMidYMid slice" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustrative auto claim tracker: repair approved, car at the garage and ready Thursday, the amount to pay at pickup, and the named claim handler.">
+<defs><linearGradient id="uxt-fin-claim-g4" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#A9FBFF"/><stop offset="1" stop-color="#FEDFBA"/></linearGradient></defs>
+    <rect x="132.5" y="28.5" width="292" height="243" rx="12" fill="#FFFFFF" stroke="#E6EAEE"/>
+    <text class="uxt-finance-type-h" x="154" y="64" font-size="17" fill="#0A1B33" text-anchor="start">Your car repair</text>
+    <g class="uxt-finance-pop uxt-finance-at-2"><rect x="331" y="46" width="72" height="26" rx="13" fill="#E4F5D4"/><text class="uxt-finance-type-bb" x="367" y="63.4" font-size="12" fill="#22661A" text-anchor="middle">On track</text></g>
+    <path d="M166 106V186" stroke="#C9D3DC" stroke-width="1.5"/><path class="uxt-finance-draw uxt-finance-at-4" pathLength="1" d="M166 106V146" stroke="#0A1B33" stroke-width="1.5"/>
+    <circle cx="166" cy="104" r="9" fill="#E4F5D4"/><path d="M162.2 104.2l2.6 2.6 5-5.4" stroke="#22661A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <text class="uxt-finance-type-bb" x="188" y="108.8" font-size="14" fill="#0A1B33" text-anchor="start">Repair approved</text>
+    <g class="uxt-finance-fade uxt-finance-at-6"><rect x="146" y="125" width="265" height="42" rx="8" fill="#FFFFFF" stroke="url(#uxt-fin-claim-g4)" stroke-width="3"/></g>
+    <circle cx="166" cy="146" r="9" fill="#0A1B33"/><circle cx="166" cy="146" r="3.4" fill="#FFFFFF"/>
+    <text class="uxt-finance-type-bb" x="188" y="150.8" font-size="14" fill="#0A1B33" text-anchor="start">At the garage</text>
+    <text class="uxt-finance-type-b" x="399" y="150.8" font-size="13" fill="#0A1B33" text-anchor="end">Ready Thursday</text>
+    <circle cx="166" cy="188" r="8.2" fill="#FFFFFF" stroke="#C9D3DC" stroke-width="1.5"/>
+    <text class="uxt-finance-type-bb" x="188" y="192.8" font-size="14" fill="#0A1B33" text-anchor="start">Collect your car</text>
+    <text class="uxt-finance-type-b" x="399" y="192.8" font-size="13" fill="#6F7680" text-anchor="end">You pay $250</text>
+    <path d="M154 214H403" stroke="#E6EAEE" stroke-linecap="round"/>
+    <circle cx="168" cy="243" r="14" fill="#0A1B33"/>
+    <text class="uxt-finance-type-bb" x="168" y="247" font-size="11" fill="#FFFFFF" text-anchor="middle">PN</text>
+    <text class="uxt-finance-type-bb" x="192" y="247.8" font-size="14" fill="#0A1B33" text-anchor="start">Priya Nair</text>
+    <text class="uxt-finance-type-b" x="403" y="247.8" font-size="13" fill="#6F7680" text-anchor="end">Your claim handler</text>
+</svg>
+        </div>
         <div class="uxt-finance-question-body">
           <span class="uxt-accent">Auto insurance</span>
           <h3 class="uxt-h3">&ldquo;What happens next?&rdquo;</h3>
@@ -1418,46 +1346,18 @@ body{margin:0}
     </div>
   </div>
 
-  <!-- ================= 10. ENGAGEMENT MODELS (PART AC) ================= -->
-  <!--
-  SECTION: Engagement models. Three ways to start, each with a small drawing of
-  what the client gets: a list in order, a plan with an end, a monthly cycle.
-  First used on the finance and insurance page
-  (src/pages/industry-finance-insurance.html); copy given by the team.
-  Scope: PART AC (.uxt-finance), on the Part C engage section.
-  Tablet: the drawing sits beside the text. Mobile: over it.
--->
-<div class="uxt-full uxt-section uxt-engage">
-  <div class="uxt-container">
-    <div class="uxt-heading">
+  <!-- ================= 10. ENGAGEMENT MODELS (Part C layout) ================= -->
+  <div class="uxt-full uxt-section uxt-engage">
+    <div class="uxt-container">
+      <div class="uxt-heading">
   <p class="uxt-subheading underline-sky-blue">Engagement models</p>
   <h2 class="uxt-h2">The right design partnership for your&nbsp;business</h2>
 </div>
-    <ul class="uxt-finance-ways">
-      <li class="uxt-finance-way uxt-finance-scroll">
-        <div class="uxt-finance-way-art">
-          <svg viewBox="0 0 352 250" width="352" height="250" preserveAspectRatio="xMidYMid slice" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustrative audit: three findings in order. The quote form first, the fee details next, the help text later.">
-<defs><linearGradient id="uxt-fin-way-audit-g4" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#A9FBFF"/><stop offset="1" stop-color="#FEDFBA"/></linearGradient></defs>
-    <rect x="48.5" y="28.5" width="255" height="193" rx="12" fill="#FFFFFF" stroke="#E6EAEE"/>
-    <text class="uxt-finance-type-h" x="62" y="62" font-size="16" fill="#0A1B33" text-anchor="start">What to fix first</text>
-    <path d="M62 79H290" stroke="#E6EAEE" stroke-linecap="round"/>
-    <circle cx="73" cy="101" r="11" fill="#0A1B33"/><text class="uxt-finance-type-bb" x="73" y="105.2" font-size="12" fill="#FFFFFF" text-anchor="middle">1</text>
-    <text class="uxt-finance-type-bb" x="96" y="105.8" font-size="14" fill="#0A1B33" text-anchor="start">Quote form</text>
-    <g class="uxt-finance-pop uxt-finance-at-3"><rect x="238" y="89" width="52" height="24" rx="12" fill="url(#uxt-fin-way-audit-g4)"/><text class="uxt-finance-type-bb" x="264.0" y="105.2" font-size="12" fill="#0A1B33" text-anchor="middle">First</text></g>
-    <path d="M62 123H290" stroke="#E6EAEE" stroke-linecap="round"/>
-    <circle cx="73" cy="145" r="11" fill="#F2F3F8"/><text class="uxt-finance-type-bb" x="73" y="149.2" font-size="12" fill="#0A1B33" text-anchor="middle">2</text>
-    <text class="uxt-finance-type-bb" x="96" y="149.8" font-size="14" fill="#0A1B33" text-anchor="start">Fee details</text>
-    <g class="uxt-finance-pop uxt-finance-at-6"><rect x="240" y="133" width="50" height="24" rx="12" fill="#F2F3F8"/><text class="uxt-finance-type-bb" x="265.0" y="149.2" font-size="12" fill="#0A1B33" text-anchor="middle">Next</text></g>
-    <path d="M62 167H290" stroke="#E6EAEE" stroke-linecap="round"/>
-    <circle cx="73" cy="189" r="11" fill="#F2F3F8"/><text class="uxt-finance-type-bb" x="73" y="193.2" font-size="12" fill="#0A1B33" text-anchor="middle">3</text>
-    <text class="uxt-finance-type-bb" x="96" y="193.8" font-size="14" fill="#0A1B33" text-anchor="start">Help text</text>
-    <g class="uxt-finance-pop uxt-finance-at-9"><rect x="238" y="177" width="52" height="24" rx="12" fill="#FFFFFF" stroke="#919C9F" stroke-dasharray="3 4"/><text class="uxt-finance-type-bb" x="264.0" y="193.2" font-size="12" fill="#0A1B33" text-anchor="middle">Later</text></g>
-</svg>
-        </div>
-        <div class="uxt-finance-way-body">
-          <span class="uxt-accent">Clarity before you commit</span>
-          <h3 class="uxt-h3-sm">UX Audit</h3>
-          <p class="uxt-p uxt-p-sm">Identify what&rsquo;s holding your existing product back.</p>
+      <div class="uxt-engage-grid">
+        <div class="uxt-engage-item">
+          <span class="uxt-accent uxt-accent-strong">Clarity before you commit</span>
+          <h3 class="uxt-h3">UX Audit</h3>
+          <p class="uxt-p">Identify what&rsquo;s holding your existing product back.</p>
           <a href="#book-call" class="uxt-button uxt-button-secondary">
   <span class="uxt-button-label">Start with an audit</span>
   <span class="uxt-button-circle">
@@ -1466,29 +1366,10 @@ body{margin:0}
   </span>
 </a>
         </div>
-      </li>
-      <li class="uxt-finance-way uxt-finance-scroll">
-        <div class="uxt-finance-way-art">
-          <svg viewBox="0 0 352 250" width="352" height="250" preserveAspectRatio="xMidYMid slice" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustrative project plan: research, design, and testing overlap and end in a handover.">
-<defs><linearGradient id="uxt-fin-way-project-g4" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#A9FBFF"/><stop offset="1" stop-color="#FEDFBA"/></linearGradient></defs>
-    <rect x="48.5" y="28.5" width="255" height="193" rx="12" fill="#FFFFFF" stroke="#E6EAEE"/>
-    <text class="uxt-finance-type-h" x="62" y="62" font-size="16" fill="#0A1B33" text-anchor="start">One defined project</text>
-    <path d="M62 79H290" stroke="#E6EAEE" stroke-linecap="round"/>
-    <path d="M290 88V206" stroke="#919C9F" stroke-width="1.5" stroke-dasharray="4 4" stroke-linecap="round"/>
-    <rect class="uxt-finance-gx uxt-finance-at-2" x="62" y="90" width="82" height="24" rx="6" fill="#0A1B33"/>
-    <text class="uxt-finance-type-bb uxt-finance-fade uxt-finance-at-4" x="103.0" y="106.4" font-size="12" fill="#FFFFFF" text-anchor="middle">Research</text>
-    <rect class="uxt-finance-gx uxt-finance-at-5" x="112" y="119" width="84" height="24" rx="6" fill="#0A1B33"/>
-    <text class="uxt-finance-type-bb uxt-finance-fade uxt-finance-at-7" x="154.0" y="135.4" font-size="12" fill="#FFFFFF" text-anchor="middle">Design</text>
-    <rect class="uxt-finance-gx uxt-finance-at-8" x="164" y="148" width="66" height="24" rx="6" fill="#0A1B33"/>
-    <text class="uxt-finance-type-bb uxt-finance-fade uxt-finance-at-10" x="197.0" y="164.4" font-size="12" fill="#FFFFFF" text-anchor="middle">Test</text>
-    <rect class="uxt-finance-gx uxt-finance-at-11" x="204" y="177" width="86" height="24" rx="6" fill="url(#uxt-fin-way-project-g4)"/>
-    <text class="uxt-finance-type-bb uxt-finance-fade uxt-finance-at-13" x="247.0" y="193.4" font-size="12" fill="#0A1B33" text-anchor="middle">Handover</text>
-</svg>
-        </div>
-        <div class="uxt-finance-way-body">
-          <span class="uxt-accent">A defined piece of work</span>
-          <h3 class="uxt-h3-sm">Project-Based Engagement</h3>
-          <p class="uxt-p uxt-p-sm">Design or redesign a defined product or digital experience.</p>
+        <div class="uxt-engage-item">
+          <span class="uxt-accent uxt-accent-strong">A defined piece of work</span>
+          <h3 class="uxt-h3">Project-Based Engagement</h3>
+          <p class="uxt-p">Design or redesign a defined product or digital experience.</p>
           <a href="#book-call" class="uxt-button uxt-button-secondary">
   <span class="uxt-button-label">Book a Discovery Call</span>
   <span class="uxt-button-circle">
@@ -1497,29 +1378,10 @@ body{margin:0}
   </span>
 </a>
         </div>
-      </li>
-      <li class="uxt-finance-way uxt-finance-scroll">
-        <div class="uxt-finance-way-art">
-          <svg viewBox="0 0 352 250" width="352" height="250" preserveAspectRatio="xMidYMid slice" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustrative cycle: plan, design, and measure, repeated every month.">
-<defs><linearGradient id="uxt-fin-way-partner-g4" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#A9FBFF"/><stop offset="1" stop-color="#FEDFBA"/></linearGradient></defs>
-    <rect x="48.5" y="28.5" width="255" height="193" rx="12" fill="#FFFFFF" stroke="#E6EAEE"/>
-    <path class="uxt-finance-draw uxt-finance-at-3" pathLength="1" d="M215.9 77.5A62 62 0 0 1 234.3 146.2" stroke="#0A1B33" stroke-width="1.5" stroke-linecap="round"/>
-    <path class="uxt-finance-fade uxt-finance-at-6" d="M241.0 142.3L234.3 146.2L231.6 138.9" stroke="#0A1B33" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-    <path class="uxt-finance-draw uxt-finance-at-7" pathLength="1" d="M201.2 181.6A62 62 0 0 1 150.8 181.6" stroke="#0A1B33" stroke-width="1.5" stroke-linecap="round"/>
-    <path class="uxt-finance-fade uxt-finance-at-10" d="M154.2 188.6L150.8 181.6L158.3 179.5" stroke="#0A1B33" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-    <path class="uxt-finance-draw uxt-finance-at-11" pathLength="1" d="M117.7 146.2A62 62 0 0 1 136.1 77.5" stroke="#0A1B33" stroke-width="1.5" stroke-linecap="round"/>
-    <path class="uxt-finance-fade uxt-finance-at-14" d="M128.3 77.5L136.1 77.5L134.8 85.2" stroke="#0A1B33" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-    <circle cx="176" cy="125" r="31" fill="url(#uxt-fin-way-partner-g4)"/>
-    <text class="uxt-finance-type-bb" x="176" y="122" font-size="12.5" fill="#0A1B33" text-anchor="middle">Every</text><text class="uxt-finance-type-bb" x="176" y="138" font-size="12.5" fill="#0A1B33" text-anchor="middle">month</text>
-    <g class="uxt-finance-pop uxt-finance-at-1"><rect x="143.0" y="48" width="66" height="30" rx="15" fill="#FFFFFF" stroke="#0A1B33" stroke-width="1.5"/><text class="uxt-finance-type-bb" x="176" y="67.6" font-size="13" fill="#0A1B33" text-anchor="middle">Plan</text></g>
-    <g class="uxt-finance-pop uxt-finance-at-5"><rect x="209.0" y="154" width="74" height="30" rx="15" fill="#FFFFFF" stroke="#0A1B33" stroke-width="1.5"/><text class="uxt-finance-type-bb" x="246" y="173.6" font-size="13" fill="#0A1B33" text-anchor="middle">Design</text></g>
-    <g class="uxt-finance-pop uxt-finance-at-9"><rect x="62.0" y="154" width="84" height="30" rx="15" fill="#FFFFFF" stroke="#0A1B33" stroke-width="1.5"/><text class="uxt-finance-type-bb" x="104" y="173.6" font-size="13" fill="#0A1B33" text-anchor="middle">Measure</text></g>
-</svg>
-        </div>
-        <div class="uxt-finance-way-body">
-          <span class="uxt-accent">Design and strategy support</span>
-          <h3 class="uxt-h3-sm">Ongoing Design Partnership</h3>
-          <p class="uxt-p uxt-p-sm">Extend your team with experienced design and strategy specialists.</p>
+        <div class="uxt-engage-item">
+          <span class="uxt-accent uxt-accent-strong">Ongoing design and strategy support</span>
+          <h3 class="uxt-h3">Ongoing Design Partnership</h3>
+          <p class="uxt-p">Extend your team with experienced design and strategy specialists.</p>
           <a href="#book-call" class="uxt-button uxt-button-secondary">
   <span class="uxt-button-label">Book a Discovery Call</span>
   <span class="uxt-button-circle">
@@ -1528,10 +1390,9 @@ body{margin:0}
   </span>
 </a>
         </div>
-      </li>
-    </ul>
+      </div>
+    </div>
   </div>
-</div>
 
   <!-- ================= 11. FAQ (Part C) ================= -->
   <div class="uxt-full uxt-section uxt-faq">

@@ -1,10 +1,10 @@
 <!--
-  SECTION: Industry clients. One card: the person and their words on top, the
-  client logos as tabs along the bottom. Used instead of the general logo strip
+  SECTION: Industry clients. One card: the client logos as tabs on
+  top, the person and their words below. Used instead of the general logo strip
   when a page should only show clients from its industry. First used on the
   finance and insurance page (src/pages/industry-finance-insurance.html).
   Behavior (CSS only): the clients follow each other, 8 seconds each, and the
-  line over the logo shows the time. Hover or keyboard focus pauses. Picking a
+  line under the logo shows the time. Hover or keyboard focus pauses. Picking a
   logo (click, tap or arrow keys) stops the rotation on that client. With
   reduced motion there is no rotation; the logos still work.
   All panels share one grid cell, so the height never jumps. No radio button is
@@ -23,16 +23,18 @@
       <input class="uxt-finance-voice-pick uxt-finance-voice-pick-1" type="radio" name="industry-client" id="client-alfred">
       <input class="uxt-finance-voice-pick uxt-finance-voice-pick-2" type="radio" name="industry-client" id="client-fwd">
       <input class="uxt-finance-voice-pick uxt-finance-voice-pick-3" type="radio" name="industry-client" id="client-enoviq">
+      <div class="uxt-finance-voice-tabs">
+        <label class="uxt-finance-voice-tab uxt-finance-voice-tab-1" for="client-alfred"><img class="uxt-finance-voice-img" src="/wp-content/uploads/2026/09/Alfred-Holdings-featured-logo.png" alt="Alfred Holdings" width="560" height="256" loading="lazy"></label>
+        <label class="uxt-finance-voice-tab uxt-finance-voice-tab-2" for="client-fwd"><img class="uxt-finance-voice-img" src="/wp-content/uploads/2026/09/FWD-featured-logo.png" alt="FWD Group" width="372" height="256" loading="lazy"></label>
+        <label class="uxt-finance-voice-tab uxt-finance-voice-tab-3" for="client-enoviq"><img class="uxt-finance-voice-img" src="/wp-content/uploads/2026/09/EnoviQ-featured-logo.png" alt="Enoviq" width="368" height="256" loading="lazy"></label>
+      </div>
       <div class="uxt-finance-voice-panels">
         <div class="uxt-finance-voice uxt-finance-voice-1">
           <div class="uxt-finance-voice-stage"><img class="uxt-finance-face" src="/wp-content/uploads/2026/09/alfred_holdings_owner_img.webp" alt="Hussain Fakhruddin, Alfred Holdings" width="214" height="214"></div>
           <div class="uxt-finance-voice-said">
             <span class="uxt-accent uxt-finance-voice-tag">Insurance and investment platforms, UAE</span>
             <blockquote class="uxt-finance-quote">&ldquo;UXTeam helped us improve complex insurance and investment journeys into <strong class="uxt-finance-key">more intuitive, conversion focused experiences</strong> driven by UX strategy and structured execution, while maintaining clarity and trust for end&nbsp;users.&rdquo;</blockquote>
-            <div class="uxt-finance-voice-foot">
-              <p class="uxt-finance-person"><span class="uxt-label">Hussain Fakhruddin</span><span class="uxt-accent">Group CTO, Alfred Holdings</span></p>
-              <!-- @include partials/elements/button.html type="secondary" label="See the Work" href="#work-alfred" -->
-            </div>
+            <p class="uxt-finance-person"><span class="uxt-label">Hussain Fakhruddin</span><span class="uxt-accent">Group CTO, Alfred Holdings</span></p>
           </div>
         </div>
         <div class="uxt-finance-voice uxt-finance-voice-2">
@@ -40,10 +42,7 @@
           <div class="uxt-finance-voice-said">
             <span class="uxt-accent uxt-finance-voice-tag">Life and health insurance, Asia</span>
             <blockquote class="uxt-finance-quote">&ldquo;Their strategic thinking, responsiveness, and ability to consistently deliver high-quality prototypes made them <strong class="uxt-finance-key">an invaluable partner throughout our innovation&nbsp;journey.</strong>&rdquo;</blockquote>
-            <div class="uxt-finance-voice-foot">
-              <p class="uxt-finance-person"><span class="uxt-label">Murtaza Ghulamali Kanchwala</span><span class="uxt-accent">Former Group Head of Innovation, FWD&nbsp;Group</span></p>
-              <!-- @include partials/elements/button.html type="secondary" label="See the Work" href="#work-fwd" -->
-            </div>
+            <p class="uxt-finance-person"><span class="uxt-label">Murtaza Ghulamali Kanchwala</span><span class="uxt-accent">Former Group Head of Innovation, FWD&nbsp;Group</span></p>
           </div>
         </div>
         <div class="uxt-finance-voice uxt-finance-voice-3">
@@ -51,17 +50,9 @@
           <div class="uxt-finance-voice-said">
             <span class="uxt-accent uxt-finance-voice-tag">InsurTech, Singapore</span>
             <blockquote class="uxt-finance-quote">&ldquo;They are patient, accommodating with revisions, and collaborate with you to get <strong class="uxt-finance-key">the final product exactly right</strong> without the typical agency&nbsp;friction.&rdquo;</blockquote>
-            <div class="uxt-finance-voice-foot">
-              <p class="uxt-finance-person"><span class="uxt-label">Rajat Chaturvedi</span><span class="uxt-accent">Enoviq</span></p>
-              <!-- @include partials/elements/button.html type="secondary" label="See the Work" href="#work-enoviq" -->
-            </div>
+            <p class="uxt-finance-person"><span class="uxt-label">Rajat Chaturvedi</span><span class="uxt-accent">Enoviq</span></p>
           </div>
         </div>
-      </div>
-      <div class="uxt-finance-voice-tabs">
-        <label class="uxt-finance-voice-tab uxt-finance-voice-tab-1" for="client-alfred"><img class="uxt-finance-voice-img" src="/wp-content/uploads/2026/09/Alfred-Holdings-featured-logo.png" alt="Alfred Holdings" width="560" height="256" loading="lazy"></label>
-        <label class="uxt-finance-voice-tab uxt-finance-voice-tab-2" for="client-fwd"><img class="uxt-finance-voice-img" src="/wp-content/uploads/2026/09/FWD-featured-logo.png" alt="FWD Group" width="372" height="256" loading="lazy"></label>
-        <label class="uxt-finance-voice-tab uxt-finance-voice-tab-3" for="client-enoviq"><img class="uxt-finance-voice-img" src="/wp-content/uploads/2026/09/EnoviQ-featured-logo.png" alt="Enoviq" width="368" height="256" loading="lazy"></label>
       </div>
     </div>
   </div>

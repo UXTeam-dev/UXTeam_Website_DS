@@ -1,39 +1,22 @@
-<!--
-  GRAPHIC: Auto insurance, tracking a claim. What is approved, where the car is, what is left, who to ask.
-  Drawn for the finance and insurance page (docs/GRAPHICS.md 6). Illustrative:
-  invented names and numbers, no client data. Frame and type: PART AC.
--->
-<div class="uxt-finance-scene" role="img" aria-label="Illustrative auto claim tracker: repair approved, car at the garage and ready Thursday, the amount to pay at pickup, and the named claim handler.">
-  <svg viewBox="0 0 585 400" width="585" height="400" preserveAspectRatio="xMidYMid slice" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
-    <defs>
-      <filter id="uxt-fin-claim-blur" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="60"/></filter>
-      <filter id="uxt-fin-claim-card" filterUnits="userSpaceOnUse" x="0" y="0" width="585" height="400"><feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#000" flood-opacity="0.2"/></filter>
-      <linearGradient id="uxt-fin-claim-g4" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#A9FBFF"/><stop offset="1" stop-color="#FEDFBA"/></linearGradient>
-    </defs>
-    <rect width="585" height="400" fill="#0A1B33"/>
-    <circle cx="520" cy="380" r="170" fill="#A5ECFF" fill-opacity="0.22" filter="url(#uxt-fin-claim-blur)"/>
-    <circle cx="60" cy="20" r="160" fill="#00BFF2" fill-opacity="0.2" filter="url(#uxt-fin-claim-blur)"/>
-    <g filter="url(#uxt-fin-claim-card)"><rect x="126" y="36" width="332" height="240" rx="12" fill="#FFFFFF"/></g>
-    <text class="uxt-finance-type-h" x="154" y="74" font-size="20" fill="#0A1B33">Your car repair</text>
-    <rect x="352" y="54" width="78" height="28" rx="14.0" fill="#E4F5D4"/>
-    <text class="uxt-finance-type-bb" x="391.0" y="72.375" font-size="12.5" fill="#22661A" text-anchor="middle">On track</text>
-    <path d="M165 116V236" stroke="#C9D3DC" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-    <path d="M165 116V164" stroke="#0A1B33" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-    <circle cx="165" cy="116" r="11" fill="#E4F5D4"/>
-    <path d="M161.2 116.2l2.6 2.6 5-5.4" stroke="#22661A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-    <text class="uxt-finance-type-bb" x="192" y="121" font-size="14" fill="#0A1B33">Repair approved</text>
-    <rect x="142" y="142" width="300" height="60" rx="8" fill="#FFFFFF" stroke="url(#uxt-fin-claim-g4)" stroke-width="3"/>
-    <circle cx="165" cy="172" r="11" fill="#0A1B33"/>
-    <circle cx="165" cy="172" r="4" fill="#FFFFFF"/>
-    <text class="uxt-finance-type-bb" x="192" y="168" font-size="14" fill="#0A1B33">At the garage</text>
-    <text class="uxt-finance-type-b" x="192" y="188" font-size="13.5" fill="#0A1B33">Ready Thursday</text>
-    <circle cx="165" cy="236" r="10" fill="#FFFFFF" stroke="#C9D3DC" stroke-width="1.5"/>
-    <text class="uxt-finance-type-bb" x="192" y="234" font-size="14" fill="#0A1B33">Collect your car</text>
-    <text class="uxt-finance-type-b" x="192" y="253" font-size="13.5" fill="#6F7680">You pay $250 there</text>
-    <g filter="url(#uxt-fin-claim-card)"><rect x="126" y="292" width="332" height="72" rx="12" fill="#FFFFFF"/></g>
-    <circle cx="170" cy="328" r="17" fill="#0A1B33"/>
-    <text class="uxt-finance-type-bb" x="170" y="332" font-size="12" fill="#FFFFFF" text-anchor="middle">PN</text>
-    <text class="uxt-finance-type-bb" x="200" y="323" font-size="15" fill="#0A1B33">Priya Nair</text>
-    <text class="uxt-finance-type-b" x="200" y="344" font-size="13" fill="#6F7680">Your claim handler</text>
-  </svg>
-</div>
+<!-- GRAPHIC: Auto insurance: what is approved, where the car is, what is left, and who to ask. Drawn for the finance and insurance page (docs/GRAPHICS.md 6). Illustrative: invented names and numbers. Everything sits inside x 132 to 425, so narrow screens crop the sides and the text keeps its size. -->
+<svg viewBox="0 0 557 300" width="557" height="300" preserveAspectRatio="xMidYMid slice" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustrative auto claim tracker: repair approved, car at the garage and ready Thursday, the amount to pay at pickup, and the named claim handler.">
+<defs><linearGradient id="uxt-fin-claim-g4" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#A9FBFF"/><stop offset="1" stop-color="#FEDFBA"/></linearGradient></defs>
+    <rect x="132.5" y="28.5" width="292" height="243" rx="12" fill="#FFFFFF" stroke="#E6EAEE"/>
+    <text class="uxt-finance-type-h" x="154" y="64" font-size="17" fill="#0A1B33" text-anchor="start">Your car repair</text>
+    <g class="uxt-finance-pop uxt-finance-at-2"><rect x="331" y="46" width="72" height="26" rx="13" fill="#E4F5D4"/><text class="uxt-finance-type-bb" x="367" y="63.4" font-size="12" fill="#22661A" text-anchor="middle">On track</text></g>
+    <path d="M166 106V186" stroke="#C9D3DC" stroke-width="1.5"/><path class="uxt-finance-draw uxt-finance-at-4" pathLength="1" d="M166 106V146" stroke="#0A1B33" stroke-width="1.5"/>
+    <circle cx="166" cy="104" r="9" fill="#E4F5D4"/><path d="M162.2 104.2l2.6 2.6 5-5.4" stroke="#22661A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <text class="uxt-finance-type-bb" x="188" y="108.8" font-size="14" fill="#0A1B33" text-anchor="start">Repair approved</text>
+    <g class="uxt-finance-fade uxt-finance-at-6"><rect x="146" y="125" width="265" height="42" rx="8" fill="#FFFFFF" stroke="url(#uxt-fin-claim-g4)" stroke-width="3"/></g>
+    <circle cx="166" cy="146" r="9" fill="#0A1B33"/><circle cx="166" cy="146" r="3.4" fill="#FFFFFF"/>
+    <text class="uxt-finance-type-bb" x="188" y="150.8" font-size="14" fill="#0A1B33" text-anchor="start">At the garage</text>
+    <text class="uxt-finance-type-b" x="399" y="150.8" font-size="13" fill="#0A1B33" text-anchor="end">Ready Thursday</text>
+    <circle cx="166" cy="188" r="8.2" fill="#FFFFFF" stroke="#C9D3DC" stroke-width="1.5"/>
+    <text class="uxt-finance-type-bb" x="188" y="192.8" font-size="14" fill="#0A1B33" text-anchor="start">Collect your car</text>
+    <text class="uxt-finance-type-b" x="399" y="192.8" font-size="13" fill="#6F7680" text-anchor="end">You pay $250</text>
+    <path d="M154 214H403" stroke="#E6EAEE" stroke-linecap="round"/>
+    <circle cx="168" cy="243" r="14" fill="#0A1B33"/>
+    <text class="uxt-finance-type-bb" x="168" y="247" font-size="11" fill="#FFFFFF" text-anchor="middle">PN</text>
+    <text class="uxt-finance-type-bb" x="192" y="247.8" font-size="14" fill="#0A1B33" text-anchor="start">Priya Nair</text>
+    <text class="uxt-finance-type-b" x="403" y="247.8" font-size="13" fill="#6F7680" text-anchor="end">Your claim handler</text>
+</svg>
