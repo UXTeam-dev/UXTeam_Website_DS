@@ -755,15 +755,12 @@
         2b. Outcomes: one outlined panel, today dashed against target solid.
      3. Client work: one gradient card a client, equal heights: text, a drawn
         screen, and a result card with a small chart.
-        3b. Option B: the panels of section 5, standing still.
+        3b. Option B: one panel a client, three zones, no motion.
      4. Regulation: the page's Deep Navy band. A quiet table, the rule on the
         left and the experience on the right, then who signs off.
-     5. Internal tools: three full-width panels that stack on scroll (sticky,
-        as the capability cards in the What we do part).
-     6. Why UXTeam: the page's Warm Glow band (as the homepage approach
+     5. Why UXTeam: the page's Warm Glow band (as the homepage approach
         band, Part C), four columns, then the Part C stats row.
-     7. Close: heading that leads into the global booking card.
-     8. Motion: CSS only, no script. Drawings play as they scroll in where
+     6. Motion: CSS only, no script. Drawings play as they scroll in where
         the browser supports scroll timelines, and again on hover. Text never
         waits for motion. Everywhere else the finished drawing shows.
    Letter AC: S to AB are used on main or on other branches.
@@ -1162,7 +1159,7 @@
 
 /* ---------- 2b. Target outcomes: today dashed, target solid ---------- */
 .uxt-finance .uxt-finance-outcomes {
-    padding: 90px 0 100px; /* with its neighbors, about 200px of space above and below */
+    padding: 150px 0 100px; /* follows the dark band: the same 150px on both sides of its edge */
 }
 
 .uxt-finance .uxt-finance-outcome-panel {
@@ -1373,15 +1370,85 @@
     vertical-align: middle;
 }
 
-/* ---------- 3b. Client work, option B: the panels of section 5, standing still ---------- */
-.uxt-finance .uxt-finance-cases .uxt-finance-platform {
+/* ---------- 3b. Client work, option B: one panel a client, standing still ---------- */
+.uxt-finance .uxt-finance-platform {
     --uxt-finance-reach: 170%; /* holds the bright end back, so white text stays readable */
-    position: relative;
-    top: auto;
+    margin: 0 !important;
+    padding: 40px 40px 0;
+    border-radius: 8px;
+    overflow: hidden;
 }
 
-.uxt-finance .uxt-finance-cases .uxt-finance-app::before {
-    animation: none;
+.uxt-finance .uxt-finance-platforms {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+/* Each caption sits above the zone of the screen it explains */
+.uxt-finance .uxt-finance-steps {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    margin: 32px 0 20px !important;
+    padding: 0 !important;
+    list-style: none !important;
+}
+
+.uxt-finance .uxt-finance-step {
+    display: flex;
+    gap: 14px;
+    margin: 0 !important;
+    padding: 0 16px 0 28px !important;
+    list-style: none !important;
+}
+
+.uxt-finance .uxt-finance-step-num {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 28px;
+    height: 28px;
+    border-radius: 50%;
+    background: #ffffff;
+    color: var(--uxt-color-navy) !important;
+}
+
+.uxt-finance .uxt-finance-step-text {
+    display: flex;
+    flex-direction: column;
+}
+
+.uxt-finance .uxt-finance-step-text .uxt-p {
+    color: #e4f0ff !important;
+    font-size: 16px !important;
+    line-height: 1.45 !important;
+}
+
+.uxt-finance .uxt-finance-app {
+    position: relative;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    border-radius: 14px 14px 0 0;
+    background: #ffffff;
+    overflow: hidden;
+}
+
+.uxt-finance .uxt-finance-app::before {
+    content: '';
+    position: absolute;
+    inset: 0 0 auto;
+    height: 5px;
+    background: linear-gradient(90deg, #a9fbff 0%, #fedfba 100%);
+}
+
+.uxt-finance .uxt-finance-app > svg {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.uxt-finance .uxt-finance-app > svg + svg {
+    border-left: 1px solid rgba(10, 27, 51, 0.12);
 }
 
 .uxt-finance .uxt-finance-case-head {
@@ -1558,134 +1625,12 @@
     flex-shrink: 0;
 }
 
-/* ---------- 5. Internal tools: one moment a panel, both sides of it ---------- */
-.uxt-finance .uxt-finance-teams {
-    padding-top: 160px;
-    overflow: visible !important; /* uxt-full hides overflow, which would stop the sticky panels */
-}
-
-.uxt-finance .uxt-finance-platforms {
-    display: flex;
-    flex-direction: column;
-    gap: 40px;
-}
-
-.uxt-finance .uxt-finance-platform {
-    position: sticky;
-    top: min(96px, calc(100vh - 700px)); /* on short screens the panel holds higher, so its lower edge still shows */
-    margin: 0 !important;
-    padding: 40px 40px 0;
-    border-radius: 8px;
-    overflow: hidden;
-}
-
-.uxt-finance .uxt-finance-platform-underwriting {
-    background: radial-gradient(60% 60% at 50% 0%, #1678a1 0%, rgba(22, 120, 161, 0) 100%), #0a1b33;
-}
-
-.uxt-finance .uxt-finance-platform-claims {
-    background: radial-gradient(60% 60% at 50% 0%, #5e42bd 0%, rgba(94, 66, 189, 0) 100%), #0a1b33;
-}
-
-.uxt-finance .uxt-finance-platform-operations {
-    background: radial-gradient(60% 60% at 50% 0%, rgba(29, 172, 120, 0.7) 0%, rgba(29, 172, 120, 0) 100%), #063d3f;
-}
-
-.uxt-finance .uxt-finance-platform-head {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    text-align: center;
-}
-
-.uxt-finance .uxt-finance-platform-head .uxt-p {
-    max-width: 640px;
-    margin-top: 14px !important;
-    text-wrap: balance;
-}
-
-.uxt-finance .uxt-finance-platform-role.uxt-accent {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    margin: 0 0 10px !important;
-    opacity: 1;
-}
-
-/* Each caption sits above the zone of the screen it explains */
-.uxt-finance .uxt-finance-steps {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    margin: 32px 0 20px !important;
-    padding: 0 !important;
-    list-style: none !important;
-}
-
-.uxt-finance .uxt-finance-step {
-    display: flex;
-    gap: 14px;
-    margin: 0 !important;
-    padding: 0 16px 0 28px !important;
-    list-style: none !important;
-}
-
-.uxt-finance .uxt-finance-step-num {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    flex: 0 0 28px;
-    height: 28px;
-    border-radius: 50%;
-    background: #ffffff;
-    color: var(--uxt-color-navy) !important;
-}
-
-.uxt-finance .uxt-finance-step-text {
-    display: flex;
-    flex-direction: column;
-}
-
-.uxt-finance .uxt-finance-step-text .uxt-p {
-    color: #e4f0ff !important;
-    font-size: 16px !important;
-    line-height: 1.45 !important;
-}
-
-.uxt-finance .uxt-finance-app {
-    position: relative;
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    border-radius: 14px 14px 0 0;
-    background: #ffffff;
-    overflow: hidden;
-}
-
-/* The request travels from the customer to the team */
-.uxt-finance .uxt-finance-app::before {
-    content: '';
-    position: absolute;
-    inset: 0 0 auto;
-    height: 5px;
-    background: linear-gradient(90deg, #a9fbff 0%, #fedfba 100%);
-    transform-origin: 0 50%;
-}
-
-.uxt-finance .uxt-finance-app > svg {
-    display: block;
-    width: 100%;
-    height: auto;
-}
-
-.uxt-finance .uxt-finance-app > svg + svg {
-    border-left: 1px solid rgba(10, 27, 51, 0.12);
-}
-
 .uxt-finance .uxt-finance-note {
     margin: 24px 0 0 !important;
     text-align: center;
 }
 
-/* ---------- 6. What to expect (Warm Glow) ---------- */
+/* ---------- 5. What to expect (Warm Glow) ---------- */
 .uxt-finance .uxt-finance-expect {
     background: radial-gradient(70% 60% at 50% 100%, rgba(255, 252, 192, 0.9) 0%, rgba(237, 253, 255, 0.6) 55%, rgba(255, 255, 255, 0) 100%), #ffffff;
 }
@@ -1716,16 +1661,7 @@
     min-height: 90px;
 }
 
-/* ---------- 7. Close: leads into the global booking card ---------- */
-.uxt-finance .uxt-finance-close {
-    padding: 40px 0 0;
-}
-
-.uxt-finance .uxt-finance-close .uxt-heading {
-    margin-bottom: 0;
-}
-
-/* ---------- 8. Motion ----------
+/* ---------- 6. Motion ----------
    Kinds: draw (a line, needs pathLength="1"), gx and gy (a bar grows), pop,
    fade, rise. uxt-finance-at-1 to 20 sets the order. The nearest
    uxt-finance-scroll parent is the clock, so its own parents must not hide
@@ -1839,8 +1775,7 @@
     .uxt-finance .uxt-finance-pop,
     .uxt-finance .uxt-finance-fade,
     .uxt-finance .uxt-finance-rise,
-    .uxt-finance .uxt-finance-signoff-step + .uxt-finance-signoff-step::before,
-    .uxt-finance .uxt-finance-app::before {
+    .uxt-finance .uxt-finance-signoff-step + .uxt-finance-signoff-step::before {
         animation-duration: 1ms;
         animation-timing-function: linear;
         animation-fill-mode: both;
@@ -1853,9 +1788,7 @@
     .uxt-finance .uxt-finance-pop { animation-name: uxt-finance-pop; }
     .uxt-finance .uxt-finance-fade { animation-name: uxt-finance-fade; }
     .uxt-finance .uxt-finance-rise { animation-name: uxt-finance-rise; }
-    .uxt-finance .uxt-finance-signoff-step + .uxt-finance-signoff-step::before,
-    .uxt-finance .uxt-finance-app::before { animation-name: uxt-finance-gx; }
-    .uxt-finance .uxt-finance-app::before { animation-range: cover 10% cover 32%; }
+    .uxt-finance .uxt-finance-signoff-step + .uxt-finance-signoff-step::before { animation-name: uxt-finance-gx; }
     .uxt-finance .uxt-finance-signoff-3::before { --uxt-finance-at: 9; }
 }
 
@@ -1935,7 +1868,7 @@
         justify-self: start;
     }
     .uxt-finance .uxt-finance-outcomes {
-        padding: 64px 0 72px;
+        padding: 110px 0 72px;
     }
     .uxt-finance .uxt-finance-voice {
         grid-template-columns: minmax(0, 1fr) 320px;
@@ -1998,21 +1931,15 @@
         margin-top: 56px;
         padding-top: 40px;
     }
-    .uxt-finance .uxt-finance-teams {
-        padding-top: 110px;
-    }
     .uxt-finance .uxt-finance-platforms {
         gap: 24px;
     }
     .uxt-finance .uxt-finance-platform {
-        position: relative;
-        top: auto;
         padding: 36px 30px 0;
     }
     .uxt-finance .uxt-finance-app {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
-    .uxt-finance .uxt-finance-teams .uxt-finance-app > svg:nth-child(2),
     .uxt-finance .uxt-finance-cases .uxt-finance-app > svg:first-child {
         display: none;
     }
@@ -2047,7 +1974,7 @@
         grid-column: 1;
     }
     .uxt-finance .uxt-finance-outcomes {
-        padding: 52px 0 60px;
+        padding: 80px 0 60px;
     }
     .uxt-finance .uxt-finance-voices {
         margin-top: -110px;
@@ -2168,9 +2095,6 @@
         width: 56px;
         height: 56px;
     }
-    .uxt-finance .uxt-finance-teams {
-        padding-top: 72px;
-    }
     .uxt-finance .uxt-finance-platform {
         padding: 30px 20px 0;
     }
@@ -2182,7 +2106,6 @@
     .uxt-finance .uxt-finance-app {
         display: block;
     }
-    .uxt-finance .uxt-finance-teams .uxt-finance-app > svg:first-child,
     .uxt-finance .uxt-finance-cases .uxt-finance-app > svg:last-child {
         display: none;
     }
@@ -2217,8 +2140,7 @@
     .uxt-finance .uxt-finance-pop,
     .uxt-finance .uxt-finance-fade,
     .uxt-finance .uxt-finance-rise,
-    .uxt-finance .uxt-finance-signoff-step::before,
-    .uxt-finance .uxt-finance-app::before {
+    .uxt-finance .uxt-finance-signoff-step::before {
         animation: none !important;
         transition: none !important;
         transform: none !important;

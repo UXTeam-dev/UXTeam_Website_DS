@@ -47,7 +47,6 @@ Icons: `<!-- @icon name size="32" class="uxt-…" -->` inlines a Phosphor Light 
 | `industry-cases.html` | Client work, one gradient card a client: text, a drawn screen, a result card with a chart | `.uxt-finance` only | `uxt-finance-client`, `uxt-finance-shot`, `uxt-finance-result` |
 | `industry-cases-steps.html` | Client work, option B: one panel a client, with the challenge, what we did, and the result above three drawn zones (`case-*.html`). No motion. Keep this or `industry-cases.html`, not both | `.uxt-finance` only | `uxt-finance-cases`, `uxt-finance-case-head`, `uxt-finance-platform` |
 | `rule-and-experience.html` | A quiet table on the dark band: the rule on the left, the experience on the right; then who signs off. No cards, no screens needed | `.uxt-finance` only | `uxt-finance-rulebook`, `uxt-finance-rule`, `uxt-finance-signoff` |
-| `team-platforms.html` | Full-width panels that stack on scroll: one moment from the customer to the team | `.uxt-finance` only | `uxt-finance-platform`, `uxt-finance-step`, `uxt-finance-app` |
 | `what-to-expect.html` | Four promises and the stats row. Warm Glow | `.uxt-finance` only | `uxt-finance-expect-item` |
 
 A section that works only inside `.uxt-wwd`, `.uxt-about` or `.uxt-finance` is used on another page only after its styles move to a shared PART (CSS-GUIDE 5.4).
@@ -59,7 +58,6 @@ Drawn SVG, all illustrative (docs/GRAPHICS.md 5 and 6). Used inside `.uxt-financ
 | Partial | Shows |
 |---|---|
 | `scene-compare.html`, `scene-loan.html`, `scene-address.html`, `scene-claim.html` | One customer moment each, 585 x 400. The cards sit inside x 126 to 458, so narrow screens crop the sides and the text keeps its size |
-| `app-underwriting.html`, `app-claims.html`, `app-operations.html` | One moment in three zones, 360 x 336 each: customer, tool, team |
 | `result-*.html` | Small charts for the client result card, 240 wide. Draw only the number beside them |
 | `out-*.html` | Target outcomes, 264 x 176, dashed for today and solid for the target. No numbers |
 | `shot-insurance.html`, `shot-dashboard.html`, `shot-presentation.html` | Screens for the client work cards, 500 x 500, drawn from the published project descriptions, never the client's own screens |

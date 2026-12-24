@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.1.31 · 24 Dec 2026
+
+Finance and insurance page: two sections removed, asked for by the team. "Internal and enterprise UX" (`team-platforms.html` and its `app-*.html` graphics are deleted) and the "Start here" heading; the FAQ now leads straight into the booking card. More space above business outcomes, which now follows the dark band.
+
 ## 2.1.30 · 23 Dec 2026
 
 Finance and insurance page: client work (both options) moves up to follow "Who we design for". Section spacing adjusted to the new neighbors.
