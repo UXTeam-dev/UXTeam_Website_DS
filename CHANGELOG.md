@@ -2,6 +2,14 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.4.0 · 28 Dec 2026
+
+B2B SaaS hero graphic, phone version, in the hand-over files v1.2.
+- At 564px and below the threads run from top to bottom with two cards on each side (Figma 4188:4565). New image to upload: `saas-hero-threads-mobile.svg`. The page and PART W changed.
+- 564px was asked for by the team. It is not in the list of breakpoints in CSS-GUIDE.md 5.6, so `npm run check` shows one error until that is decided (see `docs/OPEN-ITEMS.md`).
+- PART X: the new header fits a 320px screen.
+- `deliverables/export-page.mjs` also puts `srcset` images inside the HTML + CSS file.
+
 ## 2.3.1 · 28 Dec 2026
 
 - B2B SaaS hand-over files v1.1: added `industry-b2b-saas.css`, all the CSS in one file without HTML. `deliverables/export-page.mjs` now writes it for every new version.

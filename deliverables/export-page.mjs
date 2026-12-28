@@ -32,7 +32,7 @@ const TYPES = { '.svg': 'image/svg+xml', '.webp': 'image/webp', '.png': 'image/p
 const dataUri = (...p) => `data:${TYPES[extname(p.at(-1))]};base64,${readFileSync(join(ROOT, ...p)).toString('base64')}`;
 const LOGO = { 'UX-Team-Gray-logo.svg': ['assets', 'logos', 'uxteam-logo-footer.svg'] };
 const local = (f) => LOGO[f] || [['assets', 'images', page, f], ['assets', 'images', 'site-footer', f]].find((p) => existsSync(join(ROOT, ...p)));
-const inlined = html.replace(/src="\/wp-content\/uploads\/\d+\/\d+\/([\w.-]+)"/g, (_, f) => `src="${dataUri(...local(f))}"`);
+const inlined = html.replace(/(src|srcset)="\/wp-content\/uploads\/\d+\/\d+\/([\w.-]+)"/g, (_, attr, f) => `${attr}="${dataUri(...local(f))}"`);
 const fonts = [['Manrope', 'manrope', 400], ['Manrope', 'manrope', 500], ['Manrope', 'manrope', 600], ['Besley', 'besley', 500]]
   .map(([name, dir, w]) => `@font-face { font-family: '${name}'; font-weight: ${w}; src: url(${dataUri('assets', 'fonts', dir, `${dir}-latin-${w}-normal.woff2`)}) format('woff2'); }`).join('\n');
 

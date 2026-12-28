@@ -2599,6 +2599,133 @@
     }
 }
 
+/* Hero graphic on phones (Figma 4188:4565): the threads run from top to
+   bottom and the cards sit on both sides. Every width is a share of the
+   390px frame, so the dots stay on their threads on any phone */
+@media (max-width: 564px) {
+    .uxt-saas .uxt-saas-scene {
+        height: 464px;
+        padding: 0;
+    }
+
+    .uxt-saas .uxt-saas-scene-threads {
+        top: 0;
+        left: 0;
+        width: 100% !important;
+        min-width: 0;
+        height: 100% !important;
+        transform: none;
+    }
+
+    .uxt-saas .uxt-saas-scene-list {
+        display: block;
+        max-width: none;
+        height: 100%;
+    }
+
+    .uxt-saas .uxt-saas-scene-card:nth-child(n) {
+        position: absolute;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+        width: 35.9%;
+        min-height: 124px;
+        padding: 14px 12px 14px 14px;
+    }
+
+    .uxt-saas .uxt-saas-scene-card:nth-child(odd) {
+        left: 5.13%;
+    }
+
+    .uxt-saas .uxt-saas-scene-card:nth-child(even) {
+        left: 58.97%;
+    }
+
+    .uxt-saas .uxt-saas-scene-card:nth-child(1) {
+        top: 56px;
+    }
+
+    .uxt-saas .uxt-saas-scene-card:nth-child(2) {
+        top: 100px;
+    }
+
+    .uxt-saas .uxt-saas-scene-card:nth-child(3) {
+        top: 240px;
+    }
+
+    .uxt-saas .uxt-saas-scene-card:nth-child(4) {
+        top: 284px;
+    }
+
+    .uxt-saas .uxt-saas-scene-icon {
+        width: 24px !important;
+        height: 24px !important;
+    }
+
+    .uxt-saas .uxt-saas-scene-text {
+        font-size: 16px !important;
+    }
+
+    /* Line and dot from each card to its thread. --pin is the length,
+       --pin-top the height on the card */
+    .uxt-saas .uxt-saas-scene-card::before,
+    .uxt-saas .uxt-saas-scene-card::after {
+        content: "";
+        position: absolute;
+        top: var(--pin-top);
+        background: #ffffff;
+    }
+
+    .uxt-saas .uxt-saas-scene-card::before {
+        width: var(--pin);
+        height: 1px;
+    }
+
+    .uxt-saas .uxt-saas-scene-card::after {
+        width: 8px;
+        height: 8px;
+        margin: -4px;
+        border-radius: 50%;
+        box-shadow: 0 0 0 4px rgba(255, 255, 255, 0.3);
+    }
+
+    .uxt-saas .uxt-saas-scene-card:nth-child(1) {
+        --pin: 29.86%;
+        --pin-top: 94px;
+    }
+
+    .uxt-saas .uxt-saas-scene-card:nth-child(2) {
+        --pin: 29.86%;
+        --pin-top: 90px;
+    }
+
+    .uxt-saas .uxt-saas-scene-card:nth-child(3) {
+        --pin: 20.11%;
+        --pin-top: 30px;
+    }
+
+    .uxt-saas .uxt-saas-scene-card:nth-child(4) {
+        --pin: 20.11%;
+        --pin-top: 26px;
+    }
+
+    .uxt-saas .uxt-saas-scene-card:nth-child(odd)::before {
+        left: 100%;
+    }
+
+    .uxt-saas .uxt-saas-scene-card:nth-child(odd)::after {
+        left: calc(100% + var(--pin));
+    }
+
+    .uxt-saas .uxt-saas-scene-card:nth-child(even)::before {
+        right: 100%;
+    }
+
+    .uxt-saas .uxt-saas-scene-card:nth-child(even)::after {
+        right: calc(100% + var(--pin));
+    }
+}
+
 @media (prefers-reduced-motion: reduce) {
     .uxt-saas .uxt-saas-check-box,
     .uxt-saas .uxt-saas-check-box::before,
@@ -3170,6 +3297,18 @@
 
     .uxt-site-end .uxt-main-footer {
         padding-top: 72px;
+    }
+}
+
+@media (max-width: 375px) {
+    .uxt-site-header .uxt-button {
+        gap: 6px !important;
+        padding-left: 12px !important;
+    }
+
+    .uxt-site-header .uxt-site-logo img {
+        width: auto !important;
+        max-width: 30vw !important;
     }
 }
 

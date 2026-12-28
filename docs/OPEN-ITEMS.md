@@ -39,6 +39,7 @@ Things that are placeholders, pending a decision, or waiting for a file. Remove 
 | Links for Read Case and Read Story | Links point to `#` |
 | Images: upload every file in `assets/images/industry-b2b-saas/` to `/wp-content/uploads/2026/12/`, same names | Images are missing in WordPress and in `dist/preview` |
 | New header and footer (`src/global/site-header-new.html`, `site-footer-new.html`) | In the hand-over files only. The developers turn off Salient's header and the footer global section on this page, or they show twice |
+| `npm run check` stops on `max-width: 564px` in PART W, asked for by the team for the phone version of the hero graphic. `scripts/check.mjs` and CSS-GUIDE.md 5.6 allow only the site's breakpoints | The page uses 564px and the check shows 1 error. Proposed: add 564px to both lists, or move the switch to 767px |
 | New footer images: upload both files in `assets/images/site-footer/` to `/wp-content/uploads/2026/12/`, same names | The founder photo and the large logo shape are missing in WordPress |
 | Careers link in the new footer: shown in Figma, but the live site hid it on 3 Dec and `/careers/` is a 404 | The link shows, as designed. Publish the careers page or remove the link |
 | Send one real test message from the new footer form on the live site | Tested only with a simulated reply |

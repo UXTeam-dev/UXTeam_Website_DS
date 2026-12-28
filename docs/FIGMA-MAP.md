@@ -19,7 +19,7 @@ Where each coded piece comes from in the Figma file **UXTeam Website 2026** (fil
 
 | Coded page | Desktop | Tablet | Mobile |
 |---|---|---|---|
-| `src/pages/industry-b2b-saas.html` (uxt- system) | 4156:4308 | not designed | not designed |
+| `src/pages/industry-b2b-saas.html` (uxt- system) | 4156:4308 | not designed | hero graphic only: 4188:4565 |
 | `src/global/site-header-new.html` | 4156:4311, menu 3165:39852 | not designed | not designed |
 | `src/global/site-footer-new.html` | 4156:5426 | not designed | not designed |
 | `pages/index.html` | 1968:7235 | 2599:652 | 2603:652 |

@@ -564,6 +564,18 @@
     }
 }
 
+@media (max-width: 375px) {
+    .uxt-site-header .uxt-button {
+        gap: 6px !important;
+        padding-left: 12px !important;
+    }
+
+    .uxt-site-header .uxt-site-logo img {
+        width: auto !important;
+        max-width: 30vw !important;
+    }
+}
+
 @media (prefers-reduced-motion: reduce) {
     .uxt-site-header.is-pinned,
     .uxt-site-nav .uxt-site-submenu,
