@@ -1,0 +1,33 @@
+<!--
+  Script for the client tabs on the B2B SaaS page (section "What clients say").
+  Put it once, at the end of the page, inside the page wrapper. It only runs
+  inside .uxt-saas. Click or use the arrow keys to switch the client.
+-->
+<script>
+(function () {
+  var card = document.querySelector('.uxt-saas .uxt-saas-quotes-card');
+  if (!card) return;
+  var tabs = [].slice.call(card.querySelectorAll('.uxt-saas-quotes-tab'));
+
+  function show(next, focus) {
+    tabs.forEach(function (tab) {
+      var on = tab === next;
+      tab.classList.toggle('is-active', on);
+      tab.setAttribute('aria-selected', on ? 'true' : 'false');
+      tab.tabIndex = on ? 0 : -1;
+      document.getElementById(tab.getAttribute('aria-controls')).hidden = !on;
+    });
+    if (focus) next.focus();
+  }
+
+  tabs.forEach(function (tab, i) {
+    tab.addEventListener('click', function () { show(tab); });
+    tab.addEventListener('keydown', function (e) {
+      var step = { ArrowRight: 1, ArrowLeft: -1 }[e.key];
+      if (!step) return;
+      e.preventDefault();
+      show(tabs[(i + step + tabs.length) % tabs.length], true);
+    });
+  });
+})();
+</script>

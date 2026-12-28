@@ -26,6 +26,20 @@ Things that are placeholders, pending a decision, or waiting for a file. Remove 
 | Salient header in light mode for this page, as on About | Developer setting in WordPress |
 | The booking card ("Book a Discovery Call") is global, so it also shows on Careers | Decide whether Careers should end with the footer only, like Insights |
 
+## B2B SaaS industry page (`src/pages/industry-b2b-saas.html`)
+
+| Item | Until then |
+|---|---|
+| Qwary results (2.1% to 3.4%, 34% to 52%, 22% to 35%): the Figma layer is named "illustrative, confirm with Qwary", and the brand guide says Qwary has no outcome number yet | Shown as in the approved design. Confirm with Qwary or remove before launch |
+| Other numbers not in the approved claims list: 20+ platforms audited, 35+ products, ~33% activation, VORO +9 to 4 days, all three Profit First results | Shown as in the approved design. Chintan to confirm |
+| "~7 weeks" project plan: the brand guide says project length is not published | Shown as in the approved design, with its "typical estimates" note |
+| Profit First client quote, name and role (the tab has no content in Figma) | `[confirm …]` placeholders in the tab |
+| Qwary tab: uses the published Vishal Rana quote; no portrait supplied | The Qwary logo shows in the photo panel |
+| FAQ: 8 of the 10 answers are not in Figma | Drafted from the brand guide and the page copy; review them |
+| Links for Read Case and Read Story | Links point to `#` |
+| Images: upload every file in `assets/images/industry-b2b-saas/` to `/wp-content/uploads/2026/12/`, same names | Images are missing in WordPress and in `dist/preview` |
+| Booking card: Figma shows new copy ("Let's make your product easier to adopt", "Prefer to write?"), but the card is global | The live global card shows. Developers' change if wanted |
+
 ## Waiting for files
 
 | Item | Where it goes | Until then |
@@ -48,7 +62,7 @@ Each is built as a partial with a new PART the first time a page needs it (LLM.m
 - Listing, case study, article and light heroes; the detail page kit (TOC rail, content blocks, related row); filter chips.
 - From the Figma Graphics board (`2638:6786`): service row with scene, mini scene row, expectations row, numbers band, topic tiles, icon tiles. Old versions in `legacy/src/demos/ux-audit.html`.
 - A CTA band for mid-page prompts with an action (LLM.md 13.9) and a comparison table section (LLM.md 13.8).
-- Pages from the old system still to convert: Success Stories listing and detail, Insights listing and article, About (waiting for the developers' markup), the UX Audit demo, the B2B SaaS and AI industry page.
+- Pages from the old system still to convert: Success Stories listing and detail, Insights listing and article, About (waiting for the developers' markup), the UX Audit demo.
 
 ## Images
 

@@ -2,6 +2,14 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.0 · 28 Dec 2026
+
+New page: B2B SaaS industry page (Figma "Industry - B2B SaaS" 4156:4308, approved).
+- `src/pages/industry-b2b-saas.html`, styles in the new PART W (`src/css/parts/part-w-saas.css`, wrapper `uxt-saas`), 36 images in `assets/images/industry-b2b-saas/`, and the client tabs script in `src/partials/sections/saas-testimonials-script.html`.
+- PART W adds five Figma text styles PART B does not have yet: Heading/H3 Large 40, Heading/H4 22, Quote/30, Accent/16, Body/14.
+- Hand-over files with their own version history in `deliverables/industry-b2b-saas/`: one HTML only, one HTML + CSS. `deliverables/export-page.mjs` writes the next version.
+- The approved design wins over LLM.md in these places: the CTA is "Let's Talk", the client logos are a static row, client mockups are shown, and more than one gradient band is used.
+
 ## 2.1.13 · 7 Dec 2026
 
 Careers hero photo strip: the photos no longer use `loading="lazy"` (now `decoding="async"`). In the moving strip the browser did not always notice a lazy photo coming into view, so the last photo showed as a blank grey box. The strip is in the hero, so loading it straight away is also right for speed.

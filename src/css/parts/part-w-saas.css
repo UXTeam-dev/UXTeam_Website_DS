@@ -1,0 +1,1866 @@
+/* =====================================================================
+   PART W | B2B SAAS INDUSTRY PAGE  (Figma "Industry - B2B SaaS" 4156:4308)
+   HTML: src/pages/industry-b2b-saas.html, wrapped in
+         <div class="uxt-home uxt-saas">
+   Scope: .uxt-saas
+   Text styles, buttons and the FAQ come from PART B, C and H. This part
+   adds the page layout, plus five Figma text styles PART B does not have
+   yet: Heading/H3 Large 40, Heading/H4 22, Quote/30, Accent/16, Body/14.
+   ===================================================================== */
+
+/* ---------- Text styles missing in PART B ---------- */
+.uxt-saas .uxt-saas-h3-lg {
+    font-size: 40px !important;
+    line-height: 1.2 !important;
+}
+
+.uxt-saas .uxt-saas-h4 {
+    font-size: 22px !important;
+    line-height: 1.25 !important;
+    letter-spacing: -0.01em !important;
+}
+
+.uxt-saas .uxt-saas-quote-text {
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+    font-family: var(--uxt-font-aeonik) !important;
+    font-weight: 400 !important;
+    font-size: 30px !important;
+    font-style: normal !important;
+    line-height: 1.3 !important;
+    letter-spacing: -0.01em !important;
+    color: var(--uxt-color-heading) !important;
+}
+
+.uxt-saas .uxt-saas-accent-sm {
+    font-size: 16px !important;
+}
+
+.uxt-saas .uxt-saas-p-14 {
+    font-size: 14px !important;
+}
+
+/* Numbers with an arrow stay on one line */
+.uxt-saas .uxt-saas-case-stats .uxt-saas-h3-lg,
+.uxt-saas .uxt-saas-quote-stats .uxt-saas-h3-lg {
+    white-space: nowrap;
+}
+
+/* ---------- Text colors ---------- */
+.uxt-saas .uxt-saas-navy {
+    color: var(--uxt-color-navy) !important;
+}
+
+.uxt-saas .uxt-saas-slate {
+    color: #5c6d85 !important;
+    opacity: 1;
+}
+
+.uxt-saas .uxt-saas-soft {
+    opacity: 0.8;
+}
+
+/* ---------- Section titles ---------- */
+.uxt-saas .uxt-saas-heading {
+    margin-bottom: 60px;
+}
+
+.uxt-saas .uxt-saas-heading .uxt-p {
+    max-width: 960px;
+    margin-top: 12px !important;
+    text-wrap: pretty;
+}
+
+.uxt-saas .uxt-saas-problem .uxt-saas-heading .uxt-p {
+    max-width: 860px;
+}
+
+/* ---------- 1. Hero ---------- */
+.uxt-saas .uxt-saas-hero {
+    position: relative;
+    padding: 48px 0 0;
+    background: linear-gradient(180deg, #0d1315 0%, rgba(10, 27, 51, 0.9) 50%, #5c6d85 100%), #ffffff;
+}
+
+.uxt-saas .uxt-saas-hero-content {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 1050px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.uxt-saas .uxt-saas-hero-content .uxt-h1 {
+    margin-top: 20px !important;
+}
+
+.uxt-saas .uxt-saas-hero-intro {
+    max-width: 858px;
+    margin: 20px 0 32px !important;
+    color: #e4f0ff !important;
+}
+
+.uxt-saas .uxt-saas-scene {
+    position: relative;
+    height: 440px;
+}
+
+.uxt-saas .uxt-saas-scene-threads {
+    position: absolute;
+    top: calc(50% - 104px);
+    left: 50%;
+    width: 101.12% !important;
+    min-width: 1456px;
+    max-width: none !important;
+    height: 781px !important;
+    transform: translate(-50%, -50%);
+}
+
+.uxt-saas .uxt-saas-scene-list {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    width: 1440px;
+    height: 100%;
+    margin-left: -720px !important;
+}
+
+.uxt-saas .uxt-saas-scene-card {
+    position: absolute;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    width: 314px;
+    padding: 16px 28px 16px 24px;
+    border: 1px solid rgba(255, 255, 255, 0.55);
+    border-radius: 12px;
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.3), rgba(255, 255, 255, 0.1));
+    box-shadow: 0 16px 40px rgba(8, 20, 43, 0.22);
+    -webkit-backdrop-filter: blur(12px);
+    backdrop-filter: blur(12px);
+}
+
+.uxt-saas .uxt-saas-scene-card:nth-child(1) {
+    top: 50px;
+    left: 281px;
+}
+
+.uxt-saas .uxt-saas-scene-card:nth-child(2) {
+    top: 50px;
+    left: 811px;
+}
+
+.uxt-saas .uxt-saas-scene-card:nth-child(3) {
+    top: 291px;
+    left: 361px;
+}
+
+.uxt-saas .uxt-saas-scene-card:nth-child(4) {
+    top: 291px;
+    left: 747px;
+}
+
+.uxt-saas .uxt-saas-scene-icon {
+    flex-shrink: 0;
+}
+
+.uxt-saas .uxt-saas-scene-text {
+    margin: 0 !important;
+    padding: 0 !important;
+    font-family: var(--uxt-font-aeonik) !important;
+    font-weight: 400 !important;
+    font-size: 20px !important;
+    line-height: 1.25 !important;
+    letter-spacing: -0.01em !important;
+    color: #ffffff !important;
+}
+
+/* Line and dot from each card to the threads. The top 20px of the upper
+   two sit behind the card in Figma, so they are cut off */
+.uxt-saas .uxt-saas-scene-pin {
+    position: absolute;
+    max-width: none !important;
+}
+
+.uxt-saas .uxt-saas-scene-card:nth-child(1) .uxt-saas-scene-pin {
+    top: 63px;
+    left: 228px;
+}
+
+.uxt-saas .uxt-saas-scene-card:nth-child(2) .uxt-saas-scene-pin {
+    top: 63px;
+    left: 18px;
+}
+
+.uxt-saas .uxt-saas-scene-card:nth-child(3) .uxt-saas-scene-pin {
+    bottom: 100%;
+    left: 20px;
+}
+
+.uxt-saas .uxt-saas-scene-card:nth-child(4) .uxt-saas-scene-pin {
+    bottom: 100%;
+    left: 20px;
+}
+
+.uxt-saas .uxt-saas-scene-card:nth-child(-n + 2) .uxt-saas-scene-pin {
+    clip-path: inset(20px 0 0);
+}
+
+.uxt-saas .uxt-saas-clients {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    padding: 36px 0;
+}
+
+.uxt-saas .uxt-saas-clients > .uxt-p {
+    flex: 0 0 198px;
+    padding-right: 20px !important;
+    border-right: 1px solid var(--uxt-color-peach);
+}
+
+.uxt-saas .uxt-saas-clients-list {
+    display: flex;
+    flex: 1;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+/* ---------- 2. Stats ---------- */
+.uxt-saas .uxt-saas-stats {
+    padding: 48px;
+    background: linear-gradient(90deg, rgba(169, 251, 255, 0.55), rgba(254, 223, 186, 0.75)), #ffffff;
+}
+
+.uxt-saas .uxt-saas-stats-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    max-width: 1344px;
+    margin: 0 auto !important;
+}
+
+.uxt-saas .uxt-saas-stat {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 200px;
+    padding: 36px 40px;
+    border-radius: 12px;
+    background: #ffffff;
+    color: var(--uxt-color-navy);
+}
+
+.uxt-saas .uxt-saas-stat-row {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+.uxt-saas .uxt-saas-stat-row .uxt-p {
+    position: relative;
+    max-width: 240px;
+}
+
+.uxt-saas .uxt-saas-stat-row .uxt-p::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: -26px;
+    width: 2px;
+    height: 36px;
+    background: linear-gradient(180deg, #a5ecff, #fedfba);
+    transform: translateY(-50%);
+}
+
+/* ---------- 3. The problem ---------- */
+.uxt-saas .uxt-saas-problem {
+    padding: 80px 0;
+}
+
+.uxt-saas .uxt-saas-problem-grid {
+    display: grid;
+    grid-template-columns: 378fr 411fr 411fr;
+    border-bottom: 1px solid rgba(111, 118, 128, 0.45);
+}
+
+.uxt-saas .uxt-saas-problem-item {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 40px 20px 40px 32px;
+    border-top: 1px solid rgba(111, 118, 128, 0.45);
+    border-right: 1px solid rgba(111, 118, 128, 0.45);
+}
+
+.uxt-saas .uxt-saas-problem-item:nth-child(3n + 1) {
+    padding-left: 0;
+}
+
+.uxt-saas .uxt-saas-problem-item:nth-child(3n) {
+    border-right: 0;
+}
+
+.uxt-saas .uxt-saas-problem-item img {
+    width: 100%;
+}
+
+.uxt-saas .uxt-saas-problem-text .uxt-p {
+    margin-top: 6px !important;
+}
+
+/* ---------- 4. Case studies ---------- */
+.uxt-saas .uxt-saas-cases {
+    padding: 80px 0 100px;
+}
+
+.uxt-saas .uxt-saas-cases-list {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+
+.uxt-saas .uxt-saas-case {
+    display: grid;
+    grid-template-columns: 480px minmax(0, 1fr);
+    column-gap: 0;
+    row-gap: 8px;
+    padding: 8px;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.uxt-saas .uxt-saas-case-voro {
+    background: linear-gradient(150.5deg, rgb(158, 122, 255), rgb(77, 31, 150));
+}
+
+.uxt-saas .uxt-saas-case-profit-first {
+    background: linear-gradient(170.3deg, rgb(47, 125, 240) 16.8%, rgb(7, 58, 136));
+}
+
+.uxt-saas .uxt-saas-case-qwary {
+    background: linear-gradient(150.5deg, rgb(71, 95, 244), rgb(17, 32, 128));
+}
+
+.uxt-saas .uxt-saas-case:focus-visible {
+    outline: 2px solid #1678a1;
+    outline-offset: 3px;
+}
+
+.uxt-saas .uxt-saas-case-panel {
+    display: flex;
+    flex-direction: column;
+    gap: 34px;
+    min-height: 500px;
+    padding: 60px 44px;
+    border-radius: 6px;
+    background: var(--uxt-color-navy);
+}
+
+.uxt-saas .uxt-saas-case-client {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.uxt-saas .uxt-saas-case-client .uxt-accent {
+    opacity: 0.95;
+}
+
+.uxt-saas .uxt-saas-case-panel .uxt-button {
+    align-self: flex-end;
+    margin-top: auto;
+}
+
+/* The monitor stands on the numbers strip */
+.uxt-saas .uxt-saas-case-media {
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    margin-bottom: -8px;
+    padding: 34px 27px 0 36px;
+}
+
+.uxt-saas .uxt-saas-case-media img {
+    width: 640px;
+}
+
+.uxt-saas .uxt-saas-case-media .uxt-saas-case-phone {
+    position: absolute;
+    right: 44px;
+    bottom: 3px;
+    width: 182px;
+}
+
+.uxt-saas .uxt-saas-case-stats {
+    position: relative;
+    display: grid;
+    grid-column: 1 / -1;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+    padding: 36px 44px !important;
+    border-radius: 6px;
+    background: #ffffff;
+    text-align: center;
+}
+
+.uxt-saas .uxt-saas-case-stats li {
+    position: relative;
+}
+
+.uxt-saas .uxt-saas-case-stats li + li::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: -14px;
+    width: 1px;
+    height: 48px;
+    background: linear-gradient(180deg, #a5ecff, #fedfba);
+    transform: translateY(-50%);
+}
+
+.uxt-saas .uxt-saas-case-stats .uxt-p {
+    margin-top: 8px !important;
+}
+
+/* ---------- 5. What we offer ---------- */
+.uxt-saas .uxt-saas-services {
+    padding: 100px 0 120px;
+    background: linear-gradient(180deg, #0d1315 0%, var(--uxt-color-navy) 55%, rgb(30, 43, 64) 100%);
+}
+
+.uxt-saas .uxt-saas-services-list {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    margin-bottom: 64px;
+}
+
+.uxt-saas .uxt-saas-service {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 500px;
+    padding: 8px 8px 8px 0;
+    border-radius: 12px;
+    background: #ffffff;
+}
+
+.uxt-saas .uxt-saas-service-content {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    padding: 40px 48px;
+}
+
+.uxt-saas .uxt-saas-service-row {
+    display: grid;
+    grid-template-columns: 190px minmax(0, 1fr);
+    gap: 32px;
+}
+
+.uxt-saas .uxt-saas-service-row + .uxt-saas-service-row {
+    margin-top: 20px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(92, 109, 133, 0.78);
+}
+
+.uxt-saas .uxt-saas-service-tiles {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 32px;
+}
+
+.uxt-saas .uxt-saas-service-tiles li {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    padding: 24px;
+    border-radius: 8px;
+    background: #f2f3f8;
+    color: var(--uxt-color-navy);
+}
+
+.uxt-saas .uxt-saas-service-media {
+    padding-left: 8px;
+}
+
+.uxt-saas .uxt-saas-service-media img {
+    width: 100%;
+    height: 100% !important;
+    min-height: 440px;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+/* "Ready when you are" row (also in section 10) */
+.uxt-saas .uxt-saas-ready {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 32px;
+    padding: 32px 40px;
+    border: 1px solid #ffffff;
+    border-radius: 8px;
+}
+
+.uxt-saas .uxt-saas-ready .uxt-p {
+    margin-top: 4px !important;
+    opacity: 0.9;
+}
+
+.uxt-saas .uxt-saas-ready .uxt-button {
+    flex-shrink: 0;
+}
+
+.uxt-saas .uxt-saas-ready-light {
+    padding: 40px;
+    border: 0;
+    border-top: 1px solid #5c6d85;
+    border-radius: 0;
+    background: rgba(254, 223, 186, 0.28);
+}
+
+/* ---------- 6. Adoption checklist ---------- */
+.uxt-saas .uxt-saas-check {
+    padding: 80px 0 100px;
+    background: linear-gradient(180deg, #ffffff, rgba(165, 236, 255, 0.2));
+}
+
+.uxt-saas .uxt-saas-check .uxt-saas-heading {
+    margin-bottom: 56px;
+}
+
+.uxt-saas .uxt-saas-check-card {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 548px;
+    padding: 8px 8px 8px 0;
+    border: 1px solid rgba(92, 109, 133, 0.2);
+    border-radius: 12px;
+    background: #ffffff;
+    box-shadow: 0 24px 64px rgba(8, 20, 43, 0.07);
+}
+
+.uxt-saas .uxt-saas-check-list {
+    display: flex;
+    flex-direction: column;
+    padding: 0 32px !important;
+}
+
+.uxt-saas .uxt-saas-check-list li {
+    display: flex;
+    flex: 1;
+}
+
+.uxt-saas .uxt-saas-check-list li + li {
+    border-top: 1px solid rgba(92, 109, 133, 0.2);
+}
+
+.uxt-saas .uxt-saas-check-item {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    width: 100%;
+    margin: 0;
+    padding: 20px 0;
+    cursor: pointer;
+}
+
+.uxt-saas .uxt-saas-check-text .uxt-h3-sm,
+.uxt-saas .uxt-saas-check-text .uxt-p {
+    display: block;
+}
+
+.uxt-saas .uxt-saas-check-text .uxt-p {
+    margin-top: 4px !important;
+}
+
+.uxt-saas .uxt-saas-check-box {
+    position: relative;
+    flex-shrink: 0;
+    width: 32px !important;
+    height: 32px !important;
+    margin: 0 !important;
+    border: 1.5px solid rgba(92, 109, 133, 0.45);
+    border-radius: 50%;
+    background: #ffffff;
+    cursor: pointer;
+    appearance: none;
+    -webkit-appearance: none;
+    transition: border-color 0.2s ease;
+}
+
+.uxt-saas .uxt-saas-check-box::before {
+    content: '';
+    position: absolute;
+    top: 9px;
+    left: 8px;
+    display: block;
+    width: 13px;
+    height: 8px;
+    border-bottom: 2px solid var(--uxt-color-heading);
+    border-left: 2px solid var(--uxt-color-heading);
+    opacity: 0;
+    transform: rotate(-45deg);
+    transition: opacity 0.2s ease;
+}
+
+.uxt-saas .uxt-saas-check-box:checked,
+.uxt-saas .uxt-saas-check-item:hover .uxt-saas-check-box {
+    border-color: var(--uxt-color-heading);
+}
+
+.uxt-saas .uxt-saas-check-box:checked::before {
+    opacity: 1;
+}
+
+.uxt-saas .uxt-saas-check-box:focus-visible {
+    outline: 2px solid #1678a1;
+    outline-offset: 3px;
+}
+
+.uxt-saas .uxt-saas-check-panel {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 56px 32px;
+    border-radius: 8px;
+    background: linear-gradient(180deg, var(--uxt-color-navy), rgb(28, 74, 99) 60%, rgb(111, 179, 196));
+}
+
+.uxt-saas .uxt-saas-check-inner {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 428px;
+    max-width: 100%;
+}
+
+.uxt-saas .uxt-saas-check-inner .uxt-p {
+    margin: 10px 0 24px !important;
+}
+
+/* The graphic has 55px of soft shadow under it */
+.uxt-saas .uxt-saas-check-inner img {
+    margin-bottom: -28px !important;
+}
+
+/* ---------- 7. Industries ---------- */
+.uxt-saas .uxt-saas-industries {
+    position: relative;
+    padding: 100px 0 72px;
+}
+
+.uxt-saas .uxt-saas-industries-lines {
+    position: absolute;
+    top: -32px;
+    right: 0;
+    max-width: none !important;
+    transform: scaleX(-1);
+}
+
+.uxt-saas .uxt-saas-industries-row {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.uxt-saas .uxt-saas-industries-title {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    max-width: 440px;
+}
+
+.uxt-saas .uxt-saas-chips {
+    position: relative;
+    flex: 0 0 620px;
+    height: 270px;
+}
+
+.uxt-saas .uxt-saas-chip {
+    position: absolute;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 18px 10px 16px;
+    border-radius: 8px;
+    background: var(--uxt-color-navy);
+    color: #ffffff;
+    box-shadow: 0 12px 28px rgba(10, 27, 51, 0.1);
+    white-space: nowrap;
+}
+
+.uxt-saas .uxt-saas-chip:nth-child(1) {
+    top: -6px;
+    left: 134px;
+}
+
+.uxt-saas .uxt-saas-chip:nth-child(2) {
+    top: -18px;
+    left: 325px;
+}
+
+.uxt-saas .uxt-saas-chip:nth-child(3) {
+    top: -12px;
+    left: 484px;
+}
+
+.uxt-saas .uxt-saas-chip:nth-child(4) {
+    top: 72px;
+    left: 98px;
+}
+
+.uxt-saas .uxt-saas-chip:nth-child(5) {
+    top: 66px;
+    left: 291px;
+}
+
+.uxt-saas .uxt-saas-chip:nth-child(6) {
+    top: 78px;
+    left: 516px;
+}
+
+.uxt-saas .uxt-saas-chip:nth-child(7) {
+    top: 156px;
+    left: 206px;
+}
+
+.uxt-saas .uxt-saas-chip:nth-child(8) {
+    top: 150px;
+    left: 406px;
+}
+
+.uxt-saas .uxt-saas-chip:nth-child(9) {
+    top: 234px;
+    left: 150px;
+}
+
+.uxt-saas .uxt-saas-chip:nth-child(10) {
+    top: 228px;
+    left: 336px;
+}
+
+/* ---------- 8. How a project runs ---------- */
+.uxt-saas .uxt-saas-runs {
+    padding: 100px 0;
+}
+
+.uxt-saas .uxt-saas-runs .uxt-saas-heading {
+    margin-bottom: 44px;
+}
+
+.uxt-saas .uxt-saas-plan-label {
+    font-family: var(--uxt-font-besley) !important;
+    font-weight: 500 !important;
+    font-size: 14px !important;
+    line-height: 1.4 !important;
+    letter-spacing: 0.08em !important;
+    text-transform: uppercase;
+}
+
+.uxt-saas .uxt-saas-plan-total {
+    position: relative;
+    height: 20px;
+    margin: 0 170px 12px 260px !important;
+    padding: 0 !important;
+    border-right: 1px solid var(--uxt-color-border);
+    border-left: 1px solid var(--uxt-color-border);
+    color: var(--uxt-color-body);
+    text-align: center;
+}
+
+.uxt-saas .uxt-saas-plan-total::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    right: 0;
+    left: 0;
+    height: 1px;
+    background: var(--uxt-color-border);
+}
+
+.uxt-saas .uxt-saas-plan-total span {
+    position: relative;
+    padding: 0 14px;
+    background: #ffffff;
+}
+
+.uxt-saas .uxt-saas-plan-head,
+.uxt-saas .uxt-saas-plan-row {
+    display: grid;
+    grid-template-columns: 260px repeat(7, minmax(0, 1fr)) 170px;
+}
+
+.uxt-saas .uxt-saas-plan-head {
+    background: var(--uxt-color-navy);
+    color: #ffffff;
+}
+
+.uxt-saas .uxt-saas-plan-head span {
+    padding: 8px 8px 8px 12px;
+}
+
+.uxt-saas .uxt-saas-plan-head span:first-child {
+    padding-left: 8px;
+}
+
+.uxt-saas .uxt-saas-plan-rows {
+    position: relative;
+    margin: 0 !important;
+    padding: 12px 0 0 !important;
+    border-bottom: 1px solid var(--uxt-color-navy);
+    list-style: none !important;
+}
+
+/* Dashed week lines, and the solid line before "After launch" */
+.uxt-saas .uxt-saas-plan-rows::before {
+    content: '';
+    position: absolute;
+    inset: 0 170px 0 260px;
+    background: repeating-linear-gradient(180deg, rgba(111, 118, 128, 0.4) 0 5px, transparent 5px 10px);
+    -webkit-mask: repeating-linear-gradient(90deg, black 0 1px, transparent 1px calc(100% / 7));
+    mask: repeating-linear-gradient(90deg, black 0 1px, transparent 1px calc(100% / 7));
+}
+
+.uxt-saas .uxt-saas-plan-rows::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 169px;
+    bottom: 0;
+    width: 1px;
+    background: var(--uxt-color-navy);
+}
+
+.uxt-saas .uxt-saas-plan-row {
+    position: relative;
+    min-height: 106px;
+    margin: 0 !important;
+}
+
+.uxt-saas .uxt-saas-plan-row::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 170px;
+    left: 8px;
+    height: 1px;
+    background: repeating-linear-gradient(90deg, rgba(111, 118, 128, 0.4) 0 5px, transparent 5px 10px);
+}
+
+.uxt-saas .uxt-saas-plan-stage {
+    padding: 10px 16px 12px 8px;
+}
+
+.uxt-saas .uxt-saas-plan-stage .uxt-p {
+    margin-top: 2px !important;
+}
+
+.uxt-saas .uxt-saas-plan-bar {
+    position: relative;
+    z-index: 1;
+    align-self: start;
+    margin: 0 !important;
+    padding: 16px !important;
+    border-left: 2px solid var(--uxt-color-navy);
+    background: linear-gradient(90deg, rgba(169, 251, 255, 0.55), rgba(254, 223, 186, 0.75)), #ffffff;
+    font-family: var(--uxt-font-aeonik) !important;
+    font-weight: 400 !important;
+    font-size: 16px !important;
+    line-height: 1.4 !important;
+    color: var(--uxt-color-navy) !important;
+}
+
+.uxt-saas .uxt-saas-plan-audit {
+    grid-column: 2 / 3;
+}
+
+.uxt-saas .uxt-saas-plan-website {
+    grid-column: 3 / 5;
+}
+
+.uxt-saas .uxt-saas-plan-app {
+    grid-column: 5 / 8;
+}
+
+.uxt-saas .uxt-saas-plan-handoff {
+    grid-column: 8 / 9;
+}
+
+.uxt-saas .uxt-saas-plan-proof {
+    grid-column: 9 / 10;
+    align-self: stretch;
+    padding: 16px 12px !important;
+    background: #f2f3f8;
+}
+
+.uxt-saas .uxt-saas-plan-note {
+    margin-top: 44px !important;
+    text-align: center;
+}
+
+/* ---------- 9. Why UXTeam ---------- */
+.uxt-saas .uxt-saas-why {
+    background: rgba(165, 236, 255, 0.2);
+}
+
+.uxt-saas .uxt-saas-why-row {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 760px;
+    gap: 80px;
+    align-items: center;
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 0 80px;
+}
+
+.uxt-saas .uxt-saas-why-text {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.uxt-saas .uxt-saas-why-text .uxt-h2 {
+    margin-top: 24px !important;
+}
+
+.uxt-saas .uxt-saas-why-text .uxt-p {
+    margin: 48px 0 24px !important;
+}
+
+.uxt-saas .uxt-saas-why-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-auto-rows: minmax(260px, auto);
+}
+
+.uxt-saas .uxt-saas-why-grid li {
+    border: 1px solid #a5ecff;
+    border-radius: 8px;
+}
+
+.uxt-saas .uxt-saas-why-item {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 24px;
+    padding: 24px;
+    color: var(--uxt-color-navy);
+}
+
+.uxt-saas .uxt-saas-why-item .uxt-p {
+    margin-top: 6px !important;
+}
+
+.uxt-saas .uxt-saas-why-grid li:nth-child(1),
+.uxt-saas .uxt-saas-why-grid li:nth-child(3),
+.uxt-saas .uxt-saas-why-grid li:nth-child(5),
+.uxt-saas .uxt-saas-why-grid li:nth-child(7),
+.uxt-saas .uxt-saas-why-grid li:nth-child(9) {
+    background: #ffffff;
+}
+
+.uxt-saas .uxt-saas-why-mark {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 13px;
+}
+
+.uxt-saas .uxt-saas-why-mark img {
+    transform: none;
+}
+
+/* The bar under the U of the logo */
+.uxt-saas .uxt-saas-why-mark::after {
+    content: '';
+    width: 53px;
+    height: 10px;
+    background: var(--uxt-color-heading);
+}
+
+/* ---------- 10. Ways to work together ---------- */
+.uxt-saas .uxt-saas-ways {
+    padding: 100px 0 110px;
+}
+
+.uxt-saas .uxt-saas-ways .uxt-saas-heading {
+    margin-bottom: 56px;
+}
+
+.uxt-saas .uxt-saas-ways-box {
+    border: 1px solid #5c6d85;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.uxt-saas .uxt-saas-ways-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.uxt-saas .uxt-saas-ways-list li {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 32px;
+}
+
+.uxt-saas .uxt-saas-ways-list li + li {
+    border-left: 1px solid #5c6d85;
+}
+
+.uxt-saas .uxt-saas-ways-text {
+    padding-top: 16px !important;
+    border-top: 1px solid #5c6d85;
+}
+
+/* ---------- 11. What clients say ---------- */
+.uxt-saas .uxt-saas-quotes {
+    padding: 80px 0;
+    background: linear-gradient(152.9deg, rgba(142, 246, 251, 0.7) -25%, rgba(255, 214, 164, 0.7) 122%), #ffffff;
+}
+
+.uxt-saas .uxt-saas-quotes-card {
+    position: relative;
+    border-radius: 8px;
+    background: #ffffff;
+    overflow: hidden;
+}
+
+.uxt-saas .uxt-saas-quotes-tabs {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    margin-right: 400px;
+}
+
+.uxt-saas .uxt-saas-quotes-tab {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 72px;
+    margin: 0 !important;
+    padding: 0 16px !important;
+    border: 0 !important;
+    border-bottom: 1px solid rgba(111, 118, 128, 0.35) !important;
+    border-radius: 0 !important;
+    background: #ffffff !important;
+    box-shadow: none !important;
+    cursor: pointer;
+}
+
+.uxt-saas .uxt-saas-quotes-tab + .uxt-saas-quotes-tab {
+    border-left: 1px solid rgba(111, 118, 128, 0.35) !important;
+}
+
+.uxt-saas .uxt-saas-quotes-tab::after {
+    content: '';
+    position: absolute;
+    bottom: -1px;
+    left: 0;
+    width: 120px;
+    max-width: 100%;
+    height: 6px;
+    background: var(--uxt-color-navy);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.3s ease;
+}
+
+.uxt-saas .uxt-saas-quotes-tab.is-active::after {
+    transform: scaleX(1);
+}
+
+.uxt-saas .uxt-saas-quotes-tab img {
+    transition: opacity 0.2s ease;
+}
+
+.uxt-saas .uxt-saas-quotes-tab:not(.is-active):hover img {
+    opacity: 0.7;
+}
+
+.uxt-saas .uxt-saas-quotes-tab:focus-visible {
+    outline: 2px solid #1678a1;
+    outline-offset: -4px;
+}
+
+.uxt-saas .uxt-saas-quote {
+    min-height: 481px;
+    margin-right: 400px;
+}
+
+.uxt-saas .uxt-saas-quote[hidden] {
+    display: none;
+}
+
+.uxt-saas .uxt-saas-quote-content {
+    display: flex;
+    flex-direction: column;
+    gap: 43px;
+    min-height: 481px;
+    padding: 48px 40px;
+}
+
+.uxt-saas .uxt-saas-quote-person,
+.uxt-saas .uxt-saas-quote-foot {
+    display: flex;
+    justify-content: space-between;
+    gap: 24px;
+}
+
+.uxt-saas .uxt-saas-quote-person .uxt-accent {
+    text-align: right;
+}
+
+.uxt-saas .uxt-saas-quote-foot {
+    align-items: flex-end;
+    margin-top: auto;
+}
+
+.uxt-saas .uxt-saas-quote-foot .uxt-button {
+    margin-left: auto;
+}
+
+.uxt-saas .uxt-saas-quote-stats {
+    display: flex;
+    gap: 58px;
+}
+
+.uxt-saas .uxt-saas-quote-stats .uxt-p {
+    margin-top: 8px !important;
+}
+
+.uxt-saas .uxt-saas-quote-media {
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 400px;
+    background: linear-gradient(125.9deg, rgb(209, 250, 252), rgb(251, 237, 220));
+}
+
+.uxt-saas .uxt-saas-quote-portrait {
+    align-self: flex-end;
+    width: 100%;
+    height: 510px !important;
+    object-fit: cover;
+    object-position: 66% 100%;
+}
+
+/* ---------- 12. FAQ ---------- */
+.uxt-saas .uxt-faq-item .uxt-h3-sm {
+    text-wrap: pretty;
+}
+
+/* ---------- Responsive: 1280 ---------- */
+@media (max-width: 1280px) {
+    .uxt-saas .uxt-saas-quote-stats .uxt-saas-h3-lg {
+        font-size: 32px !important;
+    }
+
+    .uxt-saas .uxt-saas-quote-stats {
+        gap: 40px;
+    }
+
+    .uxt-saas .uxt-saas-industries-title .uxt-h2 {
+        text-wrap: balance;
+    }
+
+    .uxt-saas .uxt-saas-chips {
+        margin-right: 20px !important;
+    }
+
+    .uxt-saas .uxt-saas-plan-bar {
+        padding: 16px 10px !important;
+        white-space: nowrap;
+    }
+
+    .uxt-saas .uxt-saas-plan-proof {
+        white-space: normal;
+    }
+
+    .uxt-saas .uxt-saas-clients {
+        gap: 24px;
+    }
+
+    .uxt-saas .uxt-saas-clients-list {
+        gap: 8px;
+    }
+
+    .uxt-saas .uxt-saas-clients-list li {
+        flex: 0 1 142px;
+    }
+
+    .uxt-saas .uxt-saas-stats {
+        padding: 40px;
+    }
+
+    .uxt-saas .uxt-saas-stat {
+        padding: 32px 28px;
+    }
+
+    .uxt-saas .uxt-saas-stat-row {
+        gap: 40px;
+    }
+
+    .uxt-saas .uxt-saas-stat-row .uxt-p::before {
+        left: -21px;
+    }
+
+    .uxt-saas .uxt-saas-case {
+        grid-template-columns: 420px minmax(0, 1fr);
+    }
+
+    .uxt-saas .uxt-saas-case-panel {
+        padding: 48px 36px;
+    }
+
+    .uxt-saas .uxt-saas-service {
+        grid-template-columns: minmax(0, 1fr) 420px;
+    }
+
+    .uxt-saas .uxt-saas-service-content {
+        padding: 40px 36px;
+    }
+
+    .uxt-saas .uxt-saas-check-card {
+        grid-template-columns: minmax(0, 1fr) 460px;
+    }
+
+    .uxt-saas .uxt-saas-why-row {
+        grid-template-columns: minmax(0, 1fr) 690px;
+        gap: 40px;
+        padding: 0 40px;
+    }
+
+    .uxt-saas .uxt-saas-why-item {
+        padding: 20px;
+    }
+
+    .uxt-saas .uxt-saas-quotes-tabs,
+    .uxt-saas .uxt-saas-quote {
+        margin-right: 360px;
+    }
+
+    .uxt-saas .uxt-saas-quote-media {
+        width: 360px;
+    }
+}
+
+/* ---------- Responsive: 1024 ---------- */
+@media (max-width: 1024px) {
+    .uxt-saas .uxt-h2,
+    .uxt-saas .uxt-h3 {
+        text-wrap: balance;
+    }
+
+    .uxt-saas .uxt-saas-case-stats .uxt-saas-h3-lg {
+        font-size: 32px !important;
+    }
+
+    .uxt-saas .uxt-saas-heading,
+    .uxt-saas .uxt-saas-check .uxt-saas-heading,
+    .uxt-saas .uxt-saas-ways .uxt-saas-heading {
+        margin-bottom: 48px;
+    }
+
+    /* Hero cards become a 2 x 2 grid over the threads */
+    .uxt-saas .uxt-saas-scene {
+        height: auto;
+        padding: 56px 40px 48px;
+    }
+
+    .uxt-saas .uxt-saas-scene-threads {
+        top: 50%;
+    }
+
+    .uxt-saas .uxt-saas-scene-list {
+        position: relative;
+        left: 0;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+        width: 100%;
+        max-width: 680px;
+        margin: 0 auto !important;
+    }
+
+    .uxt-saas .uxt-saas-scene-card,
+    .uxt-saas .uxt-saas-scene-card:nth-child(n) {
+        position: relative;
+        top: 0;
+        left: 0;
+        width: auto;
+    }
+
+    .uxt-saas .uxt-saas-scene-pin {
+        display: none !important;
+    }
+
+    .uxt-saas .uxt-saas-clients {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .uxt-saas .uxt-saas-clients > .uxt-p {
+        flex: none;
+        padding: 0 !important;
+        border: 0;
+    }
+
+    .uxt-saas .uxt-saas-clients-list {
+        display: grid;
+        grid-template-columns: repeat(3, 142px);
+        justify-content: center;
+        justify-items: center;
+        gap: 12px 40px;
+        width: 100%;
+    }
+
+    .uxt-saas .uxt-saas-stats-list {
+        gap: 12px;
+    }
+
+    .uxt-saas .uxt-saas-stat {
+        justify-content: flex-start;
+        gap: 24px;
+    }
+
+    .uxt-saas .uxt-saas-stat-row {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .uxt-saas .uxt-saas-stat-row .uxt-p::before {
+        display: none;
+    }
+
+    .uxt-saas .uxt-saas-problem-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .uxt-saas .uxt-saas-problem-item:nth-child(n) {
+        padding: 32px 0 32px 24px;
+        border-right: 0;
+    }
+
+    .uxt-saas .uxt-saas-problem-item:nth-child(odd) {
+        padding: 32px 24px 32px 0;
+        border-right: 1px solid rgba(111, 118, 128, 0.45);
+    }
+
+    .uxt-saas .uxt-saas-case {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .uxt-saas .uxt-saas-case-panel {
+        min-height: 0;
+    }
+
+    .uxt-saas .uxt-saas-case-media {
+        padding: 32px 24px 0;
+    }
+
+    .uxt-saas .uxt-saas-service {
+        grid-template-columns: minmax(0, 1fr) 430px;
+    }
+
+    .uxt-saas .uxt-saas-service-row {
+        grid-template-columns: 160px minmax(0, 1fr);
+        gap: 20px;
+    }
+
+    .uxt-saas .uxt-saas-check-card {
+        grid-template-columns: minmax(0, 1fr);
+        padding: 8px;
+    }
+
+    .uxt-saas .uxt-saas-check-list {
+        padding: 0 24px 8px !important;
+    }
+
+    .uxt-saas .uxt-saas-industries-row {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .uxt-saas .uxt-saas-industries-title {
+        align-items: center;
+    }
+
+    .uxt-saas .uxt-saas-chips {
+        display: flex;
+        flex: none;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+        height: auto;
+        max-width: 680px;
+        margin: 0 !important;
+    }
+
+    .uxt-saas .uxt-saas-chip,
+    .uxt-saas .uxt-saas-chip:nth-child(n) {
+        position: relative;
+        top: 0;
+        left: 0;
+    }
+
+    .uxt-saas .uxt-saas-plan-total {
+        margin: 0 130px 12px 220px !important;
+    }
+
+    .uxt-saas .uxt-saas-plan-head,
+    .uxt-saas .uxt-saas-plan-row {
+        grid-template-columns: 220px repeat(7, minmax(0, 1fr)) 130px;
+    }
+
+    .uxt-saas .uxt-saas-plan-rows::before {
+        inset: 0 130px 0 220px;
+    }
+
+    .uxt-saas .uxt-saas-plan-rows::after {
+        right: 129px;
+    }
+
+    .uxt-saas .uxt-saas-plan-row::before {
+        right: 130px;
+    }
+
+    .uxt-saas .uxt-saas-plan-bar {
+        padding: 12px 8px !important;
+        font-size: 14px !important;
+    }
+
+    .uxt-saas .uxt-saas-why-row {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 48px;
+        padding: 80px 40px;
+    }
+
+    .uxt-saas .uxt-saas-why-text .uxt-p {
+        margin: 24px 0 !important;
+    }
+
+    .uxt-saas .uxt-saas-quotes-tabs,
+    .uxt-saas .uxt-saas-quote {
+        margin-right: 0;
+    }
+
+    .uxt-saas .uxt-saas-quote-content {
+        min-height: 0;
+    }
+
+    .uxt-saas .uxt-saas-quote-media {
+        position: relative;
+        width: 100%;
+        height: 420px;
+    }
+
+    .uxt-saas .uxt-saas-quote-portrait {
+        width: auto;
+        height: 92% !important;
+        object-fit: contain;
+    }
+}
+
+/* ---------- Responsive: 999 (tablet type sizes) ---------- */
+@media (max-width: 999px) {
+    .uxt-saas .uxt-saas-h3-lg {
+        font-size: 34px !important;
+    }
+
+    .uxt-saas .uxt-saas-quote-text {
+        font-size: 26px !important;
+    }
+
+    .uxt-saas .uxt-saas-scene {
+        padding: 48px 30px 40px;
+    }
+
+    .uxt-saas .uxt-saas-case-stats {
+        gap: 20px;
+        padding: 32px 20px !important;
+    }
+
+    .uxt-saas .uxt-saas-case-stats .uxt-saas-h3-lg {
+        font-size: 28px !important;
+    }
+
+    /* Graphic on top, text under it */
+    .uxt-saas .uxt-saas-service {
+        grid-template-columns: minmax(0, 1fr);
+        padding: 8px;
+    }
+
+    .uxt-saas .uxt-saas-service-media {
+        grid-row: 1;
+        padding: 0;
+    }
+
+    .uxt-saas .uxt-saas-service-media img {
+        height: auto !important;
+        min-height: 0;
+        aspect-ratio: 3 / 2;
+    }
+
+    .uxt-saas .uxt-saas-service-row {
+        grid-template-columns: 190px minmax(0, 1fr);
+        gap: 32px;
+    }
+
+    .uxt-saas .uxt-saas-plan-total {
+        margin: 0 110px 12px 170px !important;
+    }
+
+    .uxt-saas .uxt-saas-plan-head,
+    .uxt-saas .uxt-saas-plan-row {
+        grid-template-columns: 170px repeat(7, minmax(0, 1fr)) 110px;
+    }
+
+    .uxt-saas .uxt-saas-plan-rows::before {
+        inset: 0 110px 0 170px;
+    }
+
+    .uxt-saas .uxt-saas-plan-rows::after {
+        right: 109px;
+    }
+
+    .uxt-saas .uxt-saas-plan-row::before {
+        right: 110px;
+    }
+
+    .uxt-saas .uxt-saas-ways-list {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .uxt-saas .uxt-saas-ways-list li + li {
+        border-top: 1px solid #5c6d85;
+        border-left: 0;
+    }
+
+    .uxt-saas .uxt-saas-stats {
+        padding: 30px;
+    }
+
+    .uxt-saas .uxt-faq-grid {
+        gap: 48px;
+    }
+}
+
+/* ---------- Responsive: 767 (mobile) ---------- */
+@media (max-width: 767px) {
+    .uxt-saas .uxt-saas-cases .uxt-h2 br {
+        display: none;
+    }
+
+    .uxt-saas .uxt-saas-h3-lg {
+        font-size: 28px !important;
+    }
+
+    .uxt-saas .uxt-saas-h4 {
+        font-size: 20px !important;
+    }
+
+    .uxt-saas .uxt-saas-quote-text {
+        font-size: 22px !important;
+    }
+
+    .uxt-saas .uxt-saas-heading,
+    .uxt-saas .uxt-saas-check .uxt-saas-heading,
+    .uxt-saas .uxt-saas-runs .uxt-saas-heading,
+    .uxt-saas .uxt-saas-ways .uxt-saas-heading {
+        margin-bottom: 36px;
+    }
+
+    .uxt-saas .uxt-saas-problem,
+    .uxt-saas .uxt-saas-cases,
+    .uxt-saas .uxt-saas-services,
+    .uxt-saas .uxt-saas-check,
+    .uxt-saas .uxt-saas-industries,
+    .uxt-saas .uxt-saas-ways,
+    .uxt-saas .uxt-saas-quotes {
+        padding-top: 64px;
+        padding-bottom: 64px;
+    }
+
+    .uxt-saas .uxt-saas-runs {
+        padding: 24px 0 64px;
+    }
+
+    .uxt-saas .uxt-saas-scene {
+        padding: 40px 25px 32px;
+    }
+
+    .uxt-saas .uxt-saas-scene-list {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 12px;
+        max-width: 400px;
+    }
+
+    .uxt-saas .uxt-saas-scene-text {
+        font-size: 18px !important;
+    }
+
+    .uxt-saas .uxt-saas-clients-list {
+        grid-template-columns: repeat(2, 142px);
+        gap: 8px 24px;
+    }
+
+    .uxt-saas .uxt-saas-stats {
+        padding: 25px;
+    }
+
+    .uxt-saas .uxt-saas-stats-list,
+    .uxt-saas .uxt-saas-problem-grid,
+    .uxt-saas .uxt-saas-service-tiles {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .uxt-saas .uxt-saas-stat {
+        min-height: 0;
+        padding: 24px;
+    }
+
+    .uxt-saas .uxt-saas-problem-item:nth-child(n) {
+        padding: 28px 0;
+        border-right: 0;
+    }
+
+    .uxt-saas .uxt-saas-case-panel {
+        gap: 24px;
+        padding: 32px 24px;
+    }
+
+    .uxt-saas .uxt-saas-case-panel .uxt-button {
+        align-self: flex-start;
+    }
+
+    .uxt-saas .uxt-saas-case-media {
+        padding: 24px 12px 0;
+    }
+
+    .uxt-saas .uxt-saas-case-media .uxt-saas-case-phone {
+        right: 16px;
+        width: 26%;
+    }
+
+    .uxt-saas .uxt-saas-case-stats {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 0;
+        padding: 8px 24px !important;
+    }
+
+    .uxt-saas .uxt-saas-case-stats li {
+        padding: 18px 0;
+    }
+
+    .uxt-saas .uxt-saas-case-stats li + li::before {
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 1px;
+        background: linear-gradient(90deg, #a5ecff, #fedfba);
+        transform: none;
+    }
+
+    .uxt-saas .uxt-saas-services-list {
+        margin-bottom: 32px;
+    }
+
+    .uxt-saas .uxt-saas-service-content {
+        gap: 24px;
+        padding: 28px 16px 20px;
+    }
+
+    .uxt-saas .uxt-saas-service-row {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 6px;
+    }
+
+    .uxt-saas .uxt-saas-service-tiles {
+        gap: 12px;
+    }
+
+    .uxt-saas .uxt-saas-service-tiles li {
+        gap: 16px;
+    }
+
+    .uxt-saas .uxt-saas-service-media img {
+        aspect-ratio: 7 / 6;
+    }
+
+    .uxt-saas .uxt-saas-ready {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 24px;
+        padding: 28px 24px;
+    }
+
+    .uxt-saas .uxt-saas-check-list {
+        padding: 0 12px 8px !important;
+    }
+
+    .uxt-saas .uxt-saas-check-item {
+        gap: 16px;
+    }
+
+    .uxt-saas .uxt-saas-check-panel {
+        padding: 36px 20px;
+    }
+
+    .uxt-saas .uxt-saas-check-inner img {
+        margin-bottom: -16px !important;
+    }
+
+    .uxt-saas .uxt-saas-chips {
+        gap: 8px;
+    }
+
+    .uxt-saas .uxt-saas-chip {
+        padding: 8px 14px 8px 12px;
+    }
+
+    /* The plan becomes a list: stage, text, then its weeks */
+    .uxt-saas .uxt-saas-plan-head,
+    .uxt-saas .uxt-saas-plan-rows::before,
+    .uxt-saas .uxt-saas-plan-rows::after {
+        display: none;
+    }
+
+    .uxt-saas .uxt-saas-plan-total {
+        margin: 0 0 8px !important;
+    }
+
+    .uxt-saas .uxt-saas-plan-rows {
+        padding: 0 !important;
+        border-bottom: 0;
+    }
+
+    .uxt-saas .uxt-saas-plan-row {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 12px;
+        min-height: 0;
+        padding: 20px 0;
+    }
+
+    .uxt-saas .uxt-saas-plan-row::before {
+        right: 0;
+        left: 0;
+    }
+
+    .uxt-saas .uxt-saas-plan-stage {
+        padding: 0;
+    }
+
+    .uxt-saas .uxt-saas-plan-stage .uxt-p {
+        font-size: 16px !important;
+    }
+
+    .uxt-saas .uxt-saas-plan-bar {
+        grid-column: 1;
+        padding: 10px 14px !important;
+    }
+
+    .uxt-saas .uxt-saas-plan-note {
+        margin-top: 24px !important;
+        text-align: left;
+    }
+
+    .uxt-saas .uxt-saas-why-row {
+        gap: 36px;
+        padding: 64px 25px;
+    }
+
+    .uxt-saas .uxt-saas-why-grid {
+        grid-template-columns: minmax(0, 1fr);
+        grid-auto-rows: auto;
+        gap: 8px;
+    }
+
+    .uxt-saas .uxt-saas-why-grid .uxt-saas-why-blank,
+    .uxt-saas .uxt-saas-why-grid .uxt-saas-why-mark {
+        display: none;
+    }
+
+    .uxt-saas .uxt-saas-why-grid .uxt-saas-why-item {
+        gap: 20px;
+        background: #ffffff;
+    }
+
+    .uxt-saas .uxt-saas-why-item .uxt-p {
+        font-size: 16px !important;
+    }
+
+    .uxt-saas .uxt-saas-ways-list li {
+        padding: 28px 24px;
+    }
+
+    .uxt-saas .uxt-saas-quotes-tab {
+        height: 60px;
+        padding: 0 10px !important;
+    }
+
+    .uxt-saas .uxt-saas-quotes-tab::after {
+        width: 100%;
+        height: 4px;
+    }
+
+    .uxt-saas .uxt-saas-quote-content {
+        gap: 28px;
+        padding: 32px 20px;
+    }
+
+    .uxt-saas .uxt-saas-quote-person {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .uxt-saas .uxt-saas-quote-person .uxt-accent {
+        text-align: left;
+    }
+
+    .uxt-saas .uxt-saas-quote-foot {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .uxt-saas .uxt-saas-quote-foot .uxt-button {
+        margin-left: 0;
+    }
+
+    .uxt-saas .uxt-saas-quote-stats {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .uxt-saas .uxt-saas-quote-media {
+        height: 340px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .uxt-saas .uxt-saas-check-box,
+    .uxt-saas .uxt-saas-check-box::before,
+    .uxt-saas .uxt-saas-quotes-tab::after,
+    .uxt-saas .uxt-saas-quotes-tab img {
+        transition: none;
+    }
+}

@@ -1,0 +1,812 @@
+<!-- ============================================================
+     UXTEAM: B2B SAAS INDUSTRY PAGE  (Figma "Industry - B2B SaaS" 4156:4308)
+     Paste into one Salient "Raw HTML" element (page body only).
+     Header, "Book a Discovery Call" and footer come from the global
+     sections, so they are not in this file.
+     CSS: uxteam-site.css (PART B text styles and buttons, PART C and H FAQ)
+     + PART W (src/css/parts/part-w-saas.css).
+     Images to upload to /wp-content/uploads/2026/12/: every file in
+     assets/images/industry-b2b-saas/ of the design system repo, same names.
+     Script: the last block switches the client tabs in section 11.
+     The FAQ uses the site's own global script.
+     ============================================================ -->
+<div class="uxt-home uxt-saas">
+
+  <!-- ================= 1. HERO ================= -->
+  <div class="uxt-full uxt-section uxt-saas-hero">
+    <div class="uxt-container">
+      <div class="uxt-saas-hero-content">
+        <p class="uxt-subheading underline-sky-blue uxt-white">SaaS</p>
+        <h1 class="uxt-h1 uxt-white">UX design for<br> SaaS products</h1>
+        <p class="uxt-p uxt-saas-hero-intro">We help B2B SaaS and AI companies make complex products easier to buy, learn, and use. One team for UX audits, product design, website design, and AI interfaces.</p>
+        <a href="#book-call" class="uxt-button uxt-button-primary uxt-button-dark">
+  <span class="uxt-button-label">Let's Talk</span>
+  <span class="uxt-button-circle">
+    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </span>
+</a>
+      </div>
+    </div>
+
+    <div class="uxt-saas-scene">
+      <img src="/wp-content/uploads/2026/12/saas-hero-threads.svg" alt="" width="1456" height="781" class="uxt-saas-scene-threads" decoding="async">
+      <ul class="uxt-saas-scene-list">
+        <li class="uxt-saas-scene-card">
+          <img src="/wp-content/uploads/2026/12/saas-hero-warning.svg" alt="" width="32" height="32" class="uxt-saas-scene-icon" decoding="async">
+          <p class="uxt-saas-scene-text">New customers struggle to get set up.</p>
+          <img src="/wp-content/uploads/2026/12/saas-hero-pin-1.svg" alt="" width="20" height="114" class="uxt-saas-scene-pin" decoding="async">
+        </li>
+        <li class="uxt-saas-scene-card">
+          <img src="/wp-content/uploads/2026/12/saas-hero-warning.svg" alt="" width="32" height="32" class="uxt-saas-scene-icon" decoding="async">
+          <p class="uxt-saas-scene-text">Usage drops a few months after signing up.</p>
+          <img src="/wp-content/uploads/2026/12/saas-hero-pin-2.svg" alt="" width="20" height="64" class="uxt-saas-scene-pin" decoding="async">
+        </li>
+        <li class="uxt-saas-scene-card">
+          <img src="/wp-content/uploads/2026/12/saas-hero-warning.svg" alt="" width="32" height="32" class="uxt-saas-scene-icon" decoding="async">
+          <p class="uxt-saas-scene-text">Lots of visitors, but few book a demo.</p>
+          <img src="/wp-content/uploads/2026/12/saas-hero-pin-3.svg" alt="" width="20" height="100" class="uxt-saas-scene-pin" decoding="async">
+        </li>
+        <li class="uxt-saas-scene-card">
+          <img src="/wp-content/uploads/2026/12/saas-hero-warning.svg" alt="" width="32" height="32" class="uxt-saas-scene-icon" decoding="async">
+          <p class="uxt-saas-scene-text">Trial users sign up, then go quiet.</p>
+          <img src="/wp-content/uploads/2026/12/saas-hero-pin-4.svg" alt="" width="20" height="65" class="uxt-saas-scene-pin" decoding="async">
+        </li>
+      </ul>
+    </div>
+
+    <div class="uxt-container">
+      <div class="uxt-saas-clients">
+        <p class="uxt-p uxt-p-xs uxt-white">Trusted by B2B companies worldwide</p>
+        <ul class="uxt-saas-clients-list">
+          <li><img src="/wp-content/uploads/2026/12/saas-logo-qwary-white.svg" alt="Qwary" width="142" height="54" decoding="async"></li>
+          <li><img src="/wp-content/uploads/2026/12/saas-logo-voro-white.svg" alt="VORO" width="142" height="54" decoding="async"></li>
+          <li><img src="/wp-content/uploads/2026/12/saas-logo-profit-first-white.webp" alt="Profit First App" width="128" height="26" decoding="async"></li>
+          <li><img src="/wp-content/uploads/2026/12/saas-logo-agentselect-white.svg" alt="AgentSelect" width="142" height="54" decoding="async"></li>
+          <li><img src="/wp-content/uploads/2026/12/saas-logo-highmatch-white.svg" alt="HighMatch" width="142" height="54" decoding="async"></li>
+          <li><img src="/wp-content/uploads/2026/12/saas-logo-elision-white.svg" alt="Elision" width="142" height="54" decoding="async"></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= 2. STATS ================= -->
+  <div class="uxt-full uxt-saas-stats">
+    <ul class="uxt-saas-stats-list">
+      <li class="uxt-saas-stat">
+        <svg width="32" height="32" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M34,64a6,6,0,0,1,6-6H216a6,6,0,0,1,0,12H40A6,6,0,0,1,34,64Zm6,70h72a6,6,0,0,0,0-12H40a6,6,0,0,0,0,12Zm88,52H40a6,6,0,0,0,0,12h88a6,6,0,0,0,0-12Zm108.24,10.24a6,6,0,0,1-8.48,0l-21.49-21.48a38.06,38.06,0,1,1,8.49-8.49l21.48,21.49A6,6,0,0,1,236.24,196.24ZM184,170a26,26,0,1,0-26-26A26,26,0,0,0,184,170Z"/></svg>
+        <div class="uxt-saas-stat-row">
+          <p class="uxt-h2 uxt-saas-navy">20+</p>
+          <p class="uxt-p uxt-p-sm">SaaS platforms audited for UX and growth</p>
+        </div>
+      </li>
+      <li class="uxt-saas-stat">
+        <img src="/wp-content/uploads/2026/12/saas-stat-products.svg" alt="" width="32" height="32" loading="lazy" decoding="async">
+        <div class="uxt-saas-stat-row">
+          <p class="uxt-h2 uxt-saas-navy">35+</p>
+          <p class="uxt-p uxt-p-sm">SaaS and AI products designed by our team</p>
+        </div>
+      </li>
+      <li class="uxt-saas-stat">
+        <svg width="32" height="32" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M205.65,74.08A109.26,109.26,0,0,0,128,42h-.39C67.17,42.21,18,92.06,18,153.13V176a14,14,0,0,0,14,14H224a14,14,0,0,0,14-14V152A109.3,109.3,0,0,0,205.65,74.08ZM226,176a2,2,0,0,1-2,2H115.78l57.07-78.47a6,6,0,0,0-9.7-7.06L100.94,178H32a2,2,0,0,1-2-2V153.13A102.36,102.36,0,0,1,30.62,142H56a6,6,0,0,0,0-12H32.71C42.6,88.4,78.53,56.86,122,54.19V80a6,6,0,0,0,12,0V54.19A98.05,98.05,0,0,1,223.53,130H200a6,6,0,0,0,0,12h25.5c.33,3.3.5,6.64.5,10Z"/></svg>
+        <div class="uxt-saas-stat-row">
+          <p class="uxt-h2 uxt-saas-navy">~33%</p>
+          <p class="uxt-p uxt-p-sm">Average increase in user activation</p>
+        </div>
+      </li>
+    </ul>
+  </div>
+
+  <!-- ================= 3. THE PROBLEM ================= -->
+  <div class="uxt-full uxt-section uxt-saas-problem">
+    <div class="uxt-container">
+      <div class="uxt-heading uxt-saas-heading">
+        <p class="uxt-subheading underline-sky-blue">The problem</p>
+        <h2 class="uxt-h2 uxt-saas-navy">Where SaaS and AI products lose users</h2>
+        <p class="uxt-p uxt-saas-soft">In B2B SaaS, the product is the demo, the onboarding, and the renewal. When the experience gets in the way, it shows up in your numbers.</p>
+      </div>
+      <ul class="uxt-saas-problem-grid">
+        <li class="uxt-saas-problem-item">
+          <img src="/wp-content/uploads/2026/12/saas-problem-trials.svg" alt="A funnel from sign up to look around to see value, marked: most leave here" width="358" height="156" loading="lazy" decoding="async">
+          <div class="uxt-saas-problem-text">
+            <h3 class="uxt-h3-sm">Trials that don't convert</h3>
+            <p class="uxt-p uxt-p-sm">Users sign up, look around, and leave before they reach the moment that shows them the value.</p>
+          </div>
+        </li>
+        <li class="uxt-saas-problem-item">
+          <img src="/wp-content/uploads/2026/12/saas-problem-onboarding.svg" alt="A workspace setup list stuck on the connect data step" width="358" height="156" loading="lazy" decoding="async">
+          <div class="uxt-saas-problem-text">
+            <h3 class="uxt-h3-sm">Onboarding that stalls</h3>
+            <p class="uxt-p uxt-p-sm">Setup takes too long, activation drops, and support tickets climb.</p>
+          </div>
+        </li>
+        <li class="uxt-saas-problem-item">
+          <img src="/wp-content/uploads/2026/12/saas-problem-bloat.svg" alt="A crowded toolbar with 14 more options and the question: which one do I need?" width="358" height="156" loading="lazy" decoding="async">
+          <div class="uxt-saas-problem-text">
+            <h3 class="uxt-h3-sm">Feature bloat</h3>
+            <p class="uxt-p uxt-p-sm">Every release adds options, and the product gets harder to use with each one.</p>
+          </div>
+        </li>
+        <li class="uxt-saas-problem-item">
+          <img src="/wp-content/uploads/2026/12/saas-problem-dashboards.svg" alt="A weekly usage chart marked: no next step" width="358" height="156" loading="lazy" decoding="async">
+          <div class="uxt-saas-problem-text">
+            <h3 class="uxt-h3-sm">Dashboards nobody acts on</h3>
+            <p class="uxt-p uxt-p-sm">The data is there, but users can't find what they need or decide what to do next.</p>
+          </div>
+        </li>
+        <li class="uxt-saas-problem-item">
+          <img src="/wp-content/uploads/2026/12/saas-problem-ai.svg" alt="An AI assistant says it updated 214 records, and the user asks: what changed?" width="358" height="156" loading="lazy" decoding="async">
+          <div class="uxt-saas-problem-text">
+            <h3 class="uxt-h3-sm">AI features users don't trust</h3>
+            <p class="uxt-p uxt-p-sm">If people can't see what the AI did or why, they ignore it or work around it.</p>
+          </div>
+        </li>
+        <li class="uxt-saas-problem-item">
+          <img src="/wp-content/uploads/2026/12/saas-problem-website.svg" alt="A web page marked: shows last year's product" width="358" height="156" loading="lazy" decoding="async">
+          <div class="uxt-saas-problem-text">
+            <h3 class="uxt-h3-sm">A website that undersells the product</h3>
+            <p class="uxt-p uxt-p-sm">The product has grown, but the site still explains the version from two years ago.</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- ================= 4. CASE STUDIES ================= -->
+  <div class="uxt-full uxt-section uxt-saas-cases">
+    <div class="uxt-container">
+      <div class="uxt-heading uxt-saas-heading">
+        <p class="uxt-subheading underline-sky-blue">Case studies</p>
+        <h2 class="uxt-h2 uxt-saas-navy">Before and after:<br> results for SaaS and AI teams</h2>
+        <p class="uxt-p uxt-saas-soft">Recent SaaS and AI projects, and what changed after launch.</p>
+      </div>
+      <div class="uxt-saas-cases-list">
+        <a href="#" class="uxt-saas-case uxt-saas-case-voro uxt-button-trigger">
+          <div class="uxt-saas-case-panel">
+            <div class="uxt-saas-case-client">
+              <img src="/wp-content/uploads/2026/12/saas-case-logo-voro.svg" alt="VORO" width="100" height="25" loading="lazy" decoding="async">
+              <p class="uxt-accent uxt-saas-accent-sm uxt-white">PropTech · Brokerage platform</p>
+            </div>
+            <h3 class="uxt-h3 uxt-white">We designed the website and agent tools for a New York cloud brokerage built for independent agents.</h3>
+            <span class="uxt-button uxt-button-secondary uxt-button-dark" aria-hidden="true">
+  <span class="uxt-button-label">Read Case</span>
+  <span class="uxt-button-circle">
+    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </span>
+</span>
+          </div>
+          <div class="uxt-saas-case-media">
+            <img src="/wp-content/uploads/2026/12/saas-case-voro.webp" alt="The VORO website on a desktop screen" width="640" height="475" loading="lazy" decoding="async">
+          </div>
+          <ul class="uxt-saas-case-stats">
+            <li>
+              <p class="uxt-h3 uxt-saas-h3-lg uxt-saas-navy">4.0% → 5.4%</p>
+              <p class="uxt-p uxt-p-xs">Agent sign-ups</p>
+            </li>
+            <li>
+              <p class="uxt-h3 uxt-saas-h3-lg uxt-saas-navy">21% → 30.7%</p>
+              <p class="uxt-p uxt-p-xs">Onboarding completion</p>
+            </li>
+            <li>
+              <p class="uxt-h3 uxt-saas-h3-lg uxt-saas-navy">+9 → 4 days</p>
+              <p class="uxt-p uxt-p-xs">Time to first listing</p>
+            </li>
+          </ul>
+        </a>
+        <a href="#" class="uxt-saas-case uxt-saas-case-profit-first uxt-button-trigger">
+          <div class="uxt-saas-case-panel">
+            <div class="uxt-saas-case-client">
+              <img src="/wp-content/uploads/2026/12/saas-case-logo-profit-first.webp" alt="Profit First App" width="157" height="32" loading="lazy" decoding="async">
+              <p class="uxt-accent uxt-saas-accent-sm uxt-white">FinTech · Profit allocation app</p>
+            </div>
+            <h3 class="uxt-h3 uxt-white">We designed the website, web app and mobile app for a fintech tool that splits every dollar into profit, pay, and tax.</h3>
+            <span class="uxt-button uxt-button-secondary uxt-button-dark" aria-hidden="true">
+  <span class="uxt-button-label">Read Case</span>
+  <span class="uxt-button-circle">
+    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </span>
+</span>
+          </div>
+          <div class="uxt-saas-case-media">
+            <img src="/wp-content/uploads/2026/12/saas-case-profit-first.webp" alt="The Profit First website on a desktop screen" width="640" height="475" loading="lazy" decoding="async">
+            <img src="/wp-content/uploads/2026/12/saas-case-profit-first-phone.webp" alt="The Profit First mobile app" width="182" height="345" class="uxt-saas-case-phone" loading="lazy" decoding="async">
+          </div>
+          <ul class="uxt-saas-case-stats">
+            <li>
+              <p class="uxt-h3 uxt-saas-h3-lg uxt-saas-navy">38.2% → 43.6%</p>
+              <p class="uxt-p uxt-p-xs">Website visitors who engage</p>
+            </li>
+            <li>
+              <p class="uxt-h3 uxt-saas-h3-lg uxt-saas-navy">21 → 6 min</p>
+              <p class="uxt-p uxt-p-xs">Median time through setup</p>
+            </li>
+            <li>
+              <p class="uxt-h3 uxt-saas-h3-lg uxt-saas-navy">30 → 64</p>
+              <p class="uxt-p uxt-p-xs">Users reaching register page, per month</p>
+            </li>
+          </ul>
+        </a>
+        <a href="#" class="uxt-saas-case uxt-saas-case-qwary uxt-button-trigger">
+          <div class="uxt-saas-case-panel">
+            <div class="uxt-saas-case-client">
+              <img src="/wp-content/uploads/2026/12/saas-case-logo-qwary.svg" alt="Qwary" width="95" height="31" loading="lazy" decoding="async">
+              <p class="uxt-accent uxt-saas-accent-sm uxt-white">AI SaaS · Experience management</p>
+            </div>
+            <h3 class="uxt-h3 uxt-white">We designed Qwary's AI experience platform and a website that showcases its services and tools.</h3>
+            <span class="uxt-button uxt-button-secondary uxt-button-dark" aria-hidden="true">
+  <span class="uxt-button-label">Read Case</span>
+  <span class="uxt-button-circle">
+    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </span>
+</span>
+          </div>
+          <div class="uxt-saas-case-media">
+            <img src="/wp-content/uploads/2026/12/saas-case-qwary.webp" alt="The Qwary website on a desktop screen" width="640" height="475" loading="lazy" decoding="async">
+          </div>
+          <ul class="uxt-saas-case-stats">
+            <li>
+              <p class="uxt-h3 uxt-saas-h3-lg uxt-saas-navy">2.1% → 3.4%</p>
+              <p class="uxt-p uxt-p-xs">Demo requests from site visitors</p>
+            </li>
+            <li>
+              <p class="uxt-h3 uxt-saas-h3-lg uxt-saas-navy">34% → 52%</p>
+              <p class="uxt-p uxt-p-xs">Users adopting new features</p>
+            </li>
+            <li>
+              <p class="uxt-h3 uxt-saas-h3-lg uxt-saas-navy">22% → 35%</p>
+              <p class="uxt-p uxt-p-xs">Weekly active accounts</p>
+            </li>
+          </ul>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= 5. WHAT WE OFFER ================= -->
+  <div class="uxt-full uxt-section uxt-saas-services">
+    <div class="uxt-container">
+      <div class="uxt-heading uxt-saas-heading">
+        <p class="uxt-subheading underline-sky-blue uxt-white">What we offer</p>
+        <h2 class="uxt-h2 uxt-white">What we design for SaaS and AI companies</h2>
+        <p class="uxt-p uxt-saas-soft uxt-white">One team designs your product, your website, and your AI features, so they look and work the same way.</p>
+      </div>
+      <div class="uxt-saas-services-list">
+        <div class="uxt-saas-service">
+          <div class="uxt-saas-service-content">
+            <h3 class="uxt-h3 uxt-saas-h3-lg">Not sure what's wrong?</h3>
+            <ul>
+              <li class="uxt-saas-service-row">
+                <h4 class="uxt-h3-sm uxt-saas-h4">UX audit for SaaS</h4>
+                <p class="uxt-p uxt-p-xs uxt-saas-soft">Find where trials, onboarding, and key workflows lose users, then fix them in the right order.</p>
+              </li>
+            </ul>
+            <ul class="uxt-saas-service-tiles">
+              <li>
+                <svg width="32" height="32" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M222,128a6,6,0,0,1-6,6H128a6,6,0,0,1,0-12h88A6,6,0,0,1,222,128ZM128,70h88a6,6,0,0,0,0-12H128a6,6,0,0,0,0,12Zm88,116H128a6,6,0,0,0,0,12h88a6,6,0,0,0,0-12ZM83.76,43.76,56,71.51,44.24,59.76a6,6,0,0,0-8.48,8.48l16,16a6,6,0,0,0,8.48,0l32-32a6,6,0,0,0-8.48-8.48Zm0,64L56,135.51,44.24,123.76a6,6,0,1,0-8.48,8.48l16,16a6,6,0,0,0,8.48,0l32-32a6,6,0,0,0-8.48-8.48Zm0,64L56,199.51,44.24,187.76a6,6,0,0,0-8.48,8.48l16,16a6,6,0,0,0,8.48,0l32-32a6,6,0,0,0-8.48-8.48Z"/></svg>
+                <p class="uxt-p uxt-p-xs">Get a prioritized plan tied to activation, conversion, and retention.</p>
+              </li>
+              <li>
+                <svg width="32" height="32" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M128,42a94,94,0,1,0,94,94A94.11,94.11,0,0,0,128,42Zm0,176a82,82,0,1,1,82-82A82.1,82.1,0,0,1,128,218ZM172.24,91.76a6,6,0,0,1,0,8.48l-40,40a6,6,0,1,1-8.48-8.48l40-40A6,6,0,0,1,172.24,91.76ZM98,16a6,6,0,0,1,6-6h48a6,6,0,0,1,0,12H104A6,6,0,0,1,98,16Z"/></svg>
+                <p class="uxt-p uxt-p-xs">Takes about 3 days, once we have analytics access.</p>
+              </li>
+            </ul>
+          </div>
+          <div class="uxt-saas-service-media">
+            <img src="/wp-content/uploads/2026/12/saas-scene-audit.svg" alt="A product screen under review with one issue marked: fix this first" width="492" height="440" loading="lazy" decoding="async">
+          </div>
+        </div>
+        <div class="uxt-saas-service">
+          <div class="uxt-saas-service-content">
+            <h3 class="uxt-h3 uxt-saas-h3-lg">Ready to build?</h3>
+            <ul>
+              <li class="uxt-saas-service-row">
+                <h4 class="uxt-h3-sm uxt-saas-h4">Product and app design</h4>
+                <p class="uxt-p uxt-p-xs uxt-saas-soft">Onboarding, dashboards, workflows, settings, and admin areas.</p>
+              </li>
+              <li class="uxt-saas-service-row">
+                <h4 class="uxt-h3-sm uxt-saas-h4">AI product and interface design</h4>
+                <p class="uxt-p uxt-p-xs uxt-saas-soft">Copilots, agents, and assistants that are clear and easy to steer.</p>
+              </li>
+              <li class="uxt-saas-service-row">
+                <h4 class="uxt-h3-sm uxt-saas-h4">SaaS website design</h4>
+                <p class="uxt-p uxt-p-xs uxt-saas-soft">Marketing, product, and pricing pages that turn visits into demos and trials.</p>
+              </li>
+            </ul>
+          </div>
+          <div class="uxt-saas-service-media">
+            <img src="/wp-content/uploads/2026/12/saas-scene-build.svg" alt="A product dashboard with an AI assistant panel" width="492" height="440" loading="lazy" decoding="async">
+          </div>
+        </div>
+        <div class="uxt-saas-service">
+          <div class="uxt-saas-service-content">
+            <h3 class="uxt-h3 uxt-saas-h3-lg">Want it to perform and scale?</h3>
+            <ul>
+              <li class="uxt-saas-service-row">
+                <h4 class="uxt-h3-sm uxt-saas-h4">Design systems</h4>
+                <p class="uxt-p uxt-p-xs uxt-saas-soft">Component libraries and tokens that help your engineers ship faster.</p>
+              </li>
+              <li class="uxt-saas-service-row">
+                <h4 class="uxt-h3-sm uxt-saas-h4">Conversion optimization</h4>
+                <p class="uxt-p uxt-p-xs uxt-saas-soft">Signup, trial to paid, and pricing page improvements, measured against real metrics.</p>
+              </li>
+            </ul>
+          </div>
+          <div class="uxt-saas-service-media">
+            <img src="/wp-content/uploads/2026/12/saas-scene-scale.svg" alt="Design system tiles: button, colors, charts, field, and type" width="492" height="440" loading="lazy" decoding="async">
+          </div>
+        </div>
+      </div>
+      <div class="uxt-saas-ready">
+        <div>
+          <h3 class="uxt-h3-sm uxt-saas-h4 uxt-white">Ready when you are</h3>
+          <p class="uxt-p uxt-p-xs uxt-white">Share where your product stands, and we'll map the first step with you on one call.</p>
+        </div>
+        <a href="#book-call" class="uxt-button uxt-button-primary uxt-button-dark">
+  <span class="uxt-button-label">Let's Talk</span>
+  <span class="uxt-button-circle">
+    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </span>
+</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= 6. ADOPTION CHECKLIST ================= -->
+  <div class="uxt-full uxt-section uxt-saas-check">
+    <div class="uxt-container">
+      <div class="uxt-heading uxt-saas-heading">
+        <p class="uxt-subheading underline-sky-blue">Adoption checklist</p>
+        <h2 class="uxt-h2 uxt-saas-navy">What makes a SaaS product easy to adopt?</h2>
+        <p class="uxt-p uxt-saas-soft">Six things we check on every SaaS product. Check off the ones yours already does.</p>
+      </div>
+      <div class="uxt-saas-check-card">
+        <ul class="uxt-saas-check-list">
+          <li>
+            <label class="uxt-saas-check-item">
+              <input type="checkbox" class="uxt-saas-check-box">
+              <span class="uxt-saas-check-text">
+                <span class="uxt-h3-sm uxt-saas-h4">The value is clear in one scroll</span>
+                <span class="uxt-p uxt-p-xs uxt-saas-soft">A first time visitor can tell what it does, who it's for, and why it matters.</span>
+              </span>
+            </label>
+          </li>
+          <li>
+            <label class="uxt-saas-check-item">
+              <input type="checkbox" class="uxt-saas-check-box" checked>
+              <span class="uxt-saas-check-text">
+                <span class="uxt-h3-sm uxt-saas-h4">Signup asks only for what it needs</span>
+                <span class="uxt-p uxt-p-xs uxt-saas-soft">No extra fields, no surprises, and a clear next step.</span>
+              </span>
+            </label>
+          </li>
+          <li>
+            <label class="uxt-saas-check-item">
+              <input type="checkbox" class="uxt-saas-check-box" checked>
+              <span class="uxt-saas-check-text">
+                <span class="uxt-h3-sm uxt-saas-h4">Users reach real value in their first session</span>
+                <span class="uxt-p uxt-p-xs uxt-saas-soft">Onboarding gets users to a first result in the product.</span>
+              </span>
+            </label>
+          </li>
+          <li>
+            <label class="uxt-saas-check-item">
+              <input type="checkbox" class="uxt-saas-check-box" checked>
+              <span class="uxt-saas-check-text">
+                <span class="uxt-h3-sm uxt-saas-h4">Dashboards point to the next action</span>
+                <span class="uxt-p uxt-p-xs uxt-saas-soft">Users know what changed and what to do about it.</span>
+              </span>
+            </label>
+          </li>
+          <li>
+            <label class="uxt-saas-check-item">
+              <input type="checkbox" class="uxt-saas-check-box">
+              <span class="uxt-saas-check-text">
+                <span class="uxt-h3-sm uxt-saas-h4">AI features show their work</span>
+                <span class="uxt-p uxt-p-xs uxt-saas-soft">Users can see what the AI did, check it, and correct it.</span>
+              </span>
+            </label>
+          </li>
+          <li>
+            <label class="uxt-saas-check-item">
+              <input type="checkbox" class="uxt-saas-check-box" checked>
+              <span class="uxt-saas-check-text">
+                <span class="uxt-h3-sm uxt-saas-h4">The website matches the product</span>
+                <span class="uxt-p uxt-p-xs uxt-saas-soft">Pricing, features, and security answers are current and easy to find.</span>
+              </span>
+            </label>
+          </li>
+        </ul>
+        <div class="uxt-saas-check-panel">
+          <div class="uxt-saas-check-inner">
+            <h3 class="uxt-h3 uxt-white">Find what's stopping users from adopting.</h3>
+            <p class="uxt-p uxt-white uxt-saas-soft">Start with a UX audit</p>
+            <img src="/wp-content/uploads/2026/12/saas-audit-issues.svg" alt="A product screen with three issues found: long sign-up form (fix first), unclear pricing, no clear next step" width="428" height="355" loading="lazy" decoding="async">
+            <a href="#book-call" class="uxt-button uxt-button-primary uxt-button-dark">
+  <span class="uxt-button-label">Let's Talk</span>
+  <span class="uxt-button-circle">
+    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </span>
+</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= 7. INDUSTRIES ================= -->
+  <div class="uxt-full uxt-section uxt-saas-industries">
+    <img src="/wp-content/uploads/2026/12/saas-industries-lines.svg" alt="" width="770" height="462" class="uxt-saas-industries-lines" loading="lazy" decoding="async">
+    <div class="uxt-container">
+      <div class="uxt-saas-industries-row">
+        <div class="uxt-saas-industries-title">
+          <p class="uxt-subheading underline-sky-blue">Industries</p>
+          <h2 class="uxt-h2 uxt-saas-navy">Industries we can design SaaS for</h2>
+        </div>
+        <ul class="uxt-saas-chips">
+          <li class="uxt-saas-chip"><svg width="20" height="20" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M72,142H32a6,6,0,0,1,0-12H68.79L83,108.67a6,6,0,0,1,10,0l27,40.51,11-16.51a6,6,0,0,1,5-2.67h24a6,6,0,0,1,0,12H139.21L125,163.33a6,6,0,0,1-10,0L88,122.82,77,139.33A6,6,0,0,1,72,142ZM178,42c-21,0-39.26,9.47-50,25.34C117.26,51.47,99,42,78,42a60.07,60.07,0,0,0-60,60q0,1.09,0,2.19a6,6,0,0,0,12-.38c0-.6,0-1.21,0-1.81A48.05,48.05,0,0,1,78,54c20.28,0,37.31,10.83,44.45,28.27a6,6,0,0,0,11.1,0C140.69,64.83,157.72,54,178,54a48.05,48.05,0,0,1,48,48c0,55.73-81.61,105.65-98,115.11-9.84-5.66-43.09-25.82-68.16-53.16a6,6,0,1,0-8.84,8.1c30.94,33.77,72.41,56.29,74.16,57.23a6,6,0,0,0,5.68,0,334.68,334.68,0,0,0,53.06-37C219.8,161.59,238,131.2,238,102A60.07,60.07,0,0,0,178,42Z"/></svg><span class="uxt-label uxt-white">Healthcare</span></li>
+          <li class="uxt-saas-chip"><svg width="20" height="20" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M24,102H50v68H32a6,6,0,0,0,0,12H224a6,6,0,0,0,0-12H206V102h26a6,6,0,0,0,3.14-11.11l-104-64a6,6,0,0,0-6.28,0l-104,64A6,6,0,0,0,24,102Zm38,0H98v68H62Zm84,0v68H110V102Zm48,68H158V102h36ZM128,39l82.8,51H45.2ZM246,208a6,6,0,0,1-6,6H16a6,6,0,0,1,0-12H240A6,6,0,0,1,246,208Z"/></svg><span class="uxt-label uxt-white">FinTech</span></li>
+          <li class="uxt-saas-chip"><svg width="20" height="20" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M208,42H48A14,14,0,0,0,34,56v56c0,51.94,25.12,83.4,46.2,100.64,22.73,18.6,45.27,24.89,46.22,25.15a6,6,0,0,0,3.16,0c.95-.26,23.49-6.55,46.22-25.15C196.88,195.4,222,163.94,222,112V56A14,14,0,0,0,208,42Zm2,70c0,37.76-13.94,68.39-41.44,91.06A131.17,131.17,0,0,1,128,225.72a130.94,130.94,0,0,1-40.56-22.66C59.94,180.39,46,149.76,46,112V56a2,2,0,0,1,2-2H208a2,2,0,0,1,2,2Z"/></svg><span class="uxt-label uxt-white">Insurance</span></li>
+          <li class="uxt-saas-chip"><svg width="20" height="20" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M240,210H222V131.17l5.76,5.76a6,6,0,0,0,8.48-8.49L137.9,30.09a14,14,0,0,0-19.8,0L19.76,128.44a6,6,0,0,0,8.48,8.49L34,131.17V210H16a6,6,0,0,0,0,12H240a6,6,0,0,0,0-12ZM46,119.17l80.58-80.59a2,2,0,0,1,2.84,0L210,119.17V210H158V152a6,6,0,0,0-6-6H104a6,6,0,0,0-6,6v58H46ZM146,210H110V158h36Z"/></svg><span class="uxt-label uxt-white">Real estate</span></li>
+          <li class="uxt-saas-chip"><svg width="20" height="20" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M114,176a6,6,0,0,1-6,6H80a6,6,0,0,1,0-12h28A6,6,0,0,1,114,176Zm62-6H148a6,6,0,0,0,0,12h28a6,6,0,0,0,0-12Zm62,46a6,6,0,0,1-6,6H24a6,6,0,0,1,0-12H34V88a6,6,0,0,1,9.6-4.8L98,124V88a6,6,0,0,1,9.6-4.8L149,114.28l12-84.26a14.07,14.07,0,0,1,13.86-12h18.12a14.07,14.07,0,0,1,13.86,12l15,105.13s.06.59.06.85v74h10A6,6,0,0,1,238,216Zm-78-93.51L170,130h39.08L195,31.72a2,2,0,0,0-2-1.72H174.94a2,2,0,0,0-2,1.72ZM46,210H210V142H168a6,6,0,0,1-3.6-1.2L150,130l0,0L110,100v36a6,6,0,0,1-9.6,4.8L46,100Z"/></svg><span class="uxt-label uxt-white">Manufacturing</span></li>
+          <li class="uxt-saas-chip"><svg width="20" height="20" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M253.57,117.78l-14-35a13.93,13.93,0,0,0-13-8.8H190V64a6,6,0,0,0-6-6H32A14,14,0,0,0,18,72V184a14,14,0,0,0,14,14H50.6a30,30,0,0,0,58.8,0h53.2a30,30,0,0,0,58.8,0H240a14,14,0,0,0,14-14V120A6,6,0,0,0,253.57,117.78ZM190,86h36.58a2,2,0,0,1,1.86,1.26L239.14,114H190ZM30,72a2,2,0,0,1,2-2H178v68H30ZM80,210a18,18,0,1,1,18-18A18,18,0,0,1,80,210Zm82.6-24H109.4a30,30,0,0,0-58.8,0H32a2,2,0,0,1-2-2V150H178v15.48A30.1,30.1,0,0,0,162.6,186ZM192,210a18,18,0,1,1,18-18A18,18,0,0,1,192,210Zm50-26a2,2,0,0,1-2,2H221.4A30.05,30.05,0,0,0,192,162c-.67,0-1.34,0-2,.07V126h52Z"/></svg><span class="uxt-label uxt-white">Transportation</span></li>
+          <li class="uxt-saas-chip"><svg width="20" height="20" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M228.61,60.16A6,6,0,0,0,224,58H61L54.63,22.93A6,6,0,0,0,48.73,18H24a6,6,0,0,0,0,12H43.72L69.53,171.94a21.93,21.93,0,0,0,6.24,11.77A26,26,0,1,0,113.89,190h52.22A26,26,0,1,0,188,178H91.17a10,10,0,0,1-9.84-8.21L77.73,150H196.1a22,22,0,0,0,21.65-18.06L229.9,65.07A6,6,0,0,0,228.61,60.16ZM106,204a14,14,0,1,1-14-14A14,14,0,0,1,106,204Zm96,0a14,14,0,1,1-14-14A14,14,0,0,1,202,204Zm3.94-74.21A10,10,0,0,1,196.1,138H75.55L63.19,70H216.81Z"/></svg><span class="uxt-label uxt-white">eCommerce</span></li>
+          <li class="uxt-saas-chip"><svg width="20" height="20" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M208,34H182V24a6,6,0,0,0-12,0V34H86V24a6,6,0,0,0-12,0V34H48A14,14,0,0,0,34,48V208a14,14,0,0,0,14,14H208a14,14,0,0,0,14-14V48A14,14,0,0,0,208,34Zm2,174a2,2,0,0,1-2,2H48a2,2,0,0,1-2-2V48a2,2,0,0,1,2-2H74V56a6,6,0,0,0,12,0V46h84V56a6,6,0,0,0,12,0V46h26a2,2,0,0,1,2,2Zm-33.54-92.37-31-2.4L133.51,85.62a6,6,0,0,0-11,0l-11.91,27.61-31,2.4a6,6,0,0,0-3.36,10.61l23.49,19.39-7.16,28.93a6,6,0,0,0,8.87,6.61L128,165.5l26.62,15.67a6,6,0,0,0,8.87-6.61l-7.16-28.93,23.49-19.39a6,6,0,0,0-3.36-10.61Zm-30.68,23.15a6,6,0,0,0-2,6.07l4.63,18.74L131,153.37a6,6,0,0,0-6.08,0l-17.37,10.22,4.63-18.74a6,6,0,0,0-2-6.07L95.28,126.45l19.83-1.53a6,6,0,0,0,5-3.61L128,103.14l7.84,18.17a6,6,0,0,0,5,3.61l19.83,1.53Z"/></svg><span class="uxt-label uxt-white">Events</span></li>
+          <li class="uxt-saas-chip"><svg width="20" height="20" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M237.57,133.77l-32-80h0a6,6,0,0,0-6.86-3.63L134,64.52V40a6,6,0,0,0-12,0V67.19l-67.3,15a6,6,0,0,0-4.27,3.63h0v0l-32,80A6.1,6.1,0,0,0,18,168c0,21.86,23.31,30,38,30s38-8.14,38-30a6.1,6.1,0,0,0-.43-2.23L64.19,92.33,122,79.48V210H104a6,6,0,0,0,0,12h48a6,6,0,0,0,0-12H134V76.81l56.21-12.49-27.78,69.45A6.1,6.1,0,0,0,162,136c0,21.86,23.31,30,38,30s38-8.14,38-30A6.1,6.1,0,0,0,237.57,133.77ZM56,186a36.89,36.89,0,0,1-17.48-4.56c-5.37-3.13-8.15-7.18-8.49-12.37l26-64.91,26,64.91C81.06,182.85,62.58,186,56,186Zm144-32a36.89,36.89,0,0,1-17.48-4.56c-5.37-3.13-8.15-7.18-8.49-12.37l26-64.91,26,64.91C225.06,150.85,206.58,154,200,154Z"/></svg><span class="uxt-label uxt-white">Legal tech</span></li>
+          <li class="uxt-saas-chip"><svg width="20" height="20" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M240,210H222V96a14,14,0,0,0-14-14H142V32a14,14,0,0,0-21.77-11.64l-80,53.33A14,14,0,0,0,34,85.34V210H16a6,6,0,0,0,0,12H240a6,6,0,0,0,0-12ZM208,94a2,2,0,0,1,2,2V210H142V94ZM46,85.34a2,2,0,0,1,.89-1.66l80-53.34A2,2,0,0,1,130,32V210H46ZM110,112v16a6,6,0,0,1-12,0V112a6,6,0,0,1,12,0Zm-32,0v16a6,6,0,0,1-12,0V112a6,6,0,0,1,12,0Zm0,56v16a6,6,0,0,1-12,0V168a6,6,0,0,1,12,0Zm32,0v16a6,6,0,0,1-12,0V168a6,6,0,0,1,12,0Z"/></svg><span class="uxt-label uxt-white">Public services</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= 8. HOW A PROJECT RUNS ================= -->
+  <div class="uxt-full uxt-section uxt-saas-runs">
+    <div class="uxt-container">
+      <div class="uxt-heading uxt-saas-heading">
+        <p class="uxt-subheading underline-sky-blue">How a project runs</p>
+        <h2 class="uxt-h2 uxt-saas-navy">From kickoff to launch: how a SaaS project runs</h2>
+        <p class="uxt-p uxt-saas-soft">Every project follows the same five steps. Each stage has a set length and a clear outcome.</p>
+      </div>
+      <div>
+        <p class="uxt-saas-plan-total uxt-saas-plan-label"><span>~7 weeks</span></p>
+        <div class="uxt-saas-plan-head uxt-saas-plan-label" aria-hidden="true">
+          <span>Stage</span><span>W1</span><span>W2</span><span>W3</span><span>W4</span><span>W5</span><span>W6</span><span>W7</span><span>After launch</span>
+        </div>
+        <ol class="uxt-saas-plan-rows">
+          <li class="uxt-saas-plan-row">
+            <div class="uxt-saas-plan-stage">
+              <h3 class="uxt-h3-sm uxt-saas-h4">Audit</h3>
+              <p class="uxt-p uxt-saas-p-14 uxt-saas-soft">A clear list of what's holding the site back.</p>
+            </div>
+            <p class="uxt-saas-plan-bar uxt-saas-plan-audit">Week 1</p>
+          </li>
+          <li class="uxt-saas-plan-row">
+            <div class="uxt-saas-plan-stage">
+              <h3 class="uxt-h3-sm uxt-saas-h4">Website design</h3>
+              <p class="uxt-p uxt-saas-p-14 uxt-saas-soft">Approved designs for desktop and mobile, ready to build.</p>
+            </div>
+            <p class="uxt-saas-plan-bar uxt-saas-plan-website">Week 2 &amp; 3</p>
+          </li>
+          <li class="uxt-saas-plan-row">
+            <div class="uxt-saas-plan-stage">
+              <h3 class="uxt-h3-sm uxt-saas-h4">Application design</h3>
+              <p class="uxt-p uxt-saas-p-14 uxt-saas-soft">Approved product screens and flows for web and mobile apps.</p>
+            </div>
+            <p class="uxt-saas-plan-bar uxt-saas-plan-app">Week 4 to 6</p>
+          </li>
+          <li class="uxt-saas-plan-row">
+            <div class="uxt-saas-plan-stage">
+              <h3 class="uxt-h3-sm uxt-saas-h4">Handoff</h3>
+              <p class="uxt-p uxt-saas-p-14 uxt-saas-soft">Handoff files, specs, and design reviews while your team builds.</p>
+            </div>
+            <p class="uxt-saas-plan-bar uxt-saas-plan-handoff">Week 7</p>
+          </li>
+          <li class="uxt-saas-plan-row">
+            <div class="uxt-saas-plan-stage">
+              <h3 class="uxt-h3-sm uxt-saas-h4">Proof</h3>
+              <p class="uxt-p uxt-saas-p-14 uxt-saas-soft">We measure demos, trials, and conversion.</p>
+            </div>
+            <p class="uxt-saas-plan-bar uxt-saas-plan-proof">Results reports at 30 and 90 days after launch</p>
+          </li>
+        </ol>
+      </div>
+      <p class="uxt-p uxt-p-xs uxt-saas-soft uxt-saas-plan-note">*Timelines are typical estimates, not fixed for every SaaS project. We confirm yours once we know the scope.</p>
+    </div>
+  </div>
+
+  <!-- ================= 9. WHY UXTEAM ================= -->
+  <div class="uxt-full uxt-saas-why">
+    <div class="uxt-saas-why-row">
+      <div class="uxt-saas-why-text">
+        <p class="uxt-subheading underline-sky-blue">Why UXTeam</p>
+        <h2 class="uxt-h2 uxt-saas-navy">Why SaaS and AI teams choose UXTeam</h2>
+        <p class="uxt-p uxt-p-sm">Senior designers who know complex SaaS, work inside the tools your team already uses, and measure success by your numbers.</p>
+        <a href="#book-call" class="uxt-button uxt-button-primary">
+  <span class="uxt-button-label">Let's Talk</span>
+  <span class="uxt-button-circle">
+    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </span>
+</a>
+      </div>
+      <ul class="uxt-saas-why-grid">
+        <li class="uxt-saas-why-item">
+          <svg width="36" height="36" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M229.18,173a6,6,0,0,1-2.16,8.2l-96,56a6,6,0,0,1-6,0l-96-56a6,6,0,0,1,6-10.36l93,54.23,93-54.23A6,6,0,0,1,229.18,173ZM221,122.82l-93,54.23L35,122.82a6,6,0,0,0-6,10.36l96,56a6,6,0,0,0,6,0l96-56a6,6,0,0,0-6-10.36ZM26,80a6,6,0,0,1,3-5.18l96-56a6,6,0,0,1,6,0l96,56a6,6,0,0,1,0,10.36l-96,56a6,6,0,0,1-6,0l-96-56A6,6,0,0,1,26,80Zm17.91,0L128,129.05,212.09,80,128,31Z"/></svg>
+          <div>
+            <h3 class="uxt-h3-sm uxt-saas-h4 uxt-saas-navy">Used to complex products</h3>
+            <p class="uxt-p uxt-saas-p-14 uxt-saas-soft">Dense data, multiple user roles, and long workflows are normal for us.</p>
+          </div>
+        </li>
+        <li class="uxt-saas-why-blank" aria-hidden="true"></li>
+        <li class="uxt-saas-why-item">
+          <svg width="36" height="36" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M220.06,84a102.06,102.06,0,1,1-24.31-32.27l24-24a6,6,0,0,1,8.48,8.49l-96,96a6,6,0,1,1-8.48-8.49l29.39-29.4a42,42,0,1,0,16.78,31.24,6,6,0,1,1,12-.68A54,54,0,1,1,161.7,85.83l25.54-25.55a89.91,89.91,0,1,0,22,28.93A6,6,0,1,1,220.06,84Z"/></svg>
+          <div>
+            <h3 class="uxt-h3-sm uxt-saas-h4 uxt-saas-navy">Tied to your numbers</h3>
+            <p class="uxt-p uxt-saas-p-14 uxt-saas-soft">We agree on the metrics up front, such as activation, retention, or conversion, and report on them after launch.</p>
+          </div>
+        </li>
+        <li class="uxt-saas-why-item">
+          <svg width="36" height="36" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M196.89,130.94,144.4,111.6,125.06,59.11a13.92,13.92,0,0,0-26.12,0L79.6,111.6,27.11,130.94a13.92,13.92,0,0,0,0,26.12L79.6,176.4l19.34,52.49a13.92,13.92,0,0,0,26.12,0L144.4,176.4l52.49-19.34a13.92,13.92,0,0,0,0-26.12Zm-4.15,14.86-55.08,20.3a6,6,0,0,0-3.56,3.56l-20.3,55.08a1.92,1.92,0,0,1-3.6,0L89.9,169.66a6,6,0,0,0-3.56-3.56L31.26,145.8a1.92,1.92,0,0,1,0-3.6l55.08-20.3a6,6,0,0,0,3.56-3.56l20.3-55.08a1.92,1.92,0,0,1,3.6,0l20.3,55.08a6,6,0,0,0,3.56,3.56l55.08,20.3a1.92,1.92,0,0,1,0,3.6ZM146,40a6,6,0,0,1,6-6h18V16a6,6,0,0,1,12,0V34h18a6,6,0,0,1,0,12H182V64a6,6,0,0,1-12,0V46H152A6,6,0,0,1,146,40ZM246,88a6,6,0,0,1-6,6H230v10a6,6,0,0,1-12,0V94H208a6,6,0,0,1,0-12h10V72a6,6,0,0,1,12,0V82h10A6,6,0,0,1,246,88Z"/></svg>
+          <div>
+            <h3 class="uxt-h3-sm uxt-saas-h4 uxt-saas-navy">Faster where technology helps</h3>
+            <p class="uxt-p uxt-saas-p-14 uxt-saas-soft">Our AI tools speed up research and analysis. Experienced designers make the decisions.</p>
+          </div>
+        </li>
+        <li class="uxt-saas-why-mark" aria-hidden="true"><img src="/wp-content/uploads/2026/12/saas-uxteam-u.svg" alt="" width="53" height="59" loading="lazy" decoding="async"></li>
+        <li class="uxt-saas-why-item">
+          <svg width="36" height="36" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M243.6,148.8a6,6,0,0,1-8.4-1.2A53.58,53.58,0,0,0,192,126a6,6,0,0,1,0-12,26,26,0,1,0-25.18-32.5,6,6,0,0,1-11.62-3,38,38,0,1,1,59.91,39.63A65.69,65.69,0,0,1,244.8,140.4,6,6,0,0,1,243.6,148.8ZM189.19,213a6,6,0,0,1-2.19,8.2,5.9,5.9,0,0,1-3,.81,6,6,0,0,1-5.2-3,59,59,0,0,0-101.62,0,6,6,0,1,1-10.38-6A70.1,70.1,0,0,1,103,182.55a46,46,0,1,1,50.1,0A70.1,70.1,0,0,1,189.19,213ZM128,178a34,34,0,1,0-34-34A34,34,0,0,0,128,178ZM70,120a6,6,0,0,0-6-6A26,26,0,1,1,89.18,81.49a6,6,0,1,0,11.62-3,38,38,0,1,0-59.91,39.63A65.69,65.69,0,0,0,11.2,140.4a6,6,0,1,0,9.6,7.2A53.58,53.58,0,0,1,64,126,6,6,0,0,0,70,120Z"/></svg>
+          <div>
+            <h3 class="uxt-h3-sm uxt-saas-h4 uxt-saas-navy">Built to fit your team</h3>
+            <p class="uxt-p uxt-saas-p-14 uxt-saas-soft">We work inside Figma, Jira or Linear, Slack, and your sprint rhythm, alongside your product managers and engineers.</p>
+          </div>
+        </li>
+        <li class="uxt-saas-why-item">
+          <svg width="36" height="36" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M166,152a6,6,0,0,1-6,6H96a6,6,0,0,1,0-12h64A6,6,0,0,1,166,152Zm-6-38H96a6,6,0,0,0,0,12h64a6,6,0,0,0,0-12Zm54-66V216a14,14,0,0,1-14,14H56a14,14,0,0,1-14-14V48A14,14,0,0,1,56,34H93.17a45.91,45.91,0,0,1,69.66,0H200A14,14,0,0,1,214,48ZM94,64v2h68V64a34,34,0,0,0-68,0ZM202,48a2,2,0,0,0-2-2H170.33A45.77,45.77,0,0,1,174,64v8a6,6,0,0,1-6,6H88a6,6,0,0,1-6-6V64a45.77,45.77,0,0,1,3.67-18H56a2,2,0,0,0-2,2V216a2,2,0,0,0,2,2H200a2,2,0,0,0,2-2Z"/></svg>
+          <div>
+            <h3 class="uxt-h3-sm uxt-saas-h4 uxt-saas-navy">Clean handoff</h3>
+            <p class="uxt-p uxt-saas-p-14 uxt-saas-soft">Documented components and specs your engineers can build from.</p>
+          </div>
+        </li>
+        <li class="uxt-saas-why-blank" aria-hidden="true"></li>
+        <li class="uxt-saas-why-item">
+          <svg width="36" height="36" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M213.34,122.73a6,6,0,1,0-10.68-5.46,81.79,81.79,0,0,1-35.81,35.36l-18.14-40.8A38,38,0,0,0,134,42.48V24a6,6,0,0,0-12,0V42.48a38,38,0,0,0-14.71,69.35L58.52,221.56a6,6,0,1,0,11,4.88l25.9-58.26A93.37,93.37,0,0,0,128,174a97,97,0,0,0,32.68-5.69l25.84,58.13a6,6,0,1,0,11-4.88l-25.77-58A93.92,93.92,0,0,0,213.34,122.73ZM128,54a26,26,0,1,1-26,26A26,26,0,0,1,128,54Zm0,108a81.51,81.51,0,0,1-27.73-4.83l18-40.45a37.85,37.85,0,0,0,19.52,0l18,40.6A85.34,85.34,0,0,1,128,162Z"/></svg>
+          <div>
+            <h3 class="uxt-h3-sm uxt-saas-h4 uxt-saas-navy">One partner, start to finish</h3>
+            <p class="uxt-p uxt-saas-p-14 uxt-saas-soft">Product, website, and AI features designed by the same team.</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- ================= 10. WAYS TO WORK TOGETHER ================= -->
+  <div class="uxt-full uxt-section uxt-saas-ways">
+    <div class="uxt-container">
+      <div class="uxt-heading uxt-saas-heading">
+        <p class="uxt-subheading underline-sky-blue">Ways to work together</p>
+        <h2 class="uxt-h2 uxt-saas-navy">Pick the engagement that fits your roadmap</h2>
+      </div>
+      <div class="uxt-saas-ways-box">
+        <ul class="uxt-saas-ways-list">
+          <li>
+            <p class="uxt-accent uxt-saas-slate">Starting fresh</p>
+            <h3 class="uxt-h3">New SaaS product or website</h3>
+            <p class="uxt-p uxt-p-sm uxt-saas-ways-text">We design it from first flows to launch, ready for real users and your next fundraise.</p>
+          </li>
+          <li>
+            <p class="uxt-accent uxt-saas-slate">Live, but not performing</p>
+            <h3 class="uxt-h3">Underperforming product or website</h3>
+            <p class="uxt-p uxt-p-sm uxt-saas-ways-text">Users get stuck, drop off, or don't sign up? We find what's holding them back, then redesign and test the fix.</p>
+          </li>
+          <li>
+            <p class="uxt-accent uxt-saas-slate">Already have a team</p>
+            <h3 class="uxt-h3">Need an expert or a helping hand</h3>
+            <p class="uxt-p uxt-p-sm uxt-saas-ways-text">Your team is in place, but needs senior judgment and design support. We join your teams and sprints.</p>
+          </li>
+        </ul>
+      <div class="uxt-saas-ready uxt-saas-ready-light">
+        <div>
+          <h3 class="uxt-h3-sm uxt-saas-h4">Ready when you are</h3>
+          <p class="uxt-p uxt-p-xs">Share where your product stands, and we'll map the first step with you on one call.</p>
+        </div>
+        <a href="#book-call" class="uxt-button uxt-button-primary">
+  <span class="uxt-button-label">Let's Talk</span>
+  <span class="uxt-button-circle">
+    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </span>
+</a>
+      </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= 11. WHAT CLIENTS SAY ================= -->
+  <div class="uxt-full uxt-section uxt-saas-quotes">
+    <div class="uxt-container">
+      <div class="uxt-heading uxt-saas-heading">
+        <p class="uxt-subheading underline-sky-blue">What clients say</p>
+        <h2 class="uxt-h2 uxt-saas-navy">What it's like to work with us</h2>
+      </div>
+      <div class="uxt-saas-quotes-card">
+        <div class="uxt-saas-quotes-tabs" role="tablist" aria-label="Client quotes">
+          <button type="button" role="tab" class="uxt-saas-quotes-tab is-active" id="uxt-saas-tab-voro" aria-controls="uxt-saas-quote-voro" aria-selected="true"><img src="/wp-content/uploads/2026/12/saas-logo-voro-color.svg" alt="VORO" width="102" height="24" loading="lazy" decoding="async"></button>
+          <button type="button" role="tab" class="uxt-saas-quotes-tab" id="uxt-saas-tab-profit-first" aria-controls="uxt-saas-quote-profit-first" aria-selected="false" tabindex="-1"><img src="/wp-content/uploads/2026/12/saas-logo-profit-first-color.webp" alt="Profit First App" width="144" height="30" loading="lazy" decoding="async"></button>
+          <button type="button" role="tab" class="uxt-saas-quotes-tab" id="uxt-saas-tab-qwary" aria-controls="uxt-saas-quote-qwary" aria-selected="false" tabindex="-1"><img src="/wp-content/uploads/2026/12/saas-logo-qwary-color.svg" alt="Qwary" width="99" height="33" loading="lazy" decoding="async"></button>
+        </div>
+        <div class="uxt-saas-quote" role="tabpanel" id="uxt-saas-quote-voro" aria-labelledby="uxt-saas-tab-voro">
+          <div class="uxt-saas-quote-content">
+            <div class="uxt-saas-quote-person">
+              <div>
+                <h3 class="uxt-h3-sm uxt-saas-h4 uxt-saas-navy">Daniel Shamooil</h3>
+                <p class="uxt-p uxt-p-sm uxt-saas-slate">Founder and CEO, VORO</p>
+              </div>
+              <p class="uxt-accent uxt-saas-accent-sm uxt-saas-slate">PropTech · Brokerage platform<br> New York · USA</p>
+            </div>
+            <blockquote class="uxt-saas-quote-text">“UXTeam has been a reliable and professional partner that consistently delivers high-quality work while integrating seamlessly with our team. They've made scaling and execution significantly easier for us.”</blockquote>
+            <div class="uxt-saas-quote-foot">
+              <ul class="uxt-saas-quote-stats">
+                <li>
+                  <p class="uxt-h3 uxt-saas-h3-lg uxt-saas-navy">4.0% → 5.4%</p>
+                  <p class="uxt-p uxt-p-xs">Agent sign-ups</p>
+                </li>
+                <li>
+                  <p class="uxt-h3 uxt-saas-h3-lg uxt-saas-navy">21% → 30.7%</p>
+                  <p class="uxt-p uxt-p-xs">Onboarding completion</p>
+                </li>
+              </ul>
+              <a href="#" class="uxt-button uxt-button-secondary">
+  <span class="uxt-button-label">Read Story</span>
+  <span class="uxt-button-circle">
+    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </span>
+</a>
+            </div>
+          </div>
+          <div class="uxt-saas-quote-media"><img src="/wp-content/uploads/2026/12/saas-portrait-daniel-shamooil.webp" alt="Daniel Shamooil" width="640" height="510" class="uxt-saas-quote-portrait" loading="lazy" decoding="async"></div>
+        </div>
+        <div class="uxt-saas-quote" role="tabpanel" id="uxt-saas-quote-profit-first" aria-labelledby="uxt-saas-tab-profit-first" hidden>
+          <div class="uxt-saas-quote-content">
+            <div class="uxt-saas-quote-person">
+              <div>
+                <h3 class="uxt-h3-sm uxt-saas-h4 uxt-saas-navy">[confirm name]</h3>
+                <p class="uxt-p uxt-p-sm uxt-saas-slate">[confirm role], Profit First</p>
+              </div>
+              <p class="uxt-accent uxt-saas-accent-sm uxt-saas-slate">FinTech · Profit allocation app</p>
+            </div>
+            <blockquote class="uxt-saas-quote-text">[confirm Profit First client quote]</blockquote>
+            <div class="uxt-saas-quote-foot">
+              <a href="#" class="uxt-button uxt-button-secondary">
+  <span class="uxt-button-label">Read Story</span>
+  <span class="uxt-button-circle">
+    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </span>
+</a>
+            </div>
+          </div>
+          <div class="uxt-saas-quote-media"><img src="/wp-content/uploads/2026/12/saas-logo-profit-first-color.webp" alt="" width="215" height="45" loading="lazy" decoding="async"></div>
+        </div>
+        <div class="uxt-saas-quote" role="tabpanel" id="uxt-saas-quote-qwary" aria-labelledby="uxt-saas-tab-qwary" hidden>
+          <div class="uxt-saas-quote-content">
+            <div class="uxt-saas-quote-person">
+              <div>
+                <h3 class="uxt-h3-sm uxt-saas-h4 uxt-saas-navy">Vishal Rana</h3>
+                <p class="uxt-p uxt-p-sm uxt-saas-slate">Co-Founder, Qwary</p>
+              </div>
+              <p class="uxt-accent uxt-saas-accent-sm uxt-saas-slate">AI SaaS · Experience management<br> USA</p>
+            </div>
+            <blockquote class="uxt-saas-quote-text">“UXTeam has been our design team from day one. If you want senior design talent that thinks like a partner and not a vendor, this is the team to work with.”</blockquote>
+            <div class="uxt-saas-quote-foot">
+              <a href="#" class="uxt-button uxt-button-secondary">
+  <span class="uxt-button-label">Read Story</span>
+  <span class="uxt-button-circle">
+    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </span>
+</a>
+            </div>
+          </div>
+          <div class="uxt-saas-quote-media"><img src="/wp-content/uploads/2026/12/saas-logo-qwary-color.svg" alt="" width="99" height="33" loading="lazy" decoding="async"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= 12. FAQ ================= -->
+  <div class="uxt-full uxt-section uxt-faq">
+    <div class="uxt-container">
+      <div class="uxt-heading">
+        <p class="uxt-subheading underline-sky-blue">FAQs</p>
+        <h2 class="uxt-h2 uxt-saas-navy">Frequently asked questions</h2>
+      </div>
+      <div class="uxt-faq-grid">
+        <div class="uxt-faq-col">
+          <span class="uxt-accent uxt-accent-strong">About SaaS design</span>
+          <div class="uxt-faq-list">
+            <div class="uxt-faq-item is-expanded">
+  <button type="button" class="uxt-faq-question" aria-controls="uxt-faq-answer-saas-1" aria-expanded="true"><h3 class="uxt-h3-sm">What does a SaaS UX design agency do?</h3><span class="uxt-faq-icon"></span></button>
+  <div class="uxt-faq-panel" id="uxt-faq-answer-saas-1"><div class="uxt-faq-panel-inner"><p class="uxt-p uxt-p-sm">A SaaS UX design agency designs the product experience and the website for software companies. That covers onboarding, dashboards, workflows, AI features, design systems, and the marketing site, all focused on helping users adopt the product and stay.</p></div></div>
+</div>
+            <div class="uxt-faq-item">
+  <button type="button" class="uxt-faq-question" aria-controls="uxt-faq-answer-saas-2" aria-expanded="false"><h3 class="uxt-h3-sm">How is designing for B2B SaaS different from designing consumer apps?</h3><span class="uxt-faq-icon"></span></button>
+  <div class="uxt-faq-panel" id="uxt-faq-answer-saas-2" inert><div class="uxt-faq-panel-inner"><p class="uxt-p uxt-p-sm">In B2B SaaS, the person who buys is often not the person who uses the product every day. Design has to work for several roles, dense data, and long workflows, and it has to prove its value during a trial or a demo.</p></div></div>
+</div>
+            <div class="uxt-faq-item">
+  <button type="button" class="uxt-faq-question" aria-controls="uxt-faq-answer-saas-3" aria-expanded="false"><h3 class="uxt-h3-sm">Do you design AI features and AI agents?</h3><span class="uxt-faq-icon"></span></button>
+  <div class="uxt-faq-panel" id="uxt-faq-answer-saas-3" inert><div class="uxt-faq-panel-inner"><p class="uxt-p uxt-p-sm">Yes. We design copilots, agents, and assistants that show what the AI did, let people check it, and make it easy to correct.</p></div></div>
+</div>
+            <div class="uxt-faq-item">
+  <button type="button" class="uxt-faq-question" aria-controls="uxt-faq-answer-saas-4" aria-expanded="false"><h3 class="uxt-h3-sm">How long does a SaaS design project take?</h3><span class="uxt-faq-icon"></span></button>
+  <div class="uxt-faq-panel" id="uxt-faq-answer-saas-4" inert><div class="uxt-faq-panel-inner"><p class="uxt-p uxt-p-sm">A typical project runs about seven weeks, from audit to handoff. A UX audit on its own takes about 3 days once we have analytics access. We confirm your timeline once we know the scope.</p></div></div>
+</div>
+            <div class="uxt-faq-item">
+  <button type="button" class="uxt-faq-question" aria-controls="uxt-faq-answer-saas-5" aria-expanded="false"><h3 class="uxt-h3-sm">Do you also handle development?</h3><span class="uxt-faq-icon"></span></button>
+  <div class="uxt-faq-panel" id="uxt-faq-answer-saas-5" inert><div class="uxt-faq-panel-inner"><p class="uxt-p uxt-p-sm">We can. Our in-house developers build marketing sites in Webflow or WordPress. For your product, we hand off documented components and specs, and review the design while your team builds.</p></div></div>
+</div>
+          </div>
+        </div>
+        <div class="uxt-faq-col">
+          <span class="uxt-accent uxt-accent-strong">Working together</span>
+          <div class="uxt-faq-list">
+            <div class="uxt-faq-item is-expanded">
+  <button type="button" class="uxt-faq-question" aria-controls="uxt-faq-answer-saas-6" aria-expanded="true"><h3 class="uxt-h3-sm">Can you redesign our product without disrupting current users?</h3><span class="uxt-faq-icon"></span></button>
+  <div class="uxt-faq-panel" id="uxt-faq-answer-saas-6"><div class="uxt-faq-panel-inner"><p class="uxt-p uxt-p-sm">Yes. We usually start with an audit, prioritize the changes with the highest impact, and roll them out in stages so existing users aren't forced to relearn the product overnight.</p></div></div>
+</div>
+            <div class="uxt-faq-item">
+  <button type="button" class="uxt-faq-question" aria-controls="uxt-faq-answer-saas-7" aria-expanded="false"><h3 class="uxt-h3-sm">How do you measure results?</h3><span class="uxt-faq-icon"></span></button>
+  <div class="uxt-faq-panel" id="uxt-faq-answer-saas-7" inert><div class="uxt-faq-panel-inner"><p class="uxt-p uxt-p-sm">We agree on the metrics before design starts, such as activation, retention, or conversion. Then we report on them at 30 and 90 days after launch.</p></div></div>
+</div>
+            <div class="uxt-faq-item">
+  <button type="button" class="uxt-faq-question" aria-controls="uxt-faq-answer-saas-8" aria-expanded="false"><h3 class="uxt-h3-sm">Will a website redesign hurt our search rankings?</h3><span class="uxt-faq-icon"></span></button>
+  <div class="uxt-faq-panel" id="uxt-faq-answer-saas-8" inert><div class="uxt-faq-panel-inner"><p class="uxt-p uxt-p-sm">It can if URLs, content, or redirects change without a plan. Rankings are best protected by deciding early which pages to keep, and by setting up redirects before launch.</p></div></div>
+</div>
+            <div class="uxt-faq-item">
+  <button type="button" class="uxt-faq-question" aria-controls="uxt-faq-answer-saas-9" aria-expanded="false"><h3 class="uxt-h3-sm">Can you work with our in-house product and engineering teams?</h3><span class="uxt-faq-icon"></span></button>
+  <div class="uxt-faq-panel" id="uxt-faq-answer-saas-9" inert><div class="uxt-faq-panel-inner"><p class="uxt-p uxt-p-sm">Yes. We work inside Figma, Jira or Linear, and Slack, and we follow your sprint rhythm alongside your product managers and engineers.</p></div></div>
+</div>
+            <div class="uxt-faq-item">
+  <button type="button" class="uxt-faq-question" aria-controls="uxt-faq-answer-saas-10" aria-expanded="false"><h3 class="uxt-h3-sm">How much does SaaS UX design cost?</h3><span class="uxt-faq-icon"></span></button>
+  <div class="uxt-faq-panel" id="uxt-faq-answer-saas-10" inert><div class="uxt-faq-panel-inner"><p class="uxt-p uxt-p-sm">It depends on the scope. A UX audit is a fixed fee, quoted after one call. For a larger project, we agree on the scope first, so you know the cost before work starts.</p></div></div>
+</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+(function () {
+  var card = document.querySelector('.uxt-saas .uxt-saas-quotes-card');
+  if (!card) return;
+  var tabs = [].slice.call(card.querySelectorAll('.uxt-saas-quotes-tab'));
+
+  function show(next, focus) {
+    tabs.forEach(function (tab) {
+      var on = tab === next;
+      tab.classList.toggle('is-active', on);
+      tab.setAttribute('aria-selected', on ? 'true' : 'false');
+      tab.tabIndex = on ? 0 : -1;
+      document.getElementById(tab.getAttribute('aria-controls')).hidden = !on;
+    });
+    if (focus) next.focus();
+  }
+
+  tabs.forEach(function (tab, i) {
+    tab.addEventListener('click', function () { show(tab); });
+    tab.addEventListener('keydown', function (e) {
+      var step = { ArrowRight: 1, ArrowLeft: -1 }[e.key];
+      if (!step) return;
+      e.preventDefault();
+      show(tabs[(i + step + tabs.length) % tabs.length], true);
+    });
+  });
+})();
+</script>
+
+</div>

@@ -19,6 +19,7 @@ Where each coded piece comes from in the Figma file **UXTeam Website 2026** (fil
 
 | Coded page | Desktop | Tablet | Mobile |
 |---|---|---|---|
+| `src/pages/industry-b2b-saas.html` (uxt- system) | 4156:4308 | not designed | not designed |
 | `pages/index.html` | 1968:7235 | 2599:652 | 2603:652 |
 | `pages/success-stories.html` | 2099:474 | 2605:652 | 2605:908 |
 | `pages/success-story-squaircle.html` | 2099:877 | 2610:652 | 2611:652 |
