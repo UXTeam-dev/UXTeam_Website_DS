@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.3.1 · 28 Dec 2026
+
+- B2B SaaS hand-over files v1.1: added `industry-b2b-saas.css`, all the CSS in one file without HTML. `deliverables/export-page.mjs` now writes it for every new version.
+
 ## 2.3.0 · 28 Dec 2026
 
 New header and footer, first used in the B2B SaaS hand-over files (v1.1).

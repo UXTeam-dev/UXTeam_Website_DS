@@ -1,13 +1,14 @@
 #!/usr/bin/env node
 /*
- * Writes the two hand-over files of a page, one folder per version:
+ * Writes the three hand-over files of a page, one folder per version:
  *
  *   node deliverables/export-page.mjs industry-b2b-saas saas 1.0
  *
  *   deliverables/<page>/v<version>/<page>.html            HTML only
+ *   deliverables/<page>/v<version>/<page>.css             CSS only, for the HTML only file
  *   deliverables/<page>/v<version>/<page>-with-css.html   HTML + CSS, opens on its own
  *
- * Both have the new header and footer (src/global/site-header-new.html, site-footer-new.html).
+ * All have the new header and footer (src/global/site-header-new.html, site-footer-new.html).
  * Run "npm run build" first. A version that exists is never overwritten: use the
  * next number and add a line to deliverables/<page>/VERSION-HISTORY.md.
  */
@@ -87,7 +88,33 @@ ${faq}
 </body>
 </html>
 `;
+const cssOnly = `@import url('https://fonts.googleapis.com/css2?family=Besley:wght@400;500&family=Manrope:wght@400;500;600;700&display=swap');
+
+/* =====================================================================
+   ${title}, v${version}: all the CSS, no HTML.
+   Goes with ${page}.html.
+
+   BLOCK 1  Design system (uxteam-site.css from PART B on) and fonts.
+            Already live on the UXTeam site.
+   BLOCK 2  This page, and the new header and footer.
+            On WordPress add only this block to Salient > Custom CSS.
+   ===================================================================== */
+
+/* =====================================================================
+   BLOCK 1 | DESIGN SYSTEM
+   ===================================================================== */
+body { margin: 0; }
+${aeonik}
+
+${system}
+
+/* =====================================================================
+   BLOCK 2 | THIS PAGE, NEW HEADER AND FOOTER
+   ===================================================================== */
+${pageCss}
+`;
 mkdirSync(out, { recursive: true });
+writeFileSync(join(out, `${page}.css`), cssOnly);
 writeFileSync(join(out, `${page}.html`), html);
 writeFileSync(join(out, `${page}-with-css.html`), doc);
-console.log(`Wrote v${version}: ${page}.html (${Math.round(html.length / 1024)} KB), ${page}-with-css.html (${Math.round(doc.length / 1024)} KB)`);
+console.log(`Wrote v${version}: ${page}.html (${Math.round(html.length / 1024)} KB), ${page}.css (${Math.round(cssOnly.length / 1024)} KB), ${page}-with-css.html (${Math.round(doc.length / 1024)} KB)`);
