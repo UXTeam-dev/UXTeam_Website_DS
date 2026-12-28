@@ -7,12 +7,14 @@
  *   deliverables/<page>/v<version>/<page>.html            HTML only
  *   deliverables/<page>/v<version>/<page>-with-css.html   HTML + CSS, opens on its own
  *
+ * Both have the new header and footer (src/global/site-header-new.html, site-footer-new.html).
  * Run "npm run build" first. A version that exists is never overwritten: use the
  * next number and add a line to deliverables/<page>/VERSION-HISTORY.md.
  */
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import { join, dirname, extname } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { expand } from '../scripts/build.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const [page, key, version] = process.argv.slice(2);
@@ -21,12 +23,15 @@ const out = join(ROOT, 'deliverables', page, `v${version}`);
 if (existsSync(out)) throw new Error(`v${version} exists already. Use the next version number.`);
 
 const read = (...p) => readFileSync(join(ROOT, ...p), 'utf8');
-const html = read('dist', 'wordpress', `${page}.html`);
+const globalPart = (f) => expand(read('src', 'global', f), f).trim();
+const html = [globalPart('site-header-new.html'), read('dist', 'wordpress', `${page}.html`).trim(), globalPart('site-footer-new.html')].join('\n\n') + '\n';
 
 /* Images and fonts go inside the second file, so it shows everything before the upload to WordPress. */
 const TYPES = { '.svg': 'image/svg+xml', '.webp': 'image/webp', '.png': 'image/png', '.woff2': 'font/woff2' };
 const dataUri = (...p) => `data:${TYPES[extname(p.at(-1))]};base64,${readFileSync(join(ROOT, ...p)).toString('base64')}`;
-const inlined = html.replace(/src="\/wp-content\/uploads\/\d+\/\d+\/([\w.-]+)"/g, (_, f) => `src="${dataUri('assets', 'images', page, f)}"`);
+const LOGO = { 'UX-Team-Gray-logo.svg': ['assets', 'logos', 'uxteam-logo-footer.svg'] };
+const local = (f) => LOGO[f] || [['assets', 'images', page, f], ['assets', 'images', 'site-footer', f]].find((p) => existsSync(join(ROOT, ...p)));
+const inlined = html.replace(/src="\/wp-content\/uploads\/\d+\/\d+\/([\w.-]+)"/g, (_, f) => `src="${dataUri(...local(f))}"`);
 const fonts = [['Manrope', 'manrope', 400], ['Manrope', 'manrope', 500], ['Manrope', 'manrope', 600], ['Besley', 'besley', 500]]
   .map(([name, dir, w]) => `@font-face { font-family: '${name}'; font-weight: ${w}; src: url(${dataUri('assets', 'fonts', dir, `${dir}-latin-${w}-normal.woff2`)}) format('woff2'); }`).join('\n');
 
@@ -38,10 +43,13 @@ const live = 'https://new.ux.team/wp-content/themes/salient/fonts/Aeonik';
 const aeonik = [[400, 'Regular'], [500, 'Medium']]
   .map(([w, n]) => `@font-face { font-family: 'Aeonik'; font-weight: ${w}; src: local('Aeonik ${n}'), url(${live}/Aeonik-${n}.woff2) format('woff2'); }`).join('\n');
 const parts = read('dist', 'css', 'uxteam-site-additions.css');
-const start = parts.search(new RegExp(`/\\* =+\\s+PART [A-Z]+ \\| [^\\n]+\\n(?:(?!\\*/)[\\s\\S])*Scope: \\.uxt-${key}\\b`));
-if (start < 0) throw new Error(`No PART with "Scope: .uxt-${key}" in dist/css/uxteam-site-additions.css`);
-const next = parts.slice(start + 10).search(/\/\* =+\s+PART [A-Z]+ \|/);
-const pageCss = (next < 0 ? parts.slice(start) : parts.slice(start, start + 10 + next)).trim();
+const partCss = (scope) => {
+  const start = parts.search(new RegExp(`/\\* =+\\s+PART [A-Z]+ \\| [^\\n]+\\n(?:(?!\\*/)[\\s\\S])*Scope: \\.uxt-${scope}\\b`));
+  if (start < 0) throw new Error(`No PART with "Scope: .uxt-${scope}" in dist/css/uxteam-site-additions.css`);
+  const next = parts.slice(start + 10).search(/\/\* =+\s+PART [A-Z]+ \|/);
+  return (next < 0 ? parts.slice(start) : parts.slice(start, start + 10 + next)).trim();
+};
+const pageCss = [partCss(key), partCss('site')].join('\n\n');
 const faq = read('dist', 'preview', `${page}.html`).match(/<!-- PREVIEW ONLY: stand-in FAQ[\s\S]*?<\/script>/)[0];
 
 const title = html.match(/UXTEAM: ([^\n(]+)/)[1].trim();
@@ -55,7 +63,8 @@ const doc = `<!DOCTYPE html>
   ${title}, v${version}. HTML + CSS in one file. Opens in any browser.
   For WordPress paste the HTML only file (${page}.html) and add
   style block 2 below to Salient > Custom CSS. Block 1 is already live there.
-  The header, booking card and footer are global, so they are not here.
+  Both files have the new header and footer. On WordPress, turn off the theme's own
+  header and the footer global section for this page, or they show twice.
   Aeonik is a licensed font, so it is not inside this file: it shows on the UXTeam
   site and on computers that have it installed. Elsewhere headings use Manrope.
 -->
@@ -68,7 +77,7 @@ ${aeonik}
 ${system}
 </style>
 <style>
-/* Block 2: the styles of this page only */
+/* Block 2: the styles of this page, and of the new header and footer */
 ${pageCss}
 </style>
 </head>

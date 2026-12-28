@@ -31,13 +31,15 @@
     "PART D",
     "PART R",
     "PART V (new)",
-    "PART W (new)"
+    "PART W (new)",
+    "PART X (new)"
    ],
    "scope": "global",
    "scopes": [],
    "example": ".uxt-h2",
    "usedIn": [
     "global/footer-global.html",
+    "global/site-footer-new.html",
     "pages/careers.html",
     "pages/homepage.html",
     "pages/industry-b2b-saas.html",
@@ -65,12 +67,14 @@
     "PART M",
     "PART R",
     "PART V (new)",
-    "PART W (new)"
+    "PART W (new)",
+    "PART X (new)"
    ],
    "scope": "global",
    "scopes": [],
    "example": ".uxt-h3",
    "usedIn": [
+    "global/site-footer-new.html",
     "pages/careers.html",
     "pages/homepage.html",
     "pages/industry-b2b-saas.html",
@@ -127,6 +131,7 @@
    "scopes": [],
    "example": ".uxt-p",
    "usedIn": [
+    "global/site-footer-new.html",
     "pages/careers.html",
     "pages/homepage.html",
     "pages/industry-b2b-saas.html",
@@ -161,6 +166,7 @@
    "example": ".uxt-label",
    "usedIn": [
     "global/footer-global.html",
+    "global/site-footer-new.html",
     "pages/careers.html",
     "pages/industry-b2b-saas.html"
    ]
@@ -180,6 +186,7 @@
    "example": ".uxt-accent",
    "usedIn": [
     "global/footer-global.html",
+    "global/site-footer-new.html",
     "pages/careers.html",
     "pages/homepage.html",
     "pages/industry-b2b-saas.html",
@@ -207,6 +214,7 @@
    "example": ".uxt-subheading",
    "usedIn": [
     "global/footer-global.html",
+    "global/site-footer-new.html",
     "pages/careers.html",
     "pages/homepage.html",
     "pages/industry-b2b-saas.html",
@@ -278,6 +286,7 @@
    "scopes": [],
    "example": ".uxt-p.uxt-p-sm",
    "usedIn": [
+    "global/site-footer-new.html",
     "pages/careers.html",
     "pages/homepage.html",
     "pages/industry-b2b-saas.html",
@@ -300,6 +309,7 @@
    "scopes": [],
    "example": ".uxt-p.uxt-p-xs",
    "usedIn": [
+    "global/site-footer-new.html",
     "pages/industry-b2b-saas.html",
     "pages/what-we-do.html",
     "partials/elements/placeholder.html",
@@ -315,6 +325,7 @@
    "scopes": [],
    "example": ".underline-sky-blue",
    "usedIn": [
+    "global/site-footer-new.html",
     "pages/careers.html",
     "pages/homepage.html",
     "pages/industry-b2b-saas.html",
@@ -360,6 +371,7 @@
    "example": ".uxt-white",
    "usedIn": [
     "global/footer-global.html",
+    "global/site-footer-new.html",
     "pages/careers.html",
     "pages/homepage.html",
     "pages/industry-b2b-saas.html",
@@ -385,13 +397,16 @@
    "kind": "styled",
    "sources": [
     "PART B",
-    "PART M"
+    "PART M",
+    "PART X (new)"
    ],
    "scope": "global",
    "scopes": [],
    "example": ".uxt-full",
    "usedIn": [
     "global/footer-global.html",
+    "global/site-footer-new.html",
+    "global/site-header-new.html",
     "pages/careers.html",
     "pages/homepage.html",
     "pages/industry-b2b-saas.html",
@@ -419,7 +434,8 @@
     "PART F",
     "PART G",
     "PART H",
-    "PART N"
+    "PART N",
+    "PART X (new)"
    ],
    "scope": "global",
    "scopes": [],
@@ -442,6 +458,8 @@
    "example": ".uxt-container",
    "usedIn": [
     "global/footer-global.html",
+    "global/site-footer-new.html",
+    "global/site-header-new.html",
     "pages/careers.html",
     "pages/homepage.html",
     "pages/industry-b2b-saas.html",
@@ -515,6 +533,7 @@
    "example": ".uxt-heading",
    "usedIn": [
     "global/footer-global.html",
+    "global/site-footer-new.html",
     "pages/homepage.html",
     "pages/industry-b2b-saas.html",
     "pages/what-we-do.html",
@@ -624,13 +643,15 @@
     "PART P",
     "PART R",
     "PART V (new)",
-    "PART W (new)"
+    "PART W (new)",
+    "PART X (new)"
    ],
    "scope": "global",
    "scopes": [],
    "example": ".uxt-button",
    "usedIn": [
     "global/footer-global.html",
+    "global/site-footer-new.html",
     "pages/homepage.html",
     "pages/what-we-do.html",
     "partials/elements/button-icon.html",
@@ -657,6 +678,7 @@
    "example": ".uxt-button-label",
    "usedIn": [
     "global/footer-global.html",
+    "global/site-footer-new.html",
     "pages/homepage.html",
     "pages/what-we-do.html",
     "partials/elements/button-in-card.html",
@@ -672,13 +694,15 @@
   "uxt-button-primary": {
    "kind": "styled",
    "sources": [
-    "PART B"
+    "PART B",
+    "PART X (new)"
    ],
    "scope": "global",
    "scopes": [],
    "example": "button.uxt-button.uxt-button-primary",
    "usedIn": [
     "global/footer-global.html",
+    "global/site-footer-new.html",
     "pages/homepage.html",
     "pages/what-we-do.html",
     "partials/sections/capabilities.html",
@@ -695,6 +719,7 @@
    "example": ".uxt-button-circle",
    "usedIn": [
     "global/footer-global.html",
+    "global/site-footer-new.html",
     "pages/homepage.html",
     "pages/what-we-do.html",
     "partials/elements/button-icon.html",
@@ -721,6 +746,7 @@
    "example": ".uxt-button-arrow",
    "usedIn": [
     "global/footer-global.html",
+    "global/site-footer-new.html",
     "pages/homepage.html",
     "pages/what-we-do.html",
     "partials/elements/button-icon.html",
@@ -2389,11 +2415,13 @@
   "is-invalid": {
    "kind": "styled",
    "sources": [
-    "PART E"
+    "PART E",
+    "PART X (new)"
    ],
    "scope": ".uxt-cta-form",
    "scopes": [
-    ".uxt-cta-form"
+    ".uxt-cta-form",
+    ".uxt-site-talk-form"
    ],
    "example": ".uxt-cta-form input.is-invalid",
    "usedIn": []
@@ -2451,13 +2479,15 @@
   "uxt-main-footer": {
    "kind": "styled",
    "sources": [
-    "PART D"
+    "PART D",
+    "PART X (new)"
    ],
    "scope": "global",
    "scopes": [],
    "example": ".uxt-main-footer",
    "usedIn": [
-    "global/footer-global.html"
+    "global/footer-global.html",
+    "global/site-footer-new.html"
    ]
   },
   "uxt-main-footer-inner": {
@@ -2469,7 +2499,8 @@
    "scopes": [],
    "example": ".uxt-main-footer-inner",
    "usedIn": [
-    "global/footer-global.html"
+    "global/footer-global.html",
+    "global/site-footer-new.html"
    ]
   },
   "uxt-main-footer-top": {
@@ -2481,7 +2512,8 @@
    "scopes": [],
    "example": ".uxt-main-footer-top",
    "usedIn": [
-    "global/footer-global.html"
+    "global/footer-global.html",
+    "global/site-footer-new.html"
    ]
   },
   "uxt-main-footer-brand": {
@@ -2493,7 +2525,8 @@
    "scopes": [],
    "example": ".uxt-main-footer-brand",
    "usedIn": [
-    "global/footer-global.html"
+    "global/footer-global.html",
+    "global/site-footer-new.html"
    ]
   },
   "uxt-main-footer-logo": {
@@ -2505,33 +2538,39 @@
    "scopes": [],
    "example": ".uxt-main-footer-logo",
    "usedIn": [
-    "global/footer-global.html"
+    "global/footer-global.html",
+    "global/site-footer-new.html"
    ]
   },
   "uxt-main-footer-tagline": {
    "kind": "styled",
    "sources": [
-    "PART D"
+    "PART D",
+    "PART X (new)"
    ],
    "scope": ".uxt-main-footer",
    "scopes": [
-    ".uxt-main-footer"
+    ".uxt-main-footer",
+    ".uxt-site-end"
    ],
    "example": ".uxt-main-footer .uxt-main-footer-tagline",
    "usedIn": [
-    "global/footer-global.html"
+    "global/footer-global.html",
+    "global/site-footer-new.html"
    ]
   },
   "uxt-main-footer-offices": {
    "kind": "styled",
    "sources": [
-    "PART D"
+    "PART D",
+    "PART X (new)"
    ],
    "scope": "global",
    "scopes": [],
    "example": ".uxt-main-footer-offices",
    "usedIn": [
-    "global/footer-global.html"
+    "global/footer-global.html",
+    "global/site-footer-new.html"
    ]
   },
   "uxt-main-footer-office": {
@@ -2543,19 +2582,22 @@
    "scopes": [],
    "example": ".uxt-main-footer-office",
    "usedIn": [
-    "global/footer-global.html"
+    "global/footer-global.html",
+    "global/site-footer-new.html"
    ]
   },
   "uxt-main-footer-address": {
    "kind": "styled",
    "sources": [
-    "PART D"
+    "PART D",
+    "PART X (new)"
    ],
    "scope": "global",
    "scopes": [],
    "example": ".uxt-main-footer-address",
    "usedIn": [
-    "global/footer-global.html"
+    "global/footer-global.html",
+    "global/site-footer-new.html"
    ]
   },
   "uxt-main-footer-bottom": {
@@ -2567,7 +2609,8 @@
    "scopes": [],
    "example": ".uxt-main-footer-bottom",
    "usedIn": [
-    "global/footer-global.html"
+    "global/footer-global.html",
+    "global/site-footer-new.html"
    ]
   },
   "uxt-main-footer-social": {
@@ -2579,7 +2622,8 @@
    "scopes": [],
    "example": ".uxt-main-footer-social",
    "usedIn": [
-    "global/footer-global.html"
+    "global/footer-global.html",
+    "global/site-footer-new.html"
    ]
   },
   "uxt-main-footer-line": {
@@ -2591,7 +2635,8 @@
    "scopes": [],
    "example": ".uxt-main-footer-line",
    "usedIn": [
-    "global/footer-global.html"
+    "global/footer-global.html",
+    "global/site-footer-new.html"
    ]
   },
   "uxt-main-footer-links": {
@@ -2603,7 +2648,8 @@
    "scopes": [],
    "example": ".uxt-main-footer-links",
    "usedIn": [
-    "global/footer-global.html"
+    "global/footer-global.html",
+    "global/site-footer-new.html"
    ]
   },
   "uxt-main-footer-shape": {
@@ -2615,7 +2661,8 @@
    "scopes": [],
    "example": ".uxt-main-footer-shape",
    "usedIn": [
-    "global/footer-global.html"
+    "global/footer-global.html",
+    "global/site-footer-new.html"
    ]
   },
   "uxt-main-footer-shape-box": {
@@ -2627,7 +2674,8 @@
    "scopes": [],
    "example": ".uxt-main-footer-shape-box",
    "usedIn": [
-    "global/footer-global.html"
+    "global/footer-global.html",
+    "global/site-footer-new.html"
    ]
   },
   "uxt-story-link": {
@@ -3262,12 +3310,11 @@
   "is-pinned": {
    "kind": "styled",
    "sources": [
-    "PART Q"
+    "PART Q",
+    "PART X (new)"
    ],
-   "scope": ".uxt-wwd",
-   "scopes": [
-    ".uxt-wwd"
-   ],
+   "scope": "global",
+   "scopes": [],
    "example": ".uxt-wwd .uxt-cap-tabs.is-pinned",
    "usedIn": []
   },
@@ -5863,6 +5910,392 @@
    "example": ".uxt-saas .uxt-saas-why-grid .uxt-saas-why-blank",
    "usedIn": [
     "pages/industry-b2b-saas.html"
+   ]
+  },
+  "uxt-site-header": {
+   "kind": "styled",
+   "sources": [
+    "PART X (new)"
+   ],
+   "scope": "global",
+   "scopes": [],
+   "example": ".uxt-site-header",
+   "usedIn": [
+    "global/site-header-new.html"
+   ]
+  },
+  "uxt-site-header-bar": {
+   "kind": "styled",
+   "sources": [
+    "PART X (new)"
+   ],
+   "scope": "global",
+   "scopes": [],
+   "example": ".uxt-site-header-bar",
+   "usedIn": [
+    "global/site-header-new.html"
+   ]
+  },
+  "uxt-site-logo": {
+   "kind": "styled",
+   "sources": [
+    "PART X (new)"
+   ],
+   "scope": "global",
+   "scopes": [],
+   "example": ".uxt-site-logo img",
+   "usedIn": [
+    "global/site-header-new.html"
+   ]
+  },
+  "uxt-site-nav": {
+   "kind": "styled",
+   "sources": [
+    "PART X (new)"
+   ],
+   "scope": "global",
+   "scopes": [],
+   "example": ".uxt-site-nav",
+   "usedIn": [
+    "global/site-header-new.html"
+   ]
+  },
+  "uxt-site-menu": {
+   "kind": "styled",
+   "sources": [
+    "PART X (new)"
+   ],
+   "scope": "global",
+   "scopes": [],
+   "example": ".uxt-site-nav .uxt-site-menu",
+   "usedIn": [
+    "global/site-header-new.html"
+   ]
+  },
+  "uxt-site-menu-toggle": {
+   "kind": "styled",
+   "sources": [
+    "PART X (new)"
+   ],
+   "scope": "global",
+   "scopes": [],
+   "example": ".uxt-site-menu .uxt-site-menu-toggle",
+   "usedIn": [
+    "global/site-header-new.html"
+   ]
+  },
+  "is-open": {
+   "kind": "styled",
+   "sources": [
+    "PART X (new)"
+   ],
+   "scope": "global",
+   "scopes": [],
+   "example": ".uxt-site-menu .is-open .uxt-site-menu-toggle",
+   "usedIn": []
+  },
+  "uxt-site-menu-parent": {
+   "kind": "styled",
+   "sources": [
+    "PART X (new)"
+   ],
+   "scope": "global",
+   "scopes": [],
+   "example": ".uxt-site-menu-parent.is-open .uxt-site-menu-toggle svg",
+   "usedIn": [
+    "global/site-header-new.html"
+   ]
+  },
+  "uxt-site-submenu": {
+   "kind": "styled",
+   "sources": [
+    "PART X (new)"
+   ],
+   "scope": "global",
+   "scopes": [],
+   "example": ".uxt-site-nav .uxt-site-submenu",
+   "usedIn": [
+    "global/site-header-new.html"
+   ]
+  },
+  "uxt-site-header-actions": {
+   "kind": "styled",
+   "sources": [
+    "PART X (new)"
+   ],
+   "scope": "global",
+   "scopes": [],
+   "example": ".uxt-site-header-actions",
+   "usedIn": [
+    "global/site-header-new.html"
+   ]
+  },
+  "uxt-site-burger": {
+   "kind": "styled",
+   "sources": [
+    "PART X (new)"
+   ],
+   "scope": "global",
+   "scopes": [],
+   "example": ".uxt-site-header .uxt-site-burger",
+   "usedIn": [
+    "global/site-header-new.html"
+   ]
+  },
+  "is-menu-open": {
+   "kind": "styled",
+   "sources": [
+    "PART X (new)"
+   ],
+   "scope": "global",
+   "scopes": [],
+   "example": ".uxt-site-header.is-menu-open .uxt-site-burger span:first-child",
+   "usedIn": []
+  },
+  "is-shown": {
+   "kind": "styled",
+   "sources": [
+    "PART X (new)"
+   ],
+   "scope": "global",
+   "scopes": [],
+   "example": ".uxt-site-header.is-pinned.is-shown",
+   "usedIn": []
+  },
+  "uxt-site-end": {
+   "kind": "styled",
+   "sources": [
+    "PART X (new)"
+   ],
+   "scope": "global",
+   "scopes": [],
+   "example": ".uxt-site-end",
+   "usedIn": [
+    "global/site-footer-new.html"
+   ]
+  },
+  "uxt-site-talk": {
+   "kind": "styled",
+   "sources": [
+    "PART X (new)"
+   ],
+   "scope": "global",
+   "scopes": [],
+   "example": ".uxt-site-talk",
+   "usedIn": [
+    "global/site-footer-new.html"
+   ]
+  },
+  "uxt-site-talk-heading": {
+   "kind": "styled",
+   "sources": [
+    "PART X (new)"
+   ],
+   "scope": "global",
+   "scopes": [],
+   "example": ".uxt-site-talk-heading",
+   "usedIn": [
+    "global/site-footer-new.html"
+   ]
+  },
+  "uxt-site-talk-write": {
+   "kind": "styled",
+   "sources": [
+    "PART X (new)"
+   ],
+   "scope": "global",
+   "scopes": [],
+   "example": ".uxt-site-talk-write .uxt-h3",
+   "usedIn": [
+    "global/site-footer-new.html"
+   ]
+  },
+  "uxt-site-talk-cards": {
+   "kind": "styled",
+   "sources": [
+    "PART X (new)"
+   ],
+   "scope": "global",
+   "scopes": [],
+   "example": ".uxt-site-talk-cards",
+   "usedIn": [
+    "global/site-footer-new.html"
+   ]
+  },
+  "uxt-site-talk-founder": {
+   "kind": "styled",
+   "sources": [
+    "PART X (new)"
+   ],
+   "scope": "global",
+   "scopes": [],
+   "example": ".uxt-site-talk-founder",
+   "usedIn": [
+    "global/site-footer-new.html"
+   ]
+  },
+  "uxt-site-talk-title": {
+   "kind": "styled",
+   "sources": [
+    "PART X (new)"
+   ],
+   "scope": ".uxt-site-talk",
+   "scopes": [
+    ".uxt-site-talk"
+   ],
+   "example": ".uxt-site-talk .uxt-site-talk-title",
+   "usedIn": [
+    "global/site-footer-new.html"
+   ]
+  },
+  "uxt-site-talk-copy": {
+   "kind": "styled",
+   "sources": [
+    "PART X (new)"
+   ],
+   "scope": "global",
+   "scopes": [],
+   "example": ".uxt-site-talk-copy",
+   "usedIn": [
+    "global/site-footer-new.html"
+   ]
+  },
+  "uxt-site-talk-person": {
+   "kind": "styled",
+   "sources": [
+    "PART X (new)"
+   ],
+   "scope": "global",
+   "scopes": [],
+   "example": ".uxt-site-talk-person",
+   "usedIn": [
+    "global/site-footer-new.html"
+   ]
+  },
+  "uxt-site-talk-name": {
+   "kind": "styled",
+   "sources": [
+    "PART X (new)"
+   ],
+   "scope": ".uxt-site-talk",
+   "scopes": [
+    ".uxt-site-talk"
+   ],
+   "example": ".uxt-site-talk .uxt-site-talk-name",
+   "usedIn": [
+    "global/site-footer-new.html"
+   ]
+  },
+  "uxt-site-talk-photo": {
+   "kind": "styled",
+   "sources": [
+    "PART X (new)"
+   ],
+   "scope": ".uxt-site-talk",
+   "scopes": [
+    ".uxt-site-talk"
+   ],
+   "example": ".uxt-site-talk .uxt-site-talk-photo",
+   "usedIn": [
+    "global/site-footer-new.html"
+   ]
+  },
+  "uxt-site-talk-form": {
+   "kind": "styled",
+   "sources": [
+    "PART X (new)"
+   ],
+   "scope": "global",
+   "scopes": [],
+   "example": ".uxt-site-talk-form",
+   "usedIn": [
+    "global/site-footer-new.html"
+   ]
+  },
+  "uxt-site-talk-sent": {
+   "kind": "styled",
+   "sources": [
+    "PART X (new)"
+   ],
+   "scope": "global",
+   "scopes": [],
+   "example": ".uxt-site-talk-sent[hidden]",
+   "usedIn": [
+    "global/site-footer-new.html"
+   ]
+  },
+  "uxt-site-talk-row": {
+   "kind": "styled",
+   "sources": [
+    "PART X (new)"
+   ],
+   "scope": "global",
+   "scopes": [],
+   "example": ".uxt-site-talk-row",
+   "usedIn": [
+    "global/site-footer-new.html"
+   ]
+  },
+  "uxt-site-talk-field": {
+   "kind": "styled",
+   "sources": [
+    "PART X (new)"
+   ],
+   "scope": "global",
+   "scopes": [],
+   "example": ".uxt-site-talk-field",
+   "usedIn": [
+    "global/site-footer-new.html"
+   ]
+  },
+  "uxt-site-talk-error": {
+   "kind": "styled",
+   "sources": [
+    "PART X (new)"
+   ],
+   "scope": "global",
+   "scopes": [],
+   "example": ".uxt-site-talk .uxt-site-talk-error",
+   "usedIn": [
+    "global/site-footer-new.html"
+   ]
+  },
+  "uxt-site-talk-hp": {
+   "kind": "styled",
+   "sources": [
+    "PART X (new)"
+   ],
+   "scope": ".uxt-site-talk-form",
+   "scopes": [
+    ".uxt-site-talk-form"
+   ],
+   "example": ".uxt-site-talk-form .uxt-site-talk-hp",
+   "usedIn": [
+    "global/site-footer-new.html"
+   ]
+  },
+  "uxt-site-talk-actions": {
+   "kind": "styled",
+   "sources": [
+    "PART X (new)"
+   ],
+   "scope": "global",
+   "scopes": [],
+   "example": ".uxt-site-talk-actions",
+   "usedIn": [
+    "global/site-footer-new.html"
+   ]
+  },
+  "uxt-site-talk-note": {
+   "kind": "styled",
+   "sources": [
+    "PART X (new)"
+   ],
+   "scope": "global",
+   "scopes": [],
+   "example": ".uxt-site-talk .uxt-site-talk-note",
+   "usedIn": [
+    "global/site-footer-new.html"
    ]
   },
   "uxt-insights": {

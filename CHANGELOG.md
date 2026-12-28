@@ -2,6 +2,14 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.3.0 · 28 Dec 2026
+
+New header and footer, first used in the B2B SaaS hand-over files (v1.1).
+- `src/global/site-header-new.html`: the bar from Figma 4156:4311 with the current site menu (What We Do, White Label, Success Stories, Company, Insights) from "Phase 1 Final Pages" and the live site.
+- `src/global/site-footer-new.html`: Figma 4156:5426. Let's talk (founder card and message form) and the live footer content on one gradient. The form uses the live Contact page's handler (`uxt_contact_message`).
+- Styles in the new PART X (`src/css/parts/part-x-site.css`), two images in `assets/images/site-footer/`.
+- `footer-global.html`, the previews and the other pages are unchanged.
+
 ## 2.2.0 · 28 Dec 2026
 
 New page: B2B SaaS industry page (Figma "Industry - B2B SaaS" 4156:4308, approved).

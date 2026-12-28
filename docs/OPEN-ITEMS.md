@@ -38,7 +38,10 @@ Things that are placeholders, pending a decision, or waiting for a file. Remove 
 | FAQ: 8 of the 10 answers are not in Figma | Drafted from the brand guide and the page copy; review them |
 | Links for Read Case and Read Story | Links point to `#` |
 | Images: upload every file in `assets/images/industry-b2b-saas/` to `/wp-content/uploads/2026/12/`, same names | Images are missing in WordPress and in `dist/preview` |
-| Booking card: Figma shows new copy ("Let's make your product easier to adopt", "Prefer to write?"), but the card is global | The live global card shows. Developers' change if wanted |
+| New header and footer (`src/global/site-header-new.html`, `site-footer-new.html`) | In the hand-over files only. The developers turn off Salient's header and the footer global section on this page, or they show twice |
+| New footer images: upload both files in `assets/images/site-footer/` to `/wp-content/uploads/2026/12/`, same names | The founder photo and the large logo shape are missing in WordPress |
+| Careers link in the new footer: shown in Figma, but the live site hid it on 3 Dec and `/careers/` is a 404 | The link shows, as designed. Publish the careers page or remove the link |
+| Send one real test message from the new footer form on the live site | Tested only with a simulated reply |
 
 ## Waiting for files
 

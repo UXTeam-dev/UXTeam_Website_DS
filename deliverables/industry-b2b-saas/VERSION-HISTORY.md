@@ -4,6 +4,7 @@ Design: Figma "Industry - B2B SaaS", node `4156:4308`. Source: `src/pages/indust
 
 | Version | Date | What changed |
 |---|---|---|
+| [v1.1](v1.1/) | 28 Dec 2026 | New header and new footer (with the Let's talk cards and message form) in both files. Page content unchanged |
 | [v1.0](v1.0/) | 28 Dec 2026 | First version, built from the approved design |
 
 Each version folder has two files:
@@ -11,7 +12,9 @@ Each version folder has two files:
 - `industry-b2b-saas.html`: HTML only. Paste it into one Salient "Raw HTML" element.
 - `industry-b2b-saas-with-css.html`: HTML + CSS in one file. Opens in a browser, with images inside. Style block 2 is the CSS to add to Salient > Custom CSS.
 
-**Next version:** change the source, run `npm run build`, then `node deliverables/export-page.mjs industry-b2b-saas saas 1.1`, and add a row above. Older versions are never changed.
+From v1.1 both files include the header and footer. In WordPress, turn off the theme's header and the footer global section on this page, or they show twice. For the page body alone use `dist/wordpress/industry-b2b-saas.html`.
+
+**Next version:** change the source, run `npm run build`, then `node deliverables/export-page.mjs industry-b2b-saas saas 1.2`, and add a row above. Older versions are never changed.
 
 ## Style check, v1.0
 
