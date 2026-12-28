@@ -1923,7 +1923,8 @@
         font-size: 16px !important;
     }
 
-    /* Line and dot from each card to its thread. --pin is the length,
+    /* Line and dot from each card to its thread: cards 1 to 4 go to
+       threads 11, 2, 8 and 5, counted from the left. --pin is the length,
        --pin-top the height on the card */
     .uxt-saas .uxt-saas-scene-card::before,
     .uxt-saas .uxt-saas-scene-card::after {
@@ -1947,22 +1948,22 @@
     }
 
     .uxt-saas .uxt-saas-scene-card:nth-child(1) {
-        --pin: 29.86%;
+        --pin: calc(39.6% + 1.8px);
         --pin-top: 94px;
     }
 
     .uxt-saas .uxt-saas-scene-card:nth-child(2) {
-        --pin: 29.86%;
+        --pin: calc(39.6% + 1.8px);
         --pin-top: 90px;
     }
 
     .uxt-saas .uxt-saas-scene-card:nth-child(3) {
-        --pin: 20.11%;
+        --pin: calc(29.86% + 1.6px);
         --pin-top: 30px;
     }
 
     .uxt-saas .uxt-saas-scene-card:nth-child(4) {
-        --pin: 20.11%;
+        --pin: calc(29.86% + 1.6px);
         --pin-top: 26px;
     }
 

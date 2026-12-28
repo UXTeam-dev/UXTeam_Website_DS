@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.4.1 · 28 Dec 2026
+
+- B2B SaaS hero graphic on phones: cards 1 to 4 connect to threads 11, 2, 8 and 5, in Figma (4188:4565) and in PART W. Hand-over files v1.3.
+
 ## 2.4.0 · 28 Dec 2026
 
 B2B SaaS hero graphic, phone version, in the hand-over files v1.2.
