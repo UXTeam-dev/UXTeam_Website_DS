@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.117
+
+- Profit First app audit: the web and mobile onboarding cards now name their surface. Web (576:412): *The web app's onboarding was confusing and scattered.*, lead line "On the web app, four things competed…", UXTeam's numbered list kept. Mobile (576:422): *On mobile, onboarding asked for a lot before it gave anything back.*, with the 15 screens named, the bank choice at step 12 as an option and the mobile dashboard with no next step. The mobile cascade gets a "Step 1 · Sign up" tag, a sky ring and "Step 12 · Bank choice, optional" tag on the bank screen, and a rail reading "8 of 15 steps shown" and "Dashboard, no next step".
+
 ## 2.2.116
 
 - Profit First (576:412, app audit, old web onboarding card): the title now says *A confusing onboarding in a scattered layout.* and the copy names what was scattered. Four numbered markers sit on the old screen and match a numbered list beside it: six steps across the top with no idea how long each takes, a welcome note and a tip side by side, Cancel right beside Start, and a bank offer locked until onboarding was finished.
