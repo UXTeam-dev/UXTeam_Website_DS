@@ -10,7 +10,7 @@
      1. The detail page hero (SL-12): title, partner lockup, intro.
      2. The journey map: intro, sector tabs joined to the board,
         board, path lines, details card, drop-offs under each stage name.
-     3. What we audit: one simple panel, title left, plain tags right.
+     3. What we audit: one simple panel, title, then plain tags below.
      4. Eight numbered steps on the Deep Navy band.
      5. Four columns for the process steps, with inline 64px icons.
      6. The site footer on this page: solid Navy, without the booking card.
@@ -466,38 +466,30 @@
     color: #acb5c2 !important;
 }
 
-/* ---------- 3. What we audit (one panel: title left, plain tags right) ---------- */
+/* ---------- 3. What we audit (one panel: title, then plain tags below) ---------- */
 .uxt-cxaudit .uxt-cxaudit-audit {
     padding-top: 0;
 }
 
 .uxt-cxaudit .uxt-cxaudit-scope {
-    display: grid;
-    grid-template-columns: 300px minmax(0, 1fr);
-    align-items: center;
-    padding: 40px 0;
+    padding: 56px 40px;
     border: 1px solid var(--uxt-color-border);
     border-radius: 8px;
 }
 
 .uxt-cxaudit .uxt-cxaudit-scope .uxt-heading {
-    align-items: flex-start;
-    margin: 0 !important;
-    padding: 0 24px;
-    text-align: left;
-}
-
-.uxt-cxaudit .uxt-cxaudit-scope .uxt-h2 {
-    font-size: 32px !important;
-    text-align: left;
+    margin: 0 0 32px !important;
+    padding: 0;
 }
 
 .uxt-cxaudit .uxt-cxaudit-scope-list {
     display: flex;
     flex-wrap: wrap;
+    justify-content: center;
     gap: 10px;
-    margin: 0 !important;
-    padding: 0 24px 0 16px !important;
+    max-width: 920px;
+    margin: 0 auto !important;
+    padding: 0 !important;
 }
 
 .uxt-cxaudit .uxt-cxaudit-scope-list .uxt-p {
@@ -631,12 +623,7 @@
         padding: 189px 0 120px;
     }
     .uxt-cxaudit .uxt-cxaudit-scope {
-        grid-template-columns: minmax(0, 1fr);
-        gap: 24px;
-        padding: 32px 0;
-    }
-    .uxt-cxaudit .uxt-cxaudit-scope-list {
-        padding: 0 24px !important;
+        padding: 40px 24px;
     }
     .uxt-cxaudit .uxt-hero .uxt-h1 {
         font-size: 48px !important;
@@ -735,15 +722,10 @@
         font-size: 17px !important;
     }
     .uxt-cxaudit .uxt-cxaudit-scope {
-        gap: 20px;
-        padding: 24px 0;
+        padding: 32px 16px;
     }
-    .uxt-cxaudit .uxt-cxaudit-scope .uxt-heading,
-    .uxt-cxaudit .uxt-cxaudit-scope-list {
-        padding: 0 16px !important;
-    }
-    .uxt-cxaudit .uxt-cxaudit-scope .uxt-h2 {
-        font-size: 28px !important;
+    .uxt-cxaudit .uxt-cxaudit-scope .uxt-heading {
+        margin-bottom: 24px !important;
     }
     .uxt-cxaudit .uxt-cxaudit-scope-list {
         gap: 8px;
