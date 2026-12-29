@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.121
+
+- Profit First website audit (576:332): plain copy for the old homepage card. *The homepage never said what the app does.* "It led with “The official Profit First app” and the author's photo, but never explained how the app helps owners split their income. Below that, three buttons and a small note about needing a new bank account all competed for attention, so visitors did not know where to start."
+
 ## 2.2.120
 
 - Profit First (576:2): the old dashboard callout (576:458) is highlighted. It is now sky blue with "a debit card ad" and "no clear next step" in bold, and matching sky dashed outlines sit on the debit card banner and on the small Link, Update and Allocate buttons in the screenshot.
