@@ -748,13 +748,12 @@
          src/partials/sections/journey-map.html, wrapped in
          <div class="uxt-home uxt-cxaudit">
    Scope: .uxt-cxaudit
-   Reuses the homepage styles (Part C): hero, approach columns (Warm Glow),
+   Reuses the homepage styles (Part C): hero,
    services band (Deep Navy) and process steps. This part adds:
      1. The detail page hero (SL-12): title, partner lockup, intro.
      2. The journey map: intro, sector tabs joined to the board,
         board, path lines, details card, drop-offs under each stage name.
-     3. What we audit: three white cards with spot illustrations on the
-        homepage Warm Glow (Part C, uxt-approach).
+     3. What we audit: one simple panel, title left, plain tags right.
      4. Eight numbered steps on the Deep Navy band.
      5. Four columns for the process steps, with inline 64px icons.
      6. The site footer on this page: solid Navy, without the booking card.
@@ -1210,51 +1209,45 @@
     color: #acb5c2 !important;
 }
 
-/* ---------- 3. What we audit (white cards on Warm Glow) ---------- */
-.uxt-cxaudit .uxt-cxaudit-scope {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 30px;
+/* ---------- 3. What we audit (one panel: title left, plain tags right) ---------- */
+.uxt-cxaudit .uxt-cxaudit-audit {
+    padding-top: 0;
 }
 
-.uxt-cxaudit .uxt-cxaudit-scope-card {
-    display: flex;
-    flex-direction: column;
-    overflow: hidden;
-    background: #ffffff;
+.uxt-cxaudit .uxt-cxaudit-scope {
+    display: grid;
+    grid-template-columns: 300px minmax(0, 1fr);
+    align-items: center;
+    padding: 40px 0;
     border: 1px solid var(--uxt-color-border);
     border-radius: 8px;
 }
 
-/* Mist panel with a spot illustration (docs/GRAPHICS.md 5) */
-.uxt-cxaudit .uxt-cxaudit-scope-art {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    height: 188px;
-    background: #f2f3f8;
-    border-bottom: 1px solid rgba(172, 181, 194, 0.5);
+.uxt-cxaudit .uxt-cxaudit-scope .uxt-heading {
+    align-items: flex-start;
+    margin: 0 !important;
+    padding: 0 24px;
+    text-align: left;
 }
 
-.uxt-cxaudit .uxt-cxaudit-scope-art svg {
-    display: block;
-    width: 200px;
-    height: 140px;
-}
-
-.uxt-cxaudit .uxt-cxaudit-scope-text {
-    padding: 32px 32px 20px;
+.uxt-cxaudit .uxt-cxaudit-scope .uxt-h2 {
+    font-size: 32px !important;
+    text-align: left;
 }
 
 .uxt-cxaudit .uxt-cxaudit-scope-list {
-    margin: 16px 0 0 !important;
-    padding: 0 !important;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 0 !important;
+    padding: 0 24px 0 16px !important;
 }
 
 .uxt-cxaudit .uxt-cxaudit-scope-list .uxt-p {
-    padding: 11px 0 !important;
+    padding: 8px 16px !important;
     list-style: none !important;
-    border-top: 1px solid rgba(172, 181, 194, 0.5);
+    background: #f2f3f8;
+    border-radius: 8px;
 }
 
 /* ---------- 4. How it comes together (Deep Navy) ---------- */
@@ -1380,14 +1373,16 @@
     .uxt-cxaudit.uxt-home > .uxt-full.uxt-hero:first-child {
         padding: 189px 0 120px;
     }
+    .uxt-cxaudit .uxt-cxaudit-scope {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 24px;
+        padding: 32px 0;
+    }
+    .uxt-cxaudit .uxt-cxaudit-scope-list {
+        padding: 0 24px !important;
+    }
     .uxt-cxaudit .uxt-hero .uxt-h1 {
         font-size: 48px !important;
-    }
-    .uxt-cxaudit .uxt-cxaudit-scope {
-        gap: 20px;
-    }
-    .uxt-cxaudit .uxt-cxaudit-scope-text {
-        padding: 24px 24px 12px;
     }
     .uxt-cxaudit .uxt-cxaudit-wires {
         display: none;
@@ -1441,21 +1436,8 @@
     .uxt-cxaudit-end .uxt-main-footer {
         padding-top: calc((100vw - 60px) * 0.1445 - 10px);
     }
-    /* One card per row: drawing left, list right */
     .uxt-cxaudit .uxt-hero .uxt-h1 {
         font-size: 40px !important;
-    }
-    .uxt-cxaudit .uxt-cxaudit-scope {
-        grid-template-columns: 1fr;
-    }
-    .uxt-cxaudit .uxt-cxaudit-scope-card {
-        display: grid;
-        grid-template-columns: 260px minmax(0, 1fr);
-    }
-    .uxt-cxaudit .uxt-cxaudit-scope-art {
-        height: auto;
-        border-right: 1px solid rgba(172, 181, 194, 0.5);
-        border-bottom: 0;
     }
     .uxt-cxaudit .uxt-step-icon svg {
         width: 56px;
@@ -1491,17 +1473,26 @@
         width: 18px;
         height: 18px;
     }
-    .uxt-cxaudit .uxt-cxaudit-scope-card {
-        display: flex;
-    }
-    .uxt-cxaudit .uxt-cxaudit-scope-art {
-        height: 172px;
-        border-right: 0;
-        border-bottom: 1px solid rgba(172, 181, 194, 0.5);
-    }
     .uxt-cxaudit .uxt-cxaudit-tab {
         min-height: 56px;
         font-size: 17px !important;
+    }
+    .uxt-cxaudit .uxt-cxaudit-scope {
+        gap: 20px;
+        padding: 24px 0;
+    }
+    .uxt-cxaudit .uxt-cxaudit-scope .uxt-heading,
+    .uxt-cxaudit .uxt-cxaudit-scope-list {
+        padding: 0 16px !important;
+    }
+    .uxt-cxaudit .uxt-cxaudit-scope .uxt-h2 {
+        font-size: 28px !important;
+    }
+    .uxt-cxaudit .uxt-cxaudit-scope-list {
+        gap: 8px;
+    }
+    .uxt-cxaudit .uxt-cxaudit-scope-list .uxt-p {
+        padding: 6px 12px !important;
     }
     .uxt-cxaudit .uxt-cxaudit-journey {
         padding-top: 72px;

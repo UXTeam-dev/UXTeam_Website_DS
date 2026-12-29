@@ -35,7 +35,7 @@ Things that are placeholders, pending a decision, or waiting for a file. Remove 
 | Use `dist/wordpress/footer-cx-audit-blueprint.html` on this page in place of the footer global section (owner, 29 Dec 2026: no booking card, solid Navy) | The live page would show the global booking card and footer; the preview is right |
 | Use `dist/wordpress/header-cx-audit-blueprint.html` on this page in place of Salient's header (never both). It is the shared new header (PART X) with Let's Talk linked to the Book a Discovery Call page | Salient's header would show; its menu is the same |
 | Confirm with AltaDX that the page can be public, or keep it unlisted | Built, not published |
-| Wording of steps 07 and 08 in "How it comes together", and the three group titles in "What we audit" | Written here from the owner's notes |
+| Wording of steps 07 and 08 in "How it comes together" | Written here from the owner's notes |
 
 ## Waiting for files
 

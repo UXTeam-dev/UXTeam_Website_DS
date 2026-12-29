@@ -2,6 +2,11 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.3.1 · 29 Dec 2026
+
+CX audit blueprint: What we audit is one simple panel again, as in the original file, by the owner's request: title left, the same 14 items as plain tags right. The cards, illustrations, group titles and Warm Glow are gone.
+- **Handover:** updated page file and PART W in `dist/css/uxteam-site-additions.css`.
+
 ## 2.3.0 · 29 Dec 2026
 
 CX audit blueprint: the real site navigation in place of the preview stand-in, by the owner's request.

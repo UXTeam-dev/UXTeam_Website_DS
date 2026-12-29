@@ -1467,7 +1467,6 @@
    "scopes": [],
    "example": ".uxt-home .uxt-approach",
    "usedIn": [
-    "pages/cx-audit-blueprint.html",
     "pages/homepage.html",
     "partials/sections/approach-stats.html"
    ]
@@ -4957,6 +4956,20 @@
     "partials/sections/journey-map-script.html"
    ]
   },
+  "uxt-cxaudit-audit": {
+   "kind": "styled",
+   "sources": [
+    "PART W (new)"
+   ],
+   "scope": ".uxt-cxaudit",
+   "scopes": [
+    ".uxt-cxaudit"
+   ],
+   "example": ".uxt-cxaudit .uxt-cxaudit-audit",
+   "usedIn": [
+    "pages/cx-audit-blueprint.html"
+   ]
+  },
   "uxt-cxaudit-scope": {
    "kind": "styled",
    "sources": [
@@ -4967,48 +4980,6 @@
     ".uxt-cxaudit"
    ],
    "example": ".uxt-cxaudit .uxt-cxaudit-scope",
-   "usedIn": [
-    "pages/cx-audit-blueprint.html"
-   ]
-  },
-  "uxt-cxaudit-scope-card": {
-   "kind": "styled",
-   "sources": [
-    "PART W (new)"
-   ],
-   "scope": ".uxt-cxaudit",
-   "scopes": [
-    ".uxt-cxaudit"
-   ],
-   "example": ".uxt-cxaudit .uxt-cxaudit-scope-card",
-   "usedIn": [
-    "pages/cx-audit-blueprint.html"
-   ]
-  },
-  "uxt-cxaudit-scope-art": {
-   "kind": "styled",
-   "sources": [
-    "PART W (new)"
-   ],
-   "scope": ".uxt-cxaudit",
-   "scopes": [
-    ".uxt-cxaudit"
-   ],
-   "example": ".uxt-cxaudit .uxt-cxaudit-scope-art",
-   "usedIn": [
-    "pages/cx-audit-blueprint.html"
-   ]
-  },
-  "uxt-cxaudit-scope-text": {
-   "kind": "styled",
-   "sources": [
-    "PART W (new)"
-   ],
-   "scope": ".uxt-cxaudit",
-   "scopes": [
-    ".uxt-cxaudit"
-   ],
-   "example": ".uxt-cxaudit .uxt-cxaudit-scope-text",
    "usedIn": [
     "pages/cx-audit-blueprint.html"
    ]
