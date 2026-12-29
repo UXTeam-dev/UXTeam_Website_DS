@@ -195,3 +195,4 @@ The Qwary case study is told as a product design partnership across four product
 | Page | Live URL | Blueprint |
 |---|---|---|
 | What we do | https://new.ux.team/what-we-do/ | LLM.md 15.4 |
+- Profit First, Dec 30 2026: frame 707:10 "Design A · v9 simple · KPIs at the screens" (copy of 576:2 at x -3026) adds before data at the old screens and KPI tiles at the redesigned screens, from the App Audit KPI table (Ra92HQLk0kRI9uaTnEW871, node 425:3).

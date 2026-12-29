@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.144
+
+- Profit First: new copy of UXTeam's working frame, "Design A · v9 simple · KPIs at the screens (Dec 30, 2026)" (707:10, left of 576:2), with data placed at the screens it belongs to, from the December KPI table (positives only for the redesign, no user counts). Old design: homepage card "Only 11.9% of homepage visits went on to another page"; heatmap "Only 14.6% of visitors scrolled to the end of a page"; web onboarding card 41.6% went past the register page, 7.9% ran a first allocation; mobile onboarding card 27.1% of installs started onboarding, 21 min median time, 19.7% reached the bank step, 2.4% connected a bank; old dashboard "26% of all page views were on Settings" and "Only 9.8% of dashboard users opened the Planner"; business challenge two support-ticket cards (no self-serve cancellation; owners outside the US blocked at the bank step). Redesign, in UXTeam's tile design: website page views beyond the homepage +124% and 1 in 3 who build a free plan then register; dashboard Planner +48% and Settings share 40% lower; mobile onboarding +79%, 71% faster, +954% bank connection, 73% fewer failed bank links (with a low-confidence data line); module callouts on Allocation +110%, Profit planner +112%, Profit distributor +151%; self-serve cancellation and owners outside the US 61% finishing the bank step; gamification opens per person a day +63%, people who open a tool +138%, weekly active +36%. Sections restacked; 576:2 is unchanged.
+
 ## 2.2.143
 
 - Profit First, UXTeam's copy (576:2): hero, overview and 4.1 Results moved to the December KPI table. Hero title "How UXTeam helped Profit First App, +461% activation". Overview card: +461%, "More new web accounts activate after our redesign", from 7.9% to 44.3%, Nov to Dec 2026. 4.1 Results funnel (697:1044): three steps, registered, went past the register page 41.6% to 67.8% (+63%), ran a first allocation 7.9% to 44.3% (+461%); the bank step row is removed (no web figure in the table); note names Google Analytics; card height kept.
