@@ -22,7 +22,7 @@
           <span class="uxt-cxaudit-key uxt-cxaudit-key-drop" aria-hidden="true"></span>
           <div>
             <p class="uxt-label">Drop-offs</p>
-            <p class="uxt-p uxt-p-xs">The gray strips show where people are lost between stages. Between two platforms there is usually no tracking, so these gaps are hard to measure. That is why clear user segments and connected data matter most here.</p>
+            <p class="uxt-p uxt-p-xs">The gray notes show where people are lost between stages. Between two platforms there is usually no tracking, so these gaps are hard to measure. That is why clear user segments and connected data matter most here.</p>
           </div>
         </div>
       </div>
@@ -34,6 +34,11 @@
       </div>
       <div class="uxt-cxaudit-map">
         <svg class="uxt-cxaudit-wires" aria-hidden="true" focusable="false"></svg>
+        <div class="uxt-cxaudit-heads" aria-hidden="true">
+          <span class="uxt-accent">Stage</span>
+          <span class="uxt-accent">Touchpoints</span>
+          <span class="uxt-accent">Drop-offs</span>
+        </div>
         <ol class="uxt-cxaudit-board">
         <li class="uxt-cxaudit-stage" data-stage="0">
           <div class="uxt-cxaudit-stage-name">
@@ -51,13 +56,13 @@
               <button type="button" class="uxt-cxaudit-node" data-node="maps" aria-expanded="false">Maps</button>
               <button type="button" class="uxt-cxaudit-node" data-node="mktsrc" aria-expanded="false">Booking apps</button>
             </div>
-            <div class="uxt-cxaudit-drop">
-              <p class="uxt-label uxt-cxaudit-drop-title">Drop-off</p>
-              <ul class="uxt-cxaudit-drop-list" data-stage-drop>
-                <li class="uxt-p uxt-p-xs">Clicked an ad or email, but the page never loaded</li>
-                <li class="uxt-p uxt-p-xs">Viewed a Maps or booking app profile, but took no action</li>
-              </ul>
-            </div>
+          </div>
+          <div class="uxt-cxaudit-drop">
+            <p class="uxt-label uxt-cxaudit-drop-title">Drop-offs</p>
+            <ul class="uxt-cxaudit-drop-list" data-stage-drop>
+              <li class="uxt-p uxt-p-xs">Clicked an ad or email, but the page never loaded</li>
+              <li class="uxt-p uxt-p-xs">Viewed a Maps or booking app profile, but took no action</li>
+            </ul>
           </div>
         </li>
         <li class="uxt-cxaudit-stage" data-stage="1">
@@ -74,13 +79,13 @@
               <button type="button" class="uxt-cxaudit-node" data-node="list" aria-expanded="false">Google listing</button>
               <button type="button" class="uxt-cxaudit-node" data-node="mkt" aria-expanded="false">Marketplace page</button>
             </div>
-            <div class="uxt-cxaudit-drop">
-              <p class="uxt-label uxt-cxaudit-drop-title">Drop-off</p>
-              <ul class="uxt-cxaudit-drop-list" data-stage-drop>
-                <li class="uxt-p uxt-p-xs">Left the landing page or website without exploring</li>
-                <li class="uxt-p uxt-p-xs">Saw the app store page, but never installed</li>
-              </ul>
-            </div>
+          </div>
+          <div class="uxt-cxaudit-drop">
+            <p class="uxt-label uxt-cxaudit-drop-title">Drop-offs</p>
+            <ul class="uxt-cxaudit-drop-list" data-stage-drop>
+              <li class="uxt-p uxt-p-xs">Left the landing page or website without exploring</li>
+              <li class="uxt-p uxt-p-xs">Saw the app store page, but never installed</li>
+            </ul>
           </div>
         </li>
         <li class="uxt-cxaudit-stage" data-stage="2">
@@ -96,12 +101,12 @@
               <button type="button" class="uxt-cxaudit-node" data-node="rev" aria-expanded="false">Reviews</button>
               <button type="button" class="uxt-cxaudit-node" data-node="cls" aria-expanded="false">Classes &amp; locations</button>
             </div>
-            <div class="uxt-cxaudit-drop">
-              <p class="uxt-label uxt-cxaudit-drop-title">Drop-off</p>
-              <ul class="uxt-cxaudit-drop-list" data-stage-drop>
-                <li class="uxt-p uxt-p-xs">Browsed plans, classes, reviews or chat, but took no step</li>
-              </ul>
-            </div>
+          </div>
+          <div class="uxt-cxaudit-drop">
+            <p class="uxt-label uxt-cxaudit-drop-title">Drop-offs</p>
+            <ul class="uxt-cxaudit-drop-list" data-stage-drop>
+              <li class="uxt-p uxt-p-xs">Browsed plans, classes, reviews or chat, but took no step</li>
+            </ul>
           </div>
         </li>
         <li class="uxt-cxaudit-stage" data-stage="3">
@@ -116,12 +121,12 @@
               <button type="button" class="uxt-cxaudit-node" data-node="intro" aria-expanded="false">Buy an intro offer</button>
               <button type="button" class="uxt-cxaudit-node" data-node="enq" aria-expanded="false">Inquire</button>
             </div>
-            <div class="uxt-cxaudit-drop">
-              <p class="uxt-label uxt-cxaudit-drop-title">Drop-off</p>
-              <ul class="uxt-cxaudit-drop-list" data-stage-drop>
-                <li class="uxt-p uxt-p-xs">Picked join, trial, offer or inquiry, but left before checkout</li>
-              </ul>
-            </div>
+          </div>
+          <div class="uxt-cxaudit-drop">
+            <p class="uxt-label uxt-cxaudit-drop-title">Drop-offs</p>
+            <ul class="uxt-cxaudit-drop-list" data-stage-drop>
+              <li class="uxt-p uxt-p-xs">Picked join, trial, offer or inquiry, but left before checkout</li>
+            </ul>
           </div>
         </li>
         <li class="uxt-cxaudit-stage" data-stage="4">
@@ -137,13 +142,13 @@
               <span class="uxt-cxaudit-link" aria-hidden="true"></span>
               <button type="button" class="uxt-cxaudit-node" data-node="f3" aria-expanded="false">Confirmed</button>
             </div>
-            <div class="uxt-cxaudit-drop">
-              <p class="uxt-label uxt-cxaudit-drop-title">Drop-off</p>
-              <ul class="uxt-cxaudit-drop-list" data-stage-drop>
-                <li class="uxt-p uxt-p-xs">Left at details or payment</li>
-                <li class="uxt-p uxt-p-xs">Confirmed, but never showed up</li>
-              </ul>
-            </div>
+          </div>
+          <div class="uxt-cxaudit-drop">
+            <p class="uxt-label uxt-cxaudit-drop-title">Drop-offs</p>
+            <ul class="uxt-cxaudit-drop-list" data-stage-drop>
+              <li class="uxt-p uxt-p-xs">Left at details or payment</li>
+              <li class="uxt-p uxt-p-xs">Confirmed, but never showed up</li>
+            </ul>
           </div>
         </li>
         <li class="uxt-cxaudit-stage" data-stage="5">
@@ -159,13 +164,13 @@
               <button type="button" class="uxt-cxaudit-node" data-node="book" aria-expanded="false">First booking</button>
               <button type="button" class="uxt-cxaudit-node" data-node="appd" aria-expanded="false">App download</button>
             </div>
-            <div class="uxt-cxaudit-drop">
-              <p class="uxt-label uxt-cxaudit-drop-title">Drop-off</p>
-              <ul class="uxt-cxaudit-drop-list" data-stage-drop>
-                <li class="uxt-p uxt-p-xs">Ignored the welcome email or never installed the app</li>
-                <li class="uxt-p uxt-p-xs">Trial ended, never joined</li>
-              </ul>
-            </div>
+          </div>
+          <div class="uxt-cxaudit-drop">
+            <p class="uxt-label uxt-cxaudit-drop-title">Drop-offs</p>
+            <ul class="uxt-cxaudit-drop-list" data-stage-drop>
+              <li class="uxt-p uxt-p-xs">Ignored the welcome email or never installed the app</li>
+              <li class="uxt-p uxt-p-xs">Trial ended, never joined</li>
+            </ul>
           </div>
         </li>
         <li class="uxt-cxaudit-stage" data-stage="6">
@@ -180,13 +185,13 @@
               <button type="button" class="uxt-cxaudit-node" data-node="app" aria-expanded="false">Member app</button>
               <button type="button" class="uxt-cxaudit-node" data-node="portal" aria-expanded="false">Member portal</button>
             </div>
-            <div class="uxt-cxaudit-drop">
-              <p class="uxt-label uxt-cxaudit-drop-title">Drop-off</p>
-              <ul class="uxt-cxaudit-drop-list" data-stage-drop>
-                <li class="uxt-p uxt-p-xs">Stopped visiting or using the app</li>
-                <li class="uxt-p uxt-p-xs">Ignored reminders and offers</li>
-              </ul>
-            </div>
+          </div>
+          <div class="uxt-cxaudit-drop">
+            <p class="uxt-label uxt-cxaudit-drop-title">Drop-offs</p>
+            <ul class="uxt-cxaudit-drop-list" data-stage-drop>
+              <li class="uxt-p uxt-p-xs">Stopped visiting or using the app</li>
+              <li class="uxt-p uxt-p-xs">Ignored reminders and offers</li>
+            </ul>
           </div>
         </li>
         <li class="uxt-cxaudit-stage" data-stage="7">
@@ -200,13 +205,13 @@
               <button type="button" class="uxt-cxaudit-node" data-node="cancel" aria-expanded="false">Freezes or cancels</button>
               <button type="button" class="uxt-cxaudit-node" data-node="renew" aria-expanded="false">Renews · upgrades</button>
             </div>
-            <div class="uxt-cxaudit-drop">
-              <p class="uxt-label uxt-cxaudit-drop-title">Drop-off</p>
-              <ul class="uxt-cxaudit-drop-list" data-stage-drop>
-                <li class="uxt-p uxt-p-xs">Payment failed and was never updated</li>
-                <li class="uxt-p uxt-p-xs">Froze or cancelled, never came back</li>
-              </ul>
-            </div>
+          </div>
+          <div class="uxt-cxaudit-drop">
+            <p class="uxt-label uxt-cxaudit-drop-title">Drop-offs</p>
+            <ul class="uxt-cxaudit-drop-list" data-stage-drop>
+              <li class="uxt-p uxt-p-xs">Payment failed and was never updated</li>
+              <li class="uxt-p uxt-p-xs">Froze or cancelled, never came back</li>
+            </ul>
           </div>
         </li>
         <li class="uxt-cxaudit-stage" data-stage="8">
@@ -221,13 +226,13 @@
               <button type="button" class="uxt-cxaudit-node" data-node="refer" aria-expanded="false">Refers a friend</button>
               <button type="button" class="uxt-cxaudit-node" data-node="share" aria-expanded="false">Shares on social</button>
             </div>
-            <div class="uxt-cxaudit-drop">
-              <p class="uxt-label uxt-cxaudit-drop-title">Drop-off</p>
-              <ul class="uxt-cxaudit-drop-list" data-stage-drop>
-                <li class="uxt-p uxt-p-xs">Ignored the win-back</li>
-                <li class="uxt-p uxt-p-xs">Never left a review or referred anyone</li>
-              </ul>
-            </div>
+          </div>
+          <div class="uxt-cxaudit-drop">
+            <p class="uxt-label uxt-cxaudit-drop-title">Drop-offs</p>
+            <ul class="uxt-cxaudit-drop-list" data-stage-drop>
+              <li class="uxt-p uxt-p-xs">Ignored the win-back</li>
+              <li class="uxt-p uxt-p-xs">Never left a review or referred anyone</li>
+            </ul>
           </div>
         </li>
         </ol>

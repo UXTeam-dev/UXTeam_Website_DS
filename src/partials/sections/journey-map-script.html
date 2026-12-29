@@ -183,9 +183,8 @@
     svg.innerHTML = '<defs><marker id="uxt-cxaudit-arrow" viewBox="0 0 8 10" refX="7" refY="5" markerWidth="9" markerHeight="10" orient="auto" markerUnits="userSpaceOnUse"><path d="M0.5 0.5L7 5L0.5 9.5" fill="none" stroke="#0a1b33" stroke-width="1.5"/></marker></defs>';
     rows.forEach(function (row, i) {
       if (i === rows.length - 1) return;
-      var top = row.querySelector('.uxt-cxaudit-nodes').getBoundingClientRect().bottom;
-      var strip = row.querySelector('.uxt-cxaudit-drop').getBoundingClientRect().top;
-      var y = Math.round((top + strip) / 2 - m.top) + 0.5;
+      /* the shared line runs just above the border between two stages */
+      var y = Math.round(row.getBoundingClientRect().bottom - m.top) - 15.5;
       links.forEach(function (l) {
         if (!STAGES[i].nodes[l[0]] || STAGES[i].nodes[l[1]]) return;
         var a = buttons[l[0]].getBoundingClientRect();

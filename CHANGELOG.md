@@ -2,6 +2,13 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.4 · 29 Dec 2026
+
+CX audit blueprint, changes asked for by the owner.
+- Hero: more space above the title (176 desktop, 136 tablet, 112 mobile).
+- Journey map: drop-offs moved out from between the boxes into their own column on the right, so the path lines no longer cross them. New column heads (Stage, Touchpoints, Drop-offs). On tablet and mobile, where no lines are drawn, they stay under the boxes.
+- **Handover:** updated PART W in `dist/css/uxteam-site-additions.css`.
+
 ## 2.2.3 · 29 Dec 2026
 
 CX audit blueprint, changes asked for by the owner.

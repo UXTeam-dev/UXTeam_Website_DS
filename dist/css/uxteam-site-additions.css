@@ -752,7 +752,7 @@
    services band (Deep Navy) and process steps. This part adds:
      1. The detail page hero (SL-12): title, partner lockup, intro.
      2. The journey map: legend, sector tabs joined to the board,
-        board, path lines, drop-off strips, details card.
+        board, path lines, drop-off column, details card.
      3. What we audit: three white cards with spot illustrations on the
         homepage Warm Glow (Part C, uxt-approach).
      4. Eight numbered steps on the Deep Navy band.
@@ -778,8 +778,8 @@
 /* The text ends on slate, then a long fade eases out to pure white, so no
    edge shows where the next section starts */
 .uxt-cxaudit .uxt-hero {
-    padding: 104px 0 470px;
-    background: linear-gradient(180deg, #0d1315 0%, rgba(10, 27, 51, 0.9) 28%, #5c6d85 56%, rgba(92, 109, 133, 0.76) 64%, rgba(92, 109, 133, 0.48) 73%, rgba(92, 109, 133, 0.24) 82%, rgba(92, 109, 133, 0.08) 91%, rgba(92, 109, 133, 0) 100%), #ffffff;
+    padding: 176px 0 470px;
+    background: linear-gradient(180deg, #0d1315 0%, rgba(10, 27, 51, 0.9) 30%, #5c6d85 59%, rgba(92, 109, 133, 0.76) 66%, rgba(92, 109, 133, 0.48) 75%, rgba(92, 109, 133, 0.24) 83%, rgba(92, 109, 133, 0.08) 92%, rgba(92, 109, 133, 0) 100%), #ffffff;
 }
 
 /* Inner page H1: Aeonik Medium 64 (LLM.md 8.4) */
@@ -902,7 +902,7 @@
     gap: 16px;
 }
 
-/* The key repeats the map: a white box, a gray strip */
+/* The key repeats the map: a white box, a gray note */
 .uxt-cxaudit .uxt-cxaudit-key {
     display: flex;
     flex: none;
@@ -937,7 +937,7 @@
 
 .uxt-cxaudit .uxt-cxaudit-stage {
     display: grid;
-    grid-template-columns: 220px minmax(0, 1fr);
+    grid-template-columns: 196px minmax(0, 1fr) 244px;
     margin: 0 !important;
     padding: 0 !important;
     list-style: none !important;
@@ -951,7 +951,8 @@
     display: flex;
     flex-direction: column;
     gap: 4px;
-    padding: 28px 24px;
+    justify-content: center;
+    padding: 24px 12px 24px 20px;
     border-right: 1px solid rgba(172, 181, 194, 0.5);
 }
 
@@ -969,8 +970,33 @@
     color: var(--uxt-color-border);
 }
 
+.uxt-cxaudit .uxt-cxaudit-heads {
+    display: grid;
+    grid-template-columns: 196px minmax(0, 1fr) 244px;
+    border: 1px solid var(--uxt-color-border);
+    border-top: 0;
+    border-bottom-color: rgba(172, 181, 194, 0.5);
+    background: #ffffff;
+}
+
+.uxt-cxaudit .uxt-cxaudit-heads .uxt-accent {
+    padding: 12px 20px !important;
+    font-size: 16px !important;
+}
+
+.uxt-cxaudit .uxt-cxaudit-heads .uxt-accent + .uxt-accent {
+    border-left: 1px solid rgba(172, 181, 194, 0.5);
+}
+
+.uxt-cxaudit .uxt-cxaudit-heads .uxt-accent:last-child {
+    background: #f2f3f8;
+}
+
 .uxt-cxaudit .uxt-cxaudit-path {
-    padding: 28px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 40px 12px;
 }
 
 .uxt-cxaudit .uxt-cxaudit-nodes {
@@ -1048,8 +1074,7 @@
     transform: rotate(45deg);
 }
 
-/* Path lines, drawn by the script and shown only for the box in focus.
-   They pass behind the drop-off strip. */
+/* Path lines, drawn by the script and shown only for the box in focus. */
 .uxt-cxaudit .uxt-cxaudit-wires {
     position: absolute;
     inset: 0;
@@ -1072,41 +1097,49 @@
     opacity: 1;
 }
 
-/* Drop-off strip: one quiet line of text on Mist, under the boxes */
+/* Drop-offs: their own Mist column on the right, clear of the path lines */
 .uxt-cxaudit .uxt-cxaudit-drop {
-    position: relative;
-    z-index: 2;
     display: flex;
-    align-items: center;
-    gap: 12px;
-    margin-top: 36px;
-    padding: 10px 12px;
-    border-radius: 8px;
+    flex-direction: column;
+    justify-content: center;
+    padding: 20px;
+    border-left: 1px solid rgba(172, 181, 194, 0.5);
     background: #f2f3f8;
 }
 
+.uxt-cxaudit .uxt-cxaudit-stage:last-child .uxt-cxaudit-drop {
+    border-bottom-right-radius: 7px;
+}
+
+/* The column head names it on desktop; screen readers still get the label */
 .uxt-cxaudit .uxt-cxaudit-drop-title {
-    flex: none;
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
     font-size: 15px !important;
     color: var(--uxt-color-navy) !important;
 }
 
 .uxt-cxaudit .uxt-cxaudit-drop-list {
     display: flex;
-    flex: 1;
-    flex-wrap: wrap;
-    gap: 4px 12px;
+    flex-direction: column;
+    gap: 8px;
     margin: 0 !important;
     padding: 0 !important;
 }
 
 .uxt-cxaudit .uxt-cxaudit-drop-list .uxt-p {
-    padding-left: 12px !important;
     font-size: 15px !important;
-    line-height: 1.45 !important;
+    line-height: 1.4 !important;
     list-style: none !important;
     text-wrap: pretty;
-    border-left: 1px solid rgba(10, 27, 51, 0.25);
+}
+
+.uxt-cxaudit .uxt-cxaudit-drop-list .uxt-p + .uxt-p {
+    padding-top: 8px !important;
+    border-top: 1px solid rgba(10, 27, 51, 0.15);
 }
 
 /* Details card: a Navy panel beside the box */
@@ -1345,45 +1378,39 @@
 /* ---------- Small desktop ---------- */
 @media (max-width: 1280px) {
     .uxt-cxaudit .uxt-cxaudit-stage {
-        grid-template-columns: 180px minmax(0, 1fr);
+        grid-template-columns: 132px minmax(0, 1fr) 176px;
+    }
+    .uxt-cxaudit .uxt-cxaudit-heads {
+        grid-template-columns: 132px minmax(0, 1fr) 176px;
+    }
+    .uxt-cxaudit .uxt-cxaudit-heads .uxt-accent {
+        padding: 12px !important;
     }
     .uxt-cxaudit .uxt-cxaudit-stage-name {
-        padding: 28px 16px;
+        padding: 24px 4px 24px 12px;
+    }
+    .uxt-cxaudit .uxt-cxaudit-stage-name .uxt-h3-sm {
+        font-size: 20px !important;
+    }
+    .uxt-cxaudit .uxt-cxaudit-drop {
+        padding: 16px 12px;
     }
     .uxt-cxaudit .uxt-cxaudit-path {
-        padding: 28px 12px;
+        padding: 40px 6px;
     }
     .uxt-cxaudit .uxt-cxaudit-nodes {
-        gap: 6px;
+        gap: 4px;
     }
     .uxt-cxaudit .uxt-cxaudit-node {
-        padding: 6px 4px !important;
+        padding: 6px 2px !important;
         font-size: 14px !important;
-    }
-}
-
-/* Small desktop only: keep each drop-off on one line */
-@media (min-width: 1025px) and (max-width: 1280px) {
-    .uxt-cxaudit .uxt-cxaudit-drop {
-        gap: 8px;
-        padding: 10px 8px;
-    }
-    .uxt-cxaudit .uxt-cxaudit-drop-title,
-    .uxt-cxaudit .uxt-cxaudit-drop-list .uxt-p {
-        font-size: 14px !important;
-    }
-    .uxt-cxaudit .uxt-cxaudit-drop-list {
-        gap: 4px 8px;
-    }
-    .uxt-cxaudit .uxt-cxaudit-drop-list .uxt-p {
-        padding-left: 8px !important;
     }
 }
 
 /* ---------- Tablet: no lines, boxes wrap, the card opens in the flow ---------- */
 @media (max-width: 1024px) {
     .uxt-cxaudit .uxt-hero {
-        padding: 80px 0 380px;
+        padding: 136px 0 380px;
     }
     .uxt-cxaudit .uxt-hero .uxt-h1 {
         font-size: 48px !important;
@@ -1401,18 +1428,25 @@
         grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 32px;
     }
+    .uxt-cxaudit .uxt-cxaudit-heads {
+        display: none;
+    }
     .uxt-cxaudit .uxt-cxaudit-stage {
-        grid-template-columns: 1fr;
+        grid-template-columns: minmax(0, 1fr);
     }
     .uxt-cxaudit .uxt-cxaudit-stage-name {
         flex-direction: row;
         align-items: baseline;
+        justify-content: flex-start;
         gap: 12px;
         padding: 24px 24px 0;
         border-right: 0;
     }
+    .uxt-cxaudit .uxt-cxaudit-stage-name .uxt-h3-sm {
+        font-size: 24px !important;
+    }
     .uxt-cxaudit .uxt-cxaudit-path {
-        padding: 16px 24px 24px;
+        padding: 16px 24px;
     }
     .uxt-cxaudit .uxt-cxaudit-nodes {
         display: grid;
@@ -1428,7 +1462,17 @@
         font-size: 16px !important;
     }
     .uxt-cxaudit .uxt-cxaudit-drop {
-        margin-top: 16px;
+        gap: 6px;
+        margin: 0 24px 24px;
+        padding: 14px 16px;
+        border-left: 0;
+        border-radius: 8px !important;
+    }
+    .uxt-cxaudit .uxt-cxaudit-drop-title {
+        position: static;
+        width: auto;
+        height: auto;
+        clip-path: none;
     }
     .uxt-cxaudit .uxt-cxaudit-card {
         position: relative;
@@ -1477,7 +1521,7 @@
 /* ---------- Mobile ---------- */
 @media (max-width: 767px) {
     .uxt-cxaudit .uxt-hero {
-        padding: 64px 0 320px;
+        padding: 112px 0 320px;
     }
     .uxt-cxaudit .uxt-hero .uxt-h1 {
         font-size: 32px !important;
@@ -1518,6 +1562,9 @@
     .uxt-cxaudit .uxt-cxaudit-stage-name {
         padding: 20px 16px 0;
     }
+    .uxt-cxaudit .uxt-cxaudit-stage-name .uxt-h3-sm {
+        font-size: 20px !important;
+    }
     .uxt-cxaudit .uxt-cxaudit-path {
         padding: 16px;
     }
@@ -1544,23 +1591,7 @@
         transform: rotate(135deg);
     }
     .uxt-cxaudit .uxt-cxaudit-drop {
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 8px;
-        padding: 12px 16px;
-    }
-    .uxt-cxaudit .uxt-cxaudit-drop-list {
-        flex-direction: column;
-        width: 100%;
-        gap: 8px;
-    }
-    .uxt-cxaudit .uxt-cxaudit-drop-list .uxt-p {
-        padding-left: 0 !important;
-        border-left: 0;
-    }
-    .uxt-cxaudit .uxt-cxaudit-drop-list .uxt-p + .uxt-p {
-        padding-top: 8px !important;
-        border-top: 1px solid rgba(10, 27, 51, 0.15);
+        margin: 0 16px 16px;
     }
     .uxt-cxaudit .uxt-cxaudit-card {
         padding: 20px 16px;

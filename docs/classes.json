@@ -176,7 +176,8 @@
     "PART C",
     "PART D",
     "PART M",
-    "PART R"
+    "PART R",
+    "PART W (new)"
    ],
    "scope": "global",
    "scopes": [],
@@ -194,6 +195,7 @@
     "partials/sections/industries.html",
     "partials/sections/insights.html",
     "partials/sections/journey-map-script.html",
+    "partials/sections/journey-map.html",
     "partials/sections/outcomes.html",
     "partials/sections/process.html",
     "partials/sections/stories.html"
@@ -4716,6 +4718,20 @@
     ".uxt-cxaudit"
    ],
    "example": ".uxt-cxaudit .uxt-cxaudit-stage-num",
+   "usedIn": [
+    "partials/sections/journey-map.html"
+   ]
+  },
+  "uxt-cxaudit-heads": {
+   "kind": "styled",
+   "sources": [
+    "PART W (new)"
+   ],
+   "scope": ".uxt-cxaudit",
+   "scopes": [
+    ".uxt-cxaudit"
+   ],
+   "example": ".uxt-cxaudit .uxt-cxaudit-heads",
    "usedIn": [
     "partials/sections/journey-map.html"
    ]
