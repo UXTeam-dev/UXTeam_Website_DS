@@ -30,7 +30,6 @@ Things that are placeholders, pending a decision, or waiting for a file. Remove 
 
 | Item | Until then |
 |---|---|
-| One section has an "option B" right below it: What you get (cards or sample report) | The team picks one. Then delete the other partial, its include and its CSS, and remove ", option B" from the eyebrow |
 | Client work images: the seven `saas-case-*` files in `assets/images/industry-b2b-saas/`, shared with the B2B SaaS page | Upload to `/wp-content/uploads/2026/12/` with the same file names (once, for both pages) |
 | Client work numbers, same as the B2B SaaS page: the Qwary results are marked "illustrative, confirm with Qwary" in Figma; VORO +9 to 4 days and all three Profit First results are not in the approved claims list | Shown as on the B2B SaaS page. Confirm or change on both pages before launch |
 | Read Case links | Point to `#`, as on the B2B SaaS page |

@@ -23,18 +23,15 @@ Page: `src/pages/ux-audit.html`. Styles: PART AD (`src/css/parts/part-ad-audit.c
 | 5 | What we look at | What do you check? | Area, drawing with the problem outlined, a sentence about that problem, what we check |
 | 6 | How we find it | What makes yours different? | New: four layers side by side, hover or click opens one; closing strip below |
 | 7 | What you get | What do I get? | SaaS offer cards and glass drawings |
-| 8 | What you get, option B | Same | Eleken and Baymard: see the report first |
-| 9 | How it runs | How long, and what happens? | Both audit times beside four one-sentence steps |
-| 10 | Is an audit right for you | Why not AI, or a redesign? | Why choose UXTeam: comparison table |
-| 11 | Audexa card | I run a store. Is there something faster? | A small card in Audexa's own colors, with its own logo, one sentence, three features, free homepage audit beside the button |
-| 12 | Client work: VORO, Profit First, Qwary | Does it work? | The B2B SaaS page, same cases and design |
-| 13 | Why UXTeam | Why you? | Centered heading and four points, soft glow |
-| 14 | After the audit | Am I locked in? | New: a finding explains the number, not just the screen |
-| 15 | FAQ | What's left? | Developers' FAQ |
+| 8 | How it runs | How long, and what happens? | Both audit times beside four one-sentence steps |
+| 9 | Is an audit right for you | Why not AI, or a redesign? | Why choose UXTeam: comparison table |
+| 10 | Audexa card | I run a store. Is there something faster? | A small card in Audexa's own colors, with its own logo, one sentence, three features, free homepage audit beside the button |
+| 11 | Client work: VORO, Profit First, Qwary | Does it work? | The B2B SaaS page, same cases and design |
+| 12 | Why UXTeam | Why you? | Centered heading and four points, soft glow |
+| 13 | After the audit | Am I locked in? | New: a finding explains the number, not just the screen |
+| 14 | FAQ | What's left? | Developers' FAQ |
 
 Header, Let's talk and footer: the new ones from the B2B SaaS page (`src/global/site-header-new.html`, `site-footer-new.html`, PART X).
-
-Option B sections are there to compare. Only one of each pair goes live.
 
 The five deliverables use the names on the What we do card: UX and Conversion Audit report, Key friction point analysis, Actionable recommendations, Prioritized improvement roadmap, Stakeholder walkthrough and discussion.
 
@@ -52,7 +49,7 @@ Cards never lift or shift. Only the logo strip and the Audexa player loop; the p
 |---|---|
 | Load | One scan of the sample page, then score, notes and markers |
 | In view | Client results and company numbers count up once (a small script). |
-| Tick, switch or tab | The finding fills in; the layer slides open |
+| Switch or layer | The finding fills in; the layer slides open |
 | Hover | A hero note singles out its evidence; card drawings replay |
 
 ## Facts used
@@ -61,7 +58,7 @@ Cards never lift or shift. Only the logo strip and the Audexa player loop; the p
 - Fixed fee quoted after one call, 450+ projects, 8+ years, mutual NDA: brand guide and knowledge file.
 - Audexa: description, prices and screen from audexa.co, read on 29 Dec 2026.
 - Client work repeats the B2B SaaS page, including numbers that still need a yes from the client (see `docs/OPEN-ITEMS.md`).
-- The hero product and its numbers, the sample report, the sample finding and all drawings are illustrative.
+- The hero product and its numbers, the sample finding and all drawings are illustrative.
 
 ## References
 

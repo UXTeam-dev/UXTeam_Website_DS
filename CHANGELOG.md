@@ -2,6 +2,11 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.1.31 · 29 Dec 2026
+
+- UX Audit, What you get: the cards stay, the sample report (option B) is removed with its styles. No section has two versions any more.
+- `audit-layers-b.html` is now `audit-layers.html`.
+
 ## 2.1.30 · 29 Dec 2026
 
 - UX Audit, What a UX audit is: centered, with a new drawing of the planned path against the real one. Audit times and fee removed; the three company numbers moved here from Why UXTeam.
