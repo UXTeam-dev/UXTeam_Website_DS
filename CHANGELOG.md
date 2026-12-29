@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.110
+
+- Profit First frames (576:2, 298:1690, 584:2) now carry a layout grid, from a new local grid style "UXTeam/Grid/Desktop 1440 · 12 columns": 12 columns of 78px, 24px gutters, 120px margins (the 1200px content width), plus an 8px square grid that is hidden by default. The existing cards already sit on it (2 x 588, 3 x 384, 4 x 282).
+
 ## 2.2.109
 
 - Profit First (576:158): sharper persona one liners, two lines each, tied to what each needs from the app: the shop owner (a plan made for her and one button on Allocation Day), the trades owner (setup and bank linking in minutes) and the service business owner (see at a glance if the method is working).
