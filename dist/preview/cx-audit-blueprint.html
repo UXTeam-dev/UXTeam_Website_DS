@@ -48,7 +48,7 @@ body{margin:0}
   <!-- ================= 2. JOURNEY MAP ================= -->
   <!--
   SECTION: Journey map (CX audit blueprint). A stage by stage map of touchpoints,
-  with a sector switch, a details card and, below the map, the drop-offs per stage.
+  with the drop-offs under each stage name, a sector switch and a details card.
   Works inside: .uxt-cxaudit (PART W). Needs sections/journey-map-script.html once,
   at the end of the page. Without the script it still reads as a full map (Fitness).
   The labels here are the Fitness ones; the script holds the other sectors and what
@@ -73,8 +73,15 @@ body{margin:0}
         <ol class="uxt-cxaudit-board">
         <li class="uxt-cxaudit-stage" data-stage="0">
           <div class="uxt-cxaudit-stage-name">
-            <span class="uxt-cxaudit-stage-num" aria-hidden="true">01</span>
-            <h3 class="uxt-h3-sm" data-stage-title>Comes from</h3>
+            <div class="uxt-cxaudit-stage-head">
+              <span class="uxt-cxaudit-stage-num" aria-hidden="true">01</span>
+              <h3 class="uxt-h3-sm" data-stage-title>Comes from</h3>
+            </div>
+            <p class="uxt-label uxt-cxaudit-drop-title">Drop-offs</p>
+            <ul class="uxt-cxaudit-drop-list" data-stage-drop>
+              <li class="uxt-p uxt-p-xs">Clicked an ad or email, but the page never loaded</li>
+              <li class="uxt-p uxt-p-xs">Viewed a Maps or booking app profile, but took no action</li>
+            </ul>
           </div>
           <div class="uxt-cxaudit-path">
             <div class="uxt-cxaudit-nodes">
@@ -91,8 +98,15 @@ body{margin:0}
         </li>
         <li class="uxt-cxaudit-stage" data-stage="1">
           <div class="uxt-cxaudit-stage-name">
-            <span class="uxt-cxaudit-stage-num" aria-hidden="true">02</span>
-            <h3 class="uxt-h3-sm" data-stage-title>Lands on</h3>
+            <div class="uxt-cxaudit-stage-head">
+              <span class="uxt-cxaudit-stage-num" aria-hidden="true">02</span>
+              <h3 class="uxt-h3-sm" data-stage-title>Lands on</h3>
+            </div>
+            <p class="uxt-label uxt-cxaudit-drop-title">Drop-offs</p>
+            <ul class="uxt-cxaudit-drop-list" data-stage-drop>
+              <li class="uxt-p uxt-p-xs">Left the landing page or website without exploring</li>
+              <li class="uxt-p uxt-p-xs">Saw the app store page, but never installed</li>
+            </ul>
           </div>
           <div class="uxt-cxaudit-path">
             <div class="uxt-cxaudit-nodes">
@@ -107,8 +121,14 @@ body{margin:0}
         </li>
         <li class="uxt-cxaudit-stage" data-stage="2">
           <div class="uxt-cxaudit-stage-name">
-            <span class="uxt-cxaudit-stage-num" aria-hidden="true">03</span>
-            <h3 class="uxt-h3-sm" data-stage-title>Explores</h3>
+            <div class="uxt-cxaudit-stage-head">
+              <span class="uxt-cxaudit-stage-num" aria-hidden="true">03</span>
+              <h3 class="uxt-h3-sm" data-stage-title>Explores</h3>
+            </div>
+            <p class="uxt-label uxt-cxaudit-drop-title">Drop-offs</p>
+            <ul class="uxt-cxaudit-drop-list" data-stage-drop>
+              <li class="uxt-p uxt-p-xs">Browsed plans, classes, reviews or chat, but took no step</li>
+            </ul>
           </div>
           <div class="uxt-cxaudit-path">
             <div class="uxt-cxaudit-nodes">
@@ -122,8 +142,14 @@ body{margin:0}
         </li>
         <li class="uxt-cxaudit-stage" data-stage="3">
           <div class="uxt-cxaudit-stage-name">
-            <span class="uxt-cxaudit-stage-num" aria-hidden="true">04</span>
-            <h3 class="uxt-h3-sm" data-stage-title>Takes a step</h3>
+            <div class="uxt-cxaudit-stage-head">
+              <span class="uxt-cxaudit-stage-num" aria-hidden="true">04</span>
+              <h3 class="uxt-h3-sm" data-stage-title>Takes a step</h3>
+            </div>
+            <p class="uxt-label uxt-cxaudit-drop-title">Drop-offs</p>
+            <ul class="uxt-cxaudit-drop-list" data-stage-drop>
+              <li class="uxt-p uxt-p-xs">Picked join, trial, offer or inquiry, but left before checkout</li>
+            </ul>
           </div>
           <div class="uxt-cxaudit-path">
             <div class="uxt-cxaudit-nodes">
@@ -136,8 +162,15 @@ body{margin:0}
         </li>
         <li class="uxt-cxaudit-stage" data-stage="4">
           <div class="uxt-cxaudit-stage-name">
-            <span class="uxt-cxaudit-stage-num" aria-hidden="true">05</span>
-            <h3 class="uxt-h3-sm" data-stage-title>Checkout</h3>
+            <div class="uxt-cxaudit-stage-head">
+              <span class="uxt-cxaudit-stage-num" aria-hidden="true">05</span>
+              <h3 class="uxt-h3-sm" data-stage-title>Checkout</h3>
+            </div>
+            <p class="uxt-label uxt-cxaudit-drop-title">Drop-offs</p>
+            <ul class="uxt-cxaudit-drop-list" data-stage-drop>
+              <li class="uxt-p uxt-p-xs">Left at details or payment</li>
+              <li class="uxt-p uxt-p-xs">Confirmed, but never showed up</li>
+            </ul>
           </div>
           <div class="uxt-cxaudit-path">
             <div class="uxt-cxaudit-nodes uxt-cxaudit-funnel">
@@ -151,8 +184,15 @@ body{margin:0}
         </li>
         <li class="uxt-cxaudit-stage" data-stage="5">
           <div class="uxt-cxaudit-stage-name">
-            <span class="uxt-cxaudit-stage-num" aria-hidden="true">06</span>
-            <h3 class="uxt-h3-sm" data-stage-title>First 30 days</h3>
+            <div class="uxt-cxaudit-stage-head">
+              <span class="uxt-cxaudit-stage-num" aria-hidden="true">06</span>
+              <h3 class="uxt-h3-sm" data-stage-title>First 30 days</h3>
+            </div>
+            <p class="uxt-label uxt-cxaudit-drop-title">Drop-offs</p>
+            <ul class="uxt-cxaudit-drop-list" data-stage-drop>
+              <li class="uxt-p uxt-p-xs">Ignored the welcome email or never installed the app</li>
+              <li class="uxt-p uxt-p-xs">Trial ended, never joined</li>
+            </ul>
           </div>
           <div class="uxt-cxaudit-path">
             <div class="uxt-cxaudit-nodes">
@@ -166,8 +206,15 @@ body{margin:0}
         </li>
         <li class="uxt-cxaudit-stage" data-stage="6">
           <div class="uxt-cxaudit-stage-name">
-            <span class="uxt-cxaudit-stage-num" aria-hidden="true">07</span>
-            <h3 class="uxt-h3-sm" data-stage-title>Becomes a member</h3>
+            <div class="uxt-cxaudit-stage-head">
+              <span class="uxt-cxaudit-stage-num" aria-hidden="true">07</span>
+              <h3 class="uxt-h3-sm" data-stage-title>Becomes a member</h3>
+            </div>
+            <p class="uxt-label uxt-cxaudit-drop-title">Drop-offs</p>
+            <ul class="uxt-cxaudit-drop-list" data-stage-drop>
+              <li class="uxt-p uxt-p-xs">Stopped visiting or using the app</li>
+              <li class="uxt-p uxt-p-xs">Ignored reminders and offers</li>
+            </ul>
           </div>
           <div class="uxt-cxaudit-path">
             <div class="uxt-cxaudit-nodes">
@@ -180,8 +227,15 @@ body{margin:0}
         </li>
         <li class="uxt-cxaudit-stage" data-stage="7">
           <div class="uxt-cxaudit-stage-name">
-            <span class="uxt-cxaudit-stage-num" aria-hidden="true">08</span>
-            <h3 class="uxt-h3-sm" data-stage-title>Renews or leaves</h3>
+            <div class="uxt-cxaudit-stage-head">
+              <span class="uxt-cxaudit-stage-num" aria-hidden="true">08</span>
+              <h3 class="uxt-h3-sm" data-stage-title>Renews or leaves</h3>
+            </div>
+            <p class="uxt-label uxt-cxaudit-drop-title">Drop-offs</p>
+            <ul class="uxt-cxaudit-drop-list" data-stage-drop>
+              <li class="uxt-p uxt-p-xs">Payment failed and was never updated</li>
+              <li class="uxt-p uxt-p-xs">Froze or cancelled, never came back</li>
+            </ul>
           </div>
           <div class="uxt-cxaudit-path">
             <div class="uxt-cxaudit-nodes">
@@ -193,8 +247,15 @@ body{margin:0}
         </li>
         <li class="uxt-cxaudit-stage" data-stage="8">
           <div class="uxt-cxaudit-stage-name">
-            <span class="uxt-cxaudit-stage-num" aria-hidden="true">09</span>
-            <h3 class="uxt-h3-sm" data-stage-title>Returns or recommends</h3>
+            <div class="uxt-cxaudit-stage-head">
+              <span class="uxt-cxaudit-stage-num" aria-hidden="true">09</span>
+              <h3 class="uxt-h3-sm" data-stage-title>Returns or recommends</h3>
+            </div>
+            <p class="uxt-label uxt-cxaudit-drop-title">Drop-offs</p>
+            <ul class="uxt-cxaudit-drop-list" data-stage-drop>
+              <li class="uxt-p uxt-p-xs">Ignored the win-back</li>
+              <li class="uxt-p uxt-p-xs">Never left a review or referred anyone</li>
+            </ul>
           </div>
           <div class="uxt-cxaudit-path">
             <div class="uxt-cxaudit-nodes">
@@ -208,77 +269,7 @@ body{margin:0}
         </ol>
         <div class="uxt-cxaudit-card" id="uxt-cxaudit-card" role="dialog" aria-label="Touchpoint details" hidden></div>
       </div>
-
-      <!-- Below the map, inside the same tabs: what is lost after each stage -->
-      <div class="uxt-cxaudit-losses">
-        <div class="uxt-cxaudit-losses-head">
-          <h3 class="uxt-h3">Where people drop off</h3>
-          <p class="uxt-p uxt-p-sm">Between two platforms there is usually no tracking, so these gaps are hard to measure. That is why clear user segments and connected data matter most&nbsp;here.</p>
-        </div>
-        <ol class="uxt-cxaudit-losses-list">
-          <li class="uxt-cxaudit-loss">
-            <p class="uxt-accent">01&nbsp; <span data-loss-title>Comes from</span></p>
-            <ul class="uxt-cxaudit-drop-list" data-stage-drop>
-              <li class="uxt-p uxt-p-xs">Clicked an ad or email, but the page never loaded</li>
-              <li class="uxt-p uxt-p-xs">Viewed a Maps or booking app profile, but took no action</li>
-            </ul>
-          </li>
-          <li class="uxt-cxaudit-loss">
-            <p class="uxt-accent">02&nbsp; <span data-loss-title>Lands on</span></p>
-            <ul class="uxt-cxaudit-drop-list" data-stage-drop>
-              <li class="uxt-p uxt-p-xs">Left the landing page or website without exploring</li>
-              <li class="uxt-p uxt-p-xs">Saw the app store page, but never installed</li>
-            </ul>
-          </li>
-          <li class="uxt-cxaudit-loss">
-            <p class="uxt-accent">03&nbsp; <span data-loss-title>Explores</span></p>
-            <ul class="uxt-cxaudit-drop-list" data-stage-drop>
-              <li class="uxt-p uxt-p-xs">Browsed plans, classes, reviews or chat, but took no step</li>
-            </ul>
-          </li>
-          <li class="uxt-cxaudit-loss">
-            <p class="uxt-accent">04&nbsp; <span data-loss-title>Takes a step</span></p>
-            <ul class="uxt-cxaudit-drop-list" data-stage-drop>
-              <li class="uxt-p uxt-p-xs">Picked join, trial, offer or inquiry, but left before checkout</li>
-            </ul>
-          </li>
-          <li class="uxt-cxaudit-loss">
-            <p class="uxt-accent">05&nbsp; <span data-loss-title>Checkout</span></p>
-            <ul class="uxt-cxaudit-drop-list" data-stage-drop>
-              <li class="uxt-p uxt-p-xs">Left at details or payment</li>
-              <li class="uxt-p uxt-p-xs">Confirmed, but never showed up</li>
-            </ul>
-          </li>
-          <li class="uxt-cxaudit-loss">
-            <p class="uxt-accent">06&nbsp; <span data-loss-title>First 30 days</span></p>
-            <ul class="uxt-cxaudit-drop-list" data-stage-drop>
-              <li class="uxt-p uxt-p-xs">Ignored the welcome email or never installed the app</li>
-              <li class="uxt-p uxt-p-xs">Trial ended, never joined</li>
-            </ul>
-          </li>
-          <li class="uxt-cxaudit-loss">
-            <p class="uxt-accent">07&nbsp; <span data-loss-title>Becomes a member</span></p>
-            <ul class="uxt-cxaudit-drop-list" data-stage-drop>
-              <li class="uxt-p uxt-p-xs">Stopped visiting or using the app</li>
-              <li class="uxt-p uxt-p-xs">Ignored reminders and offers</li>
-            </ul>
-          </li>
-          <li class="uxt-cxaudit-loss">
-            <p class="uxt-accent">08&nbsp; <span data-loss-title>Renews or leaves</span></p>
-            <ul class="uxt-cxaudit-drop-list" data-stage-drop>
-              <li class="uxt-p uxt-p-xs">Payment failed and was never updated</li>
-              <li class="uxt-p uxt-p-xs">Froze or cancelled, never came back</li>
-            </ul>
-          </li>
-          <li class="uxt-cxaudit-loss">
-            <p class="uxt-accent">09&nbsp; <span data-loss-title>Returns or recommends</span></p>
-            <ul class="uxt-cxaudit-drop-list" data-stage-drop>
-              <li class="uxt-p uxt-p-xs">Ignored the win-back</li>
-              <li class="uxt-p uxt-p-xs">Never left a review or referred anyone</li>
-            </ul>
-          </li>
-        </ol>
-      </div>
+      <p class="uxt-p uxt-p-sm uxt-cxaudit-note">Between two platforms there is usually no tracking, so drop-offs are hard to measure. That is why clear user segments and connected data matter most&nbsp;here.</p>
     </div>
   </div>
 
@@ -568,7 +559,6 @@ body{margin:0}
   var svg = map.querySelector('.uxt-cxaudit-wires');
   var card = map.querySelector('.uxt-cxaudit-card');
   var rows = [].slice.call(map.querySelectorAll('.uxt-cxaudit-stage'));
-  var losses = [].slice.call(page.querySelectorAll('.uxt-cxaudit-loss'));
   var tabs = [].slice.call(page.querySelectorAll('.uxt-cxaudit-tab'));
   var buttons = {};
   [].forEach.call(map.querySelectorAll('.uxt-cxaudit-node'), function (b) { buttons[b.getAttribute('data-node')] = b; });
@@ -599,8 +589,7 @@ body{margin:0}
     STAGES.forEach(function (st, i) {
       var title = sec.stage[i] || st.title;
       rows[i].querySelector('[data-stage-title]').textContent = title;
-      losses[i].querySelector('[data-loss-title]').textContent = title;
-      losses[i].querySelector('[data-stage-drop]').innerHTML = items(sec.drop[i] || st.drop);
+      rows[i].querySelector('[data-stage-drop]').innerHTML = items(sec.drop[i] || st.drop);
       Object.keys(st.nodes).forEach(function (id) {
         var base = st.nodes[id];
         var own = sec.nodes[id] || {};

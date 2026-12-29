@@ -2,6 +2,13 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.6 · 29 Dec 2026
+
+CX audit blueprint, changes asked for by the owner.
+- Drop-offs sit under each stage name in the first column of the map; the separate list is gone. The tracking note is one line under the map.
+- How it comes together: smaller numerals (24px, was 60px) and no line above the first row of steps.
+- **Handover:** updated PART W in `dist/css/uxteam-site-additions.css`.
+
 ## 2.2.5 · 29 Dec 2026
 
 CX audit blueprint, changes asked for by the owner.

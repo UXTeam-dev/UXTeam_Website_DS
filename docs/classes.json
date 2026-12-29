@@ -78,7 +78,6 @@
     "partials/sections/capabilities.html",
     "partials/sections/engage.html",
     "partials/sections/industries.html",
-    "partials/sections/journey-map.html",
     "partials/sections/outcomes.html",
     "partials/sections/process.html",
     "partials/sections/services.html",
@@ -166,7 +165,8 @@
    "usedIn": [
     "global/footer-global.html",
     "pages/careers.html",
-    "partials/sections/journey-map-script.html"
+    "partials/sections/journey-map-script.html",
+    "partials/sections/journey-map.html"
    ]
   },
   "uxt-accent": {
@@ -176,8 +176,7 @@
     "PART C",
     "PART D",
     "PART M",
-    "PART R",
-    "PART W (new)"
+    "PART R"
    ],
    "scope": "global",
    "scopes": [],
@@ -195,7 +194,6 @@
     "partials/sections/industries.html",
     "partials/sections/insights.html",
     "partials/sections/journey-map-script.html",
-    "partials/sections/journey-map.html",
     "partials/sections/outcomes.html",
     "partials/sections/process.html",
     "partials/sections/stories.html"
@@ -4668,6 +4666,20 @@
     "partials/sections/journey-map.html"
    ]
   },
+  "uxt-cxaudit-stage-head": {
+   "kind": "styled",
+   "sources": [
+    "PART W (new)"
+   ],
+   "scope": ".uxt-cxaudit",
+   "scopes": [
+    ".uxt-cxaudit"
+   ],
+   "example": ".uxt-cxaudit .uxt-cxaudit-stage-head",
+   "usedIn": [
+    "partials/sections/journey-map.html"
+   ]
+  },
   "uxt-cxaudit-stage-num": {
    "kind": "styled",
    "sources": [
@@ -4774,7 +4786,7 @@
    "example": ".uxt-cxaudit .uxt-cxaudit-wire",
    "usedIn": []
   },
-  "uxt-cxaudit-losses": {
+  "uxt-cxaudit-drop-title": {
    "kind": "styled",
    "sources": [
     "PART W (new)"
@@ -4783,49 +4795,7 @@
    "scopes": [
     ".uxt-cxaudit"
    ],
-   "example": ".uxt-cxaudit .uxt-cxaudit-losses",
-   "usedIn": [
-    "partials/sections/journey-map.html"
-   ]
-  },
-  "uxt-cxaudit-losses-head": {
-   "kind": "styled",
-   "sources": [
-    "PART W (new)"
-   ],
-   "scope": ".uxt-cxaudit",
-   "scopes": [
-    ".uxt-cxaudit"
-   ],
-   "example": ".uxt-cxaudit .uxt-cxaudit-losses-head",
-   "usedIn": [
-    "partials/sections/journey-map.html"
-   ]
-  },
-  "uxt-cxaudit-losses-list": {
-   "kind": "styled",
-   "sources": [
-    "PART W (new)"
-   ],
-   "scope": ".uxt-cxaudit",
-   "scopes": [
-    ".uxt-cxaudit"
-   ],
-   "example": ".uxt-cxaudit .uxt-cxaudit-losses-list",
-   "usedIn": [
-    "partials/sections/journey-map.html"
-   ]
-  },
-  "uxt-cxaudit-loss": {
-   "kind": "styled",
-   "sources": [
-    "PART W (new)"
-   ],
-   "scope": ".uxt-cxaudit",
-   "scopes": [
-    ".uxt-cxaudit"
-   ],
-   "example": ".uxt-cxaudit .uxt-cxaudit-loss",
+   "example": ".uxt-cxaudit .uxt-cxaudit-drop-title",
    "usedIn": [
     "partials/sections/journey-map.html"
    ]
@@ -4840,6 +4810,20 @@
     ".uxt-cxaudit"
    ],
    "example": ".uxt-cxaudit .uxt-cxaudit-drop-list",
+   "usedIn": [
+    "partials/sections/journey-map.html"
+   ]
+  },
+  "uxt-cxaudit-note": {
+   "kind": "styled",
+   "sources": [
+    "PART W (new)"
+   ],
+   "scope": ".uxt-cxaudit",
+   "scopes": [
+    ".uxt-cxaudit"
+   ],
+   "example": ".uxt-cxaudit .uxt-cxaudit-note",
    "usedIn": [
     "partials/sections/journey-map.html"
    ]

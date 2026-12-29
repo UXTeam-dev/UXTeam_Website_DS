@@ -9,7 +9,7 @@
    services band (Deep Navy) and process steps. This part adds:
      1. The detail page hero (SL-12): title, partner lockup, intro.
      2. The journey map: intro, sector tabs joined to the board,
-        board, path lines, details card, drop-off list.
+        board, path lines, details card, drop-offs under each stage name.
      3. What we audit: three white cards with spot illustrations on the
         homepage Warm Glow (Part C, uxt-approach).
      4. Eight numbered steps on the Deep Navy band.
@@ -165,12 +165,13 @@
     list-style: none !important;
     border: 1px solid var(--uxt-color-border);
     border-top: 0;
+    border-radius: 0 0 8px 8px;
     background: #ffffff;
 }
 
 .uxt-cxaudit .uxt-cxaudit-stage {
     display: grid;
-    grid-template-columns: 220px minmax(0, 1fr);
+    grid-template-columns: 300px minmax(0, 1fr);
     margin: 0 !important;
     padding: 0 !important;
     list-style: none !important;
@@ -183,7 +184,6 @@
 .uxt-cxaudit .uxt-cxaudit-stage-name {
     display: flex;
     flex-direction: column;
-    gap: 4px;
     justify-content: center;
     padding: 24px;
     border-right: 1px solid rgba(172, 181, 194, 0.5);
@@ -192,6 +192,12 @@
 .uxt-cxaudit .uxt-cxaudit-stage-name .uxt-h3-sm {
     line-height: 1.2 !important;
     color: var(--uxt-color-navy) !important;
+}
+
+.uxt-cxaudit .uxt-cxaudit-stage-head {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
 }
 
 /* Besley numerals, as in the stats and accents (Part B) */
@@ -207,7 +213,7 @@
     display: flex;
     flex-direction: column;
     justify-content: center;
-    padding: 38px 20px;
+    padding: 38px 16px;
 }
 
 .uxt-cxaudit .uxt-cxaudit-nodes {
@@ -309,53 +315,25 @@
     opacity: 1;
 }
 
-/* Drop-offs: a list under the map, in the same frame, so the tabs change both */
-.uxt-cxaudit .uxt-cxaudit-losses {
-    padding: 56px 24px 16px;
-    border: 1px solid var(--uxt-color-border);
-    border-top: 0;
-    border-radius: 0 0 8px 8px;
-    background: #ffffff;
-}
-
-.uxt-cxaudit .uxt-cxaudit-losses-head {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
-    gap: 32px;
-    align-items: start;
-    margin-bottom: 40px;
-}
-
-.uxt-cxaudit .uxt-cxaudit-losses-list {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    column-gap: 32px;
-    margin: 0 !important;
-    padding: 0 !important;
-    list-style: none !important;
-}
-
-.uxt-cxaudit .uxt-cxaudit-loss {
-    margin: 0 !important;
-    padding: 20px 0 28px !important;
-    list-style: none !important;
-    border-top: 1px solid rgba(172, 181, 194, 0.5);
-}
-
-.uxt-cxaudit .uxt-cxaudit-loss .uxt-accent {
-    margin: 0 0 10px !important;
+/* Drop-offs: under the stage name, in the first column */
+.uxt-cxaudit .uxt-cxaudit-drop-title {
+    margin: 12px 0 4px !important;
+    font-size: 14px !important;
+    color: var(--uxt-color-border) !important;
 }
 
 .uxt-cxaudit .uxt-cxaudit-drop-list {
     display: grid;
-    gap: 6px;
+    gap: 4px;
     margin: 0 !important;
     padding: 0 !important;
 }
 
 .uxt-cxaudit .uxt-cxaudit-drop-list .uxt-p {
     position: relative;
-    padding-left: 18px !important;
+    padding-left: 14px !important;
+    font-size: 15px !important;
+    line-height: 1.4 !important;
     list-style: none !important;
     text-wrap: pretty;
 }
@@ -363,12 +341,19 @@
 .uxt-cxaudit .uxt-cxaudit-drop-list .uxt-p::before {
     content: '';
     position: absolute;
-    top: 0.65em;
+    top: 0.6em;
     left: 0;
-    width: 6px;
-    height: 6px;
+    width: 5px;
+    height: 5px;
     border-radius: 50%;
-    background: var(--uxt-color-navy);
+    background: var(--uxt-color-border);
+}
+
+.uxt-cxaudit .uxt-cxaudit-note {
+    max-width: 760px;
+    margin: 32px auto 0 !important;
+    text-align: center;
+    text-wrap: balance;
 }
 
 /* Details card: a Navy panel beside the box */
@@ -544,7 +529,7 @@
     padding: 0 !important;
 }
 
-/* The top line runs unbroken, so the row reads as one path */
+/* A line separates the rows; the first row has none */
 .uxt-cxaudit .uxt-cxaudit-phase {
     margin: 0 !important;
     padding: 28px 30px 0 0 !important;
@@ -552,15 +537,19 @@
     border-top: 1px solid rgba(254, 223, 186, 0.5);
 }
 
-/* Numerals: Besley Bold 60 (the stats style), Peach on navy (LLM.md 8.2) */
+.uxt-cxaudit .uxt-cxaudit-phase:nth-child(-n+4) {
+    padding-top: 0 !important;
+    border-top: 0;
+}
+
+/* Numerals: Besley, kept below the title in size, Peach on navy (LLM.md 8.2) */
 .uxt-cxaudit .uxt-cxaudit-phase-num {
     display: block;
-    margin-bottom: 20px;
+    margin-bottom: 12px;
     font-family: var(--uxt-font-besley) !important;
-    font-size: 60px;
-    font-weight: 700;
-    line-height: 1.1;
-    letter-spacing: -0.02em;
+    font-size: 24px;
+    font-weight: 500;
+    line-height: 1.3;
     color: var(--uxt-color-peach);
 }
 
@@ -617,13 +606,13 @@
 /* ---------- Small desktop ---------- */
 @media (max-width: 1280px) {
     .uxt-cxaudit .uxt-cxaudit-stage {
-        grid-template-columns: 180px minmax(0, 1fr);
+        grid-template-columns: 224px minmax(0, 1fr);
     }
     .uxt-cxaudit .uxt-cxaudit-stage-name {
         padding: 24px 12px 24px 16px;
     }
     .uxt-cxaudit .uxt-cxaudit-path {
-        padding: 38px 10px;
+        padding: 38px 8px;
     }
     .uxt-cxaudit .uxt-cxaudit-nodes {
         gap: 4px;
@@ -655,10 +644,6 @@
         grid-template-columns: minmax(0, 1fr);
     }
     .uxt-cxaudit .uxt-cxaudit-stage-name {
-        flex-direction: row;
-        align-items: baseline;
-        justify-content: flex-start;
-        gap: 12px;
         padding: 24px 24px 0;
         border-right: 0;
     }
@@ -678,13 +663,6 @@
         padding: 6px 8px !important;
         font-size: 16px !important;
     }
-    .uxt-cxaudit .uxt-cxaudit-losses-head {
-        grid-template-columns: 1fr;
-        gap: 12px;
-    }
-    .uxt-cxaudit .uxt-cxaudit-losses-list {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
     .uxt-cxaudit .uxt-cxaudit-card {
         position: relative;
         width: 100%;
@@ -693,6 +671,10 @@
     .uxt-cxaudit .uxt-cxaudit-phases {
         grid-template-columns: repeat(2, minmax(0, 1fr));
         row-gap: 48px;
+    }
+    .uxt-cxaudit .uxt-cxaudit-phase:nth-child(n+3) {
+        padding-top: 28px !important;
+        border-top: 1px solid rgba(254, 223, 186, 0.5);
     }
     .uxt-cxaudit .uxt-steps {
         grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -719,9 +701,6 @@
         height: auto;
         border-right: 1px solid rgba(172, 181, 194, 0.5);
         border-bottom: 0;
-    }
-    .uxt-cxaudit .uxt-cxaudit-phase-num {
-        font-size: 48px;
     }
     .uxt-cxaudit .uxt-step-icon svg {
         width: 56px;
@@ -772,15 +751,6 @@
     .uxt-cxaudit .uxt-cxaudit-intro {
         margin: -12px auto 32px !important;
     }
-    .uxt-cxaudit .uxt-cxaudit-losses {
-        padding: 40px 16px 8px;
-    }
-    .uxt-cxaudit .uxt-cxaudit-losses-head {
-        margin-bottom: 28px;
-    }
-    .uxt-cxaudit .uxt-cxaudit-losses-list {
-        grid-template-columns: 1fr;
-    }
     .uxt-cxaudit .uxt-cxaudit-stage-name {
         padding: 20px 16px 0;
     }
@@ -820,12 +790,15 @@
         row-gap: 32px;
     }
     .uxt-cxaudit .uxt-cxaudit-phase {
-        padding-top: 20px !important;
         padding-right: 0 !important;
     }
+    .uxt-cxaudit .uxt-cxaudit-phase:nth-child(n+2) {
+        padding-top: 24px !important;
+        border-top: 1px solid rgba(254, 223, 186, 0.5);
+    }
     .uxt-cxaudit .uxt-cxaudit-phase-num {
-        margin-bottom: 8px;
-        font-size: 40px;
+        margin-bottom: 6px;
+        font-size: 20px;
     }
     .uxt-cxaudit .uxt-steps {
         grid-template-columns: 1fr;
