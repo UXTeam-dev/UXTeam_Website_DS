@@ -47,7 +47,7 @@ Icons: `<!-- @icon name size="32" class="uxt-…" -->` inlines a Phosphor Light 
 | `audit-parts.html` | The five deliverables as cards with glass drawings | `.uxt-audit` only | `uxt-audit-tiles` |
 | `audit-report.html` | Sample report in five tabs, an accordion on mobile (CSS only) | `.uxt-audit` only | `uxt-audit-viewer`, `uxt-audit-tab`, `uxt-audit-doc` |
 | `audit-areas.html` | What we look at: six common trouble spots in a ruled grid with small drawings | `.uxt-audit` only | `uxt-audit-areas-grid`, `uxt-audit-sketch` |
-| `audit-needs.html` | Four things to share; each switch turns an estimate in the finding into a fact and raises the accuracy band (CSS only) | `.uxt-audit` only | `uxt-audit-give`, `uxt-audit-accuracy`, `uxt-audit-slot` |
+| `audit-needs.html` | Four things to share; each switch turns an estimate in the finding into a fact and raises the accuracy line (CSS only) | `.uxt-audit` only | `uxt-audit-give`, `uxt-audit-accuracy`, `uxt-audit-slot` |
 | `audit-audexa.html` | Card for Audexa, a separate product: features, prices, and a looping player with pause (CSS only) | `.uxt-audit` only | `uxt-audit-audexa-card`, `uxt-audit-play` |
 | `audit-count-script.html` | Counts numbers up once in view; opens layers on hover (How we find it, option B) | `.uxt-audit` only | `uxt-audit-up` |
 | `audit-timeline.html` | Four stages with We do, You give and You get, beside a sticky heading | `.uxt-audit` only | `uxt-audit-timeline` |

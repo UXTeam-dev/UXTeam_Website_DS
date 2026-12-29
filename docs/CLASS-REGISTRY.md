@@ -13,7 +13,7 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 | Class | Works | Used in |
 |---|---|---|
 | `underline-sky-blue` | anywhere | global/site-footer-new.html, pages/careers.html, pages/homepage.html +16 |
-| `underline-white` | anywhere | global/footer-global.html, pages/careers.html, partials/sections/audit-audexa.html |
+| `underline-white` | anywhere | global/footer-global.html, pages/careers.html |
 | `uxt-accent` | anywhere | global/footer-global.html, global/site-footer-new.html, pages/careers.html +19 |
 | `uxt-arrow` | anywhere | not used yet |
 | `uxt-arrow-dark` | anywhere | not used yet |
@@ -52,7 +52,7 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 | `uxt-p-xs` | anywhere | global/site-footer-new.html, pages/ux-audit.html, pages/what-we-do.html +11 |
 | `uxt-section` | anywhere | global/footer-global.html, pages/careers.html, pages/homepage.html +25 |
 | `uxt-stories` | anywhere | pages/homepage.html, pages/what-we-do.html, partials/sections/stories.html |
-| `uxt-subheading` | anywhere | global/footer-global.html, global/site-footer-new.html, pages/careers.html +20 |
+| `uxt-subheading` | anywhere | global/footer-global.html, global/site-footer-new.html, pages/careers.html +19 |
 | `uxt-white` | anywhere | global/footer-global.html, global/site-footer-new.html, pages/careers.html +12 |
 | `uxt-wrap` | anywhere | not used yet |
 
@@ -146,7 +146,7 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 | `uxt-story-title` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/stories.html |
 | `uxt-story-top` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/stories.html |
 | `uxt-story-video` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/stories.html |
-| `uxt-subheading` | anywhere | global/footer-global.html, global/site-footer-new.html, pages/careers.html +20 |
+| `uxt-subheading` | anywhere | global/footer-global.html, global/site-footer-new.html, pages/careers.html +19 |
 | `uxt-text-right` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/stories.html |
 
 ## PART D: MAIN FOOTER  (site wide, HTML in uxteam-footer.html)
@@ -221,7 +221,7 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 | `uxt-story-card` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/stories.html |
 | `uxt-story-feature` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/stories.html |
 | `uxt-story-video` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/stories.html |
-| `uxt-subheading` | anywhere | global/footer-global.html, global/site-footer-new.html, pages/careers.html +20 |
+| `uxt-subheading` | anywhere | global/footer-global.html, global/site-footer-new.html, pages/careers.html +19 |
 
 ## PART G: Story full-card links and actual FAQ height animation
 
@@ -258,7 +258,7 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 
 | Class | Works | Used in |
 |---|---|---|
-| `underline-white` | anywhere | global/footer-global.html, pages/careers.html, partials/sections/audit-audexa.html |
+| `underline-white` | anywhere | global/footer-global.html, pages/careers.html |
 
 ## PART L: Book a Discovery Call, final layout lock (Figma 1750:872)
 
@@ -789,7 +789,7 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 | `uxt-p` | anywhere | global/site-footer-new.html, pages/careers.html, pages/homepage.html +28 |
 | `uxt-p-xs` | anywhere | global/site-footer-new.html, pages/ux-audit.html, pages/what-we-do.html +11 |
 | `uxt-section` | anywhere | global/footer-global.html, pages/careers.html, pages/homepage.html +25 |
-| `uxt-subheading` | anywhere | global/footer-global.html, global/site-footer-new.html, pages/careers.html +20 |
+| `uxt-subheading` | anywhere | global/footer-global.html, global/site-footer-new.html, pages/careers.html +19 |
 | `uxt-white` | anywhere | global/footer-global.html, global/site-footer-new.html, pages/careers.html +12 |
 
 ## src/css/hooks.json: 

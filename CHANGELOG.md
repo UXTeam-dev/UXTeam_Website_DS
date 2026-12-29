@@ -2,6 +2,12 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.1.24 · 29 Dec 2026
+
+UX Audit page after the eighth review.
+- What we need from you: the accuracy band is now one slim line with small bars, as a quiet cue.
+- Audexa card: no eyebrow, a shorter description, and the beta price beside the button. The title is an H3, since titles without an eyebrow can't be an H2.
+
 ## 2.1.23 · 29 Dec 2026
 
 UX Audit page after the seventh review.

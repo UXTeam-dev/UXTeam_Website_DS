@@ -258,7 +258,6 @@
     "partials/elements/heading-intro.html",
     "partials/elements/heading.html",
     "partials/sections/approach-stats.html",
-    "partials/sections/audit-audexa.html",
     "partials/sections/audit-timeline.html",
     "partials/sections/capabilities.html",
     "partials/sections/engage.html",
@@ -412,8 +411,7 @@
    "example": ".underline-white",
    "usedIn": [
     "global/footer-global.html",
-    "pages/careers.html",
-    "partials/sections/audit-audexa.html"
+    "pages/careers.html"
    ]
   },
   "uxt-white": {
@@ -6051,20 +6049,6 @@
     "partials/sections/audit-needs.html"
    ]
   },
-  "uxt-audit-accuracy-fit": {
-   "kind": "styled",
-   "sources": [
-    "PART AD (new)"
-   ],
-   "scope": ".uxt-audit",
-   "scopes": [
-    ".uxt-audit"
-   ],
-   "example": ".uxt-audit .uxt-audit-accuracy-fit",
-   "usedIn": [
-    "partials/sections/audit-needs.html"
-   ]
-  },
   "uxt-audit-proof": {
    "kind": "styled",
    "sources": [
@@ -6857,6 +6841,20 @@
    "example": ".uxt-audit .uxt-audit-next-text",
    "usedIn": [
     "pages/ux-audit.html"
+   ]
+  },
+  "uxt-audit-accuracy-fit": {
+   "kind": "styled",
+   "sources": [
+    "PART AD (new)"
+   ],
+   "scope": ".uxt-audit",
+   "scopes": [
+    ".uxt-audit"
+   ],
+   "example": ".uxt-audit .uxt-audit-accuracy-fit",
+   "usedIn": [
+    "partials/sections/audit-needs.html"
    ]
   },
   "is-o0": {

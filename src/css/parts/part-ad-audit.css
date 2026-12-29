@@ -2483,72 +2483,52 @@
 .uxt-audit .uxt-audit-accuracy {
     display: grid;
     grid-column: 1 / -1;
-    grid-template-columns: auto minmax(0, 1fr) 260px;
-    gap: 36px;
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    gap: 16px;
     align-items: center;
-    padding: 28px 40px;
-    background: linear-gradient(90deg, #a9fbff, #fedfba);
+    padding: 14px 40px;
+    background: #e4f0ff;
 }
 
 .uxt-audit .uxt-audit-accuracy p {
-    font-size: 16px;
-    line-height: 1.45;
-}
-
-.uxt-audit .uxt-audit-accuracy span {
-    display: block;
-    font-family: var(--uxt-font-besley);
     font-size: 15px;
     line-height: 1.5;
 }
 
 .uxt-audit .uxt-audit-accuracy b {
-    display: block;
-    margin: 0 0 4px;
-    font-family: var(--uxt-font-aeonik);
-    font-weight: 400;
-    font-size: 40px;
-    line-height: 1.15;
-    letter-spacing: -0.02em;
+    font-weight: 700;
 }
 
-.uxt-audit .uxt-audit-accuracy-fit {
-    padding-left: 32px;
-    border-left: 1px solid rgba(10, 27, 51, 0.25);
-}
-
-.uxt-audit .uxt-audit-accuracy-fit b {
-    font-weight: 500;
-    font-size: 25px;
-    line-height: 1.35;
-    letter-spacing: 0;
+.uxt-audit .uxt-audit-accuracy span {
+    margin-left: 10px;
+    color: #516076;
 }
 
 .uxt-audit .uxt-audit-proof {
     display: flex;
     flex-shrink: 0;
     align-items: flex-end;
-    gap: 7px;
+    gap: 3px;
 }
 
 .uxt-audit .uxt-audit-proof i {
-    width: 24px;
-    height: 26px;
-    border-radius: 4px;
-    background: rgba(10, 27, 51, 0.16);
+    width: 6px;
+    height: 8px;
+    border-radius: 2px;
+    background: rgba(10, 27, 51, 0.2);
     transition: background-color 0.25s ease;
 }
 
 .uxt-audit .uxt-audit-proof i:nth-child(2) {
-    height: 44px;
+    height: 12px;
 }
 
 .uxt-audit .uxt-audit-proof i:nth-child(3) {
-    height: 62px;
+    height: 16px;
 }
 
 .uxt-audit .uxt-audit-proof i:nth-child(4) {
-    height: 80px;
+    height: 20px;
 }
 
 .uxt-audit .uxt-audit-proof i:first-child {
@@ -2867,7 +2847,7 @@
 }
 
 .uxt-audit .uxt-audit-audexa-text .uxt-h3 {
-    margin: 14px 0 10px !important;
+    margin: 0 0 10px !important;
 }
 
 .uxt-audit .uxt-audit-audexa-text > .uxt-p {
@@ -2916,6 +2896,7 @@
 }
 
 .uxt-audit .uxt-audit-audexa-actions .uxt-p {
+    flex: 1 1 220px;
     margin: 0 !important;
     font-size: 15px !important;
 }
@@ -3591,6 +3572,19 @@
     .uxt-audit .uxt-audit-term {
         font-size: 32px;
     }
+
+    .uxt-audit .uxt-audit-accuracy {
+        padding: 14px 28px;
+    }
+
+    .uxt-audit .uxt-audit-audexa-actions {
+        gap: 14px 16px;
+    }
+
+    .uxt-audit .uxt-audit-audexa-actions .uxt-p {
+        flex-basis: 200px;
+        font-size: 14px !important;
+    }
 }
 
 @media (max-width: 1024px) {
@@ -3813,20 +3807,6 @@
 
     .uxt-audit .uxt-audit-slot {
         min-height: 0;
-    }
-
-    .uxt-audit .uxt-audit-accuracy {
-        grid-template-columns: auto minmax(0, 1fr) 220px;
-        gap: 24px;
-        padding: 24px 28px;
-    }
-
-    .uxt-audit .uxt-audit-accuracy-fit {
-        padding-left: 24px;
-    }
-
-    .uxt-audit .uxt-audit-accuracy-fit b {
-        font-size: 22px;
     }
 
     .uxt-audit .uxt-audit-audexa-card {
@@ -4478,35 +4458,6 @@
         font-size: 17px !important;
     }
 
-    .uxt-audit .uxt-audit-accuracy {
-        grid-template-columns: auto minmax(0, 1fr);
-        gap: 16px 18px;
-        padding: 20px 16px;
-    }
-
-    .uxt-audit .uxt-audit-accuracy b {
-        font-size: 32px;
-    }
-
-    .uxt-audit .uxt-audit-accuracy-fit {
-        grid-column: 1 / -1;
-        padding: 14px 0 0;
-        border-top: 1px solid rgba(10, 27, 51, 0.25);
-        border-left: 0;
-    }
-
-    .uxt-audit .uxt-audit-accuracy-fit b {
-        font-size: 20px;
-    }
-
-    .uxt-audit .uxt-audit-proof i {
-        width: 16px;
-    }
-
-    .uxt-audit .uxt-audit-proof {
-        gap: 5px;
-    }
-
     .uxt-audit .uxt-audit-audexa {
         padding: 0;
     }
@@ -4646,6 +4597,20 @@
     .uxt-audit .uxt-audit-verdict-text b {
         margin: 0;
         font-size: 18px !important;
+    }
+
+    .uxt-audit .uxt-audit-accuracy {
+        grid-template-columns: auto minmax(0, 1fr);
+        gap: 4px 12px;
+        padding: 12px 16px;
+    }
+
+    .uxt-audit .uxt-audit-accuracy-fit {
+        grid-column: 2;
+    }
+
+    .uxt-audit .uxt-audit-accuracy span {
+        margin-left: 6px;
     }
 }
 

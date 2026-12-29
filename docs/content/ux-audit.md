@@ -28,7 +28,7 @@ Page: `src/pages/ux-audit.html`. Styles: PART AD (`src/css/parts/part-ad-audit.c
 | 10 | What we need from you | What do I have to prepare? | New: each source turns an estimate into a fact and raises the accuracy |
 | 11 | How it runs | How long, and what do you need? | Halo Lab |
 | 12 | Is an audit right for you | Why not AI, or a redesign? | Why choose UXTeam: comparison table |
-| 13 | Audexa card | I run a store. Is there something faster? | A small card in Audexa's own colors, so it reads as a separate product |
+| 13 | Audexa card | I run a store. Is there something faster? | A small card in Audexa's own colors, with its own logo, one sentence, four features and prices beside the button |
 | 14 | Client work: VORO, Profit First, Qwary | Does it work? | The B2B SaaS page, same cases and design |
 | 15 | Why UXTeam | Why you? | About page stats, soft glow |
 | 16 | After the audit | Am I locked in? | New: a finding explains the number, not just the screen |
@@ -44,7 +44,7 @@ The five deliverables use the names on the What we do card: UX and Conversion Au
 
 The audit is always made; more data makes it more detailed and more accurate. Four cards on top say what to share. The problem is always on and is enough to start. Every line of the sample finding is always filled: without a source it is a labeled estimate, and switching the source on turns it into a measured fact and adds a layer to the sample sign-up screen (analytics: how many are left at each field; recordings: the pause; feedback: the quote).
 
-The band right under the cards shows the accuracy as four bars and a word: Good, Better, High, Highest. Beside it is the audit that fits: high-level with up to one extra source, detailed from two on.
+A slim line right under the cards shows the accuracy as four small bars and a word, as a quiet cue: Good, Better, High, Highest. Beside it is the audit that fits: high-level with up to one extra source, detailed from two on.
 
 ## Motion
 
