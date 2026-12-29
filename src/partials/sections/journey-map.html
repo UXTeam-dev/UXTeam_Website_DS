@@ -1,0 +1,238 @@
+<!--
+  SECTION: Journey map (CX audit blueprint). A stage by stage map of touchpoints,
+  with the drop-offs between stages, a sector switch and a details card.
+  Works inside: .uxt-cxaudit (PART W). Needs sections/journey-map-script.html once,
+  at the end of the page. Without the script it still reads as a full map (Fitness).
+  The labels here are the Fitness ones; the script holds the other sectors and what
+  is audited and tracked at each touchpoint. data-node ids must match the script.
+-->
+  <div class="uxt-full uxt-section uxt-cxaudit-journey">
+    <div class="uxt-container">
+      <!-- @include partials/elements/heading.html sub="The customer's path" title="From first ad to referral" -->
+
+      <div class="uxt-cxaudit-tabs" role="group" aria-label="Sector">
+        <button type="button" class="uxt-cxaudit-tab is-active" data-sector="fitness" aria-pressed="true">Fitness</button>
+        <button type="button" class="uxt-cxaudit-tab" data-sector="wellness" aria-pressed="false">Wellness</button>
+        <button type="button" class="uxt-cxaudit-tab" data-sector="beauty" aria-pressed="false">Beauty</button>
+      </div>
+
+      <div class="uxt-cxaudit-legend">
+        <div class="uxt-cxaudit-legend-item">
+          <span class="uxt-cxaudit-key" aria-hidden="true"></span>
+          <div>
+            <p class="uxt-label">Touchpoints</p>
+            <p class="uxt-p uxt-p-xs">Each box is a touchpoint. Hover it to see where people come from and go next. Click it for what we audit and track.</p>
+          </div>
+        </div>
+        <div class="uxt-cxaudit-legend-item">
+          <span class="uxt-cxaudit-key uxt-cxaudit-key-drop" aria-hidden="true"><!-- @icon user-minus size="24" --></span>
+          <div>
+            <p class="uxt-label">Drop-offs</p>
+            <p class="uxt-p uxt-p-xs">The peach cards show where people are lost between stages. Between two platforms there is usually no tracking, so these gaps are hard to measure. That is why clear user segments and connected data matter most here.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="uxt-cxaudit-map">
+        <svg class="uxt-cxaudit-wires" aria-hidden="true" focusable="false"></svg>
+        <ol class="uxt-cxaudit-board">
+        <li class="uxt-cxaudit-stage" data-stage="0">
+          <div class="uxt-cxaudit-stage-name">
+            <span class="uxt-cxaudit-stage-num" aria-hidden="true">01</span>
+            <h3 class="uxt-h3-sm" data-stage-title>Comes from</h3>
+          </div>
+          <div class="uxt-cxaudit-path">
+            <div class="uxt-cxaudit-nodes">
+              <button type="button" class="uxt-cxaudit-node" data-node="meta" aria-expanded="false">Meta ads</button>
+              <button type="button" class="uxt-cxaudit-node" data-node="oads" aria-expanded="false">Other ads</button>
+              <button type="button" class="uxt-cxaudit-node" data-node="gads" aria-expanded="false">Google ads</button>
+              <button type="button" class="uxt-cxaudit-node" data-node="mail" aria-expanded="false">Email</button>
+              <button type="button" class="uxt-cxaudit-node" data-node="soc" aria-expanded="false">Social</button>
+              <button type="button" class="uxt-cxaudit-node" data-node="seo" aria-expanded="false">Search · AI</button>
+              <button type="button" class="uxt-cxaudit-node" data-node="maps" aria-expanded="false">Maps</button>
+              <button type="button" class="uxt-cxaudit-node" data-node="mktsrc" aria-expanded="false">Booking apps</button>
+            </div>
+            <div class="uxt-cxaudit-drop">
+              <p class="uxt-label uxt-cxaudit-drop-title"><!-- @icon user-minus size="24" -->Drop-off</p>
+              <ul class="uxt-cxaudit-drop-list" data-stage-drop>
+                <li class="uxt-p uxt-p-xs">Clicked an ad or email, but the page never loaded</li>
+                <li class="uxt-p uxt-p-xs">Viewed the Maps listing or booking app profile, but took no action</li>
+              </ul>
+            </div>
+          </div>
+        </li>
+        <li class="uxt-cxaudit-stage" data-stage="1">
+          <div class="uxt-cxaudit-stage-name">
+            <span class="uxt-cxaudit-stage-num" aria-hidden="true">02</span>
+            <h3 class="uxt-h3-sm" data-stage-title>Lands on</h3>
+          </div>
+          <div class="uxt-cxaudit-path">
+            <div class="uxt-cxaudit-nodes">
+              <button type="button" class="uxt-cxaudit-node" data-node="lp" aria-expanded="false">Landing page</button>
+              <button type="button" class="uxt-cxaudit-node" data-node="web" aria-expanded="false">Website</button>
+              <button type="button" class="uxt-cxaudit-node" data-node="store" aria-expanded="false">App stores</button>
+              <button type="button" class="uxt-cxaudit-node" data-node="prof" aria-expanded="false">Social profile</button>
+              <button type="button" class="uxt-cxaudit-node" data-node="list" aria-expanded="false">Google listing</button>
+              <button type="button" class="uxt-cxaudit-node" data-node="mkt" aria-expanded="false">Marketplace page</button>
+            </div>
+            <div class="uxt-cxaudit-drop">
+              <p class="uxt-label uxt-cxaudit-drop-title"><!-- @icon user-minus size="24" -->Drop-off</p>
+              <ul class="uxt-cxaudit-drop-list" data-stage-drop>
+                <li class="uxt-p uxt-p-xs">Left the landing page or website without exploring</li>
+                <li class="uxt-p uxt-p-xs">Saw the app store page, but never installed</li>
+              </ul>
+            </div>
+          </div>
+        </li>
+        <li class="uxt-cxaudit-stage" data-stage="2">
+          <div class="uxt-cxaudit-stage-name">
+            <span class="uxt-cxaudit-stage-num" aria-hidden="true">03</span>
+            <h3 class="uxt-h3-sm" data-stage-title>Explores</h3>
+          </div>
+          <div class="uxt-cxaudit-path">
+            <div class="uxt-cxaudit-nodes">
+              <button type="button" class="uxt-cxaudit-node" data-node="chat" aria-expanded="false">Chat · AI agent</button>
+              <button type="button" class="uxt-cxaudit-node" data-node="price" aria-expanded="false">Plans &amp; offers</button>
+              <button type="button" class="uxt-cxaudit-node" data-node="inapp" aria-expanded="false">Inside the app</button>
+              <button type="button" class="uxt-cxaudit-node" data-node="rev" aria-expanded="false">Reviews</button>
+              <button type="button" class="uxt-cxaudit-node" data-node="cls" aria-expanded="false">Classes &amp; locations</button>
+            </div>
+            <div class="uxt-cxaudit-drop">
+              <p class="uxt-label uxt-cxaudit-drop-title"><!-- @icon user-minus size="24" -->Drop-off</p>
+              <ul class="uxt-cxaudit-drop-list" data-stage-drop>
+                <li class="uxt-p uxt-p-xs">Browsed plans, classes, reviews or chat, but took no step</li>
+              </ul>
+            </div>
+          </div>
+        </li>
+        <li class="uxt-cxaudit-stage" data-stage="3">
+          <div class="uxt-cxaudit-stage-name">
+            <span class="uxt-cxaudit-stage-num" aria-hidden="true">04</span>
+            <h3 class="uxt-h3-sm" data-stage-title>Takes a step</h3>
+          </div>
+          <div class="uxt-cxaudit-path">
+            <div class="uxt-cxaudit-nodes">
+              <button type="button" class="uxt-cxaudit-node" data-node="join" aria-expanded="false">Join now</button>
+              <button type="button" class="uxt-cxaudit-node" data-node="trial" aria-expanded="false">Book a trial or tour</button>
+              <button type="button" class="uxt-cxaudit-node" data-node="intro" aria-expanded="false">Buy an intro offer</button>
+              <button type="button" class="uxt-cxaudit-node" data-node="enq" aria-expanded="false">Inquire</button>
+            </div>
+            <div class="uxt-cxaudit-drop">
+              <p class="uxt-label uxt-cxaudit-drop-title"><!-- @icon user-minus size="24" -->Drop-off</p>
+              <ul class="uxt-cxaudit-drop-list" data-stage-drop>
+                <li class="uxt-p uxt-p-xs">Picked join, trial, offer or inquiry, but left before checkout</li>
+              </ul>
+            </div>
+          </div>
+        </li>
+        <li class="uxt-cxaudit-stage" data-stage="4">
+          <div class="uxt-cxaudit-stage-name">
+            <span class="uxt-cxaudit-stage-num" aria-hidden="true">05</span>
+            <h3 class="uxt-h3-sm" data-stage-title>Checkout</h3>
+          </div>
+          <div class="uxt-cxaudit-path">
+            <div class="uxt-cxaudit-nodes uxt-cxaudit-funnel">
+              <button type="button" class="uxt-cxaudit-node" data-node="f1" aria-expanded="false">Details</button>
+              <span class="uxt-cxaudit-link" aria-hidden="true"></span>
+              <button type="button" class="uxt-cxaudit-node" data-node="f2" aria-expanded="false">Payment</button>
+              <span class="uxt-cxaudit-link" aria-hidden="true"></span>
+              <button type="button" class="uxt-cxaudit-node" data-node="f3" aria-expanded="false">Confirmed</button>
+            </div>
+            <div class="uxt-cxaudit-drop">
+              <p class="uxt-label uxt-cxaudit-drop-title"><!-- @icon user-minus size="24" -->Drop-off</p>
+              <ul class="uxt-cxaudit-drop-list" data-stage-drop>
+                <li class="uxt-p uxt-p-xs">Left at details or payment</li>
+                <li class="uxt-p uxt-p-xs">Confirmed, but never showed up</li>
+              </ul>
+            </div>
+          </div>
+        </li>
+        <li class="uxt-cxaudit-stage" data-stage="5">
+          <div class="uxt-cxaudit-stage-name">
+            <span class="uxt-cxaudit-stage-num" aria-hidden="true">06</span>
+            <h3 class="uxt-h3-sm" data-stage-title>First 30 days</h3>
+          </div>
+          <div class="uxt-cxaudit-path">
+            <div class="uxt-cxaudit-nodes">
+              <button type="button" class="uxt-cxaudit-node" data-node="fol" aria-expanded="false">AI agent follow-up</button>
+              <button type="button" class="uxt-cxaudit-node" data-node="visit" aria-expanded="false">First visit or trial</button>
+              <button type="button" class="uxt-cxaudit-node" data-node="wel" aria-expanded="false">Welcome email</button>
+              <button type="button" class="uxt-cxaudit-node" data-node="book" aria-expanded="false">First booking</button>
+              <button type="button" class="uxt-cxaudit-node" data-node="appd" aria-expanded="false">App download</button>
+            </div>
+            <div class="uxt-cxaudit-drop">
+              <p class="uxt-label uxt-cxaudit-drop-title"><!-- @icon user-minus size="24" -->Drop-off</p>
+              <ul class="uxt-cxaudit-drop-list" data-stage-drop>
+                <li class="uxt-p uxt-p-xs">Ignored the welcome email or never installed the app</li>
+                <li class="uxt-p uxt-p-xs">Trial ended, never joined</li>
+              </ul>
+            </div>
+          </div>
+        </li>
+        <li class="uxt-cxaudit-stage" data-stage="6">
+          <div class="uxt-cxaudit-stage-name">
+            <span class="uxt-cxaudit-stage-num" aria-hidden="true">07</span>
+            <h3 class="uxt-h3-sm" data-stage-title>Becomes a member</h3>
+          </div>
+          <div class="uxt-cxaudit-path">
+            <div class="uxt-cxaudit-nodes">
+              <button type="button" class="uxt-cxaudit-node" data-node="conv" aria-expanded="false">Trial to membership</button>
+              <button type="button" class="uxt-cxaudit-node" data-node="rem" aria-expanded="false">Reminders · offers</button>
+              <button type="button" class="uxt-cxaudit-node" data-node="app" aria-expanded="false">Member app</button>
+              <button type="button" class="uxt-cxaudit-node" data-node="portal" aria-expanded="false">Member portal</button>
+            </div>
+            <div class="uxt-cxaudit-drop">
+              <p class="uxt-label uxt-cxaudit-drop-title"><!-- @icon user-minus size="24" -->Drop-off</p>
+              <ul class="uxt-cxaudit-drop-list" data-stage-drop>
+                <li class="uxt-p uxt-p-xs">Stopped visiting or using the app</li>
+                <li class="uxt-p uxt-p-xs">Ignored reminders and offers</li>
+              </ul>
+            </div>
+          </div>
+        </li>
+        <li class="uxt-cxaudit-stage" data-stage="7">
+          <div class="uxt-cxaudit-stage-name">
+            <span class="uxt-cxaudit-stage-num" aria-hidden="true">08</span>
+            <h3 class="uxt-h3-sm" data-stage-title>Renews or leaves</h3>
+          </div>
+          <div class="uxt-cxaudit-path">
+            <div class="uxt-cxaudit-nodes">
+              <button type="button" class="uxt-cxaudit-node" data-node="fail" aria-expanded="false">Payment fails</button>
+              <button type="button" class="uxt-cxaudit-node" data-node="cancel" aria-expanded="false">Freezes or cancels</button>
+              <button type="button" class="uxt-cxaudit-node" data-node="renew" aria-expanded="false">Renews · upgrades</button>
+            </div>
+            <div class="uxt-cxaudit-drop">
+              <p class="uxt-label uxt-cxaudit-drop-title"><!-- @icon user-minus size="24" -->Drop-off</p>
+              <ul class="uxt-cxaudit-drop-list" data-stage-drop>
+                <li class="uxt-p uxt-p-xs">Payment failed and was never updated</li>
+                <li class="uxt-p uxt-p-xs">Froze or cancelled, never came back</li>
+              </ul>
+            </div>
+          </div>
+        </li>
+        <li class="uxt-cxaudit-stage" data-stage="8">
+          <div class="uxt-cxaudit-stage-name">
+            <span class="uxt-cxaudit-stage-num" aria-hidden="true">09</span>
+            <h3 class="uxt-h3-sm" data-stage-title>Returns or recommends</h3>
+          </div>
+          <div class="uxt-cxaudit-path">
+            <div class="uxt-cxaudit-nodes">
+              <button type="button" class="uxt-cxaudit-node" data-node="win" aria-expanded="false">Win-back</button>
+              <button type="button" class="uxt-cxaudit-node" data-node="grev" aria-expanded="false">Leaves a review</button>
+              <button type="button" class="uxt-cxaudit-node" data-node="refer" aria-expanded="false">Refers a friend</button>
+              <button type="button" class="uxt-cxaudit-node" data-node="share" aria-expanded="false">Shares on social</button>
+            </div>
+            <div class="uxt-cxaudit-drop">
+              <p class="uxt-label uxt-cxaudit-drop-title"><!-- @icon user-minus size="24" -->Drop-off</p>
+              <ul class="uxt-cxaudit-drop-list" data-stage-drop>
+                <li class="uxt-p uxt-p-xs">Ignored the win-back</li>
+                <li class="uxt-p uxt-p-xs">Never left a review or referred anyone</li>
+              </ul>
+            </div>
+          </div>
+        </li>
+        </ol>
+        <div class="uxt-cxaudit-card" id="uxt-cxaudit-card" role="dialog" aria-label="Touchpoint details" hidden></div>
+      </div>
+    </div>
+  </div>

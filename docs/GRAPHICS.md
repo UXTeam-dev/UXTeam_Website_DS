@@ -64,6 +64,8 @@ Scenes (families 4 and 5) are drawn UI, so they follow their own recipe in secti
 - **Use them as they are.** They belong to the approved five steps. Do not reorder, recolor or add a sixth. If a page needs a different set of steps, draw new 64px icons with the same rules and the same single G4 fill.
 - **Other step sets drawn so far:** Careers "How we hire" uses `hire-apply.svg`, `hire-call.svg`, `hire-walkthrough.svg` and `hire-team.svg` (same folder). Inline them with `<!-- @icon hire-apply set="process" size="64" -->` inside the homepage steps markup (`uxt-steps`, `uxt-step`, `uxt-step-icon`).
 
+- CX audit blueprint "If there's no tracking set up" uses `cx-review.svg`, `cx-tracking.svg`, `cx-data.svg` and `cx-audit.svg` (same folder, same markup).
+
 ## 4. Family 2: line icons (32px and 24px)
 
 **Phosphor, Light weight, is the base icon set** (`assets/icons/phosphor/`, 1,512 icons, MIT). Designers use the Phosphor Figma file or plugin in Light, so names match. It is the starting point, not a limit: when a section needs icons with more character, curate custom ones in the same line style (4.5).

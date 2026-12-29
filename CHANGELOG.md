@@ -2,6 +2,13 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.0 · 29 Dec 2026
+
+New page: Digital CX audit blueprint for AltaDX clients and prospects (`src/pages/cx-audit-blueprint.html`, no Figma frame yet), converted from the AltaDX x UXTeam HTML file.
+- Hero with the partner lockup; journey map (new section, `sections/journey-map.html` and its script) with sector tabs, visible path lines, drop-offs between the stages and a details card; What we audit on Warm Glow; How it comes together on Deep Navy; the no tracking timeline as process steps with four new icons (`cx-*.svg`).
+- Content changes asked for by the owner: "Across every box" removed; Split is now Segment; Fix is UX improvements in two ways; new steps 07 Review and measure and 08 Support and report.
+- **Handover:** new PART W (`part-w-cxaudit.css`) in `dist/css/uxteam-site-additions.css`, one new script, one logo to upload (docs/OPEN-ITEMS.md).
+
 ## 2.1.13 · 7 Dec 2026
 
 Careers hero photo strip: the photos no longer use `loading="lazy"` (now `decoding="async"`). In the moving strip the browser did not always notice a lazy photo coming into view, so the last photo showed as a blank grey box. The strip is in the hero, so loading it straight away is also right for speed.

@@ -53,6 +53,10 @@ A section that works only inside `.uxt-wwd` or `.uxt-about` is used on another p
 
 `src/starters/page.html`: wrapper, hero with eyebrow, one section shell. Copy it to start a page.
 
+## Journey map (CX audit blueprint page only)
+
+`sections/journey-map.html` + `sections/journey-map-script.html` (once, at the end of the page). PART W, works inside `.uxt-cxaudit`. Nine stages of touchpoint boxes with a peach drop-off strip between stages, sector tabs (Fitness, Wellness, Beauty), path lines on hover and a details card on click. No fields: the Fitness labels are in the markup, everything else is data at the top of the script. `data-node` ids must match in both files.
+
 ## Not built as uxt- yet
 
 Listing, case study, article and light heroes, the detail page kit, numbers band, expectations row, topic tiles, service row with scene, mini scenes, filter chips. Their designs and the old markup are in `legacy/` (old field list: `legacy/docs/COMPONENTS.md`). Each is built as a partial with a new PART the first time a page needs it (LLM.md section 14).

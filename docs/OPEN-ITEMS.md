@@ -26,6 +26,15 @@ Things that are placeholders, pending a decision, or waiting for a file. Remove 
 | Salient header in light mode for this page, as on About | Developer setting in WordPress |
 | The booking card ("Book a Discovery Call") is global, so it also shows on Careers | Decide whether Careers should end with the footer only, like Insights |
 
+## CX audit blueprint page (`src/pages/cx-audit-blueprint.html`)
+
+| Item | Until then |
+|---|---|
+| Upload the white AltaDX logo, `assets/logos/clients/altadx-white.webp`, as `/wp-content/uploads/2026/12/altadx-logo-white.webp` | The hero shows the text "AltaDX" |
+| Developers to approve the journey map script (`src/partials/sections/journey-map-script.html`), which is new page behaviour (CSS-GUIDE 4.6) | Without it the map still shows, for Fitness only and without paths or details |
+| Confirm with AltaDX that the page can be public, or keep it unlisted | Built, not published |
+| Wording of steps 07 and 08 in "How it comes together", and the three group titles in "What we audit" | Written here from the owner's notes |
+
 ## Waiting for files
 
 | Item | Where it goes | Until then |

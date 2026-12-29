@@ -1,0 +1,336 @@
+<!--
+  Script for the journey map section (sections/journey-map.html). Put it once, at the
+  end of the page, inside the page wrapper. It only runs inside .uxt-cxaudit.
+  Sector switch, path lines, hover paths and the details card. Edit the touchpoint
+  data in STAGES (Fitness, the base) and SECTORS (what changes per sector):
+  l label, a what we audit, t what we track, s source, to the next touchpoints.
+-->
+<script>
+(function () {
+  var page = document.querySelector('.uxt-cxaudit');
+  var map = page && page.querySelector('.uxt-cxaudit-map');
+  if (!map) return;
+
+  var STAGES = [
+    { title: 'Comes from', drop: ['Clicked an ad or email, but the page never loaded','Viewed the Maps listing or booking app profile, but took no action'], nodes: {
+      meta: {l:'Meta ads',a:['Brand and messaging in the ads','Ad-to-page message match','Which segments it reaches','Competitive analysis'],t:['Clicks and CTR by age, location and placement','Click to page-load drop-off by segment'],s:'Meta Ads Manager',to:['lp','web','prof','store']},
+      oads: {l:'Other ads',a:['Brand and messaging in video and display ads','Ad-to-page message match','Competitive analysis'],t:['Views and clicks by segment','Click to page-load drop-off by segment'],s:'TikTok, YouTube, Microsoft, Pinterest',to:['lp','web','prof','store']},
+      gads: {l:'Google ads',a:['Ad copy, brand and positioning','Ad-to-page message match','Competitive analysis'],t:['Clicks and CTR by search term and location','Click to page-load drop-off by search term'],s:'Google Ads',to:['lp','web','list','store']},
+      mail: {l:'Email',a:['Email design','Brand and messaging','Email-to-page message match','Competitive analysis'],t:['Clicks and unsubscribes by segment','Click to page-load drop-off by segment'],s:'Email platform',to:['lp','web','prof','store']},
+      soc: {l:'Social',a:['Social media design','Brand and messaging alignment','A list of what is off-brand','Competitive analysis'],t:[],s:'',to:['lp','web','prof','store']},
+      seo: {l:'Search · AI',a:['How the brand shows up in search and AI answers','Brand and messaging consistency','Competitive analysis'],t:['Number of people it sends','Drop-off after landing'],s:'GA4',to:['web','prof','list','mkt','store']},
+      maps: {l:'Maps',a:['Brand and messaging consistency','Competitive analysis'],t:['Number of people it sends','Listing views to directions or site visits'],s:'Google Business Profile',to:['web','list','mkt']},
+      mktsrc: {l:'Booking apps',a:['Brand and messaging consistency','Competitive analysis'],t:['Number of people it sends','Profile views to bookings'],s:'ClassPass, Mindbody, Wellhub',to:['mkt','web']}
+    } },
+    { title: 'Lands on', drop: ['Left the landing page or website without exploring','Saw the app store page, but never installed'], nodes: {
+      lp: {l:'Landing page',a:['UX audit','Positioning and messaging','Funnel and conversion','Data and tracking audit','Competitive analysis'],t:['Heatmaps, scroll and rage clicks','Drop-off by section, device and segment','Conversion by channel and segment','Page speed'],s:'GA4, Microsoft Clarity, PageSpeed',to:['price','cls','rev','chat']},
+      web: {l:'Website',a:['UX audit','Positioning and messaging','Brand consistency','Funnel and conversion','Data and tracking audit','Competitive analysis'],t:['Heatmaps, scroll and rage clicks','Exit pages and drop-off by device and segment','Conversion by channel and segment','Page speed'],s:'GA4, Microsoft Clarity, PageSpeed',to:['price','cls','rev','chat']},
+      store: {l:'App stores',a:['Branding and messaging','Competitive analysis'],t:['Store views to installs, by country and device'],s:'App Store Connect, Play Console',to:['rev','inapp']},
+      prof: {l:'Social profile',a:['Brand consistency','Messaging','Competitive analysis'],t:[],s:'',to:['price','cls','rev','chat']},
+      list: {l:'Google listing',a:['Brand consistency','Messaging, photos and details','Competitive analysis'],t:[],s:'',to:['price','cls','rev','chat']},
+      mkt: {l:'Marketplace page',a:['Brand consistency','Messaging, photos and details','Competitive analysis'],t:[],s:'',to:['price','cls','rev']}
+    } },
+    { title: 'Explores', drop: ['Browsed plans, classes, reviews or chat, but took no step'], nodes: {
+      chat: {l:'Chat · AI agent',a:['AI agent tone and messaging','AI agent answers and handover to staff','Their issue sheet: recurring issues, mapped to the journey','Competitive analysis'],t:['Top questions, unanswered chats','Chats that end without a next step'],s:'Chat and AI agent logs',to:['join','trial','intro','enq']},
+      price: {l:'Plans & offers',a:['Pricing clarity','Positioning','Messaging','Competitive analysis'],t:['Clicks per plan, heatmaps','Plan view to sign-up start drop-off, by plan and segment'],s:'GA4, Microsoft Clarity',to:['join','trial','intro','enq']},
+      inapp: {l:'Inside the app',a:['App UX audit','Onboarding','Competitive analysis'],t:['Onboarding drop-off by screen and segment','Sign-up starts'],s:'Firebase, Mixpanel, Amplitude',to:['join','trial','intro','enq']},
+      rev: {l:'Reviews',a:['What people praise and complain about','Competitive analysis'],t:['Rating over time'],s:'Google, marketplaces, app stores',to:['join','trial','intro','enq']},
+      cls: {l:'Classes & locations',a:['Findability','Schedule and location UX','Competitive analysis'],t:['Views and searches','Schedule to booking-start drop-off, by location'],s:'GA4, booking platform',to:['join','trial','intro','enq']}
+    } },
+    { title: 'Takes a step', drop: ['Picked join, trial, offer or inquiry, but left before checkout'], nodes: {
+      join: {l:'Join now',a:['Call-to-action clarity','Offer messaging','Competitive analysis'],t:['Starts by channel and segment','Start to finish drop-off by segment'],s:'GA4, booking platform',to:['f1']},
+      trial: {l:'Book a trial or tour',a:['Booking flow UX','Competitive analysis'],t:['Bookings started vs finished, by channel and segment'],s:'Booking platform, CRM',to:['f1']},
+      intro: {l:'Buy an intro offer',a:['Offer positioning','Purchase flow UX','Competitive analysis'],t:['Purchases started vs finished, by channel and segment'],s:'Booking platform, Shopify',to:['f1']},
+      enq: {l:'Inquire',a:['Form UX','Competitive analysis'],t:['Leads by source and segment','Form starts vs submits'],s:'Forms, CRM',to:['f1']}
+    } },
+    { title: 'Checkout', drop: ['Left at details or payment','Confirmed, but never showed up'], nodes: {
+      f1: {l:'Details',a:['Form UX, field by field','Competitive analysis'],t:['Drop-off per field, by device and segment'],s:'GA4, Microsoft Clarity',to:['f2']},
+      f2: {l:'Payment',a:['Payment UX and trust signals','Competitive analysis'],t:['Drop-off by payment method and device','Failed payments'],s:'Payment gateway, booking platform',to:['f3']},
+      f3: {l:'Confirmed',a:['Confirmation page and message'],t:['Completed sign-ups by channel and segment','Sign-ups who never show up, by segment'],s:'Booking platform, CRM',to:['fol','wel','appd','book','visit']}
+    } },
+    { title: 'First 30 days', drop: ['Ignored the welcome email or never installed the app','Trial ended, never joined'], nodes: {
+      fol: {l:'AI agent follow-up',a:['AI agent tone and messaging','Brand voice'],t:[],s:'',to:['conv','rem']},
+      visit: {l:'First visit or trial',a:['Pre-visit info and reminders'],t:['Show-up rate and no-shows by segment'],s:'Check-in data',to:['conv','app','rem']},
+      wel: {l:'Welcome email',a:['Email design','Onboarding messaging','Competitive analysis'],t:['Clicks by segment','People who never engage, by segment'],s:'Email platform',to:['conv','app','portal','rem']},
+      book: {l:'First booking',a:['Booking UX','Competitive analysis'],t:['Time to first booking'],s:'Booking platform',to:['app','portal','rem']},
+      appd: {l:'App download',a:['Download prompts','Store page'],t:['Prompt to store to install drop-off'],s:'App Store Connect, Play Console',to:['app']}
+    } },
+    { title: 'Becomes a member', drop: ['Stopped visiting or using the app','Ignored reminders and offers'], nodes: {
+      conv: {l:'Trial to membership',a:['Conversion funnel, campaigns, and messaging','Competitive analysis'],t:['Trial-to-member rate by segment','Trials that end without joining, by segment'],s:'CRM, booking platform',to:['renew','fail','cancel']},
+      rem: {l:'Reminders · offers',a:['Email and push design','Messaging and tone','Competitive analysis'],t:['Clicks, return visits','Members going quiet, by segment'],s:'Email platform, push',to:['renew','cancel']},
+      app: {l:'Member app',a:['App UX audit','Brand consistency','Competitive analysis'],t:['Day 7 and day 30 drop-off by segment','Crashes, store ratings'],s:'Firebase, Mixpanel, store consoles',to:['renew','fail','cancel']},
+      portal: {l:'Member portal',a:['Self-service UX'],t:['Tasks started vs finished, errors'],s:'GA4, product analytics',to:['renew','fail','cancel']}
+    } },
+    { title: 'Renews or leaves', drop: ['Payment failed and was never updated','Froze or cancelled, never came back'], nodes: {
+      fail: {l:'Payment fails',a:['Failed-payment emails','Card update flow'],t:['Card update flow drop-off'],s:'Payment gateway, billing platform',to:['win']},
+      cancel: {l:'Freezes or cancels',a:['Cancel flow UX','Their cancellation sheet: recurring reasons, mapped to the journey','Save offer messaging'],t:['Cancel flow drop-off by step, saves','Cancellations by segment and tenure'],s:'Billing platform, their cancellation sheet',to:['win','grev']},
+      renew: {l:'Renews · upgrades',a:['Upgrade messaging and flow'],t:['Renewal and upgrade rate by segment','Upgrade flow drop-off'],s:'Billing platform, CRM',to:['grev','refer','share']}
+    } },
+    { title: 'Returns or recommends', drop: ['Ignored the win-back','Never left a review or referred anyone'], nodes: {
+      win: {l:'Win-back',a:['Win-back email campaign, design, and messaging'],t:['Win-back email to return drop-off, by segment'],s:'Email platform, CRM',to:[]},
+      grev: {l:'Leaves a review',a:['Review request messaging','Competitive analysis'],t:['Rating, review count','Review requests sent vs reviews left'],s:'Google, app stores, marketplaces',to:[]},
+      refer: {l:'Refers a friend',a:['Referral messaging and flow','Competitive analysis'],t:['Invites sent to visits to sign-ups'],s:'CRM, referral links',to:[]},
+      share: {l:'Shares on social',a:['Brand consistency in tagged posts'],t:[],s:'',to:[]}
+    } }
+  ];
+  var SECTORS = {
+    fitness: { seg: 'age · device · plan · location', stage: {}, drop: {}, nodes: {} },
+    wellness: { seg: 'age · device · treatment · location', stage: {5:'First visit',6:'Becomes a regular',7:'Rebooks or leaves'}, drop: {2:['Browsed treatments, practitioners, reviews or chat, but took no step'],3:['Picked a package, consultation or treatment, but left before checkout'],4:['Left at details, intake form or payment','Booked, but never showed up'],5:['Ignored the aftercare email or never installed the app'],6:['Package ran out, never rebooked','Ignored reminders, stopped using the app'],7:['Payment failed and was never updated','Cancelled or no-show, never came back'],8:['Ignored the win-back','Gift card never redeemed','Never left a review or referred anyone']}, nodes: {
+      mktsrc: {s:'Treatwell, Fresha, Mindbody, ClassPass'},
+      price: {l:'Treatments & prices',a:['Treatment and package clarity','Positioning','Messaging','Competitive analysis'],t:['Clicks per treatment or package, heatmaps','Treatment view to booking-start drop-off']},
+      cls: {l:'Practitioners & locations',a:['Practitioner profiles and trust','Findability','Competitive analysis'],t:['Views and exits','Practitioner view to booking-start drop-off']},
+      join: {l:'Buy a package or gift card',a:['Package and gift card messaging','Purchase flow UX','Competitive analysis'],t:['Started vs finished, by package and segment'],s:'Booking platform, Shopify'},
+      trial: {l:'Book a consultation',t:['Consultations started vs finished, by segment']},
+      intro: {l:'Book a first treatment',a:['Booking flow UX','First-visit messaging','Competitive analysis'],t:['Started vs finished, by treatment and segment'],s:'Booking platform'},
+      f1: {l:'Details · intake form',a:['Form UX, step by step','Tone of the health questions','Competitive analysis'],t:['Drop-off per step, by device and segment'],s:'Booking platform, GA4'},
+      f2: {t:['Drop-off at payment or deposit','Failed payments']},
+      f3: {t:['Completed bookings by channel and segment','Bookings that never show up, by segment']},
+      wel: {l:'Aftercare email',a:['Email design','Aftercare messaging','Competitive analysis']},
+      book: {l:'Next booking',a:['Rebooking UX','Competitive analysis'],t:['Time to next booking']},
+      visit: {l:'First treatment',t:['Show-up rate and no-shows by treatment and segment'],s:'Booking platform check-ins'},
+      conv: {l:'Package or membership',a:['Conversion funnel, campaigns, and messaging','Competitive analysis'],t:['Take-up by segment','Clients who stop after one package'],s:'Booking platform, CRM'},
+      app: {l:'Client app'},
+      portal: {l:'Client account',t:['Tasks started vs finished, package balance views, errors']},
+      rem: {l:'Rebooking reminders'},
+      renew: {l:'Rebooks · renews package',a:['Rebooking prompts and messaging'],t:['Rebooking and renewal rate by treatment and segment'],s:'Booking platform, CRM'},
+      cancel: {l:'Cancels or no-shows',a:['Cancel and reschedule flow UX','Their cancellation sheet: recurring reasons, mapped to the journey','Policy messaging'],t:['Cancellations and no-shows by segment','Cancel flow drop-off by step'],s:'Booking platform, their cancellation sheet'},
+      win: {t:['Win-back email to rebooking drop-off']},
+      refer: {l:'Refers a friend · gift card',t:['Gift cards bought vs redeemed','Referral bookings']}
+    } },
+    beauty: { seg: 'age · device · service · stylist', stage: {5:'First visit',6:'Becomes a regular',7:'Rebooks or leaves'}, drop: {2:['Browsed services, stylists, reviews or chat, but took no step'],3:['Picked a service, consultation or offer, but left before checkout'],4:['Left at details, stylist choice or payment','Booked, but never showed up'],5:['Ignored the reminder email or never installed the app'],6:['Missed their usual rebook window','Ignored reminders, stopped using the app'],7:['No-show or late cancel','Stopped rebooking, never came back'],8:['Ignored the win-back','Never left a review or referred anyone']}, nodes: {
+      soc: {a:['Social media design','Brand and messaging alignment','Portfolio and before-and-after posts','A list of what is off-brand','Competitive analysis']},
+      mktsrc: {s:'Fresha, Booksy, Vagaro, Treatwell'},
+      price: {l:'Services & prices',a:['Service menu clarity','Positioning','Messaging','Competitive analysis'],t:['Clicks per service, heatmaps','Service view to booking-start drop-off']},
+      cls: {l:'Stylists & their work',a:['Portfolio presentation','Stylist profiles and trust','Competitive analysis'],t:['Stylist and portfolio views','Portfolio to booking-start drop-off']},
+      rev: {l:'Reviews & photos'},
+      join: {l:'Book online',a:['Booking flow UX','Service picker clarity','Competitive analysis'],t:['Started vs finished, by service and segment'],s:'Booking platform'},
+      trial: {l:'Book a consultation or patch test',t:['Consultations started vs finished, by segment']},
+      intro: {l:'Buy a first-visit offer',t:['Offer purchases started vs finished, by segment'],s:'Booking platform'},
+      f1: {l:'Details · pick a stylist',a:['Form and stylist picker UX','Competitive analysis'],s:'Booking platform, GA4'},
+      f2: {l:'Payment or deposit',a:['Payment and deposit messaging, trust','Competitive analysis'],t:['Drop-off at payment or deposit, by service and device','Failed payments']},
+      f3: {t:['Completed bookings by channel and segment','Bookings that never show up, by segment']},
+      wel: {l:'Reminder email',a:['Email design','Reminder messaging','Competitive analysis']},
+      book: {l:'Next booking',a:['Rebooking UX','Competitive analysis'],t:['Time to next booking']},
+      visit: {l:'First appointment',t:['Show-up rate and no-shows by service and segment'],s:'Booking platform check-ins'},
+      conv: {l:'Regular rebook cycle',a:['Conversion funnel, campaigns, and messaging','Competitive analysis'],t:['Rebook rate, weeks between visits','Clients past their usual rebook window'],s:'Booking platform'},
+      app: {l:'Client app'},
+      portal: {l:'Client account',t:['Tasks started vs finished, saved stylist, errors']},
+      rem: {l:'Rebook reminders · offers'},
+      renew: {l:'Rebooks · adds a service',a:['Add-on messaging and flow'],t:['Rebook and add-on rate by stylist'],s:'Booking platform, CRM'},
+      fail: {l:'No-show or late cancel',a:['No-show and late-cancel policy messaging'],t:['No-shows and late cancels by service, day and segment'],s:'Booking platform'},
+      cancel: {l:'Stops rebooking',a:['Lapsed-client messaging','Their cancellation or issue sheet: recurring reasons'],t:['Lapsed clients by service, stylist and segment'],s:'Booking platform, their cancellation sheet'},
+      win: {t:['Win-back email to rebooking drop-off']},
+      share: {l:'Shares before-and-after'}
+    } }
+  };
+
+  var svg = map.querySelector('.uxt-cxaudit-wires');
+  var card = map.querySelector('.uxt-cxaudit-card');
+  var rows = [].slice.call(map.querySelectorAll('.uxt-cxaudit-stage'));
+  var tabs = [].slice.call(page.querySelectorAll('.uxt-cxaudit-tab'));
+  var buttons = {};
+  [].forEach.call(map.querySelectorAll('.uxt-cxaudit-node'), function (b) { buttons[b.getAttribute('data-node')] = b; });
+  var NS = 'http://www.w3.org/2000/svg';
+  var FUNNEL = ['f1', 'f2', 'f3'];
+  var WIDE = window.matchMedia('(min-width: 1025px)');
+  var links = [];
+  var wires = [];
+  var info = {};
+  var pinned = null;
+  var lastWidth = window.innerWidth;
+
+  STAGES.forEach(function (st) {
+    Object.keys(st.nodes).forEach(function (id) {
+      st.nodes[id].to.forEach(function (t) { links.push([id, t]); });
+    });
+  });
+
+  function esc(s) { return s.replace(/ · /g, '\u00a0·\u00a0').replace(/&/g, '&amp;').replace(/</g, '&lt;'); }
+  function items(list) { return list.map(function (x) { return '<li class="uxt-p uxt-p-xs">' + esc(x) + '</li>'; }).join(''); }
+
+  /* ---------- Sector: change the words, keep the map ---------- */
+  function setSector(key) {
+    var sec = SECTORS[key];
+    if (!sec) { key = 'fitness'; sec = SECTORS.fitness; }
+    close();
+    info = {};
+    STAGES.forEach(function (st, i) {
+      var title = sec.stage[i] || st.title;
+      rows[i].querySelector('[data-stage-title]').textContent = title;
+      rows[i].querySelector('[data-stage-drop]').innerHTML = items(sec.drop[i] || st.drop);
+      Object.keys(st.nodes).forEach(function (id) {
+        var base = st.nodes[id];
+        var own = sec.nodes[id] || {};
+        info[id] = { l: own.l || base.l, a: own.a || base.a, t: own.t || base.t, s: own.s || base.s, stage: title, n: i + 1 };
+        buttons[id].textContent = info[id].l.replace(' · ', '\u00a0· ');
+      });
+    });
+    page.querySelector('[data-segments]').textContent = sec.seg;
+    tabs.forEach(function (t) {
+      var on = t.getAttribute('data-sector') === key;
+      t.classList.toggle('is-active', on);
+      t.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    draw();
+  }
+
+  /* ---------- Path lines (desktop) ---------- */
+  function draw() {
+    svg.innerHTML = '';
+    wires = [];
+    if (!WIDE.matches) return;
+    var m = map.getBoundingClientRect();
+    svg.innerHTML = '<defs><marker id="uxt-cxaudit-arrow" viewBox="0 0 8 10" refX="7" refY="5" markerWidth="9" markerHeight="10" orient="auto" markerUnits="userSpaceOnUse"><path d="M0.5 0.5L7 5L0.5 9.5" fill="none" stroke="#0a1b33" stroke-width="1.5"/></marker></defs>';
+    rows.forEach(function (row, i) {
+      if (i === rows.length - 1) return;
+      var top = row.querySelector('.uxt-cxaudit-nodes').getBoundingClientRect().bottom;
+      var strip = row.querySelector('.uxt-cxaudit-drop').getBoundingClientRect().top;
+      var y = Math.round((top + strip) / 2 - m.top) + 0.5;
+      links.forEach(function (l) {
+        if (!STAGES[i].nodes[l[0]] || STAGES[i].nodes[l[1]]) return;
+        var a = buttons[l[0]].getBoundingClientRect();
+        var b = buttons[l[1]].getBoundingClientRect();
+        var x1 = Math.round(a.left + a.width / 2 - m.left) + 0.5;
+        var x2 = Math.round(b.left + b.width / 2 - m.left) + 0.5;
+        var y1 = a.bottom - m.top;
+        var y2 = b.top - m.top - 2;
+        var gap = Math.abs(x2 - x1);
+        var r = Math.min(8, gap / 2);
+        var s = x2 > x1 ? 1 : -1;
+        var d = gap < 1 ? 'M' + x1 + ' ' + y1 + 'V' + y2
+          : 'M' + x1 + ' ' + y1 + 'V' + (y - r) + 'Q' + x1 + ' ' + y + ' ' + (x1 + s * r) + ' ' + y +
+            'H' + (x2 - s * r) + 'Q' + x2 + ' ' + y + ' ' + x2 + ' ' + (y + r) + 'V' + y2;
+        var p = document.createElementNS(NS, 'path');
+        p.setAttribute('d', d);
+        p.setAttribute('class', 'uxt-cxaudit-wire');
+        svg.appendChild(p);
+        wires.push({ el: p, a: l[0], b: l[1] });
+      });
+    });
+  }
+
+  function show(id) {
+    var group = FUNNEL.indexOf(id) > -1 ? FUNNEL : [id];
+    var on = {};
+    group.forEach(function (g) { on[g] = true; });
+    links.forEach(function (l) {
+      if (group.indexOf(l[0]) > -1 || group.indexOf(l[1]) > -1) { on[l[0]] = true; on[l[1]] = true; }
+    });
+    Object.keys(buttons).forEach(function (k) {
+      buttons[k].classList.toggle('is-linked', !!on[k]);
+      buttons[k].classList.toggle('is-active', k === id);
+    });
+    wires.forEach(function (w) {
+      var hit = group.indexOf(w.a) > -1 || group.indexOf(w.b) > -1;
+      w.el.classList.toggle('is-active', hit);
+      if (hit) { w.el.setAttribute('marker-end', 'url(#uxt-cxaudit-arrow)'); svg.appendChild(w.el); } else { w.el.removeAttribute('marker-end'); }
+    });
+    map.classList.add('has-focus');
+  }
+
+  function hide() {
+    Object.keys(buttons).forEach(function (k) { buttons[k].classList.remove('is-linked', 'is-active'); });
+    wires.forEach(function (w) { w.el.classList.remove('is-active'); w.el.removeAttribute('marker-end'); });
+    map.classList.remove('has-focus');
+  }
+
+  /* ---------- Details card ---------- */
+  function names(ids, empty) {
+    return '<p class="uxt-p uxt-p-xs">' + (ids.length ? ids.map(function (k) { return esc(info[k].l); }).join(', ') : empty) + '</p>';
+  }
+
+  function open(id) {
+    if (pinned) close();
+    var n = info[id];
+    var btn = buttons[id];
+    pinned = id;
+    show(id);
+    btn.setAttribute('aria-expanded', 'true');
+    btn.setAttribute('aria-controls', card.id);
+    var from = links.filter(function (l) { return l[1] === id; }).map(function (l) { return l[0]; });
+    var to = links.filter(function (l) { return l[0] === id; }).map(function (l) { return l[1]; });
+    card.setAttribute('aria-label', n.l + ': details');
+    card.innerHTML =
+      '<div class="uxt-cxaudit-card-head"><div><span class="uxt-accent uxt-white">0' + n.n + '&nbsp; ' + esc(n.stage) + '</span>' +
+      '<p class="uxt-h3-sm uxt-white">' + esc(n.l) + '</p></div>' +
+      '<button type="button" class="uxt-cxaudit-close" aria-label="Close"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></button></div>' +
+      '<div class="uxt-cxaudit-card-paths"><div><p class="uxt-label">Comes from</p>' + names(from, 'Start of the journey') + '</div>' +
+      '<div><p class="uxt-label">Goes to</p>' + names(to, 'End of the journey') + '</div></div>' +
+      '<div class="uxt-cxaudit-card-cols"><div><p class="uxt-label">We audit</p><ul class="uxt-cxaudit-card-list">' + items(n.a) + '</ul></div>' +
+      (n.t.length ? '<div><p class="uxt-label uxt-cxaudit-track">We track</p><ul class="uxt-cxaudit-card-list uxt-cxaudit-track">' + items(n.t) + '</ul>' +
+        (n.s ? '<p class="uxt-p uxt-p-xs uxt-cxaudit-source">From ' + esc(n.s) + '</p>' : '') + '</div>' : '') + '</div>';
+    card.hidden = false;
+    place(btn);
+    card.querySelector('.uxt-cxaudit-close').focus({ preventScroll: true });
+  }
+
+  /* Desktop: beside the box, inside the section. Tablet and mobile: in the
+     flow, right under the boxes of that stage. */
+  function place(btn) {
+    card.style.left = card.style.top = '';
+    if (!WIDE.matches) {
+      var grid = btn.closest('.uxt-cxaudit-nodes');
+      grid.parentNode.insertBefore(card, grid.nextSibling);
+      card.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+      return;
+    }
+    if (card.parentNode !== map) map.appendChild(card);
+    var m = map.getBoundingClientRect();
+    var b = btn.getBoundingClientRect();
+    var w = card.offsetWidth;
+    var h = card.offsetHeight;
+    var left = Math.max(0, Math.min(b.left + b.width / 2 - w / 2 - m.left, m.width - w));
+    var under = b.bottom - m.top + 12;
+    var over = b.top - m.top - h - 12;
+    var fitsUnder = under + h <= m.height;
+    var useUnder = fitsUnder && (window.innerHeight - b.bottom >= h + 24 || b.top < h + 24);
+    var top = useUnder || over < 0 ? under : over;
+    card.style.left = left + 'px';
+    card.style.top = top + 'px';
+    var c = card.getBoundingClientRect();
+    if (c.bottom > window.innerHeight - 16) window.scrollBy({ top: Math.min(c.bottom - window.innerHeight + 24, c.top - 16), behavior: 'smooth' });
+    else if (c.top < 100) window.scrollBy({ top: c.top - 108, behavior: 'smooth' });
+  }
+
+  function close(back) {
+    if (!pinned) return;
+    var btn = buttons[pinned];
+    btn.setAttribute('aria-expanded', 'false');
+    pinned = null;
+    card.hidden = true;
+    hide();
+    if (back) btn.focus({ preventScroll: true });
+  }
+
+  Object.keys(buttons).forEach(function (id) {
+    var b = buttons[id];
+    b.addEventListener('mouseenter', function () { if (!pinned) show(id); });
+    b.addEventListener('mouseleave', function () { if (!pinned) hide(); });
+    b.addEventListener('focus', function () { if (!pinned) show(id); });
+    b.addEventListener('blur', function () { if (!pinned) hide(); });
+    b.addEventListener('click', function () { if (pinned === id) close(true); else open(id); });
+  });
+  document.addEventListener('click', function (e) {
+    if (!pinned) return;
+    if (e.target.closest('.uxt-cxaudit-close')) return close(true);
+    if (!e.target.closest('.uxt-cxaudit-card') && !e.target.closest('.uxt-cxaudit-node')) close();
+  });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(true); });
+  tabs.forEach(function (t) {
+    t.addEventListener('click', function () {
+      var key = t.getAttribute('data-sector');
+      setSector(key);
+      history.replaceState(null, '', location.pathname + location.search + (key === 'fitness' ? '' : '#' + key));
+    });
+  });
+  window.addEventListener('resize', function () {
+    if (window.innerWidth === lastWidth) return;
+    lastWidth = window.innerWidth;
+    close();
+    draw();
+  });
+  window.addEventListener('load', draw);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(draw);
+  setSector(location.hash.slice(1));
+})();
+</script>
