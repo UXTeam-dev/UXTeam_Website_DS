@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.1.29 · 29 Dec 2026
+
+- UX Audit hero graphic: the sidebar is back in its place and the problem card covers the product logo.
+
 ## 2.1.28 · 29 Dec 2026
 
 - UX Audit hero graphic: the problem card moved from the bottom left to the top left, above the product logo.
