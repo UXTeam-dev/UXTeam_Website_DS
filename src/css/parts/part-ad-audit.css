@@ -155,6 +155,7 @@
     align-items: center;
     max-width: 1200px;
     margin: 64px auto 0;
+    padding-left: 40px;
     font-family: var(--uxt-font-manrope);
 }
 
@@ -427,7 +428,7 @@
     position: relative;
     display: flex;
     flex-direction: column;
-    gap: 8px;
+    gap: 12px;
     margin-left: -28px;
 }
 
@@ -473,6 +474,12 @@
 }
 
 .uxt-audit .uxt-audit-note.is-0 {
+    position: absolute;
+    bottom: -44px;
+    left: 0;
+    z-index: 1;
+    width: 226px;
+    box-sizing: border-box;
     border: 0;
     background: linear-gradient(120deg, #a9fbff, #fedfba);
     color: var(--uxt-color-navy);
@@ -3876,6 +3883,16 @@
 
     .uxt-audit .uxt-audit-scene {
         grid-template-columns: minmax(0, 1fr) 280px;
+        padding-left: 20px;
+    }
+
+    .uxt-audit .uxt-audit-note.is-0 {
+        width: 166px;
+        padding: 14px;
+    }
+
+    .uxt-audit .uxt-audit-note.is-0 .uxt-audit-note-title {
+        font-size: 20px;
     }
 
     .uxt-audit .uxt-audit-app {
@@ -4175,6 +4192,17 @@
 
     .uxt-audit .uxt-audit-notes {
         display: contents;
+    }
+
+    .uxt-audit .uxt-audit-note.is-0 {
+        position: relative;
+        bottom: auto;
+        width: auto;
+        padding: 14px 18px 16px;
+    }
+
+    .uxt-audit .uxt-audit-note.is-0 .uxt-audit-note-title {
+        font-size: 24px;
     }
 
     .uxt-audit .uxt-audit-app-bar em {

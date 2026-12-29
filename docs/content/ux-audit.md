@@ -16,7 +16,7 @@ Page: `src/pages/ux-audit.html`. Styles: PART AD (`src/css/parts/part-ad-audit.c
 
 | # | Section | Question it answers | Design source |
 |---|---|---|---|
-| 1 | Hero with a sample invoice approval product, the problem in one line and three reasons, logo strip | What is this? | New: a finding explains the number, not just the screen |
+| 1 | Hero with a sample invoice approval product, the problem at the bottom left and three findings on the right, logo strip | What is this? | New: a finding explains the number, not just the screen |
 | 2 | What a UX audit is | What is it, and when do I need it? | Artkai: statement beside short text, then a band with both audit times and the fixed fee |
 | 3 | When to audit | Is this me? | New, quote cards |
 | 4 | When to audit, option B | Is this me, and where would you look? | Self-check: each sign is wired to its answer; the result bar stays in view from the first row on |

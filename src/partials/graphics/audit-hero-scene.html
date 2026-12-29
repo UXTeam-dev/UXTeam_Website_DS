@@ -4,9 +4,11 @@
   Drawn in HTML. Product, names and all data are invented.
   Motion: one scan on load, then the problem and its reasons. Hover a finding to single out its part;
   finding 2 then shows what each "Pending" really means.
-  Scope: PART AD (.uxt-audit). At 1024 and below the notes sit in a grid under the window.
+  Scope: PART AD (.uxt-audit). The problem sits at the bottom left, the findings on the right: keep them apart.
+  At 1024 and below the problem is above the window and the findings are under it.
 -->
 <div class="uxt-audit-scene" role="img" aria-label="Illustration: a sample invoice approval product under review. The problem: invoices wait 6 days for approval. Three reasons: late invoices are hidden, Pending means three different things, and the main button is for another job.">
+  <div class="uxt-audit-note is-0"><p><span class="uxt-audit-note-label">The problem</span><span class="uxt-audit-note-title">Invoices wait 6 days for&nbsp;approval</span><span class="uxt-audit-note-text">Approving one takes&nbsp;minutes.</span></p></div>
   <div class="uxt-audit-app">
     <div class="uxt-audit-app-bar"><span></span><span></span><span></span><i>app.yourproduct.com/invoices</i><em>Sample</em></div>
     <div class="uxt-audit-app-side">
@@ -30,9 +32,8 @@
     </div>
   </div>
   <div class="uxt-audit-notes">
-    <div class="uxt-audit-note is-0"><p><span class="uxt-audit-note-label">The problem</span><span class="uxt-audit-note-title">Invoices wait 6 days for&nbsp;approval</span><span class="uxt-audit-note-text">Approving one takes minutes. So why the&nbsp;wait?</span></p></div>
-    <div class="uxt-audit-note is-1"><b class="uxt-audit-pin">1</b><p><span class="uxt-audit-note-title">Late invoices are&nbsp;hidden</span><span class="uxt-audit-note-text">The list sorts by date added. The 9 overdue ones sit pages&nbsp;away.</span></p></div>
-    <div class="uxt-audit-note is-2"><b class="uxt-audit-pin">2</b><p><span class="uxt-audit-note-title">&ldquo;Pending&rdquo; means three&nbsp;things</span><span class="uxt-audit-note-text">Waiting, missing a PO, or scheduled. Nobody knows whose turn it&nbsp;is.</span></p></div>
-    <div class="uxt-audit-note is-3"><b class="uxt-audit-pin">3</b><p><span class="uxt-audit-note-title">The main button is for another&nbsp;job</span><span class="uxt-audit-note-text">Most people come to approve. The screen asks them to&nbsp;create.</span></p></div>
+    <div class="uxt-audit-note is-1"><b class="uxt-audit-pin">1</b><p><span class="uxt-audit-note-label">Finding</span><span class="uxt-audit-note-title">Late invoices are&nbsp;hidden</span><span class="uxt-audit-note-text">The list sorts by date added. The 9 overdue ones sit pages&nbsp;away.</span></p></div>
+    <div class="uxt-audit-note is-2"><b class="uxt-audit-pin">2</b><p><span class="uxt-audit-note-label">Finding</span><span class="uxt-audit-note-title">&ldquo;Pending&rdquo; means three&nbsp;things</span><span class="uxt-audit-note-text">Waiting, missing a PO, or scheduled. Nobody knows whose turn it&nbsp;is.</span></p></div>
+    <div class="uxt-audit-note is-3"><b class="uxt-audit-pin">3</b><p><span class="uxt-audit-note-label">Finding</span><span class="uxt-audit-note-title">The main button is for another&nbsp;job</span><span class="uxt-audit-note-text">Most people come to approve. The screen asks them to&nbsp;create.</span></p></div>
   </div>
 </div>
