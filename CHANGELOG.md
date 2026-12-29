@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.114
+
+- Profit First (576:382, "Where visits went"): restyled to match the app audit's bar chart (576:460), in light colors. A caps finding ("Visits stopped on the homepage") and a base line, a label column, 20px bars with 4px corners in Steel 35%, the share in semibold right after each bar with the count beside it, and the key row ("Reached the app") highlighted with a navy bar and bold label.
+
 ## 2.2.113
 
 - Profit First (576:382, website audit, "Where visits went"): the nested circles, sized by area, are replaced by bars on one straight scale with real visit counts: about 2,500 landed on the homepage, about 1,385 engaged, about 138 clicked forward and 7 reached the app (100%, 55%, 5.5%, 0.3%, GA4, 90 days). The 7 is emphasized. The old circles are kept in a hidden group in the same card.
