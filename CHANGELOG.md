@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.131
+
+- Profit First five-step Results (298:2663): every increase is highlighted with an Aqua chip. Funnel: went past sign-up +27 pts, first income split +34 pts. Tiles: visitors who engage +5 pts, page views beyond the homepage +12 pts, new sign-ups a month +40%, setup time 71% shorter, mobile bank connection +13 pts, returning owners who go on to planning +20 pts (all as stated in the report), owners coming back to the dashboard about +85% and returning owners who go on to allocation about +57% (worked out from the report's counts, 192 to 355 and 108 to 170).
+
 ## 2.2.130
 
 - Profit First five-step Results (298:2663): eight KPI tiles from the Dec 2026 before and after report, in two rows under the funnel. Website and setup: visitors who engage 38.2% to 43.6%, page views beyond the homepage about 15% to 27%, new sign-ups a month 46 to 64, setup time on mobile 21 to 6 minutes. In the app: new mobile accounts that connect a bank 2.4% to 15.4%, owners coming back to the dashboard about 192 to 355, returning owners who go on to planning 26.9% to 47.1%, returning owners who go on to allocation about 108 to 170. A note explains the one lower share (dashboard to allocation 56.3% to 47.9%, because more owners come back and use more tools), and the data line names GA4 for the website and web portal and PostHog for the mobile app. Numbers line up across each row.
