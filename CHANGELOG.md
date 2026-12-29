@@ -2,6 +2,11 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.1.36 · 29 Dec 2026
+
+- UX Audit, What we need from you: back to the layout from 2.1.33, with the boxes stacked on the left and the sample screen and finding beside them.
+- UX Audit, What we look at: back to the drawings and sentences from 2.1.33.
+
 ## 2.1.35 · 29 Dec 2026
 
 - UX Audit, How it runs: removed the line under the title. The number of calls is not defined anywhere, so the page no longer states it.

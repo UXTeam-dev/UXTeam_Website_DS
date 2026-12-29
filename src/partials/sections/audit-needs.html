@@ -1,41 +1,43 @@
 <!--
-  SECTION: What we need from you. Three rows on one four-column grid: what you can share, the sample screen, and the
-  finding in the report. Each box sits above the part of the finding it feeds: switch it on and that part turns from an
-  estimate into a measured fact, and its layer shows on the screen. The report is never empty.
+  SECTION: What we need from you. Four things to share are stacked on the left. Each one switched on adds a layer to the
+  same sample screen beside them (drop-off, hesitation, a quote) and turns its line of the finding from an estimate into a measured fact.
+  The report is never empty. The slim line on top of the finding shows how accurate the audit is and which one fits:
+  high-level, or detailed from two extra sources on.
   Checkboxes and CSS only, no script; nothing is stored. All data is invented and labeled as a sample.
   Tool logos are examples of what teams use, not partners: assets/images/ux-audit/ux-audit-tool-*.svg.
-  Scope: PART AD (.uxt-audit). Made to fit one laptop screen. Two columns at 1024 and below, one on phones.
+  Scope: PART AD (.uxt-audit). Made to fit one laptop screen. At 1024 and below the cards sit on top.
 -->
 <div class="uxt-full uxt-section uxt-audit-needs">
   <div class="uxt-container">
     <!-- @include partials/elements/heading-intro.html sub="What we need from you" title="The more you share, the more accurate your&nbsp;audit" intro="Switch on what you have, and watch estimates turn into&nbsp;facts." -->
     <div class="uxt-audit-board">
     <ul class="uxt-audit-gives">
-        <li class="uxt-audit-give is-locked"><!-- @icon chat-text size="32" --><p class="uxt-label">Your problem</p><span class="uxt-audit-tag">Enough to start</span></li>
+        <li class="uxt-audit-give is-locked"><!-- @icon chat-text size="32" --><span class="uxt-audit-tag">Enough to start</span><p class="uxt-label">Your problem</p><p class="uxt-p uxt-p-xs">One sentence will&nbsp;do</p></li>
         <li><label class="uxt-audit-give"><!-- @icon chart-bar size="32" --><input type="checkbox" class="uxt-audit-switch" checked><span class="uxt-label">Analytics</span><span class="uxt-audit-tools"><img src="/wp-content/uploads/2026/12/ux-audit-tool-google-analytics.svg" alt="Google Analytics" title="Google Analytics" width="24" height="24" loading="lazy" decoding="async"><img src="/wp-content/uploads/2026/12/ux-audit-tool-mixpanel.svg" alt="Mixpanel" title="Mixpanel" width="24" height="24" loading="lazy" decoding="async"><img src="/wp-content/uploads/2026/12/ux-audit-tool-amplitude.svg" alt="Amplitude" title="Amplitude" width="24" height="24" loading="lazy" decoding="async"></span></label></li>
         <li><label class="uxt-audit-give"><!-- @icon video-camera size="32" --><input type="checkbox" class="uxt-audit-switch"><span class="uxt-label">Recordings</span><span class="uxt-audit-tools"><img src="/wp-content/uploads/2026/12/ux-audit-tool-hotjar.svg" alt="Hotjar" title="Hotjar" width="24" height="24" loading="lazy" decoding="async"><img src="/wp-content/uploads/2026/12/ux-audit-tool-fullstory.svg" alt="FullStory" title="FullStory" width="24" height="24" loading="lazy" decoding="async"><img src="/wp-content/uploads/2026/12/ux-audit-tool-posthog.svg" alt="PostHog" title="PostHog" width="24" height="24" loading="lazy" decoding="async"></span></label></li>
-        <li><label class="uxt-audit-give"><!-- @icon chats-circle size="32" --><input type="checkbox" class="uxt-audit-switch"><span class="uxt-label">Feedback</span><span class="uxt-audit-tools"><img src="/wp-content/uploads/2026/12/ux-audit-tool-zendesk.svg" alt="Zendesk" title="Zendesk" width="24" height="24" loading="lazy" decoding="async"><img src="/wp-content/uploads/2026/12/ux-audit-tool-intercom.svg" alt="Intercom" title="Intercom" width="24" height="24" loading="lazy" decoding="async"><img src="/wp-content/uploads/2026/12/ux-audit-tool-hubspot.svg" alt="HubSpot" title="HubSpot" width="24" height="24" loading="lazy" decoding="async"></span></label></li>
+        <li><label class="uxt-audit-give"><!-- @icon chats-circle size="32" --><input type="checkbox" class="uxt-audit-switch"><span class="uxt-label">Customer feedback</span><span class="uxt-audit-tools"><img src="/wp-content/uploads/2026/12/ux-audit-tool-zendesk.svg" alt="Zendesk" title="Zendesk" width="24" height="24" loading="lazy" decoding="async"><img src="/wp-content/uploads/2026/12/ux-audit-tool-intercom.svg" alt="Intercom" title="Intercom" width="24" height="24" loading="lazy" decoding="async"><img src="/wp-content/uploads/2026/12/ux-audit-tool-hubspot.svg" alt="HubSpot" title="HubSpot" width="24" height="24" loading="lazy" decoding="async"></span></label></li>
     </ul>
     <div class="uxt-audit-finding">
-      <div class="uxt-audit-shot" aria-hidden="true">
-        <div class="uxt-audit-shot-grid">
-          <p class="uxt-audit-shot-title">Start your free trial</p><p class="uxt-audit-shot-key"><b class="uxt-audit-pin">2</b>People still here</p>
-          <p class="uxt-audit-shot-field">Full name</p><p class="uxt-audit-shot-stat"><i></i><em></em><b>94%</b></p>
-          <p class="uxt-audit-shot-field">Work email</p><p class="uxt-audit-shot-stat"><i></i><em></em><b>88%</b></p>
-          <p class="uxt-audit-shot-field is-drop">Phone number<span class="uxt-audit-shot-pause"><b class="uxt-audit-pin">3</b>18s pause</span><b class="uxt-audit-pin is-1">1</b></p><p class="uxt-audit-shot-stat is-drop"><i></i><em></em><b>33%</b></p>
-          <p class="uxt-audit-shot-field is-button">Create account</p><p class="uxt-audit-shot-stat is-end"><i></i><em></em><b>26%</b></p>
-        </div>
-        <div class="uxt-audit-shot-voice"><p class="uxt-audit-shot-guess">No customer quotes&nbsp;yet</p><p class="uxt-audit-shot-quote"><b class="uxt-audit-pin">4</b><span>&ldquo;Why do you need my&nbsp;number?&rdquo;</span></p></div>
+      <div class="uxt-audit-accuracy">
+        <p class="uxt-audit-proof" aria-hidden="true"><i></i><i></i><i></i><i></i></p>
+        <div aria-live="polite"><p class="uxt-audit-fit-1">Audit accuracy: <b>Good</b></p><p class="uxt-audit-fit-2">Audit accuracy: <b>Better</b></p><p class="uxt-audit-fit-3">Audit accuracy: <b>High</b></p><p class="uxt-audit-fit-4">Audit accuracy: <b>Highest</b></p></div>
+        <div class="uxt-audit-accuracy-fit"><p class="uxt-audit-fit-1">Best fit: <b>High-level audit</b></p><p class="uxt-audit-fit-2">Best fit: <b>High-level audit</b></p><p class="uxt-audit-fit-3">Best fit: <b>Detailed audit</b></p><p class="uxt-audit-fit-4">Best fit: <b>Detailed audit</b></p></div>
       </div>
-      <div>
-        <div class="uxt-audit-finding-top">
-          <div><p>One finding in your report<span class="uxt-audit-stamp">Sample</span></p><h3 class="uxt-h3">People give up on the sign-up&nbsp;form</h3></div>
-          <div class="uxt-audit-accuracy">
-            <p class="uxt-audit-proof" aria-hidden="true"><i></i><i></i><i></i><i></i></p>
-            <div aria-live="polite"><p class="uxt-audit-fit-1">Audit accuracy: <b>Good</b></p><p class="uxt-audit-fit-2">Audit accuracy: <b>Better</b></p><p class="uxt-audit-fit-3">Audit accuracy: <b>High</b></p><p class="uxt-audit-fit-4">Audit accuracy: <b>Highest</b></p></div>
-            <div class="uxt-audit-accuracy-fit"><p class="uxt-audit-fit-1">Best fit: <b>High-level audit</b></p><p class="uxt-audit-fit-2">Best fit: <b>High-level audit</b></p><p class="uxt-audit-fit-3">Best fit: <b>Detailed audit</b></p><p class="uxt-audit-fit-4">Best fit: <b>Detailed audit</b></p></div>
-          </div>
+      <div class="uxt-audit-shot" aria-hidden="true">
+        <p class="uxt-audit-shot-top"><span>Your sign-up page</span><span class="uxt-audit-shot-key">Still here</span></p>
+        <div class="uxt-audit-shot-grid">
+          <p class="uxt-audit-shot-title">Start your free trial</p>
+          <p class="uxt-audit-shot-field">Full name</p><p class="uxt-audit-shot-stat"><i></i><b>94%</b><em>?</em></p>
+          <p class="uxt-audit-shot-field">Work email</p><p class="uxt-audit-shot-stat"><i></i><b>88%</b><em>?</em></p>
+          <p class="uxt-audit-shot-field is-drop">Phone number<span class="uxt-audit-shot-heat"></span><span class="uxt-audit-shot-pause">18s pause</span></p><p class="uxt-audit-shot-stat is-drop"><i></i><b>33%</b><em>?</em></p>
+          <p class="uxt-audit-shot-field is-button">Create account</p><p class="uxt-audit-shot-stat is-end"><i></i><b>26%</b><em>?</em></p>
+          <b class="uxt-audit-pin is-1">1</b><b class="uxt-audit-pin is-2">2</b><b class="uxt-audit-pin is-3">3</b>
         </div>
+        <div class="uxt-audit-shot-voice"><p class="uxt-audit-shot-quote"><b class="uxt-audit-pin">4</b>&ldquo;Why do you need my&nbsp;number?&rdquo;</p><p class="uxt-audit-shot-guess">No customer quotes&nbsp;yet</p></div>
+      </div>
+      <div class="uxt-audit-finding-text">
+        <p class="uxt-audit-finding-top"><b>One finding in your report</b><span class="uxt-audit-stamp">Sample</span></p>
+        <h3 class="uxt-h3">People give up on the sign-up&nbsp;form</h3>
         <ol class="uxt-audit-slots">
           <li class="uxt-audit-slot is-1"><b class="uxt-audit-pin">1</b><div><p class="uxt-accent">What's wrong</p><div class="uxt-audit-slot-full"><p class="uxt-p uxt-p-sm">It asks for a phone number too&nbsp;soon</p></div></div></li>
           <li class="uxt-audit-slot is-2"><b class="uxt-audit-pin">2</b><div><p class="uxt-accent">How big it is</p><div class="uxt-audit-slot-full"><p class="uxt-p uxt-p-sm">74 of 100 people never&nbsp;finish</p></div><div class="uxt-audit-slot-ask"><p class="uxt-p uxt-p-sm">A big drop-off</p><em>Estimate</em></div></div></li>
