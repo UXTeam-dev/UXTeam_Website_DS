@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.122
+
+- Profit First website audit (576:332): the homepage card copy is now pointers. "Why visitors got stuck:" then four one-line bullets: led with "The official app", never said how it splits income, three buttons with no clear first step, bank rule hidden in small print.
+
 ## 2.2.121
 
 - Profit First website audit (576:332): plain copy for the old homepage card. *The homepage never said what the app does.* "It led with “The official Profit First app” and the author's photo, but never explained how the app helps owners split their income. Below that, three buttons and a small note about needing a new bank account all competed for attention, so visitors did not know where to start."
