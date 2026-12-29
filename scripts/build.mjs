@@ -125,7 +125,14 @@ const footerOnly = (footer, cls) => {
   return `<div class="uxt-full ${cls}">\n${footer.slice(i).trim()}\n</div>\n`;
 };
 
-function previewDoc(title, body, footer) {
+// A page with "Preview: new header" in its opening comment shows the real site header
+// (src/global/site-header-new.html) in the preview, with no note. A footer only page has
+// no booking card to jump to, so its Let's Talk button opens the booking page. That
+// header is written to dist/wordpress/header-<page>.html.
+const NEW_HEADER = /^<!--(?:(?!-->)[\s\S])*Preview: new header(?! and footer)/;
+const BOOKING = `${LIVE}/book-a-discovery-call/`;
+
+function previewDoc(title, body, footer, header = '') {
   return `<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -137,8 +144,8 @@ function previewDoc(title, body, footer) {
 <style>${STANDIN_CSS}</style>
 </head>
 <body>
-${STANDIN_HEADER}
-<p class="preview-note">Preview. Images load from ${LIVE}. Aeonik shows only where it is installed. Header and FAQ script are stand-ins.</p>
+${header ? forPreview(header) : `${STANDIN_HEADER}
+<p class="preview-note">Preview. Images load from ${LIVE}. Aeonik shows only where it is installed. Header and FAQ script are stand-ins.</p>`}
 ${forPreview(body)}
 ${forPreview(footer)}
 ${STANDIN_JS}
@@ -166,7 +173,13 @@ export function build({ quiet = false } = {}) {
     const only = body.match(FOOTER_ONLY);
     const end = only ? footerOnly(footer, only[1]) : footer;
     if (only) writeFileSync(join(DIST, 'wordpress', `footer-${f}`), end);
-    writeFileSync(join(DIST, 'preview', f), previewDoc(title, body, end));
+    let header = '';
+    if (NEW_HEADER.test(body)) {
+      header = expand(readFileSync(join(SRC, 'global', 'site-header-new.html'), 'utf8'), 'site-header-new.html').trim() + '\n';
+      if (only) header = header.replace('href="#book-call"', `href="${BOOKING}"`);
+      writeFileSync(join(DIST, 'wordpress', `header-${f}`), header);
+    }
+    writeFileSync(join(DIST, 'preview', f), previewDoc(title, body, end, header));
   }
 
   // starters build too, so a broken include in a starter is caught early

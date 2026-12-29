@@ -2,6 +2,14 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.3.0 · 29 Dec 2026
+
+CX audit blueprint: the real site navigation in place of the preview stand-in, by the owner's request.
+- `src/global/site-header-new.html` and PART X (`part-x-site.css`) copied unchanged from the B2B SaaS and UXAudit branches, so every page uses one header. PART X also holds that branch's footer styles, which this page does not use.
+- `scripts/build.mjs`: "Preview: new header" in a page's opening comment shows it in the preview and writes `dist/wordpress/header-<page>.html`. On a footer only page Let's Talk opens the Book a Discovery Call page, as on the live site.
+- The hero makes room for the header, so its content stays centered below it.
+- **Handover:** `dist/wordpress/header-cx-audit-blueprint.html` replaces Salient's header on this page; updated `dist/css/uxteam-site-additions.css`.
+
 ## 2.2.9 · 29 Dec 2026
 
 CX audit blueprint: hero and footer content is centered top to bottom in its navy block, by the owner's request.

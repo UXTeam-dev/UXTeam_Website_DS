@@ -31,7 +31,8 @@
     "PART D",
     "PART R",
     "PART V (new)",
-    "PART W (new)"
+    "PART W (new)",
+    "PART X (new)"
    ],
    "scope": "global",
    "scopes": [],
@@ -64,7 +65,8 @@
     "PART M",
     "PART R",
     "PART V (new)",
-    "PART W (new)"
+    "PART W (new)",
+    "PART X (new)"
    ],
    "scope": "global",
    "scopes": [],
@@ -391,13 +393,16 @@
    "kind": "styled",
    "sources": [
     "PART B",
-    "PART M"
+    "PART M",
+    "PART W (new)",
+    "PART X (new)"
    ],
    "scope": "global",
    "scopes": [],
    "example": ".uxt-full",
    "usedIn": [
     "global/footer-global.html",
+    "global/site-header-new.html",
     "pages/careers.html",
     "pages/cx-audit-blueprint.html",
     "pages/homepage.html",
@@ -426,7 +431,9 @@
     "PART F",
     "PART G",
     "PART H",
-    "PART N"
+    "PART N",
+    "PART W (new)",
+    "PART X (new)"
    ],
    "scope": "global",
    "scopes": [],
@@ -449,6 +456,7 @@
    "example": ".uxt-container",
    "usedIn": [
     "global/footer-global.html",
+    "global/site-header-new.html",
     "pages/careers.html",
     "pages/cx-audit-blueprint.html",
     "pages/homepage.html",
@@ -632,7 +640,8 @@
     "PART G",
     "PART P",
     "PART R",
-    "PART V (new)"
+    "PART V (new)",
+    "PART X (new)"
    ],
    "scope": "global",
    "scopes": [],
@@ -680,7 +689,8 @@
   "uxt-button-primary": {
    "kind": "styled",
    "sources": [
-    "PART B"
+    "PART B",
+    "PART X (new)"
    ],
    "scope": "global",
    "scopes": [],
@@ -2405,11 +2415,13 @@
   "is-invalid": {
    "kind": "styled",
    "sources": [
-    "PART E"
+    "PART E",
+    "PART X (new)"
    ],
    "scope": ".uxt-cta-form",
    "scopes": [
-    ".uxt-cta-form"
+    ".uxt-cta-form",
+    ".uxt-site-talk-form"
    ],
    "example": ".uxt-cta-form input.is-invalid",
    "usedIn": []
@@ -2468,7 +2480,8 @@
    "kind": "styled",
    "sources": [
     "PART D",
-    "PART W (new)"
+    "PART W (new)",
+    "PART X (new)"
    ],
    "scope": "global",
    "scopes": [],
@@ -2528,11 +2541,13 @@
   "uxt-main-footer-tagline": {
    "kind": "styled",
    "sources": [
-    "PART D"
+    "PART D",
+    "PART X (new)"
    ],
    "scope": ".uxt-main-footer",
    "scopes": [
-    ".uxt-main-footer"
+    ".uxt-main-footer",
+    ".uxt-site-end"
    ],
    "example": ".uxt-main-footer .uxt-main-footer-tagline",
    "usedIn": [
@@ -2542,7 +2557,8 @@
   "uxt-main-footer-offices": {
    "kind": "styled",
    "sources": [
-    "PART D"
+    "PART D",
+    "PART X (new)"
    ],
    "scope": "global",
    "scopes": [],
@@ -2566,7 +2582,8 @@
   "uxt-main-footer-address": {
    "kind": "styled",
    "sources": [
-    "PART D"
+    "PART D",
+    "PART X (new)"
    ],
    "scope": "global",
    "scopes": [],
@@ -3280,12 +3297,11 @@
   "is-pinned": {
    "kind": "styled",
    "sources": [
-    "PART Q"
+    "PART Q",
+    "PART X (new)"
    ],
-   "scope": ".uxt-wwd",
-   "scopes": [
-    ".uxt-wwd"
-   ],
+   "scope": "global",
+   "scopes": [],
    "example": ".uxt-wwd .uxt-cap-tabs.is-pinned",
    "usedIn": []
   },
@@ -5090,6 +5106,354 @@
    "usedIn": [
     "partials/sections/journey-map.html"
    ]
+  },
+  "uxt-site-header": {
+   "kind": "styled",
+   "sources": [
+    "PART X (new)"
+   ],
+   "scope": "global",
+   "scopes": [],
+   "example": ".uxt-site-header",
+   "usedIn": [
+    "global/site-header-new.html"
+   ]
+  },
+  "uxt-site-header-bar": {
+   "kind": "styled",
+   "sources": [
+    "PART X (new)"
+   ],
+   "scope": "global",
+   "scopes": [],
+   "example": ".uxt-site-header-bar",
+   "usedIn": [
+    "global/site-header-new.html"
+   ]
+  },
+  "uxt-site-logo": {
+   "kind": "styled",
+   "sources": [
+    "PART X (new)"
+   ],
+   "scope": "global",
+   "scopes": [],
+   "example": ".uxt-site-logo img",
+   "usedIn": [
+    "global/site-header-new.html"
+   ]
+  },
+  "uxt-site-nav": {
+   "kind": "styled",
+   "sources": [
+    "PART X (new)"
+   ],
+   "scope": "global",
+   "scopes": [],
+   "example": ".uxt-site-nav",
+   "usedIn": [
+    "global/site-header-new.html"
+   ]
+  },
+  "uxt-site-menu": {
+   "kind": "styled",
+   "sources": [
+    "PART X (new)"
+   ],
+   "scope": "global",
+   "scopes": [],
+   "example": ".uxt-site-nav .uxt-site-menu",
+   "usedIn": [
+    "global/site-header-new.html"
+   ]
+  },
+  "uxt-site-menu-toggle": {
+   "kind": "styled",
+   "sources": [
+    "PART X (new)"
+   ],
+   "scope": "global",
+   "scopes": [],
+   "example": ".uxt-site-menu .uxt-site-menu-toggle",
+   "usedIn": [
+    "global/site-header-new.html"
+   ]
+  },
+  "is-open": {
+   "kind": "styled",
+   "sources": [
+    "PART X (new)"
+   ],
+   "scope": "global",
+   "scopes": [],
+   "example": ".uxt-site-menu .is-open .uxt-site-menu-toggle",
+   "usedIn": []
+  },
+  "uxt-site-menu-parent": {
+   "kind": "styled",
+   "sources": [
+    "PART X (new)"
+   ],
+   "scope": "global",
+   "scopes": [],
+   "example": ".uxt-site-menu-parent.is-open .uxt-site-menu-toggle svg",
+   "usedIn": [
+    "global/site-header-new.html"
+   ]
+  },
+  "uxt-site-submenu": {
+   "kind": "styled",
+   "sources": [
+    "PART X (new)"
+   ],
+   "scope": "global",
+   "scopes": [],
+   "example": ".uxt-site-nav .uxt-site-submenu",
+   "usedIn": [
+    "global/site-header-new.html"
+   ]
+  },
+  "uxt-site-header-actions": {
+   "kind": "styled",
+   "sources": [
+    "PART X (new)"
+   ],
+   "scope": "global",
+   "scopes": [],
+   "example": ".uxt-site-header-actions",
+   "usedIn": [
+    "global/site-header-new.html"
+   ]
+  },
+  "uxt-site-burger": {
+   "kind": "styled",
+   "sources": [
+    "PART X (new)"
+   ],
+   "scope": "global",
+   "scopes": [],
+   "example": ".uxt-site-header .uxt-site-burger",
+   "usedIn": [
+    "global/site-header-new.html"
+   ]
+  },
+  "is-menu-open": {
+   "kind": "styled",
+   "sources": [
+    "PART X (new)"
+   ],
+   "scope": "global",
+   "scopes": [],
+   "example": ".uxt-site-header.is-menu-open .uxt-site-burger span:first-child",
+   "usedIn": []
+  },
+  "is-shown": {
+   "kind": "styled",
+   "sources": [
+    "PART X (new)"
+   ],
+   "scope": "global",
+   "scopes": [],
+   "example": ".uxt-site-header.is-pinned.is-shown",
+   "usedIn": []
+  },
+  "uxt-site-end": {
+   "kind": "styled",
+   "sources": [
+    "PART X (new)"
+   ],
+   "scope": "global",
+   "scopes": [],
+   "example": ".uxt-site-end",
+   "usedIn": []
+  },
+  "uxt-site-talk": {
+   "kind": "styled",
+   "sources": [
+    "PART X (new)"
+   ],
+   "scope": "global",
+   "scopes": [],
+   "example": ".uxt-site-talk",
+   "usedIn": []
+  },
+  "uxt-site-talk-heading": {
+   "kind": "styled",
+   "sources": [
+    "PART X (new)"
+   ],
+   "scope": "global",
+   "scopes": [],
+   "example": ".uxt-site-talk-heading",
+   "usedIn": []
+  },
+  "uxt-site-talk-write": {
+   "kind": "styled",
+   "sources": [
+    "PART X (new)"
+   ],
+   "scope": "global",
+   "scopes": [],
+   "example": ".uxt-site-talk-write .uxt-h3",
+   "usedIn": []
+  },
+  "uxt-site-talk-cards": {
+   "kind": "styled",
+   "sources": [
+    "PART X (new)"
+   ],
+   "scope": "global",
+   "scopes": [],
+   "example": ".uxt-site-talk-cards",
+   "usedIn": []
+  },
+  "uxt-site-talk-founder": {
+   "kind": "styled",
+   "sources": [
+    "PART X (new)"
+   ],
+   "scope": "global",
+   "scopes": [],
+   "example": ".uxt-site-talk-founder",
+   "usedIn": []
+  },
+  "uxt-site-talk-title": {
+   "kind": "styled",
+   "sources": [
+    "PART X (new)"
+   ],
+   "scope": ".uxt-site-talk",
+   "scopes": [
+    ".uxt-site-talk"
+   ],
+   "example": ".uxt-site-talk .uxt-site-talk-title",
+   "usedIn": []
+  },
+  "uxt-site-talk-copy": {
+   "kind": "styled",
+   "sources": [
+    "PART X (new)"
+   ],
+   "scope": "global",
+   "scopes": [],
+   "example": ".uxt-site-talk-copy",
+   "usedIn": []
+  },
+  "uxt-site-talk-person": {
+   "kind": "styled",
+   "sources": [
+    "PART X (new)"
+   ],
+   "scope": "global",
+   "scopes": [],
+   "example": ".uxt-site-talk-person",
+   "usedIn": []
+  },
+  "uxt-site-talk-name": {
+   "kind": "styled",
+   "sources": [
+    "PART X (new)"
+   ],
+   "scope": ".uxt-site-talk",
+   "scopes": [
+    ".uxt-site-talk"
+   ],
+   "example": ".uxt-site-talk .uxt-site-talk-name",
+   "usedIn": []
+  },
+  "uxt-site-talk-photo": {
+   "kind": "styled",
+   "sources": [
+    "PART X (new)"
+   ],
+   "scope": ".uxt-site-talk",
+   "scopes": [
+    ".uxt-site-talk"
+   ],
+   "example": ".uxt-site-talk .uxt-site-talk-photo",
+   "usedIn": []
+  },
+  "uxt-site-talk-form": {
+   "kind": "styled",
+   "sources": [
+    "PART X (new)"
+   ],
+   "scope": "global",
+   "scopes": [],
+   "example": ".uxt-site-talk-form",
+   "usedIn": []
+  },
+  "uxt-site-talk-sent": {
+   "kind": "styled",
+   "sources": [
+    "PART X (new)"
+   ],
+   "scope": "global",
+   "scopes": [],
+   "example": ".uxt-site-talk-sent[hidden]",
+   "usedIn": []
+  },
+  "uxt-site-talk-row": {
+   "kind": "styled",
+   "sources": [
+    "PART X (new)"
+   ],
+   "scope": "global",
+   "scopes": [],
+   "example": ".uxt-site-talk-row",
+   "usedIn": []
+  },
+  "uxt-site-talk-field": {
+   "kind": "styled",
+   "sources": [
+    "PART X (new)"
+   ],
+   "scope": "global",
+   "scopes": [],
+   "example": ".uxt-site-talk-field",
+   "usedIn": []
+  },
+  "uxt-site-talk-error": {
+   "kind": "styled",
+   "sources": [
+    "PART X (new)"
+   ],
+   "scope": "global",
+   "scopes": [],
+   "example": ".uxt-site-talk .uxt-site-talk-error",
+   "usedIn": []
+  },
+  "uxt-site-talk-hp": {
+   "kind": "styled",
+   "sources": [
+    "PART X (new)"
+   ],
+   "scope": ".uxt-site-talk-form",
+   "scopes": [
+    ".uxt-site-talk-form"
+   ],
+   "example": ".uxt-site-talk-form .uxt-site-talk-hp",
+   "usedIn": []
+  },
+  "uxt-site-talk-actions": {
+   "kind": "styled",
+   "sources": [
+    "PART X (new)"
+   ],
+   "scope": "global",
+   "scopes": [],
+   "example": ".uxt-site-talk-actions",
+   "usedIn": []
+  },
+  "uxt-site-talk-note": {
+   "kind": "styled",
+   "sources": [
+    "PART X (new)"
+   ],
+   "scope": "global",
+   "scopes": [],
+   "example": ".uxt-site-talk .uxt-site-talk-note",
+   "usedIn": []
   },
   "uxt-insights": {
    "kind": "hook",

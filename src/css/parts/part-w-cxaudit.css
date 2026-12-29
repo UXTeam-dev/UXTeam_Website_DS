@@ -33,9 +33,10 @@
 }
 
 /* ---------- 1. Hero (detail page: SL-12, title, lockup, intro) ---------- */
-/* Solid Navy, by the owner's request, in place of the hero gradient */
-.uxt-cxaudit .uxt-hero {
-    padding: 150px 0;
+/* Solid Navy, by the owner's request, in place of the hero gradient. The site
+   header (PART X) lies over the hero: the top space is its 71px plus 150px */
+.uxt-cxaudit.uxt-home > .uxt-full.uxt-hero:first-child {
+    padding: 221px 0 150px;
     background: var(--uxt-color-navy);
 }
 
@@ -633,8 +634,8 @@
     .uxt-cxaudit-end .uxt-main-footer {
         padding-top: calc((100vw - 80px) * 0.1445 - 10px);
     }
-    .uxt-cxaudit .uxt-hero {
-        padding: 120px 0;
+    .uxt-cxaudit.uxt-home > .uxt-full.uxt-hero:first-child {
+        padding: 189px 0 120px;
     }
     .uxt-cxaudit .uxt-hero .uxt-h1 {
         font-size: 48px !important;
@@ -724,8 +725,8 @@
     .uxt-cxaudit-end .uxt-main-footer {
         padding-top: calc((100vw - 30px) * 0.1445 + 31px);
     }
-    .uxt-cxaudit .uxt-hero {
-        padding: 96px 0;
+    .uxt-cxaudit.uxt-home > .uxt-full.uxt-hero:first-child {
+        padding: 165px 0 96px;
     }
     .uxt-cxaudit .uxt-hero .uxt-h1 {
         font-size: 32px !important;
