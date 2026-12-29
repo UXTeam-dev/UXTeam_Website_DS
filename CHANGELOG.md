@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.111
+
+- Profit First (576:1244, business challenge): the two cards are redesigned. The quote card is dark (G2) with a large quote mark, the client's line and the attribution (co-founder, at the discovery call) at the bottom [Confirm approval to quote]. The chart card is now a diverging bar from a zero line: joined goes right, left goes left, each 6 to 10 businesses a day (the lighter part shows the top of the range), adding up to about zero net growth. Both cards are 420px tall and the goals row below moved down to match.
+
 ## 2.2.110
 
 - Profit First frames (576:2, 298:1690, 584:2) now carry a layout grid, from a new local grid style "UXTeam/Grid/Desktop 1440 · 12 columns": 12 columns of 78px, 24px gutters, 120px margins (the 1200px content width), plus an 8px square grid that is hidden by default. The existing cards already sit on it (2 x 588, 3 x 384, 4 x 282).
