@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.113
+
+- Profit First (576:382, website audit, "Where visits went"): the nested circles, sized by area, are replaced by bars on one straight scale with real visit counts: about 2,500 landed on the homepage, about 1,385 engaged, about 138 clicked forward and 7 reached the app (100%, 55%, 5.5%, 0.3%, GA4, 90 days). The 7 is emphasized. The old circles are kept in a hidden group in the same card.
+
 ## 2.2.112
 
 - Profit First (576:206, What we found): four equal cards on the 12-column grid (4 x 282) instead of three uneven ones, one per stage: the book (2,000 a week, tagged "Lead generation worked"), the website (5.5% clicked to sign up), the app (13% connected their bank) and after 90 days (2% still active). Each loss stage has a bar on one 0 to 100% scale (navy made it, peach lost) with the loss in words; round arrows in the gaps show the flow.
