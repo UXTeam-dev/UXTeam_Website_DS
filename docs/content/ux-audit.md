@@ -20,7 +20,7 @@ Page: `src/pages/ux-audit.html`. Styles: PART AD (`src/css/parts/part-ad-audit.c
 | 2 | What a UX audit is | What is it, and when do I need it? | Artkai: statement beside short text |
 | 3 | When to audit | Is this me? | New, quote cards |
 | 4 | When to audit, option B | Is this me, and where would you look? | Self-check: each sign is wired to its answer |
-| 5 | What we look at | What do you check on a product like mine? | New: five kinds of product, four checks each, plus what every audit covers |
+| 5 | What we look at | What do you check? | Version 1 of this page |
 | 6 | How we find it | What makes yours different? | Finance page: dark table |
 | 7 | How we find it, option B | Same | New: four layers side by side, one open at a time |
 | 8 | What you get | What do I get? | SaaS offer cards and glass drawings |
@@ -28,7 +28,7 @@ Page: `src/pages/ux-audit.html`. Styles: PART AD (`src/css/parts/part-ad-audit.c
 | 10 | What we need from you | What do I have to prepare? | New: switches fill in one sample finding |
 | 11 | How it runs | How long, and what do you need? | Halo Lab |
 | 12 | Is an audit right for you | Why not AI, or a redesign? | Why choose UXTeam: comparison table |
-| 13 | Audexa | I run a store. Is there something faster? | audexa.co: its store walk, colors and report |
+| 13 | Audexa card | I run a store. Is there something faster? | A small card in Audexa's own colors, so it reads as a separate product |
 | 14 | Client work: VORO, Profit First, Qwary | Does it work? | The B2B SaaS page, same cases and design |
 | 15 | Why UXTeam | Why you? | About page stats, soft glow |
 | 16 | After the audit | Am I locked in? | Version 1 of this page |
@@ -51,7 +51,7 @@ Cards never lift or shift. Nothing loops. Content never waits for the scroll.
 | When | What |
 |---|---|
 | Load | One scan of the sample page, then score, notes and markers |
-| In view | Client results, Why UXTeam numbers and the Audexa sample numbers count up once (a small script). The layer lines and the stage line follow the scroll |
+| In view | Client results and Why UXTeam numbers count up once (a small script). The layer lines and the stage line follow the scroll |
 | Tick, switch or tab | The line to the answer draws and lights it; the finding fills in; the layer slides open |
 | Hover | A hero note singles out its evidence; card drawings replay |
 
@@ -59,7 +59,7 @@ Cards never lift or shift. Nothing loops. Content never waits for the scroll.
 
 - High-level audit within 1 business week, detailed audit within 2: from the team's review, 29 Dec 2026. The brand guide and knowledge file still say about 3 days.
 - Fixed fee quoted after one call, 450+ projects, 8+ years, mutual NDA: brand guide and knowledge file.
-- Audexa: features, prices, times, platforms and screens from audexa.co, read on 29 Dec 2026.
+- Audexa: description, prices and screen from audexa.co, read on 29 Dec 2026.
 - Client work repeats the B2B SaaS page, including numbers that still need a yes from the client (see `docs/OPEN-ITEMS.md`).
 - The hero page, the sample report, the sample finding and all drawings are illustrative.
 

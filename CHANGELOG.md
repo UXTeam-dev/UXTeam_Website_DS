@@ -2,6 +2,12 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.1.19 · 29 Dec 2026
+
+UX Audit page after the fourth review.
+- What we look at is back to its first version: six areas in a ruled grid.
+- Audexa is now a small rounded card, labeled as a separate product, instead of a full width section.
+
 ## 2.1.18 · 29 Dec 2026
 
 UX Audit page after the third review.

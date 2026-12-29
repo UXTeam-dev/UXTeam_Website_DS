@@ -1,53 +1,32 @@
 <!--
-  SECTION: Audexa, our AI audit tool for online stores (https://audexa.co/). It keeps its own colors, logo
-  and store screens, with our type and buttons. The walk through a store works with radio buttons and CSS only.
-  Facts, prices and screens are from audexa.co, read on 29 Dec 2026: check them there before a change.
-  Images: assets/images/ux-audit/ux-audit-audexa-*. Scope: PART AD (.uxt-audit).
+  SECTION: a card for Audexa (https://audexa.co/), a separate product built by UXTeam. It keeps its own logo
+  and colors so nobody takes it for this service. Facts, prices and screen are from audexa.co, read on
+  29 Dec 2026: check them there before a change. Images: assets/images/ux-audit/ux-audit-audexa-*.
+  Scope: PART AD (.uxt-audit).
 -->
 <div class="uxt-full uxt-section uxt-audit-audexa">
   <div class="uxt-container">
-    <div class="uxt-audit-audexa-top">
+    <div class="uxt-audit-audexa-card">
       <div class="uxt-audit-audexa-text">
-        <img class="uxt-audit-audexa-logo" src="/wp-content/uploads/2026/12/ux-audit-audexa-logo.svg" alt="Audexa, in beta" width="186" height="30" loading="lazy" decoding="async">
-        <p class="uxt-subheading underline-white uxt-white">For online stores</p>
-        <h2 class="uxt-h2 uxt-white">Sell online? Let our AI tool audit your&nbsp;store</h2>
-        <p class="uxt-p uxt-white">We turned the 8 phase method our designers use on client audits into Audexa. Add your store link, and it shows why shoppers leave and what to fix&nbsp;first.</p>
+        <img class="uxt-audit-audexa-logo" src="/wp-content/uploads/2026/12/ux-audit-audexa-logo.svg" alt="Audexa, in beta" width="149" height="24" loading="lazy" decoding="async">
+        <p class="uxt-subheading underline-white uxt-white">A separate product</p>
+        <h2 class="uxt-h3 uxt-white">Run an online store? Try&nbsp;Audexa</h2>
+        <p class="uxt-p uxt-p-sm uxt-white">An AI audit tool built by UXTeam, with its own site and plans. Add your store link to see why shoppers leave and what to fix&nbsp;first.</p>
         <div class="uxt-audit-audexa-actions">
-          <!-- @include partials/elements/button.html type="primary" mod="uxt-button-dark" label="Get a Free Audit" href="https://portal.audexa.co/signup" -->
-          <a class="uxt-audit-audexa-link" href="https://audexa.co/wp-content/uploads/2026/12/Sample-Homepage-UX-Audit.pdf" target="_blank" rel="noopener"><!-- @icon file-text size="24" -->See a sample report</a>
+          <a href="https://audexa.co/" class="uxt-button uxt-button-primary uxt-button-dark" target="_blank" rel="noopener">
+            <span class="uxt-button-label">Visit Audexa</span>
+            <span class="uxt-button-circle">
+              <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+          </a>
+          <p class="uxt-p uxt-p-xs uxt-white">Homepage audit free during beta. Full store&nbsp;$99.</p>
         </div>
       </div>
-      <figure class="uxt-audit-audexa-report">
-        <img src="/wp-content/uploads/2026/12/ux-audit-audexa-report.webp" alt="Cover of a sample Audexa report: grade B, room to improve" width="720" height="1018" loading="lazy" decoding="async">
-        <figcaption><span class="uxt-audit-stamp">Sample</span><ul><li><b class="uxt-audit-up">612</b>checks</li><li><b class="uxt-audit-up">36</b>screens</li><li><b class="uxt-audit-up">58</b>findings</li></ul></figcaption>
-      </figure>
-    </div>
-    <div class="uxt-audit-shop">
-      <h3 class="uxt-h3 uxt-white">It walks your store the way a shopper&nbsp;does</h3>
-      <div class="uxt-audit-shop-grid" role="radiogroup" aria-label="Four steps of a shopper">
-        <input class="uxt-audit-pick" type="radio" name="audit-shopper" id="audit-shopper-1" checked>
-        <label class="uxt-audit-shop-tab" for="audit-shopper-1"><b>1</b><span>Discovering the store</span></label>
-        <div class="uxt-audit-shop-note"><p><b>The shopper thinks</b>&ldquo;What is this store? Can I trust it?&rdquo;</p><p class="is-found"><b>Audexa spots</b>A headline that doesn't say what you sell, and no reviews near the&nbsp;top.</p></div>
-        <img class="uxt-audit-shop-screen" src="/wp-content/uploads/2026/12/ux-audit-audexa-homepage.webp" alt="A sample store: a visitor on the homepage" width="1192" height="1032" loading="lazy" decoding="async">
-        <input class="uxt-audit-pick" type="radio" name="audit-shopper" id="audit-shopper-2">
-        <label class="uxt-audit-shop-tab" for="audit-shopper-2"><b>2</b><span>Finding the right product</span></label>
-        <div class="uxt-audit-shop-note"><p><b>The shopper thinks</b>&ldquo;Where is the one I actually want?&rdquo;</p><p class="is-found"><b>Audexa spots</b>Filters buried behind an icon, and no sort by price or&nbsp;popularity.</p></div>
-        <img class="uxt-audit-shop-screen" src="/wp-content/uploads/2026/12/ux-audit-audexa-listing.webp" alt="A sample store: a visitor on the product list" width="1192" height="1032" loading="lazy" decoding="async">
-        <input class="uxt-audit-pick" type="radio" name="audit-shopper" id="audit-shopper-3">
-        <label class="uxt-audit-shop-tab" for="audit-shopper-3"><b>3</b><span>Evaluating the product</span></label>
-        <div class="uxt-audit-shop-note"><p><b>The shopper thinks</b>&ldquo;Will it fit? When will it arrive?&rdquo;</p><p class="is-found"><b>Audexa spots</b>Size guide, delivery date, and returns hidden away from the cart&nbsp;button.</p></div>
-        <img class="uxt-audit-shop-screen" src="/wp-content/uploads/2026/12/ux-audit-audexa-product.webp" alt="A sample store: a visitor on a product page" width="1192" height="1032" loading="lazy" decoding="async">
-        <input class="uxt-audit-pick" type="radio" name="audit-shopper" id="audit-shopper-4">
-        <label class="uxt-audit-shop-tab" for="audit-shopper-4"><b>4</b><span>Deciding to buy</span></label>
-        <div class="uxt-audit-shop-note"><p><b>The shopper thinks</b>&ldquo;Why is the total higher now?&rdquo;</p><p class="is-found"><b>Audexa spots</b>Delivery costs and fees that only appear in the&nbsp;cart.</p></div>
-        <img class="uxt-audit-shop-screen" src="/wp-content/uploads/2026/12/ux-audit-audexa-cart.webp" alt="A sample store: a visitor on the cart" width="1192" height="1032" loading="lazy" decoding="async">
+      <div class="uxt-audit-audexa-art">
+        <img src="/wp-content/uploads/2026/12/ux-audit-audexa-homepage.webp" alt="A sample store homepage" width="1192" height="1032" loading="lazy" decoding="async">
+        <p><b>Audexa&nbsp;spots</b>A headline that doesn't say what&nbsp;you&nbsp;sell</p>
       </div>
     </div>
-    <ul class="uxt-audit-audexa-facts">
-      <li><p class="uxt-accent uxt-white">Homepage audit</p><p class="uxt-audit-audexa-price">Free <span>during beta</span></p><p class="uxt-p uxt-p-xs uxt-white">Ready in under 30 minutes. No card, login, or plugin&nbsp;needed.</p></li>
-      <li><p class="uxt-accent uxt-white">Full store audit</p><p class="uxt-audit-audexa-price">$99 <span>per audit, one time</span></p><p class="uxt-p uxt-p-xs uxt-white">Home to cart, ready in up to 2 hours. Every issue ranked by its impact on&nbsp;sales.</p></li>
-      <li><p class="uxt-accent uxt-white">Works with</p><p class="uxt-audit-audexa-chips"><span>Shopify</span><span>WooCommerce</span><span>Magento</span><span>BigCommerce</span><span>Wix</span><span>Squarespace</span><span>Custom built</span></p></li>
-    </ul>
-    <p class="uxt-p uxt-p-xs uxt-white uxt-audit-audexa-note">Audexa reads public pages only, up to the cart. For checkout, accounts, apps, or SaaS products, our team does the&nbsp;audit.</p>
   </div>
 </div>

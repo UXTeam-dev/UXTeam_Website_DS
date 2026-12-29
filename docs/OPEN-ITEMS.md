@@ -36,8 +36,7 @@ Things that are placeholders, pending a decision, or waiting for a file. Remove 
 | Read Case links | Point to `#`, as on the B2B SaaS page |
 | Audit timing is now 1 business week (high-level) and 2 (detailed), as the team asked. `docs/BRAND-GUIDE.md`, `LLM.md`, the knowledge file and the live site still say about 3 days | Update them too, or the site says two things |
 | The rule in What we need from you (two or more extra sources suggest a detailed audit) is a proposal | Confirm with Chintan |
-| Audexa section: called "online stores" as on audexa.co, which does not say B2B. Prices ($99, free during beta), times and platforms can change there | Check against audexa.co before launch. Upload the seven `ux-audit-audexa-*` files in `assets/images/ux-audit/` to `/wp-content/uploads/2026/12/`, same names |
-| Audexa store screens show sample products with band names (Metallica, Guns n' Roses), as on audexa.co | Swap the product photos if the names are not licensed |
+| Audexa card: presented as a separate product, "built by UXTeam" as audexa.co says. Prices ($99, free during beta) can change there | Check against audexa.co before launch. Upload the three `ux-audit-audexa-*` files in `assets/images/ux-audit/` to `/wp-content/uploads/2026/12/`, same names |
 | New header, Let's talk and footer: copied from the B2B SaaS branch (PART X, `src/global/site-*-new.html`, `assets/images/site-footer/`), so both pages stay the same. The headline "Let's make your product easier to adopt" is the SaaS one | On WordPress, turn off Salient's header and the footer global section on this page. Upload the two footer images |
 | FAQ answer for clients without analytics, and what we ask the client for (goal, view access to analytics, a test account, an hour for the walkthrough) | Confirm with Chintan |
 | "See How the Audit Works" on the What we do card should link to this page | Developers' file: ask the developers |
