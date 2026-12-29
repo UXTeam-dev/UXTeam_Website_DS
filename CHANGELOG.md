@@ -2,6 +2,14 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.1.14 · 29 Dec 2026
+
+New page: UX Audit (`src/pages/ux-audit.html`), coded directly, no Figma frame yet. It follows one finding on an invented product from the hero through to the report, and covers the five points of the UX Audit card on What we do.
+- New styles: PART AD (`src/css/parts/part-ad-audit.css`, scope `.uxt-audit`). The facts strip, checklist card, plan table, why grid and closing box follow the B2B SaaS page.
+- New partials: `graphics/audit-hero-scene.html`, `sections/audit-signs.html`, `sections/audit-trace.html`, `sections/audit-report.html`. The count and the report viewer are CSS only, no script.
+- Strategy and sources: `docs/content/ux-audit.md`. Things to confirm: `docs/OPEN-ITEMS.md`.
+- To hand over: `dist/wordpress/ux-audit.html` and PART AD in `dist/css/uxteam-site-additions.css`.
+
 ## 2.1.13 · 7 Dec 2026
 
 Careers hero photo strip: the photos no longer use `loading="lazy"` (now `decoding="async"`). In the moving strip the browser did not always notice a lazy photo coming into view, so the last photo showed as a blank grey box. The strip is in the hero, so loading it straight away is also right for speed.

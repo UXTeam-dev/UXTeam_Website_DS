@@ -1,0 +1,70 @@
+<!--
+  SECTION: What you get. The five parts of the UX audit listed on What we do, one row each,
+  with a preview of that part beside them. Picking a row changes the preview (radio buttons,
+  CSS only); titles and texts are always visible. All data is invented (Orbeck).
+  Area scores average to the 62 in the hero: keep them in step.
+  Scope: PART AD (.uxt-audit). At 1024 and below the preview opens under its row.
+-->
+<div class="uxt-full uxt-section uxt-audit-report">
+  <div class="uxt-container">
+    <!-- @include partials/elements/heading-intro.html sub="What you get" title="A plan your team can start on Monday" intro="Five things land with you. Pick one to see what it looks like." -->
+    <div class="uxt-audit-viewer" role="radiogroup" aria-label="Preview a part of the audit">
+
+      <input class="uxt-audit-pick" type="radio" name="audit-part" id="audit-part-1" checked>
+      <label class="uxt-audit-part" for="audit-part-1"><!-- @icon file-text size="28" class="uxt-audit-part-icon" --><span><span class="uxt-h3-sm">UX and Conversion Audit report</span><span class="uxt-p uxt-p-xs uxt-audit-soft">Every issue with its screenshot, the evidence behind it, and how much it matters.</span></span></label>
+      <div class="uxt-audit-preview" role="img" aria-label="Illustration: report cover with a score of 62 and five area scores. Sign-up scores lowest at 44.">
+        <div class="uxt-audit-paper">
+          <p class="uxt-audit-paper-meta"><span>UX and conversion audit</span><span>Page 1</span></p>
+          <div class="uxt-audit-paper-top"><svg width="104" height="104" viewBox="0 0 104 104" fill="none"><circle cx="52" cy="52" r="45" stroke="#F2F3F8" stroke-width="9"/><circle cx="52" cy="52" r="45" stroke="url(#uxt-audit-score)" stroke-width="9" stroke-linecap="round" stroke-dasharray="175.3 282.7" transform="rotate(-90 52 52)"/><text x="52" y="62" text-anchor="middle" fill="#0A1B33" font-size="30">62</text><defs><linearGradient id="uxt-audit-score" x1="0" y1="0" x2="104" y2="104" gradientUnits="userSpaceOnUse"><stop stop-color="#A9FBFF"/><stop offset="1" stop-color="#FEDFBA"/></linearGradient></defs></svg><p><b>Orbeck, website to first trial</b>Good product, slow start. Sign-up loses the most people.</p></div>
+          <ul class="uxt-audit-scores"><li><span>First impression</span><i class="is-74"></i><b>74</b></li><li><span>Navigation</span><i class="is-70"></i><b>70</b></li><li class="is-low"><span>Sign-up</span><i class="is-44"></i><b>44</b></li><li><span>Forms</span><i class="is-56"></i><b>56</b></li><li><span>Accessibility</span><i class="is-66"></i><b>66</b></li></ul>
+        </div>
+      </div>
+
+      <input class="uxt-audit-pick" type="radio" name="audit-part" id="audit-part-2">
+      <label class="uxt-audit-part" for="audit-part-2"><!-- @icon crosshair size="28" class="uxt-audit-part-icon" --><span><span class="uxt-h3-sm">Key friction point analysis</span><span class="uxt-p uxt-p-xs uxt-audit-soft">The few moments where most people slow down, get stuck, or give up.</span></span></label>
+      <div class="uxt-audit-preview" role="img" aria-label="Illustration: a funnel from pricing page to trial. The biggest drop is on the sign-up form, from 38 to 14 percent.">
+        <div class="uxt-audit-paper">
+          <p class="uxt-audit-paper-meta"><span>Friction points</span><span>Page 6</span></p>
+          <p class="uxt-audit-paper-title">Where visitors stop</p>
+          <ul class="uxt-audit-funnel"><li><i class="is-100"></i><span>See the pricing page</span><b>100%</b></li><li><i class="is-38"></i><span>Open the sign-up form</span><b>38%</b></li><li class="is-drop"><i class="is-14"></i><span>Finish the form</span><b>14%</b></li><li><i class="is-11"></i><span>Start the trial</span><b>11%</b></li></ul>
+          <p class="uxt-audit-callout"><span class="uxt-audit-pin">2</span>Biggest drop: the form, 38% to 14%</p>
+        </div>
+      </div>
+
+      <input class="uxt-audit-pick" type="radio" name="audit-part" id="audit-part-3">
+      <label class="uxt-audit-part" for="audit-part-3"><!-- @icon wrench size="28" class="uxt-audit-part-icon" --><span><span class="uxt-h3-sm">Actionable recommendations</span><span class="uxt-p uxt-p-xs uxt-audit-soft">A clear fix for each issue, specific enough to become a ticket.</span></span></label>
+      <div class="uxt-audit-preview" role="img" aria-label="Illustration: one finding with its fix. Ask for a work email first, and the rest after the trial starts. High impact, small effort.">
+        <div class="uxt-audit-paper">
+          <p class="uxt-audit-paper-meta"><span>Finding 2</span><span>Page 9</span></p>
+          <p class="uxt-audit-paper-title">12 fields before the trial starts</p>
+          <div class="uxt-audit-fix"><div><b>Now</b><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="is-after"><b>Fix</b><span>Work email</span><em>Start Trial</em></div></div>
+          <p>Ask for a work email first. Collect the rest inside the product, when there's a reason to.</p>
+          <p class="uxt-audit-chips"><span>Impact: high</span><span>Effort: small</span><span>Design, front end</span></p>
+        </div>
+      </div>
+
+      <input class="uxt-audit-pick" type="radio" name="audit-part" id="audit-part-4">
+      <label class="uxt-audit-part" for="audit-part-4"><!-- @icon map-trifold size="28" class="uxt-audit-part-icon" --><span><span class="uxt-h3-sm">Prioritized improvement roadmap</span><span class="uxt-p uxt-p-xs uxt-audit-soft">What to fix now, next, and later, ranked by impact and effort.</span></span></label>
+      <div class="uxt-audit-preview" role="img" aria-label="Illustration: a roadmap in three columns. Now: shorten the sign-up form, rewrite the headline. Next: show pricing, rework the menu. Later: guided setup.">
+        <div class="uxt-audit-paper">
+          <p class="uxt-audit-paper-meta"><span>Roadmap</span><span>Page 18</span></p>
+          <p class="uxt-audit-paper-title">What to fix, in order</p>
+          <div class="uxt-audit-board"><div><b>Now</b><span>Shorten the sign-up form</span><span>Say what it does in the headline</span></div><div><b>Next</b><span>Show the price early</span><span>Regroup the main menu</span></div><div><b>Later</b><span>Guided first setup</span></div></div>
+          <p class="uxt-audit-paper-foot">Ranked by impact on trials started, then by effort</p>
+        </div>
+      </div>
+
+      <input class="uxt-audit-pick" type="radio" name="audit-part" id="audit-part-5">
+      <label class="uxt-audit-part" for="audit-part-5"><!-- @icon chats-circle size="28" class="uxt-audit-part-icon" --><span><span class="uxt-h3-sm">Stakeholder walkthrough and discussion</span><span class="uxt-p uxt-p-xs uxt-audit-soft">We take your team through it live, answer the hard questions, and agree what's first.</span></span></label>
+      <div class="uxt-audit-preview" role="img" aria-label="Illustration: a video call with product, growth, engineering and UXTeam. The team agrees to fix the form first.">
+        <div class="uxt-audit-paper">
+          <p class="uxt-audit-paper-meta"><span>Walkthrough</span><span>Live call</span></p>
+          <div class="uxt-audit-call"><div><i><svg viewBox="0 0 32 32" fill="none"><circle cx="16" cy="12" r="5"/><path d="M6 27c1-6 5-8 10-8s9 2 10 8"/></svg></i><span>Product</span></div><div><i><svg viewBox="0 0 32 32" fill="none"><circle cx="16" cy="12" r="5"/><path d="M6 27c1-6 5-8 10-8s9 2 10 8"/></svg></i><span>Growth</span></div><div><i><svg viewBox="0 0 32 32" fill="none"><circle cx="16" cy="12" r="5"/><path d="M6 27c1-6 5-8 10-8s9 2 10 8"/></svg></i><span>Engineering</span></div><div class="is-us"><i><svg viewBox="0 0 32 32" fill="none"><circle cx="16" cy="12" r="5"/><path d="M6 27c1-6 5-8 10-8s9 2 10 8"/></svg></i><span>UXTeam</span></div></div>
+          <p class="uxt-audit-paper-label">Agreed on the call</p>
+          <ul class="uxt-audit-agreed"><li>The form goes first</li><li>Trials started is the metric</li><li>Pricing page moves to next</li></ul>
+        </div>
+      </div>
+    </div>
+    <p class="uxt-p uxt-p-xs uxt-audit-soft uxt-audit-foot">Illustrative example. Orbeck is not a real company.</p>
+  </div>
+</div>

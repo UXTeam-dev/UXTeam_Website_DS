@@ -26,6 +26,17 @@ Things that are placeholders, pending a decision, or waiting for a file. Remove 
 | Salient header in light mode for this page, as on About | Developer setting in WordPress |
 | The booking card ("Book a Discovery Call") is global, so it also shows on Careers | Decide whether Careers should end with the footer only, like Insights |
 
+## UX Audit page (`src/pages/ux-audit.html`)
+
+| Item | Until then |
+|---|---|
+| Day by day plan (data on day 1, product walk days 1 to 2, ranking days 2 to 3, report on day 3, walkthrough after) is a proposal inside the approved "about 3 days" | Confirm with Chintan |
+| FAQ answer for clients without analytics, and the four things we ask the client for | Confirm with Chintan |
+| Alfred Holdings quote and photo on this page | Confirm with Chintan |
+| Success stories link (`/success-stories/`) | Confirm the live address |
+| "See How the Audit Works" on the What we do card should link to this page | Developers' file: ask the developers |
+| Agree PART AD (`uxt-audit-*`) and draw the page in Figma | In `dist/css/uxteam-site-additions.css`, not live yet |
+
 ## Waiting for files
 
 | Item | Where it goes | Until then |

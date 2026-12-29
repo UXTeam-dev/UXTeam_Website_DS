@@ -40,6 +40,9 @@ Icons: `<!-- @icon name size="32" class="uxt-…" -->` inlines a Phosphor Light 
 | `faq.html` | FAQ, two columns | `.uxt-home` | `uxt-faq-col`, `uxt-faq-item` (use `elements/faq-item.html`) |
 | `capabilities.html` | Sticky tabs + stacked capability cards | `.uxt-wwd` only | `uxt-cap-tab`, `uxt-cap-card`. Needs `capabilities-script.html` once at the end of the page |
 | `why.html` | Why choose UXTeam, four icon columns | `.uxt-wwd` only | `uxt-why-item`, `uxt-why-icon` |
+| `audit-signs.html` | Six tickable signs with a live count (CSS only) | `.uxt-audit` only | `uxt-audit-sign`, `uxt-audit-tally` |
+| `audit-trace.html` | One finding through four layers, on the dark band | `.uxt-audit` only | `uxt-audit-layer`, `uxt-audit-layer-art` |
+| `audit-report.html` | Report viewer: pick one of five deliverables, see its page (CSS only) | `.uxt-audit` only | `uxt-audit-pick`, `uxt-audit-part`, `uxt-audit-preview` |
 
 A section that works only inside `.uxt-wwd` or `.uxt-about` is used on another page only after its styles move to a shared PART (CSS-GUIDE 5.4).
 
