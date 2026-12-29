@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.143
+
+- Profit First, UXTeam's copy (576:2): hero, overview and 4.1 Results moved to the December KPI table. Hero title "How UXTeam helped Profit First App, +461% activation". Overview card: +461%, "More new web accounts activate after our redesign", from 7.9% to 44.3%, Nov to Dec 2026. 4.1 Results funnel (697:1044): three steps, registered, went past the register page 41.6% to 67.8% (+63%), ran a first allocation 7.9% to 44.3% (+461%); the bank step row is removed (no web figure in the table); note names Google Analytics; card height kept.
+
 ## 2.2.142
 
 - Profit First web and mobile apps, UXTeam's copy (576:814, "result · web activation"): updated to the December KPI table. +461% more new web accounts now run a first income split (7.9% before, 44.3% after); the dumbbell now runs on a 0 to 50% scale; note: accounts that ran a first income split, May to Jun 2026 against Nov to Dec 2026.
