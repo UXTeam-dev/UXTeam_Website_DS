@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.125
+
+- Rolled back 2.2.124: the Three decisions copy (576:484) is restored to its original titles and paragraphs, with the first title's text box at its original 280px width.
+
 ## 2.2.124
 
 - Profit First, Three decisions (576:484): plain titles, a lead line and four one-line pointers each, from the before and after report's shipped list. *The homepage now explains the method first.* (a headline saying the app splits income, owner stories before any price, one Get Started For Free button, the partner bank before pricing). *Every screen leads to the first income split.* (a few quick questions then a plan, a checklist right after sign-up, bank connection as its own step, one button runs the first split). *Home shows if the method is working.* (income waiting to be split, the date of the next split, their score in plain words, what to do next). Jargon such as "activation" and "belief before software" is gone.
