@@ -2,6 +2,13 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.5.0 · 29 Dec 2026
+
+B2B SaaS "How a project runs", phone version, in the hand-over files v1.4.
+- At 767px and below the weeks run down a navy rail, each stage is as tall as its weeks, and Proof sits in its own "After launch" box (Figma 4209:163). Wider screens are unchanged.
+- The "~7 weeks" line does not show on phones, as in the design. The "Week 1" labels stay for screen readers.
+- New classes in PART W: `uxt-saas-plan-weeks`, `uxt-saas-plan-after`.
+
 ## 2.4.1 · 28 Dec 2026
 
 - B2B SaaS hero graphic on phones: cards 1 to 4 connect to threads 11, 2, 8 and 5, in Figma (4188:4565) and in PART W. Hand-over files v1.3.

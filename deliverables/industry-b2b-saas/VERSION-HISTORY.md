@@ -4,6 +4,7 @@ Design: Figma "Industry - B2B SaaS", node `4156:4308`. Source: `src/pages/indust
 
 | Version | Date | What changed |
 |---|---|---|
+| [v1.4](v1.4/) | 29 Dec 2026 | "How a project runs" on phones (767px and below): new timeline from Figma `4209:163`, with the weeks on a navy rail. HTML and CSS changed |
 | [v1.3](v1.3/) | 28 Dec 2026 | Phone hero graphic: cards 1 to 4 connect to lines 11, 2, 8 and 5. Only the CSS changed |
 | [v1.2](v1.2/) | 28 Dec 2026 | Hero graphic: phone version from Figma `4188:4565` at 564px and below. Header no longer runs past a 320px screen. One new image, `saas-hero-threads-mobile.svg` |
 | [v1.1](v1.1/) | 28 Dec 2026 | New header and new footer (with the Let's talk cards and message form) in both files. Page content unchanged. Later the same day: a CSS only file added, the two HTML files unchanged |
@@ -17,7 +18,7 @@ Each version folder has these files (the CSS only file from v1.1 on):
 
 From v1.1 the files include the header and footer. In WordPress, turn off the theme's header and the footer global section on this page, or they show twice. For the page body alone use `dist/wordpress/industry-b2b-saas.html`.
 
-**Next version:** change the source, run `npm run build`, then `node deliverables/export-page.mjs industry-b2b-saas saas 1.4`, and add a row above. Older versions are never changed.
+**Next version:** change the source, run `npm run build`, then `node deliverables/export-page.mjs industry-b2b-saas saas 1.5`, and add a row above. Older versions are never changed.
 
 ## Style check, v1.0
 

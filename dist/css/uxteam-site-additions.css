@@ -1624,6 +1624,12 @@
     color: var(--uxt-color-navy) !important;
 }
 
+/* Week rail and "After launch" label, phones only */
+.uxt-saas .uxt-saas-plan-weeks,
+.uxt-saas .uxt-saas-plan-after {
+    display: none;
+}
+
 .uxt-saas .uxt-saas-plan-audit {
     grid-column: 2 / 3;
 }
@@ -2345,7 +2351,7 @@
     }
 
     .uxt-saas .uxt-saas-runs {
-        padding: 24px 0 64px;
+        padding: 64px 0;
     }
 
     .uxt-saas .uxt-saas-scene {
@@ -2481,50 +2487,126 @@
         padding: 8px 14px 8px 12px;
     }
 
-    /* The plan becomes a list: stage, text, then its weeks */
+    /* The plan turns on its side (Figma 4209:163): the weeks run down a navy
+       rail, each stage as tall as its weeks, and Proof sits in its own box.
+       The "Week 1" labels stay for screen readers only */
+    .uxt-saas .uxt-saas-plan-total,
     .uxt-saas .uxt-saas-plan-head,
     .uxt-saas .uxt-saas-plan-rows::before,
     .uxt-saas .uxt-saas-plan-rows::after {
         display: none;
     }
 
-    .uxt-saas .uxt-saas-plan-total {
-        margin: 0 0 8px !important;
-    }
-
     .uxt-saas .uxt-saas-plan-rows {
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
         padding: 0 !important;
         border-bottom: 0;
     }
 
     .uxt-saas .uxt-saas-plan-row {
-        grid-template-columns: minmax(0, 1fr);
-        gap: 12px;
+        grid-template-columns: 34px minmax(0, 1fr);
         min-height: 0;
-        padding: 20px 0;
+        padding-top: 2px;
     }
 
     .uxt-saas .uxt-saas-plan-row::before {
         right: 0;
         left: 0;
+        height: 2px;
+        background: linear-gradient(90deg, rgba(169, 251, 255, 0.55), rgba(254, 223, 186, 0.75));
+    }
+
+    .uxt-saas .uxt-saas-plan-weeks {
+        display: flex;
+        flex-direction: column;
+        background: var(--uxt-color-navy);
+        color: #ffffff;
+    }
+
+    .uxt-saas .uxt-saas-plan-weeks span {
+        display: flex;
+        flex: 1;
+        align-items: center;
+        justify-content: center;
+        min-height: 56px;
+    }
+
+    .uxt-saas .uxt-saas-plan-weeks span + span {
+        background: repeating-linear-gradient(90deg, #f2f3f8 0 5px, transparent 5px 10px) 0 0 / 100% 1px no-repeat;
     }
 
     .uxt-saas .uxt-saas-plan-stage {
-        padding: 0;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        padding: 20px 16px;
+    }
+
+    .uxt-saas .uxt-saas-plan-stage .uxt-h3-sm {
+        font-size: 22px !important;
     }
 
     .uxt-saas .uxt-saas-plan-stage .uxt-p {
-        font-size: 16px !important;
+        margin-top: 4px !important;
+    }
+
+    .uxt-saas .uxt-saas-plan-weeks,
+    .uxt-saas .uxt-saas-plan-after {
+        font-size: 12px !important;
     }
 
     .uxt-saas .uxt-saas-plan-bar {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        padding: 0 !important;
+        border: 0;
+        overflow: hidden;
+        clip-path: inset(50%);
+    }
+
+    .uxt-saas .uxt-saas-plan-row:last-child {
+        grid-template-columns: minmax(0, 1fr);
+        margin-top: 18px !important;
+        padding: 18px 16px 16px;
+        background: #f2f3f8;
+    }
+
+    .uxt-saas .uxt-saas-plan-row:last-child::before {
+        background: var(--uxt-color-navy);
+    }
+
+    .uxt-saas .uxt-saas-plan-row:last-child .uxt-saas-plan-stage {
+        padding: 0;
+    }
+
+    .uxt-saas .uxt-saas-plan-after {
+        position: absolute;
+        top: 22px;
+        right: 16px;
+        display: block;
+        color: var(--uxt-color-navy);
+    }
+
+    .uxt-saas .uxt-saas-plan-proof {
+        position: static;
         grid-column: 1;
-        padding: 10px 14px !important;
+        width: auto;
+        height: auto;
+        padding: 12px 0 0 !important;
+        background: none;
+        font-size: 16px !important;
+        line-height: 1.3 !important;
+        text-wrap: balance;
+        clip-path: none;
     }
 
     .uxt-saas .uxt-saas-plan-note {
-        margin-top: 24px !important;
-        text-align: left;
+        margin-top: 36px !important;
+        font-size: 14px !important;
+        text-wrap: balance;
     }
 
     .uxt-saas .uxt-saas-why-row {
