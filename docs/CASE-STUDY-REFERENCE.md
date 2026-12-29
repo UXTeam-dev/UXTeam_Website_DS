@@ -204,6 +204,8 @@ UXTeam's direction: every case study follows the same five steps, so a reader ca
 
 **How it looks:** each step opens with a step band (G8 Hero Light): a rail of all five steps with the current one marked, a large Besley numeral, the step name, its question as written above, and a two or three line answer. Context that helps a newcomer (hero, overview, how the product works, people) sits before step 1; the client quote closes the page after step 5.
 
+**The version before the five steps** is kept beside the current frame on the Final page (584:2) for comparison.
+
 **Profit First order (Dec 29, 2026):** hero, overview, How Profit First works (537:2), owners · Step 1 band (579:2), Business challenge (580:2) · Step 2 band (579:22), What we found, Website audit, App audit · Step 3 band (579:42), How we approached it, Three decisions, Website (with its audit to action block), Web and mobile apps (with its audit to action block), Gamification, Design system, How we worked · Step 4 band (579:62), Results (298:2663) · Step 5 band (579:82), Continuous optimization (581:2) · In their words.
 
 **Numbers:** Profit First now uses the Dec 2026 before and after report (old design May to Jun 2026 against the redesign Nov to Dec 2026): first allocation 7.7% to 41.7% of new registrations (the hero's 5x), setup 21 to 6 minutes, and the rest in Results. The earlier figures (30%, 2.4x task completion, −68% failed bank connections) are retired.

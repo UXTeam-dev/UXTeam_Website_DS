@@ -2,6 +2,11 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.106
+
+- Profit First: the previous case study (Dec 22, 2026, before the five steps) is back on the Final page beside the current one, as 584:2 with its own note: 4x activation (7.7% to 30%), the apps result strip and four result cards. The reference note above the current frame (366:2) now describes the five steps.
+- Both frames: the "Where visits went" text in the website audit was cut off at the bottom of its card; it is now centered in the card.
+
 ## 2.2.105
 
 - Profit First case study (Final frame 298:1690) restructured into five steps, per UXTeam: 1 Business challenge, 2 Baseline data, 3 Our intervention, 4 Measured outcomes, 5 Continuous optimization. Each step opens with a step band (579:2 to 579:82) showing the five steps, the current one, its question and a short answer. New Business challenge section (580:2): the goal in the client's words [Confirm approval to quote], about as many businesses leaving each day as joining, and three goals with first allocation as the one metric.
