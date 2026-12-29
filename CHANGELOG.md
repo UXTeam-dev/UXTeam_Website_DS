@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.138
+
+- Profit First Results, UXTeam's copy (667:502): the second website tile is now "Visitors who build a free plan, then register": 1 in 3 (no plan before sign-up, then 30.3% register; Get started to Register in the KPI table). It replaces the email tile (1.4%). Data line updated.
+
 ## 2.2.137
 
 - Profit First Results, UXTeam's copy (667:502): two groups. "Website" first: page views beyond the homepage +124% (11.9% to 26.6%) and visitors who leave their email, new (no form before, 1.4% of visitors after), as two wide tiles. Then "Web app and mobile app": the funnel, then eight tiles: installs that start onboarding +79%, onboarding time 71% faster, failed bank links 73% fewer, new accounts that connect a bank +954%, allocation to planning +112%, planning to profit distribution +151%, logins that reach profit distribution +160% (2.0% to 5.2%, new tile), weekly active people on mobile +36%. Data line rewritten.
