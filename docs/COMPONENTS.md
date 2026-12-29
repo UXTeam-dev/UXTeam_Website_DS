@@ -41,11 +41,15 @@ Icons: `<!-- @icon name size="32" class="uxt-…" -->` inlines a Phosphor Light 
 | `capabilities.html` | Sticky tabs + stacked capability cards | `.uxt-wwd` only | `uxt-cap-tab`, `uxt-cap-card`. Needs `capabilities-script.html` once at the end of the page |
 | `why.html` | Why choose UXTeam, four icon columns | `.uxt-wwd` only | `uxt-why-item`, `uxt-why-icon` |
 | `audit-signs.html` | Four quote cards, each with a small drawing and what we'd look at | `.uxt-audit` only | `uxt-audit-sign` |
-| `audit-signs-b.html` | Self-check: six tick rows light up a wireframe, with a live count and verdict (CSS only) | `.uxt-audit` only | `uxt-audit-selfcheck`, `uxt-audit-verdict-text` |
+| `audit-signs-b.html` | Self-check: six signs, each wired to where the audit looks first, with a live count and verdict (CSS only) | `.uxt-audit` only | `uxt-audit-check`, `uxt-audit-link`, `uxt-audit-lead` |
 | `audit-layers.html` | Four questions and how we answer them, as a dark table | `.uxt-audit` only | `uxt-audit-layer` |
-| `audit-layers-b.html` | The same four layers as a glass stack (`graphics/audit-stack.html`) | `.uxt-audit` only | `uxt-audit-core`, `uxt-audit-core-list` |
+| `audit-layers-b.html` | The same four layers side by side, one open at a time (CSS only) | `.uxt-audit` only | `uxt-audit-lanes`, `uxt-audit-lane` |
 | `audit-parts.html` | The five deliverables as cards with glass drawings | `.uxt-audit` only | `uxt-audit-tiles` |
 | `audit-report.html` | Sample report in five tabs, an accordion on mobile (CSS only) | `.uxt-audit` only | `uxt-audit-viewer`, `uxt-audit-tab`, `uxt-audit-doc` |
+| `audit-areas.html` | Checks by kind of product: five tabs with a drawing, four checks and the number they affect (CSS only) | `.uxt-audit` only | `uxt-audit-kinds`, `uxt-audit-kind-panel` |
+| `audit-needs.html` | Switches fill in one sample finding and suggest the audit that fits (CSS only) | `.uxt-audit` only | `uxt-audit-give`, `uxt-audit-finding`, `uxt-audit-slot` |
+| `audit-audexa.html` | Audexa: intro, sample report, walk through a store, prices, platforms (CSS only) | `.uxt-audit` only | `uxt-audit-audexa`, `uxt-audit-shop` |
+| `audit-count-script.html` | Counts numbers up once in view | `.uxt-audit` only | `uxt-audit-up` |
 | `audit-timeline.html` | Four stages with We do, You give and You get, beside a sticky heading | `.uxt-audit` only | `uxt-audit-timeline` |
 
 A section that works only inside `.uxt-wwd` or `.uxt-about` is used on another page only after its styles move to a shared PART (CSS-GUIDE 5.4).

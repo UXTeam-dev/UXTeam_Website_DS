@@ -2,6 +2,17 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.1.18 · 29 Dec 2026
+
+UX Audit page after the third review.
+- New: Audexa section (our AI audit tool for online stores, facts and screens from audexa.co) and "What we need from you", where switches fill in one sample finding.
+- The real header, Let's talk and footer of the B2B SaaS page (PART X, copied from its branch). A page whose opening comment says "Preview: new header and footer" gets them in `dist/preview`, without the peach note (`scripts/build.mjs`).
+- What we look at now depends on the kind of product: SaaS, website, store, app or internal tool.
+- When to audit, option B: each sign is wired to the place we'd look first. How we find it, option B: four layers side by side, one open at a time. `graphics/audit-stack.html` is removed.
+- Audit timing: high-level within 1 business week, detailed within 2.
+- Comparison uses the highlighted column of the Why choose UXTeam page, without hover. What a UX audit is uses one text color.
+- Motion: no reveal on scroll in When to audit, What you get, How it runs and the client results. Numbers count up instead (`sections/audit-count-script.html`).
+
 ## 2.1.17 · 29 Dec 2026
 
 UX Audit page after the second review: informative, with no running example.

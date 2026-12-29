@@ -1,21 +1,53 @@
 <!--
-  SECTION: How we find it, option B. The four layers as a core sample: four glass sheets and
-  one line drilled through them (partials/graphics/audit-stack.html).
+  SECTION: How we find it, option B. The four layers side by side. One is open at a time; pick another
+  and it slides open (radio buttons and CSS only). Each has its own drawing with sample data.
   An alternative to audit-layers.html. Both are on the page until the team picks one; then delete
   the other and drop "option B" from the subheading. Scope: PART AD (.uxt-audit).
-  The rows line up with the sheets at 1025 and up; below that the list sits under the drawing.
+  At 1024 and below all four are open, one under the other. On phones the drawing swipes sideways.
 -->
 <div class="uxt-full uxt-section uxt-audit-core">
   <div class="uxt-container">
-    <!-- @include partials/elements/heading-intro.html sub="How we find it, option B" underline="white" white="uxt-white" title="The screen is only the top&nbsp;layer" intro="Most reviews stop there. We drill down until a design problem becomes a business&nbsp;one." -->
-    <div class="uxt-audit-core-grid">
-      <!-- @include partials/graphics/audit-stack.html -->
-      <ol class="uxt-audit-core-list">
-        <li><span class="uxt-accent uxt-white">1. Surface</span><h3 class="uxt-h3 uxt-white">What people see</h3><p class="uxt-p uxt-p-xs uxt-white">Screens, copy, layout, and accessibility</p></li>
-        <li><span class="uxt-accent uxt-white">2. Journey</span><h3 class="uxt-h3 uxt-white">Where they leave</h3><p class="uxt-p uxt-p-xs uxt-white">Analytics, funnels, and key flows</p></li>
-        <li><span class="uxt-accent uxt-white">3. Behavior</span><h3 class="uxt-h3 uxt-white">Why they leave</h3><p class="uxt-p uxt-p-xs uxt-white">Doubt, effort, and confusion</p></li>
-        <li><span class="uxt-accent uxt-white">4. Business</span><h3 class="uxt-h3 uxt-white">What it costs you</h3><p class="uxt-p uxt-p-xs uxt-white">Leads, trials, activation, and revenue</p></li>
-      </ol>
+    <!-- @include partials/elements/heading-intro.html sub="How we find it, option B" underline="white" white="uxt-white" title="The screen is only the first&nbsp;layer" intro="Most reviews stop there. We keep going, from what people see to what it costs&nbsp;you." -->
+    <div class="uxt-audit-lanes" role="radiogroup" aria-label="The four layers of an audit">
+      <div class="uxt-audit-lane is-1">
+        <input class="uxt-audit-pick" type="radio" name="audit-layer" id="audit-layer-1" checked>
+        <label class="uxt-audit-lane-tab" for="audit-layer-1"><b>1</b><span>Surface</span></label>
+        <div class="uxt-audit-lane-body">
+          <div class="uxt-audit-lane-head"><span class="uxt-accent uxt-white">1. Surface</span><h3 class="uxt-h3 uxt-white">What people see</h3><p class="uxt-p uxt-p-sm uxt-white">We check each key screen against proven usability principles.</p></div>
+          <div class="uxt-audit-lane-art"><svg viewBox="0 0 640 270" width="640" height="270" fill="none" role="img" aria-label="A sample page. The button says Submit and nothing about what happens next."><rect x="40" y="10" width="560" height="250" rx="12" fill="#FFFFFF"/><path d="M40 44H600" stroke="#E4F0FF"/><circle cx="60" cy="27" r="4" fill="#C1CCDE"/><circle cx="74" cy="27" r="4" fill="#C1CCDE"/><circle cx="88" cy="27" r="4" fill="#C1CCDE"/>
+<rect x="72" y="76" width="220" height="16" rx="8" fill="#0A1B33"/><rect x="72" y="102" width="160" height="16" rx="8" fill="#0A1B33"/><rect x="72" y="138" width="190" height="8" rx="4" fill="#C1CCDE"/><rect x="72" y="154" width="150" height="8" rx="4" fill="#C1CCDE"/><rect x="72" y="188" width="112" height="34" rx="17" fill="#0A1B33"/><text x="128" y="210" text-anchor="middle" font-size="14" font-weight="600" fill="#FFFFFF">Submit</text>
+<rect x="350" y="70" width="210" height="100" rx="8" fill="#F2F3F8"/><rect x="370" y="88" width="170" height="24" rx="4" fill="#FFFFFF" stroke="#C1CCDE"/><rect x="370" y="126" width="170" height="24" rx="4" fill="#FFFFFF" stroke="#C1CCDE"/>
+<rect x="62" y="178" width="132" height="54" rx="12" stroke="#C62828" stroke-width="2" stroke-dasharray="5 5"/><path d="M194 205H236" stroke="#C62828" stroke-width="2"/><rect x="236" y="188" width="236" height="34" rx="17" fill="#FEDFBA"/><text x="354" y="210" text-anchor="middle" font-size="14" font-weight="600" fill="#0A1B33">Says nothing about what's next</text></svg></div>
+          <dl class="uxt-audit-lane-facts"><div><dt>We look at</dt><dd>Screens, copy, layout, and accessibility</dd></div><div><dt>You learn</dt><dd>What is unclear or in the&nbsp;way</dd></div></dl>
+        </div>
+      </div>
+      <div class="uxt-audit-lane is-2">
+        <input class="uxt-audit-pick" type="radio" name="audit-layer" id="audit-layer-2">
+        <label class="uxt-audit-lane-tab" for="audit-layer-2"><b>2</b><span>Journey</span></label>
+        <div class="uxt-audit-lane-body">
+          <div class="uxt-audit-lane-head"><span class="uxt-accent uxt-white">2. Journey</span><h3 class="uxt-h3 uxt-white">Where they leave</h3><p class="uxt-p uxt-p-sm uxt-white">We read your analytics to see where people slow down or stop.</p></div>
+          <div class="uxt-audit-lane-art"><svg viewBox="0 0 640 270" width="640" height="270" fill="none" role="img" aria-label="A sample path in four steps. Most people leave before first use."><path d="M40 232H600" stroke="#FFFFFF" stroke-opacity="0.3"/><rect x="56" y="32" width="92" height="200" rx="8" fill="#FFFFFF" fill-opacity="0.85"/><text x="102" y="256" text-anchor="middle" font-size="14" fill="#FFFFFF">Visit</text><path d="M154 42L192 92" stroke="#FFFFFF" stroke-opacity="0.6" stroke-width="1.500" stroke-dasharray="4 4"/><rect x="198" y="82" width="92" height="150" rx="8" fill="#FFFFFF" fill-opacity="0.68"/><text x="244" y="256" text-anchor="middle" font-size="14" fill="#FFFFFF">Sign-up</text><path d="M296 92L334 130" stroke="#FFFFFF" stroke-opacity="0.6" stroke-width="1.500" stroke-dasharray="4 4"/><rect x="340" y="120" width="92" height="112" rx="8" fill="#FFFFFF" fill-opacity="0.51"/><text x="386" y="256" text-anchor="middle" font-size="14" fill="#FFFFFF">Setup</text><path d="M438 130L476 204" stroke="#FFFFFF" stroke-opacity="0.6" stroke-width="1.500" stroke-dasharray="4 4"/><rect x="482" y="194" width="92" height="38" rx="8" fill="#FEDFBA" fill-opacity="1.00"/><text x="528" y="256" text-anchor="middle" font-size="14" fill="#FFFFFF">First use</text><rect x="400" y="60" width="200" height="34" rx="17" fill="#0A1B33"/><circle cx="420" cy="77" r="4" fill="#FEDFBA"/><text x="434" y="82" font-size="14" font-weight="600" fill="#FFFFFF">Most people leave here</text><path d="M528 94V184" stroke="#FEDFBA" stroke-width="1.500"/></svg></div>
+          <dl class="uxt-audit-lane-facts"><div><dt>We look at</dt><dd>Analytics, funnels, and key flows</dd></div><div><dt>You learn</dt><dd>The step that loses the most&nbsp;people</dd></div></dl>
+        </div>
+      </div>
+      <div class="uxt-audit-lane is-3">
+        <input class="uxt-audit-pick" type="radio" name="audit-layer" id="audit-layer-3">
+        <label class="uxt-audit-lane-tab" for="audit-layer-3"><b>3</b><span>Behavior</span></label>
+        <div class="uxt-audit-lane-body">
+          <div class="uxt-audit-lane-head"><span class="uxt-accent uxt-white">3. Behavior</span><h3 class="uxt-h3 uxt-white">Why they leave</h3><p class="uxt-p uxt-p-sm uxt-white">We look for the doubt, effort, or confusion behind the drop.</p></div>
+          <div class="uxt-audit-lane-art"><svg viewBox="0 0 640 270" width="640" height="270" fill="none" role="img" aria-label="A sample session. The person stops at the phone field for 32 seconds, then leaves."><path d="M70 150H570" stroke="#FFFFFF" stroke-opacity="0.4" stroke-width="2"/><path d="M330 150H470" stroke="#FEDFBA" stroke-width="6" stroke-linecap="round"/><circle cx="70" cy="150" r="7" fill="#FFFFFF"/><text x="70" y="122" text-anchor="middle" font-size="14" font-weight="600" fill="#FFFFFF">Opens setup</text><text x="70" y="184" text-anchor="middle" font-size="13" fill="#E4F0FF">0:00</text><circle cx="190" cy="150" r="7" fill="#FFFFFF"/><text x="190" y="184" text-anchor="middle" font-size="14" font-weight="600" fill="#FFFFFF">Reads the form</text><text x="190" y="122" text-anchor="middle" font-size="13" fill="#E4F0FF">0:12</text><circle cx="330" cy="150" r="9" fill="#FEDFBA"/><text x="330" y="122" text-anchor="middle" font-size="14" font-weight="600" fill="#FFFFFF">Stops at &#8220;Phone&#8221;</text><text x="330" y="184" text-anchor="middle" font-size="13" fill="#E4F0FF">0:20</text><circle cx="470" cy="150" r="7" fill="#FFFFFF"/><text x="470" y="184" text-anchor="middle" font-size="14" font-weight="600" fill="#FFFFFF">Scrolls back up</text><text x="470" y="122" text-anchor="middle" font-size="13" fill="#E4F0FF">0:52</text><circle cx="570" cy="150" r="9" fill="#FEDFBA"/><text x="570" y="122" text-anchor="middle" font-size="14" font-weight="600" fill="#FFFFFF">Leaves</text><text x="570" y="184" text-anchor="middle" font-size="13" fill="#E4F0FF">1:04</text><path d="M380 30h180a10 10 0 0 1 10 10v26a10 10 0 0 1-10 10H420l-14 14V76h-26a10 10 0 0 1-10-10V40a10 10 0 0 1 10-10Z" fill="#FFFFFF"/><text x="470" y="58" text-anchor="middle" font-size="14" font-weight="600" fill="#0A1B33">&#8220;Will they call me?&#8221;</text><text x="400" y="222" text-anchor="middle" font-size="14" fill="#FEDFBA">32 seconds of doubt</text></svg></div>
+          <dl class="uxt-audit-lane-facts"><div><dt>We look at</dt><dd>Recordings, support tickets, and interviews</dd></div><div><dt>You learn</dt><dd>The reason, in their&nbsp;words</dd></div></dl>
+        </div>
+      </div>
+      <div class="uxt-audit-lane is-4">
+        <input class="uxt-audit-pick" type="radio" name="audit-layer" id="audit-layer-4">
+        <label class="uxt-audit-lane-tab" for="audit-layer-4"><b>4</b><span>Business</span></label>
+        <div class="uxt-audit-lane-body">
+          <div class="uxt-audit-lane-head"><span class="uxt-accent">4. Business</span><h3 class="uxt-h3">What it costs you</h3><p class="uxt-p uxt-p-sm">We tie each problem to the number you want to move.</p></div>
+          <div class="uxt-audit-lane-art"><svg viewBox="0 0 640 270" width="640" height="270" fill="none" role="img" aria-label="A sample line of new customers per month. The gap to a second, dashed line is what the problem costs."><path d="M60 20V232H600" stroke="#0A1B33" stroke-opacity="0.35" stroke-width="1.500"/><path d="M60 180C180 170 260 160 330 150C420 132 500 86 590 44L590 168C500 168 420 160 330 150Z" fill="#FFFFFF" fill-opacity="0.65"/><path d="M60 180C180 170 260 160 330 150C420 160 500 168 590 168" stroke="#0A1B33" stroke-width="3" stroke-linecap="round"/><path d="M330 150C420 132 500 86 590 44" stroke="#0A1B33" stroke-width="3" stroke-linecap="round" stroke-dasharray="2 8"/><circle cx="330" cy="150" r="7" fill="#0A1B33"/><text x="330" y="186" text-anchor="middle" font-size="14" font-weight="600" fill="#0A1B33">Today</text><rect x="420" y="112" width="156" height="34" rx="17" fill="#0A1B33"/><text x="498" y="134" text-anchor="middle" font-size="14" font-weight="600" fill="#FFFFFF">What it costs you</text><text x="60" y="256" font-size="14" fill="#0A1B33">New customers per month</text></svg></div>
+          <dl class="uxt-audit-lane-facts"><div><dt>We look at</dt><dd>Leads, trials, activation, and revenue</dd></div><div><dt>You learn</dt><dd>What to fix first, and what can&nbsp;wait</dd></div></dl>
+        </div>
+      </div>
     </div>
   </div>
 </div>

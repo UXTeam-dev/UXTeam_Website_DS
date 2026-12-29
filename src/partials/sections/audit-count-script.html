@@ -1,0 +1,43 @@
+<!--
+  Script for the UX Audit page: numbers with the class uxt-audit-up count up once, when they come into
+  view. Put it once, at the end of the page, inside the page wrapper. The final numbers are in the HTML,
+  so without the script, or with reduced motion, they simply show.
+-->
+<script>
+(function () {
+  var items = [].slice.call(document.querySelectorAll('.uxt-audit .uxt-audit-up'));
+  if (!items.length || !('IntersectionObserver' in window) || !window.requestAnimationFrame) return;
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+  function at(text, part) {
+    return text.replace(/\d+(\.\d+)?/g, function (n, dec) {
+      return (parseFloat(n) * part).toFixed(dec ? dec.length - 1 : 0);
+    });
+  }
+
+  function play(el) {
+    var text = el.getAttribute('data-final'), start = null, time = 1600;
+    function step(now) {
+      if (start === null) start = now;
+      var t = Math.min((now - start) / time, 1);
+      el.textContent = t === 1 ? text : at(text, 1 - Math.pow(1 - t, 3));
+      if (t < 1) requestAnimationFrame(step);
+    }
+    requestAnimationFrame(step);
+  }
+
+  var watch = new IntersectionObserver(function (seen) {
+    seen.forEach(function (s) {
+      if (!s.isIntersecting) return;
+      watch.unobserve(s.target);
+      play(s.target);
+    });
+  }, { threshold: 0.6 });
+
+  items.forEach(function (el) {
+    el.setAttribute('data-final', el.textContent.trim());
+    if (el.getBoundingClientRect().top > window.innerHeight) el.textContent = at(el.getAttribute('data-final'), 0);
+    watch.observe(el);
+  });
+})();
+</script>

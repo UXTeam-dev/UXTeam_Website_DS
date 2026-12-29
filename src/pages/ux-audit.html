@@ -1,11 +1,12 @@
 <!-- ============================================================
      UXTEAM: UX AUDIT PAGE  (coded directly, no Figma frame yet)
      Paste into one Salient "Raw HTML" element (page body only).
-     Header, "Book a Discovery Call" and footer come from the global
-     sections, so they are not in this file.
+     Preview: new header and footer, as on the B2B SaaS page
+     (src/global/site-header-new.html and site-footer-new.html, PART X).
+     They are not in this file; id="book-call" is in the footer part.
      CSS: uxteam-site.css (PART B, C, H) + PART AD
-     (src/css/parts/part-ad-audit.css). No script: all motion is CSS,
-     see "Motion" at the end of PART AD.
+     (src/css/parts/part-ad-audit.css). Motion and tabs are CSS. The last
+     block is a small script that counts the result numbers up.
      Three sections have an "option B" right below them. The team keeps
      one of each pair; see docs/OPEN-ITEMS.md.
      Copy and strategy: docs/content/ux-audit.md
@@ -30,12 +31,12 @@
   <div class="uxt-full uxt-section uxt-audit-story">
     <div class="uxt-container">
       <div class="uxt-audit-story-grid">
-        <div><p class="uxt-subheading underline-sky-blue">What a UX audit is</p><h2 class="uxt-h2">A health check for your product. <span class="uxt-audit-quiet">Where people get stuck, why, and what to fix&nbsp;first.</span></h2></div>
+        <div><p class="uxt-subheading underline-sky-blue">What a UX audit is</p><h2 class="uxt-h2">A health check for your product: where people get stuck, why, and what to fix&nbsp;first</h2></div>
         <div class="uxt-audit-story-text">
           <p class="uxt-p uxt-p-lg">A UX audit is a structured review of your website, product, or app. We compare how it should work with how people really use&nbsp;it.</p>
-          <p class="uxt-p"><span class="uxt-audit-say is-o1">Analytics show where people leave.</span> <span class="uxt-audit-say is-o2">Feedback tells you what they say about it.</span> <span class="uxt-audit-say is-o3">An audit explains why it happens, what it costs, and what to do&nbsp;next.</span></p>
+          <p class="uxt-p">Analytics show where people leave. Feedback tells you what they say about it. An audit explains why it happens, what it costs, and what to do&nbsp;next.</p>
           <p class="uxt-p">It's the step before a redesign, a launch, or a bigger ad budget. You find out what's wrong before you pay to change&nbsp;it.</p>
-          <p class="uxt-audit-aside"><!-- @icon timer size="24" --><span class="uxt-p uxt-p-xs">About 3 days from analytics access to your report. One fixed fee, quoted after one&nbsp;call.</span></p>
+          <p class="uxt-audit-aside"><!-- @icon timer size="24" --><span class="uxt-p uxt-p-xs">High-level audit within 1 business week, detailed audit within 2. One fixed fee, quoted after one&nbsp;call.</span></p>
         </div>
       </div>
     </div>
@@ -48,26 +49,7 @@
   <!-- @include partials/sections/audit-signs-b.html -->
 
   <!-- ================= 5. WHAT WE LOOK AT ================= -->
-  <div class="uxt-full uxt-section uxt-audit-areas">
-    <div class="uxt-container">
-      <div class="uxt-audit-areas-grid">
-        <div class="uxt-audit-areas-text">
-          <p class="uxt-subheading underline-sky-blue">What we look at</p>
-          <h2 class="uxt-h2">Six places products lose&nbsp;people</h2>
-          <p class="uxt-p">Websites, online stores, SaaS products, and mobile apps. We check the whole path, or only the part you&nbsp;choose.</p>
-          <p class="uxt-audit-aside"><!-- @icon target size="24" --><span class="uxt-p uxt-p-xs">Short on time? We can audit one flow, such as sign-up or&nbsp;checkout.</span></p>
-        </div>
-        <ul class="uxt-audit-areas-list">
-          <li class="uxt-audit-area"><!-- @icon squares-four size="28" --><div><h3 class="uxt-h3-sm">First impression</h3><p class="uxt-p uxt-p-xs">Is it clear what this is, who it's for, and what to do next?</p></div><p class="uxt-audit-checks"><span>Headline</span><span>Layout</span><span>Next step</span></p></li>
-          <li class="uxt-audit-area"><!-- @icon list size="28" --><div><h3 class="uxt-h3-sm">Navigation</h3><p class="uxt-p uxt-p-xs">Do the menus and labels match how people think?</p></div><p class="uxt-audit-checks"><span>Menus</span><span>Labels</span><span>Search</span></p></li>
-          <li class="uxt-audit-area"><!-- @icon path size="28" --><div><h3 class="uxt-h3-sm">Key flows</h3><p class="uxt-p uxt-p-xs">Can people finish the job they came for?</p></div><p class="uxt-audit-checks"><span>Sign-up</span><span>Onboarding</span><span>Checkout</span></p></li>
-          <li class="uxt-audit-area"><!-- @icon file-text size="28" --><div><h3 class="uxt-h3-sm">Forms</h3><p class="uxt-p uxt-p-xs">Does each step ask only for what it needs?</p></div><p class="uxt-audit-checks"><span>Fields</span><span>Errors</span><span>Defaults</span></p></li>
-          <li class="uxt-audit-area"><!-- @icon lock-key size="28" --><div><h3 class="uxt-h3-sm">Trust</h3><p class="uxt-p uxt-p-xs">Are price, proof, and policies easy to find?</p></div><p class="uxt-audit-checks"><span>Pricing</span><span>Proof</span><span>Policies</span></p></li>
-          <li class="uxt-audit-area"><!-- @icon user size="28" --><div><h3 class="uxt-h3-sm">Accessibility and mobile</h3><p class="uxt-p uxt-p-xs">Does it work with a thumb, a keyboard, and a screen reader?</p></div><p class="uxt-audit-checks"><span>Contrast</span><span>Tap size</span><span>Keyboard</span></p></li>
-        </ul>
-      </div>
-    </div>
-  </div>
+  <!-- @include partials/sections/audit-areas.html -->
 
   <!-- ================= 6. HOW WE FIND IT, OPTION A ================= -->
   <!-- @include partials/sections/audit-layers.html -->
@@ -81,27 +63,33 @@
   <!-- ================= 9. WHAT YOU GET, OPTION B ================= -->
   <!-- @include partials/sections/audit-report.html -->
 
-  <!-- ================= 10. HOW IT RUNS ================= -->
+  <!-- ================= 10. WHAT WE NEED FROM YOU ================= -->
+  <!-- @include partials/sections/audit-needs.html -->
+
+  <!-- ================= 11. HOW IT RUNS ================= -->
   <!-- @include partials/sections/audit-timeline.html -->
 
-  <!-- ================= 11. COMPARISON ================= -->
+  <!-- ================= 12. COMPARISON ================= -->
   <div class="uxt-full uxt-section uxt-audit-compare">
     <div class="uxt-container">
       <!-- @include partials/elements/heading-intro.html sub="Is an audit right for you" title="Three ways to deal with a&nbsp;hunch" intro="Each has its place. Here is when we'd pick which." -->
       <table class="uxt-audit-table">
-        <thead><tr><td></td><th scope="col">UX audit with us</th><th scope="col">AI scan</th><th scope="col">Straight to redesign</th></tr></thead>
+        <thead><tr><td></td><th scope="col">UX audit with us</th><th scope="col">AI audit</th><th scope="col">Straight to redesign</th></tr></thead>
         <tbody>
-            <tr><th scope="row">What you learn</th><td data-label="UX audit with us">What's wrong, why, and what it costs</td><td data-label="AI scan">A list of possible issues</td><td data-label="Straight to redesign">What a new version could look like</td></tr>
-            <tr><th scope="row">What it rests on</th><td data-label="UX audit with us">Your data, your goals, and expert review</td><td data-label="AI scan">What a machine reads on the page</td><td data-label="Straight to redesign">A brief, and the opinions in the room</td></tr>
-            <tr><th scope="row">What gets fixed first</th><td data-label="UX audit with us">The change that helps your metric most</td><td data-label="AI scan">You work that out</td><td data-label="Straight to redesign">Everything at once</td></tr>
-            <tr><th scope="row">How long it takes</th><td data-label="UX audit with us">About 3 days</td><td data-label="AI scan">Minutes</td><td data-label="Straight to redesign">Weeks or months</td></tr>
-            <tr><th scope="row">Best when</th><td data-label="UX audit with us">Something's off and you don't know&nbsp;what</td><td data-label="AI scan">You want a quick first pass</td><td data-label="Straight to redesign">You already know what's&nbsp;broken</td></tr>
+            <tr><th scope="row">What you learn</th><td data-label="UX audit with us">What's wrong, why, and what it costs</td><td data-label="AI audit">Common issues, with a fix for each</td><td data-label="Straight to redesign">What a new version could look like</td></tr>
+            <tr><th scope="row">What it rests on</th><td data-label="UX audit with us">Your data, your goals, and expert review</td><td data-label="AI audit">Public pages and usability guidelines</td><td data-label="Straight to redesign">A brief, and the opinions in the room</td></tr>
+            <tr><th scope="row">What gets fixed first</th><td data-label="UX audit with us">The change that helps your metric most</td><td data-label="AI audit">What usually matters most</td><td data-label="Straight to redesign">Everything at once</td></tr>
+            <tr><th scope="row">How long it takes</th><td data-label="UX audit with us">1 to 2 business weeks, by&nbsp;depth</td><td data-label="AI audit">Minutes to hours</td><td data-label="Straight to redesign">Weeks or months</td></tr>
+            <tr><th scope="row">Best when</th><td data-label="UX audit with us">Something's off and you don't know&nbsp;what</td><td data-label="AI audit">You run an online store and want a fast first&nbsp;pass</td><td data-label="Straight to redesign">You already know what's&nbsp;broken</td></tr>
         </tbody>
       </table>
     </div>
   </div>
 
-  <!-- ================= 12. CLIENT WORK ================= -->
+  <!-- ================= 13. AUDEXA ================= -->
+  <!-- @include partials/sections/audit-audexa.html -->
+
+  <!-- ================= 14. CLIENT WORK ================= -->
   <!-- The same three cases, order and numbers as the B2B SaaS page (PART W, Figma 4156:4308). Keep them in step. -->
   <div class="uxt-full uxt-section uxt-audit-cases">
     <div class="uxt-container">
@@ -121,15 +109,15 @@
           </div>
           <ul class="uxt-audit-case-stats">
             <li>
-              <p class="uxt-h3 uxt-audit-h3-lg uxt-audit-navy">4.0% &rarr; 5.4%</p>
+              <p class="uxt-h3 uxt-audit-h3-lg uxt-audit-navy uxt-audit-up">4.0% &rarr; 5.4%</p>
               <p class="uxt-p uxt-p-xs">Agent sign-ups</p>
             </li>
             <li>
-              <p class="uxt-h3 uxt-audit-h3-lg uxt-audit-navy">21% &rarr; 30.7%</p>
+              <p class="uxt-h3 uxt-audit-h3-lg uxt-audit-navy uxt-audit-up">21% &rarr; 30.7%</p>
               <p class="uxt-p uxt-p-xs">Onboarding completion</p>
             </li>
             <li>
-              <p class="uxt-h3 uxt-audit-h3-lg uxt-audit-navy">+9 &rarr; 4 days</p>
+              <p class="uxt-h3 uxt-audit-h3-lg uxt-audit-navy uxt-audit-up">+9 &rarr; 4 days</p>
               <p class="uxt-p uxt-p-xs">Time to first listing</p>
             </li>
           </ul>
@@ -149,15 +137,15 @@
           </div>
           <ul class="uxt-audit-case-stats">
             <li>
-              <p class="uxt-h3 uxt-audit-h3-lg uxt-audit-navy">38.2% &rarr; 43.6%</p>
+              <p class="uxt-h3 uxt-audit-h3-lg uxt-audit-navy uxt-audit-up">38.2% &rarr; 43.6%</p>
               <p class="uxt-p uxt-p-xs">Website visitors who engage</p>
             </li>
             <li>
-              <p class="uxt-h3 uxt-audit-h3-lg uxt-audit-navy">21 &rarr; 6 min</p>
+              <p class="uxt-h3 uxt-audit-h3-lg uxt-audit-navy uxt-audit-up">21 &rarr; 6 min</p>
               <p class="uxt-p uxt-p-xs">Median time through setup</p>
             </li>
             <li>
-              <p class="uxt-h3 uxt-audit-h3-lg uxt-audit-navy">30 &rarr; 64</p>
+              <p class="uxt-h3 uxt-audit-h3-lg uxt-audit-navy uxt-audit-up">30 &rarr; 64</p>
               <p class="uxt-p uxt-p-xs">Users reaching register page, per month</p>
             </li>
           </ul>
@@ -176,15 +164,15 @@
           </div>
           <ul class="uxt-audit-case-stats">
             <li>
-              <p class="uxt-h3 uxt-audit-h3-lg uxt-audit-navy">2.1% &rarr; 3.4%</p>
+              <p class="uxt-h3 uxt-audit-h3-lg uxt-audit-navy uxt-audit-up">2.1% &rarr; 3.4%</p>
               <p class="uxt-p uxt-p-xs">Demo requests from site visitors</p>
             </li>
             <li>
-              <p class="uxt-h3 uxt-audit-h3-lg uxt-audit-navy">34% &rarr; 52%</p>
+              <p class="uxt-h3 uxt-audit-h3-lg uxt-audit-navy uxt-audit-up">34% &rarr; 52%</p>
               <p class="uxt-p uxt-p-xs">Users adopting new features</p>
             </li>
             <li>
-              <p class="uxt-h3 uxt-audit-h3-lg uxt-audit-navy">22% &rarr; 35%</p>
+              <p class="uxt-h3 uxt-audit-h3-lg uxt-audit-navy uxt-audit-up">22% &rarr; 35%</p>
               <p class="uxt-p uxt-p-xs">Weekly active accounts</p>
             </li>
           </ul>
@@ -193,11 +181,11 @@
     </div>
   </div>
 
-  <!-- ================= 13. WHY UXTEAM ================= -->
+  <!-- ================= 15. WHY UXTEAM ================= -->
   <div class="uxt-full uxt-section uxt-audit-why">
     <div class="uxt-container">
       <div class="uxt-audit-why-top"><p class="uxt-subheading underline-sky-blue">Why UXTeam</p><h2 class="uxt-h2">Your team is too close to see it fresh. <span class="uxt-audit-quiet">We'll tell you plainly what's working, what isn't, and what can&nbsp;wait.</span></h2></div>
-      <ul class="uxt-audit-why-stats"><li><b>450+</b><span class="uxt-p uxt-p-sm">projects designed</span></li><li><b>8+</b><span class="uxt-p uxt-p-sm">years in business</span></li><li><b>3</b><span class="uxt-p uxt-p-sm">offices: India, UAE, and USA</span></li></ul>
+      <ul class="uxt-audit-why-stats"><li><b class="uxt-audit-up">450+</b><span class="uxt-p uxt-p-sm">projects designed</span></li><li><b class="uxt-audit-up">8+</b><span class="uxt-p uxt-p-sm">years in business</span></li><li><b class="uxt-audit-up">3</b><span class="uxt-p uxt-p-sm">offices: India, UAE, and USA</span></li></ul>
       <ul class="uxt-audit-why-list">
         <li><!-- @icon users size="32" --><h3 class="uxt-h3-sm">Senior people only</h3><p class="uxt-p uxt-p-xs">Nobody learns the job on your&nbsp;product.</p></li>
         <li><!-- @icon sparkle size="32" --><h3 class="uxt-h3-sm">AI helps, people decide</h3><p class="uxt-p uxt-p-xs">AI speeds up the first pass. A person owns every&nbsp;finding.</p></li>
@@ -207,7 +195,7 @@
     </div>
   </div>
 
-  <!-- ================= 14. AFTER THE AUDIT ================= -->
+  <!-- ================= 16. AFTER THE AUDIT ================= -->
   <div class="uxt-full uxt-section uxt-audit-next">
     <div class="uxt-container">
       <!-- @include partials/elements/heading-intro.html sub="After the audit" title="What happens next is your call" intro="The report stands on its own. Where you take it is up to you." -->
@@ -225,7 +213,7 @@
     </div>
   </div>
 
-  <!-- ================= 15. FAQ ================= -->
+  <!-- ================= 17. FAQ ================= -->
   <div class="uxt-full uxt-section uxt-faq">
     <div class="uxt-container">
       <!-- @include partials/elements/heading.html sub="FAQs" title="Questions we hear before an audit" -->
@@ -234,16 +222,16 @@
           <p class="uxt-accent uxt-accent-strong">About the audit</p>
           <div class="uxt-faq-list">
             <!-- @include partials/elements/faq-item-open.html n="audit-1" q="What is a UX audit?" a="A structured review of your product or website that finds where people get stuck, why it happens, and what to fix first. It ends in a report, a ranked roadmap, and a walkthrough with your team." -->
-            <!-- @include partials/elements/faq-item.html n="audit-2" q="How long does it take?" a="The report is ready about 3 days after we get access to your analytics. We confirm your timing on the first call." -->
+            <!-- @include partials/elements/faq-item.html n="audit-2" q="How long does it take?" a="A high-level audit takes up to 1 business week. A detailed one takes up to 2. We agree which one fits on the first call." -->
             <!-- @include partials/elements/faq-item.html n="audit-3" q="How much does it cost?" a="It's a fixed fee, quoted after one call. You know the price before any work starts." -->
             <!-- @include partials/elements/faq-item.html n="audit-4" q="Can you audit just one flow?" a="Yes. Sign-up, onboarding, a pricing page, or the whole product. If you're not sure, we start with the flow that affects your metric most." -->
-            <!-- @include partials/elements/faq-item.html n="audit-5" q="Can't an AI tool do this?" a="AI is good at a first pass, and we use it for that. It can't tell you which of 40 issues is costing you customers. That takes judgment, your data, and a conversation about your business." -->
+            <!-- @include partials/elements/faq-item.html n="audit-5" q="Can't an AI tool do this?" a="For an online store, yes: start with Audexa, our own AI audit. For other products, AI is good at a first pass, but it can't see your data or your goals. That takes judgment and a conversation about your business." -->
           </div>
         </div>
         <div class="uxt-faq-col">
           <p class="uxt-accent uxt-accent-strong">Working together</p>
           <div class="uxt-faq-list">
-            <!-- @include partials/elements/faq-item.html n="audit-6" q="What do you need from us?" a="Access to your analytics, a way into the product, the metric you care about, and one person who can answer questions." -->
+            <!-- @include partials/elements/faq-item.html n="audit-6" q="What do you need from us?" a="The problem in a sentence, a way into the product, and one person who can answer questions. Analytics, recordings, and customer feedback make the findings stronger, if you have them." -->
             <!-- @include partials/elements/faq-item.html n="audit-7" q="What if we don't have analytics?" a="We can still audit the experience itself. We'll be clear about which findings rest on data and which rest on expert review, and tell you what to start tracking." -->
             <!-- @include partials/elements/faq-item.html n="audit-8" q="Do we have to redesign with you afterward?" a="No. The report is complete on its own, and your team can act on it. If you'd like us to design or build the fixes, that becomes a separate project." -->
             <!-- @include partials/elements/faq-item.html n="audit-9" q="Is our data kept confidential?" a="Yes. Every engagement has a mutual NDA, you own the work, and we use your data only for the project." -->
@@ -253,5 +241,7 @@
       </div>
     </div>
   </div>
+
+  <!-- @include partials/sections/audit-count-script.html -->
 
 </div>

@@ -30,12 +30,15 @@ Things that are placeholders, pending a decision, or waiting for a file. Remove 
 
 | Item | Until then |
 |---|---|
-| Three sections have an "option B" right below them: When to audit (quote cards or self-check), How we find it (table or glass stack), What you get (cards or sample report) | The team picks one of each pair. Then delete the other partial, its include and its CSS, and remove ", option B" from the eyebrow |
+| Three sections have an "option B" right below them: When to audit (quote cards or self-check), How we find it (table or side by side layers), What you get (cards or sample report) | The team picks one of each pair. Then delete the other partial, its include and its CSS, and remove ", option B" from the eyebrow |
 | Client work images: the seven `saas-case-*` files in `assets/images/industry-b2b-saas/`, shared with the B2B SaaS page | Upload to `/wp-content/uploads/2026/12/` with the same file names (once, for both pages) |
 | Client work numbers, same as the B2B SaaS page: the Qwary results are marked "illustrative, confirm with Qwary" in Figma; VORO +9 to 4 days and all three Profit First results are not in the approved claims list | Shown as on the B2B SaaS page. Confirm or change on both pages before launch |
 | Read Case links | Point to `#`, as on the B2B SaaS page |
-| Motion on this page goes past LLM.md 13.12 on purpose, as asked: drawings run up to 1.8 seconds or follow the scroll, and SVG lines and clip paths animate as well as transform and opacity | Decide if this becomes the rule for other pages |
-| Stage timing (kickoff before day 1, review days 1 to 2, trace and rank days 2 to 3, walkthrough after) is a proposal inside the approved "about 3 days" | Confirm with Chintan |
+| Audit timing is now 1 business week (high-level) and 2 (detailed), as the team asked. `docs/BRAND-GUIDE.md`, `LLM.md`, the knowledge file and the live site still say about 3 days | Update them too, or the site says two things |
+| The rule in What we need from you (two or more extra sources suggest a detailed audit) is a proposal | Confirm with Chintan |
+| Audexa section: called "online stores" as on audexa.co, which does not say B2B. Prices ($99, free during beta), times and platforms can change there | Check against audexa.co before launch. Upload the seven `ux-audit-audexa-*` files in `assets/images/ux-audit/` to `/wp-content/uploads/2026/12/`, same names |
+| Audexa store screens show sample products with band names (Metallica, Guns n' Roses), as on audexa.co | Swap the product photos if the names are not licensed |
+| New header, Let's talk and footer: copied from the B2B SaaS branch (PART X, `src/global/site-*-new.html`, `assets/images/site-footer/`), so both pages stay the same. The headline "Let's make your product easier to adopt" is the SaaS one | On WordPress, turn off Salient's header and the footer global section on this page. Upload the two footer images |
 | FAQ answer for clients without analytics, and what we ask the client for (goal, view access to analytics, a test account, an hour for the walkthrough) | Confirm with Chintan |
 | "See How the Audit Works" on the What we do card should link to this page | Developers' file: ask the developers |
 | Agree PART AD (`uxt-audit-*`) and draw the page in Figma | In `dist/css/uxteam-site-additions.css`, not live yet |

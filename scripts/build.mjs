@@ -113,7 +113,11 @@ document.querySelectorAll('.uxt-faq-question').forEach(function (b) {
 });
 </script>`;
 
-function previewDoc(title, body, footer) {
+/* A page with "Preview: new header and footer" in its opening comment shows the real new
+ * header and footer (src/global/site-*-new.html) in place of the stand-ins, and no note. */
+const NEW_SHELL = /^<!--(?:(?!-->)[\s\S])*Preview: new header and footer/;
+
+function previewDoc(title, body, footer, header = '') {
   return `<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -125,8 +129,8 @@ function previewDoc(title, body, footer) {
 <style>${STANDIN_CSS}</style>
 </head>
 <body>
-${STANDIN_HEADER}
-<p class="preview-note">Preview. Images load from ${LIVE}. Aeonik shows only where it is installed. Header and FAQ script are stand-ins.</p>
+${header ? forPreview(header) : `${STANDIN_HEADER}
+<p class="preview-note">Preview. Images load from ${LIVE}. Aeonik shows only where it is installed. Header and FAQ script are stand-ins.</p>`}
 ${forPreview(body)}
 ${forPreview(footer)}
 ${STANDIN_JS}
@@ -146,12 +150,15 @@ export function build({ quiet = false } = {}) {
   const footer = expand(readFileSync(join(SRC, 'global', 'footer-global.html'), 'utf8'), 'footer-global.html');
   writeFileSync(join(DIST, 'wordpress', 'footer-global.html'), footer.trim() + '\n');
 
+  const shell = (f) => expand(readFileSync(join(SRC, 'global', f), 'utf8'), f).trim();
   const pages = readdirSync(join(SRC, 'pages')).filter((f) => f.endsWith('.html'));
   for (const f of pages) {
     const body = expand(readFileSync(join(SRC, 'pages', f), 'utf8'), f).trim() + '\n';
     writeFileSync(join(DIST, 'wordpress', f), body);
     const title = basename(f, '.html').replace(/-/g, ' ').replace(/^./, (c) => c.toUpperCase());
-    writeFileSync(join(DIST, 'preview', f), previewDoc(title, body, footer));
+    writeFileSync(join(DIST, 'preview', f), NEW_SHELL.test(body)
+      ? previewDoc(title, body, shell('site-footer-new.html'), shell('site-header-new.html'))
+      : previewDoc(title, body, footer));
   }
 
   // starters build too, so a broken include in a starter is caught early
