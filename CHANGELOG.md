@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.1.35 · 29 Dec 2026
+
+- UX Audit, How it runs: removed the line under the title. The number of calls is not defined anywhere, so the page no longer states it.
+
 ## 2.1.34 · 29 Dec 2026
 
 - UX Audit, first cards: the eyebrow is now "Common concerns".
