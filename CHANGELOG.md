@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.128
+
+- Profit First (UXTeam's working frame 576:2): a simpler Measured outcomes section (669:10) replaces the results cards, which stay in the frame hidden as "13 · Results (hidden, previous version)" (576:1216). One headline, *What changed after the redesign*, the comparison period, four large before and after numbers in plain words from the Dec 2026 report (41.7% of new sign-ups ran a first income split, up from 7.7%; 68.5% went on past the sign-up page, up from 41.8%; setup down from 21 to 6 minutes on mobile; 15.4% of new mobile accounts connected a bank, up from 2.4%), and one line on the data (about 1,800 website visitors and 127 new sign-ups, GA4 and PostHog).
+
 ## 2.2.127
 
 - Profit First, Three decisions (576:484): UXTeam's titles kept ("Positioning: …", "Flow: …", "Architecture: …"); each body is now four plain bullets with no vague pronouns ("it", "something", "anything"). Positioning: the old site sold the author and the "official app" badge; the new site proves the method first, then shows the app; every page follows problem, proof, product, price; pages skip the feature list most finance apps use. Flow: owners see a personal plan in real dollars before signing up; a single question about yearly revenue builds the plan; no account is needed to see the plan, signing up saves the plan; every step leads to the bank, where the method starts. Architecture: before, owners landed on an AI chat and Settings held the controls; the app now follows one pipeline, income, allocation, planning; home opens on the next split; explore every screen, actions unlock once a bank is linked.
