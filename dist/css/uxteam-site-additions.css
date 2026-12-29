@@ -757,8 +757,7 @@
         homepage Warm Glow (Part C, uxt-approach).
      4. Eight numbered steps on the Deep Navy band.
      5. Four columns for the process steps, with inline 64px icons.
-     6. The site footer on this page: the gradient of the new site footer
-        (white to ink), without its Let's talk cards.
+     6. The site footer on this page: solid Navy, without the booking card.
    ===================================================================== */
 
 /* ---------- Shared on this page ---------- */
@@ -1335,14 +1334,17 @@
     height: 64px;
 }
 
-/* ---------- 6. Footer on this page: white eases down to ink ---------- */
+/* ---------- 6. Footer on this page: solid Navy, as the hero ---------- */
 /* dist/wordpress/footer-cx-audit-blueprint.html: the global footer, without the
    booking card, in a uxt-cxaudit-end wrapper. The build makes it from
-   footer-global.html. The same colors as the new site footer. The fade is a fixed height above the
-   footer text, so the white text always sits on the dark part. */
+   footer-global.html. */
 .uxt-cxaudit-end .uxt-main-footer {
-    padding-top: 420px;
-    background: linear-gradient(180deg, rgba(92, 109, 133, 0) 0, rgba(92, 109, 133, 0.08) 35px, rgba(92, 109, 133, 0.24) 80px, rgba(92, 109, 133, 0.48) 135px, rgba(92, 109, 133, 0.76) 195px, #5c6d85 255px, rgba(10, 27, 51, 0.9) 470px, #0d1315 100%), #ffffff;
+    padding-top: 110px;
+    background: var(--uxt-color-navy);
+}
+
+.uxt-cxaudit-end .uxt-main-footer-line {
+    background: rgba(255, 255, 255, 0.35);
 }
 
 /* ---------- Small desktop ---------- */
@@ -1453,7 +1455,7 @@
 /* ---------- Mobile ---------- */
 @media (max-width: 767px) {
     .uxt-cxaudit-end .uxt-main-footer {
-        padding-top: 340px;
+        padding-top: 80px;
     }
     .uxt-cxaudit .uxt-hero {
         padding: 112px 0 72px;

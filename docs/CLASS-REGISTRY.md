@@ -559,6 +559,7 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 | `uxt-hero` | inside `.uxt-home` | pages/cx-audit-blueprint.html, pages/homepage.html, pages/what-we-do.html +2 |
 | `uxt-label` | anywhere | global/footer-global.html, pages/careers.html, partials/sections/journey-map-script.html +1 |
 | `uxt-main-footer` | anywhere | global/footer-global.html |
+| `uxt-main-footer-line` | anywhere | global/footer-global.html |
 | `uxt-p` | anywhere | pages/careers.html, pages/cx-audit-blueprint.html, pages/homepage.html +19 |
 | `uxt-services` | inside `.uxt-home` | pages/cx-audit-blueprint.html, pages/homepage.html, partials/sections/services.html |
 | `uxt-step` | inside `.uxt-home` | pages/careers.html, pages/cx-audit-blueprint.html, pages/homepage.html +2 |

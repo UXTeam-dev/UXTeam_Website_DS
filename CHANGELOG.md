@@ -2,6 +2,11 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.8 · 29 Dec 2026
+
+CX audit blueprint: the footer is solid Navy too, to match the hero, by the owner's request. The space that held the fade is gone. This page only.
+- **Handover:** updated PART W in `dist/css/uxteam-site-additions.css`.
+
 ## 2.2.7 · 29 Dec 2026
 
 CX audit blueprint: the hero is solid Navy instead of the gradient, by the owner's request, and shorter now that it needs no fade. This page only.
