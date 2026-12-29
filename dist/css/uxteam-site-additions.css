@@ -1469,6 +1469,7 @@
     border-color: #fedfba;
     background: rgba(254, 223, 186, 0.85);
     box-shadow: 0 0 28px rgba(254, 223, 186, 0.45);
+    animation: uxt-audit-light 0.45s ease-out both;
 }
 
 .uxt-audit .uxt-audit-selfcheck-grid:has(li:nth-child(1) :checked) .uxt-audit-product .is-1::after,
@@ -3626,12 +3627,899 @@
     }
 }
 
+/* ---------- Motion ---------- */
+/* No script. Drawings play as they scroll into view (view timelines) and again on hover. Every keyframe starts
+   from the hidden state and ends on the drawing as coded, so a browser without view timelines, and anyone who
+   asks for reduced motion, sees the finished page. Hover never moves or lifts a card: it plays, sorts or points
+   at something. Play order: is-o0 to is-o6. */
+@keyframes uxt-audit-draw {
+    from {
+        stroke-dasharray: 1 2;
+        stroke-dashoffset: 1.02;
+    }
+
+    to {
+        stroke-dasharray: 1 2;
+        stroke-dashoffset: 0;
+    }
+}
+
+@keyframes uxt-audit-ring {
+    from {
+        stroke-dasharray: 0 400;
+    }
+}
+
+@keyframes uxt-audit-grow {
+    from {
+        transform: scaleX(0);
+    }
+}
+
+@keyframes uxt-audit-down {
+    from {
+        transform: scaleY(0);
+    }
+}
+
+@keyframes uxt-audit-pop {
+    from {
+        opacity: 0;
+        transform: scale(0.5);
+    }
+}
+
+@keyframes uxt-audit-show {
+    from {
+        opacity: 0;
+    }
+}
+
+@keyframes uxt-audit-say {
+    from {
+        opacity: 0.35;
+    }
+}
+
+@keyframes uxt-audit-wipe {
+    from {
+        clip-path: inset(0 100% 0 0);
+    }
+
+    to {
+        clip-path: inset(0 0 0 0);
+    }
+}
+
+@keyframes uxt-audit-scan {
+    0% {
+        opacity: 0;
+        transform: translateY(-140px);
+    }
+
+    12% {
+        opacity: 1;
+    }
+
+    88% {
+        opacity: 1;
+    }
+
+    100% {
+        opacity: 0;
+        transform: translateY(512px);
+    }
+}
+
+@keyframes uxt-audit-ping {
+    from {
+        opacity: 0.6;
+        transform: scale(1);
+    }
+
+    to {
+        opacity: 0;
+        transform: scale(3.4);
+    }
+}
+
+@keyframes uxt-audit-count {
+    from {
+        --uxt-audit-n: 0;
+    }
+}
+
+@keyframes uxt-audit-glint {
+    from {
+        opacity: 1;
+        transform: translateX(0);
+    }
+
+    to {
+        opacity: 0;
+        transform: translateX(130px);
+    }
+}
+
+@keyframes uxt-audit-light {
+    from {
+        clip-path: circle(0 at 14px 17px);
+    }
+
+    to {
+        clip-path: circle(150% at 14px 17px);
+    }
+}
+
+@keyframes uxt-audit-turn {
+    40% {
+        transform: rotate(-28deg);
+    }
+
+    70% {
+        transform: rotate(12deg);
+    }
+}
+
+@keyframes uxt-audit-twinkle {
+    45% {
+        transform: scale(0.72) rotate(20deg);
+    }
+}
+
+@keyframes uxt-audit-open {
+    from {
+        transform: translateY(var(--uxt-audit-shut));
+    }
+}
+
+@property --uxt-audit-n {
+    syntax: '<integer>';
+    inherits: false;
+    initial-value: 62;
+}
+
+.uxt-audit .is-o0 {
+    --uxt-audit-o: 0;
+}
+
+.uxt-audit .is-o1 {
+    --uxt-audit-o: 1;
+}
+
+.uxt-audit .is-o2 {
+    --uxt-audit-o: 2;
+}
+
+.uxt-audit .is-o3 {
+    --uxt-audit-o: 3;
+}
+
+.uxt-audit .is-o4 {
+    --uxt-audit-o: 4;
+}
+
+.uxt-audit .is-o5 {
+    --uxt-audit-o: 5;
+}
+
+.uxt-audit .is-o6 {
+    --uxt-audit-o: 6;
+}
+
+.uxt-audit .uxt-audit-grow {
+    transform-box: fill-box;
+    transform-origin: left center;
+}
+
+.uxt-audit .uxt-audit-pop {
+    transform-box: fill-box;
+    transform-origin: center;
+}
+
+.uxt-audit .uxt-audit-swap {
+    display: inline-grid;
+}
+
+.uxt-audit .uxt-audit-swap > * {
+    grid-area: 1 / 1;
+    font-style: normal;
+    font-weight: inherit;
+    transition: opacity 0.3s ease;
+}
+
+.uxt-audit .uxt-audit-swap > :last-child {
+    opacity: 0;
+}
+
+/* Hero: one scan on load, then the score, the finding and what it costs */
+.uxt-audit .uxt-audit-scene-line {
+    pointer-events: none;
+}
+
+.uxt-audit .uxt-audit-note-score {
+    isolation: isolate;
+}
+
+.uxt-audit .uxt-audit-count {
+    position: absolute;
+    top: 50%;
+    left: 18px;
+    width: 56px;
+    margin-top: -12px;
+    font-family: var(--uxt-font-aeonik);
+    font-style: normal;
+    font-size: 18px;
+    line-height: 24px;
+    text-align: center;
+}
+
+.uxt-audit .uxt-audit-count::after {
+    content: counter(uxt-audit-n);
+    counter-reset: uxt-audit-n var(--uxt-audit-n);
+    animation: uxt-audit-count 1.4s 0.5s ease-out both;
+}
+
+.uxt-audit .uxt-audit-note-score .uxt-audit-ring {
+    animation: uxt-audit-ring 1.4s 0.5s ease-out both;
+}
+
+.uxt-audit .uxt-audit-shop::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 0;
+    left: 0;
+    height: 140px;
+    border-bottom: 2px solid #a9fbff;
+    background: linear-gradient(180deg, rgba(169, 251, 255, 0), rgba(169, 251, 255, 0.35));
+    pointer-events: none;
+    opacity: 0;
+    animation: uxt-audit-scan 1.8s 0.3s ease-in-out;
+}
+
+.uxt-audit .uxt-audit-threads {
+    animation: uxt-audit-show 1.6s 0.2s ease-out both;
+}
+
+.uxt-audit .uxt-audit-note-score {
+    animation: uxt-audit-show 0.4s 0.2s ease-out both;
+}
+
+.uxt-audit .uxt-audit-note-flag {
+    animation: uxt-audit-show 0.4s 1.9s ease-out both;
+}
+
+.uxt-audit .uxt-audit-trail {
+    animation: uxt-audit-draw 0.7s 1.4s ease-in-out both;
+}
+
+.uxt-audit .uxt-audit-note-drop {
+    animation: uxt-audit-show 0.4s 2.3s ease-out both;
+}
+
+.uxt-audit .uxt-audit-dot {
+    position: relative;
+}
+
+.uxt-audit .uxt-audit-dot::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: 50%;
+    background: #c62828;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.uxt-audit .uxt-audit-shop-flag .uxt-audit-dot::after {
+    animation: uxt-audit-ping 1s 1.3s ease-out 3;
+}
+
+.uxt-audit .uxt-audit-shop-photo,
+.uxt-audit .uxt-audit-shop-more,
+.uxt-audit .uxt-audit-shop-name,
+.uxt-audit .uxt-audit-shop-price,
+.uxt-audit .uxt-audit-shop-swatches,
+.uxt-audit .uxt-audit-shop-cta,
+.uxt-audit .uxt-audit-shop-flag {
+    transition: opacity 0.3s ease, background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.uxt-audit .uxt-audit-scene:has(.uxt-audit-note-flag:hover) :is(.uxt-audit-shop-photo,.uxt-audit-shop-more,.uxt-audit-shop-name,.uxt-audit-shop-price,.uxt-audit-shop-swatches,.uxt-audit-shop-cta) {
+    opacity: 0.25;
+}
+
+.uxt-audit .uxt-audit-scene:has(.uxt-audit-note-flag:hover) .uxt-audit-shop-flag .uxt-audit-dot::after {
+    animation: uxt-audit-ping 1s ease-out 3;
+}
+
+.uxt-audit .uxt-audit-scene:has(.uxt-audit-note-drop:hover) .uxt-audit-shop-nav .uxt-audit-swap > :first-child,
+.uxt-audit .uxt-audit-shop-flag:hover .uxt-audit-swap > :first-child,
+.uxt-audit .uxt-audit-sign:hover .uxt-audit-swap > :first-child {
+    opacity: 0;
+}
+
+.uxt-audit .uxt-audit-scene:has(.uxt-audit-note-drop:hover) .uxt-audit-shop-nav .uxt-audit-swap > :last-child,
+.uxt-audit .uxt-audit-shop-flag:hover .uxt-audit-swap > :last-child,
+.uxt-audit .uxt-audit-sign:hover .uxt-audit-swap > :last-child {
+    opacity: 1;
+}
+
+.uxt-audit .uxt-audit-scene:has(.uxt-audit-note-drop:hover) .uxt-audit-shop-nav em {
+    color: #c62828;
+}
+
+.uxt-audit .uxt-audit-note-score:hover .uxt-audit-ring {
+    animation: uxt-audit-ring 0.9s ease-out both;
+}
+
+.uxt-audit .uxt-audit-shop-flag {
+    cursor: default;
+}
+
+.uxt-audit .uxt-audit-shop-flag:hover {
+    border-color: #1dac78;
+    background: rgba(29, 172, 120, 0.1);
+}
+
+.uxt-audit .uxt-audit-shop-flag .uxt-audit-dot,
+.uxt-audit .uxt-audit-shop-flag .uxt-audit-dot::after {
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.uxt-audit .uxt-audit-shop-flag .uxt-audit-dot {
+    position: absolute;
+}
+
+.uxt-audit .uxt-audit-shop-flag:hover .uxt-audit-dot,
+.uxt-audit .uxt-audit-shop-flag:hover .uxt-audit-dot::after {
+    background: #1dac78;
+}
+
+.uxt-audit .uxt-audit-shop-flag:hover .uxt-audit-dot {
+    box-shadow: 0 0 0 6px rgba(29, 172, 120, 0.2);
+}
+
+/* Cards with a drawing: hover plays it again */
+.uxt-audit :is(.uxt-audit-sign,.uxt-audit-offer):hover .uxt-audit-draw {
+    animation: uxt-audit-draw 0.7s calc(var(--uxt-audit-o) * 0.09s) ease-in-out both;
+}
+
+.uxt-audit :is(.uxt-audit-sign,.uxt-audit-offer):hover .uxt-audit-grow {
+    animation: uxt-audit-grow 0.5s calc(var(--uxt-audit-o) * 0.09s) ease-out both;
+}
+
+.uxt-audit :is(.uxt-audit-sign,.uxt-audit-offer):hover .uxt-audit-pop {
+    animation: uxt-audit-pop 0.35s calc(var(--uxt-audit-o) * 0.13s) ease-out both;
+}
+
+.uxt-audit .uxt-audit-offer:hover .uxt-audit-show {
+    animation: uxt-audit-show 0.3s calc(var(--uxt-audit-o) * 0.13s) ease-out both;
+}
+
+.uxt-audit .uxt-audit-offer:hover .uxt-audit-wipe {
+    animation: uxt-audit-wipe 0.5s 0.45s ease-out both;
+}
+
+.uxt-audit .uxt-audit-offer:hover .uxt-audit-ring {
+    animation: uxt-audit-ring 0.9s ease-out both;
+}
+
+.uxt-audit .uxt-audit-row,
+.uxt-audit .uxt-audit-row circle {
+    transition: transform 0.4s ease-out, opacity 0.3s ease;
+}
+
+.uxt-audit .uxt-audit-sign:hover .uxt-audit-row:nth-child(3) {
+    transform: translateY(-56px);
+}
+
+.uxt-audit .uxt-audit-sign:hover .uxt-audit-row:nth-child(-n+2) {
+    transform: translateY(28px);
+}
+
+.uxt-audit .uxt-audit-sign:hover .uxt-audit-row:nth-child(-n+2) circle {
+    opacity: 0;
+}
+
+/* Self-check: pointing at a sign outlines its part of the product; ticking lights it from the corner */
+.uxt-audit .uxt-audit-check-box::before {
+    transform: rotate(-45deg) scale(0);
+    transition: transform 0.2s ease-out, opacity 0.1s ease;
+}
+
+.uxt-audit .uxt-audit-check-box:checked::before {
+    transform: rotate(-45deg) scale(1);
+}
+
+.uxt-audit .uxt-audit-product i {
+    transition: border-color 0.2s ease;
+}
+
+.uxt-audit .uxt-audit-selfcheck-grid:has(li:nth-child(1):hover) .uxt-audit-product .is-1,
+.uxt-audit .uxt-audit-selfcheck-grid:has(li:nth-child(2):hover) .uxt-audit-product .is-2,
+.uxt-audit .uxt-audit-selfcheck-grid:has(li:nth-child(3):hover) .uxt-audit-product .is-3,
+.uxt-audit .uxt-audit-selfcheck-grid:has(li:nth-child(4):hover) .uxt-audit-product .is-4,
+.uxt-audit .uxt-audit-selfcheck-grid:has(li:nth-child(5):hover) .uxt-audit-product .is-5,
+.uxt-audit .uxt-audit-selfcheck-grid:has(li:nth-child(6):hover) .uxt-audit-product .is-6 {
+    border-color: #fedfba;
+}
+
+.uxt-audit .uxt-audit-verdict-text p {
+    animation: uxt-audit-show 0.35s ease-out both;
+}
+
+/* Scorecard, table and layers: the row you point at stays, the rest step back */
+.uxt-audit .uxt-audit-score-bar::before {
+    transform-origin: left center;
+}
+
+.uxt-audit .uxt-audit-score > * {
+    transition: opacity 0.25s ease;
+}
+
+.uxt-audit .uxt-audit-scorecard ul:hover .uxt-audit-score:not(:hover) > * {
+    opacity: 0.4;
+}
+
+.uxt-audit .uxt-audit-score:hover .uxt-audit-score-bar::before {
+    animation: uxt-audit-grow 0.6s ease-out both;
+}
+
+.uxt-audit .uxt-audit-table tbody > tr > * {
+    transition: color 0.2s ease;
+}
+
+.uxt-audit .uxt-audit-table tbody:hover > tr:not(:hover) > * {
+    color: #919c9f;
+}
+
+.uxt-audit .uxt-audit-layer-line {
+    position: relative;
+    transform-origin: left center;
+}
+
+.uxt-audit .uxt-audit-layer-line::after {
+    content: '';
+    position: absolute;
+    top: -3px;
+    left: -4px;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #fedfba;
+    box-shadow: 0 0 12px 3px rgba(254, 223, 186, 0.6);
+    opacity: 0;
+}
+
+.uxt-audit .uxt-audit-layer:hover .uxt-audit-layer-line::after {
+    animation: uxt-audit-glint 0.7s ease-in-out;
+}
+
+.uxt-audit .uxt-audit-sheet {
+    transition: opacity 0.25s ease;
+}
+
+.uxt-audit .uxt-audit-core-grid:has(li:nth-child(1):hover) .uxt-audit-sheet:not(.is-1),
+.uxt-audit .uxt-audit-core-grid:has(li:nth-child(2):hover) .uxt-audit-sheet:not(.is-2),
+.uxt-audit .uxt-audit-core-grid:has(li:nth-child(3):hover) .uxt-audit-sheet:not(.is-3),
+.uxt-audit .uxt-audit-core-grid:has(li:nth-child(4):hover) .uxt-audit-sheet:not(.is-4) {
+    opacity: 0.18;
+}
+
+.uxt-audit .uxt-audit-sheet.is-1 {
+    --uxt-audit-shut: 150px;
+}
+
+.uxt-audit .uxt-audit-sheet.is-2 {
+    --uxt-audit-shut: 50px;
+}
+
+.uxt-audit .uxt-audit-sheet.is-3 {
+    --uxt-audit-shut: -50px;
+}
+
+.uxt-audit .uxt-audit-sheet.is-4 {
+    --uxt-audit-shut: -150px;
+}
+
+/* Report: the white pill slides to the tab, and the page plays in */
+.uxt-audit .uxt-audit-viewer::before {
+    content: '';
+    position: absolute;
+    grid-row: 1 / 2;
+    grid-column: 1 / 2;
+    inset: 0;
+    border-radius: 999px;
+    background: #ffffff;
+    transition: transform 0.35s ease-out;
+}
+
+.uxt-audit .uxt-audit-viewer:has(.uxt-audit-pick:nth-of-type(2):checked)::before {
+    transform: translateX(calc(100% + 8px));
+}
+
+.uxt-audit .uxt-audit-viewer:has(.uxt-audit-pick:nth-of-type(3):checked)::before {
+    transform: translateX(calc(200% + 16px));
+}
+
+.uxt-audit .uxt-audit-viewer:has(.uxt-audit-pick:nth-of-type(4):checked)::before {
+    transform: translateX(calc(300% + 24px));
+}
+
+.uxt-audit .uxt-audit-viewer:has(.uxt-audit-pick:nth-of-type(5):checked)::before {
+    transform: translateX(calc(400% + 32px));
+}
+
+.uxt-audit .uxt-audit-tab {
+    position: relative;
+}
+
+.uxt-audit .uxt-audit-pick:checked + .uxt-audit-tab {
+    background: transparent;
+}
+
+.uxt-audit .uxt-audit-doc-funnel i {
+    transform-origin: left center;
+}
+
+.uxt-audit .uxt-audit-pick:checked + .uxt-audit-tab + .uxt-audit-doc .uxt-audit-ring {
+    animation: uxt-audit-ring 1s 0.1s ease-out both;
+}
+
+.uxt-audit .uxt-audit-pick:checked + .uxt-audit-tab + .uxt-audit-doc .uxt-audit-doc-funnel i {
+    animation: uxt-audit-grow 0.6s 0.1s ease-out both;
+}
+
+.uxt-audit .uxt-audit-pick:checked + .uxt-audit-tab + .uxt-audit-doc .uxt-audit-doc-funnel li:nth-child(2) i {
+    animation-delay: 0.25s;
+}
+
+.uxt-audit .uxt-audit-pick:checked + .uxt-audit-tab + .uxt-audit-doc .uxt-audit-doc-funnel li:nth-child(3) i {
+    animation-delay: 0.4s;
+}
+
+.uxt-audit .uxt-audit-pick:checked + .uxt-audit-tab + .uxt-audit-doc .uxt-audit-doc-funnel li:nth-child(4) i {
+    animation-delay: 0.55s;
+}
+
+.uxt-audit .uxt-audit-pick:checked + .uxt-audit-tab + .uxt-audit-doc .uxt-audit-dot::after {
+    animation: uxt-audit-ping 1s 1.1s ease-out 2;
+}
+
+.uxt-audit .uxt-audit-pick:checked + .uxt-audit-tab + .uxt-audit-doc .uxt-audit-doc-fix .is-after {
+    animation: uxt-audit-wipe 0.6s 0.35s ease-out both;
+}
+
+.uxt-audit .uxt-audit-pick:checked + .uxt-audit-tab + .uxt-audit-doc .uxt-audit-doc-board span {
+    animation: uxt-audit-pop 0.35s 0.1s ease-out both;
+}
+
+.uxt-audit .uxt-audit-pick:checked + .uxt-audit-tab + .uxt-audit-doc .uxt-audit-doc-board span:nth-child(3) {
+    animation-delay: 0.22s;
+}
+
+.uxt-audit .uxt-audit-pick:checked + .uxt-audit-tab + .uxt-audit-doc .uxt-audit-doc-board div:nth-child(2) span {
+    animation-delay: 0.34s;
+}
+
+.uxt-audit .uxt-audit-pick:checked + .uxt-audit-tab + .uxt-audit-doc .uxt-audit-doc-board div:nth-child(2) span:nth-child(3) {
+    animation-delay: 0.46s;
+}
+
+.uxt-audit .uxt-audit-pick:checked + .uxt-audit-tab + .uxt-audit-doc .uxt-audit-doc-board div:nth-child(3) span {
+    animation-delay: 0.58s;
+}
+
+.uxt-audit .uxt-audit-pick:checked + .uxt-audit-tab + .uxt-audit-doc .uxt-audit-doc-agreed li::before {
+    animation: uxt-audit-wipe 0.3s 0.2s ease-out both;
+}
+
+.uxt-audit .uxt-audit-pick:checked + .uxt-audit-tab + .uxt-audit-doc .uxt-audit-doc-agreed li:nth-child(2)::before {
+    animation-delay: 0.45s;
+}
+
+.uxt-audit .uxt-audit-pick:checked + .uxt-audit-tab + .uxt-audit-doc .uxt-audit-doc-agreed li:nth-child(3)::before {
+    animation-delay: 0.7s;
+}
+
+.uxt-audit .uxt-audit-pick:checked + .uxt-audit-tab + .uxt-audit-doc .uxt-audit-doc-quote {
+    animation: uxt-audit-show 0.45s 1s ease-out both;
+}
+
+/* Stages: the line is a track that fills as you read down */
+.uxt-audit .uxt-audit-stages {
+    background: linear-gradient(#e4f0ff, #e4f0ff) no-repeat 8px 32px / 2px calc(100% - 152px);
+}
+
+.uxt-audit .uxt-audit-stages::before {
+    transform-origin: center top;
+}
+
+.uxt-audit .uxt-audit-stage-get {
+    position: relative;
+    background: transparent;
+}
+
+.uxt-audit .uxt-audit-stage-get::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, rgba(169, 251, 255, 0.7), rgba(254, 223, 186, 0.8));
+    transform-origin: left center;
+}
+
+.uxt-audit .uxt-audit-stage-get > * {
+    position: relative;
+}
+
+/* Proof: each step points at its part of the drawing */
+.uxt-audit .uxt-audit-case-app > svg {
+    transition: opacity 0.3s ease;
+}
+
+.uxt-audit .uxt-audit-case:has(.uxt-audit-case-steps li:nth-child(1):hover) .uxt-audit-case-app > svg:not(:nth-child(1)),
+.uxt-audit .uxt-audit-case:has(.uxt-audit-case-steps li:nth-child(2):hover) .uxt-audit-case-app > svg:not(:nth-child(2)),
+.uxt-audit .uxt-audit-case:has(.uxt-audit-case-steps li:nth-child(3):hover) .uxt-audit-case-app > svg:not(:nth-child(3)) {
+    opacity: 0.15;
+}
+
+.uxt-audit .uxt-audit-numbers i {
+    display: inline-block;
+    font-style: normal;
+}
+
+/* Why UXTeam: icons make their own small gesture */
+.uxt-audit .uxt-audit-why-stats li {
+    position: relative;
+    border-left-color: rgba(22, 120, 161, 0.2);
+}
+
+.uxt-audit .uxt-audit-why-stats li::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: -1px;
+    width: 1px;
+    background: #1678a1;
+    transform-origin: center top;
+}
+
+.uxt-audit .uxt-audit-why-list li:hover svg {
+    animation: uxt-audit-turn 0.45s ease-in-out;
+}
+
+.uxt-audit .uxt-audit-why-list li:nth-child(2):hover svg {
+    animation-name: uxt-audit-twinkle;
+}
+
+/* After the audit: pointing at a path lights its line */
+.uxt-audit .uxt-audit-branch path {
+    transition: opacity 0.3s ease;
+}
+
+.uxt-audit .uxt-audit-next-grid:has(li:hover) .uxt-audit-branch path {
+    opacity: 0.2;
+}
+
+.uxt-audit .uxt-audit-next-grid:has(li:nth-child(1):hover) .uxt-audit-lane.is-1,
+.uxt-audit .uxt-audit-next-grid:has(li:nth-child(2):hover) .uxt-audit-lane.is-2,
+.uxt-audit .uxt-audit-next-grid:has(li:nth-child(3):hover) .uxt-audit-lane.is-3 {
+    opacity: 1;
+}
+
+.uxt-audit .uxt-audit-next-list li {
+    transition: border-color 0.3s ease;
+}
+
+.uxt-audit .uxt-audit-next-list li:hover {
+    border-color: #fedfba;
+}
+
+/* Played by scrolling */
+@supports (animation-timeline: view()) {
+    .uxt-audit :is(.uxt-audit-story-text,.uxt-audit-sign,.uxt-audit-scorecard,.uxt-audit-layer,.uxt-audit-stack-art,.uxt-audit-core-grid,.uxt-audit-offer,.uxt-audit-stages,.uxt-audit-stage,.uxt-audit-numbers,.uxt-audit-why-stats,.uxt-audit-next-grid) {
+        view-timeline: --uxt-audit-view block;
+    }
+
+    .uxt-audit :is(.uxt-audit-say,.uxt-audit-draw,.uxt-audit-grow,.uxt-audit-pop,.uxt-audit-show,.uxt-audit-wipe) {
+        animation-duration: auto;
+        animation-timing-function: linear;
+        animation-fill-mode: both;
+        animation-timeline: --uxt-audit-view;
+        animation-range: cover calc(16% + var(--uxt-audit-o) * 2.5%) cover calc(28% + var(--uxt-audit-o) * 2.5%);
+    }
+
+    .uxt-audit .uxt-audit-say {
+        animation-name: uxt-audit-say;
+    }
+
+    .uxt-audit .uxt-audit-draw {
+        animation-name: uxt-audit-draw;
+    }
+
+    .uxt-audit .uxt-audit-grow {
+        animation-name: uxt-audit-grow;
+    }
+
+    .uxt-audit .uxt-audit-pop {
+        animation-name: uxt-audit-pop;
+    }
+
+    .uxt-audit .uxt-audit-show {
+        animation-name: uxt-audit-show;
+    }
+
+    .uxt-audit .uxt-audit-wipe {
+        animation-name: uxt-audit-wipe;
+    }
+
+    .uxt-audit .uxt-audit-offer .uxt-audit-ring {
+        animation: uxt-audit-ring linear both;
+        animation-timeline: --uxt-audit-view;
+        animation-range: cover 16% cover 34%;
+    }
+
+    .uxt-audit .uxt-audit-score-bar::before {
+        animation: uxt-audit-grow linear both;
+        animation-timeline: --uxt-audit-view;
+        animation-range: cover 16% cover 42%;
+    }
+
+    .uxt-audit .uxt-audit-layer-line {
+        animation: uxt-audit-grow linear both;
+        animation-timeline: --uxt-audit-view;
+        animation-range: cover 18% cover 34%;
+    }
+
+    .uxt-audit .uxt-audit-layer > .uxt-p {
+        animation: uxt-audit-say linear both;
+        animation-timeline: --uxt-audit-view;
+        animation-range: cover 28% cover 40%;
+    }
+
+    .uxt-audit .uxt-audit-sheet {
+        animation: uxt-audit-open linear both;
+        animation-timeline: --uxt-audit-view;
+        animation-range: cover 14% cover 28%;
+    }
+
+    .uxt-audit .uxt-audit-drill {
+        animation: uxt-audit-draw linear both;
+        animation-timeline: --uxt-audit-view;
+        animation-range: cover 28% cover 46%;
+    }
+
+    .uxt-audit .uxt-audit-pin {
+        animation: uxt-audit-show linear both;
+        animation-timeline: --uxt-audit-view;
+        animation-range: cover 26% cover 29%;
+    }
+
+    .uxt-audit .uxt-audit-pin.is-2 {
+        animation-range: cover 32% cover 35%;
+    }
+
+    .uxt-audit .uxt-audit-pin.is-3 {
+        animation-range: cover 38% cover 41%;
+    }
+
+    .uxt-audit .uxt-audit-pin.is-4 {
+        animation-range: cover 44% cover 47%;
+    }
+
+    .uxt-audit .uxt-audit-core-list li {
+        animation: uxt-audit-say linear both;
+        animation-timeline: --uxt-audit-view;
+        animation-range: cover 24% cover 29%;
+    }
+
+    .uxt-audit .uxt-audit-core-list li:nth-child(2) {
+        animation-range: cover 30% cover 35%;
+    }
+
+    .uxt-audit .uxt-audit-core-list li:nth-child(3) {
+        animation-range: cover 36% cover 41%;
+    }
+
+    .uxt-audit .uxt-audit-core-list li:nth-child(4) {
+        animation-range: cover 42% cover 47%;
+    }
+
+    .uxt-audit .uxt-audit-stages::before {
+        animation: uxt-audit-down linear both;
+        animation-timeline: --uxt-audit-view;
+        animation-range: cover 16% cover 74%;
+    }
+
+    .uxt-audit .uxt-audit-stage::before {
+        animation: uxt-audit-pop linear both;
+        animation-timeline: --uxt-audit-view;
+        animation-range: cover 26% cover 34%;
+    }
+
+    .uxt-audit .uxt-audit-stage-get::before {
+        animation: uxt-audit-grow linear both;
+        animation-timeline: --uxt-audit-view;
+        animation-range: cover 30% cover 48%;
+    }
+
+    .uxt-audit .uxt-audit-numbers i {
+        animation: uxt-audit-wipe linear both;
+        animation-timeline: --uxt-audit-view;
+        animation-range: cover 22% cover 34%;
+    }
+
+    .uxt-audit .uxt-audit-numbers b span {
+        animation: uxt-audit-say linear both;
+        animation-timeline: --uxt-audit-view;
+        animation-range: cover 32% cover 42%;
+    }
+
+    .uxt-audit .uxt-audit-why-stats li::before {
+        animation: uxt-audit-down linear both;
+        animation-timeline: --uxt-audit-view;
+        animation-range: cover 18% cover 38%;
+    }
+
+    .uxt-audit .uxt-audit-branch {
+        animation: uxt-audit-wipe linear both;
+        animation-timeline: --uxt-audit-view;
+        animation-range: cover 22% cover 46%;
+    }
+
+    .uxt-audit .uxt-audit-next-list li {
+        animation: uxt-audit-say linear both;
+        animation-timeline: view();
+        animation-range: cover 12% cover 32%;
+    }
+}
+
+@media (max-width: 1024px) {
+    .uxt-audit .uxt-audit-core-list li {
+        animation-timeline: view();
+        animation-range: cover 10% cover 26%;
+    }
+
+    .uxt-audit .uxt-audit-core-list li:nth-child(n) {
+        animation-range: cover 10% cover 26%;
+    }
+}
+
+@media (max-width: 767px) {
+    .uxt-audit .uxt-audit-viewer::before {
+        display: none;
+    }
+
+    .uxt-audit .uxt-audit-pick:checked + .uxt-audit-tab {
+        background: #ffffff;
+    }
+
+    .uxt-audit .uxt-audit-count {
+        left: 16px;
+    }
+
+    .uxt-audit .uxt-audit-stages {
+        background: none;
+    }
+
+    .uxt-audit .uxt-audit-shop-flag .uxt-audit-swap {
+        max-width: 100%;
+    }
+
+    .uxt-audit .uxt-audit-case:has(li) .uxt-audit-case-app > svg {
+        opacity: 1;
+    }
+}
+
 @media (prefers-reduced-motion: reduce) {
-    .uxt-audit .uxt-audit-check-box,
-    .uxt-audit .uxt-audit-product i,
-    .uxt-audit .uxt-audit-tab,
-    .uxt-audit .uxt-audit-doc {
-        transition: none;
+    .uxt-audit *,
+    .uxt-audit *::before,
+    .uxt-audit *::after {
+        animation: none !important;
+        transition: none !important;
     }
 }
 

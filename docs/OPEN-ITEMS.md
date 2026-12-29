@@ -32,6 +32,7 @@ Things that are placeholders, pending a decision, or waiting for a file. Remove 
 |---|---|
 | Three sections have an "option B" right below them: When to audit (quote cards or self-check), How we find it (table or glass stack), What you get (cards or sample report) | The team picks one of each pair. Then delete the other partial, its include and its CSS, and remove ", option B" from the eyebrow |
 | Four Halden watch photos in `assets/images/ux-audit/`, exported from the UX Audit card in Figma (2264:5119) | Upload to `/wp-content/uploads/2026/12/` with the same file names. Until then the shop scene shows no photos on WordPress |
+| Motion on this page goes past LLM.md 13.12 on purpose, as asked: drawings run up to 1.8 seconds or follow the scroll, and SVG lines and clip paths animate as well as transform and opacity | Decide if this becomes the rule for other pages |
 | Stage timing (kickoff before day 1, review days 1 to 2, trace and rank days 2 to 3, walkthrough after) is a proposal inside the approved "about 3 days" | Confirm with Chintan |
 | FAQ answer for clients without analytics, and what we ask the client for (goal, view access to analytics, a test account, an hour for the walkthrough) | Confirm with Chintan |
 | Alfred Holdings quote, photo and case panel on this page (its screens are drawn, and labeled so) | Confirm with Chintan |

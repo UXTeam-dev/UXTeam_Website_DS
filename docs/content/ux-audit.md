@@ -36,6 +36,17 @@ Option B sections are there to compare. Only one of each pair goes live.
 
 The five deliverables use the names on the What we do card: UX and Conversion Audit report, Key friction point analysis, Actionable recommendations, Prioritized improvement roadmap, Stakeholder walkthrough and discussion.
 
+## Motion
+
+Rule for this page: motion shows what an audit does (scan, trace, rank, fix). Cards never lift or shift. Everything plays once, nothing loops, and hover extras never hold information that is missing without them.
+
+| When | What |
+|---|---|
+| Load | Scan, score, trace line, notes |
+| Scroll | Drawings, bars, glass stack and drill, stage line, branch |
+| Hover | Replays a drawing, or singles out the matching part |
+| Tick or tab | The product lights up from the corner; the report page plays in |
+
 ## Facts used
 
 ~3 days after analytics access, fixed fee quoted after one call, 450+ projects, 8+ years, mutual NDA, VORO 4.0% to 5.4% and 21% to 30.7% (4-week A/B test), AgentSelect +20 to 30%, Alfred Holdings quote. All from the brand guide and knowledge file. Everything about Halden (score 62, areas, funnel, shipping price) is invented and labeled as an example on the page.

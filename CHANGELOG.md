@@ -2,6 +2,14 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.1.16 · 29 Dec 2026
+
+UX Audit page: motion and micro interactions, CSS only (the "Motion" block at the end of PART AD).
+- On load: the shop is scanned once, the score counts to 62, and the shipping line is traced to its note. Nothing loops.
+- On scroll: drawings play as they come into view. The glass sheets open and the drill goes down through them, scores fill, the stage line follows the reader, and the closing line splits in three.
+- On hover: hero notes point at their evidence and the shipping line shows its fix, the backlog sorts itself, self-check rows outline their part of the product, scorecard and table rows step forward, layers and case steps single out their part of the drawing, and the report's white pill slides to the tab picked. No card lifts or shifts.
+- Browsers without view timelines, and visitors who ask for reduced motion, see the finished page.
+
 ## 2.1.15 · 29 Dec 2026
 
 UX Audit page redone after review. The first version followed the B2B SaaS page section by section. This one keeps its graphic style (threads, glass, dark bands) and mixes in other section designs.
