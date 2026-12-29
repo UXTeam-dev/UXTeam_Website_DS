@@ -784,7 +784,6 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 | `uxt-h3-sm` | anywhere | pages/careers.html, pages/homepage.html, pages/ux-audit.html +13 |
 | `uxt-heading` | anywhere | global/footer-global.html, global/site-footer-new.html, pages/homepage.html +14 |
 | `uxt-label` | anywhere | global/footer-global.html, global/site-footer-new.html, pages/careers.html +5 |
-| `uxt-logo-item` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/hero.html +1 |
 | `uxt-logos` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/hero.html +1 |
 | `uxt-logos-title` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/hero.html +1 |
 | `uxt-p` | anywhere | global/site-footer-new.html, pages/careers.html, pages/homepage.html +28 |

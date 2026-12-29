@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.1.21 · 29 Dec 2026
+
+- UX Audit page: the client logo strip is back to its approved look, with white boxes and original colors.
+
 ## 2.1.20 · 29 Dec 2026
 
 UX Audit page after the fifth review.
