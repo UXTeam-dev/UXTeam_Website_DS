@@ -1,31 +1,38 @@
 <!--
-  GRAPHIC: UX audit hero scene. A sample B2B sign-up page under review:
-  a score and three findings pinned to it. Drawn in HTML, no client data.
-  Motion: one scan on load, then the score and the notes. Hover a note to see what it points at.
+  GRAPHIC: UX audit hero scene. A sample B2B product (invoice approvals) under review: one number that
+  matters and the three findings behind it, each pinned to the part of the screen it is about.
+  Drawn in HTML. Product, names and all data are invented.
+  Motion: one scan on load, then the number and the findings. Hover a finding to single out its part;
+  finding 2 then shows what each "Pending" really means.
   Scope: PART AD (.uxt-audit). At 1024 and below the notes sit in a grid under the window.
 -->
-<div class="uxt-audit-scene" role="img" aria-label="Illustration: a software sign-up page under review. The audit score is 62 out of 100, needs work. Three findings are pinned to it: unclear headline, twelve fields before the trial, and no price in sight.">
-  <div class="uxt-audit-window">
-    <div class="uxt-audit-window-bar"><span></span><span></span><span></span><i></i></div>
-    <div class="uxt-audit-window-nav"><b class="uxt-audit-brand">Your product</b><span>Product</span><span>Customers</span><span>Docs</span><span class="uxt-audit-gap"><b class="uxt-audit-pin uxt-audit-spot">3</b></span><em>Sign in</em></div>
-    <div class="uxt-audit-window-body">
+<div class="uxt-audit-scene" role="img" aria-label="Illustration: a sample invoice approval product under review. Approval takes 6.4 days, and only 11 minutes of it is work. Three findings explain why: nine overdue invoices are not in view, Pending means three different things, and the main button serves the wrong job.">
+  <div class="uxt-audit-app">
+    <div class="uxt-audit-app-bar"><span></span><span></span><span></span><i>app.yourproduct.com/invoices</i><em>Sample</em></div>
+    <div class="uxt-audit-app-side">
+      <p class="uxt-audit-app-logo"><i></i>Your product</p>
+      <ul><li><!-- @icon house size="18" -->Home</li><li class="is-on"><!-- @icon receipt size="18" -->Invoices<b>214</b></li><li><!-- @icon check-square size="18" -->Approvals<b>38</b></li><li><!-- @icon storefront size="18" -->Vendors</li><li><!-- @icon bank size="18" -->Payments</li><li><!-- @icon chart-bar size="18" -->Reports</li></ul>
+    </div>
+    <div class="uxt-audit-app-main">
+      <div class="uxt-audit-app-head"><p>Invoices</p><span><!-- @icon magnifying-glass size="16" -->Search</span><strong><b class="uxt-audit-pin uxt-audit-spot">3</b><!-- @icon plus size="16" -->New invoice</strong></div>
+      <div class="uxt-audit-app-kpis">
+        <p><span>To approve</span><b>38</b></p><p><span>Due this week</span><b>12</b></p><p class="is-hot"><b class="uxt-audit-pin uxt-audit-spot">1</b><span>Overdue</span><b>9</b></p><p><span>Ready to pay</span><b>$184,200</b></p>
+      </div>
       <div>
-        <p class="uxt-audit-window-title"><b class="uxt-audit-pin uxt-audit-spot">1</b>The connected operations layer for modern teams</p>
-        <span class="uxt-audit-line"></span><span class="uxt-audit-line"></span><span class="uxt-audit-line is-short"></span>
-        <div class="uxt-audit-window-chart"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <p class="uxt-audit-app-row is-head"><span>Vendor</span><span>Invoice</span><span>Amount</span><span class="is-sort">Added &darr;</span><span>Due</span><span>Approver</span><span>Status<b class="uxt-audit-pin uxt-audit-spot">2</b></span></p>
+          <p class="uxt-audit-app-row"><b>Norwell Freight</b><span>INV-2291</span><span>$12,480</span><span>Dec 28</span><span>Jan 27</span><span>M. Okafor</span><span class="uxt-audit-app-state"><i>Pending</i><em>Waiting on M. Okafor</em></span></p>
+          <p class="uxt-audit-app-row"><b>Alder Packaging</b><span>INV-2290</span><span>$3,150</span><span>Dec 28</span><span>Jan 12</span><span>D. Reyes</span><span class="uxt-audit-app-state"><i>Pending</i><em>Missing PO number</em></span></p>
+          <p class="uxt-audit-app-row"><b>Kestrel Cloud</b><span>INV-2288</span><span>$8,900</span><span>Dec 27</span><span>Jan 26</span><span>D. Reyes</span><span class="uxt-audit-app-state is-ok">Approved</span></p>
+          <p class="uxt-audit-app-row"><b>Brightline Tools</b><span>INV-2285</span><span>$21,640</span><span>Dec 26</span><span>Jan 10</span><span>M. Okafor</span><span class="uxt-audit-app-state"><i>Pending</i><em>Scheduled, Jan 10</em></span></p>
+          <p class="uxt-audit-app-row"><b>Harbor Staffing</b><span>INV-2281</span><span>$46,300</span><span>Dec 24</span><span>Jan 23</span><span>L. Chen</span><span class="uxt-audit-app-state"><i>Pending</i><em>Waiting on L. Chen</em></span></p>
       </div>
-      <div class="uxt-audit-window-form">
-        <p class="uxt-audit-window-label">Start your trial <span>Step 1 of 3</span></p>
-        <div class="uxt-audit-fields"><b class="uxt-audit-pin uxt-audit-spot">2</b><span>First name</span><span>Last name</span><span>Work email</span><span>Phone</span><span>Company</span><span>Company size</span><span>Job title</span><span>Country</span></div>
-        <p class="uxt-audit-window-cta">Continue</p>
-      </div>
+      <p class="uxt-audit-app-pages"><span>1 to 5 of 214</span><span>Page 1 of 43</span></p>
     </div>
   </div>
-  <div class="uxt-audit-note uxt-audit-note-score">
-    <svg class="uxt-audit-ring" width="64" height="64" viewBox="0 0 64 64" fill="none"><circle cx="32" cy="32" r="27" stroke="#FFFFFF" stroke-opacity=".25" stroke-width="6"/><circle class="uxt-audit-arc" cx="32" cy="32" r="27" stroke="#FEDFBA" stroke-width="6" stroke-linecap="round" stroke-dasharray="105.2 169.6" transform="rotate(-90 32 32)"/></svg><i class="uxt-audit-count"></i>
-    <p><span class="uxt-audit-note-label">UX audit score</span><span class="uxt-audit-note-title">Needs work</span></p>
+  <div class="uxt-audit-note is-0"><p><span class="uxt-audit-note-label">The number to move</span><b>6.4 days</b><span class="uxt-audit-note-text">to approve an invoice. Only 11&nbsp;minutes of it is&nbsp;work.</span></p></div>
+  <div class="uxt-audit-notes">
+  <div class="uxt-audit-note is-1"><b class="uxt-audit-pin">1</b><p><span class="uxt-audit-note-label">Costs late fees</span><span class="uxt-audit-note-title">9 overdue, none in&nbsp;view</span><span class="uxt-audit-note-text">The list sorts by date added, so late invoices sit pages&nbsp;away.</span></p></div>
+  <div class="uxt-audit-note is-2"><b class="uxt-audit-pin">2</b><p><span class="uxt-audit-note-label">Costs support time</span><span class="uxt-audit-note-title">&ldquo;Pending&rdquo; means three&nbsp;things</span><span class="uxt-audit-note-text">Waiting, missing a PO, or already scheduled. So people ask&nbsp;support.</span></p></div>
+  <div class="uxt-audit-note is-3"><b class="uxt-audit-pin">3</b><p><span class="uxt-audit-note-label">Costs days</span><span class="uxt-audit-note-title">The main button serves the wrong&nbsp;job</span><span class="uxt-audit-note-text">Most people come here to approve. The screen asks them to&nbsp;create.</span></p></div>
   </div>
-  <div class="uxt-audit-note uxt-audit-note-headline"><b class="uxt-audit-pin">1</b><p><span class="uxt-audit-note-label">First impression</span><span class="uxt-audit-note-title">The headline doesn't say what it does</span></p></div>
-  <div class="uxt-audit-note uxt-audit-note-form"><b class="uxt-audit-pin">2</b><p><span class="uxt-audit-note-label">Fix first</span><span class="uxt-audit-note-title">12 fields before the&nbsp;trial starts</span></p></div>
-  <div class="uxt-audit-note uxt-audit-note-price"><b class="uxt-audit-pin">3</b><p><span class="uxt-audit-note-label">Trust</span><span class="uxt-audit-note-title">No price in sight</span></p></div>
 </div>

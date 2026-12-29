@@ -16,13 +16,13 @@ Page: `src/pages/ux-audit.html`. Styles: PART AD (`src/css/parts/part-ad-audit.c
 
 | # | Section | Question it answers | Design source |
 |---|---|---|---|
-| 1 | Hero with a sample sign-up page and four pinned notes, logo strip | What is this? | Version 1 of this page |
-| 2 | What a UX audit is | What is it, and when do I need it? | Artkai: statement beside short text |
+| 1 | Hero with a sample invoice approval product, one key number and three findings, logo strip | What is this? | New: a finding explains the number, not just the screen |
+| 2 | What a UX audit is | What is it, and when do I need it? | Artkai: statement beside short text, then a band with both audit times and the fixed fee |
 | 3 | When to audit | Is this me? | New, quote cards |
-| 4 | When to audit, option B | Is this me, and where would you look? | Self-check: each sign is wired to its answer |
-| 5 | What we look at | What do you check? | Version 1 of this page |
+| 4 | When to audit, option B | Is this me, and where would you look? | Self-check: each sign is wired to its answer; the result bar stays in view |
+| 5 | What we look at | What do you check? | New: a finding explains the number, not just the screen |
 | 6 | How we find it | What makes yours different? | Finance page: dark table |
-| 7 | How we find it, option B | Same | New: four layers side by side, one open at a time |
+| 7 | How we find it, option B | Same | New: four layers side by side, hover or click opens one |
 | 8 | What you get | What do I get? | SaaS offer cards and glass drawings |
 | 9 | What you get, option B | Same | Eleken and Baymard: see the report first |
 | 10 | What we need from you | What do I have to prepare? | New: each source adds a layer to the same screen and a line to the finding |
@@ -31,7 +31,7 @@ Page: `src/pages/ux-audit.html`. Styles: PART AD (`src/css/parts/part-ad-audit.c
 | 13 | Audexa card | I run a store. Is there something faster? | A small card in Audexa's own colors, so it reads as a separate product |
 | 14 | Client work: VORO, Profit First, Qwary | Does it work? | The B2B SaaS page, same cases and design |
 | 15 | Why UXTeam | Why you? | About page stats, soft glow |
-| 16 | After the audit | Am I locked in? | Version 1 of this page |
+| 16 | After the audit | Am I locked in? | New: a finding explains the number, not just the screen |
 | 17 | FAQ | What's left? | Developers' FAQ |
 
 Header, Let's talk and footer: the new ones from the B2B SaaS page (`src/global/site-header-new.html`, `site-footer-new.html`, PART X).
@@ -61,7 +61,7 @@ Cards never lift or shift. Only the logo strip and the Audexa player loop; the p
 - Fixed fee quoted after one call, 450+ projects, 8+ years, mutual NDA: brand guide and knowledge file.
 - Audexa: description, prices and screen from audexa.co, read on 29 Dec 2026.
 - Client work repeats the B2B SaaS page, including numbers that still need a yes from the client (see `docs/OPEN-ITEMS.md`).
-- The hero page, the sample report, the sample finding and all drawings are illustrative.
+- The hero product and its numbers, the sample report, the sample finding and all drawings are illustrative.
 
 ## References
 

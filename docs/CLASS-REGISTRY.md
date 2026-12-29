@@ -555,10 +555,11 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 
 | Class | Works | Used in |
 |---|---|---|
-| `is-1` | inside `.uxt-audit` | partials/sections/audit-layers-b.html, partials/sections/audit-needs.html |
-| `is-2` | inside `.uxt-audit` | partials/sections/audit-layers-b.html, partials/sections/audit-needs.html |
+| `is-0` | inside `.uxt-audit` | partials/graphics/audit-hero-scene.html |
+| `is-1` | inside `.uxt-audit` | partials/graphics/audit-hero-scene.html, partials/sections/audit-layers-b.html, partials/sections/audit-needs.html |
+| `is-2` | inside `.uxt-audit` | partials/graphics/audit-hero-scene.html, partials/sections/audit-layers-b.html, partials/sections/audit-needs.html |
 | `is-22` | inside `.uxt-audit` | partials/sections/audit-report.html |
-| `is-3` | inside `.uxt-audit` | partials/sections/audit-layers-b.html, partials/sections/audit-needs.html |
+| `is-3` | inside `.uxt-audit` | partials/graphics/audit-hero-scene.html, partials/sections/audit-layers-b.html, partials/sections/audit-needs.html |
 | `is-31` | inside `.uxt-audit` | partials/sections/audit-report.html |
 | `is-4` | inside `.uxt-audit` | partials/sections/audit-layers-b.html, partials/sections/audit-needs.html |
 | `is-7` | inside `.uxt-audit` | partials/sections/audit-report.html |
@@ -567,6 +568,8 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 | `is-drop` | inside `.uxt-audit` | partials/sections/audit-needs.html, partials/sections/audit-report.html |
 | `is-end` | inside `.uxt-audit` | partials/sections/audit-needs.html |
 | `is-error` | inside `.uxt-audit` | partials/sections/audit-areas.html |
+| `is-head` | inside `.uxt-audit` | partials/graphics/audit-hero-scene.html |
+| `is-hot` | inside `.uxt-audit` | partials/graphics/audit-hero-scene.html |
 | `is-locked` | inside `.uxt-audit` | partials/sections/audit-needs.html |
 | `is-navy` | inside `.uxt-audit` | partials/sections/audit-parts.html |
 | `is-o0` | inside `.uxt-audit` | partials/sections/audit-parts.html |
@@ -576,23 +579,33 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 | `is-o4` | inside `.uxt-audit` | partials/sections/audit-parts.html, partials/sections/audit-signs.html |
 | `is-o5` | inside `.uxt-audit` | partials/sections/audit-parts.html, partials/sections/audit-signs.html |
 | `is-o6` | inside `.uxt-audit` | partials/sections/audit-parts.html |
+| `is-ok` | inside `.uxt-audit` | partials/graphics/audit-hero-scene.html |
+| `is-on` | inside `.uxt-audit` | partials/graphics/audit-hero-scene.html |
 | `is-peach` | inside `.uxt-audit` | partials/sections/audit-parts.html |
-| `is-short` | inside `.uxt-audit` | partials/graphics/audit-hero-scene.html, partials/sections/audit-areas.html |
+| `is-short` | inside `.uxt-audit` | partials/sections/audit-areas.html |
+| `is-sort` | inside `.uxt-audit` | partials/graphics/audit-hero-scene.html |
 | `uxt-accent` | anywhere | global/footer-global.html, global/site-footer-new.html, pages/careers.html +19 |
 | `uxt-audit` | anywhere | pages/ux-audit.html |
 | `uxt-audit-accent-sm` | inside `.uxt-audit` | pages/ux-audit.html |
-| `uxt-audit-arc` | inside `.uxt-audit` | partials/graphics/audit-hero-scene.html |
+| `uxt-audit-app` | inside `.uxt-audit` | partials/graphics/audit-hero-scene.html |
+| `uxt-audit-app-bar` | inside `.uxt-audit` | partials/graphics/audit-hero-scene.html |
+| `uxt-audit-app-head` | anywhere | partials/graphics/audit-hero-scene.html |
+| `uxt-audit-app-kpis` | anywhere | partials/graphics/audit-hero-scene.html |
+| `uxt-audit-app-logo` | inside `.uxt-audit` | partials/graphics/audit-hero-scene.html |
+| `uxt-audit-app-main` | inside `.uxt-audit` | partials/graphics/audit-hero-scene.html |
+| `uxt-audit-app-pages` | anywhere | partials/graphics/audit-hero-scene.html |
+| `uxt-audit-app-row` | anywhere | partials/graphics/audit-hero-scene.html |
+| `uxt-audit-app-side` | inside `.uxt-audit` | partials/graphics/audit-hero-scene.html |
+| `uxt-audit-app-state` | inside `.uxt-audit` | partials/graphics/audit-hero-scene.html |
 | `uxt-audit-area` | inside `.uxt-audit` | partials/sections/audit-areas.html |
 | `uxt-audit-areas` | inside `.uxt-audit` | partials/sections/audit-areas.html |
 | `uxt-audit-areas-grid` | inside `.uxt-audit` | partials/sections/audit-areas.html |
-| `uxt-audit-aside` | inside `.uxt-audit` | pages/ux-audit.html |
 | `uxt-audit-audexa` | inside `.uxt-audit` | partials/sections/audit-audexa.html |
 | `uxt-audit-audexa-actions` | inside `.uxt-audit` | partials/sections/audit-audexa.html |
 | `uxt-audit-audexa-card` | inside `.uxt-audit` | partials/sections/audit-audexa.html |
 | `uxt-audit-audexa-list` | inside `.uxt-audit` | partials/sections/audit-audexa.html |
 | `uxt-audit-audexa-logo` | inside `.uxt-audit` | partials/sections/audit-audexa.html |
 | `uxt-audit-audexa-text` | inside `.uxt-audit` | partials/sections/audit-audexa.html |
-| `uxt-audit-brand` | inside `.uxt-audit` | partials/graphics/audit-hero-scene.html |
 | `uxt-audit-case` | inside `.uxt-audit` | pages/ux-audit.html |
 | `uxt-audit-case-client` | inside `.uxt-audit` | pages/ux-audit.html |
 | `uxt-audit-case-media` | inside `.uxt-audit` | pages/ux-audit.html |
@@ -612,7 +625,6 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 | `uxt-audit-close` | inside `.uxt-audit` | partials/sections/audit-layers.html |
 | `uxt-audit-compare` | inside `.uxt-audit` | pages/ux-audit.html |
 | `uxt-audit-core` | inside `.uxt-audit` | partials/sections/audit-layers-b.html |
-| `uxt-audit-count` | inside `.uxt-audit` | partials/graphics/audit-hero-scene.html |
 | `uxt-audit-doc` | inside `.uxt-audit` | partials/sections/audit-report.html |
 | `uxt-audit-doc-agreed` | inside `.uxt-audit` | partials/sections/audit-report.html |
 | `uxt-audit-doc-board` | inside `.uxt-audit` | partials/sections/audit-report.html |
@@ -627,8 +639,8 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 | `uxt-audit-doc-score` | inside `.uxt-audit` | partials/sections/audit-report.html |
 | `uxt-audit-doc-top` | inside `.uxt-audit` | partials/sections/audit-report.html |
 | `uxt-audit-dot` | inside `.uxt-audit` | partials/sections/audit-report.html |
+| `uxt-audit-dots` | inside `.uxt-audit` | partials/sections/audit-signs-b.html |
 | `uxt-audit-draw` | inside `.uxt-audit-offer` | partials/sections/audit-parts.html, partials/sections/audit-signs.html |
-| `uxt-audit-fields` | inside `.uxt-audit` | partials/graphics/audit-hero-scene.html |
 | `uxt-audit-finding` | inside `.uxt-audit` | partials/sections/audit-needs.html |
 | `uxt-audit-finding-foot` | inside `.uxt-audit` | partials/sections/audit-needs.html |
 | `uxt-audit-finding-text` | inside `.uxt-audit` | partials/sections/audit-needs.html |
@@ -638,7 +650,6 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 | `uxt-audit-fit-2` | inside `.uxt-audit` | partials/sections/audit-needs.html |
 | `uxt-audit-fit-3` | inside `.uxt-audit` | partials/sections/audit-needs.html |
 | `uxt-audit-fit-4` | inside `.uxt-audit` | partials/sections/audit-needs.html |
-| `uxt-audit-gap` | inside `.uxt-audit` | partials/graphics/audit-hero-scene.html |
 | `uxt-audit-give` | inside `.uxt-audit` | partials/sections/audit-needs.html |
 | `uxt-audit-gives` | inside `.uxt-audit` | partials/sections/audit-needs.html |
 | `uxt-audit-grow` | inside `.uxt-audit` | partials/sections/audit-parts.html, partials/sections/audit-signs.html |
@@ -661,7 +672,6 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 | `uxt-audit-layer-line` | inside `.uxt-audit` | partials/sections/audit-layers.html |
 | `uxt-audit-layers` | inside `.uxt-audit` | partials/sections/audit-layers.html |
 | `uxt-audit-lead` | inside `.uxt-audit` | partials/sections/audit-signs-b.html |
-| `uxt-audit-line` | inside `.uxt-audit` | partials/graphics/audit-hero-scene.html |
 | `uxt-audit-link` | inside `.uxt-audit` | partials/sections/audit-signs-b.html |
 | `uxt-audit-mini` | inside `.uxt-audit` | partials/sections/audit-signs.html |
 | `uxt-audit-navy` | inside `.uxt-audit` | pages/ux-audit.html |
@@ -671,12 +681,10 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 | `uxt-audit-next-list` | inside `.uxt-audit` | pages/ux-audit.html |
 | `uxt-audit-next-text` | inside `.uxt-audit` | pages/ux-audit.html |
 | `uxt-audit-note` | inside `.uxt-audit` | partials/graphics/audit-hero-scene.html |
-| `uxt-audit-note-form` | inside `.uxt-audit` | partials/graphics/audit-hero-scene.html |
-| `uxt-audit-note-headline` | inside `.uxt-audit` | partials/graphics/audit-hero-scene.html |
 | `uxt-audit-note-label` | inside `.uxt-audit` | partials/graphics/audit-hero-scene.html |
-| `uxt-audit-note-price` | inside `.uxt-audit` | partials/graphics/audit-hero-scene.html |
-| `uxt-audit-note-score` | inside `.uxt-audit` | partials/graphics/audit-hero-scene.html |
+| `uxt-audit-note-text` | inside `.uxt-audit` | partials/graphics/audit-hero-scene.html |
 | `uxt-audit-note-title` | inside `.uxt-audit` | partials/graphics/audit-hero-scene.html |
+| `uxt-audit-notes` | inside `.uxt-audit` | partials/graphics/audit-hero-scene.html |
 | `uxt-audit-offer` | anywhere | partials/sections/audit-parts.html |
 | `uxt-audit-offer-text` | inside `.uxt-audit` | partials/sections/audit-parts.html |
 | `uxt-audit-offer-wide` | inside `.uxt-audit` | partials/sections/audit-parts.html |
@@ -699,7 +707,7 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 | `uxt-audit-ready` | inside `.uxt-audit` | pages/ux-audit.html |
 | `uxt-audit-ready-light` | inside `.uxt-audit` | pages/ux-audit.html |
 | `uxt-audit-report` | inside `.uxt-audit` | partials/sections/audit-report.html |
-| `uxt-audit-ring` | inside `.uxt-audit` | partials/graphics/audit-hero-scene.html, partials/sections/audit-parts.html, partials/sections/audit-report.html |
+| `uxt-audit-ring` | inside `.uxt-audit` | partials/sections/audit-parts.html, partials/sections/audit-report.html |
 | `uxt-audit-row` | inside `.uxt-audit` | partials/sections/audit-signs.html |
 | `uxt-audit-runs` | inside `.uxt-audit` | partials/sections/audit-timeline.html |
 | `uxt-audit-runs-facts` | inside `.uxt-audit` | partials/sections/audit-timeline.html |
@@ -749,13 +757,14 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 | `uxt-audit-stamp` | inside `.uxt-audit` | partials/sections/audit-needs.html, partials/sections/audit-report.html |
 | `uxt-audit-story` | inside `.uxt-audit` | pages/ux-audit.html |
 | `uxt-audit-story-grid` | inside `.uxt-audit` | pages/ux-audit.html |
-| `uxt-audit-story-text` | inside `.uxt-audit` | pages/ux-audit.html |
 | `uxt-audit-swap` | inside `.uxt-audit` | partials/sections/audit-signs.html |
 | `uxt-audit-switch` | inside `.uxt-audit` | partials/sections/audit-needs.html |
 | `uxt-audit-tab` | inside `.uxt-audit` | partials/sections/audit-report.html |
 | `uxt-audit-table` | inside `.uxt-audit` | pages/ux-audit.html |
 | `uxt-audit-tag` | inside `.uxt-audit` | partials/sections/audit-areas.html, partials/sections/audit-needs.html, partials/sections/audit-signs.html |
 | `uxt-audit-tally` | inside `.uxt-audit` | partials/sections/audit-signs-b.html |
+| `uxt-audit-term` | inside `.uxt-audit` | pages/ux-audit.html |
+| `uxt-audit-terms` | inside `.uxt-audit` | pages/ux-audit.html |
 | `uxt-audit-tiles` | inside `.uxt-audit` | partials/sections/audit-parts.html |
 | `uxt-audit-up` | inside `.uxt-audit` | pages/ux-audit.html |
 | `uxt-audit-verdict-text` | inside `.uxt-audit` | partials/sections/audit-signs-b.html |
@@ -767,15 +776,6 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 | `uxt-audit-why-list` | inside `.uxt-audit` | pages/ux-audit.html |
 | `uxt-audit-why-stats` | inside `.uxt-audit` | pages/ux-audit.html |
 | `uxt-audit-why-top` | inside `.uxt-audit` | pages/ux-audit.html |
-| `uxt-audit-window` | anywhere | partials/graphics/audit-hero-scene.html |
-| `uxt-audit-window-bar` | inside `.uxt-audit` | partials/graphics/audit-hero-scene.html |
-| `uxt-audit-window-body` | inside `.uxt-audit` | partials/graphics/audit-hero-scene.html |
-| `uxt-audit-window-chart` | anywhere | partials/graphics/audit-hero-scene.html |
-| `uxt-audit-window-cta` | inside `.uxt-audit` | partials/graphics/audit-hero-scene.html |
-| `uxt-audit-window-form` | anywhere | partials/graphics/audit-hero-scene.html |
-| `uxt-audit-window-label` | inside `.uxt-audit` | partials/graphics/audit-hero-scene.html |
-| `uxt-audit-window-nav` | inside `.uxt-audit` | partials/graphics/audit-hero-scene.html |
-| `uxt-audit-window-title` | anywhere | partials/graphics/audit-hero-scene.html |
 | `uxt-audit-wipe` | inside `.uxt-audit` | partials/sections/audit-parts.html |
 | `uxt-button` | anywhere | global/footer-global.html, global/site-footer-new.html, pages/homepage.html +13 |
 | `uxt-h1` | anywhere | pages/careers.html, pages/homepage.html, pages/ux-audit.html +3 |
@@ -787,7 +787,6 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 | `uxt-logos` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/hero.html +1 |
 | `uxt-logos-title` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/hero.html +1 |
 | `uxt-p` | anywhere | global/site-footer-new.html, pages/careers.html, pages/homepage.html +28 |
-| `uxt-p-lg` | anywhere | pages/careers.html, pages/homepage.html, pages/ux-audit.html +3 |
 | `uxt-p-xs` | anywhere | global/site-footer-new.html, pages/ux-audit.html, pages/what-we-do.html +11 |
 | `uxt-section` | anywhere | global/footer-global.html, pages/careers.html, pages/homepage.html +25 |
 | `uxt-subheading` | anywhere | global/footer-global.html, global/site-footer-new.html, pages/careers.html +20 |

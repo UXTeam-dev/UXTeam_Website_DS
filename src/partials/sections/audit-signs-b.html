@@ -1,6 +1,8 @@
 <!--
   SECTION: When to audit, option B. A self-check: each sign is wired to the place the audit would
   look first, so a tick lights its own answer. Checkboxes and CSS only, no script; nothing is stored.
+  The result bar sticks to the bottom of the screen while the list is in view, so a tick always shows its
+  effect. It needs parents without overflow: hidden (check this in Salient).
   An alternative to audit-signs.html. Both are on the page until the team picks one; then delete
   the other and drop "option B" from the subheading. Scope: PART AD (.uxt-audit).
 -->
@@ -42,7 +44,8 @@
     </ul>
     <div class="uxt-audit-check-sum">
       <p class="uxt-audit-tally"><span>of 6</span></p>
-      <div class="uxt-audit-verdict-text"><p class="uxt-audit-when-0"><b>Start with the first one</b>Each tick is a place worth checking.</p><p class="uxt-audit-when-1"><b>One is worth a conversation</b>It may be a quick fix. We'll tell you if it&nbsp;is.</p><p class="uxt-audit-when-2"><b>Two or more is a pattern</b>Find the cause before you pay for a&nbsp;redesign.</p></div>
+      <p class="uxt-audit-dots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></p>
+      <div class="uxt-audit-verdict-text" aria-live="polite"><p class="uxt-audit-when-0"><b>Start with the first one</b>Each tick is a place worth checking.</p><p class="uxt-audit-when-1"><b>One is worth a conversation</b>It may be a quick fix. We'll tell you if it&nbsp;is.</p><p class="uxt-audit-when-2"><b>Two or more is a pattern</b>Find the cause before you pay for a&nbsp;redesign.</p></div>
       <!-- @include partials/elements/button.html type="primary" mod="uxt-button-dark" label="Start with an Audit" -->
     </div>
   </div>

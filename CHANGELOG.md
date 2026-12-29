@@ -2,6 +2,16 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.1.22 · 29 Dec 2026
+
+UX Audit page after the sixth review.
+- Hero graphic: a detailed sample B2B product (invoice approvals) with one key number and three findings that explain it. Hover a finding to single out its part of the screen.
+- New site header: no line under the navigation bar (PART X, so every page with this header).
+- What a UX audit is: shorter title and copy, with both audit times and the fixed fee as a large band.
+- When to audit, option B: the result bar stays in view while the list is on screen.
+- What we look at: the title and intro no longer suggest the six areas are a full list.
+- How we find it, option B: with a mouse, hover opens a layer. Click, tap and keys still work.
+
 ## 2.1.21 · 29 Dec 2026
 
 - UX Audit page: the client logo strip is back to its approved look, with white boxes and original colors.

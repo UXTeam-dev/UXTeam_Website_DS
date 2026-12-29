@@ -1,9 +1,21 @@
 <!--
-  Script for the UX Audit page: numbers with the class uxt-audit-up count up once, when they come into
+  Script for the UX Audit page.
+  1. How we find it, option B: with a mouse, resting on a layer opens it, and it stays open.
+     Click, tap and arrow keys work without the script.
+  2. Numbers with the class uxt-audit-up count up once, when they come into
   view. Put it once, at the end of the page, inside the page wrapper. The final numbers are in the HTML,
   so without the script, or with reduced motion, they simply show.
 -->
 <script>
+(function () {
+  if (!window.matchMedia('(hover: hover)').matches) return;
+  [].slice.call(document.querySelectorAll('.uxt-audit .uxt-audit-lane')).forEach(function (lane) {
+    var pick = lane.querySelector('.uxt-audit-pick'), wait;
+    lane.addEventListener('mouseenter', function () { wait = setTimeout(function () { pick.checked = true; }, 120); });
+    lane.addEventListener('mouseleave', function () { clearTimeout(wait); });
+  });
+})();
+
 (function () {
   var items = [].slice.call(document.querySelectorAll('.uxt-audit .uxt-audit-up'));
   if (!items.length || !('IntersectionObserver' in window) || !window.requestAnimationFrame) return;
