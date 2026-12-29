@@ -2,6 +2,14 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.1 · 29 Dec 2026
+
+CX audit blueprint, changes asked for by the owner.
+- Hero is now the detail page hero (as Success Story detail, SL-12): 64px title, uxteam x AltaDX between two rules, short intro. No eyebrow and no CTA; shorter, with the fade to white kept. The missing eyebrow leaves one known error in `npm run check` (docs/OPEN-ITEMS.md).
+- Journey map: path lines show only on hover, focus or click; the boxes at the other end of each line turn light sky.
+- What we audit: three white cards with new spot illustrations (`cx-brand.svg`, `cx-channels.svg`, `cx-flows.svg`) in place of the plain columns.
+- **Handover:** updated PART W in `dist/css/uxteam-site-additions.css`.
+
 ## 2.2.0 · 29 Dec 2026
 
 New page: Digital CX audit blueprint for AltaDX clients and prospects (`src/pages/cx-audit-blueprint.html`, no Figma frame yet), converted from the AltaDX x UXTeam HTML file.
