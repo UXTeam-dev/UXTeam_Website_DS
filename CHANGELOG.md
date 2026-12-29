@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.108
+
+- Profit First (576:158): the people section is now three cards inside the page margins, like the other sections: photo, persona name and a one line description each (the shop owner, the trades owner, the service business owner). The long Wants, Gets stuck on and Needs rows and the footnote are gone; the stamp sits in the first photo's corner.
+
 ## 2.2.107
 
 - Profit First (UXTeam's working copy 576:2): the people section (576:158) now explains the personas. A header (*Three owners the app had to work for*), then a card under each photo: the shop owner, the trades owner and the service business owner, each with who they are, what they want, where they get stuck and what they need from the app, from the source doc's "Who uses it" notes and the audit. A footnote says the personas are composites and the photos are illustrative, and that coaches use the same app through the coach portal.
