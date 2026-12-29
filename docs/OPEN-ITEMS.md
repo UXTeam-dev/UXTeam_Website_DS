@@ -30,13 +30,12 @@ Things that are placeholders, pending a decision, or waiting for a file. Remove 
 
 | Item | Until then |
 |---|---|
-| Three sections have an "option B" right below them: When to audit (quote cards or self-check), How we find it (table or side by side layers), What you get (cards or sample report) | The team picks one of each pair. Then delete the other partial, its include and its CSS, and remove ", option B" from the eyebrow |
+| One section has an "option B" right below it: What you get (cards or sample report) | The team picks one. Then delete the other partial, its include and its CSS, and remove ", option B" from the eyebrow |
 | Client work images: the seven `saas-case-*` files in `assets/images/industry-b2b-saas/`, shared with the B2B SaaS page | Upload to `/wp-content/uploads/2026/12/` with the same file names (once, for both pages) |
 | Client work numbers, same as the B2B SaaS page: the Qwary results are marked "illustrative, confirm with Qwary" in Figma; VORO +9 to 4 days and all three Profit First results are not in the approved claims list | Shown as on the B2B SaaS page. Confirm or change on both pages before launch |
 | Read Case links | Point to `#`, as on the B2B SaaS page |
 | Audit timing is now 1 business week (high-level) and 2 (detailed), as the team asked. `docs/BRAND-GUIDE.md`, `LLM.md`, the knowledge file and the live site still say about 3 days | Update them too, or the site says two things |
 | The rule in What we need from you (two or more extra sources suggest a detailed audit) is a proposal | Confirm with Chintan |
-| UX Audit, When to audit option B: the result bar uses `position: sticky`, which stops working if a parent has `overflow: hidden` | Check it once the page is in Salient |
 | Tool logos in What we need from you (Google Analytics, Mixpanel, Amplitude, Hotjar, FullStory, PostHog, Zendesk, Intercom, HubSpot) show examples, not partners | Upload the nine `ux-audit-tool-*.svg` files in `assets/images/ux-audit/`, same names. Microsoft Clarity was left out because no official logo file was at hand |
 | Audexa card: presented as a separate product, "built by UXTeam" as audexa.co says. Prices ($99, free during beta) can change there | Check against audexa.co before launch. The player rebuilds the animation of the audexa.co hero, which has no video file; a real video can replace it. Upload the six `ux-audit-audexa-*` files in `assets/images/ux-audit/` to `/wp-content/uploads/2026/12/`, same names |
 | New header, Let's talk and footer: copied from the B2B SaaS branch (PART X, `src/global/site-*-new.html`, `assets/images/site-footer/`), so both pages stay the same. The headline "Let's make your product easier to adopt" is the SaaS one | On WordPress, turn off Salient's header and the footer global section on this page. Upload the two footer images |

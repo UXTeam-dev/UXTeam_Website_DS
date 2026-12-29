@@ -2,6 +2,15 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.1.30 · 29 Dec 2026
+
+- UX Audit, What a UX audit is: centered, with a new drawing of the planned path against the real one. Audit times and fee removed; the three company numbers moved here from Why UXTeam.
+- UX Audit, When to audit is now "Sound familiar?". New copy and drawings for the second, third, and fourth card. Option B removed.
+- UX Audit, What we need from you: moved above What we look at. The four cards are stacked beside the sample finding, so all of it fits one laptop screen.
+- UX Audit, What we look at: each drawing outlines a problem and the text under it is about that problem.
+- UX Audit, How we find it: option A removed. The hover version stays, with the "Know the cost" strip below.
+- UX Audit, How it runs and Audexa: much shorter. Why UXTeam: centered, with four points.
+
 ## 2.1.29 · 29 Dec 2026
 
 - UX Audit hero graphic: the sidebar is back in its place and the problem card covers the product logo.

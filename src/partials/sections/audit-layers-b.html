@@ -1,13 +1,12 @@
 <!--
-  SECTION: How we find it, option B. The four layers side by side. One is open at a time; pick another
-  and it slides open (radio buttons and CSS; with a mouse, hover opens it too, see audit-count-script.html). Each has its own drawing with sample data.
-  An alternative to audit-layers.html. Both are on the page until the team picks one; then delete
-  the other and drop "option B" from the subheading. Scope: PART AD (.uxt-audit).
-  At 1024 and below all four are open, one under the other. On phones the drawing swipes sideways.
+  SECTION: How we find it. The four layers named on the UX Audit card (What we do), side by side. One is open at a
+  time; pick another and it slides open (radio buttons and CSS; with a mouse, hover opens it too, see
+  audit-count-script.html). Each has its own drawing with sample data. A closing strip sits below.
+  Scope: PART AD (.uxt-audit). At 1024 and below all four are open, one under the other. On phones the drawing swipes sideways.
 -->
 <div class="uxt-full uxt-section uxt-audit-core">
   <div class="uxt-container">
-    <!-- @include partials/elements/heading-intro.html sub="How we find it, option B" underline="white" white="uxt-white" title="The screen is only the first&nbsp;layer" intro="Most reviews stop there. We keep going, from what people see to what it costs&nbsp;you." -->
+    <!-- @include partials/elements/heading-intro.html sub="How we find it" underline="white" white="uxt-white" title="The screen is only the first&nbsp;layer" intro="Most reviews stop there. We keep going, from what people see to what it costs&nbsp;you." -->
     <div class="uxt-audit-lanes" role="radiogroup" aria-label="The four layers of an audit">
       <div class="uxt-audit-lane is-1">
         <input class="uxt-audit-pick" type="radio" name="audit-layer" id="audit-layer-1" checked>
@@ -48,6 +47,10 @@
           <dl class="uxt-audit-lane-facts"><div><dt>We look at</dt><dd>Leads, trials, activation, and revenue</dd></div><div><dt>You learn</dt><dd>What to fix first, and what can&nbsp;wait</dd></div></dl>
         </div>
       </div>
+    </div>
+    <div class="uxt-audit-close">
+      <div><h3 class="uxt-h3 uxt-white">Know the cost before you pay for the&nbsp;fix</h3><p class="uxt-p uxt-p-sm uxt-white">Each problem comes with its cause, its impact, and a clear next&nbsp;step.</p></div>
+      <!-- @include partials/elements/button.html type="primary" mod="uxt-button-dark" label="Start with an Audit" -->
     </div>
   </div>
 </div>

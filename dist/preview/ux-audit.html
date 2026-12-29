@@ -121,7 +121,7 @@ body{margin:0}
      CSS: uxteam-site.css (PART B, C, H) + PART AD
      (src/css/parts/part-ad-audit.css). Motion and tabs are CSS. The last
      block is a small script that counts the result numbers up.
-     Three sections have an "option B" right below them. The team keeps
+     What you get has an "option B" right below it. The team keeps
      one of each pair; see docs/OPEN-ITEMS.md.
      Copy and strategy: docs/content/ux-audit.md
      ============================================================ -->
@@ -212,32 +212,37 @@ body{margin:0}
   <!-- ================= 2. WHAT IT IS ================= -->
   <div class="uxt-full uxt-section uxt-audit-story">
     <div class="uxt-container">
-      <div class="uxt-audit-story-grid">
-        <div><p class="uxt-subheading underline-sky-blue">What a UX audit is</p><h2 class="uxt-h2">A health check for your&nbsp;product</h2></div>
-        <p class="uxt-p uxt-p-lg">We compare how your website, product, or app should work with how people really use it. You learn where they get stuck, why, what it costs you, and what to fix first, before you pay for a&nbsp;redesign.</p>
-      </div>
-      <ul class="uxt-audit-terms">
-        <li><p class="uxt-accent">High-level audit</p><p class="uxt-audit-term">1 business week</p><p class="uxt-p uxt-p-xs">The biggest problems, and where to&nbsp;start</p></li>
-        <li><p class="uxt-accent">Detailed audit</p><p class="uxt-audit-term">2 business weeks</p><p class="uxt-p uxt-p-xs">Every key flow, checked against your&nbsp;data</p></li>
-        <li><p class="uxt-accent">Either one</p><p class="uxt-audit-term">One fixed fee</p><p class="uxt-p uxt-p-xs">Quoted after one call, before any work&nbsp;starts</p></li>
-      </ul>
+      <div class="uxt-heading">
+  <p class="uxt-subheading underline-sky-blue">What a UX audit is</p>
+  <h2 class="uxt-h2">A health check for your&nbsp;product</h2>
+  <p class="uxt-p">We compare how your website, product, or app should work with how people really use it. Then we tell you what to fix&nbsp;first.</p>
+</div>
+      <div class="uxt-audit-paths" role="img" aria-label="Illustration: two paths from first visit to first result. The planned path is straight. The real one loops back twice and ends before setup is done. An audit shows where people get stuck, why, and what it costs.">
+  <p class="uxt-audit-paths-key"><span>How it should work</span><span>How people really use it</span></p>
+  <svg class="uxt-audit-paths-wide" viewBox="0 0 1120 290" fill="none"><path d="M90 74H1030" stroke="#1678A1" stroke-width="2"/><g fill="#FFFFFF" stroke="#1678A1" stroke-width="2"><circle cx="90" cy="74" r="9"/><circle cx="403" cy="74" r="9"/><circle cx="716" cy="74" r="9"/></g><circle cx="1030" cy="74" r="14" fill="#1678A1"/><path d="M1023 74l5 5 9-10" stroke="#FFFFFF" stroke-width="2.500" stroke-linecap="round" stroke-linejoin="round"/><g font-size="17" font-weight="600" fill="#0A1B33" text-anchor="middle"><text x="90" y="44">Visit</text><text x="403" y="44">Sign up</text><text x="716" y="44">Set up</text><text x="1030" y="44">First result</text></g>
+    <path class="uxt-audit-draw is-o1" pathLength="1" d="M90 84C100 170 170 226 250 206C330 186 322 118 268 122C214 126 226 222 330 222C430 222 440 150 520 146C606 142 622 214 566 222C508 230 512 150 610 150C690 150 700 200 772 206" stroke="#0A1B33" stroke-width="3.500" stroke-linecap="round"/>
+    <path d="M790 200C880 180 980 150 1024 96" stroke="#C62828" stroke-width="2" stroke-linecap="round" stroke-dasharray="2 8"/><g class="uxt-audit-pop is-o6"><circle cx="776" cy="206" r="13" fill="#C62828"/><path d="M771 201l10 10M781 201l-10 10" stroke="#FFFFFF" stroke-width="2.500" stroke-linecap="round"/></g>
+    <g font-size="16" font-weight="600" fill="#0A1B33" text-anchor="middle"><g class="uxt-audit-pop is-o3"><rect x="180" y="240" width="190" height="38" rx="19" fill="#FEDFBA"/><text x="275" y="265">Where they get stuck</text></g><g class="uxt-audit-pop is-o5"><rect x="508" y="240" width="116" height="38" rx="19" fill="#FEDFBA"/><text x="566" y="265">And why</text></g><g class="uxt-audit-pop is-o6"><rect x="856" y="200" width="168" height="38" rx="19" fill="#FEDFBA"/><text x="940" y="225">What it costs you</text></g></g></svg>
+  <svg class="uxt-audit-paths-tall" viewBox="0 0 300 400" fill="none"><path d="M24 24V364" stroke="#1678A1" stroke-width="2"/><g fill="#FFFFFF" stroke="#1678A1" stroke-width="2"><circle cx="24" cy="24" r="8"/><circle cx="24" cy="137" r="8"/><circle cx="24" cy="250" r="8"/></g><circle cx="24" cy="364" r="13" fill="#1678A1"/><path d="M18 364l4 5 8-10" stroke="#FFFFFF" stroke-width="2.500" stroke-linecap="round" stroke-linejoin="round"/><g font-size="15" font-weight="600" fill="#0A1B33"><text x="42" y="29">Visit</text><text x="42" y="142">Sign up</text><text x="42" y="255">Set up</text><text x="46" y="369">First result</text></g>
+    <path class="uxt-audit-draw is-o1" pathLength="1" d="M84 24C170 22 250 40 240 82C230 118 172 104 184 72C196 46 270 90 232 142C204 176 142 162 160 190C178 214 236 178 226 214C218 238 186 240 172 262" stroke="#0A1B33" stroke-width="3" stroke-linecap="round"/><path d="M168 284C164 320 146 350 136 360" stroke="#C62828" stroke-width="2" stroke-linecap="round" stroke-dasharray="2 7"/><circle cx="170" cy="270" r="12" fill="#C62828"/><path d="M165 265l10 10M175 265l-10 10" stroke="#FFFFFF" stroke-width="2.500" stroke-linecap="round"/>
+    <g font-size="14" font-weight="600" fill="#0A1B33" text-anchor="middle"><rect x="132" y="112" width="166" height="32" rx="16" fill="#FEDFBA"/><text x="215" y="133">Where they get stuck</text><rect x="206" y="222" width="86" height="32" rx="16" fill="#FEDFBA"/><text x="249" y="243">And why</text><rect x="164" y="306" width="134" height="32" rx="16" fill="#FEDFBA"/><text x="231" y="327">What it costs</text></g></svg>
+</div>
+      <ul class="uxt-audit-why-stats"><li><b class="uxt-audit-up">450+</b><span class="uxt-p uxt-p-sm">projects designed</span></li><li><b class="uxt-audit-up">8+</b><span class="uxt-p uxt-p-sm">years in business</span></li><li><b class="uxt-audit-up">3</b><span class="uxt-p uxt-p-sm">offices: India, UAE, and USA</span></li></ul>
     </div>
   </div>
 
-  <!-- ================= 3. WHEN TO AUDIT, OPTION A ================= -->
+  <!-- ================= 3. SOUND FAMILIAR ================= -->
   <!--
-  SECTION: What teams tell us (option A). Four things clients say before an audit, each with
-  a small drawn moment and what we would look at first. Card and footer row follow the finance
-  page's question cards (PART AC); drawings follow the B2B SaaS problem scenes (PART W).
-  Hover replays the drawing; the backlog sorts itself.
-  Option B is audit-signs-b.html. Keep one, delete the other. Scope: PART AD (.uxt-audit).
+  SECTION: Sound familiar. Four things teams say before an audit, each with a small drawing and what we would
+  look at first. Card and footer row follow the finance page's question cards (PART AC). Hover plays the
+  drawing again; in the third one the list sorts itself. Scope: PART AD (.uxt-audit).
 -->
 <div class="uxt-full uxt-section uxt-audit-signs">
   <div class="uxt-container">
     <div class="uxt-heading">
-  <p class="uxt-subheading underline-sky-blue">When to audit</p>
+  <p class="uxt-subheading underline-sky-blue">Sound familiar?</p>
   <h2 class="uxt-h2">What teams tell us before an&nbsp;audit</h2>
-  <p class="uxt-p">If one of these sounds like your last meeting, an audit is a good place to start.</p>
+  <p class="uxt-p">If you have said one of these lately, an audit is a good place to&nbsp;start.</p>
 </div>
     <ul class="uxt-audit-sign-grid">
       <li class="uxt-audit-sign">
@@ -245,82 +250,74 @@ body{margin:0}
         <div class="uxt-audit-sign-text"><h3 class="uxt-h3-sm">&ldquo;Traffic is up. Orders aren&rsquo;t.&rdquo;</h3><p class="uxt-p uxt-p-xs">More people arrive, and the same number buy, book, or sign&nbsp;up.</p><p class="uxt-audit-sign-foot"><span class="uxt-accent">We&rsquo;d look at</span><span class="uxt-label">The last steps before yes</span></p></div>
       </li>
       <li class="uxt-audit-sign">
-        <div class="uxt-audit-mini" aria-hidden="true"><svg viewBox="0 0 220 150" fill="none"><path d="M30 38H190" stroke="#FFFFFF" stroke-opacity=".3" stroke-width="2"/><circle class="uxt-audit-pop is-o1" cx="30" cy="38" r="8" fill="#A9FBFF"/><circle class="uxt-audit-pop is-o2" cx="84" cy="38" r="8" fill="#A9FBFF"/><circle class="uxt-audit-pop is-o3" cx="138" cy="38" r="8" fill="#C62828"/><circle cx="190" cy="38" r="7" stroke="#FFFFFF" stroke-opacity=".4" stroke-width="2"/><rect class="uxt-audit-grow is-o4" x="16" y="68" width="132" height="9" rx="4.500" fill="#FFFFFF" fill-opacity=".3"/><rect class="uxt-audit-grow is-o5" x="16" y="88" width="88" height="9" rx="4.500" fill="#FFFFFF" fill-opacity=".18"/></svg><span class="uxt-audit-tag">Last seen: day 2</span></div>
-        <div class="uxt-audit-sign-text"><h3 class="uxt-h3-sm">&ldquo;They sign up, then go quiet.&rdquo;</h3><p class="uxt-p uxt-p-xs">The product is good, but people leave before they see&nbsp;it.</p><p class="uxt-audit-sign-foot"><span class="uxt-accent">We&rsquo;d look at</span><span class="uxt-label">The first ten minutes</span></p></div>
+        <div class="uxt-audit-mini" aria-hidden="true"><svg viewBox="0 0 220 150" fill="none"><path d="M28 62H200" stroke="#FFFFFF" stroke-opacity=".3" stroke-width="2"/><circle cx="28" cy="62" r="12" fill="#A9FBFF"/><path d="M23 62l4 4 7-8" stroke="#0A1B33" stroke-width="2.500" stroke-linecap="round" stroke-linejoin="round"/><g class="uxt-audit-pop is-o2"><circle cx="76" cy="62" r="14" fill="#0A1B33" stroke="#FEDFBA" stroke-width="2" stroke-dasharray="4 4"/><text x="76" y="67" text-anchor="middle" font-size="15" font-weight="700" fill="#FEDFBA">?</text></g><g class="uxt-audit-pop is-o3"><circle cx="117" cy="62" r="14" fill="#0A1B33" stroke="#FEDFBA" stroke-width="2" stroke-dasharray="4 4"/><text x="117" y="67" text-anchor="middle" font-size="15" font-weight="700" fill="#FEDFBA">?</text></g><g class="uxt-audit-pop is-o4"><circle cx="158" cy="62" r="14" fill="#0A1B33" stroke="#FEDFBA" stroke-width="2" stroke-dasharray="4 4"/><text x="158" y="67" text-anchor="middle" font-size="15" font-weight="700" fill="#FEDFBA">?</text></g><circle cx="198" cy="62" r="9" stroke="#FFFFFF" stroke-opacity=".45" stroke-width="2"/><g font-size="13" fill="#FFFFFF" text-anchor="middle"><text x="32" y="98">Sign up</text><text x="188" y="98">Active</text></g></svg><span class="uxt-audit-tag">Lost somewhere here</span></div>
+        <div class="uxt-audit-sign-text"><h3 class="uxt-h3-sm">&ldquo;They sign up, then drop off. We don&rsquo;t know&nbsp;where.&rdquo;</h3><p class="uxt-p uxt-p-xs">Somewhere between sign-up and daily use, people&nbsp;leave.</p><p class="uxt-audit-sign-foot"><span class="uxt-accent">We&rsquo;d look at</span><span class="uxt-label">Every step after sign-up</span></p></div>
       </li>
       <li class="uxt-audit-sign">
-        <div class="uxt-audit-mini" aria-hidden="true"><svg viewBox="0 0 220 150" fill="none"><g class="uxt-audit-row"><rect x="16" y="22" width="188" height="20" rx="5" fill="#FFFFFF" fill-opacity=".2"/><rect x="26" y="29" width="80" height="6" rx="3" fill="#FFFFFF" fill-opacity=".5"/><circle cx="190" cy="32" r="4" fill="#C62828"/></g><g class="uxt-audit-row"><rect x="16" y="50" width="188" height="20" rx="5" fill="#FFFFFF" fill-opacity=".2"/><rect x="26" y="57" width="104" height="6" rx="3" fill="#FFFFFF" fill-opacity=".5"/><circle cx="190" cy="60" r="4" fill="#C62828"/></g><g class="uxt-audit-row"><rect x="16" y="78" width="188" height="20" rx="5" fill="#FFFFFF" fill-opacity=".2"/><rect x="26" y="85" width="62" height="6" rx="3" fill="#FFFFFF" fill-opacity=".5"/><circle cx="190" cy="88" r="4" fill="#C62828"/></g></svg><span class="uxt-audit-tag uxt-audit-swap"><b>All marked urgent</b><b>Ranked by impact</b></span></div>
-        <div class="uxt-audit-sign-text"><h3 class="uxt-h3-sm">&ldquo;We know it needs work. Where do we start?&rdquo;</h3><p class="uxt-p uxt-p-xs">The backlog is long, and the order is a&nbsp;guess.</p><p class="uxt-audit-sign-foot"><span class="uxt-accent">We&rsquo;d look at</span><span class="uxt-label">Impact against effort</span></p></div>
+        <div class="uxt-audit-mini" aria-hidden="true"><svg viewBox="0 0 220 150" fill="none"><g class="uxt-audit-row"><rect x="16" y="18" width="188" height="24" rx="6" fill="#FFFFFF" fill-opacity=".18"/><text x="28" y="35" font-size="13" font-weight="500" fill="#FFFFFF">Pricing page</text><circle cx="188" cy="30" r="4.500" fill="#FEDFBA"/></g><g class="uxt-audit-row"><rect x="16" y="46" width="188" height="24" rx="6" fill="#FFFFFF" fill-opacity=".18"/><text x="28" y="63" font-size="13" font-weight="500" fill="#FFFFFF">Search</text><circle cx="188" cy="58" r="4.500" fill="#FEDFBA"/></g><g class="uxt-audit-row"><rect x="16" y="74" width="188" height="24" rx="6" fill="#FFFFFF" fill-opacity=".18"/><text x="28" y="91" font-size="13" font-weight="500" fill="#FFFFFF">Sign-up form</text><circle cx="188" cy="86" r="4.500" fill="#FEDFBA"/></g></svg><span class="uxt-audit-tag uxt-audit-swap"><b>All marked urgent</b><b>Ranked by impact</b></span></div>
+        <div class="uxt-audit-sign-text"><h3 class="uxt-h3-sm">&ldquo;We know the problems. Which one do we fix&nbsp;first?&rdquo;</h3><p class="uxt-p uxt-p-xs">The list is long, and everything on it feels&nbsp;urgent.</p><p class="uxt-audit-sign-foot"><span class="uxt-accent">We&rsquo;d look at</span><span class="uxt-label">Impact against effort</span></p></div>
       </li>
       <li class="uxt-audit-sign">
-        <div class="uxt-audit-mini" aria-hidden="true"><svg viewBox="0 0 220 150" fill="none"><g class="uxt-audit-pop is-o1"><rect x="16" y="20" width="104" height="30" rx="10" fill="#FFFFFF" fill-opacity=".2"/><path d="M30 35H90" stroke="#FFFFFF" stroke-opacity=".6" stroke-width="6" stroke-linecap="round"/></g><g class="uxt-audit-pop is-o3"><rect x="86" y="58" width="118" height="30" rx="10" fill="#A9FBFF" fill-opacity=".85"/><path d="M100 73H176" stroke="#0A1B33" stroke-opacity=".7" stroke-width="6" stroke-linecap="round"/></g><g class="uxt-audit-pop is-o5"><rect x="16" y="96" width="70" height="30" rx="10" fill="#FFFFFF" fill-opacity=".2"/><path d="M30 111H66" stroke="#FFFFFF" stroke-opacity=".6" stroke-width="6" stroke-linecap="round"/></g></svg><span class="uxt-audit-tag">Three theories</span></div>
-        <div class="uxt-audit-sign-text"><h3 class="uxt-h3-sm">&ldquo;Everyone has a different theory.&rdquo;</h3><p class="uxt-p uxt-p-xs">Sales, product, and design each see a different&nbsp;problem.</p><p class="uxt-audit-sign-foot"><span class="uxt-accent">We&rsquo;d look at</span><span class="uxt-label">What your data says</span></p></div>
+        <div class="uxt-audit-mini" aria-hidden="true"><svg viewBox="0 0 220 150" fill="none"><rect x="16" y="16" width="150" height="96" rx="8" fill="#FFFFFF" fill-opacity=".14"/><path d="M16 34H166" stroke="#FFFFFF" stroke-opacity=".2"/><rect x="28" y="46" width="72" height="8" rx="4" fill="#FFFFFF" fill-opacity=".5"/><rect x="28" y="62" width="50" height="8" rx="4" fill="#FFFFFF" fill-opacity=".3"/><rect x="28" y="82" width="58" height="18" rx="9" fill="#A5ECFF"/><rect class="uxt-audit-draw is-o1" pathLength="1" x="21" y="76" width="72" height="30" rx="8" stroke="#FEDFBA" stroke-width="2"/><g class="uxt-audit-pop is-o3"><path d="M104 74l7 20 4-8 8-3z" fill="#FEDFBA"/><rect x="118" y="90" width="86" height="26" rx="13" fill="#FEDFBA"/><text x="161" y="107" text-anchor="middle" font-size="13" font-weight="600" fill="#0A1B33">UX expert</text></g></svg><span class="uxt-audit-tag">Fresh eyes</span></div>
+        <div class="uxt-audit-sign-text"><h3 class="uxt-h3-sm">&ldquo;We need an outside view from a UX&nbsp;expert.&rdquo;</h3><p class="uxt-p uxt-p-xs">Your team knows the product too well to see it like a new&nbsp;user.</p><p class="uxt-audit-sign-foot"><span class="uxt-accent">We&rsquo;d look at</span><span class="uxt-label">Your product, as a first-time user</span></p></div>
       </li>
     </ul>
   </div>
 </div>
 
-  <!-- ================= 4. WHEN TO AUDIT, OPTION B ================= -->
+  <!-- ================= 4. WHAT WE NEED FROM YOU ================= -->
   <!--
-  SECTION: When to audit, option B. A self-check: each sign is wired to the place the audit would
-  look first, so a tick lights its own answer. Checkboxes and CSS only, no script; nothing is stored.
-  The result bar sticks to the bottom of the screen while the list is in view (not the title), so a tick always shows its
-  effect. It needs parents without overflow: hidden (check this in Salient).
-  An alternative to audit-signs.html. Both are on the page until the team picks one; then delete
-  the other and drop "option B" from the subheading. Scope: PART AD (.uxt-audit).
+  SECTION: What we need from you. Four things to share are stacked on the left. Each one switched on adds a layer to the
+  same sample screen beside them (drop-off, hesitation, a quote) and turns its line of the finding from an estimate into a measured fact.
+  The report is never empty. The slim line on top of the finding shows how accurate the audit is and which one fits:
+  high-level, or detailed from two extra sources on.
+  Checkboxes and CSS only, no script; nothing is stored. All data is invented and labeled as a sample.
+  Tool logos are examples of what teams use, not partners: assets/images/ux-audit/ux-audit-tool-*.svg.
+  Scope: PART AD (.uxt-audit). Made to fit one laptop screen. At 1024 and below the cards sit on top.
 -->
-<div class="uxt-full uxt-section uxt-audit-selfcheck">
+<div class="uxt-full uxt-section uxt-audit-needs">
   <div class="uxt-container">
     <div class="uxt-heading">
-  <p class="uxt-subheading underline-white uxt-white">When to audit, option B</p>
-  <h2 class="uxt-h2 uxt-white">Which of these sound like you?</h2>
-  <p class="uxt-p uxt-white">Tick what's true today, and see where we'd look&nbsp;first.</p>
+  <p class="uxt-subheading underline-sky-blue">What we need from you</p>
+  <h2 class="uxt-h2">The more you share, the more accurate your&nbsp;audit</h2>
+  <p class="uxt-p">Switch on what you have, and watch estimates turn into&nbsp;facts.</p>
 </div>
-    <div class="uxt-audit-check-body">
-    <div class="uxt-audit-check-heads" aria-hidden="true"><p class="uxt-accent uxt-white">What you see</p><p class="uxt-accent uxt-white">Where we'd look first</p></div>
-    <ul class="uxt-audit-check-list">
-      <li>
-        <label class="uxt-audit-check"><input type="checkbox" class="uxt-audit-check-box"><span><span class="uxt-label">Traffic is healthy, but few people buy or book</span><span class="uxt-p uxt-p-xs">The visit works. The decision doesn't.</span></span></label>
-        <i class="uxt-audit-link" aria-hidden="true"></i>
-        <div class="uxt-audit-lead"><svg viewBox="0 0 104 64" width="104" height="64" fill="none" aria-hidden="true" focusable="false"><rect x="8" y="10" width="88" height="10" rx="5" fill="#FFFFFF" fill-opacity="0.3"/><rect x="20" y="27" width="64" height="10" rx="5" fill="#FFFFFF" fill-opacity="0.3"/><rect class="uxt-audit-hot" x="44" y="44" width="16" height="10" rx="5"/></svg><div><h3 class="uxt-h3-sm uxt-white">The decision step</h3><p class="uxt-p uxt-p-xs">Pricing, proof, forms, and&nbsp;checkout</p></div></div>
-      </li>
-      <li>
-        <label class="uxt-audit-check"><input type="checkbox" class="uxt-audit-check-box"><span><span class="uxt-label">New users sign up, then go quiet</span><span class="uxt-p uxt-p-xs">They leave before they see the value.</span></span></label>
-        <i class="uxt-audit-link" aria-hidden="true"></i>
-        <div class="uxt-audit-lead"><svg viewBox="0 0 104 64" width="104" height="64" fill="none" aria-hidden="true" focusable="false"><path d="M12 32H92" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="1.5"/><circle cx="12" cy="32" r="6" fill="#FFFFFF"/><circle cx="38" cy="32" r="6" fill="#FFFFFF"/><circle class="uxt-audit-hot" cx="65" cy="32" r="9"/><circle cx="92" cy="32" r="5.5" fill="#1B2E4B" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="1.5"/></svg><div><h3 class="uxt-h3-sm uxt-white">The first session</h3><p class="uxt-p uxt-p-xs">Setup, empty screens, and the first&nbsp;win</p></div></div>
-      </li>
-      <li>
-        <label class="uxt-audit-check"><input type="checkbox" class="uxt-audit-check-box"><span><span class="uxt-label">A redesign is planned, on opinion alone</span><span class="uxt-p uxt-p-xs">Nobody has checked what's wrong yet.</span></span></label>
-        <i class="uxt-audit-link" aria-hidden="true"></i>
-        <div class="uxt-audit-lead"><svg viewBox="0 0 104 64" width="104" height="64" fill="none" aria-hidden="true" focusable="false"><rect x="10" y="10" width="64" height="44" rx="5" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="1.5"/><path d="M18 22H48M18 32H40" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="1.5" stroke-linecap="round"/><circle class="uxt-audit-hot-line" cx="70" cy="36" r="14"/><path class="uxt-audit-hot-line" d="M80 46L92 58"/><path class="uxt-audit-hot-line" d="M64 36L69 41L77 31"/></svg><div><h3 class="uxt-h3-sm uxt-white">The evidence</h3><p class="uxt-p uxt-p-xs">What works today, so you don't lose&nbsp;it</p></div></div>
-      </li>
-      <li>
-        <label class="uxt-audit-check"><input type="checkbox" class="uxt-audit-check-box"><span><span class="uxt-label">Every release makes it harder to use</span><span class="uxt-p uxt-p-xs">Features grew faster than the structure.</span></span></label>
-        <i class="uxt-audit-link" aria-hidden="true"></i>
-        <div class="uxt-audit-lead"><svg viewBox="0 0 104 64" width="104" height="64" fill="none" aria-hidden="true" focusable="false"><path d="M52 18V28M20 40V28H84V40M52 28V40" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="1.5"/><rect x="42" y="6" width="20" height="12" rx="3" fill="#FFFFFF" fill-opacity="0.3"/><rect x="10" y="40" width="20" height="12" rx="3" fill="#FFFFFF" fill-opacity="0.3"/><rect x="42" y="40" width="20" height="12" rx="3" fill="#FFFFFF" fill-opacity="0.3"/><rect class="uxt-audit-hot" x="74" y="40" width="20" height="12" rx="3"/></svg><div><h3 class="uxt-h3-sm uxt-white">Menus and structure</h3><p class="uxt-p uxt-p-xs">Where features live, and what to&nbsp;merge</p></div></div>
-      </li>
-      <li>
-        <label class="uxt-audit-check"><input type="checkbox" class="uxt-audit-check-box"><span><span class="uxt-label">Support answers the same question every week</span><span class="uxt-p uxt-p-xs">The product should have answered it first.</span></span></label>
-        <i class="uxt-audit-link" aria-hidden="true"></i>
-        <div class="uxt-audit-lead"><svg viewBox="0 0 104 64" width="104" height="64" fill="none" aria-hidden="true" focusable="false"><rect x="8" y="24" width="70" height="20" rx="5" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="1.5"/><path d="M16 34H44" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="1.5" stroke-linecap="round"/><path class="uxt-audit-hot" d="M66 6h24a6 6 0 0 1 6 6v12a6 6 0 0 1-6 6H80l-6 7v-7h-8a6 6 0 0 1-6-6V12a6 6 0 0 1 6-6Z"/><path d="M75 14.500a3.200 3.200 0 1 1 4.400 3c-.9.400-1.400 1-1.400 2v.6M78 24v.2" stroke="#0A1B33" stroke-width="1.800" stroke-linecap="round" fill="none"/></svg><div><h3 class="uxt-h3-sm uxt-white">The words on the screen</h3><p class="uxt-p uxt-p-xs">Labels, errors, and help&nbsp;text</p></div></div>
-      </li>
-      <li>
-        <label class="uxt-audit-check"><input type="checkbox" class="uxt-audit-check-box"><span><span class="uxt-label">The backlog is long and the order is a guess</span><span class="uxt-p uxt-p-xs">Everything looks important, so nothing is.</span></span></label>
-        <i class="uxt-audit-link" aria-hidden="true"></i>
-        <div class="uxt-audit-lead"><svg viewBox="0 0 104 64" width="104" height="64" fill="none" aria-hidden="true" focusable="false"><rect class="uxt-audit-hot" x="22" y="8" width="72" height="12" rx="4"/><rect x="22" y="26" width="52" height="12" rx="4" fill="#FFFFFF" fill-opacity="0.3"/><rect x="22" y="44" width="34" height="12" rx="4" fill="#FFFFFF" fill-opacity="0.3"/><path d="M11 54V12M6 17l5-6 5 6" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><div><h3 class="uxt-h3-sm uxt-white">The order of work</h3><p class="uxt-p uxt-p-xs">Every fix ranked by impact and&nbsp;effort</p></div></div>
-      </li>
+    <div class="uxt-audit-board">
+    <ul class="uxt-audit-gives">
+        <li class="uxt-audit-give is-locked"><svg width="32" height="32" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M216,50H40A14,14,0,0,0,26,64V224a13.88,13.88,0,0,0,8.09,12.69A14.11,14.11,0,0,0,40,238a13.87,13.87,0,0,0,9-3.31l.06-.05L82.23,206H216a14,14,0,0,0,14-14V64A14,14,0,0,0,216,50Zm2,142a2,2,0,0,1-2,2H80a6,6,0,0,0-3.92,1.46L41.26,225.53A2,2,0,0,1,38,224V64a2,2,0,0,1,2-2H216a2,2,0,0,1,2,2Zm-52-80a6,6,0,0,1-6,6H96a6,6,0,0,1,0-12h64A6,6,0,0,1,166,112Zm0,32a6,6,0,0,1-6,6H96a6,6,0,0,1,0-12h64A6,6,0,0,1,166,144Z"/></svg><span class="uxt-audit-tag">Enough to start</span><p class="uxt-label">Your problem</p><p class="uxt-p uxt-p-xs">One sentence, a login, and one person to&nbsp;ask</p></li>
+        <li><label class="uxt-audit-give"><svg width="32" height="32" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M224,202H214V40a6,6,0,0,0-6-6H152a6,6,0,0,0-6,6V82H96a6,6,0,0,0-6,6v42H48a6,6,0,0,0-6,6v66H32a6,6,0,0,0,0,12H224a6,6,0,0,0,0-12ZM158,46h44V202H158ZM102,94h44V202H102ZM54,142H90v60H54Z"/></svg><input type="checkbox" class="uxt-audit-switch" checked><span class="uxt-label">Analytics</span><span class="uxt-p uxt-p-xs">Where people leave</span><span class="uxt-audit-tools"><img src="https://new.ux.team/wp-content/uploads/2026/12/ux-audit-tool-google-analytics.svg" alt="Google Analytics" title="Google Analytics" width="24" height="24" loading="lazy" decoding="async"><img src="https://new.ux.team/wp-content/uploads/2026/12/ux-audit-tool-mixpanel.svg" alt="Mixpanel" title="Mixpanel" width="24" height="24" loading="lazy" decoding="async"><img src="https://new.ux.team/wp-content/uploads/2026/12/ux-audit-tool-amplitude.svg" alt="Amplitude" title="Amplitude" width="24" height="24" loading="lazy" decoding="async"></span></label></li>
+        <li><label class="uxt-audit-give"><svg width="32" height="32" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M250.83,74.71a6,6,0,0,0-6.16.3L206,100.79V72a14,14,0,0,0-14-14H32A14,14,0,0,0,18,72V184a14,14,0,0,0,14,14H192a14,14,0,0,0,14-14V155.21L244.67,181a6,6,0,0,0,9.33-5V80A6,6,0,0,0,250.83,74.71ZM194,184a2,2,0,0,1-2,2H32a2,2,0,0,1-2-2V72a2,2,0,0,1,2-2H192a2,2,0,0,1,2,2Zm48-19.21-36-24V115.21l36-24Z"/></svg><input type="checkbox" class="uxt-audit-switch"><span class="uxt-label">Recordings</span><span class="uxt-p uxt-p-xs">What they do before that</span><span class="uxt-audit-tools"><img src="https://new.ux.team/wp-content/uploads/2026/12/ux-audit-tool-hotjar.svg" alt="Hotjar" title="Hotjar" width="24" height="24" loading="lazy" decoding="async"><img src="https://new.ux.team/wp-content/uploads/2026/12/ux-audit-tool-fullstory.svg" alt="FullStory" title="FullStory" width="24" height="24" loading="lazy" decoding="async"><img src="https://new.ux.team/wp-content/uploads/2026/12/ux-audit-tool-posthog.svg" alt="PostHog" title="PostHog" width="24" height="24" loading="lazy" decoding="async"></span></label></li>
+        <li><label class="uxt-audit-give"><svg width="32" height="32" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M229.93,186.58A78,78,0,0,0,168.16,74.42,78,78,0,1,0,26.07,138.58L18.58,164A14,14,0,0,0,36,181.42l25.46-7.49a78,78,0,0,0,26.39,7.63,78,78,0,0,0,106.77,40.37L220,229.42A14,14,0,0,0,237.42,212ZM62,161.5a6.05,6.05,0,0,0-1.69.24l-27.77,8.17a2,2,0,0,1-2.48-2.48l8.17-27.77a6.05,6.05,0,0,0-.47-4.53,66,66,0,1,1,27.08,27.08A6,6,0,0,0,62,161.5Zm155.71,26.16,8.17,27.77a2,2,0,0,1-2.48,2.48l-27.77-8.17a6.06,6.06,0,0,0-4.53.47,66,66,0,0,1-90-28.4,77.92,77.92,0,0,0,71-94.68,66,66,0,0,1,46.07,96A6.05,6.05,0,0,0,217.74,187.66Z"/></svg><input type="checkbox" class="uxt-audit-switch"><span class="uxt-label">Customer feedback</span><span class="uxt-p uxt-p-xs">Tickets, reviews, sales notes</span><span class="uxt-audit-tools"><img src="https://new.ux.team/wp-content/uploads/2026/12/ux-audit-tool-zendesk.svg" alt="Zendesk" title="Zendesk" width="24" height="24" loading="lazy" decoding="async"><img src="https://new.ux.team/wp-content/uploads/2026/12/ux-audit-tool-intercom.svg" alt="Intercom" title="Intercom" width="24" height="24" loading="lazy" decoding="async"><img src="https://new.ux.team/wp-content/uploads/2026/12/ux-audit-tool-hubspot.svg" alt="HubSpot" title="HubSpot" width="24" height="24" loading="lazy" decoding="async"></span></label></li>
     </ul>
-    <div class="uxt-audit-check-sum">
-      <p class="uxt-audit-tally"><span>of 6</span></p>
-      <p class="uxt-audit-dots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></p>
-      <div class="uxt-audit-verdict-text" aria-live="polite"><p class="uxt-audit-when-0"><b>Start with the first one</b>Each tick is a place worth checking.</p><p class="uxt-audit-when-1"><b>One is worth a conversation</b>It may be a quick fix. We'll tell you if it&nbsp;is.</p><p class="uxt-audit-when-2"><b>Two or more is a pattern</b>Find the cause before you pay for a&nbsp;redesign.</p></div>
-      <a href="#book-call" class="uxt-button uxt-button-primary uxt-button-dark">
-  <span class="uxt-button-label">Start with an Audit</span>
-  <span class="uxt-button-circle">
-    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-  </span>
-</a>
+    <div class="uxt-audit-finding">
+      <div class="uxt-audit-accuracy">
+        <p class="uxt-audit-proof" aria-hidden="true"><i></i><i></i><i></i><i></i></p>
+        <div aria-live="polite"><p class="uxt-audit-fit-1">Audit accuracy: <b>Good</b><span>1 of 4 sources</span></p><p class="uxt-audit-fit-2">Audit accuracy: <b>Better</b><span>2 of 4 sources</span></p><p class="uxt-audit-fit-3">Audit accuracy: <b>High</b><span>3 of 4 sources</span></p><p class="uxt-audit-fit-4">Audit accuracy: <b>Highest</b><span>4 of 4 sources</span></p></div>
+        <div class="uxt-audit-accuracy-fit"><p class="uxt-audit-fit-1">Best fit: <b>High-level audit</b><span>within 1 business&nbsp;week</span></p><p class="uxt-audit-fit-2">Best fit: <b>High-level audit</b><span>within 1 business&nbsp;week</span></p><p class="uxt-audit-fit-3">Best fit: <b>Detailed audit</b><span>within 2 business&nbsp;weeks</span></p><p class="uxt-audit-fit-4">Best fit: <b>Detailed audit</b><span>within 2 business&nbsp;weeks</span></p></div>
+      </div>
+      <div class="uxt-audit-shot" aria-hidden="true">
+        <p class="uxt-audit-shot-top"><span>Your sign-up page</span><span class="uxt-audit-shot-key">Still here</span></p>
+        <div class="uxt-audit-shot-grid">
+          <p class="uxt-audit-shot-title">Start your free trial</p>
+          <p class="uxt-audit-shot-field">Full name</p><p class="uxt-audit-shot-stat"><i></i><b>94%</b><em>?</em></p>
+          <p class="uxt-audit-shot-field">Work email</p><p class="uxt-audit-shot-stat"><i></i><b>88%</b><em>?</em></p>
+          <p class="uxt-audit-shot-field">Company size</p><p class="uxt-audit-shot-stat"><i></i><b>81%</b><em>?</em></p>
+          <p class="uxt-audit-shot-field is-drop">Phone number<span class="uxt-audit-shot-heat"></span><span class="uxt-audit-shot-pause">18s pause</span></p><p class="uxt-audit-shot-stat is-drop"><i></i><b>33%</b><em>?</em></p>
+          <p class="uxt-audit-shot-field is-button">Create account</p><p class="uxt-audit-shot-stat is-end"><i></i><b>26%</b><em>?</em></p>
+          <b class="uxt-audit-pin is-1">1</b><b class="uxt-audit-pin is-2">2</b><b class="uxt-audit-pin is-3">3</b>
+        </div>
+        <div class="uxt-audit-shot-voice"><p class="uxt-audit-shot-quote"><b class="uxt-audit-pin">4</b>&ldquo;I just wanted a price. Why do you need my&nbsp;number?&rdquo;</p><p class="uxt-audit-shot-guess">Our estimate: they expect a sales&nbsp;call</p></div>
+      </div>
+      <div class="uxt-audit-finding-text">
+        <p class="uxt-audit-finding-top"><b>One finding in your report</b><span class="uxt-audit-stamp">Sample</span></p>
+        <h3 class="uxt-h3">People give up on the sign-up&nbsp;form</h3>
+        <ol class="uxt-audit-slots">
+          <li class="uxt-audit-slot is-1"><b class="uxt-audit-pin">1</b><div><p class="uxt-accent">What's wrong</p><div class="uxt-audit-slot-full"><p class="uxt-p uxt-p-sm">The form asks for a phone number before it shows any&nbsp;value.</p><span>From expert review</span></div></div></li>
+          <li class="uxt-audit-slot is-2"><b class="uxt-audit-pin">2</b><div><p class="uxt-accent">How big it is</p><div class="uxt-audit-slot-full"><p class="uxt-p uxt-p-sm">Only 26 of 100 people who start create an&nbsp;account.</p><span>From your analytics</span></div><div class="uxt-audit-slot-ask"><p class="uxt-p uxt-p-sm">Likely one of your biggest drop-offs.</p><span><em>Estimate</em>Analytics confirms&nbsp;it</span></div></div></li>
+          <li class="uxt-audit-slot is-3"><b class="uxt-audit-pin">3</b><div><p class="uxt-accent">Where they hesitate</p><div class="uxt-audit-slot-full"><p class="uxt-p uxt-p-sm">Most stop at the phone number, then scroll back&nbsp;up.</p><span>From recordings</span></div><div class="uxt-audit-slot-ask"><p class="uxt-p uxt-p-sm">Probably at the phone number&nbsp;field.</p><span><em>Estimate</em>Recordings confirm&nbsp;it</span></div></div></li>
+          <li class="uxt-audit-slot is-4"><b class="uxt-audit-pin">4</b><div><p class="uxt-accent">Why it happens</p><div class="uxt-audit-slot-full"><p class="uxt-p uxt-p-sm">They think a sales call comes&nbsp;next.</p><span>From support tickets</span></div><div class="uxt-audit-slot-ask"><p class="uxt-p uxt-p-sm">They may expect a sales&nbsp;call.</p><span><em>Estimate</em>Feedback confirms&nbsp;it</span></div></div></li>
+        </ol>
+      </div>
     </div>
     </div>
   </div>
@@ -328,8 +325,9 @@ body{margin:0}
 
   <!-- ================= 5. WHAT WE LOOK AT ================= -->
   <!--
-  SECTION: What we look at. Six common trouble spots in a ruled grid (not a full list, the copy says so), each with a small drawing, a few real words in it,
-  and what a visitor would say. All words are samples. Scope: PART AD (.uxt-audit).
+  SECTION: What we look at. Six common trouble spots in a ruled grid (not a full list, the copy says so). Each reads top
+  to bottom: the area, a drawing with the problem outlined in red, a sentence about that same problem, and what we check.
+  Keep drawing and sentence about the same thing. All words are samples. Scope: PART AD (.uxt-audit).
 -->
 <div class="uxt-full uxt-section uxt-audit-areas">
   <div class="uxt-container">
@@ -340,79 +338,50 @@ body{margin:0}
 </div>
     <ul class="uxt-audit-areas-grid">
       <li class="uxt-audit-area">
-        <div class="uxt-audit-sketch" aria-hidden="true"><b class="uxt-audit-sketch-head">Work, reimagined</b><i></i><i class="is-short"></i><span class="uxt-audit-tag">What is this?</span></div>
-        <div><h3 class="uxt-h3-sm uxt-audit-h4">First impression</h3><p class="uxt-p uxt-p-xs uxt-audit-soft">Can a new visitor tell what you do, who it's for, and what to do next?</p></div>
+        <h3 class="uxt-h3-sm uxt-audit-h4">First impression</h3>
+        <div class="uxt-audit-sketch" aria-hidden="true"><b class="uxt-audit-sketch-head"><span class="uxt-audit-mark">Work, reimagined</span></b><i></i><i class="is-short"></i><span class="uxt-audit-tag">&ldquo;What is this?&rdquo;</span></div>
+        <div><p class="uxt-p uxt-p-sm">The headline sounds nice but never says what the product&nbsp;does.</p><p class="uxt-p uxt-p-xs uxt-audit-soft">We check that a new visitor gets it right&nbsp;away.</p></div>
       </li>
       <li class="uxt-audit-area">
-        <div class="uxt-audit-sketch" aria-hidden="true"><div class="uxt-audit-sketch-row"><u>Product</u><u>Suite</u><u>Solutions</u><u>Company</u></div><div class="uxt-audit-sketch-menu"><span>By industry</span><span>By team</span></div><span class="uxt-audit-tag">Where's pricing?</span></div>
-        <div><h3 class="uxt-h3-sm uxt-audit-h4">Navigation</h3><p class="uxt-p uxt-p-xs uxt-audit-soft">Do the menus and labels match how your buyers think, or how your team is organized?</p></div>
+        <h3 class="uxt-h3-sm uxt-audit-h4">Navigation</h3>
+        <div class="uxt-audit-sketch" aria-hidden="true"><div class="uxt-audit-sketch-row uxt-audit-mark"><u>Product</u><u>Suite</u><u>Solutions</u><u>Company</u></div><div class="uxt-audit-sketch-menu"><span>By industry</span><span>By team</span></div><span class="uxt-audit-tag">&ldquo;Where&rsquo;s pricing?&rdquo;</span></div>
+        <div><p class="uxt-p uxt-p-sm">People want the price, and the menu never mentions&nbsp;it.</p><p class="uxt-p uxt-p-xs uxt-audit-soft">We check your labels against the words your buyers&nbsp;use.</p></div>
       </li>
       <li class="uxt-audit-area">
-        <div class="uxt-audit-sketch" aria-hidden="true"><div class="uxt-audit-sketch-steps"><s>&#10003;<em>Sign up</em></s><s>2<em>Verify</em></s><s>3<em>Invite</em></s><s>4<em>Report</em></s></div><span class="uxt-audit-tag">Not yet</span></div>
-        <div><h3 class="uxt-h3-sm uxt-audit-h4">Sign-up and onboarding</h3><p class="uxt-p uxt-p-xs uxt-audit-soft">How long until someone gets something useful, and what's in the way?</p></div>
+        <h3 class="uxt-h3-sm uxt-audit-h4">Sign-up and onboarding</h3>
+        <div class="uxt-audit-sketch" aria-hidden="true"><div class="uxt-audit-sketch-steps"><s>&#10003;<em>Sign up</em></s><s>2<em>Verify</em></s><s>3<em>Invite</em></s><s>4<em>Report</em></s></div><span class="uxt-audit-tag">&ldquo;Still not there?&rdquo;</span></div>
+        <div><p class="uxt-p uxt-p-sm">They signed up, and the first report is three steps&nbsp;away.</p><p class="uxt-p uxt-p-xs uxt-audit-soft">We check which steps can wait until&nbsp;later.</p></div>
       </li>
       <li class="uxt-audit-area">
-        <div class="uxt-audit-sketch" aria-hidden="true"><div class="uxt-audit-sketch-bars"><u>Orders</u><u>Reports</u><u>Exports</u><u>Billing</u><u>Teams</u><u>Rules</u></div><span class="uxt-audit-tag">Which one matters?</span></div>
-        <div><h3 class="uxt-h3-sm uxt-audit-h4">Core tasks</h3><p class="uxt-p uxt-p-xs uxt-audit-soft">Can people finish the job they came for without stopping to think?</p></div>
+        <h3 class="uxt-h3-sm uxt-audit-h4">Core tasks</h3>
+        <div class="uxt-audit-sketch" aria-hidden="true"><div class="uxt-audit-sketch-bars uxt-audit-mark"><u>Orders</u><u>Reports</u><u>Exports</u><u>Billing</u><u>Teams</u><u>Rules</u></div><span class="uxt-audit-tag">&ldquo;Where do I start?&rdquo;</span></div>
+        <div><p class="uxt-p uxt-p-sm">Six equal buttons, and no hint which one comes&nbsp;first.</p><p class="uxt-p uxt-p-xs uxt-audit-soft">We check that the main job is the easiest to&nbsp;do.</p></div>
       </li>
       <li class="uxt-audit-area">
-        <div class="uxt-audit-sketch" aria-hidden="true"><b class="uxt-audit-sketch-field">sam@company.com</b><b class="uxt-audit-sketch-field is-error">(555) 010-0199</b><span class="uxt-audit-tag">Invalid entry</span></div>
-        <div><h3 class="uxt-h3-sm uxt-audit-h4">Forms and conversion points</h3><p class="uxt-p uxt-p-xs uxt-audit-soft">Does each demo, trial, and checkout step ask only for what it needs?</p></div>
+        <h3 class="uxt-h3-sm uxt-audit-h4">Forms and conversion points</h3>
+        <div class="uxt-audit-sketch" aria-hidden="true"><b class="uxt-audit-sketch-field">sam@company.com</b><b class="uxt-audit-sketch-field is-error uxt-audit-mark">(555) 010-0199</b><span class="uxt-audit-tag">Invalid entry</span></div>
+        <div><p class="uxt-p uxt-p-sm">The form says the number is wrong, not how to fix&nbsp;it.</p><p class="uxt-p uxt-p-xs uxt-audit-soft">We check every field and message up to the last&nbsp;click.</p></div>
       </li>
       <li class="uxt-audit-area">
-        <div class="uxt-audit-sketch" aria-hidden="true"><div class="uxt-audit-sketch-phone"><span>Your trial ends today</span><u>Upgrade</u></div><span class="uxt-audit-tag">Hard to read</span></div>
-        <div><h3 class="uxt-h3-sm uxt-audit-h4">Accessibility and mobile</h3><p class="uxt-p uxt-p-xs uxt-audit-soft">Does it work with a keyboard, a screen reader, low contrast, and a thumb?</p></div>
+        <h3 class="uxt-h3-sm uxt-audit-h4">Accessibility and mobile</h3>
+        <div class="uxt-audit-sketch" aria-hidden="true"><div class="uxt-audit-sketch-phone"><span class="uxt-audit-mark">Your trial ends today</span><u>Upgrade</u></div><span class="uxt-audit-tag">&ldquo;I missed that&rdquo;</span></div>
+        <div><p class="uxt-p uxt-p-sm">Pale text on a small screen hides an important&nbsp;message.</p><p class="uxt-p uxt-p-xs uxt-audit-soft">We check contrast, keyboard, screen reader, and thumb&nbsp;reach.</p></div>
       </li>
     </ul>
   </div>
 </div>
 
-  <!-- ================= 6. HOW WE FIND IT, OPTION A ================= -->
+  <!-- ================= 6. HOW WE FIND IT ================= -->
   <!--
-  SECTION: How we find it (option A). Every finding goes through the four layers named on the
-  UX Audit card (What we do): surface, journey, behavior, business. The quiet dark table with
-  gradient connectors is the finance page's "Keep the rule, fix the experience" (PART AC).
-  Option B is audit-layers-b.html. Keep one, delete the other. Scope: PART AD (.uxt-audit).
--->
-<div class="uxt-full uxt-section uxt-audit-layers">
-  <div class="uxt-container">
-    <div class="uxt-heading">
-  <p class="uxt-subheading underline-white uxt-white">How we find it</p>
-  <h2 class="uxt-h2 uxt-white">Every finding goes four layers&nbsp;deep</h2>
-  <p class="uxt-p uxt-white">A checklist stops at the screen. We ask four questions about every problem, until we know what it costs&nbsp;you.</p>
-</div>
-    <div class="uxt-audit-layer-heads" aria-hidden="true"><p class="uxt-accent uxt-white">What we ask</p><p class="uxt-accent uxt-white">How we answer it</p></div>
-    <ol>
-      <li class="uxt-audit-layer"><svg width="32" height="32" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M216,42H40A14,14,0,0,0,26,56V200a14,14,0,0,0,14,14H216a14,14,0,0,0,14-14V56A14,14,0,0,0,216,42ZM40,54H216a2,2,0,0,1,2,2V90H38V56A2,2,0,0,1,40,54ZM216,202H40a2,2,0,0,1-2-2V102H218v98A2,2,0,0,1,216,202Z"/></svg><div><h3 class="uxt-h3-sm uxt-white">Surface</h3><p class="uxt-p uxt-p-xs uxt-white">What's on the screen?</p></div><i class="uxt-audit-layer-line" aria-hidden="true"></i><p class="uxt-p uxt-white">We check each key screen against proven usability&nbsp;principles.</p></li>
-      <li class="uxt-audit-layer"><svg width="32" height="32" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M200,170a30.05,30.05,0,0,0-29.4,24H72a34,34,0,0,1,0-68h96a38,38,0,0,0,0-76H72a6,6,0,0,0,0,12h96a26,26,0,0,1,0,52H72a46,46,0,0,0,0,92h98.6A30,30,0,1,0,200,170Zm0,48a18,18,0,1,1,18-18A18,18,0,0,1,200,218Z"/></svg><div><h3 class="uxt-h3-sm uxt-white">Journey</h3><p class="uxt-p uxt-p-xs uxt-white">Where does it hurt?</p></div><i class="uxt-audit-layer-line" aria-hidden="true"></i><p class="uxt-p uxt-white">We read your analytics to see where people slow down or&nbsp;leave.</p></li>
-      <li class="uxt-audit-layer"><svg width="32" height="32" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M246,124a54.13,54.13,0,0,0-32-49.33V72a46,46,0,0,0-86-22.67A46,46,0,0,0,42,72v2.67a54,54,0,0,0,0,98.63V176a46,46,0,0,0,86,22.67A46,46,0,0,0,214,176v-2.7A54.07,54.07,0,0,0,246,124ZM88,210a34,34,0,0,1-34-32.94A53.67,53.67,0,0,0,64,178h8a6,6,0,0,0,0-12H64A42,42,0,0,1,50,84.39a6,6,0,0,0,4-5.66V72a34,34,0,0,1,68,0v73.05A45.89,45.89,0,0,0,88,130a6,6,0,0,0,0,12,34,34,0,0,1,0,68Zm104-44h-8a6,6,0,0,0,0,12h8a53.67,53.67,0,0,0,10-.94A34,34,0,1,1,168,142a6,6,0,0,0,0-12,45.89,45.89,0,0,0-34,15.05V72a34,34,0,0,1,68,0v6.73a6,6,0,0,0,4,5.66A42,42,0,0,1,192,166Zm14-54a6,6,0,0,1-6,6h-4a34,34,0,0,1-34-34V80a6,6,0,0,1,12,0v4a22,22,0,0,0,22,22h4A6,6,0,0,1,206,112ZM60,118H56a6,6,0,0,1,0-12h4A22,22,0,0,0,82,84V80a6,6,0,0,1,12,0v4A34,34,0,0,1,60,118Z"/></svg><div><h3 class="uxt-h3-sm uxt-white">Behavior</h3><p class="uxt-p uxt-p-xs uxt-white">Why do people do that?</p></div><i class="uxt-audit-layer-line" aria-hidden="true"></i><p class="uxt-p uxt-white">We look for the doubt, effort, or confusion behind the&nbsp;drop.</p></li>
-      <li class="uxt-audit-layer"><svg width="32" height="32" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M230,208a6,6,0,0,1-6,6H32a6,6,0,0,1-6-6V48a6,6,0,0,1,12,0V61.52l58,58,27.76-27.75a6,6,0,0,1,8.48,0L194,153.52V128a6,6,0,0,1,12,0v40a5.62,5.62,0,0,1-.11,1.1v.06a7.46,7.46,0,0,1-.31,1.05l0,.07a6.13,6.13,0,0,1-.52,1l0,.06a6.25,6.25,0,0,1-1.68,1.68l-.06,0a6.13,6.13,0,0,1-1,.52l-.07,0a7.46,7.46,0,0,1-1.05.31h-.06a5.62,5.62,0,0,1-1.1.11H160a6,6,0,0,1,0-12h25.52L128,104.49l-27.76,27.75a6,6,0,0,1-8.48,0L38,78.48V202H224A6,6,0,0,1,230,208Z"/></svg><div><h3 class="uxt-h3-sm uxt-white">Business</h3><p class="uxt-p uxt-p-xs uxt-white">What does it cost you?</p></div><i class="uxt-audit-layer-line" aria-hidden="true"></i><p class="uxt-p uxt-white">We tie the problem to the number you want to&nbsp;move.</p></li>
-    </ol>
-    <div class="uxt-audit-close">
-      <div><h3 class="uxt-h3 uxt-white">Know the cost before you pay for the&nbsp;fix</h3><p class="uxt-p uxt-p-sm uxt-white">Each problem comes with its cause, its impact, and a clear next&nbsp;step.</p></div>
-      <a href="#book-call" class="uxt-button uxt-button-primary uxt-button-dark">
-  <span class="uxt-button-label">Start with an Audit</span>
-  <span class="uxt-button-circle">
-    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-  </span>
-</a>
-    </div>
-  </div>
-</div>
-
-  <!-- ================= 7. HOW WE FIND IT, OPTION B ================= -->
-  <!--
-  SECTION: How we find it, option B. The four layers side by side. One is open at a time; pick another
-  and it slides open (radio buttons and CSS; with a mouse, hover opens it too, see audit-count-script.html). Each has its own drawing with sample data.
-  An alternative to audit-layers.html. Both are on the page until the team picks one; then delete
-  the other and drop "option B" from the subheading. Scope: PART AD (.uxt-audit).
-  At 1024 and below all four are open, one under the other. On phones the drawing swipes sideways.
+  SECTION: How we find it. The four layers named on the UX Audit card (What we do), side by side. One is open at a
+  time; pick another and it slides open (radio buttons and CSS; with a mouse, hover opens it too, see
+  audit-count-script.html). Each has its own drawing with sample data. A closing strip sits below.
+  Scope: PART AD (.uxt-audit). At 1024 and below all four are open, one under the other. On phones the drawing swipes sideways.
 -->
 <div class="uxt-full uxt-section uxt-audit-core">
   <div class="uxt-container">
     <div class="uxt-heading">
-  <p class="uxt-subheading underline-white uxt-white">How we find it, option B</p>
+  <p class="uxt-subheading underline-white uxt-white">How we find it</p>
   <h2 class="uxt-h2 uxt-white">The screen is only the first&nbsp;layer</h2>
   <p class="uxt-p uxt-white">Most reviews stop there. We keep going, from what people see to what it costs&nbsp;you.</p>
 </div>
@@ -457,10 +426,20 @@ body{margin:0}
         </div>
       </div>
     </div>
+    <div class="uxt-audit-close">
+      <div><h3 class="uxt-h3 uxt-white">Know the cost before you pay for the&nbsp;fix</h3><p class="uxt-p uxt-p-sm uxt-white">Each problem comes with its cause, its impact, and a clear next&nbsp;step.</p></div>
+      <a href="#book-call" class="uxt-button uxt-button-primary uxt-button-dark">
+  <span class="uxt-button-label">Start with an Audit</span>
+  <span class="uxt-button-circle">
+    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </span>
+</a>
+    </div>
   </div>
 </div>
 
-  <!-- ================= 8. WHAT YOU GET, OPTION A ================= -->
+  <!-- ================= 7. WHAT YOU GET, OPTION A ================= -->
   <!--
   SECTION: What you get (option A). The five deliverables of the UX Audit card on What we do.
   White offer cards with dark glass drawings, in the B2B SaaS page's style (PART W, Figma 4186:5114).
@@ -488,7 +467,7 @@ body{margin:0}
   </div>
 </div>
 
-  <!-- ================= 9. WHAT YOU GET, OPTION B ================= -->
+  <!-- ================= 8. WHAT YOU GET, OPTION B ================= -->
   <!--
   SECTION: What you get, option B. The report itself, open on the desk: five pages, one tab each
   (radio buttons and CSS only). Tabs follow the case study page; the page layout follows our
@@ -561,111 +540,26 @@ body{margin:0}
   </div>
 </div>
 
-  <!-- ================= 10. WHAT WE NEED FROM YOU ================= -->
-  <!--
-  SECTION: What we need from you. Four things to share sit on top. Each one switched on adds a layer to the
-  same sample screen below (drop-off, hesitation, a quote) and turns its line of the finding from an estimate into a measured fact.
-  The report is never empty. The slim line under the cards shows how accurate the audit is and which one fits:
-  high-level, or detailed from two extra sources on.
-  Checkboxes and CSS only, no script; nothing is stored. All data is invented and labeled as a sample.
-  Tool logos are examples of what teams use, not partners: assets/images/ux-audit/ux-audit-tool-*.svg.
-  Scope: PART AD (.uxt-audit). At 1024 and below the finding sits under the screen.
--->
-<div class="uxt-full uxt-section uxt-audit-needs">
-  <div class="uxt-container">
-    <div class="uxt-heading">
-  <p class="uxt-subheading underline-sky-blue">What we need from you</p>
-  <h2 class="uxt-h2">The more you share, the more accurate your&nbsp;audit</h2>
-  <p class="uxt-p">You get an audit either way. Switch on what else you have, and watch estimates turn into&nbsp;facts.</p>
-</div>
-    <ul class="uxt-audit-gives">
-        <li class="uxt-audit-give is-locked"><svg width="32" height="32" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M216,50H40A14,14,0,0,0,26,64V224a13.88,13.88,0,0,0,8.09,12.69A14.11,14.11,0,0,0,40,238a13.87,13.87,0,0,0,9-3.31l.06-.05L82.23,206H216a14,14,0,0,0,14-14V64A14,14,0,0,0,216,50Zm2,142a2,2,0,0,1-2,2H80a6,6,0,0,0-3.92,1.46L41.26,225.53A2,2,0,0,1,38,224V64a2,2,0,0,1,2-2H216a2,2,0,0,1,2,2Zm-52-80a6,6,0,0,1-6,6H96a6,6,0,0,1,0-12h64A6,6,0,0,1,166,112Zm0,32a6,6,0,0,1-6,6H96a6,6,0,0,1,0-12h64A6,6,0,0,1,166,144Z"/></svg><span class="uxt-audit-tag">Enough to start</span><p class="uxt-label">Your problem</p><p class="uxt-p uxt-p-xs">One sentence, a login, and one person to&nbsp;ask</p></li>
-        <li><label class="uxt-audit-give"><svg width="32" height="32" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M224,202H214V40a6,6,0,0,0-6-6H152a6,6,0,0,0-6,6V82H96a6,6,0,0,0-6,6v42H48a6,6,0,0,0-6,6v66H32a6,6,0,0,0,0,12H224a6,6,0,0,0,0-12ZM158,46h44V202H158ZM102,94h44V202H102ZM54,142H90v60H54Z"/></svg><input type="checkbox" class="uxt-audit-switch" checked><span class="uxt-label">Analytics</span><span class="uxt-p uxt-p-xs">Where people leave</span><span class="uxt-audit-tools"><img src="https://new.ux.team/wp-content/uploads/2026/12/ux-audit-tool-google-analytics.svg" alt="Google Analytics" title="Google Analytics" width="24" height="24" loading="lazy" decoding="async"><img src="https://new.ux.team/wp-content/uploads/2026/12/ux-audit-tool-mixpanel.svg" alt="Mixpanel" title="Mixpanel" width="24" height="24" loading="lazy" decoding="async"><img src="https://new.ux.team/wp-content/uploads/2026/12/ux-audit-tool-amplitude.svg" alt="Amplitude" title="Amplitude" width="24" height="24" loading="lazy" decoding="async"></span></label></li>
-        <li><label class="uxt-audit-give"><svg width="32" height="32" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M250.83,74.71a6,6,0,0,0-6.16.3L206,100.79V72a14,14,0,0,0-14-14H32A14,14,0,0,0,18,72V184a14,14,0,0,0,14,14H192a14,14,0,0,0,14-14V155.21L244.67,181a6,6,0,0,0,9.33-5V80A6,6,0,0,0,250.83,74.71ZM194,184a2,2,0,0,1-2,2H32a2,2,0,0,1-2-2V72a2,2,0,0,1,2-2H192a2,2,0,0,1,2,2Zm48-19.21-36-24V115.21l36-24Z"/></svg><input type="checkbox" class="uxt-audit-switch"><span class="uxt-label">Recordings</span><span class="uxt-p uxt-p-xs">What they do before that</span><span class="uxt-audit-tools"><img src="https://new.ux.team/wp-content/uploads/2026/12/ux-audit-tool-hotjar.svg" alt="Hotjar" title="Hotjar" width="24" height="24" loading="lazy" decoding="async"><img src="https://new.ux.team/wp-content/uploads/2026/12/ux-audit-tool-fullstory.svg" alt="FullStory" title="FullStory" width="24" height="24" loading="lazy" decoding="async"><img src="https://new.ux.team/wp-content/uploads/2026/12/ux-audit-tool-posthog.svg" alt="PostHog" title="PostHog" width="24" height="24" loading="lazy" decoding="async"></span></label></li>
-        <li><label class="uxt-audit-give"><svg width="32" height="32" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M229.93,186.58A78,78,0,0,0,168.16,74.42,78,78,0,1,0,26.07,138.58L18.58,164A14,14,0,0,0,36,181.42l25.46-7.49a78,78,0,0,0,26.39,7.63,78,78,0,0,0,106.77,40.37L220,229.42A14,14,0,0,0,237.42,212ZM62,161.5a6.05,6.05,0,0,0-1.69.24l-27.77,8.17a2,2,0,0,1-2.48-2.48l8.17-27.77a6.05,6.05,0,0,0-.47-4.53,66,66,0,1,1,27.08,27.08A6,6,0,0,0,62,161.5Zm155.71,26.16,8.17,27.77a2,2,0,0,1-2.48,2.48l-27.77-8.17a6.06,6.06,0,0,0-4.53.47,66,66,0,0,1-90-28.4,77.92,77.92,0,0,0,71-94.68,66,66,0,0,1,46.07,96A6.05,6.05,0,0,0,217.74,187.66Z"/></svg><input type="checkbox" class="uxt-audit-switch"><span class="uxt-label">Customer feedback</span><span class="uxt-p uxt-p-xs">Tickets, reviews, sales notes</span><span class="uxt-audit-tools"><img src="https://new.ux.team/wp-content/uploads/2026/12/ux-audit-tool-zendesk.svg" alt="Zendesk" title="Zendesk" width="24" height="24" loading="lazy" decoding="async"><img src="https://new.ux.team/wp-content/uploads/2026/12/ux-audit-tool-intercom.svg" alt="Intercom" title="Intercom" width="24" height="24" loading="lazy" decoding="async"><img src="https://new.ux.team/wp-content/uploads/2026/12/ux-audit-tool-hubspot.svg" alt="HubSpot" title="HubSpot" width="24" height="24" loading="lazy" decoding="async"></span></label></li>
-    </ul>
-    <div class="uxt-audit-finding">
-      <div class="uxt-audit-accuracy">
-        <p class="uxt-audit-proof" aria-hidden="true"><i></i><i></i><i></i><i></i></p>
-        <div aria-live="polite"><p class="uxt-audit-fit-1">Audit accuracy: <b>Good</b><span>1 of 4 sources</span></p><p class="uxt-audit-fit-2">Audit accuracy: <b>Better</b><span>2 of 4 sources</span></p><p class="uxt-audit-fit-3">Audit accuracy: <b>High</b><span>3 of 4 sources</span></p><p class="uxt-audit-fit-4">Audit accuracy: <b>Highest</b><span>4 of 4 sources</span></p></div>
-        <div class="uxt-audit-accuracy-fit"><p class="uxt-audit-fit-1">Best fit: <b>High-level audit</b><span>within 1 business&nbsp;week</span></p><p class="uxt-audit-fit-2">Best fit: <b>High-level audit</b><span>within 1 business&nbsp;week</span></p><p class="uxt-audit-fit-3">Best fit: <b>Detailed audit</b><span>within 2 business&nbsp;weeks</span></p><p class="uxt-audit-fit-4">Best fit: <b>Detailed audit</b><span>within 2 business&nbsp;weeks</span></p></div>
-      </div>
-      <div class="uxt-audit-shot" aria-hidden="true">
-        <p class="uxt-audit-shot-top"><span>Your sign-up page</span><span class="uxt-audit-shot-key">Still here</span></p>
-        <div class="uxt-audit-shot-grid">
-          <p class="uxt-audit-shot-title">Start your free trial</p>
-          <p class="uxt-audit-shot-field">Full name</p><p class="uxt-audit-shot-stat"><i></i><b>94%</b><em>?</em></p>
-          <p class="uxt-audit-shot-field">Work email</p><p class="uxt-audit-shot-stat"><i></i><b>88%</b><em>?</em></p>
-          <p class="uxt-audit-shot-field">Company size</p><p class="uxt-audit-shot-stat"><i></i><b>81%</b><em>?</em></p>
-          <p class="uxt-audit-shot-field is-drop">Phone number<span class="uxt-audit-shot-heat"></span><span class="uxt-audit-shot-pause"><svg width="20" height="20" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M166.59,134.1a1.91,1.91,0,0,1-.55-1.79,2,2,0,0,1,1.08-1.42l46.25-17.76.24-.1A14,14,0,0,0,212.38,87L52.29,34.7A13.95,13.95,0,0,0,34.7,52.29L87,212.38a13.82,13.82,0,0,0,12.6,9.6c.23,0,.46,0,.69,0A13.84,13.84,0,0,0,113,213.61a2.44,2.44,0,0,0,.1-.24l17.76-46.25a2,2,0,0,1,3.21-.53l51.31,51.31a14,14,0,0,0,19.8,0l12.69-12.69a14,14,0,0,0,0-19.8Zm42.82,62.63-12.68,12.68a2,2,0,0,1-2.83,0L142.59,158.1a14,14,0,0,0-22.74,4.32,2.44,2.44,0,0,0-.1.24L102,208.91a2,2,0,0,1-3.61-.26L46.11,48.57a1.87,1.87,0,0,1,.47-2A1.92,1.92,0,0,1,47.93,46a2.22,2.22,0,0,1,.64.1L208.65,98.38a2,2,0,0,1,.26,3.61l-46.25,17.76-.24.1a14,14,0,0,0-4.32,22.74h0l51.31,51.31A2,2,0,0,1,209.41,196.73Z"/></svg>18s pause</span></p><p class="uxt-audit-shot-stat is-drop"><i></i><b>33%</b><em>?</em></p>
-          <p class="uxt-audit-shot-field is-button">Create account</p><p class="uxt-audit-shot-stat is-end"><i></i><b>26%</b><em>?</em></p>
-          <b class="uxt-audit-pin is-1">1</b><b class="uxt-audit-pin is-2">2</b><b class="uxt-audit-pin is-3">3</b>
-        </div>
-        <div class="uxt-audit-shot-voice"><p class="uxt-audit-shot-quote"><b class="uxt-audit-pin">4</b>&ldquo;I just wanted a price. Why do you need my&nbsp;number?&rdquo;</p><p class="uxt-audit-shot-guess">Our estimate: they expect a sales&nbsp;call</p></div>
-      </div>
-      <div class="uxt-audit-finding-text">
-        <p class="uxt-audit-finding-top"><b>One finding in your report</b><span class="uxt-audit-stamp">Sample</span></p>
-        <h3 class="uxt-h3">People give up on the sign-up&nbsp;form</h3>
-        <ol class="uxt-audit-slots">
-          <li class="uxt-audit-slot is-1"><b class="uxt-audit-pin">1</b><div><p class="uxt-accent">What's wrong</p><div class="uxt-audit-slot-full"><p class="uxt-p uxt-p-sm">The form asks for a phone number before it shows any&nbsp;value.</p><span>From expert review</span></div></div></li>
-          <li class="uxt-audit-slot is-2"><b class="uxt-audit-pin">2</b><div><p class="uxt-accent">How big it is</p><div class="uxt-audit-slot-full"><p class="uxt-p uxt-p-sm">Only 26 of 100 people who start create an&nbsp;account.</p><span>From your analytics</span></div><div class="uxt-audit-slot-ask"><p class="uxt-p uxt-p-sm">Likely one of your biggest drop-offs.</p><span><em>Estimate</em>Analytics gives the exact&nbsp;number</span></div></div></li>
-          <li class="uxt-audit-slot is-3"><b class="uxt-audit-pin">3</b><div><p class="uxt-accent">Where they hesitate</p><div class="uxt-audit-slot-full"><p class="uxt-p uxt-p-sm">Most stop at the phone number, then scroll back&nbsp;up.</p><span>From recordings</span></div><div class="uxt-audit-slot-ask"><p class="uxt-p uxt-p-sm">Probably at the phone number&nbsp;field.</p><span><em>Estimate</em>Recordings show the exact&nbsp;moment</span></div></div></li>
-          <li class="uxt-audit-slot is-4"><b class="uxt-audit-pin">4</b><div><p class="uxt-accent">Why it happens</p><div class="uxt-audit-slot-full"><p class="uxt-p uxt-p-sm">They think a sales call comes&nbsp;next.</p><span>From support tickets</span></div><div class="uxt-audit-slot-ask"><p class="uxt-p uxt-p-sm">They may expect a sales&nbsp;call.</p><span><em>Estimate</em>Feedback confirms the&nbsp;reason</span></div></div></li>
-        </ol>
-      </div>
-    </div>
-  </div>
-</div>
-
-  <!-- ================= 11. HOW IT RUNS ================= -->
+  <!-- ================= 9. HOW IT RUNS ================= -->
   <div class="uxt-full uxt-section uxt-audit-runs">
   <div class="uxt-container">
     <div class="uxt-audit-runs-grid">
       <div class="uxt-audit-runs-side">
         <p class="uxt-subheading underline-sky-blue">How it runs</p>
         <h2 class="uxt-h2">One week for the big picture, two for the&nbsp;detail</h2>
-        <p class="uxt-p">Most of the work is ours. You need about two short calls and one login, for one fixed&nbsp;fee.</p>
-        <dl class="uxt-audit-runs-facts"><div><dt>1 week</dt><dd>High-level audit, within one business&nbsp;week</dd></div><div><dt>2 weeks</dt><dd>Detailed audit, within two business&nbsp;weeks</dd></div></dl>
+        <dl class="uxt-audit-runs-facts"><div><dt>1 business week</dt><dd>High-level audit</dd></div><div><dt>2 business weeks</dt><dd>Detailed audit</dd></div></dl>
       </div>
       <ol class="uxt-audit-stages">
-        <li class="uxt-audit-stage">
-          <div class="uxt-audit-stage-card">
-            <div class="uxt-audit-stage-head"><h3 class="uxt-h3-sm">Kickoff</h3><span class="uxt-accent">Before we start</span></div>
-            <p class="uxt-p uxt-p-sm">We agree what to look at, and the one number that&nbsp;matters.</p>
-            <div class="uxt-audit-stage-duo"><div><span class="uxt-accent uxt-accent-strong">We do</span><p class="uxt-p uxt-p-xs">One call to set the scope, the flow, and the metric</p></div><div><span class="uxt-accent uxt-accent-strong">You give</span><p class="uxt-p uxt-p-xs">Your goal, and view access to your analytics</p></div></div>
-            <div class="uxt-audit-stage-get"><svg width="24" height="24" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M252.51,108.8,227,57.75a14,14,0,0,0-18.78-6.27L182.66,64.26,129.53,50.2a6.1,6.1,0,0,0-3.06,0L73.34,64.26,47.79,51.48A14,14,0,0,0,29,57.75L3.49,108.8a14,14,0,0,0,6.26,18.78L36.9,141.16l55.61,39.72a6,6,0,0,0,2,.94l64,16A6.08,6.08,0,0,0,160,198a6,6,0,0,0,4.24-1.76l55.31-55.31,26.7-13.35a14,14,0,0,0,6.26-18.78Zm-53,35.16-35.8-28.68a6,6,0,0,0-8,.45c-18.65,18.79-39.5,16.42-52.79,7.92a2,2,0,0,1-.94-1.5,1.9,1.9,0,0,1,.51-1.55L146.43,78h33.86l28.41,56.82ZM14.11,115.69a2,2,0,0,1,.11-1.52L39.74,63.11a2,2,0,0,1,1.8-1.1,2,2,0,0,1,.89.21l22.21,11.1L37.32,128l-22.21-11.1A2,2,0,0,1,14.11,115.69Zm144.05,69.67-59.6-14.9L47.66,134.1,76.84,75.75,128,62.21l14.8,3.92a5.92,5.92,0,0,0-3,1.57L94.1,112.05a14,14,0,0,0,2.39,21.72c20.22,12.92,44.75,10.49,63.8-5.89L191,152.5Zm83.73-69.67a2,2,0,0,1-1,1.16L218.68,128,191.36,73.32l22.21-11.1a2,2,0,0,1,1.53-.11,2,2,0,0,1,1.16,1l25.52,51.06A2,2,0,0,1,241.89,115.69Zm-112,101.76a6,6,0,0,1-7.27,4.37L80.89,211.39a5.88,5.88,0,0,1-2-.94L52.52,191.64a6,6,0,1,1,7-9.77L84.91,200l40.61,10.15A6,6,0,0,1,129.88,217.45Z"/></svg><p class="uxt-p uxt-p-xs"><b>You get</b> A fixed fee and a start date</p></div>
-          </div>
-        </li>
-        <li class="uxt-audit-stage">
-          <div class="uxt-audit-stage-card">
-            <div class="uxt-audit-stage-head"><h3 class="uxt-h3-sm">Review</h3><span class="uxt-accent">First half</span></div>
-            <p class="uxt-p uxt-p-sm">We read your data, then use the product the way your buyers&nbsp;do.</p>
-            <div class="uxt-audit-stage-duo"><div><span class="uxt-accent uxt-accent-strong">We do</span><p class="uxt-p uxt-p-xs">Find where people leave, then walk every key flow on desktop and mobile</p></div><div><span class="uxt-accent uxt-accent-strong">You give</span><p class="uxt-p uxt-p-xs">A test account, if it sits behind a login</p></div></div>
-            <div class="uxt-audit-stage-get"><svg width="24" height="24" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M228.24,219.76l-51.38-51.38a86.15,86.15,0,1,0-8.48,8.48l51.38,51.38a6,6,0,0,0,8.48-8.48ZM38,112a74,74,0,1,1,74,74A74.09,74.09,0,0,1,38,112Z"/></svg><p class="uxt-p uxt-p-xs"><b>You get</b> Quick questions as we go, and no surprises</p></div>
-          </div>
-        </li>
-        <li class="uxt-audit-stage">
-          <div class="uxt-audit-stage-card">
-            <div class="uxt-audit-stage-head"><h3 class="uxt-h3-sm">Trace and rank</h3><span class="uxt-accent">Second half</span></div>
-            <p class="uxt-p uxt-p-sm">We take each problem down to its cause, and put them in&nbsp;order.</p>
-            <div class="uxt-audit-stage-duo"><div><span class="uxt-accent uxt-accent-strong">We do</span><p class="uxt-p uxt-p-xs">Follow findings to the metric, then rank them by impact and effort</p></div><div><span class="uxt-accent uxt-accent-strong">You give</span><p class="uxt-p uxt-p-xs">Nothing. This part is on us</p></div></div>
-            <div class="uxt-audit-stage-get"><svg width="24" height="24" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M222,128a6,6,0,0,1-6,6H128a6,6,0,0,1,0-12h88A6,6,0,0,1,222,128ZM128,70h88a6,6,0,0,0,0-12H128a6,6,0,0,0,0,12Zm88,116H128a6,6,0,0,0,0,12h88a6,6,0,0,0,0-12ZM83.76,43.76,56,71.51,44.24,59.76a6,6,0,0,0-8.48,8.48l16,16a6,6,0,0,0,8.48,0l32-32a6,6,0,0,0-8.48-8.48Zm0,64L56,135.51,44.24,123.76a6,6,0,1,0-8.48,8.48l16,16a6,6,0,0,0,8.48,0l32-32a6,6,0,0,0-8.48-8.48Zm0,64L56,199.51,44.24,187.76a6,6,0,0,0-8.48,8.48l16,16a6,6,0,0,0,8.48,0l32-32a6,6,0,0,0-8.48-8.48Z"/></svg><p class="uxt-p uxt-p-xs"><b>You get</b> The report, the fixes, and the roadmap</p></div>
-          </div>
-        </li>
-        <li class="uxt-audit-stage">
-          <div class="uxt-audit-stage-card">
-            <div class="uxt-audit-stage-head"><h3 class="uxt-h3-sm">Walkthrough</h3><span class="uxt-accent">When it suits you</span></div>
-            <p class="uxt-p uxt-p-sm">We present it to the people who need to say&nbsp;yes.</p>
-            <div class="uxt-audit-stage-duo"><div><span class="uxt-accent uxt-accent-strong">We do</span><p class="uxt-p uxt-p-xs">Take your team through it live and answer the hard questions</p></div><div><span class="uxt-accent uxt-accent-strong">You give</span><p class="uxt-p uxt-p-xs">An hour with product, marketing, and engineering</p></div></div>
-            <div class="uxt-audit-stage-get"><svg width="24" height="24" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M229.93,186.58A78,78,0,0,0,168.16,74.42,78,78,0,1,0,26.07,138.58L18.58,164A14,14,0,0,0,36,181.42l25.46-7.49a78,78,0,0,0,26.39,7.63,78,78,0,0,0,106.77,40.37L220,229.42A14,14,0,0,0,237.42,212ZM62,161.5a6.05,6.05,0,0,0-1.69.24l-27.77,8.17a2,2,0,0,1-2.48-2.48l8.17-27.77a6.05,6.05,0,0,0-.47-4.53,66,66,0,1,1,27.08,27.08A6,6,0,0,0,62,161.5Zm155.71,26.16,8.17,27.77a2,2,0,0,1-2.48,2.48l-27.77-8.17a6.06,6.06,0,0,0-4.53.47,66,66,0,0,1-90-28.4,77.92,77.92,0,0,0,71-94.68,66,66,0,0,1,46.07,96A6.05,6.05,0,0,0,217.74,187.66Z"/></svg><p class="uxt-p uxt-p-xs"><b>You get</b> Agreement on what to fix first</p></div>
-          </div>
-        </li>
+        <li class="uxt-audit-stage"><span class="uxt-audit-stage-icon"><svg width="28" height="28" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M252.51,108.8,227,57.75a14,14,0,0,0-18.78-6.27L182.66,64.26,129.53,50.2a6.1,6.1,0,0,0-3.06,0L73.34,64.26,47.79,51.48A14,14,0,0,0,29,57.75L3.49,108.8a14,14,0,0,0,6.26,18.78L36.9,141.16l55.61,39.72a6,6,0,0,0,2,.94l64,16A6.08,6.08,0,0,0,160,198a6,6,0,0,0,4.24-1.76l55.31-55.31,26.7-13.35a14,14,0,0,0,6.26-18.78Zm-53,35.16-35.8-28.68a6,6,0,0,0-8,.45c-18.65,18.79-39.5,16.42-52.79,7.92a2,2,0,0,1-.94-1.5,1.9,1.9,0,0,1,.51-1.55L146.43,78h33.86l28.41,56.82ZM14.11,115.69a2,2,0,0,1,.11-1.52L39.74,63.11a2,2,0,0,1,1.8-1.1,2,2,0,0,1,.89.21l22.21,11.1L37.32,128l-22.21-11.1A2,2,0,0,1,14.11,115.69Zm144.05,69.67-59.6-14.9L47.66,134.1,76.84,75.75,128,62.21l14.8,3.92a5.92,5.92,0,0,0-3,1.57L94.1,112.05a14,14,0,0,0,2.39,21.72c20.22,12.92,44.75,10.49,63.8-5.89L191,152.5Zm83.73-69.67a2,2,0,0,1-1,1.16L218.68,128,191.36,73.32l22.21-11.1a2,2,0,0,1,1.53-.11,2,2,0,0,1,1.16,1l25.52,51.06A2,2,0,0,1,241.89,115.69Zm-112,101.76a6,6,0,0,1-7.27,4.37L80.89,211.39a5.88,5.88,0,0,1-2-.94L52.52,191.64a6,6,0,1,1,7-9.77L84.91,200l40.61,10.15A6,6,0,0,1,129.88,217.45Z"/></svg></span><div><h3 class="uxt-h3-sm">Kickoff</h3><p class="uxt-p uxt-p-sm">We agree on the goal and a fixed&nbsp;fee.</p></div><span class="uxt-accent">Before we start</span></li>
+        <li class="uxt-audit-stage"><span class="uxt-audit-stage-icon"><svg width="28" height="28" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M228.24,219.76l-51.38-51.38a86.15,86.15,0,1,0-8.48,8.48l51.38,51.38a6,6,0,0,0,8.48-8.48ZM38,112a74,74,0,1,1,74,74A74.09,74.09,0,0,1,38,112Z"/></svg></span><div><h3 class="uxt-h3-sm">Review</h3><p class="uxt-p uxt-p-sm">We read your data and use the product like a&nbsp;buyer.</p></div><span class="uxt-accent">First half</span></li>
+        <li class="uxt-audit-stage"><span class="uxt-audit-stage-icon"><svg width="28" height="28" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M222,128a6,6,0,0,1-6,6H128a6,6,0,0,1,0-12h88A6,6,0,0,1,222,128ZM128,70h88a6,6,0,0,0,0-12H128a6,6,0,0,0,0,12Zm88,116H128a6,6,0,0,0,0,12h88a6,6,0,0,0,0-12ZM83.76,43.76,56,71.51,44.24,59.76a6,6,0,0,0-8.48,8.48l16,16a6,6,0,0,0,8.48,0l32-32a6,6,0,0,0-8.48-8.48Zm0,64L56,135.51,44.24,123.76a6,6,0,1,0-8.48,8.48l16,16a6,6,0,0,0,8.48,0l32-32a6,6,0,0,0-8.48-8.48Zm0,64L56,199.51,44.24,187.76a6,6,0,0,0-8.48,8.48l16,16a6,6,0,0,0,8.48,0l32-32a6,6,0,0,0-8.48-8.48Z"/></svg></span><div><h3 class="uxt-h3-sm">Trace and rank</h3><p class="uxt-p uxt-p-sm">We find each cause and put the fixes in&nbsp;order.</p></div><span class="uxt-accent">Second half</span></li>
+        <li class="uxt-audit-stage"><span class="uxt-audit-stage-icon"><svg width="28" height="28" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M229.93,186.58A78,78,0,0,0,168.16,74.42,78,78,0,1,0,26.07,138.58L18.58,164A14,14,0,0,0,36,181.42l25.46-7.49a78,78,0,0,0,26.39,7.63,78,78,0,0,0,106.77,40.37L220,229.42A14,14,0,0,0,237.42,212ZM62,161.5a6.05,6.05,0,0,0-1.69.24l-27.77,8.17a2,2,0,0,1-2.48-2.48l8.17-27.77a6.05,6.05,0,0,0-.47-4.53,66,66,0,1,1,27.08,27.08A6,6,0,0,0,62,161.5Zm155.71,26.16,8.17,27.77a2,2,0,0,1-2.48,2.48l-27.77-8.17a6.06,6.06,0,0,0-4.53.47,66,66,0,0,1-90-28.4,77.92,77.92,0,0,0,71-94.68,66,66,0,0,1,46.07,96A6.05,6.05,0,0,0,217.74,187.66Z"/></svg></span><div><h3 class="uxt-h3-sm">Walkthrough</h3><p class="uxt-p uxt-p-sm">You see it all and pick what comes&nbsp;first.</p></div><span class="uxt-accent">When it suits you</span></li>
       </ol>
     </div>
   </div>
 </div>
 
-  <!-- ================= 12. COMPARISON ================= -->
+  <!-- ================= 10. COMPARISON ================= -->
   <div class="uxt-full uxt-section uxt-audit-compare">
     <div class="uxt-container">
       <div class="uxt-heading">
@@ -686,7 +580,7 @@ body{margin:0}
     </div>
   </div>
 
-  <!-- ================= 13. AUDEXA ================= -->
+  <!-- ================= 11. AUDEXA ================= -->
   <div class="uxt-full uxt-section uxt-audit-audexa">
   <div class="uxt-container">
     <div class="uxt-audit-audexa-card">
@@ -695,10 +589,9 @@ body{margin:0}
         <h3 class="uxt-h3 uxt-white">Run an online store? Try&nbsp;Audexa</h3>
         <p class="uxt-p uxt-p-sm uxt-white">An AI audit that shows why shoppers leave, and what to fix&nbsp;first.</p>
         <ul class="uxt-audit-audexa-list">
-          <li><svg width="28" height="28" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M26.22,94.41A6,6,0,0,0,26,96v16A38,38,0,0,0,42,143V216a6,6,0,0,0,6,6H208a6,6,0,0,0,6-6V143A38,38,0,0,0,230,112V96a5.91,5.91,0,0,0-.23-1.64L215.43,44.15A14.07,14.07,0,0,0,202,34H54A14.07,14.07,0,0,0,40.57,44.15Zm25.89-47A2,2,0,0,1,54,46H202a2,2,0,0,1,1.92,1.45L216.05,90H40ZM102,102h52v10a26,26,0,0,1-52,0Zm-64,0H90v10a26,26,0,0,1-38.18,23,6,6,0,0,0-1.65-1A26,26,0,0,1,38,112ZM202,210H54V148.66a38,38,0,0,0,42-16.21,37.95,37.95,0,0,0,64,0,38,38,0,0,0,42,16.21Zm3.83-76a6,6,0,0,0-1.65,1A26,26,0,0,1,166,112V102h52v10A26,26,0,0,1,205.83,134Z"/></svg><div><p class="uxt-label">Tuned to your store</p><p class="uxt-p uxt-p-xs">Your catalog, region, and&nbsp;shoppers</p></div></li>
-          <li><svg width="28" height="28" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M222,128a6,6,0,0,1-6,6H128a6,6,0,0,1,0-12h88A6,6,0,0,1,222,128ZM128,70h88a6,6,0,0,0,0-12H128a6,6,0,0,0,0,12Zm88,116H128a6,6,0,0,0,0,12h88a6,6,0,0,0,0-12ZM83.76,43.76,56,71.51,44.24,59.76a6,6,0,0,0-8.48,8.48l16,16a6,6,0,0,0,8.48,0l32-32a6,6,0,0,0-8.48-8.48Zm0,64L56,135.51,44.24,123.76a6,6,0,1,0-8.48,8.48l16,16a6,6,0,0,0,8.48,0l32-32a6,6,0,0,0-8.48-8.48Zm0,64L56,199.51,44.24,187.76a6,6,0,0,0-8.48,8.48l16,16a6,6,0,0,0,8.48,0l32-32a6,6,0,0,0-8.48-8.48Z"/></svg><div><p class="uxt-label">Ranked by impact</p><p class="uxt-p uxt-p-xs">Every issue comes with a clear&nbsp;fix</p></div></li>
-          <li><svg width="28" height="28" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M224.42,104.2c-3.9-4.07-7.93-8.27-9.55-12.18-1.5-3.63-1.58-9-1.67-14.68-.14-9.38-.3-20-7.42-27.12S188,42.94,178.66,42.8c-5.68-.09-11-.17-14.68-1.67-3.91-1.62-8.11-5.65-12.18-9.55C145.16,25.22,137.64,18,128,18s-17.16,7.22-23.8,13.58c-4.07,3.9-8.27,7.93-12.18,9.55-3.63,1.5-9,1.58-14.68,1.67-9.38.14-20,.3-27.12,7.42S42.94,68,42.8,77.34c-.09,5.68-.17,11-1.67,14.68-1.62,3.91-5.65,8.11-9.55,12.18C25.22,110.84,18,118.36,18,128s7.22,17.16,13.58,23.8c3.9,4.07,7.93,8.27,9.55,12.18,1.5,3.63,1.58,9,1.67,14.68.14,9.38.3,20,7.42,27.12S68,213.06,77.34,213.2c5.68.09,11,.17,14.68,1.67,3.91,1.62,8.11,5.65,12.18,9.55C110.84,230.78,118.36,238,128,238s17.16-7.22,23.8-13.58c4.07-3.9,8.27-7.93,12.18-9.55,3.63-1.5,9-1.58,14.68-1.67,9.38-.14,20-.3,27.12-7.42s7.28-17.74,7.42-27.12c.09-5.68.17-11,1.67-14.68,1.62-3.91,5.65-8.11,9.55-12.18C230.78,145.16,238,137.64,238,128S230.78,110.84,224.42,104.2Zm-8.66,39.3c-4.67,4.86-9.5,9.9-12,15.9-2.38,5.74-2.48,12.52-2.58,19.08-.11,7.44-.23,15.14-3.9,18.82s-11.38,3.79-18.82,3.9c-6.56.1-13.34.2-19.08,2.58-6,2.48-11,7.31-15.91,12-5.25,5-10.68,10.24-15.49,10.24s-10.24-5.21-15.5-10.24c-4.86-4.67-9.9-9.5-15.9-12-5.74-2.38-12.52-2.48-19.08-2.58-7.44-.11-15.14-.23-18.82-3.9s-3.79-11.38-3.9-18.82c-.1-6.56-.2-13.34-2.58-19.08-2.48-6-7.31-11-12-15.91C35.21,138.24,30,132.81,30,128s5.21-10.24,10.24-15.5c4.67-4.86,9.5-9.9,12-15.9,2.38-5.74,2.48-12.52,2.58-19.08.11-7.44.23-15.14,3.9-18.82s11.38-3.79,18.82-3.9c6.56-.1,13.34-.2,19.08-2.58,6-2.48,11-7.31,15.91-12C117.76,35.21,123.19,30,128,30s10.24,5.21,15.5,10.24c4.86,4.67,9.9,9.5,15.9,12,5.74,2.38,12.52,2.48,19.08,2.58,7.44.11,15.14.23,18.82,3.9s3.79,11.38,3.9,18.82c.1,6.56.2,13.34,2.58,19.08,2.48,6,7.31,11,12,15.91,5,5.25,10.24,10.68,10.24,15.49S220.79,138.24,215.76,143.5ZM172.24,99.76a6,6,0,0,1,0,8.48l-56,56a6,6,0,0,1-8.48,0l-24-24a6,6,0,0,1,8.48-8.48L112,151.51l51.76-51.75A6,6,0,0,1,172.24,99.76Z"/></svg><div><p class="uxt-label">Backed by research</p><p class="uxt-p uxt-p-xs">Nielsen heuristics and WCAG&nbsp;2.2</p></div></li>
-          <li><svg width="28" height="28" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M128,42a94,94,0,1,0,94,94A94.11,94.11,0,0,0,128,42Zm0,176a82,82,0,1,1,82-82A82.1,82.1,0,0,1,128,218ZM172.24,91.76a6,6,0,0,1,0,8.48l-40,40a6,6,0,1,1-8.48-8.48l40-40A6,6,0,0,1,172.24,91.76ZM98,16a6,6,0,0,1,6-6h48a6,6,0,0,1,0,12H104A6,6,0,0,1,98,16Z"/></svg><div><p class="uxt-label">Under 30 minutes</p><p class="uxt-p uxt-p-xs">For a homepage, with no plugin or&nbsp;login</p></div></li>
+          <li><svg width="24" height="24" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M26.22,94.41A6,6,0,0,0,26,96v16A38,38,0,0,0,42,143V216a6,6,0,0,0,6,6H208a6,6,0,0,0,6-6V143A38,38,0,0,0,230,112V96a5.91,5.91,0,0,0-.23-1.64L215.43,44.15A14.07,14.07,0,0,0,202,34H54A14.07,14.07,0,0,0,40.57,44.15Zm25.89-47A2,2,0,0,1,54,46H202a2,2,0,0,1,1.92,1.45L216.05,90H40ZM102,102h52v10a26,26,0,0,1-52,0Zm-64,0H90v10a26,26,0,0,1-38.18,23,6,6,0,0,0-1.65-1A26,26,0,0,1,38,112ZM202,210H54V148.66a38,38,0,0,0,42-16.21,37.95,37.95,0,0,0,64,0,38,38,0,0,0,42,16.21Zm3.83-76a6,6,0,0,0-1.65,1A26,26,0,0,1,166,112V102h52v10A26,26,0,0,1,205.83,134Z"/></svg><p class="uxt-label">Tuned to your store</p></li>
+          <li><svg width="24" height="24" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M222,128a6,6,0,0,1-6,6H128a6,6,0,0,1,0-12h88A6,6,0,0,1,222,128ZM128,70h88a6,6,0,0,0,0-12H128a6,6,0,0,0,0,12Zm88,116H128a6,6,0,0,0,0,12h88a6,6,0,0,0,0-12ZM83.76,43.76,56,71.51,44.24,59.76a6,6,0,0,0-8.48,8.48l16,16a6,6,0,0,0,8.48,0l32-32a6,6,0,0,0-8.48-8.48Zm0,64L56,135.51,44.24,123.76a6,6,0,1,0-8.48,8.48l16,16a6,6,0,0,0,8.48,0l32-32a6,6,0,0,0-8.48-8.48Zm0,64L56,199.51,44.24,187.76a6,6,0,0,0-8.48,8.48l16,16a6,6,0,0,0,8.48,0l32-32a6,6,0,0,0-8.48-8.48Z"/></svg><p class="uxt-label">Fixes ranked by impact</p></li>
+          <li><svg width="24" height="24" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M128,42a94,94,0,1,0,94,94A94.11,94.11,0,0,0,128,42Zm0,176a82,82,0,1,1,82-82A82.1,82.1,0,0,1,128,218ZM172.24,91.76a6,6,0,0,1,0,8.48l-40,40a6,6,0,1,1-8.48-8.48l40-40A6,6,0,0,1,172.24,91.76ZM98,16a6,6,0,0,1,6-6h48a6,6,0,0,1,0,12H104A6,6,0,0,1,98,16Z"/></svg><p class="uxt-label">Homepage done in under 30&nbsp;minutes</p></li>
         </ul>
         <div class="uxt-audit-audexa-actions">
           <a href="https://audexa.co/" class="uxt-button uxt-button-primary uxt-button-dark" target="_blank" rel="noopener">
@@ -708,7 +601,7 @@ body{margin:0}
               <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
             </span>
           </a>
-          <p class="uxt-p uxt-p-xs uxt-white">Homepage audit free during&nbsp;beta.<br>Full store&nbsp;$99.</p>
+          <p class="uxt-p uxt-p-xs uxt-white">Free homepage audit during&nbsp;beta</p>
         </div>
       </div>
       <div class="uxt-audit-play">
@@ -717,7 +610,7 @@ body{margin:0}
           <img src="https://new.ux.team/wp-content/uploads/2026/12/ux-audit-audexa-bar.webp" alt="" width="1152" height="81" loading="lazy" decoding="async">
           <div class="uxt-audit-play-view"><div class="uxt-audit-play-reel"><img src="https://new.ux.team/wp-content/uploads/2026/12/ux-audit-audexa-homepage.webp" alt="Sample store: homepage" width="1156" height="628" loading="lazy" decoding="async"><img src="https://new.ux.team/wp-content/uploads/2026/12/ux-audit-audexa-product.webp" alt="Sample store: product page" width="1156" height="628" loading="lazy" decoding="async"><img src="https://new.ux.team/wp-content/uploads/2026/12/ux-audit-audexa-cart.webp" alt="Sample store: cart" width="1156" height="628" loading="lazy" decoding="async"></div></div>
         </div>
-        <ul class="uxt-audit-play-spots"><li><i></i><p><b>Audexa spots</b><span>A headline that doesn't say what you sell, and no reviews near the&nbsp;top.</span></p></li><li><i></i><p><b>Audexa spots</b><span>Size guide, delivery date, and returns hidden away from the cart&nbsp;button.</span></p></li><li><i></i><p><b>Audexa spots</b><span>Delivery costs and fees that only appear in the&nbsp;cart.</span></p></li></ul>
+        <ul class="uxt-audit-play-spots"><li><i></i><p><b>Audexa spots</b><span>A headline that doesn't say what you&nbsp;sell.</span></p></li><li><i></i><p><b>Audexa spots</b><span>Delivery date and returns are&nbsp;hidden.</span></p></li><li><i></i><p><b>Audexa spots</b><span>Delivery costs only appear&nbsp;here.</span></p></li></ul>
         <div class="uxt-audit-play-bar">
           <label class="uxt-audit-play-toggle"><input type="checkbox" aria-label="Pause the animation"><svg width="20" height="20" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M200,34H160a14,14,0,0,0-14,14V208a14,14,0,0,0,14,14h40a14,14,0,0,0,14-14V48A14,14,0,0,0,200,34Zm2,174a2,2,0,0,1-2,2H160a2,2,0,0,1-2-2V48a2,2,0,0,1,2-2h40a2,2,0,0,1,2,2ZM96,34H56A14,14,0,0,0,42,48V208a14,14,0,0,0,14,14H96a14,14,0,0,0,14-14V48A14,14,0,0,0,96,34Zm2,174a2,2,0,0,1-2,2H56a2,2,0,0,1-2-2V48a2,2,0,0,1,2-2H96a2,2,0,0,1,2,2Z"/></svg><svg width="20" height="20" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M231.36,116.19,87.28,28.06a14,14,0,0,0-14.18-.27A13.69,13.69,0,0,0,66,39.87V216.13a13.69,13.69,0,0,0,7.1,12.08,14,14,0,0,0,14.18-.27l144.08-88.13a13.82,13.82,0,0,0,0-23.62Zm-6.26,13.38L81,217.7a2,2,0,0,1-2.06,0,1.78,1.78,0,0,1-1-1.61V39.87a1.78,1.78,0,0,1,1-1.61A2.06,2.06,0,0,1,80,38a2,2,0,0,1,1,.31L225.1,126.43a1.82,1.82,0,0,1,0,3.14Z"/></svg></label>
           <p><span>Homepage<i></i></span><span>Product<i></i></span><span>Cart<i></i></span></p>
@@ -727,7 +620,7 @@ body{margin:0}
   </div>
 </div>
 
-  <!-- ================= 14. CLIENT WORK ================= -->
+  <!-- ================= 12. CLIENT WORK ================= -->
   <!-- The same three cases, order and numbers as the B2B SaaS page (PART W, Figma 4156:4308). Keep them in step. -->
   <div class="uxt-full uxt-section uxt-audit-cases">
     <div class="uxt-container">
@@ -841,11 +734,10 @@ body{margin:0}
     </div>
   </div>
 
-  <!-- ================= 15. WHY UXTEAM ================= -->
+  <!-- ================= 13. WHY UXTEAM ================= -->
   <div class="uxt-full uxt-section uxt-audit-why">
     <div class="uxt-container">
       <div class="uxt-audit-why-top"><p class="uxt-subheading underline-sky-blue">Why UXTeam</p><h2 class="uxt-h2">Your team is too close to see it fresh. <span class="uxt-audit-quiet">We'll tell you plainly what's working, what isn't, and what can&nbsp;wait.</span></h2></div>
-      <ul class="uxt-audit-why-stats"><li><b class="uxt-audit-up">450+</b><span class="uxt-p uxt-p-sm">projects designed</span></li><li><b class="uxt-audit-up">8+</b><span class="uxt-p uxt-p-sm">years in business</span></li><li><b class="uxt-audit-up">3</b><span class="uxt-p uxt-p-sm">offices: India, UAE, and USA</span></li></ul>
       <ul class="uxt-audit-why-list">
         <li><svg width="32" height="32" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M112.6,158.43a58,58,0,1,0-57.2,0A93.83,93.83,0,0,0,5.21,196.72a6,6,0,0,0,10.05,6.56,82,82,0,0,1,137.48,0,6,6,0,0,0,10-6.56A93.83,93.83,0,0,0,112.6,158.43ZM38,108a46,46,0,1,1,46,46A46.06,46.06,0,0,1,38,108Zm211,97a6,6,0,0,1-8.3-1.74A81.8,81.8,0,0,0,172,166a6,6,0,0,1,0-12,46,46,0,1,0-17.08-88.73,6,6,0,1,1-4.46-11.14,58,58,0,0,1,50.14,104.3,93.83,93.83,0,0,1,50.19,38.29A6,6,0,0,1,249,205Z"/></svg><h3 class="uxt-h3-sm">Senior people only</h3><p class="uxt-p uxt-p-xs">Nobody learns the job on your&nbsp;product.</p></li>
         <li><svg width="32" height="32" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M196.89,130.94,144.4,111.6,125.06,59.11a13.92,13.92,0,0,0-26.12,0L79.6,111.6,27.11,130.94a13.92,13.92,0,0,0,0,26.12L79.6,176.4l19.34,52.49a13.92,13.92,0,0,0,26.12,0L144.4,176.4l52.49-19.34a13.92,13.92,0,0,0,0-26.12Zm-4.15,14.86-55.08,20.3a6,6,0,0,0-3.56,3.56l-20.3,55.08a1.92,1.92,0,0,1-3.6,0L89.9,169.66a6,6,0,0,0-3.56-3.56L31.26,145.8a1.92,1.92,0,0,1,0-3.6l55.08-20.3a6,6,0,0,0,3.56-3.56l20.3-55.08a1.92,1.92,0,0,1,3.6,0l20.3,55.08a6,6,0,0,0,3.56,3.56l55.08,20.3a1.92,1.92,0,0,1,0,3.6ZM146,40a6,6,0,0,1,6-6h18V16a6,6,0,0,1,12,0V34h18a6,6,0,0,1,0,12H182V64a6,6,0,0,1-12,0V46H152A6,6,0,0,1,146,40ZM246,88a6,6,0,0,1-6,6H230v10a6,6,0,0,1-12,0V94H208a6,6,0,0,1,0-12h10V72a6,6,0,0,1,12,0V82h10A6,6,0,0,1,246,88Z"/></svg><h3 class="uxt-h3-sm">AI helps, people decide</h3><p class="uxt-p uxt-p-xs">AI speeds up the first pass. A person owns every&nbsp;finding.</p></li>
@@ -855,7 +747,7 @@ body{margin:0}
     </div>
   </div>
 
-  <!-- ================= 16. AFTER THE AUDIT ================= -->
+  <!-- ================= 14. AFTER THE AUDIT ================= -->
   <div class="uxt-full uxt-section uxt-audit-next">
     <div class="uxt-container">
       <div class="uxt-heading">
@@ -883,7 +775,7 @@ body{margin:0}
     </div>
   </div>
 
-  <!-- ================= 17. FAQ ================= -->
+  <!-- ================= 15. FAQ ================= -->
   <div class="uxt-full uxt-section uxt-faq">
     <div class="uxt-container">
       <div class="uxt-heading">

@@ -41,16 +41,14 @@ Icons: `<!-- @icon name size="32" class="uxt-…" -->` inlines a Phosphor Light 
 | `capabilities.html` | Sticky tabs + stacked capability cards | `.uxt-wwd` only | `uxt-cap-tab`, `uxt-cap-card`. Needs `capabilities-script.html` once at the end of the page |
 | `why.html` | Why choose UXTeam, four icon columns | `.uxt-wwd` only | `uxt-why-item`, `uxt-why-icon` |
 | `audit-signs.html` | Four quote cards, each with a small drawing and what we'd look at | `.uxt-audit` only | `uxt-audit-sign` |
-| `audit-signs-b.html` | Self-check: six signs, each wired to where the audit looks first, with a live count and verdict in a bar that stays in view (CSS only) | `.uxt-audit` only | `uxt-audit-check`, `uxt-audit-link`, `uxt-audit-lead` |
-| `audit-layers.html` | Four questions and how we answer them, as a dark table | `.uxt-audit` only | `uxt-audit-layer` |
-| `audit-layers-b.html` | The same four layers side by side, one open at a time (CSS; hover needs `audit-count-script.html`) | `.uxt-audit` only | `uxt-audit-lanes`, `uxt-audit-lane` |
+| `audit-layers-b.html` | Four layers side by side, one open at a time (CSS; hover needs `audit-count-script.html`), closing strip below | `.uxt-audit` only | `uxt-audit-lanes`, `uxt-audit-lane`, `uxt-audit-close` |
 | `audit-parts.html` | The five deliverables as cards with glass drawings | `.uxt-audit` only | `uxt-audit-tiles` |
 | `audit-report.html` | Sample report in five tabs, an accordion on mobile (CSS only) | `.uxt-audit` only | `uxt-audit-viewer`, `uxt-audit-tab`, `uxt-audit-doc` |
 | `audit-areas.html` | What we look at: six common trouble spots in a ruled grid with small drawings | `.uxt-audit` only | `uxt-audit-areas-grid`, `uxt-audit-sketch` |
 | `audit-needs.html` | Four things to share; each switch turns an estimate in the finding into a fact and raises the accuracy line (CSS only) | `.uxt-audit` only | `uxt-audit-give`, `uxt-audit-tools`, `uxt-audit-accuracy`, `uxt-audit-slot` |
 | `audit-audexa.html` | Card for Audexa, a separate product: features, prices, and a looping player with pause (CSS only) | `.uxt-audit` only | `uxt-audit-audexa-card`, `uxt-audit-play` |
-| `audit-count-script.html` | Counts numbers up once in view; opens layers on hover (How we find it, option B) | `.uxt-audit` only | `uxt-audit-up` |
-| `audit-timeline.html` | Four stages with We do, You give and You get, beside a sticky heading | `.uxt-audit` only | `uxt-audit-timeline` |
+| `audit-count-script.html` | Counts numbers up once in view; opens layers on hover (How we find it) | `.uxt-audit` only | `uxt-audit-up` |
+| `audit-timeline.html` | Heading and both audit times beside four one-sentence steps | `.uxt-audit` only | `uxt-audit-stage` |
 
 A section that works only inside `.uxt-wwd` or `.uxt-about` is used on another page only after its styles move to a shared PART (CSS-GUIDE 5.4).
 
