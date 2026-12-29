@@ -25,7 +25,7 @@ Page: `src/pages/ux-audit.html`. Styles: PART AD (`src/css/parts/part-ad-audit.c
 | 7 | How we find it, option B | Same | New: four layers side by side, one open at a time |
 | 8 | What you get | What do I get? | SaaS offer cards and glass drawings |
 | 9 | What you get, option B | Same | Eleken and Baymard: see the report first |
-| 10 | What we need from you | What do I have to prepare? | New: switches fill in one sample finding |
+| 10 | What we need from you | What do I have to prepare? | New: each source adds a layer to the same screen and a line to the finding |
 | 11 | How it runs | How long, and what do you need? | Halo Lab |
 | 12 | Is an audit right for you | Why not AI, or a redesign? | Why choose UXTeam: comparison table |
 | 13 | Audexa card | I run a store. Is there something faster? | A small card in Audexa's own colors, so it reads as a separate product |
@@ -42,11 +42,11 @@ The five deliverables use the names on the What we do card: UX and Conversion Au
 
 ## What we need from you: how it works
 
-One sentence about the problem is enough to start. Analytics, recordings and customer feedback are switches. Each fills one line of the same sample finding: how big it is, where people hesitate, why it happens. Lines without a source say what would fill them. Up to one extra source the last line suggests a high-level audit, from two on a detailed one.
+Four cards on top say what to share. The problem is always on and is enough to start. Each other card is a switch that adds a layer to the same sample sign-up screen: analytics show how many people are left at each field, recordings show the pause, feedback shows the quote. The matching line of the finding fills in beside it, with the same number. Lines without a source say what would fill them. Up to one extra source the last line suggests a high-level audit, from two on a detailed one.
 
 ## Motion
 
-Cards never lift or shift. Nothing loops. Content never waits for the scroll.
+Cards never lift or shift. Only the logo strip and the Audexa player loop; the player has a pause button. Content never waits for the scroll.
 
 | When | What |
 |---|---|

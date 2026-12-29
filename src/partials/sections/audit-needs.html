@@ -1,37 +1,47 @@
 <!--
-  SECTION: What we need from you. The reader picks what they can share, and one sample finding fills in
-  beside it: a claim, then its size, the moment, and the reason. Empty parts say what would fill them.
+  SECTION: What we need from you. Four things to share sit on top. Each one switched on adds a layer to the
+  same sample screen below (drop-off, hesitation, a quote) and fills its line of the finding beside it.
   The last line names the audit that fits: high-level, or detailed from two extra sources on.
   Checkboxes and CSS only, no script; nothing is stored. All data is invented and labeled as a sample.
-  Scope: PART AD (.uxt-audit). At 1024 and below the finding sits under the list.
+  Scope: PART AD (.uxt-audit). At 1024 and below the finding sits under the screen.
 -->
 <div class="uxt-full uxt-section uxt-audit-needs">
   <div class="uxt-container">
-    <!-- @include partials/elements/heading-intro.html sub="What we need from you" title="The more you share, the more we can&nbsp;prove" intro="One sentence is enough to start. Switch on what you have, and watch the same finding get&nbsp;stronger." -->
-    <div class="uxt-audit-needs-grid">
-      <div class="uxt-audit-needs-side">
-        <p class="uxt-accent uxt-audit-slate">What you can share</p>
-        <ul class="uxt-audit-gives">
-          <li class="uxt-audit-give is-locked"><!-- @icon chat-text size="28" --><div><h3 class="uxt-h3-sm">The problem, in a sentence</h3><p class="uxt-p uxt-p-xs">Plus a way into the product, and one person to ask</p></div><span class="uxt-audit-tag">Enough to start</span></li>
-          <li><label class="uxt-audit-give"><input type="checkbox" class="uxt-audit-switch" checked><!-- @icon chart-bar size="28" --><span><span class="uxt-label">Analytics</span><span class="uxt-p uxt-p-xs">Google Analytics, Mixpanel, Amplitude, or similar</span></span></label></li>
-          <li><label class="uxt-audit-give"><input type="checkbox" class="uxt-audit-switch"><!-- @icon video-camera size="28" --><span><span class="uxt-label">Recordings and heatmaps</span><span class="uxt-p uxt-p-xs">Hotjar, Microsoft Clarity, FullStory, or similar</span></span></label></li>
-          <li><label class="uxt-audit-give"><input type="checkbox" class="uxt-audit-switch"><!-- @icon chats-circle size="28" --><span><span class="uxt-label">What customers say</span><span class="uxt-p uxt-p-xs">Support tickets, reviews, surveys, or sales notes</span></span></label></li>
-        </ul>
-        <p class="uxt-audit-aside"><!-- @icon info size="24" --><span class="uxt-p uxt-p-xs">No tools set up? Start with the problem. We'll tell you what to track&nbsp;next.</span></p>
+    <!-- @include partials/elements/heading-intro.html sub="What we need from you" title="The more you share, the more we can&nbsp;prove" intro="Your problem is enough to start. Switch on what else you have, and see what it adds to the&nbsp;report." -->
+    <ul class="uxt-audit-gives">
+        <li class="uxt-audit-give is-locked"><!-- @icon chat-text size="32" --><span class="uxt-audit-tag">Enough to start</span><p class="uxt-label">Your problem</p><p class="uxt-p uxt-p-xs">One sentence, a login, and one person to&nbsp;ask</p></li>
+        <li><label class="uxt-audit-give"><!-- @icon chart-bar size="32" --><input type="checkbox" class="uxt-audit-switch" checked><span class="uxt-label">Analytics</span><span class="uxt-p uxt-p-xs">Google Analytics, Mixpanel, Amplitude</span></label></li>
+        <li><label class="uxt-audit-give"><!-- @icon video-camera size="32" --><input type="checkbox" class="uxt-audit-switch"><span class="uxt-label">Recordings</span><span class="uxt-p uxt-p-xs">Hotjar, Microsoft Clarity, FullStory</span></label></li>
+        <li><label class="uxt-audit-give"><!-- @icon chats-circle size="32" --><input type="checkbox" class="uxt-audit-switch"><span class="uxt-label">Customer feedback</span><span class="uxt-p uxt-p-xs">Support tickets, reviews, sales&nbsp;notes</span></label></li>
+    </ul>
+    <div class="uxt-audit-finding">
+      <div class="uxt-audit-shot" aria-hidden="true">
+        <p class="uxt-audit-shot-top"><span>Your sign-up page</span><span class="uxt-audit-shot-key">Still here</span></p>
+        <div class="uxt-audit-shot-grid">
+          <p class="uxt-audit-shot-title">Start your free trial</p>
+          <p class="uxt-audit-shot-field">Full name</p><p class="uxt-audit-shot-stat"><i></i><b>94%</b><em>?</em></p>
+          <p class="uxt-audit-shot-field">Work email</p><p class="uxt-audit-shot-stat"><i></i><b>88%</b><em>?</em></p>
+          <p class="uxt-audit-shot-field">Company size</p><p class="uxt-audit-shot-stat"><i></i><b>81%</b><em>?</em></p>
+          <p class="uxt-audit-shot-field is-drop">Phone number<span class="uxt-audit-shot-heat"></span><span class="uxt-audit-shot-pause"><!-- @icon cursor size="20" -->18s pause</span></p><p class="uxt-audit-shot-stat is-drop"><i></i><b>33%</b><em>?</em></p>
+          <p class="uxt-audit-shot-field is-button">Create account</p><p class="uxt-audit-shot-stat is-end"><i></i><b>26%</b><em>?</em></p>
+          <b class="uxt-audit-pin is-1">1</b><b class="uxt-audit-pin is-2">2</b><b class="uxt-audit-pin is-3">3</b>
+        </div>
+        <div class="uxt-audit-shot-voice"><p class="uxt-audit-shot-quote"><b class="uxt-audit-pin">4</b>&ldquo;I just wanted a price. Why do you need my&nbsp;number?&rdquo;</p><p class="uxt-audit-shot-guess">Without feedback, the reason is a&nbsp;guess</p></div>
       </div>
-      <div class="uxt-audit-finding">
+      <div class="uxt-audit-finding-text">
         <p class="uxt-audit-finding-top"><b>One finding in your report</b><span class="uxt-audit-stamp">Sample</span></p>
         <h3 class="uxt-h3">People give up on the sign-up&nbsp;form</h3>
-        <ul class="uxt-audit-slots">
-            <li class="uxt-audit-slot is-1"><p class="uxt-audit-slot-q">What's wrong</p><div class="uxt-audit-slot-full"><p class="uxt-p uxt-p-sm">The form asks for too much before it shows any value.</p><span class="uxt-audit-slot-src">From expert review</span></div></li>
-            <li class="uxt-audit-slot is-2"><p class="uxt-audit-slot-q">How big it is</p><div class="uxt-audit-slot-full"><svg viewBox="0 0 300 92" width="300" height="92" fill="none" aria-hidden="true" focusable="false"><rect x="0" y="4" width="300" height="20" rx="5" fill="#0A1B33"/><rect x="0" y="34" width="231" height="20" rx="5" fill="#0A1B33"/><rect x="0" y="64" width="72" height="20" rx="5" fill="#C62828"/><g font-size="13" font-weight="600"><text x="10" y="18.500" fill="#FFFFFF">Open the form</text><text x="10" y="48.500" fill="#FFFFFF">Start typing</text><text x="82" y="78.500" fill="#0A1B33">Finish</text></g></svg><p class="uxt-p uxt-p-sm">Only one in four people who open the form finish&nbsp;it.</p><span class="uxt-audit-slot-src">From your analytics</span></div><p class="uxt-audit-slot-ask"><!-- @icon plus size="20" -->Add analytics to see how many people it affects</p></li>
-            <li class="uxt-audit-slot is-3"><p class="uxt-audit-slot-q">Where they hesitate</p><div class="uxt-audit-slot-full"><svg viewBox="0 0 300 92" width="300" height="92" fill="none" aria-hidden="true" focusable="false"><defs><radialGradient id="uxt-audit-heat"><stop stop-color="#C62828" stop-opacity="0.75"/><stop offset="0.45" stop-color="#FEDFBA" stop-opacity="0.9"/><stop offset="1" stop-color="#FEDFBA" stop-opacity="0"/></radialGradient></defs><g fill="#FFFFFF" stroke="#C1CCDE"><rect x="0.500" y="4.500" width="145" height="24" rx="5"/><rect x="154.500" y="4.500" width="145" height="24" rx="5"/><rect x="0.500" y="34.500" width="145" height="24" rx="5"/><rect x="154.500" y="34.500" width="145" height="24" rx="5"/></g><rect x="0" y="66" width="110" height="24" rx="12" fill="#0A1B33"/><ellipse cx="222" cy="47" rx="74" ry="38" fill="url(#uxt-audit-heat)"/><g font-size="12" fill="#5C6D85"><text x="10" y="20.500">Name</text><text x="164" y="20.500">Email</text><text x="10" y="50.500">Company</text></g><text x="164" y="50.500" font-size="12" font-weight="700" fill="#0A1B33">Phone number</text></svg><p class="uxt-p uxt-p-sm">Most stop at the phone number, then scroll back&nbsp;up.</p><span class="uxt-audit-slot-src">From recordings</span></div><p class="uxt-audit-slot-ask"><!-- @icon plus size="20" -->Add recordings to see the exact moment</p></li>
-            <li class="uxt-audit-slot is-4"><p class="uxt-audit-slot-q">Why it happens</p><div class="uxt-audit-slot-full"><p class="uxt-audit-slot-quote">&ldquo;I just wanted a price. Why do you need my&nbsp;number?&rdquo;</p><span class="uxt-audit-slot-src">From support tickets</span></div><p class="uxt-audit-slot-ask"><!-- @icon plus size="20" -->Add customer feedback to hear the reason</p></li>
-        </ul>
-        <div class="uxt-audit-finding-foot" aria-live="polite">
-          <p class="uxt-audit-proof"><i></i><i></i><i></i><i></i></p>
-          <p class="uxt-audit-fit-1"><b>An informed opinion</b>Fits a high-level audit, within 1 business&nbsp;week</p><p class="uxt-audit-fit-2"><b>An opinion with evidence</b>Fits a high-level audit, within 1 business&nbsp;week</p><p class="uxt-audit-fit-3"><b>A case your team can act on</b>Fits a detailed audit, within 2 business&nbsp;weeks</p><p class="uxt-audit-fit-4"><b>As close to proof as it gets</b>Fits a detailed audit, within 2 business&nbsp;weeks</p>
-        </div>
+        <ol class="uxt-audit-slots">
+          <li class="uxt-audit-slot is-1"><b class="uxt-audit-pin">1</b><div><p class="uxt-accent">What's wrong</p><div class="uxt-audit-slot-full"><p class="uxt-p uxt-p-sm">The form asks for a phone number before it shows any&nbsp;value.</p><span>From expert review</span></div></div></li>
+          <li class="uxt-audit-slot is-2"><b class="uxt-audit-pin">2</b><div><p class="uxt-accent">How big it is</p><div class="uxt-audit-slot-full"><p class="uxt-p uxt-p-sm">Only 26 of 100 people who start create an&nbsp;account.</p><span>From your analytics</span></div><p class="uxt-audit-slot-ask">Add analytics to see how many people it&nbsp;affects</p></div></li>
+          <li class="uxt-audit-slot is-3"><b class="uxt-audit-pin">3</b><div><p class="uxt-accent">Where they hesitate</p><div class="uxt-audit-slot-full"><p class="uxt-p uxt-p-sm">Most stop at the phone number, then scroll back&nbsp;up.</p><span>From recordings</span></div><p class="uxt-audit-slot-ask">Add recordings to see the exact&nbsp;moment</p></div></li>
+          <li class="uxt-audit-slot is-4"><b class="uxt-audit-pin">4</b><div><p class="uxt-accent">Why it happens</p><div class="uxt-audit-slot-full"><p class="uxt-p uxt-p-sm">They think a sales call comes&nbsp;next.</p><span>From support tickets</span></div><p class="uxt-audit-slot-ask">Add customer feedback to hear the&nbsp;reason</p></div></li>
+        </ol>
+      </div>
+      <div class="uxt-audit-finding-foot">
+        <p class="uxt-audit-proof" aria-hidden="true"><i></i><i></i><i></i><i></i></p>
+        <div aria-live="polite"><p class="uxt-audit-fit-1"><b>An informed opinion</b>Fits a high-level audit, within 1 business&nbsp;week</p><p class="uxt-audit-fit-2"><b>An opinion with evidence</b>Fits a high-level audit, within 1 business&nbsp;week</p><p class="uxt-audit-fit-3"><b>A case your team can act on</b>Fits a detailed audit, within 2 business&nbsp;weeks</p><p class="uxt-audit-fit-4"><b>As close to proof as it gets</b>Fits a detailed audit, within 2 business&nbsp;weeks</p></div>
+        <p class="uxt-audit-finding-tip">No tools set up? Start with the problem. We'll tell you what to track&nbsp;next.</p>
       </div>
     </div>
   </div>

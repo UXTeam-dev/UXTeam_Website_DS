@@ -2,6 +2,14 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.1.20 · 29 Dec 2026
+
+UX Audit page after the fifth review.
+- Client logos without boxes, all in white (this page only).
+- What we look at: same drawings, now with a few real words in them.
+- What we need from you is rebuilt: four cards on top, one sample screen that gains a layer per source, and the finding beside it.
+- Audexa card is taller, with four features and a looping player that can be paused.
+
 ## 2.1.19 · 29 Dec 2026
 
 UX Audit page after the fourth review.

@@ -1,6 +1,8 @@
 <!--
   SECTION: a card for Audexa (https://audexa.co/), a separate product built by UXTeam. It keeps its own logo
-  and colors so nobody takes it for this service. Facts, prices and screen are from audexa.co, read on
+  and colors so nobody takes it for this service. The player on the right rebuilds the animation of the
+  audexa.co hero from its own screens, in CSS (audexa.co has no video file). It loops, so it has a pause
+  button; with reduced motion it stands still. Facts, prices and screens are from audexa.co, read on
   29 Dec 2026: check them there before a change. Images: assets/images/ux-audit/ux-audit-audexa-*.
   Scope: PART AD (.uxt-audit).
 -->
@@ -11,7 +13,13 @@
         <img class="uxt-audit-audexa-logo" src="/wp-content/uploads/2026/12/ux-audit-audexa-logo.svg" alt="Audexa, in beta" width="149" height="24" loading="lazy" decoding="async">
         <p class="uxt-subheading underline-white uxt-white">A separate product</p>
         <h2 class="uxt-h3 uxt-white">Run an online store? Try&nbsp;Audexa</h2>
-        <p class="uxt-p uxt-p-sm uxt-white">An AI audit tool built by UXTeam, with its own site and plans. Add your store link to see why shoppers leave and what to fix&nbsp;first.</p>
+        <p class="uxt-p uxt-p-sm uxt-white">An AI audit tool built by UXTeam, with its own site and plans. It shows why shoppers leave your store and what to fix&nbsp;first.</p>
+        <ul class="uxt-audit-audexa-list">
+          <li><!-- @icon storefront size="28" --><div><p class="uxt-label">Tuned to your store</p><p class="uxt-p uxt-p-xs">Your catalog, region, and&nbsp;shoppers</p></div></li>
+          <li><!-- @icon list-checks size="28" --><div><p class="uxt-label">Ranked by impact</p><p class="uxt-p uxt-p-xs">Every issue comes with a clear&nbsp;fix</p></div></li>
+          <li><!-- @icon seal-check size="28" --><div><p class="uxt-label">Backed by research</p><p class="uxt-p uxt-p-xs">Nielsen heuristics and WCAG&nbsp;2.2</p></div></li>
+          <li><!-- @icon timer size="28" --><div><p class="uxt-label">Under 30 minutes</p><p class="uxt-p uxt-p-xs">For a homepage, with no plugin or&nbsp;login</p></div></li>
+        </ul>
         <div class="uxt-audit-audexa-actions">
           <a href="https://audexa.co/" class="uxt-button uxt-button-primary uxt-button-dark" target="_blank" rel="noopener">
             <span class="uxt-button-label">Visit Audexa</span>
@@ -23,9 +31,17 @@
           <p class="uxt-p uxt-p-xs uxt-white">Homepage audit free during beta. Full store&nbsp;$99.</p>
         </div>
       </div>
-      <div class="uxt-audit-audexa-art">
-        <img src="/wp-content/uploads/2026/12/ux-audit-audexa-homepage.webp" alt="A sample store homepage" width="1192" height="1032" loading="lazy" decoding="async">
-        <p><b>Audexa&nbsp;spots</b>A headline that doesn't say what&nbsp;you&nbsp;sell</p>
+      <div class="uxt-audit-play">
+        <p class="uxt-audit-play-grade"><span><i>S</i><i>A</i><b>B</b><i>C</i><i>D</i></span><em>Store grade</em><strong>Room to improve</strong></p>
+        <div class="uxt-audit-play-store">
+          <img src="/wp-content/uploads/2026/12/ux-audit-audexa-bar.webp" alt="" width="1152" height="81" loading="lazy" decoding="async">
+          <div class="uxt-audit-play-view"><div class="uxt-audit-play-reel"><img src="/wp-content/uploads/2026/12/ux-audit-audexa-homepage.webp" alt="Sample store: homepage" width="1156" height="628" loading="lazy" decoding="async"><img src="/wp-content/uploads/2026/12/ux-audit-audexa-product.webp" alt="Sample store: product page" width="1156" height="628" loading="lazy" decoding="async"><img src="/wp-content/uploads/2026/12/ux-audit-audexa-cart.webp" alt="Sample store: cart" width="1156" height="628" loading="lazy" decoding="async"></div></div>
+        </div>
+        <ul class="uxt-audit-play-spots"><li><i></i><p><b>Audexa spots</b><span>A headline that doesn't say what you sell, and no reviews near the&nbsp;top.</span></p></li><li><i></i><p><b>Audexa spots</b><span>Size guide, delivery date, and returns hidden away from the cart&nbsp;button.</span></p></li><li><i></i><p><b>Audexa spots</b><span>Delivery costs and fees that only appear in the&nbsp;cart.</span></p></li></ul>
+        <div class="uxt-audit-play-bar">
+          <label class="uxt-audit-play-toggle"><input type="checkbox" aria-label="Pause the animation"><!-- @icon pause size="20" --><!-- @icon play size="20" --></label>
+          <p><span>Homepage<i></i></span><span>Product<i></i></span><span>Cart<i></i></span></p>
+        </div>
       </div>
     </div>
   </div>
