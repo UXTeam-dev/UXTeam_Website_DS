@@ -2,6 +2,11 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.120
+
+- Profit First (576:2): the old dashboard callout (576:458) is highlighted. It is now sky blue with "a debit card ad" and "no clear next step" in bold, and matching sky dashed outlines sit on the debit card banner and on the small Link, Update and Allocate buttons in the screenshot.
+- What we found (576:206) is now a dark section: Ink background, cards in White 12% with a White 20% border, white headline and numbers, White 60% labels and descriptions, a sky eyebrow, and sky arrow circles with ink arrows.
+
 ## 2.2.119
 
 - Profit First onboarding card titles, per UXTeam: *Web app onboarding screen was scattered.* (576:412) and *Mobile onboarding had 15 screens before any result.* (576:422); the mobile copy now reads "The bank choice came at step 12, as an option. Then owners reached a dashboard with no next step."
