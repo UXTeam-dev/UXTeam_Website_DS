@@ -777,11 +777,10 @@
 }
 
 /* ---------- 1. Hero (detail page: SL-12, title, lockup, intro) ---------- */
-/* The text ends on slate, then a long fade eases out to pure white, so no
-   edge shows where the next section starts */
+/* Solid Navy, by the owner's request, in place of the hero gradient */
 .uxt-cxaudit .uxt-hero {
-    padding: 176px 0 470px;
-    background: linear-gradient(180deg, #0d1315 0%, rgba(10, 27, 51, 0.9) 30%, #5c6d85 59%, rgba(92, 109, 133, 0.76) 66%, rgba(92, 109, 133, 0.48) 75%, rgba(92, 109, 133, 0.24) 83%, rgba(92, 109, 133, 0.08) 92%, rgba(92, 109, 133, 0) 100%), #ffffff;
+    padding: 176px 0 120px;
+    background: var(--uxt-color-navy);
 }
 
 /* Inner page H1: Aeonik Medium 64 (LLM.md 8.4) */
@@ -833,7 +832,7 @@
 
 /* ---------- 2. Journey map ---------- */
 .uxt-cxaudit .uxt-cxaudit-journey {
-    padding-top: 0;
+    padding-top: 110px;
 }
 
 /* Sector tabs: three equal tabs that form the top edge of the board */
@@ -1369,7 +1368,7 @@
 /* ---------- Tablet: no lines, boxes wrap, the card opens in the flow ---------- */
 @media (max-width: 1024px) {
     .uxt-cxaudit .uxt-hero {
-        padding: 136px 0 380px;
+        padding: 136px 0 96px;
     }
     .uxt-cxaudit .uxt-hero .uxt-h1 {
         font-size: 48px !important;
@@ -1457,7 +1456,7 @@
         padding-top: 340px;
     }
     .uxt-cxaudit .uxt-hero {
-        padding: 112px 0 320px;
+        padding: 112px 0 72px;
     }
     .uxt-cxaudit .uxt-hero .uxt-h1 {
         font-size: 32px !important;
@@ -1490,6 +1489,9 @@
     .uxt-cxaudit .uxt-cxaudit-tab {
         min-height: 56px;
         font-size: 17px !important;
+    }
+    .uxt-cxaudit .uxt-cxaudit-journey {
+        padding-top: 72px;
     }
     .uxt-cxaudit .uxt-cxaudit-intro {
         margin: -12px auto 32px !important;
