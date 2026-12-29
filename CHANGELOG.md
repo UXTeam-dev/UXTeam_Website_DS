@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.115
+
+- Profit First (576:353, website audit positioning map): rebuilt as one rounded plot with a center cross, the "Believe and convert" quadrant tinted Aqua 22%, quadrant names in the corners and axis titles with arrows. Dots are now round logo markers with names: Xero, Relay, YNAB and Found, plus Profit First App before (grey ring) and as the redesign target (navy ring and halo), joined by a dashed arrow. Logos are the companies' own site icons, fetched through Google's favicon service; the body copy now says "Each logo is a company's website". Competitor logos may need a trademark check before the page goes public.
+
 ## 2.2.114
 
 - Profit First (576:382, "Where visits went"): restyled to match the app audit's bar chart (576:460), in light colors. A caps finding ("Visits stopped on the homepage") and a base line, a label column, 20px bars with 4px corners in Steel 35%, the share in semibold right after each bar with the count beside it, and the key row ("Reached the app") highlighted with a navy bar and bold label.
