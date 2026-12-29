@@ -127,6 +127,7 @@
   var svg = map.querySelector('.uxt-cxaudit-wires');
   var card = map.querySelector('.uxt-cxaudit-card');
   var rows = [].slice.call(map.querySelectorAll('.uxt-cxaudit-stage'));
+  var losses = [].slice.call(page.querySelectorAll('.uxt-cxaudit-loss'));
   var tabs = [].slice.call(page.querySelectorAll('.uxt-cxaudit-tab'));
   var buttons = {};
   [].forEach.call(map.querySelectorAll('.uxt-cxaudit-node'), function (b) { buttons[b.getAttribute('data-node')] = b; });
@@ -157,7 +158,8 @@
     STAGES.forEach(function (st, i) {
       var title = sec.stage[i] || st.title;
       rows[i].querySelector('[data-stage-title]').textContent = title;
-      rows[i].querySelector('[data-stage-drop]').innerHTML = items(sec.drop[i] || st.drop);
+      losses[i].querySelector('[data-loss-title]').textContent = title;
+      losses[i].querySelector('[data-stage-drop]').innerHTML = items(sec.drop[i] || st.drop);
       Object.keys(st.nodes).forEach(function (id) {
         var base = st.nodes[id];
         var own = sec.nodes[id] || {};

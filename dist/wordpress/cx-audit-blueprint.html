@@ -29,7 +29,7 @@
   <!-- ================= 2. JOURNEY MAP ================= -->
   <!--
   SECTION: Journey map (CX audit blueprint). A stage by stage map of touchpoints,
-  with the drop-offs between stages, a sector switch and a details card.
+  with a sector switch, a details card and, below the map, the drop-offs per stage.
   Works inside: .uxt-cxaudit (PART W). Needs sections/journey-map-script.html once,
   at the end of the page. Without the script it still reads as a full map (Fitness).
   The labels here are the Fitness ones; the script holds the other sectors and what
@@ -42,22 +42,7 @@
   <h2 class="uxt-h2">From first ad to referral</h2>
 </div>
 
-      <div class="uxt-cxaudit-legend">
-        <div class="uxt-cxaudit-legend-item">
-          <span class="uxt-cxaudit-key" aria-hidden="true"></span>
-          <div>
-            <p class="uxt-label">Touchpoints</p>
-            <p class="uxt-p uxt-p-xs">Each box is a touchpoint. Hover it to see where people come from and go next. Click it for what we audit&nbsp;and&nbsp;track.</p>
-          </div>
-        </div>
-        <div class="uxt-cxaudit-legend-item">
-          <span class="uxt-cxaudit-key uxt-cxaudit-key-drop" aria-hidden="true"></span>
-          <div>
-            <p class="uxt-label">Drop-offs</p>
-            <p class="uxt-p uxt-p-xs">The gray notes show where people are lost between stages. Between two platforms there is usually no tracking, so these gaps are hard to measure. That is why clear user segments and connected data matter most here.</p>
-          </div>
-        </div>
-      </div>
+      <p class="uxt-p uxt-cxaudit-intro">Each box is a touchpoint. Hover it to see where people come from and go next. Click it for what we audit&nbsp;and&nbsp;track.</p>
 
       <div class="uxt-cxaudit-tabs" role="group" aria-label="Sector">
         <button type="button" class="uxt-cxaudit-tab is-active" data-sector="fitness" aria-pressed="true">Fitness</button>
@@ -66,11 +51,6 @@
       </div>
       <div class="uxt-cxaudit-map">
         <svg class="uxt-cxaudit-wires" aria-hidden="true" focusable="false"></svg>
-        <div class="uxt-cxaudit-heads" aria-hidden="true">
-          <span class="uxt-accent">Stage</span>
-          <span class="uxt-accent">Touchpoints</span>
-          <span class="uxt-accent">Drop-offs</span>
-        </div>
         <ol class="uxt-cxaudit-board">
         <li class="uxt-cxaudit-stage" data-stage="0">
           <div class="uxt-cxaudit-stage-name">
@@ -89,13 +69,6 @@
               <button type="button" class="uxt-cxaudit-node" data-node="mktsrc" aria-expanded="false">Booking apps</button>
             </div>
           </div>
-          <div class="uxt-cxaudit-drop">
-            <p class="uxt-label uxt-cxaudit-drop-title">Drop-offs</p>
-            <ul class="uxt-cxaudit-drop-list" data-stage-drop>
-              <li class="uxt-p uxt-p-xs">Clicked an ad or email, but the page never loaded</li>
-              <li class="uxt-p uxt-p-xs">Viewed a Maps or booking app profile, but took no action</li>
-            </ul>
-          </div>
         </li>
         <li class="uxt-cxaudit-stage" data-stage="1">
           <div class="uxt-cxaudit-stage-name">
@@ -112,13 +85,6 @@
               <button type="button" class="uxt-cxaudit-node" data-node="mkt" aria-expanded="false">Marketplace page</button>
             </div>
           </div>
-          <div class="uxt-cxaudit-drop">
-            <p class="uxt-label uxt-cxaudit-drop-title">Drop-offs</p>
-            <ul class="uxt-cxaudit-drop-list" data-stage-drop>
-              <li class="uxt-p uxt-p-xs">Left the landing page or website without exploring</li>
-              <li class="uxt-p uxt-p-xs">Saw the app store page, but never installed</li>
-            </ul>
-          </div>
         </li>
         <li class="uxt-cxaudit-stage" data-stage="2">
           <div class="uxt-cxaudit-stage-name">
@@ -134,12 +100,6 @@
               <button type="button" class="uxt-cxaudit-node" data-node="cls" aria-expanded="false">Classes &amp; locations</button>
             </div>
           </div>
-          <div class="uxt-cxaudit-drop">
-            <p class="uxt-label uxt-cxaudit-drop-title">Drop-offs</p>
-            <ul class="uxt-cxaudit-drop-list" data-stage-drop>
-              <li class="uxt-p uxt-p-xs">Browsed plans, classes, reviews or chat, but took no step</li>
-            </ul>
-          </div>
         </li>
         <li class="uxt-cxaudit-stage" data-stage="3">
           <div class="uxt-cxaudit-stage-name">
@@ -153,12 +113,6 @@
               <button type="button" class="uxt-cxaudit-node" data-node="intro" aria-expanded="false">Buy an intro offer</button>
               <button type="button" class="uxt-cxaudit-node" data-node="enq" aria-expanded="false">Inquire</button>
             </div>
-          </div>
-          <div class="uxt-cxaudit-drop">
-            <p class="uxt-label uxt-cxaudit-drop-title">Drop-offs</p>
-            <ul class="uxt-cxaudit-drop-list" data-stage-drop>
-              <li class="uxt-p uxt-p-xs">Picked join, trial, offer or inquiry, but left before checkout</li>
-            </ul>
           </div>
         </li>
         <li class="uxt-cxaudit-stage" data-stage="4">
@@ -175,13 +129,6 @@
               <button type="button" class="uxt-cxaudit-node" data-node="f3" aria-expanded="false">Confirmed</button>
             </div>
           </div>
-          <div class="uxt-cxaudit-drop">
-            <p class="uxt-label uxt-cxaudit-drop-title">Drop-offs</p>
-            <ul class="uxt-cxaudit-drop-list" data-stage-drop>
-              <li class="uxt-p uxt-p-xs">Left at details or payment</li>
-              <li class="uxt-p uxt-p-xs">Confirmed, but never showed up</li>
-            </ul>
-          </div>
         </li>
         <li class="uxt-cxaudit-stage" data-stage="5">
           <div class="uxt-cxaudit-stage-name">
@@ -197,13 +144,6 @@
               <button type="button" class="uxt-cxaudit-node" data-node="appd" aria-expanded="false">App download</button>
             </div>
           </div>
-          <div class="uxt-cxaudit-drop">
-            <p class="uxt-label uxt-cxaudit-drop-title">Drop-offs</p>
-            <ul class="uxt-cxaudit-drop-list" data-stage-drop>
-              <li class="uxt-p uxt-p-xs">Ignored the welcome email or never installed the app</li>
-              <li class="uxt-p uxt-p-xs">Trial ended, never joined</li>
-            </ul>
-          </div>
         </li>
         <li class="uxt-cxaudit-stage" data-stage="6">
           <div class="uxt-cxaudit-stage-name">
@@ -218,13 +158,6 @@
               <button type="button" class="uxt-cxaudit-node" data-node="portal" aria-expanded="false">Member portal</button>
             </div>
           </div>
-          <div class="uxt-cxaudit-drop">
-            <p class="uxt-label uxt-cxaudit-drop-title">Drop-offs</p>
-            <ul class="uxt-cxaudit-drop-list" data-stage-drop>
-              <li class="uxt-p uxt-p-xs">Stopped visiting or using the app</li>
-              <li class="uxt-p uxt-p-xs">Ignored reminders and offers</li>
-            </ul>
-          </div>
         </li>
         <li class="uxt-cxaudit-stage" data-stage="7">
           <div class="uxt-cxaudit-stage-name">
@@ -237,13 +170,6 @@
               <button type="button" class="uxt-cxaudit-node" data-node="cancel" aria-expanded="false">Freezes or cancels</button>
               <button type="button" class="uxt-cxaudit-node" data-node="renew" aria-expanded="false">Renews · upgrades</button>
             </div>
-          </div>
-          <div class="uxt-cxaudit-drop">
-            <p class="uxt-label uxt-cxaudit-drop-title">Drop-offs</p>
-            <ul class="uxt-cxaudit-drop-list" data-stage-drop>
-              <li class="uxt-p uxt-p-xs">Payment failed and was never updated</li>
-              <li class="uxt-p uxt-p-xs">Froze or cancelled, never came back</li>
-            </ul>
           </div>
         </li>
         <li class="uxt-cxaudit-stage" data-stage="8">
@@ -259,16 +185,80 @@
               <button type="button" class="uxt-cxaudit-node" data-node="share" aria-expanded="false">Shares on social</button>
             </div>
           </div>
-          <div class="uxt-cxaudit-drop">
-            <p class="uxt-label uxt-cxaudit-drop-title">Drop-offs</p>
+        </li>
+        </ol>
+        <div class="uxt-cxaudit-card" id="uxt-cxaudit-card" role="dialog" aria-label="Touchpoint details" hidden></div>
+      </div>
+
+      <!-- Below the map, inside the same tabs: what is lost after each stage -->
+      <div class="uxt-cxaudit-losses">
+        <div class="uxt-cxaudit-losses-head">
+          <h3 class="uxt-h3">Where people drop off</h3>
+          <p class="uxt-p uxt-p-sm">Between two platforms there is usually no tracking, so these gaps are hard to measure. That is why clear user segments and connected data matter most&nbsp;here.</p>
+        </div>
+        <ol class="uxt-cxaudit-losses-list">
+          <li class="uxt-cxaudit-loss">
+            <p class="uxt-accent">01&nbsp; <span data-loss-title>Comes from</span></p>
+            <ul class="uxt-cxaudit-drop-list" data-stage-drop>
+              <li class="uxt-p uxt-p-xs">Clicked an ad or email, but the page never loaded</li>
+              <li class="uxt-p uxt-p-xs">Viewed a Maps or booking app profile, but took no action</li>
+            </ul>
+          </li>
+          <li class="uxt-cxaudit-loss">
+            <p class="uxt-accent">02&nbsp; <span data-loss-title>Lands on</span></p>
+            <ul class="uxt-cxaudit-drop-list" data-stage-drop>
+              <li class="uxt-p uxt-p-xs">Left the landing page or website without exploring</li>
+              <li class="uxt-p uxt-p-xs">Saw the app store page, but never installed</li>
+            </ul>
+          </li>
+          <li class="uxt-cxaudit-loss">
+            <p class="uxt-accent">03&nbsp; <span data-loss-title>Explores</span></p>
+            <ul class="uxt-cxaudit-drop-list" data-stage-drop>
+              <li class="uxt-p uxt-p-xs">Browsed plans, classes, reviews or chat, but took no step</li>
+            </ul>
+          </li>
+          <li class="uxt-cxaudit-loss">
+            <p class="uxt-accent">04&nbsp; <span data-loss-title>Takes a step</span></p>
+            <ul class="uxt-cxaudit-drop-list" data-stage-drop>
+              <li class="uxt-p uxt-p-xs">Picked join, trial, offer or inquiry, but left before checkout</li>
+            </ul>
+          </li>
+          <li class="uxt-cxaudit-loss">
+            <p class="uxt-accent">05&nbsp; <span data-loss-title>Checkout</span></p>
+            <ul class="uxt-cxaudit-drop-list" data-stage-drop>
+              <li class="uxt-p uxt-p-xs">Left at details or payment</li>
+              <li class="uxt-p uxt-p-xs">Confirmed, but never showed up</li>
+            </ul>
+          </li>
+          <li class="uxt-cxaudit-loss">
+            <p class="uxt-accent">06&nbsp; <span data-loss-title>First 30 days</span></p>
+            <ul class="uxt-cxaudit-drop-list" data-stage-drop>
+              <li class="uxt-p uxt-p-xs">Ignored the welcome email or never installed the app</li>
+              <li class="uxt-p uxt-p-xs">Trial ended, never joined</li>
+            </ul>
+          </li>
+          <li class="uxt-cxaudit-loss">
+            <p class="uxt-accent">07&nbsp; <span data-loss-title>Becomes a member</span></p>
+            <ul class="uxt-cxaudit-drop-list" data-stage-drop>
+              <li class="uxt-p uxt-p-xs">Stopped visiting or using the app</li>
+              <li class="uxt-p uxt-p-xs">Ignored reminders and offers</li>
+            </ul>
+          </li>
+          <li class="uxt-cxaudit-loss">
+            <p class="uxt-accent">08&nbsp; <span data-loss-title>Renews or leaves</span></p>
+            <ul class="uxt-cxaudit-drop-list" data-stage-drop>
+              <li class="uxt-p uxt-p-xs">Payment failed and was never updated</li>
+              <li class="uxt-p uxt-p-xs">Froze or cancelled, never came back</li>
+            </ul>
+          </li>
+          <li class="uxt-cxaudit-loss">
+            <p class="uxt-accent">09&nbsp; <span data-loss-title>Returns or recommends</span></p>
             <ul class="uxt-cxaudit-drop-list" data-stage-drop>
               <li class="uxt-p uxt-p-xs">Ignored the win-back</li>
               <li class="uxt-p uxt-p-xs">Never left a review or referred anyone</li>
             </ul>
-          </div>
-        </li>
+          </li>
         </ol>
-        <div class="uxt-cxaudit-card" id="uxt-cxaudit-card" role="dialog" aria-label="Touchpoint details" hidden></div>
       </div>
     </div>
   </div>
@@ -433,9 +423,9 @@
     </div>
   </div>
 
-  <!-- preview: footer only -->
-  <!-- This page ends with the footer only: switch the Book a Discovery Call card off
-       for this page in WordPress, as on the Insights pages (LLM.md 15.5). -->
+  <!-- footer only: uxt-cxaudit-end -->
+  <!-- This page ends with its own footer file, footer-cx-audit-blueprint.html: the site
+       footer without the Book a Discovery Call card. Switch the global one off here. -->
 
   <script>
 (function () {
@@ -559,6 +549,7 @@
   var svg = map.querySelector('.uxt-cxaudit-wires');
   var card = map.querySelector('.uxt-cxaudit-card');
   var rows = [].slice.call(map.querySelectorAll('.uxt-cxaudit-stage'));
+  var losses = [].slice.call(page.querySelectorAll('.uxt-cxaudit-loss'));
   var tabs = [].slice.call(page.querySelectorAll('.uxt-cxaudit-tab'));
   var buttons = {};
   [].forEach.call(map.querySelectorAll('.uxt-cxaudit-node'), function (b) { buttons[b.getAttribute('data-node')] = b; });
@@ -589,7 +580,8 @@
     STAGES.forEach(function (st, i) {
       var title = sec.stage[i] || st.title;
       rows[i].querySelector('[data-stage-title]').textContent = title;
-      rows[i].querySelector('[data-stage-drop]').innerHTML = items(sec.drop[i] || st.drop);
+      losses[i].querySelector('[data-loss-title]').textContent = title;
+      losses[i].querySelector('[data-stage-drop]').innerHTML = items(sec.drop[i] || st.drop);
       Object.keys(st.nodes).forEach(function (id) {
         var base = st.nodes[id];
         var own = sec.nodes[id] || {};

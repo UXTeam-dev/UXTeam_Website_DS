@@ -1084,7 +1084,7 @@ The booking card and footer are the same on every page (the footer global sectio
 | Detail | Case study, article | `uxt-home uxt-<key>` | Case study or article hero (design only) |
 | Inner | UXAudit, How we work, White label, industry pages | `uxt-home uxt-<key>` | Display hero, or a listing or light hero once built |
 
-Pages that should end with the footer only (the Insights listing and articles, and the CX audit blueprint) need the booking card switched off for that page in WordPress. That is a developer setting, listed in `docs/OPEN-ITEMS.md`. In the page file, `<!-- preview: footer only -->` leaves the card out of the preview.
+Pages that should end with the footer only (the Insights listing and articles, and the CX audit blueprint) need the booking card switched off for that page in WordPress. That is a developer setting, listed in `docs/OPEN-ITEMS.md`. In the page file, `<!-- footer only: uxt-key-end -->` makes the build write `dist/wordpress/footer-<page>.html` (the global footer without the card, in a wrapper with that class) and use it in the preview.
 
 ### 15.6 Page rules for pages still to come
 

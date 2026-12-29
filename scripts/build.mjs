@@ -114,13 +114,15 @@ document.querySelectorAll('.uxt-faq-question').forEach(function (b) {
 </script>`;
 
 // A page that ends with the footer only (LLM.md 15.5) says so with
-// <!-- preview: footer only -->. The preview then leaves out the booking card;
-// on the live site it is switched off for that page in WordPress.
-const FOOTER_ONLY = /<!--\s*preview: footer only\s*-->/;
-const withoutBookingCard = (footer) => {
+// <!-- footer only: uxt-key-end -->. The build then takes the main footer out of
+// footer-global.html (no booking card), puts it in a wrapper with that class for
+// the page's own background, uses it in the preview and writes it to
+// dist/wordpress/footer-<page>.html, to use on that page in place of the global one.
+const FOOTER_ONLY = /<!--\s*footer only: (uxt-[a-z0-9-]+)\s*-->/;
+const footerOnly = (footer, cls) => {
   const i = footer.search(/<!-- =+ 2\. MAIN FOOTER/);
   if (i < 0) throw new Error('footer-global.html: "2. MAIN FOOTER" comment not found');
-  return footer.slice(i);
+  return `<div class="uxt-full ${cls}">\n${footer.slice(i).trim()}\n</div>\n`;
 };
 
 function previewDoc(title, body, footer) {
@@ -161,7 +163,10 @@ export function build({ quiet = false } = {}) {
     const body = expand(readFileSync(join(SRC, 'pages', f), 'utf8'), f).trim() + '\n';
     writeFileSync(join(DIST, 'wordpress', f), body);
     const title = basename(f, '.html').replace(/-/g, ' ').replace(/^./, (c) => c.toUpperCase());
-    writeFileSync(join(DIST, 'preview', f), previewDoc(title, body, FOOTER_ONLY.test(body) ? withoutBookingCard(footer) : footer));
+    const only = body.match(FOOTER_ONLY);
+    const end = only ? footerOnly(footer, only[1]) : footer;
+    if (only) writeFileSync(join(DIST, 'wordpress', `footer-${f}`), end);
+    writeFileSync(join(DIST, 'preview', f), previewDoc(title, body, end));
   }
 
   // starters build too, so a broken include in a starter is caught early

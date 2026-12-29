@@ -8,12 +8,14 @@
    Reuses the homepage styles (Part C): hero, approach columns (Warm Glow),
    services band (Deep Navy) and process steps. This part adds:
      1. The detail page hero (SL-12): title, partner lockup, intro.
-     2. The journey map: legend, sector tabs joined to the board,
-        board, path lines, drop-off column, details card.
+     2. The journey map: intro, sector tabs joined to the board,
+        board, path lines, details card, drop-off list.
      3. What we audit: three white cards with spot illustrations on the
         homepage Warm Glow (Part C, uxt-approach).
      4. Eight numbered steps on the Deep Navy band.
      5. Four columns for the process steps, with inline 64px icons.
+     6. The site footer on this page: the gradient of the new site footer
+        (white to ink), without its Let's talk cards.
    ===================================================================== */
 
 /* ---------- Shared on this page ---------- */
@@ -146,36 +148,11 @@
     outline-offset: 4px;
 }
 
-.uxt-cxaudit .uxt-cxaudit-legend {
-    display: grid;
-    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
-    gap: 64px;
-    margin-bottom: 40px;
-}
-
-.uxt-cxaudit .uxt-cxaudit-legend-item {
-    display: flex;
-    align-items: flex-start;
-    gap: 16px;
-}
-
-/* The key repeats the map: a white box, a gray note */
-.uxt-cxaudit .uxt-cxaudit-key {
-    display: flex;
-    flex: none;
-    align-items: center;
-    justify-content: center;
-    width: 48px;
-    height: 32px;
-    border: 1px solid var(--uxt-color-border);
-    border-radius: 8px;
-    background: #ffffff;
-    color: var(--uxt-color-navy);
-}
-
-.uxt-cxaudit .uxt-cxaudit-key.uxt-cxaudit-key-drop {
-    border-color: #f2f3f8;
-    background: #f2f3f8;
+.uxt-cxaudit .uxt-cxaudit-intro {
+    max-width: 640px;
+    margin: -28px auto 48px !important;
+    text-align: center;
+    text-wrap: balance;
 }
 
 .uxt-cxaudit .uxt-cxaudit-map {
@@ -188,13 +165,12 @@
     list-style: none !important;
     border: 1px solid var(--uxt-color-border);
     border-top: 0;
-    border-radius: 0 0 8px 8px;
     background: #ffffff;
 }
 
 .uxt-cxaudit .uxt-cxaudit-stage {
     display: grid;
-    grid-template-columns: 196px minmax(0, 1fr) 244px;
+    grid-template-columns: 220px minmax(0, 1fr);
     margin: 0 !important;
     padding: 0 !important;
     list-style: none !important;
@@ -209,7 +185,7 @@
     flex-direction: column;
     gap: 4px;
     justify-content: center;
-    padding: 24px 12px 24px 20px;
+    padding: 24px;
     border-right: 1px solid rgba(172, 181, 194, 0.5);
 }
 
@@ -227,33 +203,11 @@
     color: var(--uxt-color-border);
 }
 
-.uxt-cxaudit .uxt-cxaudit-heads {
-    display: grid;
-    grid-template-columns: 196px minmax(0, 1fr) 244px;
-    border: 1px solid var(--uxt-color-border);
-    border-top: 0;
-    border-bottom-color: rgba(172, 181, 194, 0.5);
-    background: #ffffff;
-}
-
-.uxt-cxaudit .uxt-cxaudit-heads .uxt-accent {
-    padding: 12px 20px !important;
-    font-size: 16px !important;
-}
-
-.uxt-cxaudit .uxt-cxaudit-heads .uxt-accent + .uxt-accent {
-    border-left: 1px solid rgba(172, 181, 194, 0.5);
-}
-
-.uxt-cxaudit .uxt-cxaudit-heads .uxt-accent:last-child {
-    background: #f2f3f8;
-}
-
 .uxt-cxaudit .uxt-cxaudit-path {
     display: flex;
     flex-direction: column;
     justify-content: center;
-    padding: 40px 12px;
+    padding: 38px 20px;
 }
 
 .uxt-cxaudit .uxt-cxaudit-nodes {
@@ -291,14 +245,14 @@
     transition: border-color 0.2s ease, background-color 0.2s ease, color 0.2s ease;
 }
 
-.uxt-cxaudit .uxt-cxaudit-node:hover,
-.uxt-cxaudit .uxt-cxaudit-node.is-linked {
+.uxt-cxaudit .uxt-cxaudit-node:hover {
     border-color: var(--uxt-color-navy) !important;
 }
 
-/* Where the paths start and end: light sky, so both ends of a line show */
+/* Where the paths start and end: flat light sky, no stroke */
 .uxt-cxaudit .uxt-cxaudit-node.is-linked {
-    background: linear-gradient(rgba(165, 236, 255, 0.5), rgba(165, 236, 255, 0.5)), #ffffff !important;
+    background: rgba(165, 236, 255, 0.5) !important;
+    border-color: transparent !important;
 }
 
 .uxt-cxaudit .has-focus .uxt-cxaudit-node:not(.is-linked) {
@@ -307,6 +261,7 @@
 
 .uxt-cxaudit .uxt-cxaudit-node.is-active {
     color: #ffffff !important;
+    border-color: var(--uxt-color-navy) !important;
     background: var(--uxt-color-navy) !important;
 }
 
@@ -354,49 +309,66 @@
     opacity: 1;
 }
 
-/* Drop-offs: their own Mist column on the right, clear of the path lines */
-.uxt-cxaudit .uxt-cxaudit-drop {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    padding: 20px;
-    border-left: 1px solid rgba(172, 181, 194, 0.5);
-    background: #f2f3f8;
+/* Drop-offs: a list under the map, in the same frame, so the tabs change both */
+.uxt-cxaudit .uxt-cxaudit-losses {
+    padding: 56px 24px 16px;
+    border: 1px solid var(--uxt-color-border);
+    border-top: 0;
+    border-radius: 0 0 8px 8px;
+    background: #ffffff;
 }
 
-.uxt-cxaudit .uxt-cxaudit-stage:last-child .uxt-cxaudit-drop {
-    border-bottom-right-radius: 7px;
+.uxt-cxaudit .uxt-cxaudit-losses-head {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+    gap: 32px;
+    align-items: start;
+    margin-bottom: 40px;
 }
 
-/* The column head names it on desktop; screen readers still get the label */
-.uxt-cxaudit .uxt-cxaudit-drop-title {
-    position: absolute;
-    width: 1px;
-    height: 1px;
-    overflow: hidden;
-    clip-path: inset(50%);
-    font-size: 15px !important;
-    color: var(--uxt-color-navy) !important;
+.uxt-cxaudit .uxt-cxaudit-losses-list {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    column-gap: 32px;
+    margin: 0 !important;
+    padding: 0 !important;
+    list-style: none !important;
+}
+
+.uxt-cxaudit .uxt-cxaudit-loss {
+    margin: 0 !important;
+    padding: 20px 0 28px !important;
+    list-style: none !important;
+    border-top: 1px solid rgba(172, 181, 194, 0.5);
+}
+
+.uxt-cxaudit .uxt-cxaudit-loss .uxt-accent {
+    margin: 0 0 10px !important;
 }
 
 .uxt-cxaudit .uxt-cxaudit-drop-list {
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
+    display: grid;
+    gap: 6px;
     margin: 0 !important;
     padding: 0 !important;
 }
 
 .uxt-cxaudit .uxt-cxaudit-drop-list .uxt-p {
-    font-size: 15px !important;
-    line-height: 1.4 !important;
+    position: relative;
+    padding-left: 18px !important;
     list-style: none !important;
     text-wrap: pretty;
 }
 
-.uxt-cxaudit .uxt-cxaudit-drop-list .uxt-p + .uxt-p {
-    padding-top: 8px !important;
-    border-top: 1px solid rgba(10, 27, 51, 0.15);
+.uxt-cxaudit .uxt-cxaudit-drop-list .uxt-p::before {
+    content: '';
+    position: absolute;
+    top: 0.65em;
+    left: 0;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--uxt-color-navy);
 }
 
 /* Details card: a Navy panel beside the box */
@@ -632,28 +604,26 @@
     height: 64px;
 }
 
+/* ---------- 6. Footer on this page: white eases down to ink ---------- */
+/* dist/wordpress/footer-cx-audit-blueprint.html: the global footer, without the
+   booking card, in a uxt-cxaudit-end wrapper. The build makes it from
+   footer-global.html. The same colors as the new site footer. The fade is a fixed height above the
+   footer text, so the white text always sits on the dark part. */
+.uxt-cxaudit-end .uxt-main-footer {
+    padding-top: 420px;
+    background: linear-gradient(180deg, rgba(92, 109, 133, 0) 0, rgba(92, 109, 133, 0.08) 35px, rgba(92, 109, 133, 0.24) 80px, rgba(92, 109, 133, 0.48) 135px, rgba(92, 109, 133, 0.76) 195px, #5c6d85 255px, rgba(10, 27, 51, 0.9) 470px, #0d1315 100%), #ffffff;
+}
+
 /* ---------- Small desktop ---------- */
 @media (max-width: 1280px) {
     .uxt-cxaudit .uxt-cxaudit-stage {
-        grid-template-columns: 132px minmax(0, 1fr) 176px;
-    }
-    .uxt-cxaudit .uxt-cxaudit-heads {
-        grid-template-columns: 132px minmax(0, 1fr) 176px;
-    }
-    .uxt-cxaudit .uxt-cxaudit-heads .uxt-accent {
-        padding: 12px !important;
+        grid-template-columns: 180px minmax(0, 1fr);
     }
     .uxt-cxaudit .uxt-cxaudit-stage-name {
-        padding: 24px 4px 24px 12px;
-    }
-    .uxt-cxaudit .uxt-cxaudit-stage-name .uxt-h3-sm {
-        font-size: 20px !important;
-    }
-    .uxt-cxaudit .uxt-cxaudit-drop {
-        padding: 16px 12px;
+        padding: 24px 12px 24px 16px;
     }
     .uxt-cxaudit .uxt-cxaudit-path {
-        padding: 40px 6px;
+        padding: 38px 10px;
     }
     .uxt-cxaudit .uxt-cxaudit-nodes {
         gap: 4px;
@@ -681,13 +651,6 @@
     .uxt-cxaudit .uxt-cxaudit-wires {
         display: none;
     }
-    .uxt-cxaudit .uxt-cxaudit-legend {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 32px;
-    }
-    .uxt-cxaudit .uxt-cxaudit-heads {
-        display: none;
-    }
     .uxt-cxaudit .uxt-cxaudit-stage {
         grid-template-columns: minmax(0, 1fr);
     }
@@ -699,11 +662,8 @@
         padding: 24px 24px 0;
         border-right: 0;
     }
-    .uxt-cxaudit .uxt-cxaudit-stage-name .uxt-h3-sm {
-        font-size: 24px !important;
-    }
     .uxt-cxaudit .uxt-cxaudit-path {
-        padding: 16px 24px;
+        padding: 16px 24px 24px;
     }
     .uxt-cxaudit .uxt-cxaudit-nodes {
         display: grid;
@@ -718,18 +678,12 @@
         padding: 6px 8px !important;
         font-size: 16px !important;
     }
-    .uxt-cxaudit .uxt-cxaudit-drop {
-        gap: 6px;
-        margin: 0 24px 24px;
-        padding: 14px 16px;
-        border-left: 0;
-        border-radius: 8px !important;
+    .uxt-cxaudit .uxt-cxaudit-losses-head {
+        grid-template-columns: 1fr;
+        gap: 12px;
     }
-    .uxt-cxaudit .uxt-cxaudit-drop-title {
-        position: static;
-        width: auto;
-        height: auto;
-        clip-path: none;
+    .uxt-cxaudit .uxt-cxaudit-losses-list {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
     }
     .uxt-cxaudit .uxt-cxaudit-card {
         position: relative;
@@ -777,6 +731,9 @@
 
 /* ---------- Mobile ---------- */
 @media (max-width: 767px) {
+    .uxt-cxaudit-end .uxt-main-footer {
+        padding-top: 340px;
+    }
     .uxt-cxaudit .uxt-hero {
         padding: 112px 0 320px;
     }
@@ -812,15 +769,20 @@
         min-height: 56px;
         font-size: 17px !important;
     }
-    .uxt-cxaudit .uxt-cxaudit-legend {
+    .uxt-cxaudit .uxt-cxaudit-intro {
+        margin: -12px auto 32px !important;
+    }
+    .uxt-cxaudit .uxt-cxaudit-losses {
+        padding: 40px 16px 8px;
+    }
+    .uxt-cxaudit .uxt-cxaudit-losses-head {
+        margin-bottom: 28px;
+    }
+    .uxt-cxaudit .uxt-cxaudit-losses-list {
         grid-template-columns: 1fr;
-        gap: 24px;
     }
     .uxt-cxaudit .uxt-cxaudit-stage-name {
         padding: 20px 16px 0;
-    }
-    .uxt-cxaudit .uxt-cxaudit-stage-name .uxt-h3-sm {
-        font-size: 20px !important;
     }
     .uxt-cxaudit .uxt-cxaudit-path {
         padding: 16px;
@@ -846,9 +808,6 @@
         right: -3px;
         bottom: 1px;
         transform: rotate(135deg);
-    }
-    .uxt-cxaudit .uxt-cxaudit-drop {
-        margin: 0 16px 16px;
     }
     .uxt-cxaudit .uxt-cxaudit-card {
         padding: 20px 16px;

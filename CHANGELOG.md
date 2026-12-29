@@ -2,6 +2,14 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.5 · 29 Dec 2026
+
+CX audit blueprint, changes asked for by the owner.
+- Drop-offs left the map: they are now a list per stage, "Where people drop off", under the map and inside the same sector tabs. The two part legend became one intro line.
+- Boxes at the end of a path line are flat light sky with no stroke.
+- Footer on this page: the white to ink gradient of the new site footer, without its Let's talk cards. The build makes it from `footer-global.html` (unchanged) and writes `dist/wordpress/footer-cx-audit-blueprint.html`; the page asks for it with `<!-- footer only: uxt-cxaudit-end -->`, which replaces the 2.2.3 preview marker.
+- **Handover:** updated PART W in `dist/css/uxteam-site-additions.css`, and the new footer file to use on this page in place of the footer global section.
+
 ## 2.2.4 · 29 Dec 2026
 
 CX audit blueprint, changes asked for by the owner.

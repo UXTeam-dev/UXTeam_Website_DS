@@ -55,7 +55,7 @@ A section that works only inside `.uxt-wwd` or `.uxt-about` is used on another p
 
 ## Journey map (CX audit blueprint page only)
 
-`sections/journey-map.html` + `sections/journey-map-script.html` (once, at the end of the page). PART W, works inside `.uxt-cxaudit`. Nine stages of touchpoint boxes with a Mist drop-off column on the right (under the boxes on tablet and mobile), large sector tabs joined to the top of the board (Fitness, Wellness, Beauty), path lines shown only on hover or focus (the box turns navy, the boxes at the other end of each line turn light sky) and a details card on click. No fields: the Fitness labels are in the markup, everything else is data at the top of the script. `data-node` ids must match in both files.
+`sections/journey-map.html` + `sections/journey-map-script.html` (once, at the end of the page). PART W, works inside `.uxt-cxaudit`. Nine stages of touchpoint boxes with a list of drop-offs per stage under the map (same tabs), large sector tabs joined to the top of the board (Fitness, Wellness, Beauty), path lines shown only on hover or focus (the box turns navy, the boxes at the other end of each line turn light sky) and a details card on click. No fields: the Fitness labels are in the markup, everything else is data at the top of the script. `data-node` ids must match in both files.
 
 ## Not built as uxt- yet
 
