@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.133
+
+- Profit First five-step Results (298:2663): no user counts. New sign-ups a month now shows only +40%, owners coming back to the dashboard about +85%, and returning owners who go on to allocation about +57%; the raw counts (46 to 64, 192 to 355, 108 to 170) are gone, and the data line no longer names visitor or sign-up totals. Rates (shares in percent) stay. The hidden previous version in the section still holds the old counts.
+
 ## 2.2.132
 
 - Profit First five-step Results (298:2663): every increase chip now shows the percentage increase, worked out from each before and after pair. Funnel: went past sign-up +64% (41.8% to 68.5%), first income split +442% (7.7% to 41.7%). Tiles: visitors who engage +14%, page views beyond the homepage about +80%, new sign-ups a month +40% (91 to 127 sign-ups), mobile bank connection +542%, owners coming back to the dashboard about +85%, returning owners who go on to planning +75%, returning owners who go on to allocation about +57%. Setup time, which went down, stays "71% shorter".
