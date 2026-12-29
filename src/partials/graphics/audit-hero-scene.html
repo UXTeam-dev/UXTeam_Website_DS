@@ -1,12 +1,12 @@
 <!--
-  GRAPHIC: UX audit hero scene. A sample B2B product (invoice approvals) under review: one number that
-  matters and the three findings behind it, each pinned to the part of the screen it is about.
+  GRAPHIC: UX audit hero scene. A sample B2B product (invoice approvals) under review: the problem in
+  one line, then the three reasons behind it, each pinned to the part of the screen it is about.
   Drawn in HTML. Product, names and all data are invented.
-  Motion: one scan on load, then the number and the findings. Hover a finding to single out its part;
+  Motion: one scan on load, then the problem and its reasons. Hover a finding to single out its part;
   finding 2 then shows what each "Pending" really means.
   Scope: PART AD (.uxt-audit). At 1024 and below the notes sit in a grid under the window.
 -->
-<div class="uxt-audit-scene" role="img" aria-label="Illustration: a sample invoice approval product under review. Approval takes 6.4 days, and only 11 minutes of it is work. Three findings explain why: nine overdue invoices are not in view, Pending means three different things, and the main button serves the wrong job.">
+<div class="uxt-audit-scene" role="img" aria-label="Illustration: a sample invoice approval product under review. The problem: invoices wait 6 days for approval. Three reasons: late invoices are hidden, Pending means three different things, and the main button is for another job.">
   <div class="uxt-audit-app">
     <div class="uxt-audit-app-bar"><span></span><span></span><span></span><i>app.yourproduct.com/invoices</i><em>Sample</em></div>
     <div class="uxt-audit-app-side">
@@ -19,20 +19,20 @@
         <p><span>To approve</span><b>38</b></p><p><span>Due this week</span><b>12</b></p><p class="is-hot"><b class="uxt-audit-pin uxt-audit-spot">1</b><span>Overdue</span><b>9</b></p><p><span>Ready to pay</span><b>$184,200</b></p>
       </div>
       <div>
-          <p class="uxt-audit-app-row is-head"><span>Vendor</span><span>Invoice</span><span>Amount</span><span class="is-sort">Added &darr;</span><span>Due</span><span>Approver</span><span>Status<b class="uxt-audit-pin uxt-audit-spot">2</b></span></p>
-          <p class="uxt-audit-app-row"><b>Norwell Freight</b><span>INV-2291</span><span>$12,480</span><span>Dec 28</span><span>Jan 27</span><span>M. Okafor</span><span class="uxt-audit-app-state"><i>Pending</i><em>Waiting on M. Okafor</em></span></p>
-          <p class="uxt-audit-app-row"><b>Alder Packaging</b><span>INV-2290</span><span>$3,150</span><span>Dec 28</span><span>Jan 12</span><span>D. Reyes</span><span class="uxt-audit-app-state"><i>Pending</i><em>Missing PO number</em></span></p>
-          <p class="uxt-audit-app-row"><b>Kestrel Cloud</b><span>INV-2288</span><span>$8,900</span><span>Dec 27</span><span>Jan 26</span><span>D. Reyes</span><span class="uxt-audit-app-state is-ok">Approved</span></p>
-          <p class="uxt-audit-app-row"><b>Brightline Tools</b><span>INV-2285</span><span>$21,640</span><span>Dec 26</span><span>Jan 10</span><span>M. Okafor</span><span class="uxt-audit-app-state"><i>Pending</i><em>Scheduled, Jan 10</em></span></p>
-          <p class="uxt-audit-app-row"><b>Harbor Staffing</b><span>INV-2281</span><span>$46,300</span><span>Dec 24</span><span>Jan 23</span><span>L. Chen</span><span class="uxt-audit-app-state"><i>Pending</i><em>Waiting on L. Chen</em></span></p>
+          <p class="uxt-audit-app-row is-head"><span>Vendor</span><span>Amount</span><span class="is-sort">Added &darr;</span><span>Due</span><span>Status<b class="uxt-audit-pin uxt-audit-spot">2</b></span></p>
+          <p class="uxt-audit-app-row"><b>Norwell Freight</b><span>$12,480</span><span>Dec 28</span><span>Jan 27</span><span class="uxt-audit-app-state"><i>Pending</i><em>Waiting on M. Okafor</em></span></p>
+          <p class="uxt-audit-app-row"><b>Alder Packaging</b><span>$3,150</span><span>Dec 28</span><span>Jan 12</span><span class="uxt-audit-app-state"><i>Pending</i><em>Missing PO number</em></span></p>
+          <p class="uxt-audit-app-row"><b>Kestrel Cloud</b><span>$8,900</span><span>Dec 27</span><span>Jan 26</span><span class="uxt-audit-app-state is-ok">Approved</span></p>
+          <p class="uxt-audit-app-row"><b>Brightline Tools</b><span>$21,640</span><span>Dec 26</span><span>Jan 10</span><span class="uxt-audit-app-state"><i>Pending</i><em>Scheduled, Jan 10</em></span></p>
+          <p class="uxt-audit-app-row"><b>Harbor Staffing</b><span>$46,300</span><span>Dec 24</span><span>Jan 23</span><span class="uxt-audit-app-state"><i>Pending</i><em>Waiting on L. Chen</em></span></p>
       </div>
       <p class="uxt-audit-app-pages"><span>1 to 5 of 214</span><span>Page 1 of 43</span></p>
     </div>
   </div>
-  <div class="uxt-audit-note is-0"><p><span class="uxt-audit-note-label">The number to move</span><b>6.4 days</b><span class="uxt-audit-note-text">to approve an invoice. Only 11&nbsp;minutes of it is&nbsp;work.</span></p></div>
   <div class="uxt-audit-notes">
-  <div class="uxt-audit-note is-1"><b class="uxt-audit-pin">1</b><p><span class="uxt-audit-note-label">Costs late fees</span><span class="uxt-audit-note-title">9 overdue, none in&nbsp;view</span><span class="uxt-audit-note-text">The list sorts by date added, so late invoices sit pages&nbsp;away.</span></p></div>
-  <div class="uxt-audit-note is-2"><b class="uxt-audit-pin">2</b><p><span class="uxt-audit-note-label">Costs support time</span><span class="uxt-audit-note-title">&ldquo;Pending&rdquo; means three&nbsp;things</span><span class="uxt-audit-note-text">Waiting, missing a PO, or already scheduled. So people ask&nbsp;support.</span></p></div>
-  <div class="uxt-audit-note is-3"><b class="uxt-audit-pin">3</b><p><span class="uxt-audit-note-label">Costs days</span><span class="uxt-audit-note-title">The main button serves the wrong&nbsp;job</span><span class="uxt-audit-note-text">Most people come here to approve. The screen asks them to&nbsp;create.</span></p></div>
+    <div class="uxt-audit-note is-0"><p><span class="uxt-audit-note-label">The problem</span><span class="uxt-audit-note-title">Invoices wait 6 days for&nbsp;approval</span><span class="uxt-audit-note-text">Approving one takes minutes. So why the&nbsp;wait?</span></p></div>
+    <div class="uxt-audit-note is-1"><b class="uxt-audit-pin">1</b><p><span class="uxt-audit-note-title">Late invoices are&nbsp;hidden</span><span class="uxt-audit-note-text">The list sorts by date added. The 9 overdue ones sit pages&nbsp;away.</span></p></div>
+    <div class="uxt-audit-note is-2"><b class="uxt-audit-pin">2</b><p><span class="uxt-audit-note-title">&ldquo;Pending&rdquo; means three&nbsp;things</span><span class="uxt-audit-note-text">Waiting, missing a PO, or scheduled. Nobody knows whose turn it&nbsp;is.</span></p></div>
+    <div class="uxt-audit-note is-3"><b class="uxt-audit-pin">3</b><p><span class="uxt-audit-note-title">The main button is for another&nbsp;job</span><span class="uxt-audit-note-text">Most people come to approve. The screen asks them to&nbsp;create.</span></p></div>
   </div>
 </div>

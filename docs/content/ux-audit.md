@@ -16,10 +16,10 @@ Page: `src/pages/ux-audit.html`. Styles: PART AD (`src/css/parts/part-ad-audit.c
 
 | # | Section | Question it answers | Design source |
 |---|---|---|---|
-| 1 | Hero with a sample invoice approval product, one key number and three findings, logo strip | What is this? | New: a finding explains the number, not just the screen |
+| 1 | Hero with a sample invoice approval product, the problem in one line and three reasons, logo strip | What is this? | New: a finding explains the number, not just the screen |
 | 2 | What a UX audit is | What is it, and when do I need it? | Artkai: statement beside short text, then a band with both audit times and the fixed fee |
 | 3 | When to audit | Is this me? | New, quote cards |
-| 4 | When to audit, option B | Is this me, and where would you look? | Self-check: each sign is wired to its answer; the result bar stays in view |
+| 4 | When to audit, option B | Is this me, and where would you look? | Self-check: each sign is wired to its answer; the result bar stays in view from the first row on |
 | 5 | What we look at | What do you check? | New: a finding explains the number, not just the screen |
 | 6 | How we find it | What makes yours different? | Finance page: dark table |
 | 7 | How we find it, option B | Same | New: four layers side by side, hover or click opens one |
@@ -34,7 +34,7 @@ Page: `src/pages/ux-audit.html`. Styles: PART AD (`src/css/parts/part-ad-audit.c
 | 16 | After the audit | Am I locked in? | New: a finding explains the number, not just the screen |
 | 17 | FAQ | What's left? | Developers' FAQ |
 
-Header, Let's talk and footer: the new ones from the B2B SaaS page (`src/global/site-header-new.html`, `site-footer-new.html`, PART X).
+Header and footer: the new ones (`src/global/site-header-new.html`, `site-footer-simple.html`, PART X). This page has no Let's talk block, so all its buttons open the Book a Discovery Call page.
 
 Option B sections are there to compare. Only one of each pair goes live.
 

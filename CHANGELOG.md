@@ -2,6 +2,15 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.1.25 · 29 Dec 2026
+
+UX Audit page after the ninth review.
+- Hero graphic: two table columns removed. "The number to move" is now "The problem: Invoices wait 6 days for approval", on top of the three reasons.
+- When to audit, option B: the result bar appears with the list, not with the section title.
+- What you get, option B: new graphics for Fixes (before and after screens), Roadmap (a plan over three phases) and Walkthrough (five steps, who joins, what you leave with).
+- What we need from you: tool logos in place of tool names.
+- The Let's talk block is gone from this page; the gradient and footer stay (new `src/global/site-footer-simple.html`, "no Let's talk" in the page comment). The page's buttons open the Book a Discovery Call page.
+
 ## 2.1.24 · 29 Dec 2026
 
 UX Audit page after the eighth review.
