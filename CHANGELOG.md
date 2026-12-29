@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.141
+
+- Profit First design system, UXTeam's copy (576:932): the three pillar cards now use simple graphics in brand colors instead of app mockups (the mockups stay hidden in each card). Consistent: one component (dashed box) linked to the same component on the website, web app and mobile. Scalable: tokens, then components, then screens, with a new screen (dashed, plus sign) built from the system. Safe with AI: three steps, "AI suggests a change", "A designer reviews it", "The product updates".
+
 ## 2.2.140
 
 - Profit First design system, UXTeam's copy (576:923): the card row 697:1156 is now a carousel ("carousel · design system" 699:10). All eight cards are 588 by 440 (6 grid columns): naming, color roles, spacing (bars set on the card's bottom edge), radius, account card variants, input field states, bank selection cards and stepper; image cards fit their picture inside without cropping. The track sits in a clipped viewport that bleeds to the right page edge, so two cards show and the third peeks in; in prototypes the viewport scrolls sideways. Controls below: a progress bar (cards 1 and 2 of 8) and previous (dimmed at the start) and next buttons.
