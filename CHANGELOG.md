@@ -2,6 +2,14 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.1.32 · 29 Dec 2026
+
+- UX Audit, What a UX audit is: new graphic. One sample page as you see it and as an audit sees it, with a slider between them.
+- UX Audit, What we need from you: same layout, about half the copy, one form field less.
+- UX Audit, What we look at: six new drawings of everyday UX moments, each clear without the text.
+- UX Audit, What you get: a bento of five tiles with new copy and drawings.
+- UX Audit: more space between How it runs and the comparison; one color in the Why UXTeam title.
+
 ## 2.1.31 · 29 Dec 2026
 
 - UX Audit, What you get: the cards stay, the sample report (option B) is removed with its styles. No section has two versions any more.

@@ -2,7 +2,8 @@
   Script for the UX Audit page.
   1. How we find it: with a mouse, resting on a layer opens it, and it stays open.
      Click, tap and arrow keys work without the script.
-  2. Numbers with the class uxt-audit-up count up once, when they come into
+  2. What a UX audit is: the slider moves the line between the page and its audit.
+  3. Numbers with the class uxt-audit-up count up once, when they come into
   view. Put it once, at the end of the page, inside the page wrapper. The final numbers are in the HTML,
   so without the script, or with reduced motion, they simply show.
 -->
@@ -13,6 +14,14 @@
     var pick = lane.querySelector('.uxt-audit-pick'), wait;
     lane.addEventListener('mouseenter', function () { wait = setTimeout(function () { pick.checked = true; }, 120); });
     lane.addEventListener('mouseleave', function () { clearTimeout(wait); });
+  });
+})();
+
+(function () {
+  [].slice.call(document.querySelectorAll('.uxt-audit .uxt-audit-xray-range')).forEach(function (range) {
+    function move() { range.parentNode.style.setProperty('--uxt-audit-x', range.value + '%'); }
+    range.addEventListener('input', move);
+    move();
   });
 })();
 

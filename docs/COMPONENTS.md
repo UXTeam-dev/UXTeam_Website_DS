@@ -42,8 +42,8 @@ Icons: `<!-- @icon name size="32" class="uxt-…" -->` inlines a Phosphor Light 
 | `why.html` | Why choose UXTeam, four icon columns | `.uxt-wwd` only | `uxt-why-item`, `uxt-why-icon` |
 | `audit-signs.html` | Four quote cards, each with a small drawing and what we'd look at | `.uxt-audit` only | `uxt-audit-sign` |
 | `audit-layers.html` | Four layers side by side, one open at a time (CSS; hover needs `audit-count-script.html`), closing strip below | `.uxt-audit` only | `uxt-audit-lanes`, `uxt-audit-lane`, `uxt-audit-close` |
-| `audit-parts.html` | The five deliverables as cards with glass drawings | `.uxt-audit` only | `uxt-audit-tiles` |
-| `audit-areas.html` | What we look at: six common trouble spots in a ruled grid with small drawings | `.uxt-audit` only | `uxt-audit-areas-grid`, `uxt-audit-sketch` |
+| `audit-parts.html` | What you get: a bento of five tiles with drawings that play on hover | `.uxt-audit` only | `uxt-audit-bento`, `uxt-audit-tile` |
+| `audit-areas.html` | What we look at: six everyday UX moments, each with a visitor's thought and one sentence | `.uxt-audit` only | `uxt-audit-areas-grid`, `uxt-audit-moment` |
 | `audit-needs.html` | Four things to share; each switch turns an estimate in the finding into a fact and raises the accuracy line (CSS only) | `.uxt-audit` only | `uxt-audit-give`, `uxt-audit-tools`, `uxt-audit-accuracy`, `uxt-audit-slot` |
 | `audit-audexa.html` | Card for Audexa, a separate product: features, prices, and a looping player with pause (CSS only) | `.uxt-audit` only | `uxt-audit-audexa-card`, `uxt-audit-play` |
 | `audit-count-script.html` | Counts numbers up once in view; opens layers on hover (How we find it) | `.uxt-audit` only | `uxt-audit-up` |
