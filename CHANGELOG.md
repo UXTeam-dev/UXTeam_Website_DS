@@ -2,6 +2,15 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.1.17 · 29 Dec 2026
+
+UX Audit page after the second review: informative, with no running example.
+- The Halden story is gone from every section, with its photos and drawings. The page now explains what an audit is, what we check (six areas, three checks each), how we find problems, and what is in the report.
+- Hero and After the audit are back to the first version. The sample page in the hero carries no brand name.
+- Client work is the same as on the B2B SaaS page: VORO, Profit First and Qwary, with the same panels, copy and numbers. Seven images added in `assets/images/industry-b2b-saas/`.
+- Motion follows the new sections: the hero notes single out their evidence, the checks come in with the scroll, and the client results wipe in.
+- PART AD rewritten for these sections. Partial `graphics/audit-hero-scene.html` is back; `graphics/audit-shop.html`, `audit-threads.html`, `audit-branch.html` and `audit-case-alfred.html` are removed.
+
 ## 2.1.16 · 29 Dec 2026
 
 UX Audit page: motion and micro interactions, CSS only (the "Motion" block at the end of PART AD).

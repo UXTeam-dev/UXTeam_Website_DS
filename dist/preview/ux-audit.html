@@ -25,8 +25,6 @@ body{margin:0}
      CSS: uxteam-site.css (PART B, C, H) + PART AD
      (src/css/parts/part-ad-audit.css). No script: all motion is CSS,
      see "Motion" at the end of PART AD.
-     The page follows one invented store, Halden, from the symptom to
-     the report. It is the store on the UX Audit card on What we do.
      Three sections have an "option B" right below them. The team keeps
      one of each pair; see docs/OPEN-ITEMS.md.
      Copy and strategy: docs/content/ux-audit.md
@@ -35,43 +33,44 @@ body{margin:0}
 
   <!-- ================= 1. HERO ================= -->
   <div class="uxt-full uxt-section uxt-audit-hero">
-    <svg class="uxt-audit-threads" viewBox="0 0 1440 800" preserveAspectRatio="none" fill="none" aria-hidden="true" focusable="false"><path d="M0 90C280 90 280 385 560 385H860C1150 385 1150 50 1440 50M0 120C280 120 280 389 560 389H860C1150 389 1150 83 1440 83M0 149C280 149 280 394 560 394H860C1150 394 1150 117 1440 117M0 208C280 208 280 402 560 402H860C1150 402 1150 183 1440 183M0 238C280 238 280 406 560 406H860C1150 406 1150 217 1440 217M0 267C280 267 280 411 560 411H860C1150 411 1150 250 1440 250M0 297C280 297 280 415 560 415H860C1150 415 1150 283 1440 283M0 326C280 326 280 419 560 419H860C1150 419 1150 317 1440 317M0 385C280 385 280 428 560 428H860C1150 428 1150 383 1440 383M0 415C280 415 280 432 560 432H860C1150 432 1150 417 1440 417M0 444C280 444 280 436 560 436H860C1150 436 1150 450 1440 450M0 474C280 474 280 441 560 441H860C1150 441 1150 483 1440 483M0 533C280 533 280 449 560 449H860C1150 449 1150 550 1440 550M0 562C280 562 280 454 560 454H860C1150 454 1150 583 1440 583M0 592C280 592 280 458 560 458H860C1150 458 1150 617 1440 617M0 621C280 621 280 462 560 462H860C1150 462 1150 650 1440 650M0 680C280 680 280 471 560 471H860C1150 471 1150 717 1440 717M0 710C280 710 280 475 560 475H860C1150 475 1150 750 1440 750" stroke="#FFFFFF" stroke-opacity=".16" vector-effect="non-scaling-stroke"/><path d="M0 179C280 179 280 398 560 398H860C1150 398 1150 150 1440 150M0 356C280 356 280 424 560 424H860C1150 424 1150 350 1440 350M0 503C280 503 280 445 560 445H860C1150 445 1150 517 1440 517M0 651C280 651 280 466 560 466H860C1150 466 1150 683 1440 683" stroke="url(#uxt-audit-thread)" stroke-width="1.5" vector-effect="non-scaling-stroke"/><defs><linearGradient id="uxt-audit-thread" x1="0" y1="0" x2="1440" y2="0" gradientUnits="userSpaceOnUse"><stop stop-color="#A9FBFF" stop-opacity=".9"/><stop offset=".6" stop-color="#A9FBFF" stop-opacity=".5"/><stop offset="1" stop-color="#FEDFBA"/></linearGradient></defs></svg>
     <div class="uxt-container">
-      <div class="uxt-audit-hero-grid">
-        <div class="uxt-audit-hero-text">
-          <p class="uxt-subheading underline-sky-blue uxt-white">UX audit</p>
-          <h1 class="uxt-h1 uxt-white">Find what's costing&nbsp;you users</h1>
-          <p class="uxt-p uxt-white">Before you invest in a redesign, see where people get stuck, why they leave, and what to fix&nbsp;first.</p>
-          <a href="#book-call" class="uxt-button uxt-button-primary uxt-button-dark">
+      <div class="uxt-audit-hero-content">
+        <p class="uxt-subheading underline-sky-blue uxt-white">UX audit</p>
+        <h1 class="uxt-h1 uxt-white">Find what's costing you users before you redesign</h1>
+        <p class="uxt-p uxt-white uxt-audit-hero-intro">We walk your product or website the way your buyers do, check it against your data, and show you what to fix first.</p>
+        <a href="#book-call" class="uxt-button uxt-button-primary uxt-button-dark">
   <span class="uxt-button-label">Start with an Audit</span>
   <span class="uxt-button-circle">
     <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
     <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
   </span>
 </a>
-        </div>
-        <div class="uxt-audit-scene" role="img" aria-label="Illustration: a watch store's product page under review. Audit score 62, needs work. One line is marked: shipping calculated at checkout. It leads to a drop at checkout and fewer completed orders.">
-  <div class="uxt-audit-shop">
-    <div class="uxt-audit-shop-bar"><i></i><i></i><i></i><b></b></div>
-    <div class="uxt-audit-shop-nav"><strong>HALDEN</strong><span>Shop</span><span>Watches</span><span>Journal</span><em class="uxt-audit-swap"><b>Cart (1)</b><b>Cart (0)</b></em></div>
-    <div class="uxt-audit-shop-body">
-      <img class="uxt-audit-shop-photo" src="https://new.ux.team/wp-content/uploads/2026/12/ux-audit-halden-field-watch.webp" alt="" width="1000" height="800">
+      </div>
+      <div class="uxt-audit-scene" role="img" aria-label="Illustration: a software sign-up page under review. The audit score is 62 out of 100, needs work. Three findings are pinned to it: unclear headline, twelve fields before the trial, and no price in sight.">
+  <div class="uxt-audit-window">
+    <div class="uxt-audit-window-bar"><span></span><span></span><span></span><i></i></div>
+    <div class="uxt-audit-window-nav"><b class="uxt-audit-brand">Your product</b><span>Product</span><span>Customers</span><span>Docs</span><span class="uxt-audit-gap"><b class="uxt-audit-pin uxt-audit-spot">3</b></span><em>Sign in</em></div>
+    <div class="uxt-audit-window-body">
       <div>
-        <p class="uxt-audit-shop-name">Field Watch</p>
-        <p class="uxt-audit-shop-price">$249 <span>4.8 (128)</span></p>
-        <p class="uxt-audit-shop-swatches"><i></i><i></i><i></i></p>
-        <p class="uxt-audit-shop-cta">Add to cart</p>
-        <p class="uxt-audit-shop-flag"><span class="uxt-audit-swap"><em>Shipping calculated at checkout</em><em>Shipping $8, arrives by Thursday</em></span><b class="uxt-audit-dot"></b></p>
+        <p class="uxt-audit-window-title"><b class="uxt-audit-pin uxt-audit-spot">1</b>The connected operations layer for modern teams</p>
+        <span class="uxt-audit-line"></span><span class="uxt-audit-line"></span><span class="uxt-audit-line is-short"></span>
+        <div class="uxt-audit-window-chart"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      </div>
+      <div class="uxt-audit-window-form">
+        <p class="uxt-audit-window-label">Start your trial <span>Step 1 of 3</span></p>
+        <div class="uxt-audit-fields"><b class="uxt-audit-pin uxt-audit-spot">2</b><span>First name</span><span>Last name</span><span>Work email</span><span>Phone</span><span>Company</span><span>Company size</span><span>Job title</span><span>Country</span></div>
+        <p class="uxt-audit-window-cta">Continue</p>
       </div>
     </div>
-    <div class="uxt-audit-shop-more"><div><img src="https://new.ux.team/wp-content/uploads/2026/12/ux-audit-halden-dive-40.webp" alt="" width="320" height="320"><span>Dive 40</span></div><div><img src="https://new.ux.team/wp-content/uploads/2026/12/ux-audit-halden-pilot-42.webp" alt="" width="320" height="320"><span>Pilot 42</span></div><div><img src="https://new.ux.team/wp-content/uploads/2026/12/ux-audit-halden-dress-36.webp" alt="" width="320" height="320"><span>Dress 36</span></div></div>
   </div>
-  <svg class="uxt-audit-scene-line" viewBox="0 0 680 560" fill="none"><path class="uxt-audit-trail" pathLength="1" d="M418 315H330C262 315 270 420 226 420" stroke="#FEDFBA" stroke-width="2"/><path d="M96 380V300" stroke="#FFFFFF" stroke-opacity=".5" stroke-width="1.5"/><path d="M96 220V152" stroke="#FFFFFF" stroke-opacity=".5" stroke-width="1.5"/></svg>
-  <div class="uxt-audit-glass uxt-audit-note-score"><svg width="56" height="56" viewBox="0 0 64 64" fill="none"><circle cx="32" cy="32" r="27" stroke="#FFFFFF" stroke-opacity=".25" stroke-width="6"/><circle class="uxt-audit-ring" cx="32" cy="32" r="27" stroke="#FEDFBA" stroke-width="6" stroke-linecap="round" stroke-dasharray="105.2 169.6" transform="rotate(-90 32 32)"/></svg><i class="uxt-audit-count"></i><p><span>UX audit score</span><b>Needs work</b></p></div>
-  <div class="uxt-audit-glass uxt-audit-note-drop"><svg width="28" height="28" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M230,208a6,6,0,0,1-6,6H32a6,6,0,0,1-6-6V48a6,6,0,0,1,12,0V61.52l58,58,27.76-27.75a6,6,0,0,1,8.48,0L194,153.52V128a6,6,0,0,1,12,0v40a5.62,5.62,0,0,1-.11,1.1v.06a7.46,7.46,0,0,1-.31,1.05l0,.07a6.13,6.13,0,0,1-.52,1l0,.06a6.25,6.25,0,0,1-1.68,1.68l-.06,0a6.13,6.13,0,0,1-1,.52l-.07,0a7.46,7.46,0,0,1-1.05.31h-.06a5.62,5.62,0,0,1-1.1.11H160a6,6,0,0,1,0-12h25.52L128,104.49l-27.76,27.75a6,6,0,0,1-8.48,0L38,78.48V202H224A6,6,0,0,1,230,208Z"/></svg><p><span>What it costs</span><b>Fewer completed orders</b></p></div>
-  <div class="uxt-audit-glass uxt-audit-note-flag"><svg width="28" height="28" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M235.07,189.09,147.61,37.22h0a22.75,22.75,0,0,0-39.22,0L20.93,189.09a21.53,21.53,0,0,0,0,21.72A22.35,22.35,0,0,0,40.55,222h174.9a22.35,22.35,0,0,0,19.6-11.19A21.53,21.53,0,0,0,235.07,189.09ZM224.66,204.8a10.46,10.46,0,0,1-9.21,5.2H40.55a10.46,10.46,0,0,1-9.21-5.2,9.51,9.51,0,0,1,0-9.72L118.79,43.21a10.75,10.75,0,0,1,18.42,0l87.46,151.87A9.51,9.51,0,0,1,224.66,204.8ZM122,144V104a6,6,0,0,1,12,0v40a6,6,0,0,1-12,0Zm16,36a10,10,0,1,1-10-10A10,10,0,0,1,138,180Z"/></svg><p><span>Fix this first</span><b>Shipping cost shown too&nbsp;late</b></p></div>
+  <div class="uxt-audit-note uxt-audit-note-score">
+    <svg class="uxt-audit-ring" width="64" height="64" viewBox="0 0 64 64" fill="none"><circle cx="32" cy="32" r="27" stroke="#FFFFFF" stroke-opacity=".25" stroke-width="6"/><circle class="uxt-audit-arc" cx="32" cy="32" r="27" stroke="#FEDFBA" stroke-width="6" stroke-linecap="round" stroke-dasharray="105.2 169.6" transform="rotate(-90 32 32)"/></svg><i class="uxt-audit-count"></i>
+    <p><span class="uxt-audit-note-label">UX audit score</span><span class="uxt-audit-note-title">Needs work</span></p>
+  </div>
+  <div class="uxt-audit-note uxt-audit-note-headline"><b class="uxt-audit-pin">1</b><p><span class="uxt-audit-note-label">First impression</span><span class="uxt-audit-note-title">The headline doesn't say what it does</span></p></div>
+  <div class="uxt-audit-note uxt-audit-note-form"><b class="uxt-audit-pin">2</b><p><span class="uxt-audit-note-label">Fix first</span><span class="uxt-audit-note-title">12 fields before the&nbsp;trial starts</span></p></div>
+  <div class="uxt-audit-note uxt-audit-note-price"><b class="uxt-audit-pin">3</b><p><span class="uxt-audit-note-label">Trust</span><span class="uxt-audit-note-title">No price in sight</span></p></div>
 </div>
-      </div>
     </div>
     <div class="uxt-logos">
         <p class="uxt-p uxt-p-sm uxt-logos-title">Trusted by B2B companies worldwide</p>
@@ -109,16 +108,16 @@ body{margin:0}
         </div>
   </div>
 
-  <!-- ================= 2. THE SITUATION ================= -->
+  <!-- ================= 2. WHAT IT IS ================= -->
   <div class="uxt-full uxt-section uxt-audit-story">
     <div class="uxt-container">
       <div class="uxt-audit-story-grid">
-        <div><p class="uxt-subheading underline-sky-blue">The situation</p><h2 class="uxt-h2">The watches are good. <span class="uxt-audit-quiet">So why aren't people buying?</span></h2></div>
+        <div><p class="uxt-subheading underline-sky-blue">What a UX audit is</p><h2 class="uxt-h2">A health check for your product. <span class="uxt-audit-quiet">Where people get stuck, why, and what to fix&nbsp;first.</span></h2></div>
         <div class="uxt-audit-story-text">
-          <p class="uxt-p uxt-p-lg">Halden sells watches online. Traffic is growing, reviews are strong, and orders haven't moved in&nbsp;months.</p>
-          <p class="uxt-p"><span class="uxt-audit-say is-o1">Marketing thinks it's the price.</span> <span class="uxt-audit-say is-o2">Product thinks it's the traffic.</span> <span class="uxt-audit-say is-o3">Design wants to start over.</span> Everyone has a theory, and nobody has the&nbsp;evidence.</p>
-          <p class="uxt-p">That's the moment for an audit. It takes about three days, and it tells you which theory is&nbsp;true.</p>
-          <p class="uxt-audit-aside"><svg width="24" height="24" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M26.22,94.41A6,6,0,0,0,26,96v16A38,38,0,0,0,42,143V216a6,6,0,0,0,6,6H208a6,6,0,0,0,6-6V143A38,38,0,0,0,230,112V96a5.91,5.91,0,0,0-.23-1.64L215.43,44.15A14.07,14.07,0,0,0,202,34H54A14.07,14.07,0,0,0,40.57,44.15Zm25.89-47A2,2,0,0,1,54,46H202a2,2,0,0,1,1.92,1.45L216.05,90H40ZM102,102h52v10a26,26,0,0,1-52,0Zm-64,0H90v10a26,26,0,0,1-38.18,23,6,6,0,0,0-1.65-1A26,26,0,0,1,38,112ZM202,210H54V148.66a38,38,0,0,0,42-16.21,37.95,37.95,0,0,0,64,0,38,38,0,0,0,42,16.21Zm3.83-76a6,6,0,0,0-1.65,1A26,26,0,0,1,166,112V102h52v10A26,26,0,0,1,205.83,134Z"/></svg><span class="uxt-p uxt-p-xs">Halden is an invented store. We follow it down this page to show how an audit&nbsp;works.</span></p>
+          <p class="uxt-p uxt-p-lg">A UX audit is a structured review of your website, product, or app. We compare how it should work with how people really use&nbsp;it.</p>
+          <p class="uxt-p"><span class="uxt-audit-say is-o1">Analytics show where people leave.</span> <span class="uxt-audit-say is-o2">Feedback tells you what they say about it.</span> <span class="uxt-audit-say is-o3">An audit explains why it happens, what it costs, and what to do&nbsp;next.</span></p>
+          <p class="uxt-p">It's the step before a redesign, a launch, or a bigger ad budget. You find out what's wrong before you pay to change&nbsp;it.</p>
+          <p class="uxt-audit-aside"><svg width="24" height="24" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M128,42a94,94,0,1,0,94,94A94.11,94.11,0,0,0,128,42Zm0,176a82,82,0,1,1,82-82A82.1,82.1,0,0,1,128,218ZM172.24,91.76a6,6,0,0,1,0,8.48l-40,40a6,6,0,1,1-8.48-8.48l40-40A6,6,0,0,1,172.24,91.76ZM98,16a6,6,0,0,1,6-6h48a6,6,0,0,1,0,12H104A6,6,0,0,1,98,16Z"/></svg><span class="uxt-p uxt-p-xs">About 3 days from analytics access to your report. One fixed fee, quoted after one&nbsp;call.</span></p>
         </div>
       </div>
     </div>
@@ -207,28 +206,25 @@ body{margin:0}
       <div class="uxt-audit-areas-grid">
         <div class="uxt-audit-areas-text">
           <p class="uxt-subheading underline-sky-blue">What we look at</p>
-          <h2 class="uxt-h2">We score six areas, then look hardest at the&nbsp;lowest</h2>
+          <h2 class="uxt-h2">Six places products lose&nbsp;people</h2>
           <p class="uxt-p">Websites, online stores, SaaS products, and mobile apps. We check the whole path, or only the part you&nbsp;choose.</p>
+          <p class="uxt-audit-aside"><svg width="24" height="24" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M220.06,84a102.06,102.06,0,1,1-24.31-32.27l24-24a6,6,0,0,1,8.48,8.49l-96,96a6,6,0,1,1-8.48-8.49l29.39-29.4a42,42,0,1,0,16.78,31.24,6,6,0,1,1,12-.68A54,54,0,1,1,161.7,85.83l25.54-25.55a89.91,89.91,0,1,0,22,28.93A6,6,0,1,1,220.06,84Z"/></svg><span class="uxt-p uxt-p-xs">Short on time? We can audit one flow, such as sign-up or&nbsp;checkout.</span></p>
         </div>
-        <div class="uxt-audit-scorecard">
-          <div class="uxt-audit-scorecard-head"><p><span class="uxt-accent">Halden scorecard</span><span class="uxt-audit-scorecard-total">62 <small>of 100</small></span></p><span class="uxt-audit-stamp">Sample</span></div>
-          <ul>
-          <li class="uxt-audit-score"><div><h3 class="uxt-h3-sm">First impression</h3><p class="uxt-p uxt-p-xs">Is it clear what this is, and who it's for?</p></div><i class="uxt-audit-score-bar is-74" aria-hidden="true"></i><b>74</b></li>
-          <li class="uxt-audit-score"><div><h3 class="uxt-h3-sm">Finding things</h3><p class="uxt-p uxt-p-xs">Do the menu and search match how buyers think?</p></div><i class="uxt-audit-score-bar is-70" aria-hidden="true"></i><b>70</b></li>
-          <li class="uxt-audit-score is-low"><div><h3 class="uxt-h3-sm">Product page</h3><p class="uxt-p uxt-p-xs">Is there enough to decide, without leaving?</p></div><i class="uxt-audit-score-bar is-38" aria-hidden="true"></i><b>38</b></li>
-          <li class="uxt-audit-score"><div><h3 class="uxt-h3-sm">Checkout and forms</h3><p class="uxt-p uxt-p-xs">Does each step ask only for what it needs?</p></div><i class="uxt-audit-score-bar is-52" aria-hidden="true"></i><b>52</b></li>
-          <li class="uxt-audit-score"><div><h3 class="uxt-h3-sm">Trust</h3><p class="uxt-p uxt-p-xs">Are price, proof, and policies easy to see?</p></div><i class="uxt-audit-score-bar is-68" aria-hidden="true"></i><b>68</b></li>
-          <li class="uxt-audit-score"><div><h3 class="uxt-h3-sm">Accessibility and mobile</h3><p class="uxt-p uxt-p-xs">Does it work with a thumb, a keyboard, or a screen reader?</p></div><i class="uxt-audit-score-bar is-70" aria-hidden="true"></i><b>70</b></li>
-          </ul>
-          <p class="uxt-audit-scorecard-foot"><b class="uxt-audit-dot"></b>The product page is where we dig&nbsp;in.</p>
-        </div>
+        <ul class="uxt-audit-areas-list">
+          <li class="uxt-audit-area"><svg width="28" height="28" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M104,42H56A14,14,0,0,0,42,56v48a14,14,0,0,0,14,14h48a14,14,0,0,0,14-14V56A14,14,0,0,0,104,42Zm2,62a2,2,0,0,1-2,2H56a2,2,0,0,1-2-2V56a2,2,0,0,1,2-2h48a2,2,0,0,1,2,2Zm94-62H152a14,14,0,0,0-14,14v48a14,14,0,0,0,14,14h48a14,14,0,0,0,14-14V56A14,14,0,0,0,200,42Zm2,62a2,2,0,0,1-2,2H152a2,2,0,0,1-2-2V56a2,2,0,0,1,2-2h48a2,2,0,0,1,2,2Zm-98,34H56a14,14,0,0,0-14,14v48a14,14,0,0,0,14,14h48a14,14,0,0,0,14-14V152A14,14,0,0,0,104,138Zm2,62a2,2,0,0,1-2,2H56a2,2,0,0,1-2-2V152a2,2,0,0,1,2-2h48a2,2,0,0,1,2,2Zm94-62H152a14,14,0,0,0-14,14v48a14,14,0,0,0,14,14h48a14,14,0,0,0,14-14V152A14,14,0,0,0,200,138Zm2,62a2,2,0,0,1-2,2H152a2,2,0,0,1-2-2V152a2,2,0,0,1,2-2h48a2,2,0,0,1,2,2Z"/></svg><div><h3 class="uxt-h3-sm">First impression</h3><p class="uxt-p uxt-p-xs">Is it clear what this is, who it's for, and what to do next?</p></div><p class="uxt-audit-checks"><span>Headline</span><span>Layout</span><span>Next step</span></p></li>
+          <li class="uxt-audit-area"><svg width="28" height="28" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M222,128a6,6,0,0,1-6,6H40a6,6,0,0,1,0-12H216A6,6,0,0,1,222,128ZM40,70H216a6,6,0,0,0,0-12H40a6,6,0,0,0,0,12ZM216,186H40a6,6,0,0,0,0,12H216a6,6,0,0,0,0-12Z"/></svg><div><h3 class="uxt-h3-sm">Navigation</h3><p class="uxt-p uxt-p-xs">Do the menus and labels match how people think?</p></div><p class="uxt-audit-checks"><span>Menus</span><span>Labels</span><span>Search</span></p></li>
+          <li class="uxt-audit-area"><svg width="28" height="28" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M200,170a30.05,30.05,0,0,0-29.4,24H72a34,34,0,0,1,0-68h96a38,38,0,0,0,0-76H72a6,6,0,0,0,0,12h96a26,26,0,0,1,0,52H72a46,46,0,0,0,0,92h98.6A30,30,0,1,0,200,170Zm0,48a18,18,0,1,1,18-18A18,18,0,0,1,200,218Z"/></svg><div><h3 class="uxt-h3-sm">Key flows</h3><p class="uxt-p uxt-p-xs">Can people finish the job they came for?</p></div><p class="uxt-audit-checks"><span>Sign-up</span><span>Onboarding</span><span>Checkout</span></p></li>
+          <li class="uxt-audit-area"><svg width="28" height="28" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M212.24,83.76l-56-56A6,6,0,0,0,152,26H56A14,14,0,0,0,42,40V216a14,14,0,0,0,14,14H200a14,14,0,0,0,14-14V88A6,6,0,0,0,212.24,83.76ZM158,46.48,193.52,82H158ZM200,218H56a2,2,0,0,1-2-2V40a2,2,0,0,1,2-2h90V88a6,6,0,0,0,6,6h50V216A2,2,0,0,1,200,218Zm-34-82a6,6,0,0,1-6,6H96a6,6,0,0,1,0-12h64A6,6,0,0,1,166,136Zm0,32a6,6,0,0,1-6,6H96a6,6,0,0,1,0-12h64A6,6,0,0,1,166,168Z"/></svg><div><h3 class="uxt-h3-sm">Forms</h3><p class="uxt-p uxt-p-xs">Does each step ask only for what it needs?</p></div><p class="uxt-audit-checks"><span>Fields</span><span>Errors</span><span>Defaults</span></p></li>
+          <li class="uxt-audit-area"><svg width="28" height="28" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M208,82H174V56a46,46,0,0,0-92,0V82H48A14,14,0,0,0,34,96V208a14,14,0,0,0,14,14H208a14,14,0,0,0,14-14V96A14,14,0,0,0,208,82ZM94,56a34,34,0,0,1,68,0V82H94ZM210,208a2,2,0,0,1-2,2H48a2,2,0,0,1-2-2V96a2,2,0,0,1,2-2H208a2,2,0,0,1,2,2Zm-82-94a26,26,0,0,0-6,51.29V184a6,6,0,0,0,12,0V165.29A26,26,0,0,0,128,114Zm0,40a14,14,0,1,1,14-14A14,14,0,0,1,128,154Z"/></svg><div><h3 class="uxt-h3-sm">Trust</h3><p class="uxt-p uxt-p-xs">Are price, proof, and policies easy to find?</p></div><p class="uxt-audit-checks"><span>Pricing</span><span>Proof</span><span>Policies</span></p></li>
+          <li class="uxt-audit-area"><svg width="28" height="28" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M229.19,213c-15.81-27.32-40.63-46.49-69.47-54.62a70,70,0,1,0-63.44,0C67.44,166.5,42.62,185.67,26.81,213a6,6,0,1,0,10.38,6C56.4,185.81,90.34,166,128,166s71.6,19.81,90.81,53a6,6,0,1,0,10.38-6ZM70,96a58,58,0,1,1,58,58A58.07,58.07,0,0,1,70,96Z"/></svg><div><h3 class="uxt-h3-sm">Accessibility and mobile</h3><p class="uxt-p uxt-p-xs">Does it work with a thumb, a keyboard, and a screen reader?</p></div><p class="uxt-audit-checks"><span>Contrast</span><span>Tap size</span><span>Keyboard</span></p></li>
+        </ul>
       </div>
     </div>
   </div>
 
   <!-- ================= 6. HOW WE FIND IT, OPTION A ================= -->
   <!--
-  SECTION: How we find it (option A). One finding followed through the four layers named on the
+  SECTION: How we find it (option A). Every finding goes through the four layers named on the
   UX Audit card (What we do): surface, journey, behavior, business. The quiet dark table with
   gradient connectors is the finance page's "Keep the rule, fix the experience" (PART AC).
   Option B is audit-layers-b.html. Keep one, delete the other. Scope: PART AD (.uxt-audit).
@@ -237,18 +233,18 @@ body{margin:0}
   <div class="uxt-container">
     <div class="uxt-heading">
   <p class="uxt-subheading underline-white uxt-white">How we find it</p>
-  <h2 class="uxt-h2 uxt-white">We follow one line of text to&nbsp;the&nbsp;lost&nbsp;order</h2>
-  <p class="uxt-p uxt-white">A checklist stops at the screen. We ask four questions about every finding, until we reach the number it&nbsp;hurts.</p>
+  <h2 class="uxt-h2 uxt-white">Every finding goes four layers&nbsp;deep</h2>
+  <p class="uxt-p uxt-white">A checklist stops at the screen. We ask four questions about every problem, until we know what it costs&nbsp;you.</p>
 </div>
-    <div class="uxt-audit-layer-heads" aria-hidden="true"><p class="uxt-accent uxt-white">What we ask</p><p class="uxt-accent uxt-white">What we found at Halden</p></div>
+    <div class="uxt-audit-layer-heads" aria-hidden="true"><p class="uxt-accent uxt-white">What we ask</p><p class="uxt-accent uxt-white">How we answer it</p></div>
     <ol>
-      <li class="uxt-audit-layer"><svg width="32" height="32" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M216,42H40A14,14,0,0,0,26,56V200a14,14,0,0,0,14,14H216a14,14,0,0,0,14-14V56A14,14,0,0,0,216,42ZM40,54H216a2,2,0,0,1,2,2V90H38V56A2,2,0,0,1,40,54ZM216,202H40a2,2,0,0,1-2-2V102H218v98A2,2,0,0,1,216,202Z"/></svg><div><h3 class="uxt-h3-sm uxt-white">Surface</h3><p class="uxt-p uxt-p-xs uxt-white">What's on the screen?</p></div><i class="uxt-audit-layer-line" aria-hidden="true"></i><p class="uxt-p uxt-white">&ldquo;Shipping calculated at checkout.&rdquo; No price, no date.</p></li>
-      <li class="uxt-audit-layer"><svg width="32" height="32" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M200,170a30.05,30.05,0,0,0-29.4,24H72a34,34,0,0,1,0-68h96a38,38,0,0,0,0-76H72a6,6,0,0,0,0,12h96a26,26,0,0,1,0,52H72a46,46,0,0,0,0,92h98.6A30,30,0,1,0,200,170Zm0,48a18,18,0,1,1,18-18A18,18,0,0,1,200,218Z"/></svg><div><h3 class="uxt-h3-sm uxt-white">Journey</h3><p class="uxt-p uxt-p-xs uxt-white">Where does it hurt?</p></div><i class="uxt-audit-layer-line" aria-hidden="true"></i><p class="uxt-p uxt-white">Buyers reach checkout, see the total change, and leave.</p></li>
-      <li class="uxt-audit-layer"><svg width="32" height="32" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M246,124a54.13,54.13,0,0,0-32-49.33V72a46,46,0,0,0-86-22.67A46,46,0,0,0,42,72v2.67a54,54,0,0,0,0,98.63V176a46,46,0,0,0,86,22.67A46,46,0,0,0,214,176v-2.7A54.07,54.07,0,0,0,246,124ZM88,210a34,34,0,0,1-34-32.94A53.67,53.67,0,0,0,64,178h8a6,6,0,0,0,0-12H64A42,42,0,0,1,50,84.39a6,6,0,0,0,4-5.66V72a34,34,0,0,1,68,0v73.05A45.89,45.89,0,0,0,88,130a6,6,0,0,0,0,12,34,34,0,0,1,0,68Zm104-44h-8a6,6,0,0,0,0,12h8a53.67,53.67,0,0,0,10-.94A34,34,0,1,1,168,142a6,6,0,0,0,0-12,45.89,45.89,0,0,0-34,15.05V72a34,34,0,0,1,68,0v6.73a6,6,0,0,0,4,5.66A42,42,0,0,1,192,166Zm14-54a6,6,0,0,1-6,6h-4a34,34,0,0,1-34-34V80a6,6,0,0,1,12,0v4a22,22,0,0,0,22,22h4A6,6,0,0,1,206,112ZM60,118H56a6,6,0,0,1,0-12h4A22,22,0,0,0,82,84V80a6,6,0,0,1,12,0v4A34,34,0,0,1,60,118Z"/></svg><div><h3 class="uxt-h3-sm uxt-white">Behavior</h3><p class="uxt-p uxt-p-xs uxt-white">Why do people do that?</p></div><i class="uxt-audit-layer-line" aria-hidden="true"></i><p class="uxt-p uxt-white">A cost that shows up late feels like a trick, so trust drops.</p></li>
-      <li class="uxt-audit-layer"><svg width="32" height="32" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M230,208a6,6,0,0,1-6,6H32a6,6,0,0,1-6-6V48a6,6,0,0,1,12,0V61.52l58,58,27.76-27.75a6,6,0,0,1,8.48,0L194,153.52V128a6,6,0,0,1,12,0v40a5.62,5.62,0,0,1-.11,1.1v.06a7.46,7.46,0,0,1-.31,1.05l0,.07a6.13,6.13,0,0,1-.52,1l0,.06a6.25,6.25,0,0,1-1.68,1.68l-.06,0a6.13,6.13,0,0,1-1,.52l-.07,0a7.46,7.46,0,0,1-1.05.31h-.06a5.62,5.62,0,0,1-1.1.11H160a6,6,0,0,1,0-12h25.52L128,104.49l-27.76,27.75a6,6,0,0,1-8.48,0L38,78.48V202H224A6,6,0,0,1,230,208Z"/></svg><div><h3 class="uxt-h3-sm uxt-white">Business</h3><p class="uxt-p uxt-p-xs uxt-white">What does it cost you?</p></div><i class="uxt-audit-layer-line" aria-hidden="true"></i><p class="uxt-p uxt-white">Fewer completed orders from the same traffic.</p></li>
+      <li class="uxt-audit-layer"><svg width="32" height="32" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M216,42H40A14,14,0,0,0,26,56V200a14,14,0,0,0,14,14H216a14,14,0,0,0,14-14V56A14,14,0,0,0,216,42ZM40,54H216a2,2,0,0,1,2,2V90H38V56A2,2,0,0,1,40,54ZM216,202H40a2,2,0,0,1-2-2V102H218v98A2,2,0,0,1,216,202Z"/></svg><div><h3 class="uxt-h3-sm uxt-white">Surface</h3><p class="uxt-p uxt-p-xs uxt-white">What's on the screen?</p></div><i class="uxt-audit-layer-line" aria-hidden="true"></i><p class="uxt-p uxt-white">We check each key screen against proven usability&nbsp;principles.</p></li>
+      <li class="uxt-audit-layer"><svg width="32" height="32" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M200,170a30.05,30.05,0,0,0-29.4,24H72a34,34,0,0,1,0-68h96a38,38,0,0,0,0-76H72a6,6,0,0,0,0,12h96a26,26,0,0,1,0,52H72a46,46,0,0,0,0,92h98.6A30,30,0,1,0,200,170Zm0,48a18,18,0,1,1,18-18A18,18,0,0,1,200,218Z"/></svg><div><h3 class="uxt-h3-sm uxt-white">Journey</h3><p class="uxt-p uxt-p-xs uxt-white">Where does it hurt?</p></div><i class="uxt-audit-layer-line" aria-hidden="true"></i><p class="uxt-p uxt-white">We read your analytics to see where people slow down or&nbsp;leave.</p></li>
+      <li class="uxt-audit-layer"><svg width="32" height="32" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M246,124a54.13,54.13,0,0,0-32-49.33V72a46,46,0,0,0-86-22.67A46,46,0,0,0,42,72v2.67a54,54,0,0,0,0,98.63V176a46,46,0,0,0,86,22.67A46,46,0,0,0,214,176v-2.7A54.07,54.07,0,0,0,246,124ZM88,210a34,34,0,0,1-34-32.94A53.67,53.67,0,0,0,64,178h8a6,6,0,0,0,0-12H64A42,42,0,0,1,50,84.39a6,6,0,0,0,4-5.66V72a34,34,0,0,1,68,0v73.05A45.89,45.89,0,0,0,88,130a6,6,0,0,0,0,12,34,34,0,0,1,0,68Zm104-44h-8a6,6,0,0,0,0,12h8a53.67,53.67,0,0,0,10-.94A34,34,0,1,1,168,142a6,6,0,0,0,0-12,45.89,45.89,0,0,0-34,15.05V72a34,34,0,0,1,68,0v6.73a6,6,0,0,0,4,5.66A42,42,0,0,1,192,166Zm14-54a6,6,0,0,1-6,6h-4a34,34,0,0,1-34-34V80a6,6,0,0,1,12,0v4a22,22,0,0,0,22,22h4A6,6,0,0,1,206,112ZM60,118H56a6,6,0,0,1,0-12h4A22,22,0,0,0,82,84V80a6,6,0,0,1,12,0v4A34,34,0,0,1,60,118Z"/></svg><div><h3 class="uxt-h3-sm uxt-white">Behavior</h3><p class="uxt-p uxt-p-xs uxt-white">Why do people do that?</p></div><i class="uxt-audit-layer-line" aria-hidden="true"></i><p class="uxt-p uxt-white">We look for the doubt, effort, or confusion behind the&nbsp;drop.</p></li>
+      <li class="uxt-audit-layer"><svg width="32" height="32" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M230,208a6,6,0,0,1-6,6H32a6,6,0,0,1-6-6V48a6,6,0,0,1,12,0V61.52l58,58,27.76-27.75a6,6,0,0,1,8.48,0L194,153.52V128a6,6,0,0,1,12,0v40a5.62,5.62,0,0,1-.11,1.1v.06a7.46,7.46,0,0,1-.31,1.05l0,.07a6.13,6.13,0,0,1-.52,1l0,.06a6.25,6.25,0,0,1-1.68,1.68l-.06,0a6.13,6.13,0,0,1-1,.52l-.07,0a7.46,7.46,0,0,1-1.05.31h-.06a5.62,5.62,0,0,1-1.1.11H160a6,6,0,0,1,0-12h25.52L128,104.49l-27.76,27.75a6,6,0,0,1-8.48,0L38,78.48V202H224A6,6,0,0,1,230,208Z"/></svg><div><h3 class="uxt-h3-sm uxt-white">Business</h3><p class="uxt-p uxt-p-xs uxt-white">What does it cost you?</p></div><i class="uxt-audit-layer-line" aria-hidden="true"></i><p class="uxt-p uxt-white">We tie the problem to the number you want to&nbsp;move.</p></li>
     </ol>
     <div class="uxt-audit-close">
-      <div><h3 class="uxt-h3 uxt-white">The fix was one line of text</h3><p class="uxt-p uxt-p-sm uxt-white">Show the shipping cost on the product page. No redesign&nbsp;needed.</p></div>
+      <div><h3 class="uxt-h3 uxt-white">Know the cost before you pay for the&nbsp;fix</h3><p class="uxt-p uxt-p-sm uxt-white">Each problem comes with its cause, its impact, and a clear next&nbsp;step.</p></div>
       <a href="#book-call" class="uxt-button uxt-button-primary uxt-button-dark">
   <span class="uxt-button-label">Start with an Audit</span>
   <span class="uxt-button-circle">
@@ -262,7 +258,7 @@ body{margin:0}
 
   <!-- ================= 7. HOW WE FIND IT, OPTION B ================= -->
   <!--
-  SECTION: How we find it, option B. The same finding as a core sample: four glass sheets and
+  SECTION: How we find it, option B. The four layers as a core sample: four glass sheets and
   one line drilled through them (partials/graphics/audit-stack.html).
   An alternative to audit-layers.html. Both are on the page until the team picks one; then delete
   the other and drop "option B" from the subheading. Scope: PART AD (.uxt-audit).
@@ -276,12 +272,12 @@ body{margin:0}
   <p class="uxt-p uxt-white">Most reviews stop there. We drill down until a design problem becomes a business&nbsp;one.</p>
 </div>
     <div class="uxt-audit-core-grid">
-      <svg class="uxt-audit-stack-art" viewBox="50 0 590 690" fill="none" role="img" aria-label="Illustration: four stacked glass sheets. A line runs from the hidden shipping cost on the screen, through the buying path and the buyer's doubt, down to a falling order line."><defs><linearGradient id="uxt-audit-plane" x1="0" y1="0" x2="280" y2="260" gradientUnits="userSpaceOnUse"><stop stop-color="#FFFFFF" stop-opacity=".3"/><stop offset="1" stop-color="#FFFFFF" stop-opacity=".08"/></linearGradient><linearGradient id="uxt-audit-plane-last" x1="0" y1="260" x2="280" y2="0" gradientUnits="userSpaceOnUse"><stop stop-color="#A9FBFF"/><stop offset="1" stop-color="#FEDFBA"/></linearGradient><linearGradient id="uxt-audit-drill" x1="0" y1="190" x2="0" y2="580" gradientUnits="userSpaceOnUse"><stop stop-color="#FEDFBA"/><stop offset="1" stop-color="#A9FBFF"/></linearGradient><mask id="uxt-audit-drill-mask" maskUnits="userSpaceOnUse" x="330" y="180" width="30" height="410"><path class="uxt-audit-drill" pathLength="1" d="M345 186V584" stroke="#FFFFFF" stroke-width="12"/></mask></defs><g class="uxt-audit-sheet is-4"><g transform="matrix(.866 .5 -.866 .5 278 410)"><rect width="280" height="260" rx="18" fill="url(#uxt-audit-plane-last)" stroke="#FFFFFF" stroke-opacity=".5" stroke-width="1.5"/><path d="M30 60C100 62 160 80 208 131S242 196 254 204V250H30Z" fill="#0A1B33" fill-opacity=".14"/><path d="M30 60C100 62 160 80 208 131S242 196 254 204" stroke="#0A1B33" stroke-width="5" stroke-linecap="round"/><path d="M30 60H254" stroke="#0A1B33" stroke-opacity=".4" stroke-width="2" stroke-dasharray="6 6"/></g></g><g class="uxt-audit-sheet is-3"><g transform="matrix(.866 .5 -.866 .5 278 280)"><rect width="280" height="260" rx="18" fill="#12294A" fill-opacity=".55"/><rect width="280" height="260" rx="18" fill="url(#uxt-audit-plane)" stroke="#FFFFFF" stroke-opacity=".5" stroke-width="1.5"/><rect x="24" y="34" width="150" height="50" rx="14" fill="#FFFFFF" fill-opacity="0.16" /><rect x="42" y="54" width="96" height="9" rx="4" fill="#FFFFFF" fill-opacity="0.55" /><rect x="96" y="106" width="160" height="50" rx="14" fill="#FEDFBA" fill-opacity=".85"/><path d="M116 131H214" stroke="#0A1B33" stroke-width="9" stroke-linecap="round" stroke-opacity=".7"/><rect x="24" y="178" width="122" height="50" rx="14" fill="#FFFFFF" fill-opacity="0.16" /><rect x="42" y="198" width="70" height="9" rx="4" fill="#FFFFFF" fill-opacity="0.4" /></g></g><g class="uxt-audit-sheet is-2"><g transform="matrix(.866 .5 -.866 .5 278 150)"><rect width="280" height="260" rx="18" fill="#12294A" fill-opacity=".55"/><rect width="280" height="260" rx="18" fill="url(#uxt-audit-plane)" stroke="#FFFFFF" stroke-opacity=".5" stroke-width="1.5"/><path d="M44 206H124V130H208V54H244" stroke="#FFFFFF" stroke-opacity=".55" stroke-width="3" stroke-linejoin="round"/><path d="M208 130V206H244" stroke="#FEDFBA" stroke-width="3" stroke-dasharray="6 6"/><circle cx="44" cy="206" r="13" fill="#FFFFFF" fill-opacity="0.7"/><circle cx="124" cy="130" r="13" fill="#FFFFFF" fill-opacity="0.7"/><circle cx="244" cy="54" r="13" fill="#FFFFFF" fill-opacity="0.3"/><circle cx="244" cy="206" r="13" fill="#FEDFBA" fill-opacity="1"/></g></g><g class="uxt-audit-sheet is-1"><g transform="matrix(.866 .5 -.866 .5 278 20)"><rect width="280" height="260" rx="18" fill="#12294A" fill-opacity=".55"/><rect width="280" height="260" rx="18" fill="url(#uxt-audit-plane)" stroke="#FFFFFF" stroke-opacity=".5" stroke-width="1.5"/><rect x="24" y="24" width="116" height="120" rx="8" fill="#FFFFFF" fill-opacity="0.16" /><rect x="160" y="28" width="84" height="10" rx="5" fill="#FFFFFF" fill-opacity="0.6" /><rect x="160" y="50" width="50" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.35" /><rect x="160" y="78" width="96" height="26" rx="6" fill="#FFFFFF" fill-opacity="0.75" /><rect x="154" y="116" width="108" height="30" rx="6" fill="#FEDFBA" fill-opacity=".22" stroke="#FEDFBA" stroke-width="2" stroke-dasharray="6 5"/><rect x="164" y="127" width="70" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.6" /><rect x="24" y="168" width="68" height="68" rx="8" fill="#FFFFFF" fill-opacity="0.12" /><rect x="104" y="168" width="68" height="68" rx="8" fill="#FFFFFF" fill-opacity="0.12" /><rect x="184" y="168" width="68" height="68" rx="8" fill="#FFFFFF" fill-opacity="0.12" /></g></g><path mask="url(#uxt-audit-drill-mask)" d="M345 190V580" stroke="url(#uxt-audit-drill)" stroke-width="2.5" stroke-dasharray="2 7" stroke-linecap="round"/><g class="uxt-audit-pin is-1"><circle cx="345" cy="190" r="13" fill="#FEDFBA" fill-opacity=".3"/><circle cx="345" cy="190" r="6" fill="#FFFFFF"/></g><path d="M516 160H640" stroke="#FFFFFF" stroke-opacity=".3"/><g class="uxt-audit-pin is-2"><circle cx="345" cy="320" r="13" fill="#FEDFBA" fill-opacity=".3"/><circle cx="345" cy="320" r="6" fill="#FFFFFF"/></g><path d="M516 290H640" stroke="#FFFFFF" stroke-opacity=".3"/><g class="uxt-audit-pin is-3"><circle cx="345" cy="450" r="13" fill="#FEDFBA" fill-opacity=".3"/><circle cx="345" cy="450" r="6" fill="#FFFFFF"/></g><path d="M516 420H640" stroke="#FFFFFF" stroke-opacity=".3"/><g class="uxt-audit-pin is-4"><circle cx="345" cy="580" r="13" fill="#0A1B33" fill-opacity=".3"/><circle cx="345" cy="580" r="6" fill="#0A1B33"/></g><path d="M516 550H640" stroke="#FFFFFF" stroke-opacity=".3"/></svg>
+      <svg class="uxt-audit-stack-art" viewBox="50 0 590 690" fill="none" role="img" aria-label="Illustration: four stacked glass sheets. A line runs from a problem on the screen, through the user's path and their doubt, down to a falling business number."><defs><linearGradient id="uxt-audit-plane" x1="0" y1="0" x2="280" y2="260" gradientUnits="userSpaceOnUse"><stop stop-color="#FFFFFF" stop-opacity=".3"/><stop offset="1" stop-color="#FFFFFF" stop-opacity=".08"/></linearGradient><linearGradient id="uxt-audit-plane-last" x1="0" y1="260" x2="280" y2="0" gradientUnits="userSpaceOnUse"><stop stop-color="#A9FBFF"/><stop offset="1" stop-color="#FEDFBA"/></linearGradient><linearGradient id="uxt-audit-drill" x1="0" y1="190" x2="0" y2="580" gradientUnits="userSpaceOnUse"><stop stop-color="#FEDFBA"/><stop offset="1" stop-color="#A9FBFF"/></linearGradient><mask id="uxt-audit-drill-mask" maskUnits="userSpaceOnUse" x="330" y="180" width="30" height="410"><path class="uxt-audit-drill" pathLength="1" d="M345 186V584" stroke="#FFFFFF" stroke-width="12"/></mask></defs><g class="uxt-audit-sheet is-4"><g transform="matrix(.866 .5 -.866 .5 278 410)"><rect width="280" height="260" rx="18" fill="url(#uxt-audit-plane-last)" stroke="#FFFFFF" stroke-opacity=".5" stroke-width="1.5"/><path d="M30 60C100 62 160 80 208 131S242 196 254 204V250H30Z" fill="#0A1B33" fill-opacity=".14"/><path d="M30 60C100 62 160 80 208 131S242 196 254 204" stroke="#0A1B33" stroke-width="5" stroke-linecap="round"/><path d="M30 60H254" stroke="#0A1B33" stroke-opacity=".4" stroke-width="2" stroke-dasharray="6 6"/></g></g><g class="uxt-audit-sheet is-3"><g transform="matrix(.866 .5 -.866 .5 278 280)"><rect width="280" height="260" rx="18" fill="#12294A" fill-opacity=".55"/><rect width="280" height="260" rx="18" fill="url(#uxt-audit-plane)" stroke="#FFFFFF" stroke-opacity=".5" stroke-width="1.5"/><rect x="24" y="34" width="150" height="50" rx="14" fill="#FFFFFF" fill-opacity="0.16" /><rect x="42" y="54" width="96" height="9" rx="4" fill="#FFFFFF" fill-opacity="0.55" /><rect x="96" y="106" width="160" height="50" rx="14" fill="#FEDFBA" fill-opacity=".85"/><path d="M116 131H214" stroke="#0A1B33" stroke-width="9" stroke-linecap="round" stroke-opacity=".7"/><rect x="24" y="178" width="122" height="50" rx="14" fill="#FFFFFF" fill-opacity="0.16" /><rect x="42" y="198" width="70" height="9" rx="4" fill="#FFFFFF" fill-opacity="0.4" /></g></g><g class="uxt-audit-sheet is-2"><g transform="matrix(.866 .5 -.866 .5 278 150)"><rect width="280" height="260" rx="18" fill="#12294A" fill-opacity=".55"/><rect width="280" height="260" rx="18" fill="url(#uxt-audit-plane)" stroke="#FFFFFF" stroke-opacity=".5" stroke-width="1.5"/><path d="M44 206H124V130H208V54H244" stroke="#FFFFFF" stroke-opacity=".55" stroke-width="3" stroke-linejoin="round"/><path d="M208 130V206H244" stroke="#FEDFBA" stroke-width="3" stroke-dasharray="6 6"/><circle cx="44" cy="206" r="13" fill="#FFFFFF" fill-opacity="0.7"/><circle cx="124" cy="130" r="13" fill="#FFFFFF" fill-opacity="0.7"/><circle cx="244" cy="54" r="13" fill="#FFFFFF" fill-opacity="0.3"/><circle cx="244" cy="206" r="13" fill="#FEDFBA" fill-opacity="1"/></g></g><g class="uxt-audit-sheet is-1"><g transform="matrix(.866 .5 -.866 .5 278 20)"><rect width="280" height="260" rx="18" fill="#12294A" fill-opacity=".55"/><rect width="280" height="260" rx="18" fill="url(#uxt-audit-plane)" stroke="#FFFFFF" stroke-opacity=".5" stroke-width="1.5"/><rect x="24" y="24" width="116" height="120" rx="8" fill="#FFFFFF" fill-opacity="0.16" /><rect x="160" y="28" width="84" height="10" rx="5" fill="#FFFFFF" fill-opacity="0.6" /><rect x="160" y="50" width="50" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.35" /><rect x="160" y="78" width="96" height="26" rx="6" fill="#FFFFFF" fill-opacity="0.75" /><rect x="154" y="116" width="108" height="30" rx="6" fill="#FEDFBA" fill-opacity=".22" stroke="#FEDFBA" stroke-width="2" stroke-dasharray="6 5"/><rect x="164" y="127" width="70" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.6" /><rect x="24" y="168" width="68" height="68" rx="8" fill="#FFFFFF" fill-opacity="0.12" /><rect x="104" y="168" width="68" height="68" rx="8" fill="#FFFFFF" fill-opacity="0.12" /><rect x="184" y="168" width="68" height="68" rx="8" fill="#FFFFFF" fill-opacity="0.12" /></g></g><path mask="url(#uxt-audit-drill-mask)" d="M345 190V580" stroke="url(#uxt-audit-drill)" stroke-width="2.5" stroke-dasharray="2 7" stroke-linecap="round"/><g class="uxt-audit-pin is-1"><circle cx="345" cy="190" r="13" fill="#FEDFBA" fill-opacity=".3"/><circle cx="345" cy="190" r="6" fill="#FFFFFF"/></g><path d="M516 160H640" stroke="#FFFFFF" stroke-opacity=".3"/><g class="uxt-audit-pin is-2"><circle cx="345" cy="320" r="13" fill="#FEDFBA" fill-opacity=".3"/><circle cx="345" cy="320" r="6" fill="#FFFFFF"/></g><path d="M516 290H640" stroke="#FFFFFF" stroke-opacity=".3"/><g class="uxt-audit-pin is-3"><circle cx="345" cy="450" r="13" fill="#FEDFBA" fill-opacity=".3"/><circle cx="345" cy="450" r="6" fill="#FFFFFF"/></g><path d="M516 420H640" stroke="#FFFFFF" stroke-opacity=".3"/><g class="uxt-audit-pin is-4"><circle cx="345" cy="580" r="13" fill="#0A1B33" fill-opacity=".3"/><circle cx="345" cy="580" r="6" fill="#0A1B33"/></g><path d="M516 550H640" stroke="#FFFFFF" stroke-opacity=".3"/></svg>
       <ol class="uxt-audit-core-list">
-        <li><span class="uxt-accent uxt-white">1. Surface</span><h3 class="uxt-h3 uxt-white">Shipping cost is hidden</h3><p class="uxt-p uxt-p-xs uxt-white">What's on the screen?</p></li>
-        <li><span class="uxt-accent uxt-white">2. Journey</span><h3 class="uxt-h3 uxt-white">They leave at checkout</h3><p class="uxt-p uxt-p-xs uxt-white">Where does it hurt?</p></li>
-        <li><span class="uxt-accent uxt-white">3. Behavior</span><h3 class="uxt-h3 uxt-white">Late costs break trust</h3><p class="uxt-p uxt-p-xs uxt-white">Why do people do that?</p></li>
-        <li><span class="uxt-accent uxt-white">4. Business</span><h3 class="uxt-h3 uxt-white">Fewer completed orders</h3><p class="uxt-p uxt-p-xs uxt-white">What does it cost you?</p></li>
+        <li><span class="uxt-accent uxt-white">1. Surface</span><h3 class="uxt-h3 uxt-white">What people see</h3><p class="uxt-p uxt-p-xs uxt-white">Screens, copy, layout, and accessibility</p></li>
+        <li><span class="uxt-accent uxt-white">2. Journey</span><h3 class="uxt-h3 uxt-white">Where they leave</h3><p class="uxt-p uxt-p-xs uxt-white">Analytics, funnels, and key flows</p></li>
+        <li><span class="uxt-accent uxt-white">3. Behavior</span><h3 class="uxt-h3 uxt-white">Why they leave</h3><p class="uxt-p uxt-p-xs uxt-white">Doubt, effort, and confusion</p></li>
+        <li><span class="uxt-accent uxt-white">4. Business</span><h3 class="uxt-h3 uxt-white">What it costs you</h3><p class="uxt-p uxt-p-xs uxt-white">Leads, trials, activation, and revenue</p></li>
       </ol>
     </div>
   </div>
@@ -307,8 +303,8 @@ body{margin:0}
           <ul class="uxt-audit-tiles"><li><svg width="28" height="28" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M216,42H40A14,14,0,0,0,26,56V200a14,14,0,0,0,14,14H216a14,14,0,0,0,14-14V56A14,14,0,0,0,216,42ZM40,54H216a2,2,0,0,1,2,2V90H38V56A2,2,0,0,1,40,54ZM216,202H40a2,2,0,0,1-2-2V102H218v98A2,2,0,0,1,216,202Z"/></svg><span class="uxt-label">Where it is</span><span class="uxt-p uxt-p-xs">A marked screenshot</span></li><li><svg width="28" height="28" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M230,208a6,6,0,0,1-6,6H32a6,6,0,0,1-6-6V48a6,6,0,0,1,12,0V61.52l58,58,27.76-27.75a6,6,0,0,1,8.48,0L194,153.52V128a6,6,0,0,1,12,0v40a5.62,5.62,0,0,1-.11,1.1v.06a7.46,7.46,0,0,1-.31,1.05l0,.07a6.13,6.13,0,0,1-.52,1l0,.06a6.25,6.25,0,0,1-1.68,1.68l-.06,0a6.13,6.13,0,0,1-1,.52l-.07,0a7.46,7.46,0,0,1-1.05.31h-.06a5.62,5.62,0,0,1-1.1.11H160a6,6,0,0,1,0-12h25.52L128,104.49l-27.76,27.75a6,6,0,0,1-8.48,0L38,78.48V202H224A6,6,0,0,1,230,208Z"/></svg><span class="uxt-label">How we know</span><span class="uxt-p uxt-p-xs">Your data, or expert review</span></li><li><svg width="28" height="28" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M237.57,133.77l-32-80h0a6,6,0,0,0-6.86-3.63L134,64.52V40a6,6,0,0,0-12,0V67.19l-67.3,15a6,6,0,0,0-4.27,3.63h0v0l-32,80A6.1,6.1,0,0,0,18,168c0,21.86,23.31,30,38,30s38-8.14,38-30a6.1,6.1,0,0,0-.43-2.23L64.19,92.33,122,79.48V210H104a6,6,0,0,0,0,12h48a6,6,0,0,0,0-12H134V76.81l56.21-12.49-27.78,69.45A6.1,6.1,0,0,0,162,136c0,21.86,23.31,30,38,30s38-8.14,38-30A6.1,6.1,0,0,0,237.57,133.77ZM56,186a36.89,36.89,0,0,1-17.48-4.56c-5.37-3.13-8.15-7.18-8.49-12.37l26-64.91,26,64.91C81.06,182.85,62.58,186,56,186Zm144-32a36.89,36.89,0,0,1-17.48-4.56c-5.37-3.13-8.15-7.18-8.49-12.37l26-64.91,26,64.91C225.06,150.85,206.58,154,200,154Z"/></svg><span class="uxt-label">How much it matters</span><span class="uxt-p uxt-p-xs">A severity for every issue</span></li><li><svg width="28" height="28" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M224.42,104.2c-3.9-4.07-7.93-8.27-9.55-12.18-1.5-3.63-1.58-9-1.67-14.68-.14-9.38-.3-20-7.42-27.12S188,42.94,178.66,42.8c-5.68-.09-11-.17-14.68-1.67-3.91-1.62-8.11-5.65-12.18-9.55C145.16,25.22,137.64,18,128,18s-17.16,7.22-23.8,13.58c-4.07,3.9-8.27,7.93-12.18,9.55-3.63,1.5-9,1.58-14.68,1.67-9.38.14-20,.3-27.12,7.42S42.94,68,42.8,77.34c-.09,5.68-.17,11-1.67,14.68-1.62,3.91-5.65,8.11-9.55,12.18C25.22,110.84,18,118.36,18,128s7.22,17.16,13.58,23.8c3.9,4.07,7.93,8.27,9.55,12.18,1.5,3.63,1.58,9,1.67,14.68.14,9.38.3,20,7.42,27.12S68,213.06,77.34,213.2c5.68.09,11,.17,14.68,1.67,3.91,1.62,8.11,5.65,12.18,9.55C110.84,230.78,118.36,238,128,238s17.16-7.22,23.8-13.58c4.07-3.9,8.27-7.93,12.18-9.55,3.63-1.5,9-1.58,14.68-1.67,9.38-.14,20-.3,27.12-7.42s7.28-17.74,7.42-27.12c.09-5.68.17-11,1.67-14.68,1.62-3.91,5.65-8.11,9.55-12.18C230.78,145.16,238,137.64,238,128S230.78,110.84,224.42,104.2Zm-8.66,39.3c-4.67,4.86-9.5,9.9-12,15.9-2.38,5.74-2.48,12.52-2.58,19.08-.11,7.44-.23,15.14-3.9,18.82s-11.38,3.79-18.82,3.9c-6.56.1-13.34.2-19.08,2.58-6,2.48-11,7.31-15.91,12-5.25,5-10.68,10.24-15.49,10.24s-10.24-5.21-15.5-10.24c-4.86-4.67-9.9-9.5-15.9-12-5.74-2.38-12.52-2.48-19.08-2.58-7.44-.11-15.14-.23-18.82-3.9s-3.79-11.38-3.9-18.82c-.1-6.56-.2-13.34-2.58-19.08-2.48-6-7.31-11-12-15.91C35.21,138.24,30,132.81,30,128s5.21-10.24,10.24-15.5c4.67-4.86,9.5-9.9,12-15.9,2.38-5.74,2.48-12.52,2.58-19.08.11-7.44.23-15.14,3.9-18.82s11.38-3.79,18.82-3.9c6.56-.1,13.34-.2,19.08-2.58,6-2.48,11-7.31,15.91-12C117.76,35.21,123.19,30,128,30s10.24,5.21,15.5,10.24c4.86,4.67,9.9,9.5,15.9,12,5.74,2.38,12.52,2.48,19.08,2.58,7.44.11,15.14.23,18.82,3.9s3.79,11.38,3.9,18.82c.1,6.56.2,13.34,2.58,19.08,2.48,6,7.31,11,12,15.91,5,5.25,10.24,10.68,10.24,15.49S220.79,138.24,215.76,143.5ZM172.24,99.76a6,6,0,0,1,0,8.48l-56,56a6,6,0,0,1-8.48,0l-24-24a6,6,0,0,1,8.48-8.48L112,151.51l51.76-51.75A6,6,0,0,1,172.24,99.76Z"/></svg><span class="uxt-label">What to keep</span><span class="uxt-p uxt-p-xs">The parts that already work</span></li></ul></div>
         <div class="uxt-audit-pane is-navy"><svg viewBox="0 0 440 400" width="440" height="400" fill="none" aria-hidden="true"><defs><linearGradient id="uxt-audit-g1" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FFFFFF" stop-opacity=".34"/><stop offset="1" stop-color="#FFFFFF" stop-opacity=".1"/></linearGradient><linearGradient id="uxt-audit-g1w" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#A9FBFF"/><stop offset="1" stop-color="#FEDFBA"/></linearGradient></defs><rect x="96" y="24" width="300" height="320" rx="16" fill="url(#uxt-audit-g1)" stroke="#FFFFFF" stroke-opacity=".38" opacity=".45"/><rect x="72" y="44" width="300" height="320" rx="16" fill="url(#uxt-audit-g1)" stroke="#FFFFFF" stroke-opacity=".38" opacity=".7"/><rect x="44" y="64" width="304" height="316" rx="16" fill="#12294A" fill-opacity=".72"/><rect x="44" y="64" width="304" height="316" rx="16" fill="url(#uxt-audit-g1)" stroke="#FFFFFF" stroke-opacity=".38"/><circle cx="112" cy="136" r="36" stroke="#FFFFFF" stroke-opacity=".2" stroke-width="8"/><circle class="uxt-audit-ring" cx="112" cy="136" r="36" stroke="url(#uxt-audit-g1w)" stroke-width="8" stroke-linecap="round" stroke-dasharray="140 226" transform="rotate(-90 112 136)"/><text x="112" y="145" font-size="26" fill="#FFFFFF" text-anchor="middle">62</text><rect x="172" y="116" width="118" height="10" rx="5" fill="#FFFFFF" fill-opacity="0.75"/><rect x="172" y="138" width="136" height="7" rx="3.5" fill="#FFFFFF" fill-opacity="0.3"/><rect x="172" y="152" width="92" height="7" rx="3.5" fill="#FFFFFF" fill-opacity="0.3"/><rect x="68" y="214" width="256" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.14"/><rect class="uxt-audit-grow is-o1" x="68" y="214" width="190" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.95"/><rect x="68" y="246" width="256" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.14"/><rect class="uxt-audit-grow is-o2" x="68" y="246" width="178" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.95"/><rect x="68" y="278" width="256" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.14"/><rect class="uxt-audit-grow is-o3" x="68" y="278" width="96" height="8" rx="4" fill="#FEDFBA" fill-opacity="1"/><rect x="68" y="310" width="256" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.14"/><rect class="uxt-audit-grow is-o4" x="68" y="310" width="134" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.95"/><rect x="68" y="342" width="256" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.14"/><rect class="uxt-audit-grow is-o5" x="68" y="342" width="172" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.95"/><circle class="uxt-audit-pop is-o6" cx="164" cy="282" r="19" fill="#FEDFBA" fill-opacity=".28"/><circle cx="164" cy="282" r="7" fill="#FEDFBA"/><g class="uxt-audit-pop is-o6"><rect x="180" y="266" width="134" height="34" rx="17" fill="#0A1B33" stroke="#FFFFFF" stroke-opacity=".3"/><circle cx="197" cy="283" r="4" fill="#FEDFBA"/><text x="210" y="288" font-size="14" fill="#FFFFFF">Fix this first</text></g></svg></div>
       </li>
-      <li class="uxt-audit-offer"><div class="uxt-audit-pane"><svg viewBox="0 0 400 260" width="400" height="260" fill="none" aria-hidden="true"><defs><linearGradient id="uxt-audit-g2" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FFFFFF" stop-opacity=".34"/><stop offset="1" stop-color="#FFFFFF" stop-opacity=".1"/></linearGradient><linearGradient id="uxt-audit-g2w" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#A9FBFF"/><stop offset="1" stop-color="#FEDFBA"/></linearGradient></defs><rect x="28" y="30" width="72" height="190" rx="10" fill="url(#uxt-audit-g2)" stroke="#FFFFFF" stroke-opacity=".38"/><text x="64" y="244" font-size="13" fill="#FFFFFF" text-anchor="middle" fill-opacity=".75">Product</text><rect x="118" y="56" width="72" height="164" rx="10" fill="url(#uxt-audit-g2)" stroke="#FFFFFF" stroke-opacity=".38"/><text x="154" y="244" font-size="13" fill="#FFFFFF" text-anchor="middle" fill-opacity=".75">Cart</text><rect x="208" y="78" width="72" height="142" rx="10" fill="url(#uxt-audit-g2)" stroke="#FFFFFF" stroke-opacity=".38"/><text x="244" y="244" font-size="13" fill="#FFFFFF" text-anchor="middle" fill-opacity=".75">Checkout</text><rect x="298" y="168" width="72" height="52" rx="10" fill="url(#uxt-audit-g2)" stroke="#FFFFFF" stroke-opacity=".38"/><text x="334" y="244" font-size="13" fill="#FFFFFF" text-anchor="middle" fill-opacity=".75">Paid</text><path class="uxt-audit-draw is-o1" pathLength="1" d="M64 30C110 40 120 50 154 56S214 70 244 78C284 92 296 150 334 168" stroke="url(#uxt-audit-g2w)" stroke-width="3" stroke-linecap="round"/><circle class="uxt-audit-pop is-o5" cx="298" cy="126" r="17" fill="#FEDFBA" fill-opacity=".3"/><circle class="uxt-audit-pop is-o5" cx="298" cy="126" r="6" fill="#FEDFBA"/><g class="uxt-audit-pop is-o6"><rect x="232" y="24" width="150" height="34" rx="17" fill="#0A1B33" stroke="#FFFFFF" stroke-opacity=".3"/><circle cx="249" cy="41" r="4" fill="#FEDFBA"/><text x="262" y="46" font-size="14" fill="#FFFFFF">Most leave here</text></g></svg></div><div class="uxt-audit-offer-text"><h3 class="uxt-h3-sm">Key friction point analysis</h3><p class="uxt-p uxt-p-xs">The few moments where most people slow down, get stuck, or leave.</p></div></li>
-      <li class="uxt-audit-offer"><div class="uxt-audit-pane is-peach"><svg viewBox="0 0 400 260" width="400" height="260" fill="none" aria-hidden="true"><defs><linearGradient id="uxt-audit-g3" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FFFFFF" stop-opacity=".34"/><stop offset="1" stop-color="#FFFFFF" stop-opacity=".1"/></linearGradient><linearGradient id="uxt-audit-g3w" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#A9FBFF"/><stop offset="1" stop-color="#FEDFBA"/></linearGradient></defs><rect x="32" y="28" width="336" height="84" rx="12" fill="url(#uxt-audit-g3)" stroke="#FFFFFF" stroke-opacity=".38"/><text x="52" y="58" font-size="13" fill="#FFFFFF" fill-opacity=".7">Now</text><text x="52" y="88" font-size="16" fill="#FFFFFF" fill-opacity=".75">Shipping calculated at checkout</text><path class="uxt-audit-draw is-o1" pathLength="1" d="M50 83H286" stroke="#FEDFBA" stroke-width="2"/><path class="uxt-audit-draw is-o3" pathLength="1" d="M200 114V146" stroke="#FEDFBA" stroke-width="3"/><path class="uxt-audit-show is-o4" d="M193 140l7 8 7-8" stroke="#FEDFBA" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><g class="uxt-audit-wipe is-o4"><rect x="32" y="152" width="336" height="84" rx="12" fill="url(#uxt-audit-g3w)"/><text x="52" y="182" font-size="13" fill="#0A1B33">Fix</text><text x="52" y="212" font-size="16" fill="#0A1B33" font-weight="600">Shipping $8, arrives by Thursday</text></g></svg></div><div class="uxt-audit-offer-text"><h3 class="uxt-h3-sm">Actionable recommendations</h3><p class="uxt-p uxt-p-xs">A clear fix for each issue, specific enough to become a&nbsp;ticket.</p></div></li>
+      <li class="uxt-audit-offer"><div class="uxt-audit-pane"><svg viewBox="0 0 400 260" width="400" height="260" fill="none" aria-hidden="true"><defs><linearGradient id="uxt-audit-g2" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FFFFFF" stop-opacity=".34"/><stop offset="1" stop-color="#FFFFFF" stop-opacity=".1"/></linearGradient><linearGradient id="uxt-audit-g2w" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#A9FBFF"/><stop offset="1" stop-color="#FEDFBA"/></linearGradient></defs><rect x="28" y="30" width="72" height="190" rx="10" fill="url(#uxt-audit-g2)" stroke="#FFFFFF" stroke-opacity=".38"/><text x="64" y="244" font-size="13" fill="#FFFFFF" text-anchor="middle" fill-opacity=".75">Visit</text><rect x="118" y="56" width="72" height="164" rx="10" fill="url(#uxt-audit-g2)" stroke="#FFFFFF" stroke-opacity=".38"/><text x="154" y="244" font-size="13" fill="#FFFFFF" text-anchor="middle" fill-opacity=".75">Sign-up</text><rect x="208" y="78" width="72" height="142" rx="10" fill="url(#uxt-audit-g2)" stroke="#FFFFFF" stroke-opacity=".38"/><text x="244" y="244" font-size="13" fill="#FFFFFF" text-anchor="middle" fill-opacity=".75">Setup</text><rect x="298" y="168" width="72" height="52" rx="10" fill="url(#uxt-audit-g2)" stroke="#FFFFFF" stroke-opacity=".38"/><text x="334" y="244" font-size="13" fill="#FFFFFF" text-anchor="middle" fill-opacity=".75">Active</text><path class="uxt-audit-draw is-o1" pathLength="1" d="M64 30C110 40 120 50 154 56S214 70 244 78C284 92 296 150 334 168" stroke="url(#uxt-audit-g2w)" stroke-width="3" stroke-linecap="round"/><circle class="uxt-audit-pop is-o5" cx="298" cy="126" r="17" fill="#FEDFBA" fill-opacity=".3"/><circle class="uxt-audit-pop is-o5" cx="298" cy="126" r="6" fill="#FEDFBA"/><g class="uxt-audit-pop is-o6"><rect x="232" y="24" width="150" height="34" rx="17" fill="#0A1B33" stroke="#FFFFFF" stroke-opacity=".3"/><circle cx="249" cy="41" r="4" fill="#FEDFBA"/><text x="262" y="46" font-size="14" fill="#FFFFFF">Most leave here</text></g></svg></div><div class="uxt-audit-offer-text"><h3 class="uxt-h3-sm">Key friction point analysis</h3><p class="uxt-p uxt-p-xs">The few moments where most people slow down, get stuck, or leave.</p></div></li>
+      <li class="uxt-audit-offer"><div class="uxt-audit-pane is-peach"><svg viewBox="0 0 400 260" width="400" height="260" fill="none" aria-hidden="true"><defs><linearGradient id="uxt-audit-g3" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FFFFFF" stop-opacity=".34"/><stop offset="1" stop-color="#FFFFFF" stop-opacity=".1"/></linearGradient><linearGradient id="uxt-audit-g3w" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#A9FBFF"/><stop offset="1" stop-color="#FEDFBA"/></linearGradient></defs><rect x="32" y="28" width="336" height="84" rx="12" fill="url(#uxt-audit-g3)" stroke="#FFFFFF" stroke-opacity=".38"/><text x="52" y="58" font-size="13" fill="#FFFFFF" fill-opacity=".7">Now</text><text x="52" y="88" font-size="16" fill="#FFFFFF" fill-opacity=".75">Submit</text><path class="uxt-audit-draw is-o1" pathLength="1" d="M48 83H112" stroke="#FEDFBA" stroke-width="2"/><path class="uxt-audit-draw is-o3" pathLength="1" d="M200 114V146" stroke="#FEDFBA" stroke-width="3"/><path class="uxt-audit-show is-o4" d="M193 140l7 8 7-8" stroke="#FEDFBA" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><g class="uxt-audit-wipe is-o4"><rect x="32" y="152" width="336" height="84" rx="12" fill="url(#uxt-audit-g3w)"/><text x="52" y="182" font-size="13" fill="#0A1B33">Fix</text><text x="52" y="212" font-size="16" fill="#0A1B33" font-weight="600">Start my free trial</text></g></svg></div><div class="uxt-audit-offer-text"><h3 class="uxt-h3-sm">Actionable recommendations</h3><p class="uxt-p uxt-p-xs">A clear fix for each issue, specific enough to become a&nbsp;ticket.</p></div></li>
       <li class="uxt-audit-offer"><div class="uxt-audit-pane is-navy"><svg viewBox="0 0 400 260" width="400" height="260" fill="none" aria-hidden="true"><defs><linearGradient id="uxt-audit-g4" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FFFFFF" stop-opacity=".34"/><stop offset="1" stop-color="#FFFFFF" stop-opacity=".1"/></linearGradient><linearGradient id="uxt-audit-g4w" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#A9FBFF"/><stop offset="1" stop-color="#FEDFBA"/></linearGradient></defs><text x="32" y="38" font-size="14" fill="#FFFFFF" font-weight="600">Now</text><g class="uxt-audit-pop is-o0"><rect x="28" y="54" width="106" height="56" rx="10" fill="url(#uxt-audit-g4w)"/><rect x="42" y="70" width="76" height="7" rx="3.5" fill="#0A1B33" fill-opacity="0.8"/><rect x="42" y="84" width="45.6" height="7" rx="3.5" fill="#0A1B33" fill-opacity="0.4"/></g><g class="uxt-audit-pop is-o1"><rect x="28" y="120" width="106" height="56" rx="10" fill="url(#uxt-audit-g4)" stroke="#FFFFFF" stroke-opacity=".38"/><rect x="42" y="136" width="60" height="7" rx="3.5" fill="#FFFFFF" fill-opacity="0.7"/><rect x="42" y="150" width="36.0" height="7" rx="3.5" fill="#FFFFFF" fill-opacity="0.3"/></g><text x="151" y="38" font-size="14" fill="#FFFFFF" font-weight="600">Next</text><g class="uxt-audit-pop is-o2"><rect x="147" y="54" width="106" height="56" rx="10" fill="url(#uxt-audit-g4)" stroke="#FFFFFF" stroke-opacity=".38"/><rect x="161" y="70" width="70" height="7" rx="3.5" fill="#FFFFFF" fill-opacity="0.7"/><rect x="161" y="84" width="42.0" height="7" rx="3.5" fill="#FFFFFF" fill-opacity="0.3"/></g><g class="uxt-audit-pop is-o3"><rect x="147" y="120" width="106" height="56" rx="10" fill="url(#uxt-audit-g4)" stroke="#FFFFFF" stroke-opacity=".38"/><rect x="161" y="136" width="52" height="7" rx="3.5" fill="#FFFFFF" fill-opacity="0.7"/><rect x="161" y="150" width="31.2" height="7" rx="3.5" fill="#FFFFFF" fill-opacity="0.3"/></g><g class="uxt-audit-pop is-o4"><rect x="147" y="186" width="106" height="56" rx="10" fill="url(#uxt-audit-g4)" stroke="#FFFFFF" stroke-opacity=".38"/><rect x="161" y="202" width="72" height="7" rx="3.5" fill="#FFFFFF" fill-opacity="0.7"/><rect x="161" y="216" width="43.199999999999996" height="7" rx="3.5" fill="#FFFFFF" fill-opacity="0.3"/></g><text x="270" y="38" font-size="14" fill="#FFFFFF" font-weight="600">Later</text><g class="uxt-audit-pop is-o5"><rect x="266" y="54" width="106" height="56" rx="10" fill="url(#uxt-audit-g4)" stroke="#FFFFFF" stroke-opacity=".38"/><rect x="280" y="70" width="58" height="7" rx="3.5" fill="#FFFFFF" fill-opacity="0.7"/><rect x="280" y="84" width="34.8" height="7" rx="3.5" fill="#FFFFFF" fill-opacity="0.3"/></g><g class="uxt-audit-pop is-o6"><rect x="266" y="120" width="106" height="56" rx="10" fill="url(#uxt-audit-g4)" stroke="#FFFFFF" stroke-opacity=".38"/><rect x="280" y="136" width="74" height="7" rx="3.5" fill="#FFFFFF" fill-opacity="0.7"/><rect x="280" y="150" width="44.4" height="7" rx="3.5" fill="#FFFFFF" fill-opacity="0.3"/></g><path d="M28 250H372" stroke="#FFFFFF" stroke-opacity=".25" stroke-width="2"/><path class="uxt-audit-draw is-o1" pathLength="1" d="M28 250H147" stroke="#A9FBFF" stroke-width="3"/></svg></div><div class="uxt-audit-offer-text"><h3 class="uxt-h3-sm">Prioritized improvement roadmap</h3><p class="uxt-p uxt-p-xs">What to fix now, next, and later, ranked by impact and&nbsp;effort.</p></div></li>
       <li class="uxt-audit-offer"><div class="uxt-audit-pane"><svg viewBox="0 0 400 260" width="400" height="260" fill="none" aria-hidden="true"><defs><linearGradient id="uxt-audit-g5" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FFFFFF" stop-opacity=".34"/><stop offset="1" stop-color="#FFFFFF" stop-opacity=".1"/></linearGradient><linearGradient id="uxt-audit-g5w" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#A9FBFF"/><stop offset="1" stop-color="#FEDFBA"/></linearGradient></defs><rect x="32" y="24" width="212" height="212" rx="14" fill="url(#uxt-audit-g5)" stroke="#FFFFFF" stroke-opacity=".38"/><rect x="52" y="46" width="86" height="9" rx="4.5" fill="#FFFFFF" fill-opacity="0.75"/><rect x="52" y="66" width="130" height="7" rx="3.5" fill="#FFFFFF" fill-opacity="0.3"/><path class="uxt-audit-draw is-o1" pathLength="1" d="M52 196C92 192 116 168 146 142S196 108 222 102" stroke="url(#uxt-audit-g5w)" stroke-width="3" stroke-linecap="round"/><circle class="uxt-audit-pop is-o5" cx="222" cy="102" r="6" fill="#FEDFBA"/><path d="M52 210H222" stroke="#FFFFFF" stroke-opacity=".25" stroke-width="2"/><g class="uxt-audit-show is-o2"><rect x="260" y="24" width="108" height="64" rx="12" fill="url(#uxt-audit-g5)" stroke="#FFFFFF" stroke-opacity=".38"/><circle cx="314" cy="46" r="13" fill="#FFFFFF" fill-opacity="0.55"/><path d="M290 88c2-17 12-24 24-24s22 7 24 24" fill="#FFFFFF" fill-opacity="0.55"/></g><g class="uxt-audit-show is-o3"><rect x="260" y="96" width="108" height="64" rx="12" fill="url(#uxt-audit-g5)" stroke="#FFFFFF" stroke-opacity=".38"/><circle cx="314" cy="118" r="13" fill="#FFFFFF" fill-opacity="0.55"/><path d="M290 160c2-17 12-24 24-24s22 7 24 24" fill="#FFFFFF" fill-opacity="0.55"/></g><g class="uxt-audit-show is-o4"><rect x="260" y="168" width="108" height="64" rx="12" fill="url(#uxt-audit-g5)" stroke="#FFFFFF" stroke-opacity=".38"/><circle cx="314" cy="190" r="13" fill="#FFFFFF" fill-opacity="0.55"/><path d="M290 232c2-17 12-24 24-24s22 7 24 24" fill="#FFFFFF" fill-opacity="0.55"/></g><g class="uxt-audit-pop is-o6"><rect x="150" y="196" width="150" height="44" rx="14" fill="url(#uxt-audit-g5w)"/><text x="225" y="223" font-size="14" fill="#0A1B33" text-anchor="middle" font-weight="600">So we start here?</text></g></svg></div><div class="uxt-audit-offer-text"><h3 class="uxt-h3-sm">Stakeholder walkthrough and discussion</h3><p class="uxt-p uxt-p-xs">We take your team through it live and settle what goes&nbsp;first.</p></div></li>
     </ul>
@@ -319,8 +315,8 @@ body{margin:0}
   <!--
   SECTION: What you get, option B. The report itself, open on the desk: five pages, one tab each
   (radio buttons and CSS only). Tabs follow the case study page; the page layout follows our
-  own PDF report template (Figma 2177:13978). Each page plays in when its tab is picked. All data is invented (Halden).
-  The score of 62 matches the hero and the scorecard: keep them in step.
+  own PDF report template (Figma 2177:13978). Each page plays in when its tab is picked. All data is invented.
+  The score of 62 matches the hero: keep them in step.
   An alternative to audit-parts.html. Both are on the page until the team picks one; then delete
   the other and drop "option B" from the subheading. Scope: PART AD (.uxt-audit).
 -->
@@ -335,37 +331,37 @@ body{margin:0}
       <input class="uxt-audit-pick" type="radio" name="audit-page" id="audit-page-1" checked>
       <label class="uxt-audit-tab" for="audit-page-1"><svg width="24" height="24" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M212.24,83.76l-56-56A6,6,0,0,0,152,26H56A14,14,0,0,0,42,40V216a14,14,0,0,0,14,14H200a14,14,0,0,0,14-14V88A6,6,0,0,0,212.24,83.76ZM158,46.48,193.52,82H158ZM200,218H56a2,2,0,0,1-2-2V40a2,2,0,0,1,2-2h90V88a6,6,0,0,0,6,6h50V216A2,2,0,0,1,200,218Zm-34-82a6,6,0,0,1-6,6H96a6,6,0,0,1,0-12h64A6,6,0,0,1,166,136Zm0,32a6,6,0,0,1-6,6H96a6,6,0,0,1,0-12h64A6,6,0,0,1,166,168Z"/></svg><span>Report</span></label>
       <div class="uxt-audit-doc">
-        <p class="uxt-audit-doc-top"><b>HALDEN</b><span>UX audit report</span><span>01 / 05</span></p>
-        <div class="uxt-audit-doc-main"><div class="uxt-audit-doc-lead"><p class="uxt-accent">UX and Conversion Audit report</p><h3 class="uxt-h3">The short answer</h3><p class="uxt-p uxt-p-xs">A good shop that loses people at the very end. Halden's product page scores lowest, and one missing line does most of the damage.</p></div><div><div class="uxt-audit-doc-score"><svg width="104" height="104" viewBox="0 0 104 104" fill="none"><circle cx="52" cy="52" r="45" stroke="#F2F3F8" stroke-width="9"/><circle class="uxt-audit-ring" cx="52" cy="52" r="45" stroke="#0A1B33" stroke-width="9" stroke-linecap="round" stroke-dasharray="175.300 282.700" transform="rotate(-90 52 52)"/><text x="52" y="63" text-anchor="middle" fill="#0A1B33" font-size="32">62</text></svg><p><b>Needs work</b>Strong first impression. Weak finish.</p></div><ul class="uxt-audit-doc-list"><li><b>Fix first</b><span>Shipping cost is hidden until checkout</span></li><li><b>Then</b><span>Reviews sit below the fold on mobile</span></li><li><b>Keep</b><span>Clear photos, short menu, honest copy</span></li></ul></div></div>
-        <p class="uxt-audit-doc-foot"><span class="uxt-audit-stamp">Sample</span>Halden is an invented store. All numbers are illustrative.</p>
+        <p class="uxt-audit-doc-top"><b>UX audit report</b><span>01 / 05</span></p>
+        <div class="uxt-audit-doc-main"><div class="uxt-audit-doc-lead"><p class="uxt-accent">UX and Conversion Audit report</p><h3 class="uxt-h3">The short answer</h3><p class="uxt-p uxt-p-xs">One page for the people who won't read the rest: your score, the biggest problem, and what to do&nbsp;about&nbsp;it.</p></div><div><div class="uxt-audit-doc-score"><svg width="104" height="104" viewBox="0 0 104 104" fill="none"><circle cx="52" cy="52" r="45" stroke="#F2F3F8" stroke-width="9"/><circle class="uxt-audit-ring" cx="52" cy="52" r="45" stroke="#0A1B33" stroke-width="9" stroke-linecap="round" stroke-dasharray="175.300 282.700" transform="rotate(-90 52 52)"/><text x="52" y="63" text-anchor="middle" fill="#0A1B33" font-size="32">62</text></svg><p><b>Needs work</b>A score for each area, so you see where to&nbsp;look</p></div><ul class="uxt-audit-doc-list"><li><b>Fix first</b><span>The problem that costs you most</span></li><li><b>Then</b><span>What to do once that is live</span></li><li><b>Keep</b><span>What already works, so nobody breaks it</span></li></ul></div></div>
+        <p class="uxt-audit-doc-foot"><span class="uxt-audit-stamp">Sample</span>Content is illustrative. Yours is built around your&nbsp;product.</p>
       </div>
       <input class="uxt-audit-pick" type="radio" name="audit-page" id="audit-page-2">
       <label class="uxt-audit-tab" for="audit-page-2"><svg width="24" height="24" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M232,122H221.8A94.13,94.13,0,0,0,134,34.2V24a6,6,0,0,0-12,0V34.2A94.13,94.13,0,0,0,34.2,122H24a6,6,0,0,0,0,12H34.2A94.13,94.13,0,0,0,122,221.8V232a6,6,0,0,0,12,0V221.8A94.13,94.13,0,0,0,221.8,134H232a6,6,0,0,0,0-12Zm-98,87.76V200a6,6,0,0,0-12,0v9.76A82.09,82.09,0,0,1,46.24,134H56a6,6,0,0,0,0-12H46.24A82.09,82.09,0,0,1,122,46.24V56a6,6,0,0,0,12,0V46.24A82.09,82.09,0,0,1,209.76,122H200a6,6,0,0,0,0,12h9.76A82.09,82.09,0,0,1,134,209.76ZM128,90a38,38,0,1,0,38,38A38,38,0,0,0,128,90Zm0,64a26,26,0,1,1,26-26A26,26,0,0,1,128,154Z"/></svg><span>Friction points</span></label>
       <div class="uxt-audit-doc">
-        <p class="uxt-audit-doc-top"><b>HALDEN</b><span>UX audit report</span><span>02 / 05</span></p>
-        <div class="uxt-audit-doc-main"><div class="uxt-audit-doc-lead"><p class="uxt-accent">Key friction point analysis</p><h3 class="uxt-h3">Where buyers stop</h3><p class="uxt-p uxt-p-xs">Two in three people who start checkout leave without paying, right after the shipping cost&nbsp;appears.</p></div><div><ul class="uxt-audit-doc-funnel"><li><span>View a watch</span><i></i><b>100%</b></li><li><span>Add to cart</span><i class="is-31"></i><b>31%</b></li><li><span>Start checkout</span><i class="is-22"></i><b>22%</b></li><li class="is-drop"><span>Pay</span><i class="is-7"></i><b>7%</b></li></ul><p class="uxt-audit-doc-note"><b class="uxt-audit-dot"></b>22% start checkout. Only 7% pay.</p></div></div>
-        <p class="uxt-audit-doc-foot"><span class="uxt-audit-stamp">Sample</span>Halden is an invented store. All numbers are illustrative.</p>
+        <p class="uxt-audit-doc-top"><b>UX audit report</b><span>02 / 05</span></p>
+        <div class="uxt-audit-doc-main"><div class="uxt-audit-doc-lead"><p class="uxt-accent">Key friction point analysis</p><h3 class="uxt-h3">Where people stop</h3><p class="uxt-p uxt-p-xs">We map each step of your key flow, mark where most people leave, and put the reason next to&nbsp;it.</p></div><div><ul class="uxt-audit-doc-funnel"><li><span>Visit</span><i></i><b>100%</b></li><li><span>Sign-up</span><i class="is-31"></i><b>31%</b></li><li><span>Setup</span><i class="is-22"></i><b>22%</b></li><li class="is-drop"><span>First use</span><i class="is-7"></i><b>7%</b></li></ul><p class="uxt-audit-doc-note"><b class="uxt-audit-dot"></b>Two in three finish setup and never come&nbsp;back.</p></div></div>
+        <p class="uxt-audit-doc-foot"><span class="uxt-audit-stamp">Sample</span>Content is illustrative. Yours is built around your&nbsp;product.</p>
       </div>
       <input class="uxt-audit-pick" type="radio" name="audit-page" id="audit-page-3">
       <label class="uxt-audit-tab" for="audit-page-3"><svg width="24" height="24" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M224.91,69.75a6,6,0,0,0-9.63-2.16l-41.07,37.9L154.7,101.3l-4.19-19.51,37.9-41.07a6,6,0,0,0-2.16-9.63,70,70,0,0,0-89.77,94.39l-61.39,53c-.11.09-.21.19-.32.3A30,30,0,0,0,77.2,221.23c.11-.11.21-.21.3-.32l53-61.39a70,70,0,0,0,94.39-89.77ZM160,154a58,58,0,0,1-28-7.22,6,6,0,0,0-7.45,1.33L68.57,212.88a18,18,0,0,1-25.45-25.45l64.76-55.94A6,6,0,0,0,109.2,124a58,58,0,0,1,64-84.53L139.58,75.93a6,6,0,0,0-1.45,5.33l5.65,26.35a6,6,0,0,0,4.61,4.61l26.35,5.65a6,6,0,0,0,5.33-1.45L216.49,82.8A58.06,58.06,0,0,1,160,154Z"/></svg><span>Fixes</span></label>
       <div class="uxt-audit-doc">
-        <p class="uxt-audit-doc-top"><b>HALDEN</b><span>UX audit report</span><span>03 / 05</span></p>
-        <div class="uxt-audit-doc-main"><div class="uxt-audit-doc-lead"><p class="uxt-accent">Actionable recommendations</p><h3 class="uxt-h3">Show shipping on the product page</h3><p class="uxt-p uxt-p-xs">The cost is the same. Buyers only need to see it sooner.</p></div><div><div class="uxt-audit-doc-fix"><div><b>Now</b><span>Add to cart</span><em>Shipping calculated at checkout</em></div><div class="is-after"><b>Fix</b><span>Add to cart</span><em>Shipping $8, arrives by Thursday</em></div></div><ul class="uxt-audit-doc-chips"><li>Impact: high</li><li>Effort: small</li><li>Owner: front end</li></ul></div></div>
-        <p class="uxt-audit-doc-foot"><span class="uxt-audit-stamp">Sample</span>Halden is an invented store. All numbers are illustrative.</p>
+        <p class="uxt-audit-doc-top"><b>UX audit report</b><span>03 / 05</span></p>
+        <div class="uxt-audit-doc-main"><div class="uxt-audit-doc-lead"><p class="uxt-accent">Actionable recommendations</p><h3 class="uxt-h3">A fix your team can&nbsp;build</h3><p class="uxt-p uxt-p-xs">Every issue gets a before, an after, and a reason, so it can go straight into your&nbsp;backlog.</p></div><div><div class="uxt-audit-doc-fix"><div><b>Now</b><span>Submit</span><em>What happens next?</em></div><div class="is-after"><b>Fix</b><span>Start my free trial</span><em>Says what you get</em></div></div><ul class="uxt-audit-doc-chips"><li>Impact: high</li><li>Effort: small</li><li>Owner: front end</li></ul></div></div>
+        <p class="uxt-audit-doc-foot"><span class="uxt-audit-stamp">Sample</span>Content is illustrative. Yours is built around your&nbsp;product.</p>
       </div>
       <input class="uxt-audit-pick" type="radio" name="audit-page" id="audit-page-4">
       <label class="uxt-audit-tab" for="audit-page-4"><svg width="24" height="24" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M227.69,51.27a6,6,0,0,0-5.15-1.09L160.7,65.64l-62-31a6,6,0,0,0-4.14-.45l-64,16A6,6,0,0,0,26,56V200a6,6,0,0,0,7.46,5.82L95.3,190.36l62,31a6,6,0,0,0,4.14.45l64-16A6,6,0,0,0,230,200V56A6,6,0,0,0,227.69,51.27ZM102,49.71l52,26V206.29l-52-26Zm-64,11,52-13V179.32l-52,13ZM218,195.32l-52,13V76.68l52-13Z"/></svg><span>Roadmap</span></label>
       <div class="uxt-audit-doc">
-        <p class="uxt-audit-doc-top"><b>HALDEN</b><span>UX audit report</span><span>04 / 05</span></p>
-        <div class="uxt-audit-doc-main"><div class="uxt-audit-doc-lead"><p class="uxt-accent">Prioritized improvement roadmap</p><h3 class="uxt-h3">What to fix, in order</h3><p class="uxt-p uxt-p-xs">Ranked by impact on completed orders, then by effort.</p></div><div><div class="uxt-audit-doc-board"><div><b>Now</b><span>Show the shipping cost</span><span>Add a delivery date</span></div><div><b>Next</b><span>Move reviews up on mobile</span><span>Allow guest checkout</span></div><div><b>Later</b><span>Compare watches side by side</span></div></div></div></div>
-        <p class="uxt-audit-doc-foot"><span class="uxt-audit-stamp">Sample</span>Halden is an invented store. All numbers are illustrative.</p>
+        <p class="uxt-audit-doc-top"><b>UX audit report</b><span>04 / 05</span></p>
+        <div class="uxt-audit-doc-main"><div class="uxt-audit-doc-lead"><p class="uxt-accent">Prioritized improvement roadmap</p><h3 class="uxt-h3">What to fix, in order</h3><p class="uxt-p uxt-p-xs">Ranked by impact on your metric, then by effort, so the first sprint is easy to&nbsp;plan.</p></div><div><div class="uxt-audit-doc-board"><div><b>Now</b><span>Rewrite the sign-up button</span><span>Explain form errors</span></div><div><b>Next</b><span>Shorten the setup</span><span>Make pricing easy to find</span></div><div><b>Later</b><span>Simplify the menu</span></div></div></div></div>
+        <p class="uxt-audit-doc-foot"><span class="uxt-audit-stamp">Sample</span>Content is illustrative. Yours is built around your&nbsp;product.</p>
       </div>
       <input class="uxt-audit-pick" type="radio" name="audit-page" id="audit-page-5">
       <label class="uxt-audit-tab" for="audit-page-5"><svg width="24" height="24" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M229.93,186.58A78,78,0,0,0,168.16,74.42,78,78,0,1,0,26.07,138.58L18.58,164A14,14,0,0,0,36,181.42l25.46-7.49a78,78,0,0,0,26.39,7.63,78,78,0,0,0,106.77,40.37L220,229.42A14,14,0,0,0,237.42,212ZM62,161.5a6.05,6.05,0,0,0-1.69.24l-27.77,8.17a2,2,0,0,1-2.48-2.48l8.17-27.77a6.05,6.05,0,0,0-.47-4.53,66,66,0,1,1,27.08,27.08A6,6,0,0,0,62,161.5Zm155.71,26.16,8.17,27.77a2,2,0,0,1-2.48,2.48l-27.77-8.17a6.06,6.06,0,0,0-4.53.47,66,66,0,0,1-90-28.4,77.92,77.92,0,0,0,71-94.68,66,66,0,0,1,46.07,96A6.05,6.05,0,0,0,217.74,187.66Z"/></svg><span>Walkthrough</span></label>
       <div class="uxt-audit-doc">
-        <p class="uxt-audit-doc-top"><b>HALDEN</b><span>UX audit report</span><span>05 / 05</span></p>
-        <div class="uxt-audit-doc-main"><div class="uxt-audit-doc-lead"><p class="uxt-accent">Stakeholder walkthrough and discussion</p><h3 class="uxt-h3">What we agreed on the call</h3><p class="uxt-p uxt-p-xs">Marketing, product, and engineering in one room, with the evidence on screen.</p></div><div><ul class="uxt-audit-doc-agreed"><li>Shipping cost goes first, in the next release</li><li>Completed orders is the number we watch</li><li>The redesign waits until we have results</li></ul><p class="uxt-audit-doc-quote">&ldquo;So it was never the price of the watch.&rdquo;</p></div></div>
-        <p class="uxt-audit-doc-foot"><span class="uxt-audit-stamp">Sample</span>Halden is an invented store. All numbers are illustrative.</p>
+        <p class="uxt-audit-doc-top"><b>UX audit report</b><span>05 / 05</span></p>
+        <div class="uxt-audit-doc-main"><div class="uxt-audit-doc-lead"><p class="uxt-accent">Stakeholder walkthrough and discussion</p><h3 class="uxt-h3">Decisions, made together</h3><p class="uxt-p uxt-p-xs">We go through the report live with the people who will act on it, and answer the hard&nbsp;questions.</p></div><div><ul class="uxt-audit-doc-agreed"><li>What goes into the next release</li><li>Who owns each fix</li><li>Which number will show it worked</li></ul></div></div>
+        <p class="uxt-audit-doc-foot"><span class="uxt-audit-stamp">Sample</span>Content is illustrative. Yours is built around your&nbsp;product.</p>
       </div>
     </div>
   </div>
@@ -440,150 +436,117 @@ body{margin:0}
     </div>
   </div>
 
-  <!-- ================= 12. PROOF ================= -->
-  <div class="uxt-full uxt-section uxt-audit-proof">
+  <!-- ================= 12. CLIENT WORK ================= -->
+  <!-- The same three cases, order and numbers as the B2B SaaS page (PART W, Figma 4156:4308). Keep them in step. -->
+  <div class="uxt-full uxt-section uxt-audit-cases">
     <div class="uxt-container">
       <div class="uxt-heading">
-  <p class="uxt-subheading underline-sky-blue">Client work</p>
-  <h2 class="uxt-h2">How it went for a real&nbsp;client</h2>
-  <p class="uxt-p">Alfred Holdings runs two platforms in the UAE. Both started with an audit.</p>
+  <p class="uxt-subheading underline-sky-blue">Case studies</p>
+  <h2 class="uxt-h2">Before and after: what&nbsp;changed for our&nbsp;clients</h2>
+  <p class="uxt-p">Recent projects, and what changed after launch.</p>
 </div>
-      <div class="uxt-audit-case">
-        <div class="uxt-audit-case-head"><span class="uxt-audit-case-logo"><img src="https://new.ux.team/wp-content/uploads/2026/09/Alfred-Holdings-featured-logo.png" alt="Alfred Holdings" width="560" height="256" loading="lazy"></span><h3 class="uxt-h3 uxt-white">Insurance and investment choices, made&nbsp;simpler</h3><a href="/success-story/driving-ux-strategy-conversion-focused-design-across-alfred-holdings-platforms/" class="uxt-button uxt-button-secondary uxt-button-dark">
+      <div class="uxt-audit-cases-list">
+        <a href="#" class="uxt-audit-case uxt-audit-case-voro uxt-button-trigger">
+          <div class="uxt-audit-case-panel">
+            <div class="uxt-audit-case-client">
+              <img src="https://new.ux.team/wp-content/uploads/2026/12/saas-case-logo-voro.svg" alt="VORO" width="100" height="25" loading="lazy" decoding="async">
+              <p class="uxt-accent uxt-audit-accent-sm uxt-white">PropTech &middot; Brokerage platform</p>
+            </div>
+            <h3 class="uxt-h3 uxt-white">We designed the website and agent tools for a New York cloud brokerage built for independent agents.</h3>
+            <span class="uxt-button uxt-button-secondary uxt-button-dark" aria-hidden="true">
   <span class="uxt-button-label">Read Case</span>
   <span class="uxt-button-circle">
     <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
     <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
   </span>
-</a></div>
-        <ol class="uxt-audit-case-steps">
-          <li><b>1</b><span><span class="uxt-label uxt-white">What was wrong</span><span class="uxt-p uxt-p-xs uxt-white">Complex choices, friction, and uneven paths to a&nbsp;decision.</span></span></li>
-          <li><b>2</b><span><span class="uxt-label uxt-white">What we did</span><span class="uxt-p uxt-p-xs uxt-white">A UX audit of each platform, then new key&nbsp;flows.</span></span></li>
-          <li><b>3</b><span><span class="uxt-label uxt-white">What changed</span><span class="uxt-p uxt-p-xs uxt-white">Clearer decisions on both platforms, with less&nbsp;friction.</span></span></li>
-        </ol>
-        <div class="uxt-audit-case-app" role="img" aria-label="Illustrative before and after: a crowded car insurance comparison becomes three plans with the best match marked, on both of the client&rsquo;s platforms.">
-  <svg viewBox="0 0 360 336" width="360" height="336" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
-    <text class="uxt-audit-type-h" x="28" y="48" font-size="20" fill="#6F7680">Compare car insurance</text>
-    <text class="uxt-audit-type-b" x="28" y="70" font-size="13.5" fill="#6F7680">Every detail, all at once</text>
-    <rect x="28" y="96" width="52" height="7" rx="3.5" fill="#C9D3DC"/>
-    <rect x="114" y="96" width="44" height="7" rx="3.5" fill="#C9D3DC"/>
-    <rect x="188" y="96" width="44" height="7" rx="3.5" fill="#C9D3DC"/>
-    <path d="M28 116H332" stroke="#E6EAEE" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
-    <rect x="28" y="128" width="64" height="6" rx="3" fill="#C9D3DC"/>
-    <rect x="28" y="139" width="38.4" height="5" rx="2.5" fill="#E6EAEE"/>
-    <rect x="114" y="128" width="50" height="6" rx="3" fill="#C9D3DC"/>
-    <rect x="114" y="139" width="30.0" height="5" rx="2.5" fill="#E6EAEE"/>
-    <rect x="188" y="128" width="42" height="6" rx="3" fill="#C9D3DC"/>
-    <rect x="188" y="139" width="25.2" height="5" rx="2.5" fill="#E6EAEE"/>
-    <rect x="274" y="125" width="58" height="24" rx="12" fill="#FFFFFF" stroke="#919C9F" stroke-width="1.5" stroke-dasharray="3 4"/>
-    <text class="uxt-audit-type-b" x="303" y="141.5" font-size="12" fill="#6F7680" text-anchor="middle">Buy</text>
-    <path d="M28 154H332" stroke="#E6EAEE" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
-    <rect x="28" y="166" width="48" height="6" rx="3" fill="#C9D3DC"/>
-    <rect x="28" y="177" width="28.799999999999997" height="5" rx="2.5" fill="#E6EAEE"/>
-    <rect x="114" y="166" width="58" height="6" rx="3" fill="#C9D3DC"/>
-    <rect x="114" y="177" width="34.8" height="5" rx="2.5" fill="#E6EAEE"/>
-    <rect x="188" y="166" width="52" height="6" rx="3" fill="#C9D3DC"/>
-    <rect x="188" y="177" width="31.2" height="5" rx="2.5" fill="#E6EAEE"/>
-    <rect x="274" y="163" width="58" height="24" rx="12" fill="#FFFFFF" stroke="#919C9F" stroke-width="1.5" stroke-dasharray="3 4"/>
-    <text class="uxt-audit-type-b" x="303" y="179.5" font-size="12" fill="#6F7680" text-anchor="middle">Buy</text>
-    <path d="M28 192H332" stroke="#E6EAEE" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
-    <rect x="28" y="204" width="70" height="6" rx="3" fill="#C9D3DC"/>
-    <rect x="28" y="215" width="42.0" height="5" rx="2.5" fill="#E6EAEE"/>
-    <rect x="114" y="204" width="38" height="6" rx="3" fill="#C9D3DC"/>
-    <rect x="114" y="215" width="22.8" height="5" rx="2.5" fill="#E6EAEE"/>
-    <rect x="188" y="204" width="56" height="6" rx="3" fill="#C9D3DC"/>
-    <rect x="188" y="215" width="33.6" height="5" rx="2.5" fill="#E6EAEE"/>
-    <rect x="274" y="201" width="58" height="24" rx="12" fill="#FFFFFF" stroke="#919C9F" stroke-width="1.5" stroke-dasharray="3 4"/>
-    <text class="uxt-audit-type-b" x="303" y="217.5" font-size="12" fill="#6F7680" text-anchor="middle">Buy</text>
-    <path d="M28 230H332" stroke="#E6EAEE" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
-    <rect x="28" y="242" width="56" height="6" rx="3" fill="#C9D3DC"/>
-    <rect x="28" y="253" width="33.6" height="5" rx="2.5" fill="#E6EAEE"/>
-    <rect x="114" y="242" width="54" height="6" rx="3" fill="#C9D3DC"/>
-    <rect x="114" y="253" width="32.4" height="5" rx="2.5" fill="#E6EAEE"/>
-    <rect x="188" y="242" width="34" height="6" rx="3" fill="#C9D3DC"/>
-    <rect x="188" y="253" width="20.4" height="5" rx="2.5" fill="#E6EAEE"/>
-    <rect x="274" y="239" width="58" height="24" rx="12" fill="#FFFFFF" stroke="#919C9F" stroke-width="1.5" stroke-dasharray="3 4"/>
-    <text class="uxt-audit-type-b" x="303" y="255.5" font-size="12" fill="#6F7680" text-anchor="middle">Buy</text>
-    <path d="M28 268H332" stroke="#E6EAEE" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
-    <rect x="28" y="280" width="62" height="6" rx="3" fill="#C9D3DC"/>
-    <rect x="28" y="291" width="37.199999999999996" height="5" rx="2.5" fill="#E6EAEE"/>
-    <rect x="114" y="280" width="44" height="6" rx="3" fill="#C9D3DC"/>
-    <rect x="114" y="291" width="26.4" height="5" rx="2.5" fill="#E6EAEE"/>
-    <rect x="188" y="280" width="50" height="6" rx="3" fill="#C9D3DC"/>
-    <rect x="188" y="291" width="30.0" height="5" rx="2.5" fill="#E6EAEE"/>
-    <rect x="274" y="277" width="58" height="24" rx="12" fill="#FFFFFF" stroke="#919C9F" stroke-width="1.5" stroke-dasharray="3 4"/>
-    <text class="uxt-audit-type-b" x="303" y="293.5" font-size="12" fill="#6F7680" text-anchor="middle">Buy</text>
-    <path d="M28 306H332" stroke="#E6EAEE" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
-    <rect x="28" y="318" width="50" height="6" rx="3" fill="#C9D3DC"/>
-    <rect x="28" y="329" width="30.0" height="5" rx="2.5" fill="#E6EAEE"/>
-    <rect x="114" y="318" width="56" height="6" rx="3" fill="#C9D3DC"/>
-    <rect x="114" y="329" width="33.6" height="5" rx="2.5" fill="#E6EAEE"/>
-    <rect x="188" y="318" width="44" height="6" rx="3" fill="#C9D3DC"/>
-    <rect x="188" y="329" width="26.4" height="5" rx="2.5" fill="#E6EAEE"/>
-    <rect x="274" y="315" width="58" height="24" rx="12" fill="#FFFFFF" stroke="#919C9F" stroke-width="1.5" stroke-dasharray="3 4"/>
-    <text class="uxt-audit-type-b" x="303" y="331.5" font-size="12" fill="#6F7680" text-anchor="middle">Buy</text>
-  </svg>
-  <svg viewBox="0 0 360 336" width="360" height="336" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
-    <defs><linearGradient id="uxt-audit-case-alfred-2-g4" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#A9FBFF"/><stop offset="1" stop-color="#FEDFBA"/></linearGradient></defs>
-    <text class="uxt-audit-type-h" x="28" y="48" font-size="20" fill="#0A1B33">Car insurance for you</text>
-    <text class="uxt-audit-type-b" x="28" y="70" font-size="13.5" fill="#6F7680">Three plans, one clear difference each</text>
-    <rect x="28" y="90" width="304" height="62" rx="8" fill="#FFFFFF" stroke="url(#uxt-audit-case-alfred-2-g4)" stroke-width="3"/>
-    <text class="uxt-audit-type-bb" x="44" y="117" font-size="14" fill="#0A1B33">Plus</text>
-    <text class="uxt-audit-type-bb" x="316" y="117" font-size="14" fill="#0A1B33" text-anchor="end">AED 1,480</text>
-    <text class="uxt-audit-type-b" x="44" y="137" font-size="13" fill="#6F7680">Keeps your own garage</text>
-    <rect x="28" y="164" width="304" height="62" rx="8" fill="#FFFFFF" stroke="#E6EAEE"/>
-    <text class="uxt-audit-type-bb" x="44" y="191" font-size="14" fill="#0A1B33">Essential</text>
-    <text class="uxt-audit-type-bb" x="316" y="191" font-size="14" fill="#0A1B33" text-anchor="end">AED 1,120</text>
-    <text class="uxt-audit-type-b" x="44" y="211" font-size="13" fill="#6F7680">Covers the basics</text>
-    <rect x="28" y="238" width="304" height="62" rx="8" fill="#FFFFFF" stroke="#E6EAEE"/>
-    <text class="uxt-audit-type-bb" x="44" y="265" font-size="14" fill="#0A1B33">Complete</text>
-    <text class="uxt-audit-type-bb" x="316" y="265" font-size="14" fill="#0A1B33" text-anchor="end">AED 1,960</text>
-    <text class="uxt-audit-type-b" x="44" y="285" font-size="13" fill="#6F7680">New parts for 3 years</text>
-    <rect x="90" y="102" width="78" height="22" rx="11" fill="#E4F5D4"/>
-    <text class="uxt-audit-type-bb" x="129" y="117.5" font-size="12" fill="#22661A" text-anchor="middle">Best match</text>
-    <path d="M28 336V322a12 12 0 0 1 12-12H320a12 12 0 0 1 12 12V336" stroke="#E6EAEE" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
-  </svg>
-  <svg viewBox="0 0 360 336" width="360" height="336" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
-    <defs><linearGradient id="uxt-audit-case-alfred-3-g4" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#A9FBFF"/><stop offset="1" stop-color="#FEDFBA"/></linearGradient></defs>
-    <text class="uxt-audit-type-h" x="28" y="48" font-size="20" fill="#0A1B33">Two platforms</text>
-    <text class="uxt-audit-type-b" x="28" y="70" font-size="13.5" fill="#6F7680">From audit to redesign</text>
-    <text class="uxt-audit-type-bb" x="28" y="104" font-size="14" fill="#0A1B33">InsuranceMarket.ae</text>
-    <path d="M36 126H318" stroke="#0A1B33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-    <circle cx="36" cy="126" r="6" fill="#0A1B33"/>
-    <circle cx="128" cy="126" r="6" fill="#0A1B33"/>
-    <circle cx="220" cy="126" r="6" fill="#0A1B33"/>
-    <circle cx="320" cy="126" r="10" fill="url(#uxt-audit-case-alfred-3-g4)" stroke="#0A1B33" stroke-width="1.5"/>
-    <path d="M315.8 126.3l2.8 2.8 5-5.6" stroke="#0A1B33" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-    <text class="uxt-audit-type-bb" x="28" y="168" font-size="14" fill="#0A1B33">InvestmentMarket.ae</text>
-    <path d="M36 190H318" stroke="#0A1B33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-    <circle cx="36" cy="190" r="6" fill="#0A1B33"/>
-    <circle cx="128" cy="190" r="6" fill="#0A1B33"/>
-    <circle cx="220" cy="190" r="6" fill="#0A1B33"/>
-    <circle cx="320" cy="190" r="10" fill="url(#uxt-audit-case-alfred-3-g4)" stroke="#0A1B33" stroke-width="1.5"/>
-    <path d="M315.8 190.3l2.8 2.8 5-5.6" stroke="#0A1B33" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-    <path d="M28 218H332" stroke="#E6EAEE" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
-    <circle cx="38" cy="244" r="9" fill="#E4F5D4"/>
-    <path d="M34.2 244.2l2.6 2.6 5-5.4" stroke="#22661A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-    <text class="uxt-audit-type-b" x="58" y="249" font-size="14" fill="#0A1B33">Clearer decisions</text>
-    <circle cx="38" cy="276" r="9" fill="#E4F5D4"/>
-    <path d="M34.2 276.2l2.6 2.6 5-5.4" stroke="#22661A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-    <text class="uxt-audit-type-b" x="58" y="281" font-size="14" fill="#0A1B33">Less friction</text>
-    <circle cx="38" cy="308" r="9" fill="#E4F5D4"/>
-    <path d="M34.2 308.2l2.6 2.6 5-5.4" stroke="#22661A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-    <text class="uxt-audit-type-b" x="58" y="313" font-size="14" fill="#0A1B33">The same standard on both</text>
-  </svg>
-</div>
+</span>
+          </div>
+          <div class="uxt-audit-case-media">
+            <img src="https://new.ux.team/wp-content/uploads/2026/12/saas-case-voro.webp" alt="The VORO website on a desktop screen" width="640" height="475" loading="lazy" decoding="async">
+          </div>
+          <ul class="uxt-audit-case-stats">
+            <li>
+              <p class="uxt-h3 uxt-audit-h3-lg uxt-audit-navy">4.0% &rarr; 5.4%</p>
+              <p class="uxt-p uxt-p-xs">Agent sign-ups</p>
+            </li>
+            <li>
+              <p class="uxt-h3 uxt-audit-h3-lg uxt-audit-navy">21% &rarr; 30.7%</p>
+              <p class="uxt-p uxt-p-xs">Onboarding completion</p>
+            </li>
+            <li>
+              <p class="uxt-h3 uxt-audit-h3-lg uxt-audit-navy">+9 &rarr; 4 days</p>
+              <p class="uxt-p uxt-p-xs">Time to first listing</p>
+            </li>
+          </ul>
+        </a>
+        <a href="#" class="uxt-audit-case uxt-audit-case-profit-first uxt-button-trigger">
+          <div class="uxt-audit-case-panel">
+            <div class="uxt-audit-case-client">
+              <img src="https://new.ux.team/wp-content/uploads/2026/12/saas-case-logo-profit-first.webp" alt="Profit First App" width="157" height="32" loading="lazy" decoding="async">
+              <p class="uxt-accent uxt-audit-accent-sm uxt-white">FinTech &middot; Profit allocation app</p>
+            </div>
+            <h3 class="uxt-h3 uxt-white">We designed the website, web app and mobile app for a fintech tool that splits every dollar into profit, pay, and tax.</h3>
+            <span class="uxt-button uxt-button-secondary uxt-button-dark" aria-hidden="true">
+  <span class="uxt-button-label">Read Case</span>
+  <span class="uxt-button-circle">
+    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </span>
+</span>
+          </div>
+          <div class="uxt-audit-case-media">
+            <img src="https://new.ux.team/wp-content/uploads/2026/12/saas-case-profit-first.webp" alt="The Profit First website on a desktop screen" width="640" height="475" loading="lazy" decoding="async">
+            <img src="https://new.ux.team/wp-content/uploads/2026/12/saas-case-profit-first-phone.webp" alt="The Profit First mobile app" width="182" height="345" class="uxt-audit-case-phone" loading="lazy" decoding="async">
+          </div>
+          <ul class="uxt-audit-case-stats">
+            <li>
+              <p class="uxt-h3 uxt-audit-h3-lg uxt-audit-navy">38.2% &rarr; 43.6%</p>
+              <p class="uxt-p uxt-p-xs">Website visitors who engage</p>
+            </li>
+            <li>
+              <p class="uxt-h3 uxt-audit-h3-lg uxt-audit-navy">21 &rarr; 6 min</p>
+              <p class="uxt-p uxt-p-xs">Median time through setup</p>
+            </li>
+            <li>
+              <p class="uxt-h3 uxt-audit-h3-lg uxt-audit-navy">30 &rarr; 64</p>
+              <p class="uxt-p uxt-p-xs">Users reaching register page, per month</p>
+            </li>
+          </ul>
+        </a>
+        <a href="#" class="uxt-audit-case uxt-audit-case-qwary uxt-button-trigger">
+          <div class="uxt-audit-case-panel">
+            <div class="uxt-audit-case-client">
+              <img src="https://new.ux.team/wp-content/uploads/2026/12/saas-case-logo-qwary.svg" alt="Qwary" width="95" height="31" loading="lazy" decoding="async">
+              <p class="uxt-accent uxt-audit-accent-sm uxt-white">AI SaaS &middot; Experience management</p>
+            </div>
+            <h3 class="uxt-h3 uxt-white">We designed Qwary's AI experience platform and a website that showcases its services and tools.</h3>
+            <span class="uxt-button uxt-button-secondary uxt-button-dark" aria-hidden="true">
+  <span class="uxt-button-label">Read Case</span>
+  <span class="uxt-button-circle">
+    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </span>
+</span>
+          </div>
+          <div class="uxt-audit-case-media">
+            <img src="https://new.ux.team/wp-content/uploads/2026/12/saas-case-qwary.webp" alt="The Qwary website on a desktop screen" width="640" height="475" loading="lazy" decoding="async">
+          </div>
+          <ul class="uxt-audit-case-stats">
+            <li>
+              <p class="uxt-h3 uxt-audit-h3-lg uxt-audit-navy">2.1% &rarr; 3.4%</p>
+              <p class="uxt-p uxt-p-xs">Demo requests from site visitors</p>
+            </li>
+            <li>
+              <p class="uxt-h3 uxt-audit-h3-lg uxt-audit-navy">34% &rarr; 52%</p>
+              <p class="uxt-p uxt-p-xs">Users adopting new features</p>
+            </li>
+            <li>
+              <p class="uxt-h3 uxt-audit-h3-lg uxt-audit-navy">22% &rarr; 35%</p>
+              <p class="uxt-p uxt-p-xs">Weekly active accounts</p>
+            </li>
+          </ul>
+        </a>
       </div>
-      <p class="uxt-p uxt-p-xs uxt-audit-foot">Screens are drawn to explain the work. They are not the client's own&nbsp;screens.</p>
-      <div class="uxt-audit-voice">
-        <blockquote class="uxt-audit-quote">&ldquo;UXTeam helped us improve complex insurance and investment journeys into more intuitive, conversion focused experiences driven by UX strategy and structured execution, while maintaining clarity and trust for end&nbsp;users.&rdquo;</blockquote>
-        <div class="uxt-audit-voice-who"><img src="https://new.ux.team/wp-content/uploads/2026/09/alfred_holdings_owner_img.webp" alt="Hussain Fakhruddin" width="120" height="120" loading="lazy"><p><span class="uxt-label">Hussain Fakhruddin</span><span class="uxt-accent">Group CTO, Alfred Holdings</span></p></div>
-      </div>
-      <ul class="uxt-audit-numbers">
-        <li><b>4.0% <i>&rarr;</i> <span>5.4%</span></b><span class="uxt-label">Agent sign-ups, VORO</span><span class="uxt-p uxt-p-xs">4-week A/B test of the new homepage</span></li>
-        <li><b>21% <i>&rarr;</i> <span>30.7%</span></b><span class="uxt-label">Onboarding completion, VORO</span><span class="uxt-p uxt-p-xs">Same test, about 600K visitors per&nbsp;variant</span></li>
-        <li><b>+20 to 30%</b><span class="uxt-label">Lead generation, AgentSelect</span><span class="uxt-p uxt-p-xs">Measured after launch</span></li>
-      </ul>
     </div>
   </div>
 
@@ -604,12 +567,20 @@ body{margin:0}
   <!-- ================= 14. AFTER THE AUDIT ================= -->
   <div class="uxt-full uxt-section uxt-audit-next">
     <div class="uxt-container">
-      <div class="uxt-audit-next-grid">
-        <div class="uxt-audit-next-text">
-          <p class="uxt-subheading underline-white uxt-white">After the audit</p>
-          <h2 class="uxt-h2 uxt-white">What happens next is your&nbsp;call</h2>
-          <p class="uxt-p uxt-white">The report is complete on its own. Some teams take it from there, and some ask us to&nbsp;stay.</p>
-          <a href="#book-call" class="uxt-button uxt-button-primary uxt-button-dark">
+      <div class="uxt-heading">
+  <p class="uxt-subheading underline-sky-blue">After the audit</p>
+  <h2 class="uxt-h2">What happens next is your call</h2>
+  <p class="uxt-p">The report stands on its own. Where you take it is up to you.</p>
+</div>
+      <div class="uxt-audit-next-box">
+        <ul class="uxt-audit-next-list">
+          <li><p class="uxt-accent uxt-audit-slate">You have the team</p><h3 class="uxt-h3">Take it in-house</h3><p class="uxt-p uxt-p-xs uxt-audit-next-text">Your designers and developers work through the roadmap. Each fix is written so they can start without us.</p></li>
+          <li><p class="uxt-accent uxt-audit-slate">You want it fixed</p><h3 class="uxt-h3">Turn it into a project</h3><p class="uxt-p uxt-p-xs uxt-audit-next-text">We design and build the priority fixes as one defined piece of work, with a clear scope and goal.</p></li>
+          <li><p class="uxt-accent uxt-audit-slate">You want to keep going</p><h3 class="uxt-h3">Make it a partnership</h3><p class="uxt-p uxt-p-xs uxt-audit-next-text">Senior design and testing every month, measured against the metric we agreed at the start.</p></li>
+        </ul>
+        <div class="uxt-audit-ready uxt-audit-ready-light">
+          <div><h3 class="uxt-h3-sm">Not sure an audit is the right start?</h3><p class="uxt-p uxt-p-xs">Tell us what's going on. If you need something else, we'll say so.</p></div>
+          <a href="#book-call" class="uxt-button uxt-button-primary">
   <span class="uxt-button-label">Book a Discovery Call</span>
   <span class="uxt-button-circle">
     <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -617,12 +588,6 @@ body{margin:0}
   </span>
 </a>
         </div>
-        <svg class="uxt-audit-branch" viewBox="0 0 400 540" preserveAspectRatio="none" fill="none" aria-hidden="true" focusable="false"><path d="M0 264H40C190 264 170 75 320 75H400M0 266H40C190 266 170 80 320 80H400M0 268H40C190 268 170 85 320 85H400M0 272H40C190 272 170 95 320 95H400M0 274H40C190 274 170 100 320 100H400M0 276H40C190 276 170 105 320 105H400M0 264H40C190 264 170 255 320 255H400M0 266H40C190 266 170 260 320 260H400M0 268H40C190 268 170 265 320 265H400M0 272H40C190 272 170 275 320 275H400M0 274H40C190 274 170 280 320 280H400M0 276H40C190 276 170 285 320 285H400M0 264H40C190 264 170 435 320 435H400M0 266H40C190 266 170 440 320 440H400M0 268H40C190 268 170 445 320 445H400M0 272H40C190 272 170 455 320 455H400M0 274H40C190 274 170 460 320 460H400M0 276H40C190 276 170 465 320 465H400" stroke="#FFFFFF" stroke-opacity=".18" vector-effect="non-scaling-stroke"/><path class="uxt-audit-lane is-1" d="M0 270H40C190 270 170 90 320 90H400" stroke="url(#uxt-audit-branch)" stroke-width="2" vector-effect="non-scaling-stroke"/><path class="uxt-audit-lane is-2" d="M0 270H40C190 270 170 270 320 270H400" stroke="url(#uxt-audit-branch)" stroke-width="2" vector-effect="non-scaling-stroke"/><path class="uxt-audit-lane is-3" d="M0 270H40C190 270 170 450 320 450H400" stroke="url(#uxt-audit-branch)" stroke-width="2" vector-effect="non-scaling-stroke"/><defs><linearGradient id="uxt-audit-branch" x1="0" y1="0" x2="400" y2="0" gradientUnits="userSpaceOnUse"><stop stop-color="#A9FBFF"/><stop offset="1" stop-color="#FEDFBA"/></linearGradient></defs></svg>
-        <ul class="uxt-audit-next-list">
-          <li class="uxt-audit-glass"><h3 class="uxt-h3-sm uxt-white">Take it in-house</h3><p class="uxt-p uxt-p-xs uxt-white">Your team works through the roadmap. Each fix is written so they can start without&nbsp;us.</p></li>
-          <li class="uxt-audit-glass"><h3 class="uxt-h3-sm uxt-white">Turn it into a project</h3><p class="uxt-p uxt-p-xs uxt-white">We design and build the priority fixes, with a clear scope and&nbsp;goal.</p></li>
-          <li class="uxt-audit-glass"><h3 class="uxt-h3-sm uxt-white">Make it a partnership</h3><p class="uxt-p uxt-p-xs uxt-white">Design and testing every month, measured against the same&nbsp;metric.</p></li>
-        </ul>
       </div>
     </div>
   </div>

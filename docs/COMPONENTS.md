@@ -42,7 +42,7 @@ Icons: `<!-- @icon name size="32" class="uxt-…" -->` inlines a Phosphor Light 
 | `why.html` | Why choose UXTeam, four icon columns | `.uxt-wwd` only | `uxt-why-item`, `uxt-why-icon` |
 | `audit-signs.html` | Four quote cards, each with a small drawing and what we'd look at | `.uxt-audit` only | `uxt-audit-sign` |
 | `audit-signs-b.html` | Self-check: six tick rows light up a wireframe, with a live count and verdict (CSS only) | `.uxt-audit` only | `uxt-audit-selfcheck`, `uxt-audit-verdict-text` |
-| `audit-layers.html` | One finding through four questions, as a dark table | `.uxt-audit` only | `uxt-audit-layer` |
+| `audit-layers.html` | Four questions and how we answer them, as a dark table | `.uxt-audit` only | `uxt-audit-layer` |
 | `audit-layers-b.html` | The same four layers as a glass stack (`graphics/audit-stack.html`) | `.uxt-audit` only | `uxt-audit-core`, `uxt-audit-core-list` |
 | `audit-parts.html` | The five deliverables as cards with glass drawings | `.uxt-audit` only | `uxt-audit-tiles` |
 | `audit-report.html` | Sample report in five tabs, an accordion on mobile (CSS only) | `.uxt-audit` only | `uxt-audit-viewer`, `uxt-audit-tab`, `uxt-audit-doc` |

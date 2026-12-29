@@ -6,8 +6,6 @@
      CSS: uxteam-site.css (PART B, C, H) + PART AD
      (src/css/parts/part-ad-audit.css). No script: all motion is CSS,
      see "Motion" at the end of PART AD.
-     The page follows one invented store, Halden, from the symptom to
-     the report. It is the store on the UX Audit card on What we do.
      Three sections have an "option B" right below them. The team keeps
      one of each pair; see docs/OPEN-ITEMS.md.
      Copy and strategy: docs/content/ux-audit.md
@@ -16,31 +14,28 @@
 
   <!-- ================= 1. HERO ================= -->
   <div class="uxt-full uxt-section uxt-audit-hero">
-    <!-- @include partials/graphics/audit-threads.html -->
     <div class="uxt-container">
-      <div class="uxt-audit-hero-grid">
-        <div class="uxt-audit-hero-text">
-          <p class="uxt-subheading underline-sky-blue uxt-white">UX audit</p>
-          <h1 class="uxt-h1 uxt-white">Find what's costing&nbsp;you users</h1>
-          <p class="uxt-p uxt-white">Before you invest in a redesign, see where people get stuck, why they leave, and what to fix&nbsp;first.</p>
-          <!-- @include partials/elements/button.html type="primary" mod="uxt-button-dark" label="Start with an Audit" -->
-        </div>
-        <!-- @include partials/graphics/audit-shop.html -->
+      <div class="uxt-audit-hero-content">
+        <p class="uxt-subheading underline-sky-blue uxt-white">UX audit</p>
+        <h1 class="uxt-h1 uxt-white">Find what's costing you users before you redesign</h1>
+        <p class="uxt-p uxt-white uxt-audit-hero-intro">We walk your product or website the way your buyers do, check it against your data, and show you what to fix first.</p>
+        <!-- @include partials/elements/button.html type="primary" mod="uxt-button-dark" label="Start with an Audit" -->
       </div>
+      <!-- @include partials/graphics/audit-hero-scene.html -->
     </div>
     <!-- @include partials/sections/logos.html -->
   </div>
 
-  <!-- ================= 2. THE SITUATION ================= -->
+  <!-- ================= 2. WHAT IT IS ================= -->
   <div class="uxt-full uxt-section uxt-audit-story">
     <div class="uxt-container">
       <div class="uxt-audit-story-grid">
-        <div><p class="uxt-subheading underline-sky-blue">The situation</p><h2 class="uxt-h2">The watches are good. <span class="uxt-audit-quiet">So why aren't people buying?</span></h2></div>
+        <div><p class="uxt-subheading underline-sky-blue">What a UX audit is</p><h2 class="uxt-h2">A health check for your product. <span class="uxt-audit-quiet">Where people get stuck, why, and what to fix&nbsp;first.</span></h2></div>
         <div class="uxt-audit-story-text">
-          <p class="uxt-p uxt-p-lg">Halden sells watches online. Traffic is growing, reviews are strong, and orders haven't moved in&nbsp;months.</p>
-          <p class="uxt-p"><span class="uxt-audit-say is-o1">Marketing thinks it's the price.</span> <span class="uxt-audit-say is-o2">Product thinks it's the traffic.</span> <span class="uxt-audit-say is-o3">Design wants to start over.</span> Everyone has a theory, and nobody has the&nbsp;evidence.</p>
-          <p class="uxt-p">That's the moment for an audit. It takes about three days, and it tells you which theory is&nbsp;true.</p>
-          <p class="uxt-audit-aside"><!-- @icon storefront size="24" --><span class="uxt-p uxt-p-xs">Halden is an invented store. We follow it down this page to show how an audit&nbsp;works.</span></p>
+          <p class="uxt-p uxt-p-lg">A UX audit is a structured review of your website, product, or app. We compare how it should work with how people really use&nbsp;it.</p>
+          <p class="uxt-p"><span class="uxt-audit-say is-o1">Analytics show where people leave.</span> <span class="uxt-audit-say is-o2">Feedback tells you what they say about it.</span> <span class="uxt-audit-say is-o3">An audit explains why it happens, what it costs, and what to do&nbsp;next.</span></p>
+          <p class="uxt-p">It's the step before a redesign, a launch, or a bigger ad budget. You find out what's wrong before you pay to change&nbsp;it.</p>
+          <p class="uxt-audit-aside"><!-- @icon timer size="24" --><span class="uxt-p uxt-p-xs">About 3 days from analytics access to your report. One fixed fee, quoted after one&nbsp;call.</span></p>
         </div>
       </div>
     </div>
@@ -58,21 +53,18 @@
       <div class="uxt-audit-areas-grid">
         <div class="uxt-audit-areas-text">
           <p class="uxt-subheading underline-sky-blue">What we look at</p>
-          <h2 class="uxt-h2">We score six areas, then look hardest at the&nbsp;lowest</h2>
+          <h2 class="uxt-h2">Six places products lose&nbsp;people</h2>
           <p class="uxt-p">Websites, online stores, SaaS products, and mobile apps. We check the whole path, or only the part you&nbsp;choose.</p>
+          <p class="uxt-audit-aside"><!-- @icon target size="24" --><span class="uxt-p uxt-p-xs">Short on time? We can audit one flow, such as sign-up or&nbsp;checkout.</span></p>
         </div>
-        <div class="uxt-audit-scorecard">
-          <div class="uxt-audit-scorecard-head"><p><span class="uxt-accent">Halden scorecard</span><span class="uxt-audit-scorecard-total">62 <small>of 100</small></span></p><span class="uxt-audit-stamp">Sample</span></div>
-          <ul>
-          <li class="uxt-audit-score"><div><h3 class="uxt-h3-sm">First impression</h3><p class="uxt-p uxt-p-xs">Is it clear what this is, and who it's for?</p></div><i class="uxt-audit-score-bar is-74" aria-hidden="true"></i><b>74</b></li>
-          <li class="uxt-audit-score"><div><h3 class="uxt-h3-sm">Finding things</h3><p class="uxt-p uxt-p-xs">Do the menu and search match how buyers think?</p></div><i class="uxt-audit-score-bar is-70" aria-hidden="true"></i><b>70</b></li>
-          <li class="uxt-audit-score is-low"><div><h3 class="uxt-h3-sm">Product page</h3><p class="uxt-p uxt-p-xs">Is there enough to decide, without leaving?</p></div><i class="uxt-audit-score-bar is-38" aria-hidden="true"></i><b>38</b></li>
-          <li class="uxt-audit-score"><div><h3 class="uxt-h3-sm">Checkout and forms</h3><p class="uxt-p uxt-p-xs">Does each step ask only for what it needs?</p></div><i class="uxt-audit-score-bar is-52" aria-hidden="true"></i><b>52</b></li>
-          <li class="uxt-audit-score"><div><h3 class="uxt-h3-sm">Trust</h3><p class="uxt-p uxt-p-xs">Are price, proof, and policies easy to see?</p></div><i class="uxt-audit-score-bar is-68" aria-hidden="true"></i><b>68</b></li>
-          <li class="uxt-audit-score"><div><h3 class="uxt-h3-sm">Accessibility and mobile</h3><p class="uxt-p uxt-p-xs">Does it work with a thumb, a keyboard, or a screen reader?</p></div><i class="uxt-audit-score-bar is-70" aria-hidden="true"></i><b>70</b></li>
-          </ul>
-          <p class="uxt-audit-scorecard-foot"><b class="uxt-audit-dot"></b>The product page is where we dig&nbsp;in.</p>
-        </div>
+        <ul class="uxt-audit-areas-list">
+          <li class="uxt-audit-area"><!-- @icon squares-four size="28" --><div><h3 class="uxt-h3-sm">First impression</h3><p class="uxt-p uxt-p-xs">Is it clear what this is, who it's for, and what to do next?</p></div><p class="uxt-audit-checks"><span>Headline</span><span>Layout</span><span>Next step</span></p></li>
+          <li class="uxt-audit-area"><!-- @icon list size="28" --><div><h3 class="uxt-h3-sm">Navigation</h3><p class="uxt-p uxt-p-xs">Do the menus and labels match how people think?</p></div><p class="uxt-audit-checks"><span>Menus</span><span>Labels</span><span>Search</span></p></li>
+          <li class="uxt-audit-area"><!-- @icon path size="28" --><div><h3 class="uxt-h3-sm">Key flows</h3><p class="uxt-p uxt-p-xs">Can people finish the job they came for?</p></div><p class="uxt-audit-checks"><span>Sign-up</span><span>Onboarding</span><span>Checkout</span></p></li>
+          <li class="uxt-audit-area"><!-- @icon file-text size="28" --><div><h3 class="uxt-h3-sm">Forms</h3><p class="uxt-p uxt-p-xs">Does each step ask only for what it needs?</p></div><p class="uxt-audit-checks"><span>Fields</span><span>Errors</span><span>Defaults</span></p></li>
+          <li class="uxt-audit-area"><!-- @icon lock-key size="28" --><div><h3 class="uxt-h3-sm">Trust</h3><p class="uxt-p uxt-p-xs">Are price, proof, and policies easy to find?</p></div><p class="uxt-audit-checks"><span>Pricing</span><span>Proof</span><span>Policies</span></p></li>
+          <li class="uxt-audit-area"><!-- @icon user size="28" --><div><h3 class="uxt-h3-sm">Accessibility and mobile</h3><p class="uxt-p uxt-p-xs">Does it work with a thumb, a keyboard, and a screen reader?</p></div><p class="uxt-audit-checks"><span>Contrast</span><span>Tap size</span><span>Keyboard</span></p></li>
+        </ul>
       </div>
     </div>
   </div>
@@ -109,29 +101,95 @@
     </div>
   </div>
 
-  <!-- ================= 12. PROOF ================= -->
-  <div class="uxt-full uxt-section uxt-audit-proof">
+  <!-- ================= 12. CLIENT WORK ================= -->
+  <!-- The same three cases, order and numbers as the B2B SaaS page (PART W, Figma 4156:4308). Keep them in step. -->
+  <div class="uxt-full uxt-section uxt-audit-cases">
     <div class="uxt-container">
-      <!-- @include partials/elements/heading-intro.html sub="Client work" title="How it went for a real&nbsp;client" intro="Alfred Holdings runs two platforms in the UAE. Both started with an audit." -->
-      <div class="uxt-audit-case">
-        <div class="uxt-audit-case-head"><span class="uxt-audit-case-logo"><img src="/wp-content/uploads/2026/09/Alfred-Holdings-featured-logo.png" alt="Alfred Holdings" width="560" height="256" loading="lazy"></span><h3 class="uxt-h3 uxt-white">Insurance and investment choices, made&nbsp;simpler</h3><!-- @include partials/elements/button.html type="secondary" mod="uxt-button-dark" label="Read Case" href="/success-story/driving-ux-strategy-conversion-focused-design-across-alfred-holdings-platforms/" --></div>
-        <ol class="uxt-audit-case-steps">
-          <li><b>1</b><span><span class="uxt-label uxt-white">What was wrong</span><span class="uxt-p uxt-p-xs uxt-white">Complex choices, friction, and uneven paths to a&nbsp;decision.</span></span></li>
-          <li><b>2</b><span><span class="uxt-label uxt-white">What we did</span><span class="uxt-p uxt-p-xs uxt-white">A UX audit of each platform, then new key&nbsp;flows.</span></span></li>
-          <li><b>3</b><span><span class="uxt-label uxt-white">What changed</span><span class="uxt-p uxt-p-xs uxt-white">Clearer decisions on both platforms, with less&nbsp;friction.</span></span></li>
-        </ol>
-        <!-- @include partials/graphics/audit-case-alfred.html -->
+      <!-- @include partials/elements/heading-intro.html sub="Case studies" title="Before and after: what&nbsp;changed for our&nbsp;clients" intro="Recent projects, and what changed after launch." -->
+      <div class="uxt-audit-cases-list">
+        <a href="#" class="uxt-audit-case uxt-audit-case-voro uxt-button-trigger">
+          <div class="uxt-audit-case-panel">
+            <div class="uxt-audit-case-client">
+              <img src="/wp-content/uploads/2026/12/saas-case-logo-voro.svg" alt="VORO" width="100" height="25" loading="lazy" decoding="async">
+              <p class="uxt-accent uxt-audit-accent-sm uxt-white">PropTech &middot; Brokerage platform</p>
+            </div>
+            <h3 class="uxt-h3 uxt-white">We designed the website and agent tools for a New York cloud brokerage built for independent agents.</h3>
+            <!-- @include partials/elements/button-in-card.html type="secondary" mod="uxt-button-dark" label="Read Case" -->
+          </div>
+          <div class="uxt-audit-case-media">
+            <img src="/wp-content/uploads/2026/12/saas-case-voro.webp" alt="The VORO website on a desktop screen" width="640" height="475" loading="lazy" decoding="async">
+          </div>
+          <ul class="uxt-audit-case-stats">
+            <li>
+              <p class="uxt-h3 uxt-audit-h3-lg uxt-audit-navy">4.0% &rarr; 5.4%</p>
+              <p class="uxt-p uxt-p-xs">Agent sign-ups</p>
+            </li>
+            <li>
+              <p class="uxt-h3 uxt-audit-h3-lg uxt-audit-navy">21% &rarr; 30.7%</p>
+              <p class="uxt-p uxt-p-xs">Onboarding completion</p>
+            </li>
+            <li>
+              <p class="uxt-h3 uxt-audit-h3-lg uxt-audit-navy">+9 &rarr; 4 days</p>
+              <p class="uxt-p uxt-p-xs">Time to first listing</p>
+            </li>
+          </ul>
+        </a>
+        <a href="#" class="uxt-audit-case uxt-audit-case-profit-first uxt-button-trigger">
+          <div class="uxt-audit-case-panel">
+            <div class="uxt-audit-case-client">
+              <img src="/wp-content/uploads/2026/12/saas-case-logo-profit-first.webp" alt="Profit First App" width="157" height="32" loading="lazy" decoding="async">
+              <p class="uxt-accent uxt-audit-accent-sm uxt-white">FinTech &middot; Profit allocation app</p>
+            </div>
+            <h3 class="uxt-h3 uxt-white">We designed the website, web app and mobile app for a fintech tool that splits every dollar into profit, pay, and tax.</h3>
+            <!-- @include partials/elements/button-in-card.html type="secondary" mod="uxt-button-dark" label="Read Case" -->
+          </div>
+          <div class="uxt-audit-case-media">
+            <img src="/wp-content/uploads/2026/12/saas-case-profit-first.webp" alt="The Profit First website on a desktop screen" width="640" height="475" loading="lazy" decoding="async">
+            <img src="/wp-content/uploads/2026/12/saas-case-profit-first-phone.webp" alt="The Profit First mobile app" width="182" height="345" class="uxt-audit-case-phone" loading="lazy" decoding="async">
+          </div>
+          <ul class="uxt-audit-case-stats">
+            <li>
+              <p class="uxt-h3 uxt-audit-h3-lg uxt-audit-navy">38.2% &rarr; 43.6%</p>
+              <p class="uxt-p uxt-p-xs">Website visitors who engage</p>
+            </li>
+            <li>
+              <p class="uxt-h3 uxt-audit-h3-lg uxt-audit-navy">21 &rarr; 6 min</p>
+              <p class="uxt-p uxt-p-xs">Median time through setup</p>
+            </li>
+            <li>
+              <p class="uxt-h3 uxt-audit-h3-lg uxt-audit-navy">30 &rarr; 64</p>
+              <p class="uxt-p uxt-p-xs">Users reaching register page, per month</p>
+            </li>
+          </ul>
+        </a>
+        <a href="#" class="uxt-audit-case uxt-audit-case-qwary uxt-button-trigger">
+          <div class="uxt-audit-case-panel">
+            <div class="uxt-audit-case-client">
+              <img src="/wp-content/uploads/2026/12/saas-case-logo-qwary.svg" alt="Qwary" width="95" height="31" loading="lazy" decoding="async">
+              <p class="uxt-accent uxt-audit-accent-sm uxt-white">AI SaaS &middot; Experience management</p>
+            </div>
+            <h3 class="uxt-h3 uxt-white">We designed Qwary's AI experience platform and a website that showcases its services and tools.</h3>
+            <!-- @include partials/elements/button-in-card.html type="secondary" mod="uxt-button-dark" label="Read Case" -->
+          </div>
+          <div class="uxt-audit-case-media">
+            <img src="/wp-content/uploads/2026/12/saas-case-qwary.webp" alt="The Qwary website on a desktop screen" width="640" height="475" loading="lazy" decoding="async">
+          </div>
+          <ul class="uxt-audit-case-stats">
+            <li>
+              <p class="uxt-h3 uxt-audit-h3-lg uxt-audit-navy">2.1% &rarr; 3.4%</p>
+              <p class="uxt-p uxt-p-xs">Demo requests from site visitors</p>
+            </li>
+            <li>
+              <p class="uxt-h3 uxt-audit-h3-lg uxt-audit-navy">34% &rarr; 52%</p>
+              <p class="uxt-p uxt-p-xs">Users adopting new features</p>
+            </li>
+            <li>
+              <p class="uxt-h3 uxt-audit-h3-lg uxt-audit-navy">22% &rarr; 35%</p>
+              <p class="uxt-p uxt-p-xs">Weekly active accounts</p>
+            </li>
+          </ul>
+        </a>
       </div>
-      <p class="uxt-p uxt-p-xs uxt-audit-foot">Screens are drawn to explain the work. They are not the client's own&nbsp;screens.</p>
-      <div class="uxt-audit-voice">
-        <blockquote class="uxt-audit-quote">&ldquo;UXTeam helped us improve complex insurance and investment journeys into more intuitive, conversion focused experiences driven by UX strategy and structured execution, while maintaining clarity and trust for end&nbsp;users.&rdquo;</blockquote>
-        <div class="uxt-audit-voice-who"><img src="/wp-content/uploads/2026/09/alfred_holdings_owner_img.webp" alt="Hussain Fakhruddin" width="120" height="120" loading="lazy"><p><span class="uxt-label">Hussain Fakhruddin</span><span class="uxt-accent">Group CTO, Alfred Holdings</span></p></div>
-      </div>
-      <ul class="uxt-audit-numbers">
-        <li><b>4.0% <i>&rarr;</i> <span>5.4%</span></b><span class="uxt-label">Agent sign-ups, VORO</span><span class="uxt-p uxt-p-xs">4-week A/B test of the new homepage</span></li>
-        <li><b>21% <i>&rarr;</i> <span>30.7%</span></b><span class="uxt-label">Onboarding completion, VORO</span><span class="uxt-p uxt-p-xs">Same test, about 600K visitors per&nbsp;variant</span></li>
-        <li><b>+20 to 30%</b><span class="uxt-label">Lead generation, AgentSelect</span><span class="uxt-p uxt-p-xs">Measured after launch</span></li>
-      </ul>
     </div>
   </div>
 
@@ -152,19 +210,17 @@
   <!-- ================= 14. AFTER THE AUDIT ================= -->
   <div class="uxt-full uxt-section uxt-audit-next">
     <div class="uxt-container">
-      <div class="uxt-audit-next-grid">
-        <div class="uxt-audit-next-text">
-          <p class="uxt-subheading underline-white uxt-white">After the audit</p>
-          <h2 class="uxt-h2 uxt-white">What happens next is your&nbsp;call</h2>
-          <p class="uxt-p uxt-white">The report is complete on its own. Some teams take it from there, and some ask us to&nbsp;stay.</p>
-          <!-- @include partials/elements/button.html type="primary" mod="uxt-button-dark" label="Book a Discovery Call" -->
-        </div>
-        <!-- @include partials/graphics/audit-branch.html -->
+      <!-- @include partials/elements/heading-intro.html sub="After the audit" title="What happens next is your call" intro="The report stands on its own. Where you take it is up to you." -->
+      <div class="uxt-audit-next-box">
         <ul class="uxt-audit-next-list">
-          <li class="uxt-audit-glass"><h3 class="uxt-h3-sm uxt-white">Take it in-house</h3><p class="uxt-p uxt-p-xs uxt-white">Your team works through the roadmap. Each fix is written so they can start without&nbsp;us.</p></li>
-          <li class="uxt-audit-glass"><h3 class="uxt-h3-sm uxt-white">Turn it into a project</h3><p class="uxt-p uxt-p-xs uxt-white">We design and build the priority fixes, with a clear scope and&nbsp;goal.</p></li>
-          <li class="uxt-audit-glass"><h3 class="uxt-h3-sm uxt-white">Make it a partnership</h3><p class="uxt-p uxt-p-xs uxt-white">Design and testing every month, measured against the same&nbsp;metric.</p></li>
+          <li><p class="uxt-accent uxt-audit-slate">You have the team</p><h3 class="uxt-h3">Take it in-house</h3><p class="uxt-p uxt-p-xs uxt-audit-next-text">Your designers and developers work through the roadmap. Each fix is written so they can start without us.</p></li>
+          <li><p class="uxt-accent uxt-audit-slate">You want it fixed</p><h3 class="uxt-h3">Turn it into a project</h3><p class="uxt-p uxt-p-xs uxt-audit-next-text">We design and build the priority fixes as one defined piece of work, with a clear scope and goal.</p></li>
+          <li><p class="uxt-accent uxt-audit-slate">You want to keep going</p><h3 class="uxt-h3">Make it a partnership</h3><p class="uxt-p uxt-p-xs uxt-audit-next-text">Senior design and testing every month, measured against the metric we agreed at the start.</p></li>
         </ul>
+        <div class="uxt-audit-ready uxt-audit-ready-light">
+          <div><h3 class="uxt-h3-sm">Not sure an audit is the right start?</h3><p class="uxt-p uxt-p-xs">Tell us what's going on. If you need something else, we'll say so.</p></div>
+          <!-- @include partials/elements/button.html type="primary" label="Book a Discovery Call" -->
+        </div>
       </div>
     </div>
   </div>
