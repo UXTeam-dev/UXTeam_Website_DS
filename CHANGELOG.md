@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.109
+
+- Profit First (576:158): sharper persona one liners, two lines each, tied to what each needs from the app: the shop owner (a plan made for her and one button on Allocation Day), the trades owner (setup and bank linking in minutes) and the service business owner (see at a glance if the method is working).
+
 ## 2.2.108
 
 - Profit First (576:158): the people section is now three cards inside the page margins, like the other sections: photo, persona name and a one line description each (the shop owner, the trades owner, the service business owner). The long Wants, Gets stuck on and Needs rows and the footnote are gone; the stamp sits in the first photo's corner.
