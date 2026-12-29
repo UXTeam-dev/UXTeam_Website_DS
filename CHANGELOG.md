@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.1.37 · 29 Dec 2026
+
+- UX Audit, What you get: no number in the title or intro. Where people leave uses real funnel stages: signed up, onboarded, activated, upgraded.
+
 ## 2.1.36 · 29 Dec 2026
 
 - UX Audit, What we need from you: back to the layout from 2.1.33, with the boxes stacked on the left and the sample screen and finding beside them.
