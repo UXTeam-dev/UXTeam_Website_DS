@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.126
+
+- Profit First, Three decisions (576:484): now strategic decisions, each with a label. Decision 1 · Positioning, *We led with the method, not the author.* (prove the method, then show how the app runs it; every page ordered problem, proof, product, price instead of a feature list). Decision 2 · Flow, *We made the bank the main event.* (give before you get: one question builds a plan in real dollars, an account saves it, every step leads to connecting a bank). Decision 3 · Architecture, *We built the app around the next split.* (from settings as the control center and an AI chat landing screen to one pipeline, income to allocation to planning; home opens on the next split; the app is open to explore and actions unlock once a bank is connected). From the source doc's strategy, information architecture and key decisions. Visuals unchanged.
+
 ## 2.2.125
 
 - Rolled back 2.2.124: the Three decisions copy (576:484) is restored to its original titles and paragraphs, with the first title's text box at its original 280px width.
