@@ -148,8 +148,11 @@ function checkPage(file, html, { starter = false } = {}) {
   for (const s of elementsWithClass(body, 'uxt-subheading')) {
     if (!/underline-(sky-blue|white)/.test(s.slice(0, 200))) r.error(`a uxt-subheading without underline-sky-blue or underline-white (${G} 4.2).`);
   }
-  // eyebrow above every H1 and H2
+  // eyebrow above every H1 and H2. A detail page (opened from a listing) may leave
+  // it out above the H1 only, when it says so with <!-- check: detail page hero -->
+  const detailHero = /<!--\s*check: detail page hero\s*-->/.test(html);
   for (const m of body.matchAll(/<h([12])\b[^>]*>([\s\S]*?)<\/h\1>/g)) {
+    if (m[1] === '1' && detailHero) continue;
     const before = body.slice(Math.max(0, m.index - 400), m.index);
     if (!/class="[^"]*uxt-subheading[^"]*"[^>]*>[^<]*<\/p>\s*$/.test(before)) design(`"${textOf(m[2]).trim().slice(0, 40)}" (H${m[1]}) has no uxt-subheading eyebrow right above it. Every hero and section title has one (${G} 4.2).`);
   }

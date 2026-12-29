@@ -22,7 +22,7 @@ This repo is the coded design system and pages for the UXTeam website.
 12. Plan new pages with `skills/uxteam-page-strategy/SKILL.md` and review work with `skills/uxteam-creative-review/SKILL.md`. General design skills may only be used for usability, accessibility and performance checks, never for style, color, font or layout choices.
 13. Stay inside the task: a page task does not edit shared files, add new mechanisms, fill open items, or publish anything outside the repo (LLM.md 16.4). No AI generated imagery.
 14. Every new section or element goes into the repo with its partial, its PART if any, docs and a `CHANGELOG.md` line.
-15. Every H1 and H2 has an eyebrow (`uxt-subheading` with `underline-sky-blue` or `underline-white`) right above it. If the content document has none, write one.
+15. Every H1 and H2 has an eyebrow (`uxt-subheading` with `underline-sky-blue` or `underline-white`) right above it. If the content document has none, write one. Only a detail page hero may go without (LLM.md 8.4).
 16. Icons and graphics are SVG, never PNG, JPG, WebP or data images. Icons start from Phosphor Light (find with `npm run icon -- <word>`, place with `<!-- @icon name size="32" class="uxt-…" -->`); curate custom ones in the same line style when a section needs more character (docs/GRAPHICS.md 4.5). Never add real client mockups or screenshots, and never generate images: put a labeled placeholder (`partials/elements/placeholder.html`) and list it.
 17. The trusted-by logo strip is always `partials/sections/logos.html` as it is (auto scrolling). Never a static logo row.
 18. Process and approach sections show the process (icons, numbers, steps, simple cards, an SVG diagram), never a mockup or screenshot.

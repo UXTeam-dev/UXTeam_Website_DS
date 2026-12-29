@@ -31,7 +31,7 @@ Breaking any of these means the page is wrong, however good it looks.
 17. **Icons and graphics are SVG,** inline or an `.svg` file. Never a PNG, JPG, WebP or data URI image of an icon or graphic. **Icons start from Phosphor Light** (`assets/icons/phosphor/`, find with `npm run icon -- <word>`, place with `<!-- @icon name size="32" class="uxt-…" -->`); when a section needs icons with more character, curate custom ones in the same line style (`docs/GRAPHICS.md` 4.5). **Pick and draw every other graphic with `docs/GRAPHICS.md`:** the section's job decides the graphic family, and real images (client work, people, blog covers) are never generated; **Never add a real client mockup or screenshot:** wherever one is needed, put a labeled placeholder (an image box); the team adds the image later (8.6).
 18. **The trusted-by logo strip is always `partials/sections/logos.html`, as it is** (auto scrolling, label "Trusted by B2B companies worldwide"). Never a static row of logos, never a new strip; the check compares it (12.5).
 19. **A content heavy section is brainstormed before it is built** (12.7). Never stack every point the content gives into columns plus another section's content.
-20. **Every hero has an eyebrow above the H1.** If the content gives none, write one (8.4).
+20. **Every hero has an eyebrow above the H1.** If the content gives none, write one (8.4). Exception: detail page heroes may go without (8.4).
 21. **Read every line of copy in place and fix breaks that split a phrase** (5.4).
 22. **Every arrow in a card is the Arrow Glide button as a `<span aria-hidden="true">`, and the card has `uxt-button-trigger`** so hovering the card plays the glide (11).
 
@@ -616,7 +616,7 @@ Three fonts only:
 | Stats | Besley Bold 60 + Regular "+", label Aeonik Regular 30 |
 | Quote | Besley Italic 28 |
 
-- **Every hero has an eyebrow above its H1,** on every page type. If the content gives none, write one: two to six words that name the page's topic or audience (for example "B2B SaaS and AI", "From the UXTeam studio", "Success story"), never a repeat of the H1. On article pages the category and date line above the H1 is the eyebrow.
+- **Every hero has an eyebrow above its H1,** on every page type. If the content gives none, write one: two to six words that name the page's topic or audience (for example "B2B SaaS and AI", "From the UXTeam studio", "Success story"), never a repeat of the H1. On article pages the category and date line above the H1 is the eyebrow. **Exception (owner, 29 Dec 2026):** the hero of a detail page, meaning a page opened from a listing page, may have no eyebrow. Mark it with `<!-- check: detail page hero -->` above the hero so `npm run check` accepts it. The H2s on that page still need theirs.
 - **Every section header has an eyebrow** above its H2, on every page type except the long form body of detail pages (article and case study content blocks). If the content document gives none, write one: two to four words naming the topic or the reader's question (for example "How we work", "Built for SaaS", "Why UXTeam"), never a repeat of the heading.
 - Headings: sentence case, -2% tracking.
 - A **G4 gradient word** in a heading is optional, only for a word or short phrase that needs attention (`uxt-accent-strong` where the developers use it; otherwise a new class in a PART).
@@ -1188,7 +1188,7 @@ A page or section is done when it matches the approved design **at least 95%** a
 - [ ] No orphan words in headings, intros or card titles
 - [ ] Group titles are stronger than their content; paired sides match
 - [ ] No decorative element looks like a CTA
-- [ ] Every section header has an eyebrow, and the hero has one above the H1
+- [ ] Every section header has an eyebrow, and the hero has one above the H1 (detail page heroes may go without, 8.4)
 - [ ] Copy read in place at 1440, 768 and 375: no break splits a phrase, no lone last word
 - [ ] Scrolling up brings back the Ink header bar; there is no line under the header
 - [ ] Hovering each card plays its arrow glide
@@ -1233,7 +1233,7 @@ Check by screenshotting the built page at the three widths and comparing side by
 - Keep the repo updated with every new section.
 - Give every section header an eyebrow, writing one when the content has none.
 - Draw icons and graphics as SVG.
-- Put an eyebrow above every hero H1, written by you when the content has none.
+- Put an eyebrow above every hero H1, written by you when the content has none (detail page heroes may go without, 8.4).
 - Read copy in place and break lines at phrase boundaries.
 - Use the Arrow Glide icon for every arrow in a card, so the card hover plays its glide.
 - Leave the header, booking card and footer out of the page: they are global.

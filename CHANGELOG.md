@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.2 · 29 Dec 2026
+
+Rule change by the owner: the hero of a detail page (opened from a listing page) may have no eyebrow above its H1. Such a page carries `<!-- check: detail page hero -->`, and `npm run check` then skips the H1 only; every H2 still needs an eyebrow. Updated in LLM.md 8.4, AGENTS.md, docs/CSS-GUIDE.md, both skills and `scripts/check.mjs`. The CX audit blueprint page uses it, so its known error is gone. No CSS change.
+
 ## 2.2.1 · 29 Dec 2026
 
 CX audit blueprint, changes asked for by the owner.
