@@ -2,6 +2,12 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.105
+
+- Profit First case study (Final frame 298:1690) restructured into five steps, per UXTeam: 1 Business challenge, 2 Baseline data, 3 Our intervention, 4 Measured outcomes, 5 Continuous optimization. Each step opens with a step band (579:2 to 579:82) showing the five steps, the current one, its question and a short answer. New Business challenge section (580:2): the goal in the client's words [Confirm approval to quote], about as many businesses leaving each day as joining, and three goals with first allocation as the one metric.
+- The Dec 2026 before and after report is woven into the story, not added as a report: "From audit to action" blocks in the Website and Web and mobile apps sections tie each of the 9 website and 8 app audit findings to what shipped; Results is rebuilt as the conversion funnel (register to first allocation, old against new on one scale), three journey cards (on the website, in sign up and setup, when owners come back) with before, after, delta and sample, and a How we measured box; a new Continuous optimization section (581:2) pairs four data signals with the next improvement, shows the monthly optimization loop and lists what is still to measure [Confirm next steps with the client].
+- Hero and overview now say 5x activation (7.7% to 41.7% of new registrations completed a first allocation, Nov to Dec 2026 against May to Jun 2026); the old 4x strip in the apps section is gone. New section 13 in `docs/CASE-STUDY-REFERENCE.md` makes the five steps the structure for every case study; Figma map updated.
+
 ## 2.2.104
 
 - Profit First case study (Case Studies Figma, Final frame 298:1690): new section 2b "How Profit First works" (537:2) after the overview, so a visitor learns the product before the problem: *Take profit first. Run the business on the rest.*, the usual formula against the Profit First formula, a diagram of income split into four accounts by percentage (an example 5 / 50 / 15 / 30 split for a small business), three steps (open the accounts, split on Allocation Day, raise profit each quarter), where the app comes in, and what "activation" means in this case study.

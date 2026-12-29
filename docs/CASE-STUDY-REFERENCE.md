@@ -10,6 +10,8 @@
 
 ## 1. The story in one line
 
+> **Dec 29, 2026:** the Final frame is now told in the five steps of section 13. The list below is the order before that change; section 13 has the current order.
+
 > **Product, people, problem, approach, decisions, the work, proof.**
 
 The page earns each section before the next one. A reader who only skims the headings still gets the whole story:
@@ -175,7 +177,7 @@ The first version of this section prescribed one order for every case study (jou
 - **The story picks the sections.** Keep a section only if this project needs it. No shared skeleton.
 - **Evidence takes the shape of the problem.** A loop gets a loop, a moment gets the moment, a funnel gets a funnel.
 - **At least one signature section** that could not be pasted into another project.
-- **Name sections for what happened**, never "Step 01 · Audit". Process still shows, inside the story: what we checked (method tiles), what we decided, what we made.
+- **Name sections for what happened**, never "Step 01 · Audit". The one exception is the five step bands of section 13, which mark the five fixed steps, not our process. Process still shows, inside the story: what we checked (method tiles), what we decided, what we made.
 - **Still true from the first version:** no section per page of the client's sitemap; examples, decisions and outputs in every working section; less copy, more visuals (about 1,100 to 1,400 words; no section over about 240).
 - **Fixed parts:** hero with an impact-led title, overview, a people section, results, quote, CTA.
 - **Do not reuse** the five-question journey row, three [X%] "found" cards, the four-step "Our process" row or the Gantt chart unless the story needs it.
@@ -189,3 +191,19 @@ From UXTeam's review of Cupshe, 3motionAI, VORO and Qwary.
 - **Show the methods, not only name them.** Under each audit or research step, show how we found the issues as a row of method tiles, before the three ranked issues: a visual on top (a real artifact crop, or a simple native chart with no client numbers), the method in small caps, one line on what it told us. Examples: analytics and funnel (columns, the drop marked in the accent color), refunds and surveys (bars), every screen on every device (the audit deck's annotated grid), competitive benchmarking (the leading stores' screens, or unnamed wireframe cards where the source says competitors must not be shown), the capture flow and the reports (the old screens), information architecture and sitemaps (a crop of the real map). Three or four tiles in one row; the step's Outputs line names the same methods.
 - **Replace weak slides.** A screenshot of a deck slide that is mostly text (like Cupshe's navigation audit slide) is not a visual. Swap it for the method tiles or cut it.
 - **Hero titles lead with the impact,** like the best agency case study cards: *How [UXTeam / our {kind of work}] helped [client] [do something concrete]*, naming the kind of product and the outcome in about 12 to 16 words. Use an approved number when there is one (VORO: lift agent sign-ups by 35%); otherwise name the overall change the work made (Qwary: from survey tool to AI experience platform). **Never narrow the title to one specific problem** (not "took the guesswork out of fit"): the title names the whole transformation; single problems belong in What we found and the decisions. The eyebrow carries industry tags (CASE STUDY · SaaS · AI). The sub names the client's situation in one sentence and what we did in the next. A later acquisition or investment goes in the sub as context [Confirm], never as our result.
+
+## 13. Five steps in every case study (Dec 29, 2026)
+
+UXTeam's direction: every case study follows the same five steps, so a reader can compare projects and always find the business case, the data, the work and the proof. Applied to Profit First first (Final frame 298:1690); the other case studies still need it.
+
+1. **Business challenge.** What was the client trying to improve? The goal in the client's words, the business picture (for Profit First: about as many businesses left each day as joined), and the goals the work was judged on, with the one metric named.
+2. **Baseline data.** What did we discover through analytics and research? The numbers before the work, then the audits, each chart with its base.
+3. **Our intervention.** What experience improvements did we deliver? Approach, decisions, the work, and an "audit found, we shipped" block that ties every finding to the change that went live.
+4. **Measured outcomes.** What changed after implementation? The conversion funnel before and after on one scale, the other numbers grouped by stage of the journey (each with before, after, a delta chip and a short note on what was measured and the sample), and a "How we measured" box with periods, sources and caveats.
+5. **Continuous optimization.** What further improvements did we identify? Each signal from the data paired with the improvement it points to, the optimization loop we run, and what is still to measure.
+
+**How it looks:** each step opens with a step band (G8 Hero Light): a rail of all five steps with the current one marked, a large Besley numeral, the step name, its question as written above, and a two or three line answer. Context that helps a newcomer (hero, overview, how the product works, people) sits before step 1; the client quote closes the page after step 5.
+
+**Profit First order (Dec 29, 2026):** hero, overview, How Profit First works (537:2), owners · Step 1 band (579:2), Business challenge (580:2) · Step 2 band (579:22), What we found, Website audit, App audit · Step 3 band (579:42), How we approached it, Three decisions, Website (with its audit to action block), Web and mobile apps (with its audit to action block), Gamification, Design system, How we worked · Step 4 band (579:62), Results (298:2663) · Step 5 band (579:82), Continuous optimization (581:2) · In their words.
+
+**Numbers:** Profit First now uses the Dec 2026 before and after report (old design May to Jun 2026 against the redesign Nov to Dec 2026): first allocation 7.7% to 41.7% of new registrations (the hero's 5x), setup 21 to 6 minutes, and the rest in Results. The earlier figures (30%, 2.4x task completion, −68% failed bank connections) are retired.
