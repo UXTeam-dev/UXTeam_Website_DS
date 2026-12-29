@@ -47,7 +47,6 @@
     "partials/elements/heading-intro.html",
     "partials/elements/heading.html",
     "partials/sections/approach-stats.html",
-    "partials/sections/audit-timeline.html",
     "partials/sections/capabilities.html",
     "partials/sections/engage.html",
     "partials/sections/faq.html",
@@ -187,7 +186,8 @@
     "pages/careers.html",
     "partials/sections/audit-audexa.html",
     "partials/sections/audit-needs.html",
-    "partials/sections/audit-signs.html"
+    "partials/sections/audit-signs.html",
+    "partials/sections/audit-timeline.html"
    ]
   },
   "uxt-accent": {
@@ -245,7 +245,6 @@
     "partials/elements/heading-intro.html",
     "partials/elements/heading.html",
     "partials/sections/approach-stats.html",
-    "partials/sections/audit-timeline.html",
     "partials/sections/capabilities.html",
     "partials/sections/engage.html",
     "partials/sections/faq.html",
@@ -322,7 +321,6 @@
     "partials/sections/audit-layers.html",
     "partials/sections/audit-needs.html",
     "partials/sections/audit-parts.html",
-    "partials/sections/audit-timeline.html",
     "partials/sections/capabilities.html",
     "partials/sections/faq.html",
     "partials/sections/hero.html",
@@ -344,8 +342,8 @@
     "pages/what-we-do.html",
     "partials/elements/placeholder.html",
     "partials/sections/audit-audexa.html",
-    "partials/sections/audit-needs.html",
     "partials/sections/audit-signs.html",
+    "partials/sections/audit-timeline.html",
     "partials/sections/capabilities.html"
    ]
   },
@@ -364,7 +362,6 @@
     "pages/ux-audit.html",
     "pages/what-we-do.html",
     "partials/sections/approach-stats.html",
-    "partials/sections/audit-timeline.html",
     "partials/sections/capabilities.html",
     "partials/sections/engage.html",
     "partials/sections/faq.html",
@@ -4657,34 +4654,6 @@
     "partials/sections/audit-needs.html"
    ]
   },
-  "uxt-audit-give": {
-   "kind": "styled",
-   "sources": [
-    "PART AD (new)"
-   ],
-   "scope": ".uxt-audit",
-   "scopes": [
-    ".uxt-audit"
-   ],
-   "example": ".uxt-audit label.uxt-audit-give:has(:checked)",
-   "usedIn": [
-    "partials/sections/audit-needs.html"
-   ]
-  },
-  "uxt-audit-gives": {
-   "kind": "styled",
-   "sources": [
-    "PART AD (new)"
-   ],
-   "scope": ".uxt-audit",
-   "scopes": [
-    ".uxt-audit"
-   ],
-   "example": ".uxt-audit .uxt-audit-gives li:has(:checked)::after",
-   "usedIn": [
-    "partials/sections/audit-needs.html"
-   ]
-  },
   "uxt-audit-switch": {
    "kind": "styled",
    "sources": [
@@ -4699,345 +4668,6 @@
     "partials/sections/audit-needs.html"
    ]
   },
-  "uxt-audit-finding": {
-   "kind": "styled",
-   "sources": [
-    "PART AD (new)"
-   ],
-   "scope": ".uxt-audit",
-   "scopes": [
-    ".uxt-audit"
-   ],
-   "example": ".uxt-audit .uxt-audit-finding",
-   "usedIn": [
-    "partials/sections/audit-needs.html"
-   ]
-  },
-  "uxt-audit-shot": {
-   "kind": "styled",
-   "sources": [
-    "PART AD (new)"
-   ],
-   "scope": ".uxt-audit",
-   "scopes": [
-    ".uxt-audit"
-   ],
-   "example": ".uxt-audit .uxt-audit-shot",
-   "usedIn": [
-    "partials/sections/audit-needs.html"
-   ]
-  },
-  "uxt-audit-shot-top": {
-   "kind": "styled",
-   "sources": [
-    "PART AD (new)"
-   ],
-   "scope": ".uxt-audit",
-   "scopes": [
-    ".uxt-audit"
-   ],
-   "example": ".uxt-audit .uxt-audit-shot-top",
-   "usedIn": [
-    "partials/sections/audit-needs.html"
-   ]
-  },
-  "uxt-audit-shot-key": {
-   "kind": "styled",
-   "sources": [
-    "PART AD (new)"
-   ],
-   "scope": ".uxt-audit",
-   "scopes": [
-    ".uxt-audit"
-   ],
-   "example": ".uxt-audit .uxt-audit-shot-key",
-   "usedIn": [
-    "partials/sections/audit-needs.html"
-   ]
-  },
-  "uxt-audit-shot-grid": {
-   "kind": "styled",
-   "sources": [
-    "PART AD (new)"
-   ],
-   "scope": ".uxt-audit",
-   "scopes": [
-    ".uxt-audit"
-   ],
-   "example": ".uxt-audit .uxt-audit-shot-grid",
-   "usedIn": [
-    "partials/sections/audit-needs.html"
-   ]
-  },
-  "uxt-audit-shot-title": {
-   "kind": "styled",
-   "sources": [
-    "PART AD (new)"
-   ],
-   "scope": ".uxt-audit",
-   "scopes": [
-    ".uxt-audit"
-   ],
-   "example": ".uxt-audit .uxt-audit-shot-grid .uxt-audit-shot-title",
-   "usedIn": [
-    "partials/sections/audit-needs.html"
-   ]
-  },
-  "uxt-audit-shot-field": {
-   "kind": "styled",
-   "sources": [
-    "PART AD (new)"
-   ],
-   "scope": ".uxt-audit",
-   "scopes": [
-    ".uxt-audit"
-   ],
-   "example": ".uxt-audit .uxt-audit-shot-field",
-   "usedIn": [
-    "partials/sections/audit-needs.html"
-   ]
-  },
-  "is-button": {
-   "kind": "styled",
-   "sources": [
-    "PART AD (new)"
-   ],
-   "scope": ".uxt-audit",
-   "scopes": [
-    ".uxt-audit"
-   ],
-   "example": ".uxt-audit .uxt-audit-shot-field.is-button",
-   "usedIn": [
-    "partials/sections/audit-needs.html"
-   ]
-  },
-  "is-drop": {
-   "kind": "styled",
-   "sources": [
-    "PART AD (new)"
-   ],
-   "scope": ".uxt-audit",
-   "scopes": [
-    ".uxt-audit"
-   ],
-   "example": ".uxt-audit .uxt-audit-shot-field.is-drop",
-   "usedIn": [
-    "partials/sections/audit-needs.html"
-   ]
-  },
-  "uxt-audit-shot-stat": {
-   "kind": "styled",
-   "sources": [
-    "PART AD (new)"
-   ],
-   "scope": ".uxt-audit",
-   "scopes": [
-    ".uxt-audit"
-   ],
-   "example": ".uxt-audit .uxt-audit-shot-stat",
-   "usedIn": [
-    "partials/sections/audit-needs.html"
-   ]
-  },
-  "is-end": {
-   "kind": "styled",
-   "sources": [
-    "PART AD (new)"
-   ],
-   "scope": ".uxt-audit",
-   "scopes": [
-    ".uxt-audit"
-   ],
-   "example": ".uxt-audit .uxt-audit-shot-stat.is-end i",
-   "usedIn": [
-    "partials/sections/audit-needs.html"
-   ]
-  },
-  "uxt-audit-shot-heat": {
-   "kind": "styled",
-   "sources": [
-    "PART AD (new)"
-   ],
-   "scope": ".uxt-audit",
-   "scopes": [
-    ".uxt-audit"
-   ],
-   "example": ".uxt-audit .uxt-audit-shot-heat",
-   "usedIn": [
-    "partials/sections/audit-needs.html"
-   ]
-  },
-  "uxt-audit-shot-pause": {
-   "kind": "styled",
-   "sources": [
-    "PART AD (new)"
-   ],
-   "scope": ".uxt-audit",
-   "scopes": [
-    ".uxt-audit"
-   ],
-   "example": ".uxt-audit .uxt-audit-shot-pause",
-   "usedIn": [
-    "partials/sections/audit-needs.html"
-   ]
-  },
-  "is-1": {
-   "kind": "styled",
-   "sources": [
-    "PART AD (new)"
-   ],
-   "scope": ".uxt-audit",
-   "scopes": [
-    ".uxt-audit"
-   ],
-   "example": ".uxt-audit .uxt-audit-shot-grid .uxt-audit-pin.is-1",
-   "usedIn": [
-    "partials/graphics/audit-hero-scene.html",
-    "partials/graphics/audit-xray.html",
-    "partials/sections/audit-layers.html",
-    "partials/sections/audit-needs.html"
-   ]
-  },
-  "uxt-audit-shot-voice": {
-   "kind": "styled",
-   "sources": [
-    "PART AD (new)"
-   ],
-   "scope": ".uxt-audit",
-   "scopes": [
-    ".uxt-audit"
-   ],
-   "example": ".uxt-audit .uxt-audit-shot-voice",
-   "usedIn": [
-    "partials/sections/audit-needs.html"
-   ]
-  },
-  "uxt-audit-shot-quote": {
-   "kind": "styled",
-   "sources": [
-    "PART AD (new)"
-   ],
-   "scope": ".uxt-audit",
-   "scopes": [
-    ".uxt-audit"
-   ],
-   "example": ".uxt-audit .uxt-audit-shot-voice .uxt-audit-shot-quote",
-   "usedIn": [
-    "partials/sections/audit-needs.html"
-   ]
-  },
-  "uxt-audit-shot-guess": {
-   "kind": "styled",
-   "sources": [
-    "PART AD (new)"
-   ],
-   "scope": ".uxt-audit",
-   "scopes": [
-    ".uxt-audit"
-   ],
-   "example": ".uxt-audit .uxt-audit-shot-voice .uxt-audit-shot-guess",
-   "usedIn": [
-    "partials/sections/audit-needs.html"
-   ]
-  },
-  "uxt-audit-finding-text": {
-   "kind": "styled",
-   "sources": [
-    "PART AD (new)"
-   ],
-   "scope": ".uxt-audit",
-   "scopes": [
-    ".uxt-audit"
-   ],
-   "example": ".uxt-audit .uxt-audit-finding-text",
-   "usedIn": [
-    "partials/sections/audit-needs.html"
-   ]
-  },
-  "uxt-audit-finding-top": {
-   "kind": "styled",
-   "sources": [
-    "PART AD (new)"
-   ],
-   "scope": ".uxt-audit",
-   "scopes": [
-    ".uxt-audit"
-   ],
-   "example": ".uxt-audit .uxt-audit-finding-text .uxt-audit-finding-top",
-   "usedIn": [
-    "partials/sections/audit-needs.html"
-   ]
-  },
-  "uxt-audit-slots": {
-   "kind": "styled",
-   "sources": [
-    "PART AD (new)"
-   ],
-   "scope": ".uxt-audit",
-   "scopes": [
-    ".uxt-audit"
-   ],
-   "example": ".uxt-audit .uxt-audit-slots",
-   "usedIn": [
-    "partials/sections/audit-needs.html"
-   ]
-  },
-  "uxt-audit-slot": {
-   "kind": "styled",
-   "sources": [
-    "PART AD (new)"
-   ],
-   "scope": ".uxt-audit",
-   "scopes": [
-    ".uxt-audit"
-   ],
-   "example": ".uxt-audit .uxt-audit-slot",
-   "usedIn": [
-    "partials/sections/audit-needs.html"
-   ]
-  },
-  "uxt-audit-slot-full": {
-   "kind": "styled",
-   "sources": [
-    "PART AD (new)"
-   ],
-   "scope": ".uxt-audit",
-   "scopes": [
-    ".uxt-audit"
-   ],
-   "example": ".uxt-audit .uxt-audit-slot-full span",
-   "usedIn": [
-    "partials/sections/audit-needs.html"
-   ]
-  },
-  "uxt-audit-slot-ask": {
-   "kind": "styled",
-   "sources": [
-    "PART AD (new)"
-   ],
-   "scope": ".uxt-audit",
-   "scopes": [
-    ".uxt-audit"
-   ],
-   "example": ".uxt-audit .uxt-audit-slot-ask span",
-   "usedIn": [
-    "partials/sections/audit-needs.html"
-   ]
-  },
-  "uxt-audit-accuracy": {
-   "kind": "styled",
-   "sources": [
-    "PART AD (new)"
-   ],
-   "scope": ".uxt-audit",
-   "scopes": [
-    ".uxt-audit"
-   ],
-   "example": ".uxt-audit .uxt-audit-accuracy",
-   "usedIn": [
-    "partials/sections/audit-needs.html"
-   ]
-  },
   "uxt-audit-proof": {
    "kind": "styled",
    "sources": [
@@ -5048,6 +4678,20 @@
     ".uxt-audit"
    ],
    "example": ".uxt-audit .uxt-audit-proof",
+   "usedIn": [
+    "partials/sections/audit-needs.html"
+   ]
+  },
+  "uxt-audit-gives": {
+   "kind": "styled",
+   "sources": [
+    "PART AD (new)"
+   ],
+   "scope": ".uxt-audit",
+   "scopes": [
+    ".uxt-audit"
+   ],
+   "example": ".uxt-audit .uxt-audit-needs:has(.uxt-audit-gives li:nth-child(2) :checked) .uxt-audit-proof i:nth-child(2)",
    "usedIn": [
     "partials/sections/audit-needs.html"
    ]
@@ -5118,34 +4762,6 @@
     ".uxt-audit"
    ],
    "example": ".uxt-audit .uxt-audit-runs.uxt-audit-runs",
-   "usedIn": [
-    "partials/sections/audit-timeline.html"
-   ]
-  },
-  "uxt-audit-runs-grid": {
-   "kind": "styled",
-   "sources": [
-    "PART AD (new)"
-   ],
-   "scope": ".uxt-audit",
-   "scopes": [
-    ".uxt-audit"
-   ],
-   "example": ".uxt-audit .uxt-audit-runs-grid",
-   "usedIn": [
-    "partials/sections/audit-timeline.html"
-   ]
-  },
-  "uxt-audit-runs-side": {
-   "kind": "styled",
-   "sources": [
-    "PART AD (new)"
-   ],
-   "scope": ".uxt-audit",
-   "scopes": [
-    ".uxt-audit"
-   ],
-   "example": ".uxt-audit .uxt-audit-runs-side .uxt-h2",
    "usedIn": [
     "partials/sections/audit-timeline.html"
    ]
@@ -5710,104 +5326,6 @@
     "pages/ux-audit.html"
    ]
   },
-  "uxt-audit-board": {
-   "kind": "styled",
-   "sources": [
-    "PART AD (new)"
-   ],
-   "scope": ".uxt-audit",
-   "scopes": [
-    ".uxt-audit"
-   ],
-   "example": ".uxt-audit .uxt-audit-board",
-   "usedIn": [
-    "partials/sections/audit-needs.html"
-   ]
-  },
-  "is-locked": {
-   "kind": "styled",
-   "sources": [
-    "PART AD (new)"
-   ],
-   "scope": ".uxt-audit",
-   "scopes": [
-    ".uxt-audit"
-   ],
-   "example": ".uxt-audit .uxt-audit-gives .uxt-audit-give.is-locked",
-   "usedIn": [
-    "partials/sections/audit-needs.html"
-   ]
-  },
-  "uxt-audit-tools": {
-   "kind": "styled",
-   "sources": [
-    "PART AD (new)"
-   ],
-   "scope": ".uxt-audit",
-   "scopes": [
-    ".uxt-audit"
-   ],
-   "example": ".uxt-audit .uxt-audit-tools",
-   "usedIn": [
-    "partials/sections/audit-needs.html"
-   ]
-  },
-  "uxt-audit-runs-facts": {
-   "kind": "styled",
-   "sources": [
-    "PART AD (new)"
-   ],
-   "scope": ".uxt-audit",
-   "scopes": [
-    ".uxt-audit"
-   ],
-   "example": ".uxt-audit .uxt-audit-runs-facts",
-   "usedIn": [
-    "partials/sections/audit-timeline.html"
-   ]
-  },
-  "uxt-audit-stages": {
-   "kind": "styled",
-   "sources": [
-    "PART AD (new)"
-   ],
-   "scope": ".uxt-audit",
-   "scopes": [
-    ".uxt-audit"
-   ],
-   "example": ".uxt-audit .uxt-audit-stages",
-   "usedIn": [
-    "partials/sections/audit-timeline.html"
-   ]
-  },
-  "uxt-audit-stage": {
-   "kind": "styled",
-   "sources": [
-    "PART AD (new)"
-   ],
-   "scope": ".uxt-audit",
-   "scopes": [
-    ".uxt-audit"
-   ],
-   "example": ".uxt-audit .uxt-audit-stage",
-   "usedIn": [
-    "partials/sections/audit-timeline.html"
-   ]
-  },
-  "uxt-audit-stage-icon": {
-   "kind": "styled",
-   "sources": [
-    "PART AD (new)"
-   ],
-   "scope": ".uxt-audit",
-   "scopes": [
-    ".uxt-audit"
-   ],
-   "example": ".uxt-audit .uxt-audit-stage-icon",
-   "usedIn": [
-    "partials/sections/audit-timeline.html"
-   ]
-  },
   "uxt-audit-audexa-list": {
    "kind": "styled",
    "sources": [
@@ -6002,6 +5520,23 @@
    "example": ".uxt-audit .uxt-audit-xray-page .uxt-audit-xray-note.is-off",
    "usedIn": []
   },
+  "is-1": {
+   "kind": "styled",
+   "sources": [
+    "PART AD (new)"
+   ],
+   "scope": ".uxt-audit",
+   "scopes": [
+    ".uxt-audit"
+   ],
+   "example": ".uxt-audit .uxt-audit-xray-note.is-1",
+   "usedIn": [
+    "partials/graphics/audit-hero-scene.html",
+    "partials/graphics/audit-xray.html",
+    "partials/sections/audit-layers.html",
+    "partials/sections/audit-needs.html"
+   ]
+  },
   "uxt-audit-xray-line": {
    "kind": "styled",
    "sources": [
@@ -6058,20 +5593,6 @@
     "partials/sections/audit-areas.html"
    ]
   },
-  "uxt-audit-moment": {
-   "kind": "styled",
-   "sources": [
-    "PART AD (new)"
-   ],
-   "scope": ".uxt-audit",
-   "scopes": [
-    ".uxt-audit"
-   ],
-   "example": ".uxt-audit .uxt-audit-moment",
-   "usedIn": [
-    "partials/sections/audit-areas.html"
-   ]
-  },
   "uxt-audit-area": {
    "kind": "styled",
    "sources": [
@@ -6079,7 +5600,7 @@
    ],
    "scope": "global",
    "scopes": [],
-   "example": ".uxt-audit .uxt-audit-area:nth-child(3n + 2) .uxt-audit-moment",
+   "example": ".uxt-audit .uxt-audit-area .uxt-h3-sm",
    "usedIn": [
     "partials/sections/audit-areas.html"
    ]
@@ -6222,6 +5743,286 @@
     "partials/sections/audit-parts.html"
    ]
   },
+  "uxt-audit-board": {
+   "kind": "styled",
+   "sources": [
+    "PART AD (new)"
+   ],
+   "scope": ".uxt-audit",
+   "scopes": [
+    ".uxt-audit"
+   ],
+   "example": ".uxt-audit .uxt-audit-board",
+   "usedIn": [
+    "partials/sections/audit-needs.html"
+   ]
+  },
+  "uxt-audit-give": {
+   "kind": "styled",
+   "sources": [
+    "PART AD (new)"
+   ],
+   "scope": ".uxt-audit",
+   "scopes": [
+    ".uxt-audit"
+   ],
+   "example": ".uxt-audit .uxt-audit-give",
+   "usedIn": [
+    "partials/sections/audit-needs.html"
+   ]
+  },
+  "is-locked": {
+   "kind": "styled",
+   "sources": [
+    "PART AD (new)"
+   ],
+   "scope": ".uxt-audit",
+   "scopes": [
+    ".uxt-audit"
+   ],
+   "example": ".uxt-audit .uxt-audit-gives .uxt-audit-give.is-locked",
+   "usedIn": [
+    "partials/sections/audit-needs.html"
+   ]
+  },
+  "uxt-audit-tools": {
+   "kind": "styled",
+   "sources": [
+    "PART AD (new)"
+   ],
+   "scope": ".uxt-audit",
+   "scopes": [
+    ".uxt-audit"
+   ],
+   "example": ".uxt-audit .uxt-audit-tools",
+   "usedIn": [
+    "partials/sections/audit-needs.html"
+   ]
+  },
+  "uxt-audit-finding": {
+   "kind": "styled",
+   "sources": [
+    "PART AD (new)"
+   ],
+   "scope": ".uxt-audit",
+   "scopes": [
+    ".uxt-audit"
+   ],
+   "example": ".uxt-audit .uxt-audit-finding",
+   "usedIn": [
+    "partials/sections/audit-needs.html"
+   ]
+  },
+  "uxt-audit-shot": {
+   "kind": "styled",
+   "sources": [
+    "PART AD (new)"
+   ],
+   "scope": ".uxt-audit",
+   "scopes": [
+    ".uxt-audit"
+   ],
+   "example": ".uxt-audit .uxt-audit-shot",
+   "usedIn": [
+    "partials/sections/audit-needs.html"
+   ]
+  },
+  "uxt-audit-shot-grid": {
+   "kind": "styled",
+   "sources": [
+    "PART AD (new)"
+   ],
+   "scope": ".uxt-audit",
+   "scopes": [
+    ".uxt-audit"
+   ],
+   "example": ".uxt-audit .uxt-audit-shot-grid",
+   "usedIn": [
+    "partials/sections/audit-needs.html"
+   ]
+  },
+  "uxt-audit-shot-title": {
+   "kind": "styled",
+   "sources": [
+    "PART AD (new)"
+   ],
+   "scope": ".uxt-audit",
+   "scopes": [
+    ".uxt-audit"
+   ],
+   "example": ".uxt-audit .uxt-audit-shot-grid .uxt-audit-shot-title",
+   "usedIn": [
+    "partials/sections/audit-needs.html"
+   ]
+  },
+  "uxt-audit-shot-key": {
+   "kind": "styled",
+   "sources": [
+    "PART AD (new)"
+   ],
+   "scope": ".uxt-audit",
+   "scopes": [
+    ".uxt-audit"
+   ],
+   "example": ".uxt-audit .uxt-audit-shot-grid .uxt-audit-shot-key",
+   "usedIn": [
+    "partials/sections/audit-needs.html"
+   ]
+  },
+  "uxt-audit-shot-field": {
+   "kind": "styled",
+   "sources": [
+    "PART AD (new)"
+   ],
+   "scope": ".uxt-audit",
+   "scopes": [
+    ".uxt-audit"
+   ],
+   "example": ".uxt-audit .uxt-audit-shot-grid .uxt-audit-shot-field",
+   "usedIn": [
+    "partials/sections/audit-needs.html"
+   ]
+  },
+  "is-button": {
+   "kind": "styled",
+   "sources": [
+    "PART AD (new)"
+   ],
+   "scope": ".uxt-audit",
+   "scopes": [
+    ".uxt-audit"
+   ],
+   "example": ".uxt-audit .uxt-audit-shot-grid .uxt-audit-shot-field.is-button",
+   "usedIn": [
+    "partials/sections/audit-needs.html"
+   ]
+  },
+  "is-drop": {
+   "kind": "styled",
+   "sources": [
+    "PART AD (new)"
+   ],
+   "scope": ".uxt-audit",
+   "scopes": [
+    ".uxt-audit"
+   ],
+   "example": ".uxt-audit .uxt-audit-shot-grid .uxt-audit-shot-field.is-drop",
+   "usedIn": [
+    "partials/sections/audit-needs.html"
+   ]
+  },
+  "uxt-audit-shot-pause": {
+   "kind": "styled",
+   "sources": [
+    "PART AD (new)"
+   ],
+   "scope": ".uxt-audit",
+   "scopes": [
+    ".uxt-audit"
+   ],
+   "example": ".uxt-audit .uxt-audit-shot-pause",
+   "usedIn": [
+    "partials/sections/audit-needs.html"
+   ]
+  },
+  "uxt-audit-shot-stat": {
+   "kind": "styled",
+   "sources": [
+    "PART AD (new)"
+   ],
+   "scope": ".uxt-audit",
+   "scopes": [
+    ".uxt-audit"
+   ],
+   "example": ".uxt-audit .uxt-audit-shot-stat",
+   "usedIn": [
+    "partials/sections/audit-needs.html"
+   ]
+  },
+  "is-end": {
+   "kind": "styled",
+   "sources": [
+    "PART AD (new)"
+   ],
+   "scope": ".uxt-audit",
+   "scopes": [
+    ".uxt-audit"
+   ],
+   "example": ".uxt-audit .uxt-audit-shot-stat.is-end",
+   "usedIn": [
+    "partials/sections/audit-needs.html"
+   ]
+  },
+  "uxt-audit-shot-quote": {
+   "kind": "styled",
+   "sources": [
+    "PART AD (new)"
+   ],
+   "scope": ".uxt-audit",
+   "scopes": [
+    ".uxt-audit"
+   ],
+   "example": ".uxt-audit .uxt-audit-shot .uxt-audit-shot-quote",
+   "usedIn": [
+    "partials/sections/audit-needs.html"
+   ]
+  },
+  "uxt-audit-shot-voice": {
+   "kind": "styled",
+   "sources": [
+    "PART AD (new)"
+   ],
+   "scope": ".uxt-audit",
+   "scopes": [
+    ".uxt-audit"
+   ],
+   "example": ".uxt-audit .uxt-audit-shot-voice",
+   "usedIn": [
+    "partials/sections/audit-needs.html"
+   ]
+  },
+  "uxt-audit-shot-guess": {
+   "kind": "styled",
+   "sources": [
+    "PART AD (new)"
+   ],
+   "scope": ".uxt-audit",
+   "scopes": [
+    ".uxt-audit"
+   ],
+   "example": ".uxt-audit .uxt-audit-shot .uxt-audit-shot-guess",
+   "usedIn": [
+    "partials/sections/audit-needs.html"
+   ]
+  },
+  "uxt-audit-finding-top": {
+   "kind": "styled",
+   "sources": [
+    "PART AD (new)"
+   ],
+   "scope": ".uxt-audit",
+   "scopes": [
+    ".uxt-audit"
+   ],
+   "example": ".uxt-audit .uxt-audit-finding-top",
+   "usedIn": [
+    "partials/sections/audit-needs.html"
+   ]
+  },
+  "uxt-audit-accuracy": {
+   "kind": "styled",
+   "sources": [
+    "PART AD (new)"
+   ],
+   "scope": ".uxt-audit",
+   "scopes": [
+    ".uxt-audit"
+   ],
+   "example": ".uxt-audit .uxt-audit-accuracy",
+   "usedIn": [
+    "partials/sections/audit-needs.html"
+   ]
+  },
   "uxt-audit-accuracy-fit": {
    "kind": "styled",
    "sources": [
@@ -6231,9 +6032,163 @@
    "scopes": [
     ".uxt-audit"
    ],
-   "example": ".uxt-audit .uxt-audit-accuracy-fit",
+   "example": ".uxt-audit .uxt-audit-accuracy .uxt-audit-accuracy-fit",
    "usedIn": [
     "partials/sections/audit-needs.html"
+   ]
+  },
+  "uxt-audit-slots": {
+   "kind": "styled",
+   "sources": [
+    "PART AD (new)"
+   ],
+   "scope": ".uxt-audit",
+   "scopes": [
+    ".uxt-audit"
+   ],
+   "example": ".uxt-audit .uxt-audit-slots",
+   "usedIn": [
+    "partials/sections/audit-needs.html"
+   ]
+  },
+  "uxt-audit-slot": {
+   "kind": "styled",
+   "sources": [
+    "PART AD (new)"
+   ],
+   "scope": ".uxt-audit",
+   "scopes": [
+    ".uxt-audit"
+   ],
+   "example": ".uxt-audit .uxt-audit-slot",
+   "usedIn": [
+    "partials/sections/audit-needs.html"
+   ]
+  },
+  "uxt-audit-slot-ask": {
+   "kind": "styled",
+   "sources": [
+    "PART AD (new)"
+   ],
+   "scope": ".uxt-audit",
+   "scopes": [
+    ".uxt-audit"
+   ],
+   "example": ".uxt-audit .uxt-audit-slot .uxt-audit-slot-ask .uxt-p",
+   "usedIn": [
+    "partials/sections/audit-needs.html"
+   ]
+  },
+  "uxt-audit-slot-full": {
+   "kind": "styled",
+   "sources": [
+    "PART AD (new)"
+   ],
+   "scope": ".uxt-audit",
+   "scopes": [
+    ".uxt-audit"
+   ],
+   "example": ".uxt-audit .uxt-audit-slot:not(.is-1) .uxt-audit-slot-full",
+   "usedIn": [
+    "partials/sections/audit-needs.html"
+   ]
+  },
+  "uxt-audit-moment": {
+   "kind": "styled",
+   "sources": [
+    "PART AD (new)"
+   ],
+   "scope": ".uxt-audit",
+   "scopes": [
+    ".uxt-audit"
+   ],
+   "example": ".uxt-audit .uxt-audit-moment",
+   "usedIn": [
+    "partials/sections/audit-areas.html"
+   ]
+  },
+  "uxt-audit-runs-board": {
+   "kind": "styled",
+   "sources": [
+    "PART AD (new)"
+   ],
+   "scope": ".uxt-audit",
+   "scopes": [
+    ".uxt-audit"
+   ],
+   "example": ".uxt-audit .uxt-audit-runs-board",
+   "usedIn": [
+    "partials/sections/audit-timeline.html"
+   ]
+  },
+  "uxt-audit-steps": {
+   "kind": "styled",
+   "sources": [
+    "PART AD (new)"
+   ],
+   "scope": ".uxt-audit",
+   "scopes": [
+    ".uxt-audit"
+   ],
+   "example": ".uxt-audit .uxt-audit-steps",
+   "usedIn": [
+    "partials/sections/audit-timeline.html"
+   ]
+  },
+  "uxt-audit-step": {
+   "kind": "styled",
+   "sources": [
+    "PART AD (new)"
+   ],
+   "scope": ".uxt-audit",
+   "scopes": [
+    ".uxt-audit"
+   ],
+   "example": ".uxt-audit .uxt-audit-step",
+   "usedIn": [
+    "partials/sections/audit-timeline.html"
+   ]
+  },
+  "uxt-audit-spans": {
+   "kind": "styled",
+   "sources": [
+    "PART AD (new)"
+   ],
+   "scope": ".uxt-audit",
+   "scopes": [
+    ".uxt-audit"
+   ],
+   "example": ".uxt-audit .uxt-audit-spans",
+   "usedIn": [
+    "partials/sections/audit-timeline.html"
+   ]
+  },
+  "uxt-audit-span": {
+   "kind": "styled",
+   "sources": [
+    "PART AD (new)"
+   ],
+   "scope": ".uxt-audit",
+   "scopes": [
+    ".uxt-audit"
+   ],
+   "example": ".uxt-audit .uxt-audit-spans .uxt-audit-span",
+   "usedIn": [
+    "partials/sections/audit-timeline.html"
+   ]
+  },
+  "uxt-audit-days": {
+   "kind": "styled",
+   "sources": [
+    "PART AD (new)"
+   ],
+   "scope": ".uxt-audit",
+   "scopes": [
+    ".uxt-audit"
+   ],
+   "example": ".uxt-audit .uxt-audit-days",
+   "usedIn": [
+    "partials/sections/audit-timeline.html"
    ]
   },
   "is-o0": {
@@ -6259,6 +6214,7 @@
    ],
    "example": ".uxt-audit .is-o1",
    "usedIn": [
+    "partials/sections/audit-areas.html",
     "partials/sections/audit-parts.html",
     "partials/sections/audit-signs.html"
    ]
@@ -6305,7 +6261,6 @@
    ],
    "example": ".uxt-audit .is-o4",
    "usedIn": [
-    "partials/sections/audit-parts.html",
     "partials/sections/audit-signs.html"
    ]
   },
@@ -6393,6 +6348,34 @@
    "example": ".uxt-audit .uxt-audit-row",
    "usedIn": [
     "partials/sections/audit-signs.html"
+   ]
+  },
+  "uxt-audit-ring": {
+   "kind": "styled",
+   "sources": [
+    "PART AD (new)"
+   ],
+   "scope": ".uxt-audit",
+   "scopes": [
+    ".uxt-audit"
+   ],
+   "example": ".uxt-audit .uxt-audit-tile:hover .uxt-audit-ring",
+   "usedIn": [
+    "partials/sections/audit-parts.html"
+   ]
+  },
+  "uxt-audit-show": {
+   "kind": "styled",
+   "sources": [
+    "PART AD (new)"
+   ],
+   "scope": ".uxt-audit",
+   "scopes": [
+    ".uxt-audit"
+   ],
+   "example": ".uxt-audit .uxt-audit-tile:hover .uxt-audit-show",
+   "usedIn": [
+    "partials/sections/audit-parts.html"
    ]
   },
   "uxt-placeholder": {

@@ -18,12 +18,12 @@ Page: `src/pages/ux-audit.html`. Styles: PART AD (`src/css/parts/part-ad-audit.c
 |---|---|---|---|
 | 1 | Hero with a sample invoice approval product, the problem at the top left, over the product logo, and three findings on the right, logo strip | What is this? | New: a finding explains the number, not just the screen |
 | 2 | What a UX audit is | What is it, and who says so? | New: one page as you see it and as an audit sees it, with a slider; then projects, years, and offices |
-| 3 | Sound familiar? | Is this me? | Quote cards, four things teams say |
-| 4 | What we need from you | What do I have to prepare? | New: four stacked cards beside the sample finding, one laptop screen; each source turns an estimate into a fact |
-| 5 | What we look at | What do you check? | New: six moments everyone has lived through, each with a visitor's thought |
+| 3 | Common concerns | Is this me? | Quote cards, four things teams say |
+| 4 | What we need from you | What do I have to prepare? | New: boxes, sample screen, and finding in three rows on one grid; each source turns an estimate into a fact |
+| 5 | What we look at | What do you check? | New: six moments, one large element each |
 | 6 | How we find it | What makes yours different? | New: four layers side by side, hover or click opens one; closing strip below |
 | 7 | What you get | What do I get? | New: bento of five tiles |
-| 8 | How it runs | How long, and what happens? | Both audit times beside four one-sentence steps |
+| 8 | How it runs | How long, and what happens? | New: one board, four equal steps, a block per business day |
 | 9 | Is an audit right for you | Why not AI, or a redesign? | Why choose UXTeam: comparison table |
 | 10 | Audexa card | I run a store. Is there something faster? | A small card in Audexa's own colors, with its own logo, one sentence, three features, free homepage audit beside the button |
 | 11 | Client work: VORO, Profit First, Qwary | Does it work? | The B2B SaaS page, same cases and design |
@@ -37,9 +37,9 @@ The five tiles stand for the deliverables on the What we do card, in plainer wor
 
 ## What we need from you: how it works
 
-The audit is always made; more data makes it more detailed and more accurate. Four cards stacked on the left say what to share. The problem is always on and is enough to start. Every line of the sample finding is always filled: without a source it is a labeled estimate, and switching the source on turns it into a measured fact and adds a layer to the sample sign-up screen (analytics: how many are left; recordings: the pause; feedback: the quote).
+The audit is always made; more data makes it more detailed and more accurate. Four boxes on top say what to share. The problem is always on and is enough to start. Every line of the sample finding is always filled: without a source it is a labeled estimate, and switching the source on turns it into a measured fact and adds a layer to the sample sign-up screen (analytics: how many are left; recordings: the pause; feedback: the quote).
 
-A slim line on top of the finding shows the accuracy as four small bars and a word, as a quiet cue: Good, Better, High, Highest. Beside it is the audit that fits: high-level with up to one extra source, detailed from two on.
+A small panel beside the finding's title shows the accuracy as four small bars and a word, as a quiet cue: Good, Better, High, Highest. Beside it is the audit that fits: high-level with up to one extra source, detailed from two on.
 
 ## Motion
 

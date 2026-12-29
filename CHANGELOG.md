@@ -2,6 +2,14 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.1.34 · 29 Dec 2026
+
+- UX Audit, first cards: the eyebrow is now "Common concerns".
+- UX Audit, What we need from you: three rows on one grid. Boxes on top, the sample screen below, the finding at the bottom, each part under the box that feeds it.
+- UX Audit, What we look at: the six drawings are reduced to one large element each.
+- UX Audit, What you get: the report cover shows a score and severities; Where people leave counts 100 visitors through four steps.
+- UX Audit, How it runs: one board with four equal steps, and a block for each business day of both audits.
+
 ## 2.1.33 · 29 Dec 2026
 
 - UX Audit, slider graphic: both layers now match to the pixel, so nothing moves as the line passes. The notes are written as audit findings with a severity, and show only once the line has cleared them.
