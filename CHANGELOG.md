@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.112
+
+- Profit First (576:206, What we found): four equal cards on the 12-column grid (4 x 282) instead of three uneven ones, one per stage: the book (2,000 a week, tagged "Lead generation worked"), the website (5.5% clicked to sign up), the app (13% connected their bank) and after 90 days (2% still active). Each loss stage has a bar on one 0 to 100% scale (navy made it, peach lost) with the loss in words; round arrows in the gaps show the flow.
+
 ## 2.2.111
 
 - Profit First (576:1244, business challenge): the two cards are redesigned. The quote card is dark (G2) with a large quote mark, the client's line and the attribution (co-founder, at the discovery call) at the bottom [Confirm approval to quote]. The chart card is now a diverging bar from a zero line: joined goes right, left goes left, each 6 to 10 businesses a day (the lighter part shows the top of the range), adding up to about zero net growth. Both cards are 420px tall and the goals row below moved down to match.
