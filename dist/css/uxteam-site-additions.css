@@ -778,7 +778,7 @@
 /* ---------- 1. Hero (detail page: SL-12, title, lockup, intro) ---------- */
 /* Solid Navy, by the owner's request, in place of the hero gradient */
 .uxt-cxaudit .uxt-hero {
-    padding: 176px 0 120px;
+    padding: 150px 0;
     background: var(--uxt-color-navy);
 }
 
@@ -1338,8 +1338,9 @@
 /* dist/wordpress/footer-cx-audit-blueprint.html: the global footer, without the
    booking card, in a uxt-cxaudit-end wrapper. The build makes it from
    footer-global.html. */
+/* The space above equals the watermark strip below (174 / 1204 of the grid) */
 .uxt-cxaudit-end .uxt-main-footer {
-    padding-top: 110px;
+    padding-top: min(163px, calc((100vw - 240px) * 0.1445 - 10px));
     background: var(--uxt-color-navy);
 }
 
@@ -1349,6 +1350,9 @@
 
 /* ---------- Small desktop ---------- */
 @media (max-width: 1280px) {
+    .uxt-cxaudit-end .uxt-main-footer {
+        padding-top: calc((100vw - 160px) * 0.1445 - 10px);
+    }
     .uxt-cxaudit .uxt-cxaudit-stage {
         grid-template-columns: 224px minmax(0, 1fr);
     }
@@ -1369,8 +1373,11 @@
 
 /* ---------- Tablet: no lines, boxes wrap, the card opens in the flow ---------- */
 @media (max-width: 1024px) {
+    .uxt-cxaudit-end .uxt-main-footer {
+        padding-top: calc((100vw - 80px) * 0.1445 - 10px);
+    }
     .uxt-cxaudit .uxt-hero {
-        padding: 136px 0 96px;
+        padding: 120px 0;
     }
     .uxt-cxaudit .uxt-hero .uxt-h1 {
         font-size: 48px !important;
@@ -1430,6 +1437,9 @@
 }
 
 @media (max-width: 999px) {
+    .uxt-cxaudit-end .uxt-main-footer {
+        padding-top: calc((100vw - 60px) * 0.1445 - 10px);
+    }
     /* One card per row: drawing left, list right */
     .uxt-cxaudit .uxt-hero .uxt-h1 {
         font-size: 40px !important;
@@ -1455,10 +1465,10 @@
 /* ---------- Mobile ---------- */
 @media (max-width: 767px) {
     .uxt-cxaudit-end .uxt-main-footer {
-        padding-top: 80px;
+        padding-top: calc((100vw - 30px) * 0.1445 + 31px);
     }
     .uxt-cxaudit .uxt-hero {
-        padding: 112px 0 72px;
+        padding: 96px 0;
     }
     .uxt-cxaudit .uxt-hero .uxt-h1 {
         font-size: 32px !important;

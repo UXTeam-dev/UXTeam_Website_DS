@@ -2,6 +2,11 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.9 · 29 Dec 2026
+
+CX audit blueprint: hero and footer content is centered top to bottom in its navy block, by the owner's request.
+- **Handover:** updated PART W in `dist/css/uxteam-site-additions.css`.
+
 ## 2.2.8 · 29 Dec 2026
 
 CX audit blueprint: the footer is solid Navy too, to match the hero, by the owner's request. The space that held the fade is gone. This page only.
