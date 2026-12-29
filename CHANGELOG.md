@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.116
+
+- Profit First (576:412, app audit, old web onboarding card): the title now says *A confusing onboarding in a scattered layout.* and the copy names what was scattered. Four numbered markers sit on the old screen and match a numbered list beside it: six steps across the top with no idea how long each takes, a welcome note and a tip side by side, Cancel right beside Start, and a bank offer locked until onboarding was finished.
+
 ## 2.2.115
 
 - Profit First (576:353, website audit positioning map): rebuilt as one rounded plot with a center cross, the "Believe and convert" quadrant tinted Aqua 22%, quadrant names in the corners and axis titles with arrows. Dots are now round logo markers with names: Xero, Relay, YNAB and Found, plus Profit First App before (grey ring) and as the redesign target (navy ring and halo), joined by a dashed arrow. Logos are the companies' own site icons, fetched through Google's favicon service; the body copy now says "Each logo is a company's website". Competitor logos may need a trademark check before the page goes public.
