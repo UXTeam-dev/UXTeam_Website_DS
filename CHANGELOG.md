@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.137
+
+- Profit First Results, UXTeam's copy (667:502): two groups. "Website" first: page views beyond the homepage +124% (11.9% to 26.6%) and visitors who leave their email, new (no form before, 1.4% of visitors after), as two wide tiles. Then "Web app and mobile app": the funnel, then eight tiles: installs that start onboarding +79%, onboarding time 71% faster, failed bank links 73% fewer, new accounts that connect a bank +954%, allocation to planning +112%, planning to profit distribution +151%, logins that reach profit distribution +160% (2.0% to 5.2%, new tile), weekly active people on mobile +36%. Data line rewritten.
+
 ## 2.2.136
 
 - Profit First Results, UXTeam's copy (667:502): website visitors removed. Its place goes to failed bank links per success, 73% fewer (0.73 to 0.20, from the same KPI table). The first row is now "Website and onboarding": page views beyond the homepage, mobile installs that start onboarding, failed bank links per success, onboarding time on mobile ("setup" changed to "onboarding").
