@@ -2,6 +2,13 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.1.23 · 29 Dec 2026
+
+UX Audit page after the seventh review.
+- What we need from you: the finding is never empty. Without a source a line shows a labeled estimate; your data turns it into a fact. New title and intro say the same.
+- The strength bars moved from the bottom of the board to a large accuracy band right under the cards, with the audit that fits.
+- Audexa player: the progress bars fill in order. Steps still to come stay gray, also when the loop starts again.
+
 ## 2.1.22 · 29 Dec 2026
 
 UX Audit page after the sixth review.

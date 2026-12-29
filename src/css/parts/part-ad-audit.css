@@ -2425,7 +2425,8 @@
     color: var(--uxt-color-navy) !important;
 }
 
-.uxt-audit .uxt-audit-slot-full span {
+.uxt-audit .uxt-audit-slot-full span,
+.uxt-audit .uxt-audit-slot-ask span {
     display: block;
     margin-top: 4px;
     font-size: 14px;
@@ -2433,10 +2434,19 @@
     color: #5c6d85;
 }
 
-.uxt-audit .uxt-audit-slot .uxt-audit-slot-ask {
-    font-size: 15px;
-    line-height: 1.45;
-    color: #5c6d85;
+.uxt-audit .uxt-audit-slot .uxt-audit-slot-ask .uxt-p {
+    color: #5c6d85 !important;
+}
+
+.uxt-audit .uxt-audit-slot-ask em {
+    display: inline-block;
+    margin-right: 8px;
+    padding: 0 8px;
+    border: 1px dashed #5c6d85;
+    border-radius: 4px;
+    font-style: normal;
+    font-size: 13px;
+    line-height: 1.3;
 }
 
 .uxt-audit .uxt-audit-slot:not(.is-1) .uxt-audit-slot-full {
@@ -2445,6 +2455,7 @@
 
 .uxt-audit .uxt-audit-slot:not(.is-1) .uxt-audit-pin {
     background: #f2f3f8;
+    box-shadow: inset 0 0 0 1px #c1ccde;
     color: #5c6d85;
     transition: background-color 0.25s ease;
 }
@@ -2465,62 +2476,79 @@
 .uxt-audit .uxt-audit-needs:has(.uxt-audit-gives li:nth-child(3) :checked) .uxt-audit-slot.is-3 .uxt-audit-pin,
 .uxt-audit .uxt-audit-needs:has(.uxt-audit-gives li:nth-child(4) :checked) .uxt-audit-slot.is-4 .uxt-audit-pin {
     background: var(--uxt-color-peach);
+    box-shadow: none;
     color: var(--uxt-color-navy);
 }
 
-.uxt-audit .uxt-audit-finding-foot {
+.uxt-audit .uxt-audit-accuracy {
     display: grid;
     grid-column: 1 / -1;
-    grid-template-columns: auto minmax(0, 1fr) 340px;
-    gap: 28px;
+    grid-template-columns: auto minmax(0, 1fr) 260px;
+    gap: 36px;
     align-items: center;
-    padding: 24px 40px;
+    padding: 28px 40px;
     background: linear-gradient(90deg, #a9fbff, #fedfba);
 }
 
-.uxt-audit .uxt-audit-finding-foot p {
+.uxt-audit .uxt-audit-accuracy p {
     font-size: 16px;
     line-height: 1.45;
 }
 
-.uxt-audit .uxt-audit-finding-foot b {
+.uxt-audit .uxt-audit-accuracy span {
     display: block;
-    text-wrap: balance;
-    font-family: var(--uxt-font-aeonik);
-    font-weight: 500;
-    font-size: 22px;
-    line-height: 1.3;
+    font-family: var(--uxt-font-besley);
+    font-size: 15px;
+    line-height: 1.5;
 }
 
-.uxt-audit .uxt-audit-finding-foot .uxt-audit-finding-tip {
-    font-size: 15px;
+.uxt-audit .uxt-audit-accuracy b {
+    display: block;
+    margin: 0 0 4px;
+    font-family: var(--uxt-font-aeonik);
+    font-weight: 400;
+    font-size: 40px;
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+}
+
+.uxt-audit .uxt-audit-accuracy-fit {
+    padding-left: 32px;
+    border-left: 1px solid rgba(10, 27, 51, 0.25);
+}
+
+.uxt-audit .uxt-audit-accuracy-fit b {
+    font-weight: 500;
+    font-size: 25px;
+    line-height: 1.35;
+    letter-spacing: 0;
 }
 
 .uxt-audit .uxt-audit-proof {
     display: flex;
     flex-shrink: 0;
     align-items: flex-end;
-    gap: 5px;
+    gap: 7px;
 }
 
 .uxt-audit .uxt-audit-proof i {
-    width: 10px;
-    height: 14px;
-    border-radius: 3px;
-    background: rgba(10, 27, 51, 0.2);
+    width: 24px;
+    height: 26px;
+    border-radius: 4px;
+    background: rgba(10, 27, 51, 0.16);
     transition: background-color 0.25s ease;
 }
 
 .uxt-audit .uxt-audit-proof i:nth-child(2) {
-    height: 22px;
+    height: 44px;
 }
 
 .uxt-audit .uxt-audit-proof i:nth-child(3) {
-    height: 30px;
+    height: 62px;
 }
 
 .uxt-audit .uxt-audit-proof i:nth-child(4) {
-    height: 38px;
+    height: 80px;
 }
 
 .uxt-audit .uxt-audit-proof i:first-child {
@@ -3135,6 +3163,11 @@
     color: #e9e2ff;
 }
 
+.uxt-audit .uxt-audit-play-bar p span {
+    color: rgba(233, 226, 255, 0.6);
+    animation: uxt-audit-tick 15s linear infinite both;
+}
+
 .uxt-audit .uxt-audit-play-bar p i {
     display: block;
     height: 3px;
@@ -3144,12 +3177,22 @@
     animation: uxt-audit-tick 15s linear infinite both;
 }
 
+.uxt-audit .uxt-audit-play-bar p span:nth-child(2),
 .uxt-audit .uxt-audit-play-bar p span:nth-child(2) i {
-    animation-delay: 5s;
+    animation-name: uxt-audit-tock;
 }
 
+.uxt-audit .uxt-audit-play-bar p span:nth-child(3),
 .uxt-audit .uxt-audit-play-bar p span:nth-child(3) i {
-    animation-delay: 10s;
+    animation-name: uxt-audit-tack;
+}
+
+.uxt-audit .uxt-audit-play-bar p span:first-child {
+    color: #ffffff;
+}
+
+.uxt-audit .uxt-audit-play-bar p span:first-child i {
+    background-size: 100% 100%, 100% 100%;
 }
 
 /* ---------- 14. Client work: the B2B SaaS page's case panels (PART W), same design ---------- */
@@ -3772,13 +3815,18 @@
         min-height: 0;
     }
 
-    .uxt-audit .uxt-audit-finding-foot {
-        grid-template-columns: auto minmax(0, 1fr);
+    .uxt-audit .uxt-audit-accuracy {
+        grid-template-columns: auto minmax(0, 1fr) 220px;
+        gap: 24px;
         padding: 24px 28px;
     }
 
-    .uxt-audit .uxt-audit-finding-foot .uxt-audit-finding-tip {
-        grid-column: 1 / -1;
+    .uxt-audit .uxt-audit-accuracy-fit {
+        padding-left: 24px;
+    }
+
+    .uxt-audit .uxt-audit-accuracy-fit b {
+        font-size: 22px;
     }
 
     .uxt-audit .uxt-audit-audexa-card {
@@ -4430,10 +4478,33 @@
         font-size: 17px !important;
     }
 
-    .uxt-audit .uxt-audit-finding-foot {
-        gap: 16px;
-        align-items: start;
+    .uxt-audit .uxt-audit-accuracy {
+        grid-template-columns: auto minmax(0, 1fr);
+        gap: 16px 18px;
         padding: 20px 16px;
+    }
+
+    .uxt-audit .uxt-audit-accuracy b {
+        font-size: 32px;
+    }
+
+    .uxt-audit .uxt-audit-accuracy-fit {
+        grid-column: 1 / -1;
+        padding: 14px 0 0;
+        border-top: 1px solid rgba(10, 27, 51, 0.25);
+        border-left: 0;
+    }
+
+    .uxt-audit .uxt-audit-accuracy-fit b {
+        font-size: 20px;
+    }
+
+    .uxt-audit .uxt-audit-proof i {
+        width: 16px;
+    }
+
+    .uxt-audit .uxt-audit-proof {
+        gap: 5px;
     }
 
     .uxt-audit .uxt-audit-audexa {
@@ -5059,7 +5130,7 @@
 }
 
 /* What a pick, tick or switch reveals */
-.uxt-audit .uxt-audit-finding-foot p:not(.uxt-audit-proof) {
+.uxt-audit .uxt-audit-accuracy p:not(.uxt-audit-proof) {
     animation: uxt-audit-show 0.35s ease-out both;
 }
 
@@ -5159,15 +5230,65 @@
 @keyframes uxt-audit-tick {
     0% {
         background-size: 0 100%, 100% 100%;
+        color: #ffffff;
     }
 
     33%,
     99% {
         background-size: 100% 100%, 100% 100%;
+        color: #ffffff;
     }
 
     100% {
         background-size: 0 100%, 100% 100%;
+        color: #ffffff;
+    }
+}
+
+@keyframes uxt-audit-tock {
+    0%,
+    32% {
+        background-size: 0 100%, 100% 100%;
+        color: rgba(233, 226, 255, 0.6);
+    }
+
+    33% {
+        background-size: 0 100%, 100% 100%;
+        color: #ffffff;
+    }
+
+    66%,
+    99% {
+        background-size: 100% 100%, 100% 100%;
+        color: #ffffff;
+    }
+
+    100% {
+        background-size: 0 100%, 100% 100%;
+        color: rgba(233, 226, 255, 0.6);
+    }
+}
+
+@keyframes uxt-audit-tack {
+    0%,
+    65% {
+        background-size: 0 100%, 100% 100%;
+        color: rgba(233, 226, 255, 0.6);
+    }
+
+    66% {
+        background-size: 0 100%, 100% 100%;
+        color: #ffffff;
+    }
+
+    99% {
+        background-size: 100% 100%, 100% 100%;
+        color: #ffffff;
+    }
+
+    100% {
+        background-size: 0 100%, 100% 100%;
+        color: rgba(233, 226, 255, 0.6);
     }
 }
 

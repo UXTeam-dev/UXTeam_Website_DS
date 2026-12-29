@@ -6032,12 +6032,12 @@
    "scopes": [
     ".uxt-audit"
    ],
-   "example": ".uxt-audit .uxt-audit-slot .uxt-audit-slot-ask",
+   "example": ".uxt-audit .uxt-audit-slot-ask span",
    "usedIn": [
     "partials/sections/audit-needs.html"
    ]
   },
-  "uxt-audit-finding-foot": {
+  "uxt-audit-accuracy": {
    "kind": "styled",
    "sources": [
     "PART AD (new)"
@@ -6046,12 +6046,12 @@
    "scopes": [
     ".uxt-audit"
    ],
-   "example": ".uxt-audit .uxt-audit-finding-foot",
+   "example": ".uxt-audit .uxt-audit-accuracy",
    "usedIn": [
     "partials/sections/audit-needs.html"
    ]
   },
-  "uxt-audit-finding-tip": {
+  "uxt-audit-accuracy-fit": {
    "kind": "styled",
    "sources": [
     "PART AD (new)"
@@ -6060,7 +6060,7 @@
    "scopes": [
     ".uxt-audit"
    ],
-   "example": ".uxt-audit .uxt-audit-finding-foot .uxt-audit-finding-tip",
+   "example": ".uxt-audit .uxt-audit-accuracy-fit",
    "usedIn": [
     "partials/sections/audit-needs.html"
    ]

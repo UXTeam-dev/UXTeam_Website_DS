@@ -587,6 +587,8 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 | `uxt-accent` | anywhere | global/footer-global.html, global/site-footer-new.html, pages/careers.html +19 |
 | `uxt-audit` | anywhere | pages/ux-audit.html |
 | `uxt-audit-accent-sm` | inside `.uxt-audit` | pages/ux-audit.html |
+| `uxt-audit-accuracy` | inside `.uxt-audit` | partials/sections/audit-needs.html |
+| `uxt-audit-accuracy-fit` | inside `.uxt-audit` | partials/sections/audit-needs.html |
 | `uxt-audit-app` | inside `.uxt-audit` | partials/graphics/audit-hero-scene.html |
 | `uxt-audit-app-bar` | inside `.uxt-audit` | partials/graphics/audit-hero-scene.html |
 | `uxt-audit-app-head` | anywhere | partials/graphics/audit-hero-scene.html |
@@ -642,9 +644,7 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 | `uxt-audit-dots` | inside `.uxt-audit` | partials/sections/audit-signs-b.html |
 | `uxt-audit-draw` | inside `.uxt-audit-offer` | partials/sections/audit-parts.html, partials/sections/audit-signs.html |
 | `uxt-audit-finding` | inside `.uxt-audit` | partials/sections/audit-needs.html |
-| `uxt-audit-finding-foot` | inside `.uxt-audit` | partials/sections/audit-needs.html |
 | `uxt-audit-finding-text` | inside `.uxt-audit` | partials/sections/audit-needs.html |
-| `uxt-audit-finding-tip` | inside `.uxt-audit` | partials/sections/audit-needs.html |
 | `uxt-audit-finding-top` | inside `.uxt-audit` | partials/sections/audit-needs.html |
 | `uxt-audit-fit-1` | inside `.uxt-audit` | partials/sections/audit-needs.html |
 | `uxt-audit-fit-2` | inside `.uxt-audit` | partials/sections/audit-needs.html |
