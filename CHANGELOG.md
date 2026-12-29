@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.139
+
+- Profit First Results, UXTeam's copy (667:502): the second website tile is now "Visitors who enter the sign-up flow": +8% (15.4% to 16.6%). Before is register page users against website visitors, Jul to Aug 2026 (264 of 1,718, from the KPI table); after is people who start the free plan step against website visitors, 1 Nov to 28 Dec 2026 (379 of 2,288, worked out from the table). Data line names both entry points.
+
 ## 2.2.138
 
 - Profit First Results, UXTeam's copy (667:502): the second website tile is now "Visitors who build a free plan, then register": 1 in 3 (no plan before sign-up, then 30.3% register; Get started to Register in the KPI table). It replaces the email tile (1.4%). Data line updated.
