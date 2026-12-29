@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.129
+
+- Profit First five-step frame, Results (298:2663): much simpler. *More new owners now make their first split*, then one before vs after funnel (step names in the middle, before bars grow left in grey, after bars grow right in sky, the first income split highlighted: 7.7% before, 41.7% after; the old design had no separate bank step), three tiles (setup time 21 min to 6 min, mobile bank connection 2.4% to 15.4%, website visitors who engage 38.2% to 43.6%) and one line on the data. The previous detailed results (journey cards and How we measured) are kept in the section as a hidden group.
+
 ## 2.2.128
 
 - Profit First (UXTeam's working frame 576:2): a simpler Measured outcomes section (669:10) replaces the results cards, which stay in the frame hidden as "13 · Results (hidden, previous version)" (576:1216). One headline, *What changed after the redesign*, the comparison period, four large before and after numbers in plain words from the Dec 2026 report (41.7% of new sign-ups ran a first income split, up from 7.7%; 68.5% went on past the sign-up page, up from 41.8%; setup down from 21 to 6 minutes on mobile; 15.4% of new mobile accounts connected a bank, up from 2.4%), and one line on the data (about 1,800 website visitors and 127 new sign-ups, GA4 and PostHog).
