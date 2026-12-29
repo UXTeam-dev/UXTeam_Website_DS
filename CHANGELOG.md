@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.107
+
+- Profit First (UXTeam's working copy 576:2): the people section (576:158) now explains the personas. A header (*Three owners the app had to work for*), then a card under each photo: the shop owner, the trades owner and the service business owner, each with who they are, what they want, where they get stuck and what they need from the app, from the source doc's "Who uses it" notes and the audit. A footnote says the personas are composites and the photos are illustrative, and that coaches use the same app through the coach portal.
+
 ## 2.2.106
 
 - Profit First: the previous case study (Dec 22, 2026, before the five steps) is back on the Final page beside the current one, as 584:2 with its own note: 4x activation (7.7% to 30%), the apps result strip and four result cards. The reference note above the current frame (366:2) now describes the five steps.
