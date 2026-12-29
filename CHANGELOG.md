@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.127
+
+- Profit First, Three decisions (576:484): UXTeam's titles kept ("Positioning: …", "Flow: …", "Architecture: …"); each body is now four plain bullets with no vague pronouns ("it", "something", "anything"). Positioning: the old site sold the author and the "official app" badge; the new site proves the method first, then shows the app; every page follows problem, proof, product, price; pages skip the feature list most finance apps use. Flow: owners see a personal plan in real dollars before signing up; a single question about yearly revenue builds the plan; no account is needed to see the plan, signing up saves the plan; every step leads to the bank, where the method starts. Architecture: before, owners landed on an AI chat and Settings held the controls; the app now follows one pipeline, income, allocation, planning; home opens on the next split; explore every screen, actions unlock once a bank is linked.
+
 ## 2.2.126
 
 - Profit First, Three decisions (576:484): now strategic decisions, each with a label. Decision 1 · Positioning, *We led with the method, not the author.* (prove the method, then show how the app runs it; every page ordered problem, proof, product, price instead of a feature list). Decision 2 · Flow, *We made the bank the main event.* (give before you get: one question builds a plan in real dollars, an account saves it, every step leads to connecting a bank). Decision 3 · Architecture, *We built the app around the next split.* (from settings as the control center and an AI chat landing screen to one pipeline, income to allocation to planning; home opens on the next split; the app is open to explore and actions unlock once a bank is connected). From the source doc's strategy, information architecture and key decisions. Visuals unchanged.
