@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.134
+
+- Profit First Results, UXTeam's copy (667:502): every tile now follows UXTeam's card design (667:693): label, the increase as the big number, then a grey before chip, an arrow and an aqua after chip. Mobile bank connection +542% (2.4% to 15.4%), planning +75% (26.9% to 47.1%), setup time 71% faster (21 min to 6 min); the two tiles built on rounded counts (+85%, +57%) carry one grey "Approximate" chip instead; new sign-ups keeps +40% alone. Labels, numbers and chips line up across each row.
+
 ## 2.2.133
 
 - Profit First five-step Results (298:2663): no user counts. New sign-ups a month now shows only +40%, owners coming back to the dashboard about +85%, and returning owners who go on to allocation about +57%; the raw counts (46 to 64, 192 to 355, 108 to 170) are gone, and the data line no longer names visitor or sign-up totals. Rates (shares in percent) stay. The hidden previous version in the section still holds the old counts.
