@@ -32,6 +32,7 @@ Things that are placeholders, pending a decision, or waiting for a file. Remove 
 |---|---|
 | Upload the white AltaDX logo, `assets/logos/clients/altadx-white.webp`, as `/wp-content/uploads/2026/12/altadx-logo-white.webp` | The hero shows the text "AltaDX" |
 | Developers to approve the journey map script (`src/partials/sections/journey-map-script.html`), which is new page behaviour (CSS-GUIDE 4.6) | Without it the map still shows, for Fitness only and without paths or details |
+| Switch the global Book a Discovery Call card off for this page (owner, 29 Dec 2026: footer only) | The card shows on the live page; the preview already leaves it out |
 | Confirm with AltaDX that the page can be public, or keep it unlisted | Built, not published |
 | Wording of steps 07 and 08 in "How it comes together", and the three group titles in "What we audit" | Written here from the owner's notes |
 

@@ -743,7 +743,7 @@
 }
 /* =====================================================================
    PART W | CX AUDIT BLUEPRINT PAGE  (no Figma frame yet; built from the
-   homepage, Figma 1231:508, and the What we do tab bar, 1857:781)
+   homepage, Figma 1231:508)
    HTML: src/pages/cx-audit-blueprint.html and
          src/partials/sections/journey-map.html, wrapped in
          <div class="uxt-home uxt-cxaudit">
@@ -751,8 +751,8 @@
    Reuses the homepage styles (Part C): hero, approach columns (Warm Glow),
    services band (Deep Navy) and process steps. This part adds:
      1. The detail page hero (SL-12): title, partner lockup, intro.
-     2. The journey map: sector tabs (the look of the What we do tabs,
-        Part M), legend, board, path lines, drop-off strips, details card.
+     2. The journey map: legend, sector tabs joined to the board,
+        board, path lines, drop-off strips, details card.
      3. What we audit: three white cards with spot illustrations on the
         homepage Warm Glow (Part C, uxt-approach).
      4. Eight numbered steps on the Deep Navy band.
@@ -775,11 +775,11 @@
 }
 
 /* ---------- 1. Hero (detail page: SL-12, title, lockup, intro) ---------- */
-/* Shorter than the homepage hero, so the slate stop sits lower: the white
-   text stays readable and the fade still has room to reach white */
+/* The text ends on slate, then a long fade eases out to pure white, so no
+   edge shows where the next section starts */
 .uxt-cxaudit .uxt-hero {
-    padding: 80px 0 250px;
-    background: linear-gradient(180deg, #0d1315 0%, rgba(10, 27, 51, 0.9) 32%, #5c6d85 66%, #fffdf7 95%, #ffffff 100%);
+    padding: 104px 0 470px;
+    background: linear-gradient(180deg, #0d1315 0%, rgba(10, 27, 51, 0.9) 28%, #5c6d85 56%, rgba(92, 109, 133, 0.76) 64%, rgba(92, 109, 133, 0.48) 73%, rgba(92, 109, 133, 0.24) 82%, rgba(92, 109, 133, 0.08) 91%, rgba(92, 109, 133, 0) 100%), #ffffff;
 }
 
 /* Inner page H1: Aeonik Medium 64 (LLM.md 8.4) */
@@ -831,58 +831,59 @@
 
 /* ---------- 2. Journey map ---------- */
 .uxt-cxaudit .uxt-cxaudit-journey {
-    padding-top: 40px;
+    padding-top: 0;
 }
 
+/* Sector tabs: three equal tabs that form the top edge of the board */
 .uxt-cxaudit .uxt-cxaudit-tabs {
-    display: flex;
-    justify-content: center;
-    gap: 41px;
-    margin-bottom: 48px;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    overflow: hidden;
+    border: 1px solid var(--uxt-color-border);
+    border-radius: 8px 8px 0 0;
 }
 
 .uxt-cxaudit .uxt-cxaudit-tab {
-    position: relative;
+    min-height: 68px;
     margin: 0 !important;
-    padding: 10px 0 !important;
+    padding: 10px 12px !important;
     font-family: var(--uxt-font-aeonik) !important;
-    font-size: 18px !important;
+    font-size: 22px !important;
     font-weight: 500 !important;
-    line-height: 1.4 !important;
+    line-height: 1.3 !important;
     letter-spacing: 0 !important;
     text-transform: none !important;
-    color: #5c6d85 !important;
-    background: none !important;
+    color: var(--uxt-color-navy) !important;
+    background: #ffffff !important;
     border: 0 !important;
     border-radius: 0 !important;
     box-shadow: none !important;
     cursor: pointer;
-    transition: color 0.2s ease;
+    transition: background-color 0.2s ease, color 0.2s ease;
 }
 
-.uxt-cxaudit .uxt-cxaudit-tab:hover,
+.uxt-cxaudit .uxt-cxaudit-tab + .uxt-cxaudit-tab {
+    border-left: 1px solid var(--uxt-color-border) !important;
+}
+
+.uxt-cxaudit .uxt-cxaudit-tab:hover {
+    background: #f2f3f8 !important;
+}
+
 .uxt-cxaudit .uxt-cxaudit-tab.is-active {
-    color: var(--uxt-color-navy) !important;
+    color: #ffffff !important;
+    background: var(--uxt-color-navy) !important;
 }
 
-.uxt-cxaudit .uxt-cxaudit-tab::after {
-    content: '';
-    position: absolute;
-    left: 0;
-    right: 0;
-    bottom: 2px;
-    height: 2px;
-    border-radius: 2px;
-    background: var(--uxt-color-navy);
-    transform: scaleX(0);
-    transition: transform 0.3s ease;
+.uxt-cxaudit .uxt-cxaudit-tab:focus-visible {
+    outline: 2px solid var(--uxt-color-navy);
+    outline-offset: -6px;
 }
 
-.uxt-cxaudit .uxt-cxaudit-tab.is-active::after {
-    transform: scaleX(1);
+.uxt-cxaudit .uxt-cxaudit-tab.is-active:focus-visible {
+    outline-color: #a5ecff;
 }
 
-.uxt-cxaudit .uxt-cxaudit-tab:focus-visible,
 .uxt-cxaudit .uxt-cxaudit-node:focus-visible {
     outline: 2px solid var(--uxt-color-navy);
     outline-offset: 4px;
@@ -901,7 +902,7 @@
     gap: 16px;
 }
 
-/* The key repeats the map: a white box, a peach strip */
+/* The key repeats the map: a white box, a gray strip */
 .uxt-cxaudit .uxt-cxaudit-key {
     display: flex;
     flex: none;
@@ -916,8 +917,8 @@
 }
 
 .uxt-cxaudit .uxt-cxaudit-key.uxt-cxaudit-key-drop {
-    border-color: var(--uxt-color-peach);
-    background: rgba(254, 223, 186, 0.4);
+    border-color: #f2f3f8;
+    background: #f2f3f8;
 }
 
 .uxt-cxaudit .uxt-cxaudit-map {
@@ -929,7 +930,8 @@
     padding: 0 !important;
     list-style: none !important;
     border: 1px solid var(--uxt-color-border);
-    border-radius: 8px;
+    border-top: 0;
+    border-radius: 0 0 8px 8px;
     background: #ffffff;
 }
 
@@ -1070,39 +1072,37 @@
     opacity: 1;
 }
 
-/* Drop-off strip: flat peach over white, so the lines do not show through */
+/* Drop-off strip: one quiet line of text on Mist, under the boxes */
 .uxt-cxaudit .uxt-cxaudit-drop {
     position: relative;
     z-index: 2;
     display: flex;
     align-items: center;
-    gap: 24px;
+    gap: 12px;
     margin-top: 36px;
-    padding: 14px 20px;
-    border: 1px solid var(--uxt-color-peach);
+    padding: 10px 12px;
     border-radius: 8px;
-    background: linear-gradient(rgba(254, 223, 186, 0.4), rgba(254, 223, 186, 0.4)), #ffffff;
+    background: #f2f3f8;
 }
 
 .uxt-cxaudit .uxt-cxaudit-drop-title {
-    display: flex;
     flex: none;
-    align-items: center;
-    gap: 10px;
+    font-size: 15px !important;
     color: var(--uxt-color-navy) !important;
 }
 
 .uxt-cxaudit .uxt-cxaudit-drop-list {
     display: flex;
     flex: 1;
-    gap: 20px;
+    flex-wrap: wrap;
+    gap: 4px 12px;
     margin: 0 !important;
     padding: 0 !important;
 }
 
 .uxt-cxaudit .uxt-cxaudit-drop-list .uxt-p {
-    flex: 1;
-    padding-left: 20px !important;
+    padding-left: 12px !important;
+    font-size: 15px !important;
     line-height: 1.45 !important;
     list-style: none !important;
     text-wrap: pretty;
@@ -1362,10 +1362,28 @@
     }
 }
 
+/* Small desktop only: keep each drop-off on one line */
+@media (min-width: 1025px) and (max-width: 1280px) {
+    .uxt-cxaudit .uxt-cxaudit-drop {
+        gap: 8px;
+        padding: 10px 8px;
+    }
+    .uxt-cxaudit .uxt-cxaudit-drop-title,
+    .uxt-cxaudit .uxt-cxaudit-drop-list .uxt-p {
+        font-size: 14px !important;
+    }
+    .uxt-cxaudit .uxt-cxaudit-drop-list {
+        gap: 4px 8px;
+    }
+    .uxt-cxaudit .uxt-cxaudit-drop-list .uxt-p {
+        padding-left: 8px !important;
+    }
+}
+
 /* ---------- Tablet: no lines, boxes wrap, the card opens in the flow ---------- */
 @media (max-width: 1024px) {
     .uxt-cxaudit .uxt-hero {
-        padding: 72px 0 220px;
+        padding: 80px 0 380px;
     }
     .uxt-cxaudit .uxt-hero .uxt-h1 {
         font-size: 48px !important;
@@ -1459,7 +1477,7 @@
 /* ---------- Mobile ---------- */
 @media (max-width: 767px) {
     .uxt-cxaudit .uxt-hero {
-        padding: 56px 0 180px;
+        padding: 64px 0 320px;
     }
     .uxt-cxaudit .uxt-hero .uxt-h1 {
         font-size: 32px !important;
@@ -1489,12 +1507,9 @@
         border-right: 0;
         border-bottom: 1px solid rgba(172, 181, 194, 0.5);
     }
-    .uxt-cxaudit .uxt-cxaudit-journey {
-        padding-top: 24px;
-    }
-    .uxt-cxaudit .uxt-cxaudit-tabs {
-        gap: 32px;
-        margin-bottom: 32px;
+    .uxt-cxaudit .uxt-cxaudit-tab {
+        min-height: 56px;
+        font-size: 17px !important;
     }
     .uxt-cxaudit .uxt-cxaudit-legend {
         grid-template-columns: 1fr;
@@ -1532,7 +1547,7 @@
         flex-direction: column;
         align-items: flex-start;
         gap: 8px;
-        padding: 14px 16px;
+        padding: 12px 16px;
     }
     .uxt-cxaudit .uxt-cxaudit-drop-list {
         flex-direction: column;
@@ -1577,7 +1592,6 @@
 
 @media (prefers-reduced-motion: reduce) {
     .uxt-cxaudit .uxt-cxaudit-tab,
-    .uxt-cxaudit .uxt-cxaudit-tab::after,
     .uxt-cxaudit .uxt-cxaudit-node,
     .uxt-cxaudit .uxt-cxaudit-wire {
         transition: none;

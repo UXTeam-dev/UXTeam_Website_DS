@@ -21,8 +21,8 @@ body{margin:0}
      UXTEAM: CX AUDIT BLUEPRINT PAGE  (no Figma frame yet; content from
      the AltaDX x UXTeam "Digital CX Audit Blueprint" file)
      Paste into one Salient "Raw HTML" element (page body only).
-     Header, "Book a Discovery Call" and footer come from the global
-     sections, so they are not in this file.
+     Header and footer come from the global sections, so they are not in
+     this file. No Book a Discovery Call card on this page (owner).
      Classes: docs/CLASS-REGISTRY.md. New ones: PART W (part-w-cxaudit.css).
      ============================================================ -->
 <div class="uxt-home uxt-cxaudit">
@@ -61,12 +61,6 @@ body{margin:0}
   <h2 class="uxt-h2">From first ad to referral</h2>
 </div>
 
-      <div class="uxt-cxaudit-tabs" role="group" aria-label="Sector">
-        <button type="button" class="uxt-cxaudit-tab is-active" data-sector="fitness" aria-pressed="true">Fitness</button>
-        <button type="button" class="uxt-cxaudit-tab" data-sector="wellness" aria-pressed="false">Wellness</button>
-        <button type="button" class="uxt-cxaudit-tab" data-sector="beauty" aria-pressed="false">Beauty</button>
-      </div>
-
       <div class="uxt-cxaudit-legend">
         <div class="uxt-cxaudit-legend-item">
           <span class="uxt-cxaudit-key" aria-hidden="true"></span>
@@ -76,14 +70,19 @@ body{margin:0}
           </div>
         </div>
         <div class="uxt-cxaudit-legend-item">
-          <span class="uxt-cxaudit-key uxt-cxaudit-key-drop" aria-hidden="true"><svg width="24" height="24" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M254,136a6,6,0,0,1-6,6H200a6,6,0,0,1,0-12h48A6,6,0,0,1,254,136Zm-57.41,60.14a6,6,0,1,1-9.18,7.72C166.9,179.45,138.69,166,108,166s-58.89,13.45-79.41,37.86a6,6,0,0,1-9.18-7.72C35.14,177.41,55,164.48,77,158.26a66,66,0,1,1,62,0C161,164.48,180.86,177.41,196.59,196.14ZM108,154a54,54,0,1,0-54-54A54.06,54.06,0,0,0,108,154Z"/></svg></span>
+          <span class="uxt-cxaudit-key uxt-cxaudit-key-drop" aria-hidden="true"></span>
           <div>
             <p class="uxt-label">Drop-offs</p>
-            <p class="uxt-p uxt-p-xs">The peach cards show where people are lost between stages. Between two platforms there is usually no tracking, so these gaps are hard to measure. That is why clear user segments and connected data matter most here.</p>
+            <p class="uxt-p uxt-p-xs">The gray strips show where people are lost between stages. Between two platforms there is usually no tracking, so these gaps are hard to measure. That is why clear user segments and connected data matter most here.</p>
           </div>
         </div>
       </div>
 
+      <div class="uxt-cxaudit-tabs" role="group" aria-label="Sector">
+        <button type="button" class="uxt-cxaudit-tab is-active" data-sector="fitness" aria-pressed="true">Fitness</button>
+        <button type="button" class="uxt-cxaudit-tab" data-sector="wellness" aria-pressed="false">Wellness</button>
+        <button type="button" class="uxt-cxaudit-tab" data-sector="beauty" aria-pressed="false">Beauty</button>
+      </div>
       <div class="uxt-cxaudit-map">
         <svg class="uxt-cxaudit-wires" aria-hidden="true" focusable="false"></svg>
         <ol class="uxt-cxaudit-board">
@@ -104,10 +103,10 @@ body{margin:0}
               <button type="button" class="uxt-cxaudit-node" data-node="mktsrc" aria-expanded="false">Booking apps</button>
             </div>
             <div class="uxt-cxaudit-drop">
-              <p class="uxt-label uxt-cxaudit-drop-title"><svg width="24" height="24" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M254,136a6,6,0,0,1-6,6H200a6,6,0,0,1,0-12h48A6,6,0,0,1,254,136Zm-57.41,60.14a6,6,0,1,1-9.18,7.72C166.9,179.45,138.69,166,108,166s-58.89,13.45-79.41,37.86a6,6,0,0,1-9.18-7.72C35.14,177.41,55,164.48,77,158.26a66,66,0,1,1,62,0C161,164.48,180.86,177.41,196.59,196.14ZM108,154a54,54,0,1,0-54-54A54.06,54.06,0,0,0,108,154Z"/></svg>Drop-off</p>
+              <p class="uxt-label uxt-cxaudit-drop-title">Drop-off</p>
               <ul class="uxt-cxaudit-drop-list" data-stage-drop>
                 <li class="uxt-p uxt-p-xs">Clicked an ad or email, but the page never loaded</li>
-                <li class="uxt-p uxt-p-xs">Viewed the Maps listing or booking app profile, but took no action</li>
+                <li class="uxt-p uxt-p-xs">Viewed a Maps or booking app profile, but took no action</li>
               </ul>
             </div>
           </div>
@@ -127,7 +126,7 @@ body{margin:0}
               <button type="button" class="uxt-cxaudit-node" data-node="mkt" aria-expanded="false">Marketplace page</button>
             </div>
             <div class="uxt-cxaudit-drop">
-              <p class="uxt-label uxt-cxaudit-drop-title"><svg width="24" height="24" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M254,136a6,6,0,0,1-6,6H200a6,6,0,0,1,0-12h48A6,6,0,0,1,254,136Zm-57.41,60.14a6,6,0,1,1-9.18,7.72C166.9,179.45,138.69,166,108,166s-58.89,13.45-79.41,37.86a6,6,0,0,1-9.18-7.72C35.14,177.41,55,164.48,77,158.26a66,66,0,1,1,62,0C161,164.48,180.86,177.41,196.59,196.14ZM108,154a54,54,0,1,0-54-54A54.06,54.06,0,0,0,108,154Z"/></svg>Drop-off</p>
+              <p class="uxt-label uxt-cxaudit-drop-title">Drop-off</p>
               <ul class="uxt-cxaudit-drop-list" data-stage-drop>
                 <li class="uxt-p uxt-p-xs">Left the landing page or website without exploring</li>
                 <li class="uxt-p uxt-p-xs">Saw the app store page, but never installed</li>
@@ -149,7 +148,7 @@ body{margin:0}
               <button type="button" class="uxt-cxaudit-node" data-node="cls" aria-expanded="false">Classes &amp; locations</button>
             </div>
             <div class="uxt-cxaudit-drop">
-              <p class="uxt-label uxt-cxaudit-drop-title"><svg width="24" height="24" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M254,136a6,6,0,0,1-6,6H200a6,6,0,0,1,0-12h48A6,6,0,0,1,254,136Zm-57.41,60.14a6,6,0,1,1-9.18,7.72C166.9,179.45,138.69,166,108,166s-58.89,13.45-79.41,37.86a6,6,0,0,1-9.18-7.72C35.14,177.41,55,164.48,77,158.26a66,66,0,1,1,62,0C161,164.48,180.86,177.41,196.59,196.14ZM108,154a54,54,0,1,0-54-54A54.06,54.06,0,0,0,108,154Z"/></svg>Drop-off</p>
+              <p class="uxt-label uxt-cxaudit-drop-title">Drop-off</p>
               <ul class="uxt-cxaudit-drop-list" data-stage-drop>
                 <li class="uxt-p uxt-p-xs">Browsed plans, classes, reviews or chat, but took no step</li>
               </ul>
@@ -169,7 +168,7 @@ body{margin:0}
               <button type="button" class="uxt-cxaudit-node" data-node="enq" aria-expanded="false">Inquire</button>
             </div>
             <div class="uxt-cxaudit-drop">
-              <p class="uxt-label uxt-cxaudit-drop-title"><svg width="24" height="24" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M254,136a6,6,0,0,1-6,6H200a6,6,0,0,1,0-12h48A6,6,0,0,1,254,136Zm-57.41,60.14a6,6,0,1,1-9.18,7.72C166.9,179.45,138.69,166,108,166s-58.89,13.45-79.41,37.86a6,6,0,0,1-9.18-7.72C35.14,177.41,55,164.48,77,158.26a66,66,0,1,1,62,0C161,164.48,180.86,177.41,196.59,196.14ZM108,154a54,54,0,1,0-54-54A54.06,54.06,0,0,0,108,154Z"/></svg>Drop-off</p>
+              <p class="uxt-label uxt-cxaudit-drop-title">Drop-off</p>
               <ul class="uxt-cxaudit-drop-list" data-stage-drop>
                 <li class="uxt-p uxt-p-xs">Picked join, trial, offer or inquiry, but left before checkout</li>
               </ul>
@@ -190,7 +189,7 @@ body{margin:0}
               <button type="button" class="uxt-cxaudit-node" data-node="f3" aria-expanded="false">Confirmed</button>
             </div>
             <div class="uxt-cxaudit-drop">
-              <p class="uxt-label uxt-cxaudit-drop-title"><svg width="24" height="24" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M254,136a6,6,0,0,1-6,6H200a6,6,0,0,1,0-12h48A6,6,0,0,1,254,136Zm-57.41,60.14a6,6,0,1,1-9.18,7.72C166.9,179.45,138.69,166,108,166s-58.89,13.45-79.41,37.86a6,6,0,0,1-9.18-7.72C35.14,177.41,55,164.48,77,158.26a66,66,0,1,1,62,0C161,164.48,180.86,177.41,196.59,196.14ZM108,154a54,54,0,1,0-54-54A54.06,54.06,0,0,0,108,154Z"/></svg>Drop-off</p>
+              <p class="uxt-label uxt-cxaudit-drop-title">Drop-off</p>
               <ul class="uxt-cxaudit-drop-list" data-stage-drop>
                 <li class="uxt-p uxt-p-xs">Left at details or payment</li>
                 <li class="uxt-p uxt-p-xs">Confirmed, but never showed up</li>
@@ -212,7 +211,7 @@ body{margin:0}
               <button type="button" class="uxt-cxaudit-node" data-node="appd" aria-expanded="false">App download</button>
             </div>
             <div class="uxt-cxaudit-drop">
-              <p class="uxt-label uxt-cxaudit-drop-title"><svg width="24" height="24" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M254,136a6,6,0,0,1-6,6H200a6,6,0,0,1,0-12h48A6,6,0,0,1,254,136Zm-57.41,60.14a6,6,0,1,1-9.18,7.72C166.9,179.45,138.69,166,108,166s-58.89,13.45-79.41,37.86a6,6,0,0,1-9.18-7.72C35.14,177.41,55,164.48,77,158.26a66,66,0,1,1,62,0C161,164.48,180.86,177.41,196.59,196.14ZM108,154a54,54,0,1,0-54-54A54.06,54.06,0,0,0,108,154Z"/></svg>Drop-off</p>
+              <p class="uxt-label uxt-cxaudit-drop-title">Drop-off</p>
               <ul class="uxt-cxaudit-drop-list" data-stage-drop>
                 <li class="uxt-p uxt-p-xs">Ignored the welcome email or never installed the app</li>
                 <li class="uxt-p uxt-p-xs">Trial ended, never joined</li>
@@ -233,7 +232,7 @@ body{margin:0}
               <button type="button" class="uxt-cxaudit-node" data-node="portal" aria-expanded="false">Member portal</button>
             </div>
             <div class="uxt-cxaudit-drop">
-              <p class="uxt-label uxt-cxaudit-drop-title"><svg width="24" height="24" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M254,136a6,6,0,0,1-6,6H200a6,6,0,0,1,0-12h48A6,6,0,0,1,254,136Zm-57.41,60.14a6,6,0,1,1-9.18,7.72C166.9,179.45,138.69,166,108,166s-58.89,13.45-79.41,37.86a6,6,0,0,1-9.18-7.72C35.14,177.41,55,164.48,77,158.26a66,66,0,1,1,62,0C161,164.48,180.86,177.41,196.59,196.14ZM108,154a54,54,0,1,0-54-54A54.06,54.06,0,0,0,108,154Z"/></svg>Drop-off</p>
+              <p class="uxt-label uxt-cxaudit-drop-title">Drop-off</p>
               <ul class="uxt-cxaudit-drop-list" data-stage-drop>
                 <li class="uxt-p uxt-p-xs">Stopped visiting or using the app</li>
                 <li class="uxt-p uxt-p-xs">Ignored reminders and offers</li>
@@ -253,7 +252,7 @@ body{margin:0}
               <button type="button" class="uxt-cxaudit-node" data-node="renew" aria-expanded="false">Renews · upgrades</button>
             </div>
             <div class="uxt-cxaudit-drop">
-              <p class="uxt-label uxt-cxaudit-drop-title"><svg width="24" height="24" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M254,136a6,6,0,0,1-6,6H200a6,6,0,0,1,0-12h48A6,6,0,0,1,254,136Zm-57.41,60.14a6,6,0,1,1-9.18,7.72C166.9,179.45,138.69,166,108,166s-58.89,13.45-79.41,37.86a6,6,0,0,1-9.18-7.72C35.14,177.41,55,164.48,77,158.26a66,66,0,1,1,62,0C161,164.48,180.86,177.41,196.59,196.14ZM108,154a54,54,0,1,0-54-54A54.06,54.06,0,0,0,108,154Z"/></svg>Drop-off</p>
+              <p class="uxt-label uxt-cxaudit-drop-title">Drop-off</p>
               <ul class="uxt-cxaudit-drop-list" data-stage-drop>
                 <li class="uxt-p uxt-p-xs">Payment failed and was never updated</li>
                 <li class="uxt-p uxt-p-xs">Froze or cancelled, never came back</li>
@@ -274,7 +273,7 @@ body{margin:0}
               <button type="button" class="uxt-cxaudit-node" data-node="share" aria-expanded="false">Shares on social</button>
             </div>
             <div class="uxt-cxaudit-drop">
-              <p class="uxt-label uxt-cxaudit-drop-title"><svg width="24" height="24" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M254,136a6,6,0,0,1-6,6H200a6,6,0,0,1,0-12h48A6,6,0,0,1,254,136Zm-57.41,60.14a6,6,0,1,1-9.18,7.72C166.9,179.45,138.69,166,108,166s-58.89,13.45-79.41,37.86a6,6,0,0,1-9.18-7.72C35.14,177.41,55,164.48,77,158.26a66,66,0,1,1,62,0C161,164.48,180.86,177.41,196.59,196.14ZM108,154a54,54,0,1,0-54-54A54.06,54.06,0,0,0,108,154Z"/></svg>Drop-off</p>
+              <p class="uxt-label uxt-cxaudit-drop-title">Drop-off</p>
               <ul class="uxt-cxaudit-drop-list" data-stage-drop>
                 <li class="uxt-p uxt-p-xs">Ignored the win-back</li>
                 <li class="uxt-p uxt-p-xs">Never left a review or referred anyone</li>
@@ -448,7 +447,9 @@ body{margin:0}
     </div>
   </div>
 
-  <!-- Book a Discovery Call and the footer come from the footer global section. -->
+  <!-- preview: footer only -->
+  <!-- This page ends with the footer only: switch the Book a Discovery Call card off
+       for this page in WordPress, as on the Insights pages (LLM.md 15.5). -->
 
   <script>
 (function () {
@@ -457,7 +458,7 @@ body{margin:0}
   if (!map) return;
 
   var STAGES = [
-    { title: 'Comes from', drop: ['Clicked an ad or email, but the page never loaded','Viewed the Maps listing or booking app profile, but took no action'], nodes: {
+    { title: 'Comes from', drop: ['Clicked an ad or email, but the page never loaded','Viewed a Maps or booking app profile, but took no action'], nodes: {
       meta: {l:'Meta ads',a:['Brand and messaging in the ads','Ad-to-page message match','Which segments it reaches','Competitive analysis'],t:['Clicks and CTR by age, location and placement','Click to page-load drop-off by segment'],s:'Meta Ads Manager',to:['lp','web','prof','store']},
       oads: {l:'Other ads',a:['Brand and messaging in video and display ads','Ad-to-page message match','Competitive analysis'],t:['Views and clicks by segment','Click to page-load drop-off by segment'],s:'TikTok, YouTube, Microsoft, Pinterest',to:['lp','web','prof','store']},
       gads: {l:'Google ads',a:['Ad copy, brand and positioning','Ad-to-page message match','Competitive analysis'],t:['Clicks and CTR by search term and location','Click to page-load drop-off by search term'],s:'Google Ads',to:['lp','web','list','store']},
@@ -781,147 +782,6 @@ body{margin:0}
 </script>
 
 </div>
-
-<!-- ============================================================
-     UXTEAM FOOTER GLOBAL SECTION
-     Paste this whole file into one Salient "Raw HTML" element in
-     your footer global section. It holds two parts:
-       1. Book a Discovery Call (shows above the footer on every page)
-       2. Main footer
-     CSS: uxteam-site.css, PART E (Book a call) and PART D (footer).
-     The form sends through uxteam-discovery-form.php.
-     ============================================================ -->
-
-<!-- ================= 1. BOOK A DISCOVERY CALL ================= -->
-<section class="uxt-full uxt-section uxt-cta" id="book-call">
-  <div class="uxt-container">
-    <div class="uxt-cta-box">
-
-      <!-- TOP: heading -->
-      <div class="cta-top">
-        <div class="uxt-heading uxt-cta-heading">
-          <p class="uxt-subheading underline-white">Book a discovery call</p>
-          <h2 class="uxt-h2">Skip the layers, talk to the founder.</h2>
-        </div>
-      </div>
-
-      <!-- BOTTOM: left photo, right facts and form -->
-      <div class="cta-bottom">
-
-        <!-- Left: large founder photo (desktop only), bottom aligned -->
-        <div class="cta-bottom-left">
-          <img class="uxt-cta-founder" src="https://new.ux.team/wp-content/uploads/2026/10/chintan_bhatt_founder_uxteam-web.webp" alt="Chintan Bhatt, Founder of UXTeam" loading="lazy">
-        </div>
-
-        <!-- Right: founder name, facts and form -->
-        <div class="cta-bottom-right uxt-cta-body">
-
-          <!-- Founder name and facts -->
-          <div class="uxt-cta-info">
-            <!-- Small founder photo, tablet and mobile only -->
-            <div class="uxt-cta-photo"><img src="https://new.ux.team/wp-content/uploads/2026/10/chintan_bhatt_founder_uxteam-web.webp" alt="" aria-hidden="true" loading="lazy"></div>
-            <div class="uxt-cta-person">
-              <p class="uxt-cta-name">Chintan Bhatt</p>
-              <span class="uxt-cta-role">Founder, UXTeam</span>
-            </div>
-              <p class="uxt-cta-description">
-                Tell us about your product, your website, or the experience you want to improve, and we'll recommend the right place to start.
-              </p>
-          </div>
-
-          <!-- Form, then success message after sending -->
-          <div class="uxt-cta-form-wrap">
-            <form class="uxt-cta-form" id="uxt-discovery-form" novalidate="">
-              <label><span class="uxt-label">Full name</span><input type="text" name="full_name" placeholder="John Anderson" autocomplete="name" maxlength="100"></label>
-              <label><span class="uxt-label">Work email*</span><input type="email" name="work_email" placeholder="johna@agencywebsite.com" autocomplete="email" maxlength="150" required=""></label>
-              <label><span class="uxt-label">Company website</span><input type="text" name="company_website" placeholder="www.agencywebsite.com" autocomplete="url" maxlength="200"></label>
-              <!-- Spam trap, keep it hidden -->
-              <input type="text" name="uxt_hp" class="uxt-cta-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-              <p class="uxt-cta-error" role="alert" aria-live="polite"></p>
-              <button type="submit" class="uxt-button uxt-button-primary">
-                <span class="uxt-button-label">Book a Discovery Call</span>
-                <span class="uxt-button-circle">
-                  <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
-                  <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
-                </span>
-              </button>
-            </form>
-
-            <div class="uxt-cta-success" hidden="">
-              <svg class="uxt-cta-success-icon" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="24" fill="#0d1315"></circle><path d="M15 24.5l6 6 12-13" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"></path></svg>
-              <p class="uxt-label">Your request has been submitted.<br>We’ll get back to you shortly.</p>
-              <!-- Shown while we move to Calendly; also works as a direct link -->
-              <a class="uxt-cta-cal-link" href="https://calendly.com/chintanuxteam">Taking you to Calendly to pick a time</a>
-              <button type="button" class="uxt-button uxt-button-primary uxt-cta-again">
-                <span class="uxt-button-label">Book Another Discovery Call</span>
-                <span class="uxt-button-circle">
-                  <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
-                  <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
-                </span>
-              </button>
-            </div>
-          </div>
-
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<script>
-/* Discovery call form: sends to WordPress, shows the success message
-   for 2 seconds, then goes to Calendly in the same tab */
-(function () {
-  var CALENDLY_URL = 'https://calendly.com/chintanuxteam';
-  var REDIRECT_DELAY = 2000; /* 2 seconds on the success message */
-  var form = document.getElementById('uxt-discovery-form');
-  if (!form) return;
-  var wrap = form.parentNode;
-  var success = wrap.querySelector('.uxt-cta-success');
-  var error = form.querySelector('.uxt-cta-error');
-  var button = form.querySelector('button[type="submit"]');
-  var label = button.querySelector('.uxt-button-label');
-  var email = form.elements.work_email;
-
-  form.addEventListener('submit', function (e) {
-    e.preventDefault();
-    error.textContent = '';
-    email.classList.remove('is-invalid');
-    var value = email.value.trim();
-    if (!value || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value)) {
-      email.classList.add('is-invalid');
-      error.textContent = 'Please enter a valid work email.';
-      email.focus();
-      return;
-    }
-    var data = new FormData(form);
-    data.append('action', 'uxt_discovery_call');
-    button.disabled = true;
-    label.textContent = 'Sending...';
-    fetch('/wp-admin/admin-ajax.php', { method: 'POST', body: data, credentials: 'same-origin' })
-      .then(function (r) { return r.json(); })
-      .then(function (res) {
-        if (res && res.success) {
-          form.reset();
-          form.hidden = true;
-          success.hidden = false;
-          /* Show the message first, then go to Calendly in this tab */
-          setTimeout(function () { window.location.href = CALENDLY_URL; }, REDIRECT_DELAY);
-        } else {
-          error.textContent = (res && res.data && res.data.message) || 'Something went wrong. Please try again.';
-        }
-      })
-      .catch(function () { error.textContent = 'Something went wrong. Please try again.'; })
-      .then(function () { button.disabled = false; label.textContent = 'Book a Discovery Call'; });
-  });
-
-  wrap.querySelector('.uxt-cta-again').addEventListener('click', function () {
-    success.hidden = true;
-    form.hidden = false;
-    form.elements.full_name.focus();
-  });
-})();
-</script>
 
 <!-- ================= 2. MAIN FOOTER ================= -->
 <footer class="uxt-full uxt-main-footer">

@@ -2,6 +2,15 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.3 · 29 Dec 2026
+
+CX audit blueprint, changes asked for by the owner.
+- Hero is taller, with a longer eased fade to pure white, so no edge shows before the journey map.
+- Drop-offs: no icon, no peach; one quiet line of text on Mist. One phrase shortened to fit ("Viewed a Maps or booking app profile, but took no action").
+- Sector tabs moved from under the title to the top edge of the map, full width, navy when active.
+- The page ends with the footer only. `<!-- preview: footer only -->` leaves the booking card out of the preview (`scripts/build.mjs`); on the live site the card has to be switched off for this page in WordPress.
+- **Handover:** updated PART W in `dist/css/uxteam-site-additions.css`.
+
 ## 2.2.2 · 29 Dec 2026
 
 Rule change by the owner: the hero of a detail page (opened from a listing page) may have no eyebrow above its H1. Such a page carries `<!-- check: detail page hero -->`, and `npm run check` then skips the H1 only; every H2 still needs an eyebrow. Updated in LLM.md 8.4, AGENTS.md, docs/CSS-GUIDE.md, both skills and `scripts/check.mjs`. The CX audit blueprint page uses it, so its known error is gone. No CSS change.

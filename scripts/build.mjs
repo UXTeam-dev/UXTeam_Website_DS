@@ -113,6 +113,16 @@ document.querySelectorAll('.uxt-faq-question').forEach(function (b) {
 });
 </script>`;
 
+// A page that ends with the footer only (LLM.md 15.5) says so with
+// <!-- preview: footer only -->. The preview then leaves out the booking card;
+// on the live site it is switched off for that page in WordPress.
+const FOOTER_ONLY = /<!--\s*preview: footer only\s*-->/;
+const withoutBookingCard = (footer) => {
+  const i = footer.search(/<!-- =+ 2\. MAIN FOOTER/);
+  if (i < 0) throw new Error('footer-global.html: "2. MAIN FOOTER" comment not found');
+  return footer.slice(i);
+};
+
 function previewDoc(title, body, footer) {
   return `<!DOCTYPE html>
 <html lang="en">
@@ -151,7 +161,7 @@ export function build({ quiet = false } = {}) {
     const body = expand(readFileSync(join(SRC, 'pages', f), 'utf8'), f).trim() + '\n';
     writeFileSync(join(DIST, 'wordpress', f), body);
     const title = basename(f, '.html').replace(/-/g, ' ').replace(/^./, (c) => c.toUpperCase());
-    writeFileSync(join(DIST, 'preview', f), previewDoc(title, body, footer));
+    writeFileSync(join(DIST, 'preview', f), previewDoc(title, body, FOOTER_ONLY.test(body) ? withoutBookingCard(footer) : footer));
   }
 
   // starters build too, so a broken include in a starter is caught early
