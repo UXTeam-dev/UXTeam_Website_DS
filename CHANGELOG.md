@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.132
+
+- Profit First five-step Results (298:2663): every increase chip now shows the percentage increase, worked out from each before and after pair. Funnel: went past sign-up +64% (41.8% to 68.5%), first income split +442% (7.7% to 41.7%). Tiles: visitors who engage +14%, page views beyond the homepage about +80%, new sign-ups a month +40% (91 to 127 sign-ups), mobile bank connection +542%, owners coming back to the dashboard about +85%, returning owners who go on to planning +75%, returning owners who go on to allocation about +57%. Setup time, which went down, stays "71% shorter".
+
 ## 2.2.131
 
 - Profit First five-step Results (298:2663): every increase is highlighted with an Aqua chip. Funnel: went past sign-up +27 pts, first income split +34 pts. Tiles: visitors who engage +5 pts, page views beyond the homepage +12 pts, new sign-ups a month +40%, setup time 71% shorter, mobile bank connection +13 pts, returning owners who go on to planning +20 pts (all as stated in the report), owners coming back to the dashboard about +85% and returning owners who go on to allocation about +57% (worked out from the report's counts, 192 to 355 and 108 to 170).
