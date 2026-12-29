@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.135
+
+- Profit First Results, UXTeam's copy (667:502): updated from the KPI table in the App Audit file (Ra92HQLk0kRI9uaTnEW871, node 425:3, pulled 30 Dec 2026; the client file was only read), positives and the most important only, no user counts. Funnel (web app): went past the register page 41.6% to 67.8% (+63%), ran a first allocation 7.9% to 44.3% (+461%); the bank step row is gone because the table has no web figure for it. Tiles in UXTeam's card design: website visitors +42%, page views beyond the homepage +124% (11.9% to 26.6%), mobile installs that start setup +79% (27.1% to 48.4%), setup time 71% faster (21 to 6 min), new mobile accounts that connect a bank +954% (2.4% to 25.3%), allocation to planning +112% (26.9% to 57.1%), planning to profit distribution +151% (24.1% to 60.5%), weekly active people on mobile +36%. The note on the lower share is removed; the data line gives both periods, the mobile comparison (old app 9 Sep to 15 Nov against the new app 16 Nov to 28 Dec) and the sources.
+
 ## 2.2.134
 
 - Profit First Results, UXTeam's copy (667:502): every tile now follows UXTeam's card design (667:693): label, the increase as the big number, then a grey before chip, an arrow and an aqua after chip. Mobile bank connection +542% (2.4% to 15.4%), planning +75% (26.9% to 47.1%), setup time 71% faster (21 min to 6 min); the two tiles built on rounded counts (+85%, +57%) carry one grey "Approximate" chip instead; new sign-ups keeps +40% alone. Labels, numbers and chips line up across each row.
