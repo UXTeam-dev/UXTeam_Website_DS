@@ -167,6 +167,7 @@
 .uxt-audit .uxt-audit-app {
     position: relative;
     display: grid;
+    align-self: start;
     grid-template-columns: 172px minmax(0, 1fr);
     border-radius: 12px;
     background: #ffffff;
@@ -213,7 +214,7 @@
 }
 
 .uxt-audit .uxt-audit-app-side {
-    padding: 20px 12px;
+    padding: 184px 12px 20px;
     background: #f2f3f8;
 }
 
@@ -475,7 +476,7 @@
 
 .uxt-audit .uxt-audit-note.is-0 {
     position: absolute;
-    bottom: -44px;
+    top: 58px;
     left: 0;
     z-index: 1;
     width: 226px;
@@ -499,7 +500,7 @@
 }
 
 .uxt-audit .uxt-audit-hero .uxt-logos {
-    margin-top: 96px;
+    margin-top: 72px;
 }
 
 /* ---------- 2. The situation ---------- */
@@ -3891,6 +3892,10 @@
         padding: 14px;
     }
 
+    .uxt-audit .uxt-audit-app-side {
+        padding-top: 206px;
+    }
+
     .uxt-audit .uxt-audit-note.is-0 .uxt-audit-note-title {
         font-size: 20px;
     }
@@ -4194,9 +4199,17 @@
         display: contents;
     }
 
+    .uxt-audit .uxt-audit-app-side {
+        padding-top: 20px;
+    }
+
+    .uxt-audit .uxt-audit-app {
+        align-self: stretch;
+    }
+
     .uxt-audit .uxt-audit-note.is-0 {
         position: relative;
-        bottom: auto;
+        top: auto;
         width: auto;
         padding: 14px 18px 16px;
     }
