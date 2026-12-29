@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.1.26 · 29 Dec 2026
+
+- UX Audit page: the Let's talk block from the B2B SaaS page is back above the footer, and the page's buttons scroll to it again. `site-footer-simple.html` and its build option are removed.
+
 ## 2.1.25 · 29 Dec 2026
 
 UX Audit page after the ninth review.

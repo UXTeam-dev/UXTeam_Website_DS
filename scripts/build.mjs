@@ -117,11 +117,6 @@ document.querySelectorAll('.uxt-faq-question').forEach(function (b) {
  * header and footer (src/global/site-*-new.html) in place of the stand-ins, and no note. */
 const NEW_SHELL = /^<!--(?:(?!-->)[\s\S])*Preview: new header and footer/;
 
-/* "no Let's talk" in the same comment: the footer without the booking cards. The header button then
- * opens the booking page, because #book-call is not on the page. */
-const NO_TALK = /^<!--(?:(?!-->)[\s\S])*no Let's talk/;
-const CALL_PAGE = 'https://new.ux.team/book-a-discovery-call/';
-
 function previewDoc(title, body, footer, header = '') {
   return `<!DOCTYPE html>
 <html lang="en">
@@ -162,9 +157,7 @@ export function build({ quiet = false } = {}) {
     writeFileSync(join(DIST, 'wordpress', f), body);
     const title = basename(f, '.html').replace(/-/g, ' ').replace(/^./, (c) => c.toUpperCase());
     writeFileSync(join(DIST, 'preview', f), NEW_SHELL.test(body)
-      ? NO_TALK.test(body)
-        ? previewDoc(title, body, shell('site-footer-simple.html'), shell('site-header-new.html').replaceAll('#book-call', CALL_PAGE))
-        : previewDoc(title, body, shell('site-footer-new.html'), shell('site-header-new.html'))
+      ? previewDoc(title, body, shell('site-footer-new.html'), shell('site-header-new.html'))
       : previewDoc(title, body, footer));
   }
 

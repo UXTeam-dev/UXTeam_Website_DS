@@ -744,8 +744,7 @@
 /* =====================================================================
    PART X | NEW SITE HEADER AND FOOTER  (Figma "Industry - B2B SaaS":
             Navigation 4156:4311, Footer 4156:5426)
-   HTML: src/global/site-header-new.html, src/global/site-footer-new.html,
-         src/global/site-footer-simple.html (no Let's talk)
+   HTML: src/global/site-header-new.html, src/global/site-footer-new.html
    Scope: .uxt-site
    The footer keeps its live content and styles (PART D). This part puts it
    on one gradient with the Let's talk cards.
@@ -1128,12 +1127,6 @@
     outline: none;
 }
 
-/* The footer without Let's talk: the gradient gets its own room above it */
-.uxt-site-end-simple {
-    padding-top: 200px;
-    background: linear-gradient(180deg, #ffffff 0%, #5c6d85 24%, rgba(10, 27, 51, 0.9) 48%, #0d1315 100%), #ffffff;
-}
-
 /* ---------- Footer on the shared gradient ---------- */
 .uxt-site-end .uxt-main-footer {
     padding-top: 97px;
@@ -1269,10 +1262,6 @@
 
     .uxt-site-talk {
         padding-top: 60px;
-    }
-
-    .uxt-site-end-simple {
-        padding-top: 120px;
     }
 
     .uxt-site-talk-heading {

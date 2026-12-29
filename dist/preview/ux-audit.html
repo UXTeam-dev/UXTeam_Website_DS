@@ -48,7 +48,7 @@ body{margin:0}
     </nav>
 
     <div class="uxt-site-header-actions">
-      <a href="https://new.ux.team/book-a-discovery-call/" class="uxt-button uxt-button-glass">
+      <a href="#book-call" class="uxt-button uxt-button-glass">
   <span class="uxt-button-label">Let's Talk</span>
   <span class="uxt-button-circle">
     <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -115,10 +115,9 @@ body{margin:0}
 <!-- ============================================================
      UXTEAM: UX AUDIT PAGE  (coded directly, no Figma frame yet)
      Paste into one Salient "Raw HTML" element (page body only).
-     Preview: new header and footer, no Let's talk block
-     (src/global/site-header-new.html and site-footer-simple.html, PART X).
-     They are not in this file. There is no id="book-call" on this page, so
-     its buttons go to the Book a Discovery Call page.
+     Preview: new header and footer, as on the B2B SaaS page
+     (src/global/site-header-new.html and site-footer-new.html, PART X).
+     They are not in this file; id="book-call" is in the footer part.
      CSS: uxteam-site.css (PART B, C, H) + PART AD
      (src/css/parts/part-ad-audit.css). Motion and tabs are CSS. The last
      block is a small script that counts the result numbers up.
@@ -135,7 +134,7 @@ body{margin:0}
         <p class="uxt-subheading underline-sky-blue uxt-white">UX audit</p>
         <h1 class="uxt-h1 uxt-white">Find what's costing you users before you redesign</h1>
         <p class="uxt-p uxt-white uxt-audit-hero-intro">We walk your product or website the way your buyers do, check it against your data, and show you what to fix first.</p>
-        <a href="https://new.ux.team/book-a-discovery-call/" class="uxt-button uxt-button-primary uxt-button-dark">
+        <a href="#book-call" class="uxt-button uxt-button-primary uxt-button-dark">
   <span class="uxt-button-label">Start with an Audit</span>
   <span class="uxt-button-circle">
     <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -315,7 +314,7 @@ body{margin:0}
       <p class="uxt-audit-tally"><span>of 6</span></p>
       <p class="uxt-audit-dots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></p>
       <div class="uxt-audit-verdict-text" aria-live="polite"><p class="uxt-audit-when-0"><b>Start with the first one</b>Each tick is a place worth checking.</p><p class="uxt-audit-when-1"><b>One is worth a conversation</b>It may be a quick fix. We'll tell you if it&nbsp;is.</p><p class="uxt-audit-when-2"><b>Two or more is a pattern</b>Find the cause before you pay for a&nbsp;redesign.</p></div>
-      <a href="https://new.ux.team/book-a-discovery-call/" class="uxt-button uxt-button-primary uxt-button-dark">
+      <a href="#book-call" class="uxt-button uxt-button-primary uxt-button-dark">
   <span class="uxt-button-label">Start with an Audit</span>
   <span class="uxt-button-circle">
     <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -391,7 +390,7 @@ body{margin:0}
     </ol>
     <div class="uxt-audit-close">
       <div><h3 class="uxt-h3 uxt-white">Know the cost before you pay for the&nbsp;fix</h3><p class="uxt-p uxt-p-sm uxt-white">Each problem comes with its cause, its impact, and a clear next&nbsp;step.</p></div>
-      <a href="https://new.ux.team/book-a-discovery-call/" class="uxt-button uxt-button-primary uxt-button-dark">
+      <a href="#book-call" class="uxt-button uxt-button-primary uxt-button-dark">
   <span class="uxt-button-label">Start with an Audit</span>
   <span class="uxt-button-circle">
     <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -872,7 +871,7 @@ body{margin:0}
         </ul>
         <div class="uxt-audit-ready uxt-audit-ready-light">
           <div><h3 class="uxt-h3-sm">Not sure an audit is the right start?</h3><p class="uxt-p uxt-p-xs">Tell us what's going on. If you need something else, we'll say so.</p></div>
-          <a href="https://new.ux.team/book-a-discovery-call/" class="uxt-button uxt-button-primary">
+          <a href="#book-call" class="uxt-button uxt-button-primary">
   <span class="uxt-button-label">Book a Discovery Call</span>
   <span class="uxt-button-circle">
     <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -997,16 +996,76 @@ body{margin:0}
 </div>
 
 <!-- ============================================================
-     UXTEAM NEW FOOTER WITHOUT THE LET'S TALK BLOCK
-     The same gradient and footer as site-footer-new.html, for pages that
-     end without the booking cards (UX Audit). Keep the footer content in
-     step with that file. Styles: PART X. Show one footer only.
-     There is no id="book-call" here: the page's buttons, and Let's Talk in
-     the header, must link to https://new.ux.team/book-a-discovery-call/
+     UXTEAM NEW FOOTER  (Figma "Industry - B2B SaaS", Footer 4156:5426)
+     Two parts on one gradient: Let's talk (id="book-call") and the footer.
+     The footer content is the live one (PART D). New styles: PART X.
+     It replaces footer-global.html on pages that use it. Never show both.
+     The form uses the Contact page's handler (action uxt_contact_message).
+     Images to upload to /wp-content/uploads/2026/12/: the two files in
+     assets/images/site-footer/, same names.
      ============================================================ -->
-<div class="uxt-full uxt-site-end uxt-site-end-simple">
+<div class="uxt-full uxt-site-end">
 
-  <!-- ================= MAIN FOOTER (same content as the live footer) ================= -->
+  <!-- ================= 1. LET'S TALK ================= -->
+  <section class="uxt-full uxt-site-talk" id="book-call">
+    <div class="uxt-container">
+      <div class="uxt-heading uxt-site-talk-heading">
+        <p class="uxt-subheading underline-sky-blue">Let's talk</p>
+        <h2 class="uxt-h2">Let's make your product easier to&nbsp;adopt</h2>
+      </div>
+
+      <div class="uxt-site-talk-cards">
+        <!-- Left: call with the founder -->
+        <div class="uxt-site-talk-founder">
+          <div class="uxt-site-talk-copy">
+            <h3 class="uxt-h3 uxt-white uxt-site-talk-title">Talk to the founder<br> about your product</h3>
+            <p class="uxt-p uxt-white">NDA from the first call. No sales team.</p>
+            <a href="https://new.ux.team/book-a-discovery-call/" class="uxt-button uxt-button-primary uxt-button-dark">
+  <span class="uxt-button-label">Book a Discovery Call</span>
+  <span class="uxt-button-circle">
+    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </span>
+</a>
+          </div>
+          <div class="uxt-site-talk-person">
+            <p class="uxt-accent uxt-white uxt-site-talk-name">Chintan Bhatt</p>
+            <p class="uxt-p uxt-p-xs uxt-white">Founder, UXTeam</p>
+          </div>
+          <img class="uxt-site-talk-photo" src="https://new.ux.team/wp-content/uploads/2026/12/site-footer-chintan-bhatt.webp" alt="Chintan Bhatt, Founder of UXTeam" width="853" height="851" loading="lazy">
+        </div>
+
+        <!-- Right: message form, then the thank you message -->
+        <div class="uxt-site-talk-write">
+          <h3 class="uxt-h3 uxt-site-talk-title">Prefer to write?</h3>
+          <p class="uxt-p uxt-p-sm">Tell us where your users get stuck, and we'll recommend the right place to&nbsp;start.</p>
+          <form class="uxt-site-talk-form" id="uxt-site-talk-form" novalidate aria-label="Write to us">
+            <div class="uxt-site-talk-row">
+              <label class="uxt-site-talk-field"><span class="uxt-label">Name*</span><input type="text" name="full_name" placeholder="Full name" autocomplete="name" maxlength="100" required></label>
+              <label class="uxt-site-talk-field"><span class="uxt-label">Work email*</span><input type="email" name="work_email" placeholder="name@company.com" autocomplete="email" maxlength="150" required></label>
+            </div>
+            <label class="uxt-site-talk-field"><span class="uxt-label">What's the project?*</span><textarea name="message" rows="4" placeholder="A few lines on your product, website or project" maxlength="2000" required></textarea></label>
+            <!-- Spam trap, keep it hidden -->
+            <input type="text" name="uxt_hp" class="uxt-site-talk-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <p class="uxt-p uxt-p-xs uxt-site-talk-error" role="alert"></p>
+            <div class="uxt-site-talk-actions">
+              <button type="submit" class="uxt-button uxt-button-primary">
+                <span class="uxt-button-label">Send</span>
+                <span class="uxt-button-circle">
+                  <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </span>
+              </button>
+              <p class="uxt-p uxt-p-xs uxt-site-talk-note">By sending the message,<br> you agree to our <a href="https://new.ux.team/privacy-policy/">Privacy&nbsp;Policy.</a></p>
+            </div>
+          </form>
+          <p class="uxt-label uxt-site-talk-sent" role="status" tabindex="-1" hidden>Your message has been sent. We'll get back to you&nbsp;shortly.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 2. MAIN FOOTER (same content as the live footer) ================= -->
   <footer class="uxt-full uxt-main-footer">
     <div class="uxt-container uxt-main-footer-inner">
 
@@ -1082,6 +1141,56 @@ body{margin:0}
   </footer>
 
 </div>
+
+<script>
+/* "Prefer to write?" form: sends to WordPress like the Contact page form */
+(function () {
+  var form = document.getElementById('uxt-site-talk-form');
+  if (!form) return;
+  var sent = form.parentNode.querySelector('.uxt-site-talk-sent');
+  var error = form.querySelector('.uxt-site-talk-error');
+  var button = form.querySelector('button[type="submit"]');
+  var label = button.querySelector('.uxt-button-label');
+  var failed = 'Something went wrong. Please try again.';
+  var checks = [
+    [form.elements.full_name, function (v) { return v; }, 'Please enter your name.'],
+    [form.elements.work_email, function (v) { return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v); }, 'Please enter a valid work email.'],
+    [form.elements.message, function (v) { return v; }, 'Please add a few lines about your project.']
+  ];
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    error.textContent = '';
+    checks.forEach(function (c) { c[0].classList.remove('is-invalid'); c[0].removeAttribute('aria-invalid'); });
+    var bad = checks.filter(function (c) { return !c[1](c[0].value.trim()); })[0];
+    if (bad) {
+      bad[0].classList.add('is-invalid');
+      bad[0].setAttribute('aria-invalid', 'true');
+      error.textContent = bad[2];
+      bad[0].focus();
+      return;
+    }
+    var data = new FormData(form);
+    data.append('action', 'uxt_contact_message');
+    button.disabled = true;
+    label.textContent = 'Sending...';
+    fetch('/wp-admin/admin-ajax.php', { method: 'POST', body: data, credentials: 'same-origin' })
+      .then(function (r) { return r.json(); })
+      .then(function (res) {
+        if (res && res.success) {
+          form.reset();
+          form.hidden = true;
+          sent.hidden = false;
+          sent.focus();
+        } else {
+          error.textContent = (res && res.data && res.data.message) || failed;
+        }
+      })
+      .catch(function () { error.textContent = failed; })
+      .then(function () { button.disabled = false; label.textContent = 'Send'; });
+  });
+})();
+</script>
 <!-- PREVIEW ONLY: stand-in FAQ toggle. The live site uses its own global script. -->
 <script>
 document.querySelectorAll('.uxt-faq-question').forEach(function (b) {

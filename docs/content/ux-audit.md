@@ -34,7 +34,7 @@ Page: `src/pages/ux-audit.html`. Styles: PART AD (`src/css/parts/part-ad-audit.c
 | 16 | After the audit | Am I locked in? | New: a finding explains the number, not just the screen |
 | 17 | FAQ | What's left? | Developers' FAQ |
 
-Header and footer: the new ones (`src/global/site-header-new.html`, `site-footer-simple.html`, PART X). This page has no Let's talk block, so all its buttons open the Book a Discovery Call page.
+Header, Let's talk and footer: the new ones from the B2B SaaS page (`src/global/site-header-new.html`, `site-footer-new.html`, PART X).
 
 Option B sections are there to compare. Only one of each pair goes live.
 

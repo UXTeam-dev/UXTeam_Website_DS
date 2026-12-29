@@ -1,10 +1,9 @@
 <!-- ============================================================
      UXTEAM: UX AUDIT PAGE  (coded directly, no Figma frame yet)
      Paste into one Salient "Raw HTML" element (page body only).
-     Preview: new header and footer, no Let's talk block
-     (src/global/site-header-new.html and site-footer-simple.html, PART X).
-     They are not in this file. There is no id="book-call" on this page, so
-     its buttons go to the Book a Discovery Call page.
+     Preview: new header and footer, as on the B2B SaaS page
+     (src/global/site-header-new.html and site-footer-new.html, PART X).
+     They are not in this file; id="book-call" is in the footer part.
      CSS: uxteam-site.css (PART B, C, H) + PART AD
      (src/css/parts/part-ad-audit.css). Motion and tabs are CSS. The last
      block is a small script that counts the result numbers up.
@@ -21,7 +20,7 @@
         <p class="uxt-subheading underline-sky-blue uxt-white">UX audit</p>
         <h1 class="uxt-h1 uxt-white">Find what's costing you users before you redesign</h1>
         <p class="uxt-p uxt-white uxt-audit-hero-intro">We walk your product or website the way your buyers do, check it against your data, and show you what to fix first.</p>
-        <!-- @include partials/elements/button.html type="primary" mod="uxt-button-dark" label="Start with an Audit" href="https://new.ux.team/book-a-discovery-call/" -->
+        <!-- @include partials/elements/button.html type="primary" mod="uxt-button-dark" label="Start with an Audit" -->
       </div>
       <!-- @include partials/graphics/audit-hero-scene.html -->
     </div>
@@ -208,7 +207,7 @@
         </ul>
         <div class="uxt-audit-ready uxt-audit-ready-light">
           <div><h3 class="uxt-h3-sm">Not sure an audit is the right start?</h3><p class="uxt-p uxt-p-xs">Tell us what's going on. If you need something else, we'll say so.</p></div>
-          <!-- @include partials/elements/button.html type="primary" label="Book a Discovery Call" href="https://new.ux.team/book-a-discovery-call/" -->
+          <!-- @include partials/elements/button.html type="primary" label="Book a Discovery Call" -->
         </div>
       </div>
     </div>
