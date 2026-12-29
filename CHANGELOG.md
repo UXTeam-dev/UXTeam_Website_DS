@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.140
+
+- Profit First design system, UXTeam's copy (576:923): the card row 697:1156 is now a carousel ("carousel · design system" 699:10). All eight cards are 588 by 440 (6 grid columns): naming, color roles, spacing (bars set on the card's bottom edge), radius, account card variants, input field states, bank selection cards and stepper; image cards fit their picture inside without cropping. The track sits in a clipped viewport that bleeds to the right page edge, so two cards show and the third peeks in; in prototypes the viewport scrolls sideways. Controls below: a progress bar (cards 1 and 2 of 8) and previous (dimmed at the start) and next buttons.
+
 ## 2.2.139
 
 - Profit First Results, UXTeam's copy (667:502): the second website tile is now "Visitors who enter the sign-up flow": +8% (15.4% to 16.6%). Before is register page users against website visitors, Jul to Aug 2026 (264 of 1,718, from the KPI table); after is people who start the free plan step against website visitors, 1 Nov to 28 Dec 2026 (379 of 2,288, worked out from the table). Data line names both entry points.
