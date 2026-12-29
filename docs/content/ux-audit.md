@@ -36,6 +36,6 @@ The five deliverables use the names on the What we do card: UX and Conversion Au
 
 ## References
 
-Read in full: Eleken, Lazarev, Halo Lab, Baymard, ThunderClap. Read only through search summaries: Artkai, Fireart, Phenomenon.
+Read in full: Artkai, ThunderClap, Fireart, Baymard, Halo Lab, Phenomenon, Lazarev, Eleken.
 
-Taken from them as ideas, never as copy: a report you can look at before buying (Eleken, Baymard), a self-check (ThunderClap), timing by day (Halo Lab), a fixed price stance (Eleken), impact and effort ranking (Phenomenon). Added because they leave it out: what we need from the client, confidentiality, and what happens after.
+Taken from them as ideas, never as copy: a report you can look at before buying (Eleken, Baymard), a self-check (ThunderClap), timing by day (Halo Lab), a fixed price stance (Eleken), impact and effort ranking and now, next, later grouping (Phenomenon), findings tied to cost and the option to audit one flow (Artkai), accessibility as its own area (Fireart). Added because they leave it out: what we need from the client, confidentiality, and what happens after.
