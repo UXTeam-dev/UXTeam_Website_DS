@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.142
+
+- Profit First web and mobile apps, UXTeam's copy (576:814, "result · web activation"): updated to the December KPI table. +461% more new web accounts now run a first income split (7.9% before, 44.3% after); the dumbbell now runs on a 0 to 50% scale; note: accounts that ran a first income split, May to Jun 2026 against Nov to Dec 2026.
+
 ## 2.2.141
 
 - Profit First design system, UXTeam's copy (576:932): the three pillar cards now use simple graphics in brand colors instead of app mockups (the mockups stay hidden in each card). Consistent: one component (dashed box) linked to the same component on the website, web app and mobile. Scalable: tokens, then components, then screens, with a new screen (dashed, plus sign) built from the system. Safe with AI: three steps, "AI suggests a change", "A designer reviews it", "The product updates".
