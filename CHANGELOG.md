@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.1.33 · 29 Dec 2026
+
+- UX Audit, slider graphic: both layers now match to the pixel, so nothing moves as the line passes. The notes are written as audit findings with a severity, and show only once the line has cleared them.
+
 ## 2.1.32 · 29 Dec 2026
 
 - UX Audit, What a UX audit is: new graphic. One sample page as you see it and as an audit sees it, with a slider between them.

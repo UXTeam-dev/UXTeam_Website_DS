@@ -1,14 +1,15 @@
 <!--
   GRAPHIC: What a UX audit is, in one picture. The same sample pricing page twice: as it looks, and as an audit
   sees it, with three problems marked. A slider moves the line between them (audit-count-script.html); without
-  the script the line stays where it is. Keep both copies of the page the same. All data is a sample.
+  the script the line stays where it is. Keep both copies of the page the same,
+  and give both the same borders and sizes, or things jump as the line passes. A note shows once the line has cleared it. All data is a sample.
   Scope: PART AD (.uxt-audit).
 -->
 <div class="uxt-audit-xray">
   <p class="uxt-audit-xray-heads"><span>What you see</span><span>What an audit shows</span></p>
   <div class="uxt-audit-xray-stage">
       <div class="uxt-audit-xray-page" aria-hidden="true">
-        <p class="uxt-audit-xray-bar"><i></i><i></i><i></i><span>yourproduct.com/pricing</span></p>
+        <p class="uxt-audit-xray-bar"><i></i><i></i><i></i><span>yourproduct.com/pricing</span><span>Sample</span></p>
         <p class="uxt-audit-xray-nav"><b>Your product</b><span>Features</span><span>Pricing</span><span>Support</span><u>Sign up</u></p>
         <div class="uxt-audit-xray-title"><strong>Pick a plan</strong><p><u>Monthly</u><span>Yearly</span></p></div>
         <div class="uxt-audit-xray-plans">
@@ -18,16 +19,16 @@
         </div>
       </div>
       <div class="uxt-audit-xray-page is-xray" aria-hidden="true">
-        <p class="uxt-audit-xray-bar"><i></i><i></i><i></i><span>yourproduct.com/pricing</span></p>
+        <p class="uxt-audit-xray-bar"><i></i><i></i><i></i><span>yourproduct.com/pricing</span><span>Sample</span></p>
         <p class="uxt-audit-xray-nav"><b>Your product</b><span>Features</span><span>Pricing</span><span>Support</span><u>Sign up</u></p>
-        <div class="uxt-audit-xray-title"><strong>Pick a plan</strong><p><u>Monthly</u><span>Yearly</span><em class="uxt-audit-xray-note is-1"><b>1</b>Few people notice this</em></p></div>
+        <div class="uxt-audit-xray-title"><strong>Pick a plan</strong><p><u>Monthly</u><span>Yearly</span><em class="uxt-audit-xray-note is-1"><strong>Low visibility</strong><b>Medium</b><span>8% switch to&nbsp;yearly</span></em></p></div>
         <div class="uxt-audit-xray-plans">
           <div><strong>Basic</strong><b>$19</b><i></i><i></i><i></i><u>Choose Basic</u></div>
-          <div><strong>Plus</strong><b>$49</b><i></i><i></i><i></i><u>Choose Plus</u><em class="uxt-audit-xray-note is-2"><b>2</b>How is this better than&nbsp;Basic?</em></div>
-          <div><strong>Pro</strong><b>Ask us</b><i></i><i></i><i></i><u>Contact Sales</u><em class="uxt-audit-xray-note is-3"><b>3</b>Most people leave&nbsp;here</em></div>
+          <div><strong>Plus</strong><b>$49</b><i></i><i></i><i></i><u>Choose Plus</u><em class="uxt-audit-xray-note is-2"><strong>Unclear difference</strong><b>Medium</b><span>Reads the same as&nbsp;Basic</span></em></div>
+          <div><strong>Pro</strong><b>Ask us</b><i></i><i></i><i></i><u>Contact Sales</u><em class="uxt-audit-xray-note is-3"><strong>High exit rate</strong><b>High</b><span>68% leave at this&nbsp;button</span></em></div>
         </div>
       </div>
       <span class="uxt-audit-xray-line" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-      <input class="uxt-audit-xray-range" type="range" min="0" max="100" value="38" aria-label="Compare a sample pricing page with what an audit finds on it: few people notice the yearly price, two plans look the same, and most people leave at Contact Sales">
+      <input class="uxt-audit-xray-range" type="range" min="0" max="100" step="0.5" value="34" aria-label="Compare a sample pricing page with what an audit finds on it: the yearly switch is easy to miss, two plans read the same, and most people leave at Contact Sales">
   </div>
 </div>

@@ -19,8 +19,15 @@
 
 (function () {
   [].slice.call(document.querySelectorAll('.uxt-audit .uxt-audit-xray-range')).forEach(function (range) {
-    function move() { range.parentNode.style.setProperty('--uxt-audit-x', range.value + '%'); }
+    var stage = range.parentNode, notes = [].slice.call(stage.querySelectorAll('.uxt-audit-xray-note'));
+    function move() {
+      var box = stage.getBoundingClientRect(), line = box.left + box.width * range.value / 100;
+      stage.style.setProperty('--uxt-audit-x', range.value + '%');
+      notes.forEach(function (note) { note.classList.toggle('is-off', note.getBoundingClientRect().left < line); });
+    }
+    if (window.innerWidth < 768) range.value = 50;
     range.addEventListener('input', move);
+    window.addEventListener('resize', move);
     move();
   });
 })();
