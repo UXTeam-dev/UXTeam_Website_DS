@@ -1,70 +1,50 @@
 <!--
-  SECTION: What you get. The five parts of the UX audit listed on What we do, one row each,
-  with a preview of that part beside them. Picking a row changes the preview (radio buttons,
-  CSS only); titles and texts are always visible. All data is invented (Orbeck).
-  Area scores average to the 62 in the hero: keep them in step.
-  Scope: PART AD (.uxt-audit). At 1024 and below the preview opens under its row.
+  SECTION: What you get, option B. The report itself, open on the desk: five pages, one tab each
+  (radio buttons and CSS only). Tabs follow the case study page; the page layout follows our
+  own PDF report template (Figma 2177:13978). All data is invented (Halden).
+  The score of 62 matches the hero and the scorecard: keep them in step.
+  An alternative to audit-parts.html. Both are on the page until the team picks one; then delete
+  the other and drop "option B" from the subheading. Scope: PART AD (.uxt-audit).
 -->
 <div class="uxt-full uxt-section uxt-audit-report">
   <div class="uxt-container">
-    <!-- @include partials/elements/heading-intro.html sub="What you get" title="A plan your team can start on Monday" intro="Five things land with you. Pick one to see what it looks like." -->
-    <div class="uxt-audit-viewer" role="radiogroup" aria-label="Preview a part of the audit">
-
-      <input class="uxt-audit-pick" type="radio" name="audit-part" id="audit-part-1" checked>
-      <label class="uxt-audit-part" for="audit-part-1"><!-- @icon file-text size="28" class="uxt-audit-part-icon" --><span><span class="uxt-h3-sm">UX and Conversion Audit report</span><span class="uxt-p uxt-p-xs uxt-audit-soft">Every issue with its screenshot, the evidence behind it, and how much it matters.</span></span></label>
-      <div class="uxt-audit-preview" role="img" aria-label="Illustration: report cover with a score of 62 and five area scores. Sign-up scores lowest at 44.">
-        <div class="uxt-audit-paper">
-          <p class="uxt-audit-paper-meta"><span>UX and conversion audit</span><span>Page 1</span></p>
-          <div class="uxt-audit-paper-top"><svg width="104" height="104" viewBox="0 0 104 104" fill="none"><circle cx="52" cy="52" r="45" stroke="#F2F3F8" stroke-width="9"/><circle cx="52" cy="52" r="45" stroke="url(#uxt-audit-score)" stroke-width="9" stroke-linecap="round" stroke-dasharray="175.3 282.7" transform="rotate(-90 52 52)"/><text x="52" y="62" text-anchor="middle" fill="#0A1B33" font-size="30">62</text><defs><linearGradient id="uxt-audit-score" x1="0" y1="0" x2="104" y2="104" gradientUnits="userSpaceOnUse"><stop stop-color="#A9FBFF"/><stop offset="1" stop-color="#FEDFBA"/></linearGradient></defs></svg><p><b>Orbeck, website to first trial</b>Good product, slow start. Sign-up loses the most people.</p></div>
-          <ul class="uxt-audit-scores"><li><span>First impression</span><i class="is-74"></i><b>74</b></li><li><span>Navigation</span><i class="is-70"></i><b>70</b></li><li class="is-low"><span>Sign-up</span><i class="is-44"></i><b>44</b></li><li><span>Forms</span><i class="is-56"></i><b>56</b></li><li><span>Accessibility</span><i class="is-66"></i><b>66</b></li></ul>
-        </div>
+    <!-- @include partials/elements/heading-intro.html sub="What you get, option B" title="Open the report" intro="Five parts, written for the people who have to act on them. Pick a page to look&nbsp;inside." -->
+    <div class="uxt-audit-viewer" role="radiogroup" aria-label="Pages of a sample audit report">
+      <input class="uxt-audit-pick" type="radio" name="audit-page" id="audit-page-1" checked>
+      <label class="uxt-audit-tab" for="audit-page-1"><!-- @icon file-text size="24" --><span>Report</span></label>
+      <div class="uxt-audit-doc">
+        <p class="uxt-audit-doc-top"><b>HALDEN</b><span>UX audit report</span><span>01 / 05</span></p>
+        <div class="uxt-audit-doc-main"><div class="uxt-audit-doc-lead"><p class="uxt-accent">UX and Conversion Audit report</p><h3 class="uxt-h3">The short answer</h3><p class="uxt-p uxt-p-xs">A good shop that loses people at the very end. Halden's product page scores lowest, and one missing line does most of the damage.</p></div><div><div class="uxt-audit-doc-score"><svg width="104" height="104" viewBox="0 0 104 104" fill="none"><circle cx="52" cy="52" r="45" stroke="#F2F3F8" stroke-width="9"/><circle cx="52" cy="52" r="45" stroke="#0A1B33" stroke-width="9" stroke-linecap="round" stroke-dasharray="175.300 282.700" transform="rotate(-90 52 52)"/><text x="52" y="63" text-anchor="middle" fill="#0A1B33" font-size="32">62</text></svg><p><b>Needs work</b>Strong first impression. Weak finish.</p></div><ul class="uxt-audit-doc-list"><li><b>Fix first</b><span>Shipping cost is hidden until checkout</span></li><li><b>Then</b><span>Reviews sit below the fold on mobile</span></li><li><b>Keep</b><span>Clear photos, short menu, honest copy</span></li></ul></div></div>
+        <p class="uxt-audit-doc-foot"><span class="uxt-audit-stamp">Sample</span>Halden is an invented store. All numbers are illustrative.</p>
       </div>
-
-      <input class="uxt-audit-pick" type="radio" name="audit-part" id="audit-part-2">
-      <label class="uxt-audit-part" for="audit-part-2"><!-- @icon crosshair size="28" class="uxt-audit-part-icon" --><span><span class="uxt-h3-sm">Key friction point analysis</span><span class="uxt-p uxt-p-xs uxt-audit-soft">The few moments where most people slow down, get stuck, or give up.</span></span></label>
-      <div class="uxt-audit-preview" role="img" aria-label="Illustration: a funnel from pricing page to trial. The biggest drop is on the sign-up form, from 38 to 14 percent.">
-        <div class="uxt-audit-paper">
-          <p class="uxt-audit-paper-meta"><span>Friction points</span><span>Page 6</span></p>
-          <p class="uxt-audit-paper-title">Where visitors stop</p>
-          <ul class="uxt-audit-funnel"><li><i class="is-100"></i><span>See the pricing page</span><b>100%</b></li><li><i class="is-38"></i><span>Open the sign-up form</span><b>38%</b></li><li class="is-drop"><i class="is-14"></i><span>Finish the form</span><b>14%</b></li><li><i class="is-11"></i><span>Start the trial</span><b>11%</b></li></ul>
-          <p class="uxt-audit-callout"><span class="uxt-audit-pin">2</span>Biggest drop: the form, 38% to 14%</p>
-        </div>
+      <input class="uxt-audit-pick" type="radio" name="audit-page" id="audit-page-2">
+      <label class="uxt-audit-tab" for="audit-page-2"><!-- @icon crosshair size="24" --><span>Friction points</span></label>
+      <div class="uxt-audit-doc">
+        <p class="uxt-audit-doc-top"><b>HALDEN</b><span>UX audit report</span><span>02 / 05</span></p>
+        <div class="uxt-audit-doc-main"><div class="uxt-audit-doc-lead"><p class="uxt-accent">Key friction point analysis</p><h3 class="uxt-h3">Where buyers stop</h3><p class="uxt-p uxt-p-xs">Two in three people who start checkout leave without paying, right after the shipping cost&nbsp;appears.</p></div><div><ul class="uxt-audit-doc-funnel"><li><span>View a watch</span><i></i><b>100%</b></li><li><span>Add to cart</span><i class="is-31"></i><b>31%</b></li><li><span>Start checkout</span><i class="is-22"></i><b>22%</b></li><li class="is-drop"><span>Pay</span><i class="is-7"></i><b>7%</b></li></ul><p class="uxt-audit-doc-note"><b class="uxt-audit-dot"></b>22% start checkout. Only 7% pay.</p></div></div>
+        <p class="uxt-audit-doc-foot"><span class="uxt-audit-stamp">Sample</span>Halden is an invented store. All numbers are illustrative.</p>
       </div>
-
-      <input class="uxt-audit-pick" type="radio" name="audit-part" id="audit-part-3">
-      <label class="uxt-audit-part" for="audit-part-3"><!-- @icon wrench size="28" class="uxt-audit-part-icon" --><span><span class="uxt-h3-sm">Actionable recommendations</span><span class="uxt-p uxt-p-xs uxt-audit-soft">A clear fix for each issue, specific enough to become a ticket.</span></span></label>
-      <div class="uxt-audit-preview" role="img" aria-label="Illustration: one finding with its fix. Ask for a work email first, and the rest after the trial starts. High impact, small effort.">
-        <div class="uxt-audit-paper">
-          <p class="uxt-audit-paper-meta"><span>Finding 2</span><span>Page 9</span></p>
-          <p class="uxt-audit-paper-title">12 fields before the trial starts</p>
-          <div class="uxt-audit-fix"><div><b>Now</b><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="is-after"><b>Fix</b><span>Work email</span><em>Start Trial</em></div></div>
-          <p>Ask for a work email first. Collect the rest inside the product, when there's a reason to.</p>
-          <p class="uxt-audit-chips"><span>Impact: high</span><span>Effort: small</span><span>Design, front end</span></p>
-        </div>
+      <input class="uxt-audit-pick" type="radio" name="audit-page" id="audit-page-3">
+      <label class="uxt-audit-tab" for="audit-page-3"><!-- @icon wrench size="24" --><span>Fixes</span></label>
+      <div class="uxt-audit-doc">
+        <p class="uxt-audit-doc-top"><b>HALDEN</b><span>UX audit report</span><span>03 / 05</span></p>
+        <div class="uxt-audit-doc-main"><div class="uxt-audit-doc-lead"><p class="uxt-accent">Actionable recommendations</p><h3 class="uxt-h3">Show shipping on the product page</h3><p class="uxt-p uxt-p-xs">The cost is the same. Buyers only need to see it sooner.</p></div><div><div class="uxt-audit-doc-fix"><div><b>Now</b><span>Add to cart</span><em>Shipping calculated at checkout</em></div><div class="is-after"><b>Fix</b><span>Add to cart</span><em>Shipping $8, arrives by Thursday</em></div></div><ul class="uxt-audit-doc-chips"><li>Impact: high</li><li>Effort: small</li><li>Owner: front end</li></ul></div></div>
+        <p class="uxt-audit-doc-foot"><span class="uxt-audit-stamp">Sample</span>Halden is an invented store. All numbers are illustrative.</p>
       </div>
-
-      <input class="uxt-audit-pick" type="radio" name="audit-part" id="audit-part-4">
-      <label class="uxt-audit-part" for="audit-part-4"><!-- @icon map-trifold size="28" class="uxt-audit-part-icon" --><span><span class="uxt-h3-sm">Prioritized improvement roadmap</span><span class="uxt-p uxt-p-xs uxt-audit-soft">What to fix now, next, and later, ranked by impact and effort.</span></span></label>
-      <div class="uxt-audit-preview" role="img" aria-label="Illustration: a roadmap in three columns. Now: shorten the sign-up form, rewrite the headline. Next: show pricing, rework the menu. Later: guided setup.">
-        <div class="uxt-audit-paper">
-          <p class="uxt-audit-paper-meta"><span>Roadmap</span><span>Page 18</span></p>
-          <p class="uxt-audit-paper-title">What to fix, in order</p>
-          <div class="uxt-audit-board"><div><b>Now</b><span>Shorten the sign-up form</span><span>Say what it does in the headline</span></div><div><b>Next</b><span>Show the price early</span><span>Regroup the main menu</span></div><div><b>Later</b><span>Guided first setup</span></div></div>
-          <p class="uxt-audit-paper-foot">Ranked by impact on trials started, then by effort</p>
-        </div>
+      <input class="uxt-audit-pick" type="radio" name="audit-page" id="audit-page-4">
+      <label class="uxt-audit-tab" for="audit-page-4"><!-- @icon map-trifold size="24" --><span>Roadmap</span></label>
+      <div class="uxt-audit-doc">
+        <p class="uxt-audit-doc-top"><b>HALDEN</b><span>UX audit report</span><span>04 / 05</span></p>
+        <div class="uxt-audit-doc-main"><div class="uxt-audit-doc-lead"><p class="uxt-accent">Prioritized improvement roadmap</p><h3 class="uxt-h3">What to fix, in order</h3><p class="uxt-p uxt-p-xs">Ranked by impact on completed orders, then by effort.</p></div><div><div class="uxt-audit-doc-board"><div><b>Now</b><span>Show the shipping cost</span><span>Add a delivery date</span></div><div><b>Next</b><span>Move reviews up on mobile</span><span>Allow guest checkout</span></div><div><b>Later</b><span>Compare watches side by side</span></div></div></div></div>
+        <p class="uxt-audit-doc-foot"><span class="uxt-audit-stamp">Sample</span>Halden is an invented store. All numbers are illustrative.</p>
       </div>
-
-      <input class="uxt-audit-pick" type="radio" name="audit-part" id="audit-part-5">
-      <label class="uxt-audit-part" for="audit-part-5"><!-- @icon chats-circle size="28" class="uxt-audit-part-icon" --><span><span class="uxt-h3-sm">Stakeholder walkthrough and discussion</span><span class="uxt-p uxt-p-xs uxt-audit-soft">We take your team through it live, answer the hard questions, and agree what's first.</span></span></label>
-      <div class="uxt-audit-preview" role="img" aria-label="Illustration: a video call with product, growth, engineering and UXTeam. The team agrees to fix the form first.">
-        <div class="uxt-audit-paper">
-          <p class="uxt-audit-paper-meta"><span>Walkthrough</span><span>Live call</span></p>
-          <div class="uxt-audit-call"><div><i><svg viewBox="0 0 32 32" fill="none"><circle cx="16" cy="12" r="5"/><path d="M6 27c1-6 5-8 10-8s9 2 10 8"/></svg></i><span>Product</span></div><div><i><svg viewBox="0 0 32 32" fill="none"><circle cx="16" cy="12" r="5"/><path d="M6 27c1-6 5-8 10-8s9 2 10 8"/></svg></i><span>Growth</span></div><div><i><svg viewBox="0 0 32 32" fill="none"><circle cx="16" cy="12" r="5"/><path d="M6 27c1-6 5-8 10-8s9 2 10 8"/></svg></i><span>Engineering</span></div><div class="is-us"><i><svg viewBox="0 0 32 32" fill="none"><circle cx="16" cy="12" r="5"/><path d="M6 27c1-6 5-8 10-8s9 2 10 8"/></svg></i><span>UXTeam</span></div></div>
-          <p class="uxt-audit-paper-label">Agreed on the call</p>
-          <ul class="uxt-audit-agreed"><li>The form goes first</li><li>Trials started is the metric</li><li>Pricing page moves to next</li></ul>
-        </div>
+      <input class="uxt-audit-pick" type="radio" name="audit-page" id="audit-page-5">
+      <label class="uxt-audit-tab" for="audit-page-5"><!-- @icon chats-circle size="24" --><span>Walkthrough</span></label>
+      <div class="uxt-audit-doc">
+        <p class="uxt-audit-doc-top"><b>HALDEN</b><span>UX audit report</span><span>05 / 05</span></p>
+        <div class="uxt-audit-doc-main"><div class="uxt-audit-doc-lead"><p class="uxt-accent">Stakeholder walkthrough and discussion</p><h3 class="uxt-h3">What we agreed on the call</h3><p class="uxt-p uxt-p-xs">Marketing, product, and engineering in one room, with the evidence on screen.</p></div><div><ul class="uxt-audit-doc-agreed"><li>Shipping cost goes first, in the next release</li><li>Completed orders is the number we watch</li><li>The redesign waits until we have results</li></ul><p class="uxt-audit-doc-quote">&ldquo;So it was never the price of the watch.&rdquo;</p></div></div>
+        <p class="uxt-audit-doc-foot"><span class="uxt-audit-stamp">Sample</span>Halden is an invented store. All numbers are illustrative.</p>
       </div>
     </div>
-    <p class="uxt-p uxt-p-xs uxt-audit-soft uxt-audit-foot">Illustrative example. Orbeck is not a real company.</p>
   </div>
 </div>

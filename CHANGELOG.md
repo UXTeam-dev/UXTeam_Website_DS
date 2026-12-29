@@ -2,6 +2,15 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.1.15 · 29 Dec 2026
+
+UX Audit page redone after review. The first version followed the B2B SaaS page section by section. This one keeps its graphic style (threads, glass, dark bands) and mixes in other section designs.
+- The story is now Halden, the store on the UX Audit card on What we do (Figma 2264:5119), from symptom to report.
+- New sections: the situation, a scorecard of six areas, a stage timeline, a comparison table, the Alfred Holdings case panel, and three paths after the audit.
+- Three sections have a second design right below them, marked "option B" in the eyebrow, for the team to choose from: a self-check, a glass stack and a tabbed sample report. All CSS only, no script.
+- PART AD rewritten. New partials: `sections/audit-signs-b.html`, `audit-layers.html`, `audit-layers-b.html`, `audit-parts.html`, `audit-timeline.html`, and the `graphics/audit-*.html` drawings. Removed: `sections/audit-trace.html`, `graphics/audit-hero-scene.html`.
+- Four watch photos in `assets/images/ux-audit/` need uploading to WordPress. See `docs/OPEN-ITEMS.md`.
+
 ## 2.1.14 · 29 Dec 2026
 
 New page: UX Audit (`src/pages/ux-audit.html`), coded directly, no Figma frame yet. It follows one finding on an invented product from the hero through to the report, and covers the five points of the UX Audit card on What we do.

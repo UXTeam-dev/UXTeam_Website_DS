@@ -1,0 +1,29 @@
+<!--
+  SECTION: When to audit, option B. A self-check: each tick marks one part of the drawn product,
+  counts up, and changes the advice. Checkboxes and CSS only, no script; nothing is stored.
+  An alternative to audit-signs.html. Both are on the page until the team picks one; then delete
+  the other and drop "option B" from the subheading. Scope: PART AD (.uxt-audit).
+-->
+<div class="uxt-full uxt-section uxt-audit-selfcheck">
+  <div class="uxt-container">
+    <!-- @include partials/elements/heading-intro.html sub="When to audit, option B" underline="white" white="uxt-white" title="Which of these sound like you?" intro="Tick what's true today. Your product lights up where it's worth a closer&nbsp;look." -->
+    <div class="uxt-audit-selfcheck-grid">
+      <ul class="uxt-audit-check-list">
+        <li><label class="uxt-audit-check"><input type="checkbox" class="uxt-audit-check-box"><span><span class="uxt-label">Traffic is healthy, but few people buy or book</span><span class="uxt-p uxt-p-xs">The visit works. The decision doesn't.</span></span></label></li>
+        <li><label class="uxt-audit-check"><input type="checkbox" class="uxt-audit-check-box"><span><span class="uxt-label">New users sign up, then go quiet</span><span class="uxt-p uxt-p-xs">They leave before they see the value.</span></span></label></li>
+        <li><label class="uxt-audit-check"><input type="checkbox" class="uxt-audit-check-box"><span><span class="uxt-label">A redesign is planned, on opinion alone</span><span class="uxt-p uxt-p-xs">Nobody has checked what's wrong yet.</span></span></label></li>
+        <li><label class="uxt-audit-check"><input type="checkbox" class="uxt-audit-check-box"><span><span class="uxt-label">Every release makes it harder to use</span><span class="uxt-p uxt-p-xs">Features grew faster than the structure.</span></span></label></li>
+        <li><label class="uxt-audit-check"><input type="checkbox" class="uxt-audit-check-box"><span><span class="uxt-label">Support answers the same question every week</span><span class="uxt-p uxt-p-xs">The product should have answered it first.</span></span></label></li>
+        <li><label class="uxt-audit-check"><input type="checkbox" class="uxt-audit-check-box"><span><span class="uxt-label">The backlog is long and the order is a guess</span><span class="uxt-p uxt-p-xs">Everything looks important, so nothing is.</span></span></label></li>
+      </ul>
+      <div class="uxt-audit-check-panel">
+        <div class="uxt-audit-product" aria-hidden="true"><i class="is-1"></i><i class="is-2"></i><i class="is-3"></i><i class="is-4"></i><i class="is-5"></i><i class="is-6"></i></div>
+        <div class="uxt-audit-verdict">
+          <p class="uxt-audit-tally"><span>of 6</span></p>
+          <div class="uxt-audit-verdict-text"><p class="uxt-audit-when-0"><b>Start with the first one</b>Be honest. Nobody is watching.</p><p class="uxt-audit-when-1"><b>One is worth a conversation</b>It may be a quick fix. We'll tell you if it&nbsp;is.</p><p class="uxt-audit-when-2"><b>Two or more is a pattern</b>Find the cause before you pay for a&nbsp;redesign.</p></div>
+        </div>
+        <!-- @include partials/elements/button.html type="primary" mod="uxt-button-dark" label="Start with an Audit" -->
+      </div>
+    </div>
+  </div>
+</div>

@@ -12,9 +12,9 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 
 | Class | Works | Used in |
 |---|---|---|
-| `underline-sky-blue` | anywhere | pages/careers.html, pages/homepage.html, pages/ux-audit.html +14 |
-| `underline-white` | anywhere | global/footer-global.html, pages/careers.html |
-| `uxt-accent` | anywhere | global/footer-global.html, pages/careers.html, pages/homepage.html +12 |
+| `underline-sky-blue` | anywhere | pages/careers.html, pages/homepage.html, pages/ux-audit.html +15 |
+| `underline-white` | anywhere | global/footer-global.html, pages/careers.html, pages/ux-audit.html |
+| `uxt-accent` | anywhere | global/footer-global.html, pages/careers.html, pages/homepage.html +16 |
 | `uxt-arrow` | anywhere | not used yet |
 | `uxt-arrow-dark` | anywhere | not used yet |
 | `uxt-arrow-navy` | anywhere | not used yet |
@@ -34,25 +34,25 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 | `uxt-button-secondary` | anywhere | pages/homepage.html, pages/what-we-do.html, partials/sections/capabilities.html +3 |
 | `uxt-button-subtle` | anywhere | pages/homepage.html, partials/sections/services.html |
 | `uxt-button-trigger` | anywhere | pages/homepage.html, pages/what-we-do.html, partials/sections/industries.html +2 |
-| `uxt-container` | anywhere | global/footer-global.html, pages/careers.html, pages/homepage.html +18 |
+| `uxt-container` | anywhere | global/footer-global.html, pages/careers.html, pages/homepage.html +22 |
 | `uxt-eyebrow` | anywhere | not used yet |
-| `uxt-full` | anywhere | global/footer-global.html, pages/careers.html, pages/homepage.html +18 |
+| `uxt-full` | anywhere | global/footer-global.html, pages/careers.html, pages/homepage.html +22 |
 | `uxt-h1` | anywhere | pages/careers.html, pages/homepage.html, pages/ux-audit.html +3 |
-| `uxt-h2` | anywhere | global/footer-global.html, pages/careers.html, pages/homepage.html +15 |
-| `uxt-h3` | anywhere | pages/careers.html, pages/homepage.html, pages/ux-audit.html +10 |
-| `uxt-h3-sm` | anywhere | pages/careers.html, pages/homepage.html, pages/ux-audit.html +10 |
+| `uxt-h2` | anywhere | global/footer-global.html, pages/careers.html, pages/homepage.html +16 |
+| `uxt-h3` | anywhere | pages/careers.html, pages/homepage.html, pages/ux-audit.html +13 |
+| `uxt-h3-sm` | anywhere | pages/careers.html, pages/homepage.html, pages/ux-audit.html +11 |
 | `uxt-heading` | anywhere | global/footer-global.html, pages/homepage.html, pages/what-we-do.html +13 |
 | `uxt-home` | anywhere | pages/careers.html, pages/homepage.html, pages/ux-audit.html +2 |
-| `uxt-label` | anywhere | global/footer-global.html, pages/careers.html, pages/ux-audit.html |
+| `uxt-label` | anywhere | global/footer-global.html, pages/careers.html, pages/ux-audit.html +3 |
 | `uxt-link` | anywhere | not used yet |
 | `uxt-link-navy` | anywhere | not used yet |
-| `uxt-p` | anywhere | pages/careers.html, pages/homepage.html, pages/ux-audit.html +20 |
-| `uxt-p-lg` | anywhere | pages/careers.html, pages/homepage.html, pages/what-we-do.html +2 |
-| `uxt-p-sm` | anywhere | pages/careers.html, pages/homepage.html, pages/ux-audit.html +9 |
-| `uxt-p-xs` | anywhere | pages/ux-audit.html, pages/what-we-do.html, partials/elements/placeholder.html +4 |
-| `uxt-section` | anywhere | global/footer-global.html, pages/careers.html, pages/homepage.html +18 |
+| `uxt-p` | anywhere | pages/careers.html, pages/homepage.html, pages/ux-audit.html +24 |
+| `uxt-p-lg` | anywhere | pages/careers.html, pages/homepage.html, pages/ux-audit.html +3 |
+| `uxt-p-sm` | anywhere | pages/careers.html, pages/homepage.html, pages/ux-audit.html +11 |
+| `uxt-p-xs` | anywhere | pages/ux-audit.html, pages/what-we-do.html, partials/elements/placeholder.html +8 |
+| `uxt-section` | anywhere | global/footer-global.html, pages/careers.html, pages/homepage.html +22 |
 | `uxt-stories` | anywhere | pages/homepage.html, pages/what-we-do.html, partials/sections/stories.html |
-| `uxt-subheading` | anywhere | global/footer-global.html, pages/careers.html, pages/homepage.html +17 |
+| `uxt-subheading` | anywhere | global/footer-global.html, pages/careers.html, pages/homepage.html +18 |
 | `uxt-white` | anywhere | global/footer-global.html, pages/careers.html, pages/homepage.html +9 |
 | `uxt-wrap` | anywhere | not used yet |
 
@@ -61,8 +61,8 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 | Class | Works | Used in |
 |---|---|---|
 | `is-active` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/capabilities.html +1 |
-| `uxt-accent` | anywhere | global/footer-global.html, pages/careers.html, pages/homepage.html +12 |
-| `uxt-accent-strong` | inside `.uxt-home` | pages/homepage.html, pages/ux-audit.html, pages/what-we-do.html +3 |
+| `uxt-accent` | anywhere | global/footer-global.html, pages/careers.html, pages/homepage.html +16 |
+| `uxt-accent-strong` | inside `.uxt-home` | pages/homepage.html, pages/ux-audit.html, pages/what-we-do.html +4 |
 | `uxt-approach` | anywhere | pages/homepage.html, partials/sections/approach-stats.html |
 | `uxt-approach-grid` | inside `.uxt-home` | pages/homepage.html, partials/sections/approach-stats.html |
 | `uxt-approach-item` | inside `.uxt-home` | pages/homepage.html, partials/sections/approach-stats.html |
@@ -91,8 +91,8 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 | `uxt-faq-item` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/elements/faq-item-open.html +2 |
 | `uxt-faq-list` | inside `.uxt-home` | pages/homepage.html, pages/ux-audit.html, pages/what-we-do.html +1 |
 | `uxt-h1` | anywhere | pages/careers.html, pages/homepage.html, pages/ux-audit.html +3 |
-| `uxt-h2` | anywhere | global/footer-global.html, pages/careers.html, pages/homepage.html +15 |
-| `uxt-h3` | anywhere | pages/careers.html, pages/homepage.html, pages/ux-audit.html +10 |
+| `uxt-h2` | anywhere | global/footer-global.html, pages/careers.html, pages/homepage.html +16 |
+| `uxt-h3` | anywhere | pages/careers.html, pages/homepage.html, pages/ux-audit.html +13 |
 | `uxt-heading` | anywhere | global/footer-global.html, pages/homepage.html, pages/what-we-do.html +13 |
 | `uxt-hero` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/hero.html +1 |
 | `uxt-hero-content` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/hero.html +1 |
@@ -119,7 +119,7 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 | `uxt-logos-title` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/hero.html +1 |
 | `uxt-logos-track` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/hero.html +1 |
 | `uxt-outcomes` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/outcomes.html |
-| `uxt-p` | anywhere | pages/careers.html, pages/homepage.html, pages/ux-audit.html +20 |
+| `uxt-p` | anywhere | pages/careers.html, pages/homepage.html, pages/ux-audit.html +24 |
 | `uxt-play` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/stories.html |
 | `uxt-process` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/process.html |
 | `uxt-service-card` | inside `.uxt-home` | pages/homepage.html, partials/sections/services.html |
@@ -146,16 +146,16 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 | `uxt-story-title` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/stories.html |
 | `uxt-story-top` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/stories.html |
 | `uxt-story-video` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/stories.html |
-| `uxt-subheading` | anywhere | global/footer-global.html, pages/careers.html, pages/homepage.html +17 |
+| `uxt-subheading` | anywhere | global/footer-global.html, pages/careers.html, pages/homepage.html +18 |
 | `uxt-text-right` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/stories.html |
 
 ## PART D: MAIN FOOTER  (site wide, HTML in uxteam-footer.html)
 
 | Class | Works | Used in |
 |---|---|---|
-| `uxt-accent` | anywhere | global/footer-global.html, pages/careers.html, pages/homepage.html +12 |
+| `uxt-accent` | anywhere | global/footer-global.html, pages/careers.html, pages/homepage.html +16 |
 | `uxt-approach` | anywhere | pages/homepage.html, partials/sections/approach-stats.html |
-| `uxt-h2` | anywhere | global/footer-global.html, pages/careers.html, pages/homepage.html +15 |
+| `uxt-h2` | anywhere | global/footer-global.html, pages/careers.html, pages/homepage.html +16 |
 | `uxt-main-footer` | anywhere | global/footer-global.html |
 | `uxt-main-footer-address` | anywhere | global/footer-global.html |
 | `uxt-main-footer-bottom` | anywhere | global/footer-global.html |
@@ -201,9 +201,9 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 | `uxt-cta-role` | inside `.uxt-cta-person` | global/footer-global.html |
 | `uxt-cta-success` | anywhere | global/footer-global.html |
 | `uxt-cta-success-icon` | anywhere | global/footer-global.html |
-| `uxt-h2` | anywhere | global/footer-global.html, pages/careers.html, pages/homepage.html +15 |
-| `uxt-label` | anywhere | global/footer-global.html, pages/careers.html, pages/ux-audit.html |
-| `uxt-p` | anywhere | pages/careers.html, pages/homepage.html, pages/ux-audit.html +20 |
+| `uxt-h2` | anywhere | global/footer-global.html, pages/careers.html, pages/homepage.html +16 |
+| `uxt-label` | anywhere | global/footer-global.html, pages/careers.html, pages/ux-audit.html +3 |
+| `uxt-p` | anywhere | pages/careers.html, pages/homepage.html, pages/ux-audit.html +24 |
 
 ## PART F: October 2026 enhancements. Original styles kept unchanged.
 
@@ -221,7 +221,7 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 | `uxt-story-card` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/stories.html |
 | `uxt-story-feature` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/stories.html |
 | `uxt-story-video` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/stories.html |
-| `uxt-subheading` | anywhere | global/footer-global.html, pages/careers.html, pages/homepage.html +17 |
+| `uxt-subheading` | anywhere | global/footer-global.html, pages/careers.html, pages/homepage.html +18 |
 
 ## PART G: Story full-card links and actual FAQ height animation
 
@@ -258,7 +258,7 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 
 | Class | Works | Used in |
 |---|---|---|
-| `underline-white` | anywhere | global/footer-global.html, pages/careers.html |
+| `underline-white` | anywhere | global/footer-global.html, pages/careers.html, pages/ux-audit.html |
 
 ## PART L: Book a Discovery Call, final layout lock (Figma 1750:872)
 
@@ -281,7 +281,7 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 |---|---|---|
 | `has-fit` | inside `.uxt-wwd` | pages/what-we-do.html, partials/sections/capabilities.html |
 | `is-active` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/capabilities.html +1 |
-| `uxt-accent` | anywhere | global/footer-global.html, pages/careers.html, pages/homepage.html +12 |
+| `uxt-accent` | anywhere | global/footer-global.html, pages/careers.html, pages/homepage.html +16 |
 | `uxt-cap-anchor` | inside `.uxt-wwd` | pages/what-we-do.html, partials/sections/capabilities.html |
 | `uxt-cap-bullet` | inside `.uxt-wwd` | pages/what-we-do.html, partials/sections/capabilities.html |
 | `uxt-cap-card` | inside `.uxt-wwd` | pages/what-we-do.html, partials/sections/capabilities.html |
@@ -299,11 +299,11 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 | `uxt-cap-text` | inside `.uxt-wwd` | pages/what-we-do.html, partials/sections/capabilities.html |
 | `uxt-cap-title` | inside `.uxt-wwd` | pages/what-we-do.html, partials/sections/capabilities.html |
 | `uxt-cap-visual` | inside `.uxt-wwd` | pages/what-we-do.html, partials/sections/capabilities.html |
-| `uxt-full` | anywhere | global/footer-global.html, pages/careers.html, pages/homepage.html +18 |
-| `uxt-h3` | anywhere | pages/careers.html, pages/homepage.html, pages/ux-audit.html +10 |
-| `uxt-h3-sm` | anywhere | pages/careers.html, pages/homepage.html, pages/ux-audit.html +10 |
+| `uxt-full` | anywhere | global/footer-global.html, pages/careers.html, pages/homepage.html +22 |
+| `uxt-h3` | anywhere | pages/careers.html, pages/homepage.html, pages/ux-audit.html +13 |
+| `uxt-h3-sm` | anywhere | pages/careers.html, pages/homepage.html, pages/ux-audit.html +11 |
 | `uxt-heading` | anywhere | global/footer-global.html, pages/homepage.html, pages/what-we-do.html +13 |
-| `uxt-p` | anywhere | pages/careers.html, pages/homepage.html, pages/ux-audit.html +20 |
+| `uxt-p` | anywhere | pages/careers.html, pages/homepage.html, pages/ux-audit.html +24 |
 | `uxt-why-grid` | inside `.uxt-wwd` | pages/what-we-do.html, partials/sections/why.html |
 | `uxt-why-icon` | inside `.uxt-wwd` | pages/what-we-do.html, partials/sections/why.html |
 | `uxt-why-item` | inside `.uxt-wwd` | pages/what-we-do.html, partials/sections/why.html |
@@ -322,7 +322,7 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 | `uxt-faq-item` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/elements/faq-item-open.html +2 |
 | `uxt-faq-panel` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/elements/faq-item-open.html +2 |
 | `uxt-home` | anywhere | pages/careers.html, pages/homepage.html, pages/ux-audit.html +2 |
-| `uxt-p` | anywhere | pages/careers.html, pages/homepage.html, pages/ux-audit.html +20 |
+| `uxt-p` | anywhere | pages/careers.html, pages/homepage.html, pages/ux-audit.html +24 |
 | `uxt-wwd` | anywhere | pages/what-we-do.html |
 
 ## PART O: Site header hides on scroll down, shows on scroll up
@@ -351,7 +351,7 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 | `uxt-cap-tab` | inside `.uxt-wwd` | pages/what-we-do.html, partials/sections/capabilities.html |
 | `uxt-cap-tabs` | inside `.uxt-wwd` | pages/what-we-do.html, partials/sections/capabilities.html |
 | `uxt-cap-visual` | inside `.uxt-wwd` | pages/what-we-do.html, partials/sections/capabilities.html |
-| `uxt-p` | anywhere | pages/careers.html, pages/homepage.html, pages/ux-audit.html +20 |
+| `uxt-p` | anywhere | pages/careers.html, pages/homepage.html, pages/ux-audit.html +24 |
 | `uxt-wwd` | anywhere | pages/what-we-do.html |
 
 ## PART Q: What we do: tab bar on tablet and mobile (1024px and below).
@@ -415,18 +415,18 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 | `uxt-about-team-media` | inside `.uxt-about` | not used yet |
 | `uxt-about-team-photo` | inside `.uxt-about` | not used yet |
 | `uxt-about-team-sub` | inside `.uxt-about` | not used yet |
-| `uxt-accent` | anywhere | global/footer-global.html, pages/careers.html, pages/homepage.html +12 |
+| `uxt-accent` | anywhere | global/footer-global.html, pages/careers.html, pages/homepage.html +16 |
 | `uxt-button` | anywhere | global/footer-global.html, pages/homepage.html, pages/what-we-do.html +11 |
 | `uxt-faq-item` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/elements/faq-item-open.html +2 |
 | `uxt-faq-list` | inside `.uxt-home` | pages/homepage.html, pages/ux-audit.html, pages/what-we-do.html +1 |
 | `uxt-faq-panel` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/elements/faq-item-open.html +2 |
 | `uxt-faq-question` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/elements/faq-item-open.html +2 |
 | `uxt-h1` | anywhere | pages/careers.html, pages/homepage.html, pages/ux-audit.html +3 |
-| `uxt-h2` | anywhere | global/footer-global.html, pages/careers.html, pages/homepage.html +15 |
-| `uxt-h3` | anywhere | pages/careers.html, pages/homepage.html, pages/ux-audit.html +10 |
-| `uxt-h3-sm` | anywhere | pages/careers.html, pages/homepage.html, pages/ux-audit.html +10 |
+| `uxt-h2` | anywhere | global/footer-global.html, pages/careers.html, pages/homepage.html +16 |
+| `uxt-h3` | anywhere | pages/careers.html, pages/homepage.html, pages/ux-audit.html +13 |
+| `uxt-h3-sm` | anywhere | pages/careers.html, pages/homepage.html, pages/ux-audit.html +11 |
 | `uxt-heading` | anywhere | global/footer-global.html, pages/homepage.html, pages/what-we-do.html +13 |
-| `uxt-p` | anywhere | pages/careers.html, pages/homepage.html, pages/ux-audit.html +20 |
+| `uxt-p` | anywhere | pages/careers.html, pages/homepage.html, pages/ux-audit.html +24 |
 | `uxt-stat-num` | anywhere | pages/homepage.html, partials/sections/approach-stats.html |
 | `uxt-stat-plus` | inside `.uxt-about` | not used yet |
 | `uxt-stats` | inside `.uxt-home` | pages/homepage.html, partials/sections/approach-stats.html |
@@ -491,12 +491,12 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 | `uxt-careers-voices` | inside `.uxt-careers` | pages/careers.html |
 | `uxt-careers-why` | inside `.uxt-careers` | pages/careers.html |
 | `uxt-h1` | anywhere | pages/careers.html, pages/homepage.html, pages/ux-audit.html +3 |
-| `uxt-h2` | anywhere | global/footer-global.html, pages/careers.html, pages/homepage.html +15 |
-| `uxt-h3` | anywhere | pages/careers.html, pages/homepage.html, pages/ux-audit.html +10 |
-| `uxt-h3-sm` | anywhere | pages/careers.html, pages/homepage.html, pages/ux-audit.html +10 |
+| `uxt-h2` | anywhere | global/footer-global.html, pages/careers.html, pages/homepage.html +16 |
+| `uxt-h3` | anywhere | pages/careers.html, pages/homepage.html, pages/ux-audit.html +13 |
+| `uxt-h3-sm` | anywhere | pages/careers.html, pages/homepage.html, pages/ux-audit.html +11 |
 | `uxt-heading` | anywhere | global/footer-global.html, pages/homepage.html, pages/what-we-do.html +13 |
-| `uxt-label` | anywhere | global/footer-global.html, pages/careers.html, pages/ux-audit.html |
-| `uxt-p` | anywhere | pages/careers.html, pages/homepage.html, pages/ux-audit.html +20 |
+| `uxt-label` | anywhere | global/footer-global.html, pages/careers.html, pages/ux-audit.html +3 |
+| `uxt-p` | anywhere | pages/careers.html, pages/homepage.html, pages/ux-audit.html +24 |
 | `uxt-step` | inside `.uxt-home` | pages/careers.html, pages/homepage.html, pages/what-we-do.html +1 |
 | `uxt-step-icon` | inside `.uxt-home` | pages/careers.html, pages/homepage.html, pages/what-we-do.html +1 |
 | `uxt-steps` | inside `.uxt-home` | pages/careers.html, pages/homepage.html, pages/what-we-do.html +1 |
@@ -506,163 +506,168 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 
 | Class | Works | Used in |
 |---|---|---|
-| `is-100` | inside `.uxt-audit` | partials/sections/audit-report.html |
-| `is-11` | inside `.uxt-audit` | partials/sections/audit-report.html |
-| `is-14` | inside `.uxt-audit` | partials/sections/audit-report.html |
-| `is-38` | inside `.uxt-audit` | partials/sections/audit-report.html |
-| `is-44` | inside `.uxt-audit` | partials/sections/audit-report.html |
-| `is-56` | inside `.uxt-audit` | partials/sections/audit-report.html |
-| `is-66` | inside `.uxt-audit` | partials/sections/audit-report.html |
-| `is-70` | inside `.uxt-audit` | partials/sections/audit-report.html |
-| `is-74` | inside `.uxt-audit` | partials/sections/audit-report.html |
+| `is-1` | inside `.uxt-audit` | partials/sections/audit-signs-b.html |
+| `is-2` | inside `.uxt-audit` | partials/sections/audit-signs-b.html |
+| `is-22` | inside `.uxt-audit` | partials/sections/audit-report.html |
+| `is-3` | inside `.uxt-audit` | partials/sections/audit-signs-b.html |
+| `is-31` | inside `.uxt-audit` | partials/sections/audit-report.html |
+| `is-38` | inside `.uxt-audit` | pages/ux-audit.html |
+| `is-4` | inside `.uxt-audit` | partials/sections/audit-signs-b.html |
+| `is-5` | inside `.uxt-audit` | partials/sections/audit-signs-b.html |
+| `is-52` | inside `.uxt-audit` | pages/ux-audit.html |
+| `is-6` | inside `.uxt-audit` | partials/sections/audit-signs-b.html |
+| `is-68` | inside `.uxt-audit` | pages/ux-audit.html |
+| `is-7` | inside `.uxt-audit` | partials/sections/audit-report.html |
+| `is-70` | inside `.uxt-audit` | pages/ux-audit.html |
+| `is-74` | inside `.uxt-audit` | pages/ux-audit.html |
 | `is-after` | inside `.uxt-audit` | partials/sections/audit-report.html |
-| `is-business` | inside `.uxt-audit` | partials/sections/audit-trace.html |
 | `is-drop` | inside `.uxt-audit` | partials/sections/audit-report.html |
-| `is-error` | inside `.uxt-audit` | pages/ux-audit.html |
-| `is-faint` | inside `.uxt-audit` | partials/sections/audit-trace.html |
-| `is-lost` | inside `.uxt-audit` | partials/sections/audit-trace.html |
-| `is-low` | inside `.uxt-audit` | partials/sections/audit-report.html |
-| `is-short` | inside `.uxt-audit` | pages/ux-audit.html, partials/graphics/audit-hero-scene.html |
-| `is-us` | inside `.uxt-audit` | partials/sections/audit-report.html |
+| `is-low` | inside `.uxt-audit` | pages/ux-audit.html |
+| `is-navy` | inside `.uxt-audit` | partials/sections/audit-parts.html |
+| `is-peach` | inside `.uxt-audit` | partials/sections/audit-parts.html |
+| `uxt-accent` | anywhere | global/footer-global.html, pages/careers.html, pages/homepage.html +16 |
 | `uxt-audit` | anywhere | pages/ux-audit.html |
-| `uxt-audit-agreed` | inside `.uxt-audit` | partials/sections/audit-report.html |
-| `uxt-audit-area` | inside `.uxt-audit` | pages/ux-audit.html |
 | `uxt-audit-areas` | inside `.uxt-audit` | pages/ux-audit.html |
 | `uxt-audit-areas-grid` | inside `.uxt-audit` | pages/ux-audit.html |
-| `uxt-audit-art-fields` | inside `.uxt-audit` | partials/sections/audit-trace.html |
-| `uxt-audit-art-path` | inside `.uxt-audit` | partials/sections/audit-trace.html |
-| `uxt-audit-art-quote` | inside `.uxt-audit` | partials/sections/audit-trace.html |
-| `uxt-audit-board` | inside `.uxt-audit` | partials/sections/audit-report.html |
-| `uxt-audit-brand` | inside `.uxt-audit` | partials/graphics/audit-hero-scene.html |
-| `uxt-audit-call` | inside `.uxt-audit` | partials/sections/audit-report.html |
-| `uxt-audit-callout` | inside `.uxt-audit` | partials/sections/audit-report.html |
-| `uxt-audit-center` | inside `.uxt-audit` | pages/ux-audit.html |
-| `uxt-audit-chips` | inside `.uxt-audit` | partials/sections/audit-report.html |
-| `uxt-audit-fact` | inside `.uxt-audit` | pages/ux-audit.html |
-| `uxt-audit-fact-row` | inside `.uxt-audit` | pages/ux-audit.html |
-| `uxt-audit-facts` | inside `.uxt-audit` | pages/ux-audit.html |
-| `uxt-audit-facts-list` | inside `.uxt-audit` | pages/ux-audit.html |
-| `uxt-audit-fields` | inside `.uxt-audit` | partials/graphics/audit-hero-scene.html |
-| `uxt-audit-fix` | inside `.uxt-audit` | partials/sections/audit-report.html |
-| `uxt-audit-foot` | inside `.uxt-audit` | pages/ux-audit.html, partials/sections/audit-report.html |
-| `uxt-audit-funnel` | inside `.uxt-audit` | partials/sections/audit-report.html |
-| `uxt-audit-gap` | inside `.uxt-audit` | partials/graphics/audit-hero-scene.html |
-| `uxt-audit-h3-lg` | inside `.uxt-audit` | pages/ux-audit.html |
-| `uxt-audit-h4` | inside `.uxt-audit` | pages/ux-audit.html, partials/sections/audit-signs.html |
+| `uxt-audit-areas-text` | inside `.uxt-audit` | pages/ux-audit.html |
+| `uxt-audit-aside` | inside `.uxt-audit` | pages/ux-audit.html |
+| `uxt-audit-branch` | inside `.uxt-audit` | partials/graphics/audit-branch.html |
+| `uxt-audit-case` | inside `.uxt-audit` | pages/ux-audit.html |
+| `uxt-audit-case-app` | inside `.uxt-audit` | partials/graphics/audit-case-alfred.html |
+| `uxt-audit-case-head` | inside `.uxt-audit` | pages/ux-audit.html |
+| `uxt-audit-case-logo` | inside `.uxt-audit` | pages/ux-audit.html |
+| `uxt-audit-case-steps` | inside `.uxt-audit` | pages/ux-audit.html |
+| `uxt-audit-check` | inside `.uxt-audit` | partials/sections/audit-signs-b.html |
+| `uxt-audit-check-box` | inside `.uxt-audit` | partials/sections/audit-signs-b.html |
+| `uxt-audit-check-list` | inside `.uxt-audit` | partials/sections/audit-signs-b.html |
+| `uxt-audit-check-panel` | inside `.uxt-audit` | partials/sections/audit-signs-b.html |
+| `uxt-audit-close` | inside `.uxt-audit` | partials/sections/audit-layers.html |
+| `uxt-audit-compare` | inside `.uxt-audit` | pages/ux-audit.html |
+| `uxt-audit-core` | inside `.uxt-audit` | partials/sections/audit-layers-b.html |
+| `uxt-audit-core-grid` | inside `.uxt-audit` | partials/sections/audit-layers-b.html |
+| `uxt-audit-core-list` | inside `.uxt-audit` | partials/sections/audit-layers-b.html |
+| `uxt-audit-doc` | inside `.uxt-audit` | partials/sections/audit-report.html |
+| `uxt-audit-doc-agreed` | inside `.uxt-audit` | partials/sections/audit-report.html |
+| `uxt-audit-doc-board` | inside `.uxt-audit` | partials/sections/audit-report.html |
+| `uxt-audit-doc-chips` | inside `.uxt-audit` | partials/sections/audit-report.html |
+| `uxt-audit-doc-fix` | inside `.uxt-audit` | partials/sections/audit-report.html |
+| `uxt-audit-doc-foot` | inside `.uxt-audit` | partials/sections/audit-report.html |
+| `uxt-audit-doc-funnel` | inside `.uxt-audit` | partials/sections/audit-report.html |
+| `uxt-audit-doc-lead` | inside `.uxt-audit` | partials/sections/audit-report.html |
+| `uxt-audit-doc-list` | inside `.uxt-audit` | partials/sections/audit-report.html |
+| `uxt-audit-doc-main` | inside `.uxt-audit` | partials/sections/audit-report.html |
+| `uxt-audit-doc-note` | inside `.uxt-audit` | partials/sections/audit-report.html |
+| `uxt-audit-doc-quote` | inside `.uxt-audit` | partials/sections/audit-report.html |
+| `uxt-audit-doc-score` | inside `.uxt-audit` | partials/sections/audit-report.html |
+| `uxt-audit-doc-top` | inside `.uxt-audit` | partials/sections/audit-report.html |
+| `uxt-audit-dot` | inside `.uxt-audit` | pages/ux-audit.html, partials/graphics/audit-shop.html, partials/sections/audit-report.html |
+| `uxt-audit-foot` | inside `.uxt-audit` | pages/ux-audit.html |
+| `uxt-audit-glass` | inside `.uxt-audit` | pages/ux-audit.html, partials/graphics/audit-shop.html |
 | `uxt-audit-hero` | inside `.uxt-audit` | pages/ux-audit.html |
-| `uxt-audit-hero-content` | inside `.uxt-audit` | pages/ux-audit.html |
-| `uxt-audit-hero-intro` | inside `.uxt-audit` | pages/ux-audit.html |
-| `uxt-audit-layer` | inside `.uxt-audit` | partials/sections/audit-trace.html |
-| `uxt-audit-layer-art` | inside `.uxt-audit` | partials/sections/audit-trace.html |
-| `uxt-audit-line` | inside `.uxt-audit` | partials/graphics/audit-hero-scene.html |
-| `uxt-audit-mini` | inside `.uxt-audit` | pages/ux-audit.html |
-| `uxt-audit-mini-bars` | inside `.uxt-audit` | pages/ux-audit.html |
-| `uxt-audit-mini-field` | inside `.uxt-audit` | pages/ux-audit.html |
-| `uxt-audit-mini-head` | inside `.uxt-audit` | pages/ux-audit.html |
-| `uxt-audit-mini-phone` | inside `.uxt-audit` | pages/ux-audit.html |
-| `uxt-audit-mini-row` | inside `.uxt-audit` | pages/ux-audit.html |
-| `uxt-audit-mini-steps` | inside `.uxt-audit` | pages/ux-audit.html |
-| `uxt-audit-needs` | inside `.uxt-audit` | pages/ux-audit.html |
-| `uxt-audit-needs-head` | inside `.uxt-audit` | pages/ux-audit.html |
-| `uxt-audit-needs-list` | inside `.uxt-audit` | pages/ux-audit.html |
+| `uxt-audit-hero-grid` | inside `.uxt-audit` | pages/ux-audit.html |
+| `uxt-audit-hero-text` | inside `.uxt-audit` | pages/ux-audit.html |
+| `uxt-audit-layer` | inside `.uxt-audit` | partials/sections/audit-layers.html |
+| `uxt-audit-layer-heads` | inside `.uxt-audit` | partials/sections/audit-layers.html |
+| `uxt-audit-layer-line` | inside `.uxt-audit` | partials/sections/audit-layers.html |
+| `uxt-audit-layers` | inside `.uxt-audit` | partials/sections/audit-layers.html |
+| `uxt-audit-mini` | inside `.uxt-audit` | partials/sections/audit-signs.html |
 | `uxt-audit-next` | inside `.uxt-audit` | pages/ux-audit.html |
-| `uxt-audit-next-box` | inside `.uxt-audit` | pages/ux-audit.html |
+| `uxt-audit-next-grid` | inside `.uxt-audit` | pages/ux-audit.html |
 | `uxt-audit-next-list` | inside `.uxt-audit` | pages/ux-audit.html |
 | `uxt-audit-next-text` | inside `.uxt-audit` | pages/ux-audit.html |
-| `uxt-audit-node` | inside `.uxt-audit` | partials/sections/audit-trace.html |
-| `uxt-audit-note` | inside `.uxt-audit` | partials/graphics/audit-hero-scene.html |
-| `uxt-audit-note-form` | inside `.uxt-audit` | partials/graphics/audit-hero-scene.html |
-| `uxt-audit-note-headline` | inside `.uxt-audit` | partials/graphics/audit-hero-scene.html |
-| `uxt-audit-note-label` | inside `.uxt-audit` | partials/graphics/audit-hero-scene.html |
-| `uxt-audit-note-price` | inside `.uxt-audit` | partials/graphics/audit-hero-scene.html |
-| `uxt-audit-note-score` | inside `.uxt-audit` | partials/graphics/audit-hero-scene.html |
-| `uxt-audit-note-title` | inside `.uxt-audit` | partials/graphics/audit-hero-scene.html |
-| `uxt-audit-p-14` | inside `.uxt-audit` | pages/ux-audit.html |
-| `uxt-audit-paper` | inside `.uxt-audit` | partials/sections/audit-report.html |
-| `uxt-audit-paper-foot` | inside `.uxt-audit` | partials/sections/audit-report.html |
-| `uxt-audit-paper-label` | inside `.uxt-audit` | partials/sections/audit-report.html |
-| `uxt-audit-paper-meta` | inside `.uxt-audit` | partials/sections/audit-report.html |
-| `uxt-audit-paper-title` | inside `.uxt-audit` | partials/sections/audit-report.html |
-| `uxt-audit-paper-top` | inside `.uxt-audit` | partials/sections/audit-report.html |
-| `uxt-audit-part` | inside `.uxt-audit` | partials/sections/audit-report.html |
-| `uxt-audit-part-icon` | inside `.uxt-audit` | not used yet |
+| `uxt-audit-note-drop` | inside `.uxt-audit` | partials/graphics/audit-shop.html |
+| `uxt-audit-note-flag` | inside `.uxt-audit` | partials/graphics/audit-shop.html |
+| `uxt-audit-note-score` | inside `.uxt-audit` | partials/graphics/audit-shop.html |
+| `uxt-audit-numbers` | inside `.uxt-audit` | pages/ux-audit.html |
+| `uxt-audit-offer` | inside `.uxt-audit` | partials/sections/audit-parts.html |
+| `uxt-audit-offer-text` | inside `.uxt-audit` | partials/sections/audit-parts.html |
+| `uxt-audit-offer-wide` | inside `.uxt-audit` | partials/sections/audit-parts.html |
+| `uxt-audit-offers` | inside `.uxt-audit` | partials/sections/audit-parts.html |
+| `uxt-audit-pane` | inside `.uxt-audit` | partials/sections/audit-parts.html |
+| `uxt-audit-parts` | inside `.uxt-audit` | partials/sections/audit-parts.html |
 | `uxt-audit-pick` | inside `.uxt-audit` | partials/sections/audit-report.html |
-| `uxt-audit-pin` | inside `.uxt-audit` | partials/graphics/audit-hero-scene.html, partials/sections/audit-report.html |
-| `uxt-audit-plan-after` | inside `.uxt-audit` | pages/ux-audit.html |
-| `uxt-audit-plan-bar` | inside `.uxt-audit` | pages/ux-audit.html |
-| `uxt-audit-plan-before` | inside `.uxt-audit` | pages/ux-audit.html |
-| `uxt-audit-plan-data` | inside `.uxt-audit` | pages/ux-audit.html |
-| `uxt-audit-plan-head` | inside `.uxt-audit` | pages/ux-audit.html |
-| `uxt-audit-plan-label` | inside `.uxt-audit` | pages/ux-audit.html |
-| `uxt-audit-plan-rank` | inside `.uxt-audit` | pages/ux-audit.html |
-| `uxt-audit-plan-row` | inside `.uxt-audit` | pages/ux-audit.html |
-| `uxt-audit-plan-rows` | inside `.uxt-audit` | pages/ux-audit.html |
-| `uxt-audit-plan-send` | inside `.uxt-audit` | pages/ux-audit.html |
-| `uxt-audit-plan-stage` | inside `.uxt-audit` | pages/ux-audit.html |
-| `uxt-audit-plan-total` | inside `.uxt-audit` | pages/ux-audit.html |
-| `uxt-audit-plan-walk` | inside `.uxt-audit` | pages/ux-audit.html |
-| `uxt-audit-preview` | inside `.uxt-audit` | partials/sections/audit-report.html |
-| `uxt-audit-promise` | inside `.uxt-audit` | pages/ux-audit.html |
-| `uxt-audit-promise-icon` | inside `.uxt-audit` | not used yet |
+| `uxt-audit-product` | inside `.uxt-audit` | partials/sections/audit-signs-b.html |
 | `uxt-audit-proof` | inside `.uxt-audit` | pages/ux-audit.html |
-| `uxt-audit-proof-grid` | inside `.uxt-audit` | pages/ux-audit.html |
+| `uxt-audit-quiet` | inside `.uxt-audit` | pages/ux-audit.html |
 | `uxt-audit-quote` | inside `.uxt-audit` | pages/ux-audit.html |
-| `uxt-audit-ready` | inside `.uxt-audit` | pages/ux-audit.html, partials/sections/audit-trace.html |
-| `uxt-audit-ready-light` | inside `.uxt-audit` | pages/ux-audit.html |
 | `uxt-audit-report` | inside `.uxt-audit` | partials/sections/audit-report.html |
-| `uxt-audit-result` | inside `.uxt-audit` | pages/ux-audit.html |
-| `uxt-audit-result-agentselect` | inside `.uxt-audit` | pages/ux-audit.html |
-| `uxt-audit-result-panel` | inside `.uxt-audit` | pages/ux-audit.html |
-| `uxt-audit-result-voro` | inside `.uxt-audit` | pages/ux-audit.html |
-| `uxt-audit-ring` | inside `.uxt-audit` | partials/graphics/audit-hero-scene.html |
-| `uxt-audit-runs` | inside `.uxt-audit` | pages/ux-audit.html |
-| `uxt-audit-scene` | inside `.uxt-audit` | partials/graphics/audit-hero-scene.html |
-| `uxt-audit-scores` | inside `.uxt-audit` | partials/sections/audit-report.html |
+| `uxt-audit-runs` | inside `.uxt-audit` | partials/sections/audit-timeline.html |
+| `uxt-audit-runs-facts` | inside `.uxt-audit` | partials/sections/audit-timeline.html |
+| `uxt-audit-runs-grid` | inside `.uxt-audit` | partials/sections/audit-timeline.html |
+| `uxt-audit-runs-side` | inside `.uxt-audit` | partials/sections/audit-timeline.html |
+| `uxt-audit-scene` | inside `.uxt-audit` | partials/graphics/audit-shop.html |
+| `uxt-audit-scene-line` | inside `.uxt-audit` | partials/graphics/audit-shop.html |
+| `uxt-audit-score` | inside `.uxt-audit` | pages/ux-audit.html |
+| `uxt-audit-score-bar` | inside `.uxt-audit` | pages/ux-audit.html |
+| `uxt-audit-scorecard` | inside `.uxt-audit` | pages/ux-audit.html |
+| `uxt-audit-scorecard-foot` | inside `.uxt-audit` | pages/ux-audit.html |
+| `uxt-audit-scorecard-head` | inside `.uxt-audit` | pages/ux-audit.html |
+| `uxt-audit-scorecard-total` | inside `.uxt-audit` | pages/ux-audit.html |
+| `uxt-audit-selfcheck` | inside `.uxt-audit` | partials/sections/audit-signs-b.html |
+| `uxt-audit-selfcheck-grid` | inside `.uxt-audit` | partials/sections/audit-signs-b.html |
+| `uxt-audit-shop` | inside `.uxt-audit` | partials/graphics/audit-shop.html |
+| `uxt-audit-shop-bar` | inside `.uxt-audit` | partials/graphics/audit-shop.html |
+| `uxt-audit-shop-body` | inside `.uxt-audit` | partials/graphics/audit-shop.html |
+| `uxt-audit-shop-cta` | inside `.uxt-audit` | partials/graphics/audit-shop.html |
+| `uxt-audit-shop-flag` | inside `.uxt-audit` | partials/graphics/audit-shop.html |
+| `uxt-audit-shop-more` | inside `.uxt-audit` | partials/graphics/audit-shop.html |
+| `uxt-audit-shop-name` | inside `.uxt-audit` | partials/graphics/audit-shop.html |
+| `uxt-audit-shop-nav` | inside `.uxt-audit` | partials/graphics/audit-shop.html |
+| `uxt-audit-shop-photo` | inside `.uxt-audit` | partials/graphics/audit-shop.html |
+| `uxt-audit-shop-price` | inside `.uxt-audit` | partials/graphics/audit-shop.html |
+| `uxt-audit-shop-swatches` | inside `.uxt-audit` | partials/graphics/audit-shop.html |
 | `uxt-audit-sign` | inside `.uxt-audit` | partials/sections/audit-signs.html |
-| `uxt-audit-sign-box` | inside `.uxt-audit` | partials/sections/audit-signs.html |
+| `uxt-audit-sign-foot` | inside `.uxt-audit` | partials/sections/audit-signs.html |
+| `uxt-audit-sign-grid` | inside `.uxt-audit` | partials/sections/audit-signs.html |
+| `uxt-audit-sign-text` | inside `.uxt-audit` | partials/sections/audit-signs.html |
 | `uxt-audit-signs` | inside `.uxt-audit` | partials/sections/audit-signs.html |
-| `uxt-audit-signs-card` | inside `.uxt-audit` | partials/sections/audit-signs.html |
-| `uxt-audit-signs-list` | inside `.uxt-audit` | partials/sections/audit-signs.html |
-| `uxt-audit-signs-panel` | inside `.uxt-audit` | partials/sections/audit-signs.html |
-| `uxt-audit-slate` | inside `.uxt-audit` | pages/ux-audit.html |
-| `uxt-audit-soft` | inside `.uxt-audit` | pages/ux-audit.html, partials/sections/audit-report.html, partials/sections/audit-signs.html +1 |
-| `uxt-audit-spot` | inside `.uxt-audit` | partials/graphics/audit-hero-scene.html |
-| `uxt-audit-tag` | inside `.uxt-audit` | pages/ux-audit.html, partials/sections/audit-trace.html |
-| `uxt-audit-tally` | inside `.uxt-audit` | partials/sections/audit-signs.html |
-| `uxt-audit-tally-of` | inside `.uxt-audit` | partials/sections/audit-signs.html |
-| `uxt-audit-trace` | inside `.uxt-audit` | partials/sections/audit-trace.html |
-| `uxt-audit-trace-list` | inside `.uxt-audit` | partials/sections/audit-trace.html |
+| `uxt-audit-stack-art` | inside `.uxt-audit` | partials/graphics/audit-stack.html |
+| `uxt-audit-stage` | inside `.uxt-audit` | partials/sections/audit-timeline.html |
+| `uxt-audit-stage-card` | inside `.uxt-audit` | partials/sections/audit-timeline.html |
+| `uxt-audit-stage-duo` | inside `.uxt-audit` | partials/sections/audit-timeline.html |
+| `uxt-audit-stage-get` | inside `.uxt-audit` | partials/sections/audit-timeline.html |
+| `uxt-audit-stage-head` | inside `.uxt-audit` | partials/sections/audit-timeline.html |
+| `uxt-audit-stages` | inside `.uxt-audit` | partials/sections/audit-timeline.html |
+| `uxt-audit-stamp` | inside `.uxt-audit` | pages/ux-audit.html, partials/sections/audit-report.html |
+| `uxt-audit-story` | inside `.uxt-audit` | pages/ux-audit.html |
+| `uxt-audit-story-grid` | inside `.uxt-audit` | pages/ux-audit.html |
+| `uxt-audit-story-text` | inside `.uxt-audit` | pages/ux-audit.html |
+| `uxt-audit-tab` | inside `.uxt-audit` | partials/sections/audit-report.html |
+| `uxt-audit-table` | inside `.uxt-audit` | pages/ux-audit.html |
+| `uxt-audit-tag` | inside `.uxt-audit` | partials/sections/audit-signs.html |
+| `uxt-audit-tally` | inside `.uxt-audit` | partials/sections/audit-signs-b.html |
+| `uxt-audit-threads` | inside `.uxt-audit` | partials/graphics/audit-threads.html |
+| `uxt-audit-tiles` | inside `.uxt-audit` | partials/sections/audit-parts.html |
+| `uxt-audit-type-b` | inside `.uxt-audit` | partials/graphics/audit-case-alfred.html |
+| `uxt-audit-type-bb` | inside `.uxt-audit` | partials/graphics/audit-case-alfred.html |
+| `uxt-audit-type-h` | inside `.uxt-audit` | partials/graphics/audit-case-alfred.html |
+| `uxt-audit-verdict` | inside `.uxt-audit` | partials/sections/audit-signs-b.html |
+| `uxt-audit-verdict-text` | inside `.uxt-audit` | partials/sections/audit-signs-b.html |
 | `uxt-audit-viewer` | inside `.uxt-audit` | partials/sections/audit-report.html |
 | `uxt-audit-voice` | inside `.uxt-audit` | pages/ux-audit.html |
-| `uxt-audit-voice-face` | inside `.uxt-audit` | pages/ux-audit.html |
-| `uxt-audit-voice-foot` | inside `.uxt-audit` | pages/ux-audit.html |
+| `uxt-audit-voice-who` | inside `.uxt-audit` | pages/ux-audit.html |
+| `uxt-audit-when-0` | inside `.uxt-audit` | partials/sections/audit-signs-b.html |
+| `uxt-audit-when-1` | inside `.uxt-audit` | partials/sections/audit-signs-b.html |
+| `uxt-audit-when-2` | inside `.uxt-audit` | partials/sections/audit-signs-b.html |
 | `uxt-audit-why` | inside `.uxt-audit` | pages/ux-audit.html |
-| `uxt-audit-why-blank` | inside `.uxt-audit` | pages/ux-audit.html |
-| `uxt-audit-why-grid` | inside `.uxt-audit` | pages/ux-audit.html |
-| `uxt-audit-why-item` | inside `.uxt-audit` | pages/ux-audit.html |
-| `uxt-audit-why-mark` | inside `.uxt-audit` | pages/ux-audit.html |
-| `uxt-audit-why-row` | inside `.uxt-audit` | pages/ux-audit.html |
-| `uxt-audit-why-text` | inside `.uxt-audit` | pages/ux-audit.html |
-| `uxt-audit-window` | inside `.uxt-audit` | partials/graphics/audit-hero-scene.html |
-| `uxt-audit-window-bar` | inside `.uxt-audit` | partials/graphics/audit-hero-scene.html |
-| `uxt-audit-window-body` | inside `.uxt-audit` | partials/graphics/audit-hero-scene.html |
-| `uxt-audit-window-chart` | inside `.uxt-audit` | partials/graphics/audit-hero-scene.html |
-| `uxt-audit-window-cta` | inside `.uxt-audit` | partials/graphics/audit-hero-scene.html |
-| `uxt-audit-window-form` | inside `.uxt-audit` | partials/graphics/audit-hero-scene.html |
-| `uxt-audit-window-label` | inside `.uxt-audit` | partials/graphics/audit-hero-scene.html |
-| `uxt-audit-window-nav` | inside `.uxt-audit` | partials/graphics/audit-hero-scene.html |
-| `uxt-audit-window-title` | inside `.uxt-audit` | partials/graphics/audit-hero-scene.html |
+| `uxt-audit-why-list` | inside `.uxt-audit` | pages/ux-audit.html |
+| `uxt-audit-why-stats` | inside `.uxt-audit` | pages/ux-audit.html |
+| `uxt-audit-why-top` | inside `.uxt-audit` | pages/ux-audit.html |
 | `uxt-button` | anywhere | global/footer-global.html, pages/homepage.html, pages/what-we-do.html +11 |
-| `uxt-faq-grid` | inside `.uxt-home` | pages/homepage.html, pages/ux-audit.html, pages/what-we-do.html +1 |
-| `uxt-faq-item` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/elements/faq-item-open.html +2 |
+| `uxt-container` | anywhere | global/footer-global.html, pages/careers.html, pages/homepage.html +22 |
 | `uxt-h1` | anywhere | pages/careers.html, pages/homepage.html, pages/ux-audit.html +3 |
-| `uxt-h2` | anywhere | global/footer-global.html, pages/careers.html, pages/homepage.html +15 |
-| `uxt-h3` | anywhere | pages/careers.html, pages/homepage.html, pages/ux-audit.html +10 |
-| `uxt-h3-sm` | anywhere | pages/careers.html, pages/homepage.html, pages/ux-audit.html +10 |
+| `uxt-h2` | anywhere | global/footer-global.html, pages/careers.html, pages/homepage.html +16 |
+| `uxt-h3` | anywhere | pages/careers.html, pages/homepage.html, pages/ux-audit.html +13 |
+| `uxt-h3-sm` | anywhere | pages/careers.html, pages/homepage.html, pages/ux-audit.html +11 |
 | `uxt-heading` | anywhere | global/footer-global.html, pages/homepage.html, pages/what-we-do.html +13 |
+| `uxt-label` | anywhere | global/footer-global.html, pages/careers.html, pages/ux-audit.html +3 |
 | `uxt-logos` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/hero.html +1 |
 | `uxt-logos-title` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/hero.html +1 |
-| `uxt-p` | anywhere | pages/careers.html, pages/homepage.html, pages/ux-audit.html +20 |
+| `uxt-p` | anywhere | pages/careers.html, pages/homepage.html, pages/ux-audit.html +24 |
+| `uxt-p-lg` | anywhere | pages/careers.html, pages/homepage.html, pages/ux-audit.html +3 |
+| `uxt-p-xs` | anywhere | pages/ux-audit.html, pages/what-we-do.html, partials/elements/placeholder.html +8 |
+| `uxt-section` | anywhere | global/footer-global.html, pages/careers.html, pages/homepage.html +22 |
+| `uxt-subheading` | anywhere | global/footer-global.html, pages/careers.html, pages/homepage.html +18 |
 | `uxt-white` | anywhere | global/footer-global.html, pages/careers.html, pages/homepage.html +9 |
 
 ## src/css/hooks.json: 

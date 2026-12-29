@@ -40,9 +40,13 @@ Icons: `<!-- @icon name size="32" class="uxt-…" -->` inlines a Phosphor Light 
 | `faq.html` | FAQ, two columns | `.uxt-home` | `uxt-faq-col`, `uxt-faq-item` (use `elements/faq-item.html`) |
 | `capabilities.html` | Sticky tabs + stacked capability cards | `.uxt-wwd` only | `uxt-cap-tab`, `uxt-cap-card`. Needs `capabilities-script.html` once at the end of the page |
 | `why.html` | Why choose UXTeam, four icon columns | `.uxt-wwd` only | `uxt-why-item`, `uxt-why-icon` |
-| `audit-signs.html` | Six tickable signs with a live count (CSS only) | `.uxt-audit` only | `uxt-audit-sign`, `uxt-audit-tally` |
-| `audit-trace.html` | One finding through four layers, on the dark band | `.uxt-audit` only | `uxt-audit-layer`, `uxt-audit-layer-art` |
-| `audit-report.html` | Report viewer: pick one of five deliverables, see its page (CSS only) | `.uxt-audit` only | `uxt-audit-pick`, `uxt-audit-part`, `uxt-audit-preview` |
+| `audit-signs.html` | Four quote cards, each with a small drawing and what we'd look at | `.uxt-audit` only | `uxt-audit-sign` |
+| `audit-signs-b.html` | Self-check: six tick rows light up a wireframe, with a live count and verdict (CSS only) | `.uxt-audit` only | `uxt-audit-selfcheck`, `uxt-audit-verdict-text` |
+| `audit-layers.html` | One finding through four questions, as a dark table | `.uxt-audit` only | `uxt-audit-layer` |
+| `audit-layers-b.html` | The same four layers as a glass stack (`graphics/audit-stack.html`) | `.uxt-audit` only | `uxt-audit-core`, `uxt-audit-core-list` |
+| `audit-parts.html` | The five deliverables as cards with glass drawings | `.uxt-audit` only | `uxt-audit-tiles` |
+| `audit-report.html` | Sample report in five tabs, an accordion on mobile (CSS only) | `.uxt-audit` only | `uxt-audit-viewer`, `uxt-audit-tab`, `uxt-audit-doc` |
+| `audit-timeline.html` | Four stages with We do, You give and You get, beside a sticky heading | `.uxt-audit` only | `uxt-audit-timeline` |
 
 A section that works only inside `.uxt-wwd` or `.uxt-about` is used on another page only after its styles move to a shared PART (CSS-GUIDE 5.4).
 
