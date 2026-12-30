@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.1.40 · 30 Dec 2026
+
+- UX Audit, How it runs: the time is on the left, the audit name on the right, and the day blocks below.
+
 ## 2.1.39 · 30 Dec 2026
 
 - UX Audit, How it runs: back to the board from 2.1.37 with a block per business day, plus one line across it that says both audits include all four steps.

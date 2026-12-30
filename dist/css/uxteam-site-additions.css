@@ -4079,8 +4079,6 @@
 }
 
 .uxt-audit .uxt-audit-spans .uxt-audit-span {
-    grid-row: 1;
-    grid-column: 2;
     font-family: var(--uxt-font-aeonik) !important;
     font-size: 26px;
     line-height: 1.2;
@@ -4549,6 +4547,11 @@
     .uxt-audit .uxt-audit-give,
     .uxt-audit .uxt-audit-gives .uxt-audit-give.is-locked {
         padding: 18px !important;
+    }
+
+    .uxt-audit .uxt-audit-spans .uxt-audit-span {
+        font-size: 21px;
+        white-space: nowrap;
     }
 }
 
