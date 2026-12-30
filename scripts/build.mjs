@@ -122,7 +122,26 @@ document.querySelectorAll('.uxt-faq-question').forEach(function (b) {
 });
 </script>`;
 
+/* The one exception, only when the owner asks for it (LLM.md 16.5): a page with
+ * <!-- footer only: uxt-key-end --> ends with the main footer from footer-global.html, no
+ * Let's talk, in a wrapper with that class for the page's own background. Its Let's Talk
+ * button opens the booking page. Both go to dist/wordpress/header-<page>.html and
+ * footer-<page>.html, to use on that page in place of the shared ones. */
+const FOOTER_ONLY = /<!--\s*footer only: (uxt-[a-z0-9-]+)\s*-->/;
+function ownShell(body) {
+  const only = body.match(FOOTER_ONLY);
+  if (!only) return null;
+  const footer = globalPart('footer-global.html');
+  const i = footer.search(/<!-- =+ 2\. MAIN FOOTER/);
+  if (i < 0) throw new Error('footer-global.html: "2. MAIN FOOTER" comment not found');
+  return {
+    header: siteHeader(LIGHT_HEADER.test(body)).replace('href="#book-call"', `href="${LIVE}/book-a-discovery-call/"`),
+    footer: `<div class="uxt-full ${only[1]}">\n${footer.slice(i).trim()}\n</div>`,
+  };
+}
+
 function previewDoc(title, body) {
+  const own = ownShell(body);
   return `<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -134,9 +153,9 @@ function previewDoc(title, body) {
 <style>body{margin:0}</style>
 </head>
 <body>
-${forPreview(siteHeader(LIGHT_HEADER.test(body)))}
+${forPreview(own ? own.header : siteHeader(LIGHT_HEADER.test(body)))}
 ${forPreview(body)}
-${forPreview(inlineFooterImages(globalPart('site-footer-new.html')))}
+${forPreview(own ? own.footer : inlineFooterImages(globalPart('site-footer-new.html')))}
 ${STANDIN_JS}
 </body>
 </html>
@@ -161,6 +180,8 @@ export function build({ quiet = false } = {}) {
     const body = expand(readFileSync(join(SRC, 'pages', f), 'utf8'), f).trim() + '\n';
     writeFileSync(join(DIST, 'wordpress', f), body);
     const title = basename(f, '.html').replace(/-/g, ' ').replace(/^./, (c) => c.toUpperCase());
+    const own = ownShell(body);
+    if (own) for (const part of ['header', 'footer']) writeFileSync(join(DIST, 'wordpress', `${part}-${f}`), own[part] + '\n');
     writeFileSync(join(DIST, 'preview', f), previewDoc(title, body));
   }
 

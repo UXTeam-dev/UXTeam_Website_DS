@@ -277,7 +277,9 @@ for (const f of pages) {
   const built = join(ROOT, 'dist', 'wordpress', basename(f));
   const preview = join(ROOT, 'dist', 'preview', basename(f));
   const shown = existsSync(preview) ? readFileSync(preview, 'utf8') : '';
-  if (!/<header class="uxt-full uxt-site-header/.test(shown) || !/class="uxt-full uxt-site-end"/.test(shown) || /preview-header|uxt-cta-box/.test(shown)) repo.error(`dist/preview/${basename(f)} does not show the site header and footer (src/global/site-header-new.html, site-footer-new.html). Merge the latest main and run npm run build (${G} 3.2).`);
+  // A page the owner wants with the footer only names its own wrapper (LLM.md 16.5)
+  const end = (readFileSync(f, 'utf8').match(/<!--\s*footer only: (uxt-[a-z0-9-]+)\s*-->/) || [])[1] || 'uxt-site-end';
+  if (!/<header class="uxt-full uxt-site-header/.test(shown) || !shown.includes(`class="uxt-full ${end}"`) || /preview-header|uxt-cta-box/.test(shown)) repo.error(`dist/preview/${basename(f)} does not show the site header and footer (src/global/site-header-new.html, site-footer-new.html). Merge the latest main and run npm run build (${G} 3.2).`);
   if (!existsSync(built)) repo.error(`dist/wordpress/${basename(f)} is missing. Run npm run build.`);
   else if (readFileSync(built, 'utf8') !== expand(readFileSync(f, 'utf8'), basename(f)).trim() + '\n') repo.error(`dist/wordpress/${basename(f)} is out of date. Run npm run build.`);
 }

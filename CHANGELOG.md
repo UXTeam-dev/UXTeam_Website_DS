@@ -2,6 +2,12 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.3.4 · 30 Dec 2026
+
+CX audit blueprint keeps its solid Navy footer without Let's talk, by the owner's choice, as the one exception to the shared footer rule (LLM.md 16.5). Every other page keeps the shared header and footer.
+- `scripts/build.mjs` and `scripts/check.mjs` read the page's `footer only` marker again.
+- **Handover:** on this page use `dist/wordpress/header-cx-audit-blueprint.html` and `footer-cx-audit-blueprint.html`.
+
 ## 2.3.3 · 30 Dec 2026
 
 CX audit blueprint: store merchandise added to the journey map on all three tabs, by the owner's request: "Merchandise" in Explores and "Buy merchandise" in Takes a step, joined to Checkout, plus one drop-off.

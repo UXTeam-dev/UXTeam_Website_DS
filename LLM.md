@@ -1161,6 +1161,7 @@ A page task adds a page, and the new sections that page needs as reusable sectio
 
 - **`npm run build` adds both to every preview.** `npm run check` fails if a preview does not show them.
 - **The menu:** What We Do, White Label, Success Stories, Company (About Us, Contact Us, How We Work, Why Choose UXTeam), Insights, and the "Let's Talk" button. When the live menu changes, change it in this one file, never in a page.
+- **Exception, only when the owner asks:** the CX audit blueprint ends with a solid Navy footer and no Let's talk (owner, 30 Dec 2026). `<!-- footer only: uxt-cxaudit-end -->` in the page does this; the build writes that page's own `header-<page>.html` and `footer-<page>.html`. Keep it when merging, and don't use it on another page without being asked.
 - **Light hero:** put `Site header: light` in the page's opening comment. The logo, menu and button turn navy. Without it the header is white, for dark heroes.
 - **Sharing a page** (a standalone HTML file, an artifact, a screenshot, a Figma export): make it from `dist/preview/<page>.html`, so the header and footer come with it.
 - **Working on an older branch:** merge the latest `main` first. If the branch has its own version of the preview header or footer in `scripts/build.mjs`, keep the one from `main`.
