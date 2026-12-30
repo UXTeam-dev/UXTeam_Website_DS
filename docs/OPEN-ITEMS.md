@@ -14,6 +14,15 @@ Things that are placeholders, pending a decision, or waiting for a file. Remove 
 | Insights pages end with the footer only | The booking card is global; switching it off for Insights is a WordPress setting | Pages keep the global booking card |
 | Agree PART S (`uxt-placeholder`, `uxt-nowrap`) | The first new PART, global, for image placeholders and no-wrap spans | In `dist/css/uxteam-site-additions.css`, not live yet |
 
+## New site header and footer (`src/global/site-header-new.html`, `site-footer-new.html`)
+
+| Item | Until then |
+|---|---|
+| Put both on the live site, with PART X and PART AG, and turn off Salient's header and the older footer global section | The live site keeps the older ones |
+| Upload both files in `assets/images/site-footer/` to `/wp-content/uploads/2026/12/`, same names | Previews carry the images themselves |
+| Careers link in the footer | The link shows, as designed. Publish the careers page or remove the link |
+| Send one real test message from the footer form on the live site | Tested only with a simulated reply |
+
 ## Careers page (`src/pages/careers.html`)
 
 | Item | Until then |
@@ -23,8 +32,7 @@ Things that are placeholders, pending a decision, or waiting for a file. Remove 
 | Our oath: the two images (`/wp-content/uploads/2026/04/Engagement-Approach-Image-scaled.webp`, the concrete wall, and `UXTeam-Oath-Img.webp`, the oath board) come from the current site's "Why agencies choose UXTeam" page. Check they exist at the same paths on the new site | Paths are set as on the current site |
 | How we hire: the four steps are a proposal | Shown without a placeholder at the owner's request; check with HR when convenient |
 | Why build your career here: six points, four from approved company facts plus Industry sessions and Recreation sessions from the old Life at UXTeam section (no pay or benefits named) | Confirm with Chintan; add real benefits when HR shares them |
-| Salient header in light mode for this page, as on About | Developer setting in WordPress |
-| The booking card ("Book a Discovery Call") is global, so it also shows on Careers | Decide whether Careers should end with the footer only, like Insights |
+| The booking card ("Book a Discovery Call") is global, so the Let's talk section also shows on Careers | Decide whether Careers should end with the footer only, like Insights |
 
 ## UX Strategy Workshop page (outline: `docs/content/ux-strategy-workshop.md`)
 
@@ -78,8 +86,6 @@ Each is built as a partial with a new PART the first time a page needs it (LLM.m
 ## Not designed yet
 
 - Tablet and mobile frames for Insights listing, Insights detail and About. They currently follow the rules of the designed pages (same breakpoints, the detail page TOC becomes the floating bottom menu).
-- Header navigation dropdowns (carets are ready as buttons).
-- Nav will change later; it is built as designed for now.
 
 ## Decisions made while building (old system pages, carry over when converting)
 

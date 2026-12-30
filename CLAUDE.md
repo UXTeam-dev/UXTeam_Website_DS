@@ -6,6 +6,8 @@ This repo is the coded design system and pages for the UXTeam website.
 
 **Before any markup or CSS, read [docs/CSS-GUIDE.md](docs/CSS-GUIDE.md). It is mandatory.** Pages use only the developers' `uxt-` classes listed in [docs/CLASS-REGISTRY.md](docs/CLASS-REGISTRY.md): no `<style>` blocks, no inline styles, no invented classes. New CSS is a new PART in `src/css/parts/`, written the developers' way. Never edit the developers' files (`src/css/uxteam-site.css`, `src/pages/homepage.html`, `src/pages/what-we-do.html`, `src/global/footer-global.html`).
 
+**Header and footer, on every page, always:** the real site header (`src/global/site-header-new.html`) and footer (`src/global/site-footer-new.html`) show on every page you design, change, share or export, without being asked. `npm run build` adds them; check they show before handing over, and share pages from `dist/preview/`. On an older branch, merge the latest `main` first so it has them. Details: LLM.md 16.5.
+
 ## Writing copy for a page
 
 When a page has no content file, or you need any fact about UXTeam:
