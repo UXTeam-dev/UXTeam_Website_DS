@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.1.38 · 30 Dec 2026
+
+- UX Audit, How it runs: each audit has its own full-width row with a check under all four steps, so the high-level audit no longer looks like it stops halfway. The line under the title says both audits include all four steps.
+
 ## 2.1.37 · 29 Dec 2026
 
 - UX Audit, What you get: no number in the title or intro. Where people leave uses real funnel stages: signed up, onboarded, activated, upgraded.

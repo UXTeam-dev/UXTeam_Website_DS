@@ -1,10 +1,11 @@
 <!--
-  SECTION: How it runs. One board: four equal steps on top, then both audits with a block for each business day.
-  One sentence per step, on purpose. Scope: PART AD (.uxt-audit). Steps go two by two at 1024 and below, one by one on phones.
+  SECTION: How it runs. One board: four equal steps on top, then one full-width row per audit with a check under every
+  step, because both audits include all four. Never place the two audits side by side: each would look like it covers
+  only the steps above it. One sentence per step, on purpose. Scope: PART AD (.uxt-audit). Steps go two by two at 1024 and below, one by one on phones.
 -->
 <div class="uxt-full uxt-section uxt-audit-runs">
   <div class="uxt-container">
-    <!-- @include partials/elements/heading.html sub="How it runs" title="One week for the big picture, two for the&nbsp;detail" -->
+    <!-- @include partials/elements/heading-intro.html sub="How it runs" title="One week for the big picture, two for the&nbsp;detail" intro="Both audits include all four steps. The detailed one goes&nbsp;deeper." -->
     <div class="uxt-audit-runs-board">
       <ol class="uxt-audit-steps">
         <li class="uxt-audit-step"><p class="uxt-accent">Before we start</p><!-- @icon handshake size="32" --><h3 class="uxt-h3-sm">Kickoff</h3><p class="uxt-p uxt-p-xs">We agree on the goal and a fixed&nbsp;fee.</p></li>
@@ -13,8 +14,8 @@
         <li class="uxt-audit-step"><p class="uxt-accent">When it suits you</p><!-- @icon chats-circle size="32" --><h3 class="uxt-h3-sm">Walkthrough</h3><p class="uxt-p uxt-p-xs">You see it all and pick what comes&nbsp;first.</p></li>
       </ol>
       <ul class="uxt-audit-spans">
-        <li><p class="uxt-label">High-level audit</p><span class="uxt-audit-days" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><p class="uxt-audit-span">1 business week</p></li>
-        <li><p class="uxt-label">Detailed audit</p><span class="uxt-audit-days" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><p class="uxt-audit-span">2 business weeks</p></li>
+        <li><p class="uxt-label">High-level audit</p><span class="uxt-audit-track" aria-hidden="true"><i></i><i></i><i></i><i></i></span><p class="uxt-audit-span">1 business week</p></li>
+        <li><p class="uxt-label">Detailed audit</p><span class="uxt-audit-track" aria-hidden="true"><i></i><i></i><i></i><i></i></span><p class="uxt-audit-span">2 business weeks</p></li>
       </ul>
     </div>
   </div>

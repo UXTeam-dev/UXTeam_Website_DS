@@ -624,7 +624,6 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 | `uxt-audit-compare` | inside `.uxt-audit` | pages/ux-audit.html |
 | `uxt-audit-core` | inside `.uxt-audit` | partials/sections/audit-layers.html |
 | `uxt-audit-cursor` | inside `.uxt-audit` | partials/sections/audit-parts.html |
-| `uxt-audit-days` | inside `.uxt-audit` | partials/sections/audit-timeline.html |
 | `uxt-audit-draw` | inside `.uxt-audit-area` | partials/sections/audit-parts.html, partials/sections/audit-signs.html |
 | `uxt-audit-finding` | inside `.uxt-audit` | partials/sections/audit-needs.html |
 | `uxt-audit-finding-text` | inside `.uxt-audit` | partials/sections/audit-needs.html |
@@ -717,6 +716,7 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 | `uxt-audit-tile-art` | inside `.uxt-audit` | partials/sections/audit-parts.html |
 | `uxt-audit-tile-text` | inside `.uxt-audit` | partials/sections/audit-parts.html |
 | `uxt-audit-tools` | inside `.uxt-audit` | partials/sections/audit-needs.html |
+| `uxt-audit-track` | inside `.uxt-audit` | partials/sections/audit-timeline.html |
 | `uxt-audit-up` | inside `.uxt-audit` | pages/ux-audit.html |
 | `uxt-audit-why` | inside `.uxt-audit` | pages/ux-audit.html |
 | `uxt-audit-why-list` | inside `.uxt-audit` | pages/ux-audit.html |
