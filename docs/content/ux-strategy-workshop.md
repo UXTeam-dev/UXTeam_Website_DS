@@ -55,6 +55,23 @@ Four sections score High, one over the limit of three (LLM.md 6.4). Section 4 ge
 
 **One example runs through the page.** The drawings in sections 1, 2, 4 and 6 use the example already on the approved board: people who want to get started and give up before they finish. It names no industry and no job role, so it fits a website, an app or an internal tool. It replaces the sign-up and demo example on the What we do card. It is invented, uses no client data and is labeled "Illustrative".
 
+### Layouts
+
+No two sections share a structure. Each layout comes from what the section says.
+
+| Section | Layout | Why |
+|---|---|---|
+| Hero | Flow drawing | Shows the order: we review, we lead, you get a plan |
+| The problem | Split with a loop | Guessing leads back to the start |
+| How it works | Three steps down | Each step leads to the next |
+| In the session | Wide rows, question to result | One decision at a time |
+| What we need from you | Checklist sheet beside the heading | It is a list to bring |
+| What you get | One large tile, four small | Each deliverable is previewed |
+| Is it right for you | Table | Choosing between three options |
+| What clients say | Client tabs | As on the B2B SaaS page |
+| Why UXTeam | Team photo, two numbers, reasons | The people are the proof |
+| After the workshop | One roadmap, three routes | The same plan can go three ways |
+
 ### Section 1. Hero
 
 - **Eyebrow:** UX strategy workshop
@@ -165,7 +182,9 @@ Quotes are word for word from the live site. The clients speak about working wit
 
 - **Eyebrow:** Why UXTeam
 - **Heading:** Why teams trust us to lead the room
-- **Intro:** We've designed 450+ projects in 8+ years, so we know what to ask and what to look for.
+- **Intro:** We know what to ask and what to look for, because we do this work every day.
+- **Photo:** the UXTeam team in the Ahmedabad studio
+- **Numbers:** 450+ projects designed, 8+ years in business
 
 | Title | Text |
 |---|---|

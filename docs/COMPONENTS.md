@@ -41,9 +41,9 @@ Icons: `<!-- @icon name size="32" class="uxt-…" -->` inlines a Phosphor Light 
 | `capabilities.html` | Sticky tabs + stacked capability cards | `.uxt-wwd` only | `uxt-cap-tab`, `uxt-cap-card`. Needs `capabilities-script.html` once at the end of the page |
 | `why.html` | Why choose UXTeam, four icon columns | `.uxt-wwd` only | `uxt-why-item`, `uxt-why-icon` |
 | `workshop-flow.html` | Hero drawing: what UXTeam reviews first, the session it leads, the plan | `.uxt-workshop` only | `uxt-workshop-flow` |
-| `workshop-answers.html` | Three problems joined to one statement | `.uxt-workshop` only | `uxt-workshop-issue`, `uxt-workshop-statement` |
-| `workshop-room.html` | Four things to bring, in a hairline row (never job titles), and a button | `.uxt-workshop` only | `uxt-workshop-role` |
-| `workshop-session.html` | Three decision columns on Deep Navy | `.uxt-workshop` only | `uxt-workshop-decision` |
+| `workshop-answers.html` | Split: how we help beside a loop of three problems | `.uxt-workshop` only | `uxt-workshop-loop`, `uxt-workshop-statement` |
+| `workshop-room.html` | Split: checklist sheet of four things to bring (never job titles), and a button | `.uxt-workshop` only | `uxt-workshop-sheet` |
+| `workshop-session.html` | Deep Navy band: three wide rows, question to result | `.uxt-workshop` only | `uxt-workshop-decision` |
 | `workshop-voices-script.html` | Script for the client tabs, once at the end of the page | `.uxt-workshop` only | `uxt-workshop-voices-tab` |
 | `workshop-leave.html` | One large roadmap tile, four small tiles | `.uxt-workshop` only | `uxt-workshop-tile`, `uxt-workshop-tile-main` |
 

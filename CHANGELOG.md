@@ -2,6 +2,12 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.5.0 · 30 Dec 2026
+
+UX Strategy Workshop: a different layout for each section, chosen from its content, instead of repeated card rows.
+- The problem: split with a loop. How it works: three steps down (no longer the homepage steps). In the session: wide rows. What we need from you: a checklist sheet. Why UXTeam: team photo and two numbers. After the workshop: one roadmap, three routes.
+- New image to upload: `assets/images/about/uxteam-team-studio.webp`, cropped from `team-photo.webp`.
+
 ## 2.4.0 · 30 Dec 2026
 
 UX Strategy Workshop: the page is now about how UXTeam runs the workshop, prepared rather than starting blind.

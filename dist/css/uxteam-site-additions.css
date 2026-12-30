@@ -748,15 +748,15 @@
    Scope: .uxt-workshop
    Reuses the homepage hero, logo strip, steps and FAQ (Part C). New here:
      1. The drawing of how we run it, under the hero text, and a hero gradient sized to it
-     2. Three problems joined to how we help
-     3. How we run it (homepage steps)
-     4. Three decisions on the page's Deep Navy band
-     5. What we need from you, four items in a hairline row
+     2. The problem as a loop, with how we help
+     3. How we run it, three steps down
+     4. Three decisions as wide rows on the page's Deep Navy band
+     5. What we need from you, as a checklist sheet
      6. What you leave with: one large tile, four small
      7. Comparison table, as on the UX Audit page (PART AD)
      8. Client quotes in tabs, as on the B2B SaaS page (PART W)
-     9. Why UXTeam
-    10. Three paths after the workshop
+     9. Why UXTeam, with the team photo
+    10. One roadmap, three routes
    Letter AE: letters up to AD are taken by pages on other branches.
    ===================================================================== */
 
@@ -809,19 +809,6 @@
 /* Labels at full strength, for contrast */
 .uxt-workshop .uxt-accent {
     opacity: 1 !important;
-}
-
-/* Top line of each decision: Problem, Journey, Priorities */
-.uxt-workshop .uxt-workshop-problem {
-    --uxt-workshop-tint: #f7ecf7;
-}
-
-.uxt-workshop .uxt-workshop-journey {
-    --uxt-workshop-tint: #e4f0ff;
-}
-
-.uxt-workshop .uxt-workshop-priorities {
-    --uxt-workshop-tint: #e4edd3;
 }
 
 /* ---------- 1. Hero ---------- */
@@ -966,60 +953,52 @@
     font-style: normal;
 }
 
+.uxt-workshop .uxt-workshop-center {
+    display: flex;
+    justify-content: center;
+    margin-top: 48px;
+}
+
+/* ---------- Split: heading on one side, the content on the other ---------- */
+.uxt-workshop .uxt-workshop-split {
+    display: grid;
+    grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+    align-items: center;
+    gap: 80px;
+}
+
+.uxt-workshop .uxt-workshop-split-flip {
+    grid-template-columns: minmax(0, 6fr) minmax(0, 5fr);
+}
+
+.uxt-workshop .uxt-workshop-split-flip .uxt-workshop-split-text {
+    order: 2;
+}
+
+.uxt-workshop .uxt-workshop-split .uxt-heading {
+    align-items: flex-start;
+    margin-bottom: 32px !important;
+    text-align: left;
+}
+
+.uxt-workshop .uxt-workshop-split .uxt-heading > .uxt-h2,
+.uxt-workshop .uxt-workshop-split .uxt-heading > .uxt-p {
+    margin-left: 0 !important;
+    text-align: left;
+}
+
 /* ---------- 2. The problem ---------- */
 .uxt-workshop .uxt-workshop-answers {
     padding-top: 80px;
 }
 
-.uxt-workshop .uxt-workshop-issues {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 30px;
-}
-
-.uxt-workshop .uxt-workshop-issue {
+.uxt-workshop .uxt-workshop-statement {
     display: flex;
     flex-direction: column;
     gap: 12px;
     padding: 32px;
-    border: 1px solid var(--uxt-color-border);
-    border-radius: 8px;
-    background: #ffffff;
-}
-
-.uxt-workshop .uxt-workshop-issue-art {
-    display: block;
-    margin: 0 0 20px -12px;
-}
-
-.uxt-workshop .uxt-workshop-issue .uxt-p {
-    margin: 0 !important;
-    padding: 0 !important;
-}
-
-.uxt-workshop .uxt-workshop-lines {
-    display: block;
-    width: 100%;
-    height: 96px;
-    color: var(--uxt-color-border);
-}
-
-.uxt-workshop .uxt-workshop-statement {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 16px;
-    max-width: 790px;
-    margin: 0 auto;
-    padding: 48px;
-    box-sizing: border-box;
     border-radius: 8px;
     background: var(--uxt-color-navy);
-    text-align: center;
-}
-
-.uxt-workshop .uxt-workshop-statement .uxt-accent {
-    color: var(--uxt-color-peach) !important;
 }
 
 .uxt-workshop .uxt-workshop-statement p {
@@ -1027,42 +1006,96 @@
     padding: 0 !important;
 }
 
-/* ---------- 5. What we need from you ---------- */
-.uxt-workshop .uxt-workshop-room {
-    padding-top: 80px;
+.uxt-workshop .uxt-workshop-statement .uxt-accent {
+    color: var(--uxt-color-peach) !important;
 }
 
-.uxt-workshop .uxt-workshop-roles {
+.uxt-workshop .uxt-workshop-loop {
+    position: relative;
+}
+
+.uxt-workshop .uxt-workshop-ring {
+    position: absolute;
+    top: 112px;
+    left: 50%;
+    display: block;
+    margin-left: -140px;
+}
+
+.uxt-workshop .uxt-workshop-issues {
     display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    border-top: 1px solid var(--uxt-color-border);
-    border-bottom: 1px solid var(--uxt-color-border);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 304px 40px;
 }
 
-.uxt-workshop .uxt-workshop-role {
+.uxt-workshop .uxt-workshop-issue {
     display: flex;
     flex-direction: column;
-    gap: 12px;
-    padding: 32px 20px;
+    gap: 8px;
 }
 
-.uxt-workshop .uxt-workshop-role + .uxt-workshop-role {
-    border-left: 1px solid var(--uxt-color-border);
-}
-
-.uxt-workshop .uxt-workshop-role .uxt-h3-sm {
-    margin-top: 12px !important;
-}
-
-.uxt-workshop .uxt-workshop-role .uxt-p {
-    text-wrap: balance;
-}
-
-.uxt-workshop .uxt-workshop-room-note {
-    max-width: 760px;
-    margin: 40px auto 0 !important;
+.uxt-workshop .uxt-workshop-issue:first-child {
+    grid-column: 1 / -1;
+    justify-self: center;
+    width: 380px;
+    max-width: 100%;
+    height: 100px;
     text-align: center;
-    text-wrap: balance;
+}
+
+.uxt-workshop .uxt-workshop-issue:nth-child(2) {
+    grid-column: 2;
+}
+
+.uxt-workshop .uxt-workshop-issue:nth-child(3) {
+    grid-row: 2;
+}
+
+.uxt-workshop .uxt-workshop-issue .uxt-p {
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+/* ---------- 3. How it works (three steps down) ---------- */
+.uxt-workshop .uxt-workshop-stairs {
+    container-type: inline-size;
+    display: grid;
+    gap: 40px;
+}
+
+.uxt-workshop .uxt-workshop-stair {
+    position: relative;
+    display: grid;
+    grid-template-columns: 64px minmax(0, 1fr);
+    gap: 32px;
+    width: 480px;
+    max-width: 100%;
+}
+
+.uxt-workshop .uxt-workshop-stair:nth-child(2) {
+    margin-left: 30%;
+}
+
+.uxt-workshop .uxt-workshop-stair:nth-child(3) {
+    margin-left: 60%;
+}
+
+.uxt-workshop .uxt-workshop-stair .uxt-h3 {
+    margin: 4px 0 12px !important;
+}
+
+/* The elbow from one step down to the next */
+.uxt-workshop .uxt-workshop-stair + .uxt-workshop-stair::before {
+    content: "";
+    position: absolute;
+    top: -108px;
+    right: calc(100% + 16px);
+    width: 312px;
+    height: 140px;
+    box-sizing: border-box;
+    border: solid var(--uxt-color-border);
+    border-width: 0 0 1px 1px;
+    border-radius: 0 0 0 20px;
 }
 
 /* ---------- 4. In the session (Deep Navy band) ---------- */
@@ -1071,22 +1104,16 @@
     background: linear-gradient(180deg, #0d1315 0%, rgba(10, 27, 51, 0.9) 98.24%);
 }
 
-.uxt-workshop .uxt-workshop-decisions {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    grid-template-rows: auto auto auto auto;
-    gap: 0 30px;
-}
-
 .uxt-workshop .uxt-workshop-decision {
     display: grid;
-    grid-row: span 4;
-    grid-template-rows: subgrid;
-    row-gap: 20px;
-    padding: 32px;
-    border: 1px solid #5c6d85;
-    border-top: 4px solid var(--uxt-workshop-tint);
-    border-radius: 8px;
+    grid-template-columns: 160px minmax(0, 1fr) 320px;
+    gap: 40px;
+    padding: 48px 0;
+    border-top: 1px solid #5c6d85;
+}
+
+.uxt-workshop .uxt-workshop-decision:last-child {
+    border-bottom: 1px solid #5c6d85;
 }
 
 .uxt-workshop .uxt-workshop-decision p {
@@ -1094,27 +1121,73 @@
     padding: 0 !important;
 }
 
-.uxt-workshop .uxt-workshop-decision > .uxt-p-sm {
+.uxt-workshop .uxt-workshop-decision .uxt-h3 {
+    max-width: 520px;
+    margin-bottom: 12px !important;
+    font-size: 34px !important;
+}
+
+.uxt-workshop .uxt-workshop-decision .uxt-p-sm {
+    max-width: 480px;
     color: #e4f0ff !important;
 }
 
 .uxt-workshop .uxt-workshop-decision .uxt-workshop-decided {
     display: flex;
     flex-direction: column;
-    gap: 4px;
-    margin-top: 8px !important;
-    padding-top: 20px !important;
-    border-top: 1px solid #5c6d85;
+    gap: 8px;
+    padding-left: 32px !important;
+    border-left: 1px solid #5c6d85;
+    font-size: 22px;
 }
 
 .uxt-workshop .uxt-workshop-decided .uxt-accent {
     color: var(--uxt-color-peach) !important;
 }
 
-/* ---------- 3. How it works (homepage steps, three across) ---------- */
-.uxt-workshop .uxt-steps {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 48px;
+/* ---------- 5. What we need from you ---------- */
+.uxt-workshop .uxt-workshop-room-note {
+    margin: 0 0 32px !important;
+}
+
+.uxt-workshop .uxt-workshop-desk {
+    padding: 48px 48px 0;
+    border-radius: 8px;
+    background: #f2f3f8;
+}
+
+.uxt-workshop .uxt-workshop-sheet {
+    padding: 16px 32px !important;
+    border: 1px solid var(--uxt-color-border);
+    border-bottom: 0;
+    border-radius: 8px 8px 0 0;
+    background: #ffffff;
+}
+
+.uxt-workshop .uxt-workshop-bring {
+    display: grid;
+    grid-template-columns: 24px minmax(0, 1fr);
+    gap: 4px 20px;
+    padding: 24px 0;
+}
+
+.uxt-workshop .uxt-workshop-bring + .uxt-workshop-bring {
+    border-top: 1px solid #c1ccde;
+}
+
+.uxt-workshop .uxt-workshop-bring .uxt-p {
+    grid-column: 2;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+.uxt-workshop .uxt-workshop-box {
+    width: 24px;
+    height: 24px;
+    margin-top: 2px;
+    box-sizing: border-box;
+    border: 1.5px solid var(--uxt-color-navy);
+    border-radius: 4px;
 }
 
 /* ---------- 6. What you leave with ---------- */
@@ -1262,12 +1335,6 @@
 
 .uxt-workshop .uxt-workshop-lane:first-child .uxt-workshop-item em {
     color: var(--uxt-color-navy);
-}
-
-.uxt-workshop .uxt-workshop-center {
-    display: flex;
-    justify-content: center;
-    margin-top: 48px;
 }
 
 /* ---------- 7. Comparison (as on the UX Audit page) ---------- */
@@ -1530,56 +1597,136 @@
 }
 
 /* ---------- 9. Why UXTeam ---------- */
+.uxt-workshop .uxt-workshop-why {
+    display: grid;
+    grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+    gap: 64px;
+}
+
+.uxt-workshop .uxt-workshop-team {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+
+.uxt-workshop .uxt-workshop-team-photo {
+    flex: 1;
+    display: block;
+    width: 100%;
+    min-height: 340px;
+    height: 0 !important;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.uxt-workshop .uxt-workshop-facts {
+    display: grid;
+    grid-template-columns: repeat(2, auto);
+    justify-content: start;
+    gap: 24px 48px;
+}
+
+.uxt-workshop .uxt-workshop-facts li {
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+    white-space: nowrap;
+}
+
+.uxt-workshop .uxt-workshop-fact {
+    font-family: var(--uxt-font-besley);
+    font-size: 56px;
+    line-height: 1;
+    color: var(--uxt-color-navy);
+}
+
 .uxt-workshop .uxt-workshop-reasons {
     display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
+    align-content: space-between;
+    gap: 32px;
 }
 
 .uxt-workshop .uxt-workshop-reason {
-    display: flex;
-    flex-direction: column;
-    gap: 12px;
-    padding: 32px 24px 0;
+    display: grid;
+    grid-template-columns: 32px minmax(0, 1fr);
+    gap: 4px 20px;
 }
 
-.uxt-workshop .uxt-workshop-reason:first-child {
-    padding-left: 0;
-}
-
-.uxt-workshop .uxt-workshop-reason + .uxt-workshop-reason {
-    border-left: 1px solid var(--uxt-color-border);
-}
-
-.uxt-workshop .uxt-workshop-reason .uxt-h3-sm {
-    margin-top: 12px !important;
+.uxt-workshop .uxt-workshop-reason .uxt-p {
+    grid-column: 2;
+    margin: 0 !important;
+    padding: 0 !important;
 }
 
 /* ---------- 10. After the workshop ---------- */
+.uxt-workshop .uxt-workshop-fork {
+    display: grid;
+    grid-template-columns: 280px 120px minmax(0, 1fr);
+    align-items: center;
+}
+
+.uxt-workshop .uxt-workshop-start {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 40px 32px;
+    border-radius: 8px;
+    background: var(--uxt-color-navy);
+    color: var(--uxt-color-peach);
+}
+
+.uxt-workshop .uxt-workshop-branch {
+    align-self: stretch;
+    display: block;
+    width: 100%;
+    height: 100%;
+    color: var(--uxt-color-border);
+}
+
 .uxt-workshop .uxt-workshop-paths {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-auto-rows: 1fr;
+    gap: 16px;
+}
+
+.uxt-workshop .uxt-workshop-path {
+    display: grid;
+    grid-template-columns: 180px minmax(0, 1fr);
+    align-items: center;
+    gap: 32px;
+    padding: 28px 32px;
     border: 1px solid var(--uxt-color-border);
     border-radius: 8px;
 }
 
-.uxt-workshop .uxt-workshop-path {
-    display: flex;
-    flex-direction: column;
-    gap: 16px;
-    padding: 32px;
-}
-
-.uxt-workshop .uxt-workshop-path + .uxt-workshop-path {
-    border-left: 1px solid var(--uxt-color-border);
-}
-
 .uxt-workshop .uxt-workshop-path .uxt-p {
-    padding-top: 16px !important;
-    border-top: 1px solid #c1ccde;
+    margin: 8px 0 0 !important;
+    padding: 0 !important;
 }
 
 /* ---------- Responsive ---------- */
 @media (max-width: 1280px) {
+    .uxt-workshop .uxt-workshop-split {
+        gap: 56px;
+    }
+
+    .uxt-workshop .uxt-workshop-stair {
+        width: 40%;
+        gap: 24px;
+    }
+
+    .uxt-workshop .uxt-workshop-stair + .uxt-workshop-stair::before {
+        width: calc(30cqw - 48px);
+    }
+
+    .uxt-workshop .uxt-workshop-decision {
+        grid-template-columns: 130px minmax(0, 1fr) 280px;
+    }
+
+    .uxt-workshop .uxt-workshop-desk {
+        padding: 32px 32px 0;
+    }
+
     .uxt-workshop .uxt-workshop-flow {
         grid-template-columns: minmax(0, 1.1fr) 40px minmax(0, 1fr) 40px minmax(0, 1fr);
         padding: 64px 32px 32px;
@@ -1606,13 +1753,19 @@
     .uxt-workshop .uxt-workshop-voice-media {
         width: 360px;
     }
-
-    .uxt-workshop .uxt-workshop-decision {
-        padding: 24px;
-    }
 }
 
 @media (max-width: 1024px) {
+    .uxt-workshop .uxt-workshop-path {
+        grid-template-columns: minmax(0, 1fr);
+        align-content: center;
+        gap: 8px;
+    }
+
+    .uxt-workshop .uxt-workshop-fact {
+        font-size: 44px;
+    }
+
     .uxt-workshop .uxt-workshop-voices-tabs,
     .uxt-workshop .uxt-workshop-voice {
         margin-right: 0;
@@ -1640,6 +1793,116 @@
 }
 
 @media (max-width: 999px) {
+    .uxt-workshop .uxt-workshop-split {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .uxt-workshop .uxt-workshop-room .uxt-workshop-split {
+        gap: 32px;
+    }
+
+    .uxt-workshop .uxt-workshop-split .uxt-heading {
+        margin-bottom: 0 !important;
+    }
+
+    /* The content comes before how we help, the note and the button */
+    .uxt-workshop .uxt-workshop-split .uxt-workshop-split-text {
+        display: contents;
+    }
+
+    .uxt-workshop .uxt-workshop-statement,
+    .uxt-workshop .uxt-workshop-room-note,
+    .uxt-workshop .uxt-workshop-room .uxt-button {
+        order: 3;
+    }
+
+    .uxt-workshop .uxt-workshop-room .uxt-workshop-room-note {
+        margin: 0 !important;
+    }
+
+    .uxt-workshop .uxt-workshop-room .uxt-button {
+        justify-self: start;
+    }
+
+    .uxt-workshop .uxt-workshop-stair .uxt-h3 {
+        font-size: 26px !important;
+    }
+
+    .uxt-workshop .uxt-workshop-reason {
+        align-content: start;
+    }
+
+    .uxt-workshop .uxt-workshop-loop {
+        width: 100%;
+        max-width: 640px;
+        margin: 0 auto;
+    }
+
+    .uxt-workshop .uxt-workshop-stair {
+        width: 48%;
+    }
+
+    .uxt-workshop .uxt-workshop-stair:nth-child(2) {
+        margin-left: 26%;
+    }
+
+    .uxt-workshop .uxt-workshop-stair:nth-child(3) {
+        margin-left: 52%;
+    }
+
+    .uxt-workshop .uxt-workshop-stair + .uxt-workshop-stair::before {
+        width: calc(26cqw - 48px);
+    }
+
+    .uxt-workshop .uxt-workshop-decision {
+        grid-template-columns: minmax(0, 1fr) 240px;
+        gap: 12px 32px;
+        padding: 36px 0;
+    }
+
+    .uxt-workshop .uxt-workshop-decision > .uxt-accent {
+        grid-column: 1 / -1;
+    }
+
+    .uxt-workshop .uxt-workshop-decision .uxt-h3 {
+        font-size: 28px !important;
+    }
+
+    .uxt-workshop .uxt-workshop-decision .uxt-workshop-decided {
+        padding-left: 24px !important;
+        font-size: 18px;
+    }
+
+    .uxt-workshop .uxt-workshop-why {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 48px;
+    }
+
+    .uxt-workshop .uxt-workshop-team-photo {
+        flex: none;
+        height: auto !important;
+        min-height: 0;
+    }
+
+    .uxt-workshop .uxt-workshop-reasons {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .uxt-workshop .uxt-workshop-fork {
+        grid-template-columns: 200px 56px minmax(0, 1fr);
+    }
+
+    .uxt-workshop .uxt-workshop-start {
+        padding: 32px 24px;
+    }
+
+    .uxt-workshop .uxt-workshop-path {
+        grid-template-columns: minmax(0, 1fr);
+        align-content: center;
+        gap: 8px;
+        padding: 24px;
+    }
+
     .uxt-workshop .uxt-workshop-flow {
         display: block;
         padding: 24px;
@@ -1672,60 +1935,12 @@
         display: none;
     }
 
-    .uxt-workshop .uxt-workshop-issues {
-        gap: 16px;
-    }
-
-    .uxt-workshop .uxt-workshop-issue {
-        padding: 24px;
-    }
-
     .uxt-workshop .uxt-workshop-voice-text {
         font-size: 26px !important;
     }
 
-    .uxt-workshop .uxt-workshop-lines {
-        width: 1px;
-        height: 48px;
-        margin: 0 auto;
-        background: var(--uxt-color-border);
-    }
-
-    .uxt-workshop .uxt-workshop-lines path {
-        display: none;
-    }
-
-    .uxt-workshop .uxt-workshop-roles {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        border-bottom: 0;
-    }
-
-    .uxt-workshop .uxt-workshop-role {
-        border-bottom: 1px solid var(--uxt-color-border);
-    }
-
-    .uxt-workshop .uxt-workshop-role:nth-child(3) {
-        border-left: 0;
-    }
-
     .uxt-workshop .uxt-workshop-session {
         padding: 100px 0 120px;
-    }
-
-    .uxt-workshop .uxt-workshop-decisions {
-        grid-template-columns: 1fr;
-        grid-template-rows: none;
-        gap: 20px;
-    }
-
-    .uxt-workshop .uxt-workshop-decision {
-        grid-row: auto;
-        grid-template-rows: none;
-        row-gap: 16px;
-    }
-
-    .uxt-workshop .uxt-steps {
-        gap: 24px;
     }
 
     .uxt-workshop .uxt-workshop-tiles {
@@ -1742,34 +1957,116 @@
     .uxt-workshop .uxt-workshop-table thead th {
         font-size: 20px;
     }
-
-    .uxt-workshop .uxt-workshop-reasons {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        border-top: 0;
-    }
-
-    .uxt-workshop .uxt-workshop-reason,
-    .uxt-workshop .uxt-workshop-reason:first-child {
-        padding: 24px;
-        border-top: 1px solid var(--uxt-color-border);
-    }
-
-    .uxt-workshop .uxt-workshop-reason:nth-child(odd) {
-        padding-left: 0;
-        border-left: 0;
-    }
-
-    .uxt-workshop .uxt-workshop-reason:nth-child(-n + 2) {
-        padding-top: 0;
-        border-top: 0;
-    }
-
-    .uxt-workshop .uxt-workshop-path {
-        padding: 24px;
-    }
 }
 
 @media (max-width: 767px) {
+    .uxt-workshop .uxt-workshop-split {
+        gap: 40px;
+    }
+
+    .uxt-workshop .uxt-workshop-statement {
+        padding: 24px;
+    }
+
+    .uxt-workshop .uxt-workshop-ring {
+        position: static;
+        margin: 0 auto 32px;
+    }
+
+    .uxt-workshop .uxt-workshop-issues {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 24px;
+    }
+
+    .uxt-workshop .uxt-workshop-issue:nth-child(n) {
+        grid-column: auto;
+        grid-row: auto;
+        justify-self: start;
+        width: auto;
+        height: auto;
+        text-align: left;
+    }
+
+    .uxt-workshop .uxt-workshop-stair {
+        grid-template-columns: 48px minmax(0, 1fr);
+        gap: 20px;
+        width: auto;
+    }
+
+    .uxt-workshop .uxt-workshop-stair > svg {
+        width: 48px;
+        height: 48px;
+    }
+
+    .uxt-workshop .uxt-workshop-stair:nth-child(2) {
+        margin-left: 20px;
+    }
+
+    .uxt-workshop .uxt-workshop-stair:nth-child(3) {
+        margin-left: 40px;
+    }
+
+    .uxt-workshop .uxt-workshop-stair + .uxt-workshop-stair::before {
+        display: none;
+    }
+
+    .uxt-workshop .uxt-workshop-decision {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 16px;
+    }
+
+    .uxt-workshop .uxt-workshop-decision .uxt-workshop-decided {
+        gap: 2px;
+        padding-left: 16px !important;
+    }
+
+    .uxt-workshop .uxt-workshop-desk {
+        padding: 16px 16px 0;
+    }
+
+    .uxt-workshop .uxt-workshop-sheet {
+        padding: 8px 20px !important;
+    }
+
+    .uxt-workshop .uxt-workshop-fact {
+        font-size: 40px;
+    }
+
+    .uxt-workshop .uxt-workshop-facts {
+        gap: 16px;
+    }
+
+    .uxt-workshop .uxt-workshop-facts li {
+        flex-direction: column;
+        gap: 4px;
+    }
+
+    .uxt-workshop .uxt-workshop-reasons {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .uxt-workshop .uxt-workshop-fork {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .uxt-workshop .uxt-workshop-start {
+        flex-direction: row;
+        align-items: center;
+        gap: 16px;
+        padding: 24px;
+    }
+
+    .uxt-workshop .uxt-workshop-branch {
+        width: 1px;
+        height: 32px;
+        margin-left: 48px;
+        background: var(--uxt-color-border);
+    }
+
+    .uxt-workshop .uxt-workshop-branch path {
+        display: none;
+    }
+
     .uxt-workshop .uxt-workshop-flow {
         margin-top: 48px;
         padding: 16px;
@@ -1785,10 +2082,6 @@
         align-items: center;
         min-height: 0;
         padding: 12px;
-    }
-
-    .uxt-workshop .uxt-workshop-issues {
-        grid-template-columns: 1fr;
     }
 
     .uxt-workshop .uxt-workshop-voices {
@@ -1856,51 +2149,12 @@
         padding-top: 48px;
     }
 
-    .uxt-workshop .uxt-workshop-tiles,
-    .uxt-workshop .uxt-workshop-paths,
-    .uxt-workshop .uxt-workshop-reasons {
+    .uxt-workshop .uxt-workshop-tiles {
         grid-template-columns: 1fr;
-    }
-
-    .uxt-workshop .uxt-workshop-statement {
-        padding: 32px 24px;
-    }
-
-    .uxt-workshop .uxt-workshop-roles {
-        display: block;
-    }
-
-    .uxt-workshop .uxt-workshop-role {
-        display: grid;
-        grid-template-columns: 32px 1fr;
-        gap: 4px 16px;
-        padding: 20px 12px;
-    }
-
-    .uxt-workshop .uxt-workshop-role + .uxt-workshop-role {
-        border-left: 0;
-    }
-
-    .uxt-workshop .uxt-workshop-role .uxt-h3-sm {
-        margin-top: 2px !important;
-    }
-
-    .uxt-workshop .uxt-workshop-role .uxt-p {
-        grid-column: 2;
     }
 
     .uxt-workshop .uxt-workshop-session {
         padding: 80px 0;
-    }
-
-    .uxt-workshop .uxt-steps {
-        grid-template-columns: 1fr;
-        gap: 0;
-    }
-
-    .uxt-workshop .uxt-step-icon svg {
-        width: 32px;
-        height: 32px;
     }
 
     .uxt-workshop .uxt-workshop-tile-main {
@@ -1977,24 +2231,6 @@
         font-weight: 400;
         font-size: 14px;
         color: #516076;
-    }
-
-    .uxt-workshop .uxt-workshop-reason:nth-child(n) {
-        padding: 24px 0;
-        border-left: 0;
-    }
-
-    .uxt-workshop .uxt-workshop-reason:nth-child(2) {
-        border-top: 1px solid var(--uxt-color-border);
-    }
-
-    .uxt-workshop .uxt-workshop-reason:first-child {
-        padding-top: 0;
-    }
-
-    .uxt-workshop .uxt-workshop-path + .uxt-workshop-path {
-        border-top: 1px solid var(--uxt-color-border);
-        border-left: 0;
     }
 }
 
