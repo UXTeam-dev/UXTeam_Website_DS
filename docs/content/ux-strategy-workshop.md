@@ -11,7 +11,7 @@ Previous capability page, for consistency: `src/pages/ux-audit.html` (branch `cl
 | Job of the page | Turn "we're about to build, but we don't agree on what" into a booked discovery call |
 | Reader | Product, marketing or company lead at a B2B company, about to start a redesign or a new product |
 | Main action | Book a Discovery Call |
-| One idea | Agree on what to build before you pay to build it |
+| One idea | UXTeam never starts blind: we review your product, users, and data first, lead the session, and write the plan |
 | Pillars | Outcomes (agree the metric first). Experience (senior people run the room) |
 | Arrives from | The What we do card, the homepage service list, the UX Audit page |
 | Goes next | Booking card, or the UX Audit page if the problem is still unknown |
@@ -38,9 +38,9 @@ Previous capability page, for consistency: `src/pages/ux-audit.html` (branch `cl
 |---|---|---|---|---|
 | 1 | Hero with the workshop board, logo strip | What is this? | High | Existing hero and `sections/logos`; the approved board drawing from the What we do card |
 | 2 | The problem | Is this us? | High (6) | New: three problems joined to what the workshop does about them |
-| 3 | What to bring | What do you need from us? | Medium (4) | New: four things, not people, in one hairline row, icon and one line each |
+| 3 | How it works | What does it ask of us? | Medium (4) | Process steps (`sections/process` markup), three steps, new step icons |
 | 4 | What we decide together | What happens in the session? | High (6) | New: three columns in the board's own colors, on the page's Deep Navy band |
-| 5 | How it works | What does it ask of us? | Medium (4) | Process steps (`sections/process` markup), three steps, new step icons |
+| 5 | What we need from you | What do you need from us? | Medium (4) | New: four things, not people, in one hairline row, icon and one line each |
 | 6 | What you leave with, closing button | What do I get? | High (7) | New: one large roadmap tile and four smaller tiles |
 | 7 | Is a workshop right for you | Why not an audit, or just start? | Medium (4) | The comparison table from the UX Audit page |
 | 8 | What clients say | Can they think, or only draw? | Medium (5) | The client tabs from the B2B SaaS page |
@@ -58,31 +58,54 @@ Four sections score High, one over the limit of three (LLM.md 6.4). Section 4 ge
 ### Section 1. Hero
 
 - **Eyebrow:** UX strategy workshop
-- **H1:** Agree on what to build before you build it
-- **Sub:** A working session with your team that ends in a prioritized roadmap, tied to the result you care about most.
+- **H1:** Know what to build before you build it
+- **Sub:** We review your product, users, and data first. Then we lead your team through a focused session that ends in a clear plan.
 - **Button:** Book a Discovery Call
-- **Graphic:** a priority map. Left, "Where should we start?": five ideas placed by how much they help and how easy they are. Right, "What we agreed": the problem, the goal, the first step. Different on purpose from the board on the What we do card
+- **Graphic:** how UXTeam runs it. "What we review first" (your product, your users, your data) leads into "Your workshop, led by UXTeam", which leads to "A clear plan" (now, next, later)
 - **Below:** logo strip, "Trusted by B2B companies worldwide"
 
 ### Section 2. The problem
 
 - **Eyebrow:** The problem
-- **Heading:** Projects slow down without a shared plan
-- **Intro:** When design starts before your team agrees on what to build, time and budget go into the wrong things.
+- **Heading:** Projects slow down when they start with guesses
+- **Intro:** When nobody has looked closely at the problem, time and budget go into the wrong things.
 
 | Title | Text |
 |---|---|
 | Everyone has a different goal | People agree that something has to change, but not on what or why. |
-| Priorities keep changing | New ideas keep coming in, and it's hard to say which ones can wait. |
+| Choices come down to opinion | Nobody has checked what users do, so it's hard to say which idea is right. |
 | Finished work gets redone | Feedback arrives after the design is done, so the work starts again. |
 
-- **Joined below, "With a workshop":** Your team agrees on the problem, the users, and the priorities first. Design starts with one clear plan, so there's less to redo.
+- **Joined below, "How we help":** We review the facts first, then lead your team to one clear plan. Design starts with what everyone has seen and agreed on.
 
-### Section 3. What to bring
+### Section 3. How it works
 
-- **Eyebrow:** What to bring
-- **Heading:** Bring what you know and we'll shape the rest
-- **Intro:** Every project is different, so we decide with you who joins. These are the answers we need in the room.
+- **Eyebrow:** How it works
+- **Heading:** How we run your workshop
+
+| Step | Title | Text |
+|---|---|---|
+| 1. Before | We do the homework. | We review your product, your users, and the data you have. |
+| 2. During | We lead the session. | We share what we found and guide your team to each decision. |
+| 3. After | We write the plan. | You get a roadmap that says what to do first, and why. |
+
+### Section 4. What we decide together
+
+- **Eyebrow:** In the session
+- **Heading:** We guide your team through three decisions
+- **Intro:** We bring what we found to each one, so nobody has to guess.
+
+| | 1. Problem | 2. Journey | 3. Priorities |
+|---|---|---|---|
+| Question | What are we solving, and how will we know it worked? | Who is it for, and where do they get stuck? | What do we design first, and what can wait? |
+| How we lead it | We share what we found and help your team agree on one problem and one number to track. | We show how people use your product today, and where they stop. | We compare each idea by how much it helps and how much work it takes. |
+| You leave with | One problem and one metric | The moments that matter most | An order everyone can defend |
+
+### Section 5. What we need from you
+
+- **Eyebrow:** What we need from you
+- **Heading:** Bring what you know and we'll do the rest
+- **Intro:** You don't need to prepare a presentation. A few basics give us a head start, and we decide with you who joins.
 
 | What | Text |
 |---|---|
@@ -91,37 +114,14 @@ Four sections score High, one over the limit of three (LLM.md 6.4). Section 4 ge
 | What you've tried | What worked, what didn't, and any data you already have. |
 | The goal and the limits | The result you want, your budget and timing, and who can say yes. |
 
-- **Closing line:** Missing any of these? Bring what you have, and we'll work out the rest together.
+- **Closing line:** Missing any of these? Bring what you have, and we'll help you find the rest.
 - **Button:** Book a Discovery Call
-
-### Section 4. What we decide together
-
-- **Eyebrow:** In the session
-- **Heading:** Three decisions, in the right order
-- **Intro:** We don't talk about screens until the first two are settled.
-
-| | 1. Problem | 2. Journey | 3. Priorities |
-|---|---|---|---|
-| Question | What are we solving, and how will we know it worked? | Who is it for, and where do they get stuck? | What do we design first, and what can wait? |
-| How we settle it | Everyone writes their version down before anyone speaks. Then we work toward one. | We walk the path as your users would, step by step. | We weigh each idea by its effect on the metric and the effort it takes. |
-| Decided | One problem and one metric | The moments that matter most | An order everyone can defend |
-
-### Section 5. How it works
-
-- **Eyebrow:** How it works
-- **Heading:** From first call to clear plan in three steps
-
-| Step | Title | Text |
-|---|---|---|
-| 1. Before | We prepare. | We learn about your project and set the agenda. |
-| 2. During | We decide together. | We guide your team through each decision, one at a time. |
-| 3. After | You get the plan. | We send a written roadmap your team can start using. |
 
 ### Section 6. What you leave with
 
 - **Eyebrow:** What you get
-- **Heading:** Decisions on paper, not a wall of sticky notes
-- **Intro:** Everything is written so your team can use it the next morning, with or without us.
+- **Heading:** We turn the session into a plan you can use
+- **Intro:** We write everything up, so your team can start the next morning, with or without us.
 
 | Tile | Title | Text | Drawing |
 |---|---|---|---|
@@ -142,7 +142,7 @@ Four sections score High, one over the limit of three (LLM.md 6.4). Section 4 ge
 | | UX strategy workshop | UX audit | Straight to design |
 |---|---|---|---|
 | Best when | You have many opinions and no shared plan | Something's off and you don't know what | The problem, the users, and the scope are already agreed |
-| Works from | What your team knows, and the data you have | Your live product and your analytics | A clear brief |
+| Works from | Our review, your team's knowledge, and your data | Your live product and your analytics | A clear brief |
 | Your team's part | Join the session and make the calls | Share access and answer questions | Review and approve as we go |
 | You end with | A prioritized roadmap everyone agreed to | A report on what's wrong and what to fix first | Finished designs |
 | Works for a new product | Yes | No, there has to be something to audit | Yes, once the plan is settled |
@@ -164,15 +164,15 @@ Quotes are word for word from the live site. The clients speak about working wit
 ### Section 9. Why have us run it
 
 - **Eyebrow:** Why UXTeam
-- **Heading:** It helps when the person running the room has no side
-- **Intro:** You could run this yourselves. Here's what changes when we do.
+- **Heading:** Why teams trust us to lead the room
+- **Intro:** We've designed 450+ projects in 8+ years, so we know what to ask and what to look for.
 
 | Title | Text |
 |---|---|
-| No side to take | We come from outside, so we can ask the question nobody wants to. |
+| We come prepared | We study your product, users, and data before the session starts. |
 | Senior people lead | Experienced designers and strategists run it, not a note taker with a template. |
+| An outside view | We're not tied to any side, so we can ask the questions others avoid. |
 | Plans you can build | We design and develop, so we'll say when an idea costs more than it looks. |
-| Private, and yours | Mutual NDA from the start. You own everything that comes out of it. |
 
 ### Section 10. After the workshop
 
@@ -193,7 +193,7 @@ Quotes are word for word from the live site. The clients speak about working wit
 
 **About the workshop**
 
-1. **What happens in a UX strategy workshop?** We bring your key stakeholders together to agree on the problem, the users, and the priorities. You leave with a clear roadmap of what to design first. *(Word for word from What we do.)*
+1. **What happens in a UX strategy workshop?** We review your product, users, and data first. Then we bring your key stakeholders together to agree on the problem, the users, and the priorities. You leave with a clear roadmap of what to design first.
 2. **How long does it take?** It depends on how many people and decisions are involved, so there's no fixed length. We suggest a format after the first call, and you'll know it before you commit.
 3. **How much does it cost?** It's scoped to your team and project, and quoted after a discovery call. You'll know the price before any work starts.
 4. **Is it remote or in person?** Either works. If your team is spread out, we run it online. If you'd rather be in one room, we'll plan that with you on the discovery call.
@@ -208,7 +208,7 @@ Quotes are word for word from the live site. The clients speak about working wit
 ### Page title and description
 
 - **Title:** UX Strategy Workshop for B2B Teams | UXTeam
-- **Description:** A working session with your team. Agree on the problem, the users, and the priorities, and leave with a prioritized roadmap.
+- **Description:** We review your product, users, and data, then lead your team through a focused session. Agree on the problem, the users, and the priorities, and leave with a prioritized roadmap.
 
 ## 4. Section brainstorms
 

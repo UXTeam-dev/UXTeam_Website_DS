@@ -2,6 +2,13 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.4.0 · 30 Dec 2026
+
+UX Strategy Workshop: the page is now about how UXTeam runs the workshop, prepared rather than starting blind.
+- Hero: new H1 and text, and a new drawing (`workshop-flow.html`, replaces `workshop-map.html`): what we review first, the session we lead, the plan.
+- The problem, In the session, What you get and Why UXTeam rewritten from our side. Why UXTeam uses the approved 450+ projects and 8+ years.
+- Order: How it works comes right after The problem; What we need from you comes after In the session.
+
 ## 2.3.0 · 30 Dec 2026
 
 UX Strategy Workshop, review changes:
