@@ -42,7 +42,7 @@ Icons: `<!-- @icon name size="32" class="uxt-…" -->` inlines a Phosphor Light 
 | `why.html` | Why choose UXTeam, four icon columns | `.uxt-wwd` only | `uxt-why-item`, `uxt-why-icon` |
 | `workshop-board.html` | Wide workshop board drawing: three columns, notes, cursors | `.uxt-workshop` only | `uxt-workshop-board` |
 | `workshop-answers.html` | Four quotes joined to one statement | `.uxt-workshop` only | `uxt-workshop-quote`, `uxt-workshop-statement` |
-| `workshop-room.html` | Five roles in a hairline row | `.uxt-workshop` only | `uxt-workshop-role`, `is-key` |
+| `workshop-room.html` | Five things to bring, in a hairline row (never job titles) | `.uxt-workshop` only | `uxt-workshop-role` |
 | `workshop-session.html` | Three decision columns on Deep Navy | `.uxt-workshop` only | `uxt-workshop-decision` |
 | `workshop-leave.html` | One large roadmap tile, four small tiles | `.uxt-workshop` only | `uxt-workshop-tile`, `uxt-workshop-tile-main` |
 

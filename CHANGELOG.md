@@ -2,6 +2,14 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.2 · 30 Dec 2026
+
+UX Strategy Workshop: the page no longer names job roles or an industry, so it fits any client.
+- "Who to bring" is now "What to bring": the goal, the people you serve, what you've tried, the limits, the final say.
+- The four answers have no team labels. Board cursors are You, Your team and UXTeam.
+- The sign-up and demo example is now a neutral one, in every drawing (it differs from the approved board drawing here).
+- PART AE: two rules removed, three cursor classes renamed.
+
 ## 2.2.1 · 30 Dec 2026
 
 UX Strategy Workshop: FAQ 4 ("Is it remote or in person?") now has an answer in place of the [confirm] placeholder.

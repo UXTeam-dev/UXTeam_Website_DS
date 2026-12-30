@@ -4028,7 +4028,7 @@
     "partials/sections/workshop-board.html"
    ]
   },
-  "uxt-workshop-cursor-designer": {
+  "uxt-workshop-cursor-uxteam": {
    "kind": "styled",
    "sources": [
     "PART AE (new)"
@@ -4037,12 +4037,12 @@
    "scopes": [
     ".uxt-workshop"
    ],
-   "example": ".uxt-workshop .uxt-workshop-cursor-designer",
+   "example": ".uxt-workshop .uxt-workshop-cursor-uxteam",
    "usedIn": [
     "partials/sections/workshop-board.html"
    ]
   },
-  "uxt-workshop-cursor-sales": {
+  "uxt-workshop-cursor-team": {
    "kind": "styled",
    "sources": [
     "PART AE (new)"
@@ -4051,12 +4051,12 @@
    "scopes": [
     ".uxt-workshop"
    ],
-   "example": ".uxt-workshop .uxt-workshop-cursor-sales",
+   "example": ".uxt-workshop .uxt-workshop-cursor-team",
    "usedIn": [
     "partials/sections/workshop-board.html"
    ]
   },
-  "uxt-workshop-cursor-owner": {
+  "uxt-workshop-cursor-you": {
    "kind": "styled",
    "sources": [
     "PART AE (new)"
@@ -4065,7 +4065,7 @@
    "scopes": [
     ".uxt-workshop"
    ],
-   "example": ".uxt-workshop .uxt-workshop-cursor-owner",
+   "example": ".uxt-workshop .uxt-workshop-cursor-you",
    "usedIn": [
     "partials/sections/workshop-board.html"
    ]
@@ -4178,20 +4178,6 @@
     ".uxt-workshop"
    ],
    "example": ".uxt-workshop .uxt-workshop-role",
-   "usedIn": [
-    "partials/sections/workshop-room.html"
-   ]
-  },
-  "is-key": {
-   "kind": "styled",
-   "sources": [
-    "PART AE (new)"
-   ],
-   "scope": ".uxt-workshop",
-   "scopes": [
-    ".uxt-workshop"
-   ],
-   "example": ".uxt-workshop .uxt-workshop-role.is-key",
    "usedIn": [
     "partials/sections/workshop-room.html"
    ]

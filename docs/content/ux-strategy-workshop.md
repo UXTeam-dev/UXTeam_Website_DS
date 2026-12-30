@@ -1,6 +1,6 @@
 # UX Strategy Workshop page: outline and content
 
-Status: outline approved and coded, 30 Dec 2026. No placeholders on the page: open facts use our best judgment for now (section 5).
+Status: outline approved and coded, 30 Dec 2026. Revised after review the same day: no job roles and no industry anywhere on the page, because every project is different. No placeholders on the page: open facts use our best judgment for now (section 5).
 Files: `src/pages/ux-strategy-workshop.html`, PART AE (`src/css/parts/part-ae-workshop.css`), wrapper `uxt-home uxt-workshop`.
 Previous capability page, for consistency: `src/pages/ux-audit.html` (branch `claude/affectionate-pascal-5hcfbb`, not merged yet).
 
@@ -38,7 +38,7 @@ Previous capability page, for consistency: `src/pages/ux-audit.html` (branch `cl
 |---|---|---|---|---|
 | 1 | Hero with the workshop board, logo strip | What is this? | High | Existing hero and `sections/logos`; the approved board drawing from the What we do card |
 | 2 | Four answers, one problem | Is this us? | High (6) | New: four opinions on the left settle into one shared statement |
-| 3 | Who should be in the room | Who do I need to bring? | Medium (4) | New: five roles in one hairline row, icon and one line each |
+| 3 | What to bring | What do you need from us? | Medium (4) | New: five things, not people, in one hairline row, icon and one line each |
 | 4 | What we decide together | What happens in the session? | High (6) | New: three columns in the board's own colors, on the page's Deep Navy band |
 | 5 | How it runs | What does it ask of us? | Medium (4) | Process steps (`sections/process` markup), three steps, new step icons |
 | 6 | What you leave with, closing button | What do I get? | High (7) | New: one large roadmap tile and four smaller tiles |
@@ -53,15 +53,15 @@ Four sections score High, one over the limit of three (LLM.md 6.4). Section 4 ge
 
 ## 3. Content
 
-**One example runs through the page.** The drawings in sections 1, 2, 4 and 6 use the example already on the approved board: a B2B website where people drop off before they book a demo. It is invented, uses no client data and is labeled "Illustrative".
+**One example runs through the page.** The drawings in sections 1, 2, 4 and 6 use the example already on the approved board: people who want to get started and give up before they finish. It names no industry and no job role, so it fits a website, an app or an internal tool. It replaces the sign-up and demo example on the approved board. It is invented, uses no client data and is labeled "Illustrative".
 
 ### Section 1. Hero
 
 - **Eyebrow:** UX strategy workshop
 - **H1:** Agree on what to build before you build it
-- **Sub:** A working session with your product, marketing, and leadership teams that ends in a prioritized roadmap tied to your growth metrics.
+- **Sub:** A working session with your team that ends in a prioritized roadmap, tied to the result you care about most.
 - **Button:** Book a Discovery Call
-- **Graphic:** the workshop board with Problem, Journey and Priorities columns, notes with votes, and named cursors
+- **Graphic:** the workshop board with Problem, Journey and Priorities columns, notes with votes, and three cursors: You, Your team, UXTeam
 - **Below:** logo strip, "Trusted by B2B companies worldwide"
 
 ### Section 2. Four answers, one problem
@@ -70,32 +70,27 @@ Four sections score High, one over the limit of three (LLM.md 6.4). Section 4 ge
 - **Heading:** Ask four people what's wrong, get four answers
 - **Intro:** Each of them is partly right. The trouble starts when design begins before anyone has settled it.
 
-| Who | What they say |
-|---|---|
-| Product | "Sign-up has too many steps." |
-| Marketing | "We get the traffic. It just doesn't convert." |
-| Sales | "Nobody can find the price." |
-| Leadership | "The whole site feels dated." |
+- **The four answers (no names or roles):** "It takes too many steps." / "People can't find what they need." / "It's missing key features." / "The whole thing feels dated."
 
-- **What they agree on after the workshop:** "Buyers who are ready to talk to us give up before they can book a demo."
+- **What they agree on after the workshop:** "People who want to get started give up before they finish."
 - **Label under it:** One problem, in words everyone signed off on
 - **Graphic:** the four quotes as separate notes, joined by hairlines to the one statement
 
-### Section 3. Who should be in the room
+### Section 3. What to bring
 
-- **Eyebrow:** Who to bring
-- **Heading:** A small group that can make the call
-- **Intro:** You don't need the whole company. You need the people whose answers would change the plan.
+- **Eyebrow:** What to bring
+- **Heading:** Bring what you know and we'll shape the rest
+- **Intro:** Every project is different, so we decide with you who joins. These are the answers we need in the room.
 
-| Role | What only they can tell us |
+| What | Text |
 |---|---|
-| The decision maker | What the business needs, and what it will pay for |
-| Product | What has been tried, and what is already planned |
-| Marketing | Who is coming, and what they were promised |
-| Sales or support | What customers ask, and where they complain |
-| Engineering | What is quick to change, and what isn't |
+| The goal | What has to change, and why now |
+| The people you serve | Who they are, and what they come to you for |
+| What you've tried | What worked, what didn't, and what you learned |
+| The limits | The budget, timing, and rules you work within |
+| The final say | Someone who can say yes to the plan |
 
-- **Closing line:** One person can cover two of these. The decision maker is the one we can't do without.
+- **Closing line:** Missing one? Bring what you have, and we'll plan around the gaps.
 
 ### Section 4. What we decide together
 
@@ -106,9 +101,9 @@ Four sections score High, one over the limit of three (LLM.md 6.4). Section 4 ge
 | | 1. Problem | 2. Journey | 3. Priorities |
 |---|---|---|---|
 | Question | What are we solving, and how will we know it worked? | Who is it for, and where do they get stuck? | What do we design first, and what can wait? |
-| How we settle it | Everyone writes their version down before anyone speaks. Then we work toward one. | We walk the path as your buyer would, step by step. | We weigh each idea by its effect on the metric and the effort it takes. |
+| How we settle it | Everyone writes their version down before anyone speaks. Then we work toward one. | We walk the path as your users would, step by step. | We weigh each idea by its effect on the metric and the effort it takes. |
 | Decided | One problem and one metric | The moments that matter most | An order everyone can defend |
-| Notes on the board | Users drop off at sign-up | First visit to demo request takes 6 steps | Simplify sign-up to one step |
+| Notes on the board | People give up before they finish | Getting started takes 6 steps | Cut getting started to 2 steps |
 
 ### Section 5. How it runs
 
@@ -117,7 +112,7 @@ Four sections score High, one over the limit of three (LLM.md 6.4). Section 4 ge
 
 | Step | Title | Text |
 |---|---|---|
-| 1. Before | We get up to speed. | We talk through your goal, read what you already have, and agree who should join. |
+| 1. Before | We get up to speed. | We talk through your goal, read what you already have, and agree with you who should join. |
 | 2. In the session | We run the room. | A senior facilitator keeps it moving, makes sure everyone is heard, and pushes for a decision. |
 | 3. After | We write it up. | You get the roadmap and a summary your team can share with anyone who wasn't there. |
 
@@ -131,10 +126,10 @@ Four sections score High, one over the limit of three (LLM.md 6.4). Section 4 ge
 
 | Tile | Title | Text | Drawing |
 |---|---|---|---|
-| Large | A prioritized roadmap | What to design first, what comes next, and what can wait, each with the reason beside it. | Now, Next, Later columns: Simplify sign-up to one step / Show pricing up front / Add customer proof near CTAs |
+| Large | A prioritized roadmap | What to design first, what comes next, and what can wait, each with the reason beside it. | Now, Next, Later columns: Cut getting started to 2 steps / Put key details first / Show progress along the way |
 | 1 | A clear problem statement | One sentence your whole team can repeat. | The sentence from section 2 |
-| 2 | Success metrics | The number you want to move, and where it stands today. | One dial: demo requests |
-| 3 | Mapped user journeys | Each step your buyers take, with the biggest opportunities marked. | A path of six steps, one marked |
+| 2 | Success metrics | The number you want to move, and where it stands today. | One dial: people who finish |
+| 3 | Mapped user journeys | Each step your users take, with the biggest opportunities marked. | A path of six steps, one marked |
 | 4 | A workshop summary | What was decided, why, and what we recommend next. | A one page document |
 
 - **Button:** Book a Discovery Call
@@ -180,8 +175,8 @@ These clients speak about our strategic work, not about a workshop, so the page 
 
 | Title | Text |
 |---|---|
-| No side to take | We don't belong to a department, so we can ask the question nobody wants to. |
-| Senior people lead | Experienced B2B designers and strategists run it, not a note taker with a template. |
+| No side to take | We come from outside, so we can ask the question nobody wants to. |
+| Senior people lead | Experienced designers and strategists run it, not a note taker with a template. |
 | Plans you can build | We design and develop, so we'll say when an idea costs more than it looks. |
 | Private, and yours | Mutual NDA from the start. You own everything that comes out of it. |
 
@@ -193,7 +188,7 @@ These clients speak about our strategic work, not about a workshop, so the page 
 
 | Label | Title | Text |
 |---|---|---|
-| You have the team | Run with it in-house | Your designers and developers start on the first item. The reasons are written down, so nobody has to guess. |
+| You have the team | Run with it in-house | Your own people start on the first item. The reasons are written down, so nobody has to guess. |
 | You want it built | Turn it into a project | We design and build the first priorities as one defined piece of work. |
 | You want to keep going | Make it a partnership | Senior design and testing every month, measured against the metric you agreed in the room. |
 
@@ -219,7 +214,7 @@ These clients speak about our strategic work, not about a workshop, so the page 
 ### Page title and description
 
 - **Title:** UX Strategy Workshop for B2B Teams | UXTeam
-- **Description:** A working session with your product, marketing, and leadership teams. Agree on the problem, the users, and the priorities, and leave with a prioritized roadmap.
+- **Description:** A working session with your team. Agree on the problem, the users, and the priorities, and leave with a prioritized roadmap.
 
 ## 4. Section brainstorms
 
