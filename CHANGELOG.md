@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.156
+
+- Profit First, KPIs at the screens copy (707:10), "Every website finding, and what we shipped" (729:390): a round minus button (40 px, light outline, white minus) at the right end of the title row marks the table as an open accordion.
+
 ## 2.2.155
 
 - Profit First, KPIs at the screens copy (707:10), Web and mobile apps (707:582), mobile onboarding (729:389): Before and After now sit side by side as two equal plates (588 wide) instead of stacked. Each plate holds a carousel: a clipped viewport (scrolls sideways in prototypes) with the phones at one size (150 wide) and their captions, a row of progress dots (8 before, 4 after, first active) and a "Plays on hover" hint. Titles "Before · 15 steps, 8 shown" and "After · 4 steps"; the "15 → 4" note is hidden (the KPI tiles below carry the onboarding results). Content below moved up 479 px; page restacked. The auto play on hover is meant for the coded page; in Figma the carousel shows its first frame.
