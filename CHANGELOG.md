@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.160
+
+- Profit First, KPIs at the screens copy (707:10), Mobile app plate (707:638): a second zig zag row of five phones, 24 px under the first and staggered the same way (up, down, up, down, up), with screens from the redesign file (only read): Profit planner introduction (2669:17387), Debt accounts (2570:10186), Profit distributor introduction (2227:1983), "Profit is stacking up" (2363:36330) and "How to improve your score" (2363:28813). Plate 916 px tall; content below moved down 448 px; page restacked.
+
 ## 2.2.159
 
 - Profit First, KPIs at the screens copy (707:10): every box that sits on top of a screen now has a frosted glass look: background blur 18, a see-through tint (ink at 62% for the data pills and slider labels, navy at 68% for the module KPI callouts), a 1 px white border at 28%, a soft shadow, and white text. Applied to the homepage and old dashboard data pills (709:10, 709:38), the Before and After labels on both sliders (740:31, 740:33, 749:33, 749:35) and the module callouts on Allocation, Profit planner and Profit distributor (709:122, 709:124, 709:126; the last one was aqua and now matches the others). Boxes that sit beside screens are unchanged.
