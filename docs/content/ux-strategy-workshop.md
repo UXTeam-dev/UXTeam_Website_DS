@@ -37,14 +37,14 @@ Previous capability page, for consistency: `src/pages/ux-audit.html` (branch `cl
 | # | Section | Question it answers | Weight (score) | Design source |
 |---|---|---|---|---|
 | 1 | Hero with the workshop board, logo strip | What is this? | High | Existing hero and `sections/logos`; the approved board drawing from the What we do card |
-| 2 | Four answers, one problem | Is this us? | High (6) | New: four opinions on the left settle into one shared statement |
-| 3 | What to bring | What do you need from us? | Medium (4) | New: five things, not people, in one hairline row, icon and one line each |
+| 2 | The problem | Is this us? | High (6) | New: three problems joined to what the workshop does about them |
+| 3 | What to bring | What do you need from us? | Medium (4) | New: four things, not people, in one hairline row, icon and one line each |
 | 4 | What we decide together | What happens in the session? | High (6) | New: three columns in the board's own colors, on the page's Deep Navy band |
-| 5 | How it runs | What does it ask of us? | Medium (4) | Process steps (`sections/process` markup), three steps, new step icons |
+| 5 | How it works | What does it ask of us? | Medium (4) | Process steps (`sections/process` markup), three steps, new step icons |
 | 6 | What you leave with, closing button | What do I get? | High (7) | New: one large roadmap tile and four smaller tiles |
 | 7 | Is a workshop right for you | Why not an audit, or just start? | Medium (4) | The comparison table from the UX Audit page |
-| 8 | What clients say | Can they think, or only draw? | Medium (5) | Three quote cards (the B2B SaaS testimonial design needs photos and results we don't have for these clients) |
-| 9 | Why have us run it | Why not run it ourselves? | Medium (4) | Why grid with icons, the page's one Warm Glow band |
+| 8 | What clients say | Can they think, or only draw? | Medium (5) | The client tabs from the B2B SaaS page |
+| 9 | Why have us run it | Why not run it ourselves? | Medium (4) | Why grid with icons, on white with no top line |
 | 10 | After the workshop | Am I locked in? | Low (3) | Three columns, as on the UX Audit page |
 | 11 | FAQ | What's left? | Low (3) | `sections/faq` |
 | | Booking card and footer | | | Global, not part of the page |
@@ -53,7 +53,7 @@ Four sections score High, one over the limit of three (LLM.md 6.4). Section 4 ge
 
 ## 3. Content
 
-**One example runs through the page.** The drawings in sections 1, 2, 4 and 6 use the example already on the approved board: people who want to get started and give up before they finish. It names no industry and no job role, so it fits a website, an app or an internal tool. It replaces the sign-up and demo example on the approved board. It is invented, uses no client data and is labeled "Illustrative".
+**One example runs through the page.** The drawings in sections 1, 2, 4 and 6 use the example already on the approved board: people who want to get started and give up before they finish. It names no industry and no job role, so it fits a website, an app or an internal tool. It replaces the sign-up and demo example on the What we do card. It is invented, uses no client data and is labeled "Illustrative".
 
 ### Section 1. Hero
 
@@ -61,20 +61,22 @@ Four sections score High, one over the limit of three (LLM.md 6.4). Section 4 ge
 - **H1:** Agree on what to build before you build it
 - **Sub:** A working session with your team that ends in a prioritized roadmap, tied to the result you care about most.
 - **Button:** Book a Discovery Call
-- **Graphic:** the workshop board with Problem, Journey and Priorities columns, notes with votes, and three cursors: You, Your team, UXTeam
+- **Graphic:** a priority map. Left, "Where should we start?": five ideas placed by how much they help and how easy they are. Right, "What we agreed": the problem, the goal, the first step. Different on purpose from the board on the What we do card
 - **Below:** logo strip, "Trusted by B2B companies worldwide"
 
-### Section 2. Four answers, one problem
+### Section 2. The problem
 
-- **Eyebrow:** Sound familiar?
-- **Heading:** Ask four people what's wrong, get four answers
-- **Intro:** Each of them is partly right. The trouble starts when design begins before anyone has settled it.
+- **Eyebrow:** The problem
+- **Heading:** Projects slow down without a shared plan
+- **Intro:** When design starts before your team agrees on what to build, time and budget go into the wrong things.
 
-- **The four answers (no names or roles):** "It takes too many steps." / "People can't find what they need." / "It's missing key features." / "The whole thing feels dated."
+| Title | Text |
+|---|---|
+| Everyone has a different goal | People agree that something has to change, but not on what or why. |
+| Priorities keep changing | New ideas keep coming in, and it's hard to say which ones can wait. |
+| Finished work gets redone | Feedback arrives after the design is done, so the work starts again. |
 
-- **What they agree on after the workshop:** "People who want to get started give up before they finish."
-- **Label under it:** One problem, in words everyone signed off on
-- **Graphic:** the four quotes as separate notes, joined by hairlines to the one statement
+- **Joined below, "With a workshop":** Your team agrees on the problem, the users, and the priorities first. Design starts with one clear plan, so there's less to redo.
 
 ### Section 3. What to bring
 
@@ -84,13 +86,13 @@ Four sections score High, one over the limit of three (LLM.md 6.4). Section 4 ge
 
 | What | Text |
 |---|---|
-| The goal | What has to change, and why now |
-| The people you serve | Who they are, and what they come to you for |
-| What you've tried | What worked, what didn't, and what you learned |
-| The limits | The budget, timing, and rules you work within |
-| The final say | Someone who can say yes to the plan |
+| The problem statement | What isn't working today, in a sentence or two. Rough is fine. |
+| The people you serve | Who they are, what they need, and what they tell you. |
+| What you've tried | What worked, what didn't, and any data you already have. |
+| The goal and the limits | The result you want, your budget and timing, and who can say yes. |
 
-- **Closing line:** Missing one? Bring what you have, and we'll plan around the gaps.
+- **Closing line:** Missing any of these? Bring what you have, and we'll work out the rest together.
+- **Button:** Book a Discovery Call
 
 ### Section 4. What we decide together
 
@@ -103,20 +105,17 @@ Four sections score High, one over the limit of three (LLM.md 6.4). Section 4 ge
 | Question | What are we solving, and how will we know it worked? | Who is it for, and where do they get stuck? | What do we design first, and what can wait? |
 | How we settle it | Everyone writes their version down before anyone speaks. Then we work toward one. | We walk the path as your users would, step by step. | We weigh each idea by its effect on the metric and the effort it takes. |
 | Decided | One problem and one metric | The moments that matter most | An order everyone can defend |
-| Notes on the board | People give up before they finish | Getting started takes 6 steps | Cut getting started to 2 steps |
 
-### Section 5. How it runs
+### Section 5. How it works
 
-- **Eyebrow:** How it runs
-- **Heading:** We do the homework, so your team can do the thinking
+- **Eyebrow:** How it works
+- **Heading:** From first call to clear plan in three steps
 
 | Step | Title | Text |
 |---|---|---|
-| 1. Before | We get up to speed. | We talk through your goal, read what you already have, and agree with you who should join. |
-| 2. In the session | We run the room. | A senior facilitator keeps it moving, makes sure everyone is heard, and pushes for a decision. |
-| 3. After | We write it up. | You get the roadmap and a summary your team can share with anyone who wasn't there. |
-
-- **Line under the steps:** There's no fixed format. We shape the session around your team and your project, and you'll know the plan before you commit.
+| 1. Before | We prepare. | We learn about your project and set the agenda. |
+| 2. During | We decide together. | We guide your team through each decision, one at a time. |
+| 3. After | You get the plan. | We send a written roadmap your team can start using. |
 
 ### Section 6. What you leave with
 
@@ -126,7 +125,7 @@ Four sections score High, one over the limit of three (LLM.md 6.4). Section 4 ge
 
 | Tile | Title | Text | Drawing |
 |---|---|---|---|
-| Large | A prioritized roadmap | What to design first, what comes next, and what can wait, each with the reason beside it. | Now, Next, Later columns: Cut getting started to 2 steps / Put key details first / Show progress along the way |
+| Large | A prioritized roadmap | What to design first, what comes next, and what can wait, each with the reason beside it. | Now, Next, Later columns: Fewer steps to start / Clearer navigation / More features |
 | 1 | A clear problem statement | One sentence your whole team can repeat. | The sentence from section 2 |
 | 2 | Success metrics | The number you want to move, and where it stands today. | One dial: people who finish |
 | 3 | Mapped user journeys | Each step your users take, with the biggest opportunities marked. | A path of six steps, one marked |
@@ -152,20 +151,15 @@ Four sections score High, one over the limit of three (LLM.md 6.4). Section 4 ge
 
 ### Section 8. What clients say
 
+Same design as the B2B SaaS page: three client tabs, quote, result, photo.
+
 - **Eyebrow:** What clients say
-- **Heading:** Partners in the thinking, too
-- **Quotes:** published on the live site, used word for word
+- **Heading:** What it's like to work with us
+- **VORO:** Daniel Shamooil, with agent sign-ups 4.0% to 5.4% and onboarding completion 21% to 30.7% (as on the B2B SaaS page)
+- **Squaircle:** Saravanan Vijayakumar. Takes the place of Profit First, which has no approved quote yet
+- **Qwary:** Vishal Rana. No photo supplied, so the logo shows
 
-> "UXTeam became a trusted extension of our innovation team, helping us rapidly transform ideas into meaningful digital experiences across multiple markets. Their strategic thinking, responsiveness, and ability to consistently deliver high-quality prototypes made them an invaluable partner throughout our innovation journey."
-> Murtaza Ghulamali Kanchwala, Former Group Head of Innovation, FWD Group
-
-> "UXTeam helped us improve complex insurance and investment journeys into more intuitive, conversion focused experiences driven by UX strategy and structured execution, while maintaining clarity and trust for end users."
-> Hussain Fakhruddin, Group CTO, Alfred Holdings
-
-> "Working with UXTeam never felt like a supplier engagement. It felt like an extension of our team. Their clarity of thinking, ownership in delivery, and reliability has meaningfully improved how we scale and deliver work across clients."
-> Saravanan Vijayakumar, Founder and CEO, Squaircle
-
-These clients speak about our strategic work, not about a workshop, so the page must not say they attended one. The VORO and AgentSelect numbers stay off this page for the same reason.
+Quotes are word for word from the live site. The clients speak about working with us, not about a workshop, so the page must not say they attended one.
 
 ### Section 9. Why have us run it
 

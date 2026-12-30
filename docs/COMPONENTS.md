@@ -40,10 +40,11 @@ Icons: `<!-- @icon name size="32" class="uxt-…" -->` inlines a Phosphor Light 
 | `faq.html` | FAQ, two columns | `.uxt-home` | `uxt-faq-col`, `uxt-faq-item` (use `elements/faq-item.html`) |
 | `capabilities.html` | Sticky tabs + stacked capability cards | `.uxt-wwd` only | `uxt-cap-tab`, `uxt-cap-card`. Needs `capabilities-script.html` once at the end of the page |
 | `why.html` | Why choose UXTeam, four icon columns | `.uxt-wwd` only | `uxt-why-item`, `uxt-why-icon` |
-| `workshop-board.html` | Wide workshop board drawing: three columns, notes, cursors | `.uxt-workshop` only | `uxt-workshop-board` |
-| `workshop-answers.html` | Four quotes joined to one statement | `.uxt-workshop` only | `uxt-workshop-quote`, `uxt-workshop-statement` |
-| `workshop-room.html` | Five things to bring, in a hairline row (never job titles) | `.uxt-workshop` only | `uxt-workshop-role` |
+| `workshop-map.html` | Hero drawing: ideas on a priority map, and what was agreed | `.uxt-workshop` only | `uxt-workshop-map` |
+| `workshop-answers.html` | Three problems joined to one statement | `.uxt-workshop` only | `uxt-workshop-issue`, `uxt-workshop-statement` |
+| `workshop-room.html` | Four things to bring, in a hairline row (never job titles), and a button | `.uxt-workshop` only | `uxt-workshop-role` |
 | `workshop-session.html` | Three decision columns on Deep Navy | `.uxt-workshop` only | `uxt-workshop-decision` |
+| `workshop-voices-script.html` | Script for the client tabs, once at the end of the page | `.uxt-workshop` only | `uxt-workshop-voices-tab` |
 | `workshop-leave.html` | One large roadmap tile, four small tiles | `.uxt-workshop` only | `uxt-workshop-tile`, `uxt-workshop-tile-main` |
 
 A section that works only inside `.uxt-wwd` or `.uxt-about` is used on another page only after its styles move to a shared PART (CSS-GUIDE 5.4).

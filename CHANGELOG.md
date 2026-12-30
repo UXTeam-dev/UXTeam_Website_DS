@@ -2,6 +2,16 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.3.0 · 30 Dec 2026
+
+UX Strategy Workshop, review changes:
+- Hero: new drawing, a priority map with what was agreed (`workshop-map.html`). The board (`workshop-board.html`) is removed, as the What we do card already uses it.
+- "Sound familiar?" is now "The problem": three plain problems joined to what the workshop does about them.
+- What to bring: four items, starting with the problem statement, plus a button.
+- In the session: sample notes removed. How it works: three short steps.
+- What clients say: the client tabs from the B2B SaaS page, with `workshop-voices-script.html`. Four images to upload, see `docs/OPEN-ITEMS.md`.
+- Why UXTeam: no top line, on white.
+
 ## 2.2.2 · 30 Dec 2026
 
 UX Strategy Workshop: the page no longer names job roles or an industry, so it fits any client.

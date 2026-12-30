@@ -32,6 +32,9 @@ Things that are placeholders, pending a decision, or waiting for a file. Remove 
 |---|---|
 | Remote, in person, or both; a client quote about a workshop; whether the described session matches how the team runs it | The page uses our best judgment (FAQ 4 says either works) and shows no placeholder. Correct it if the facts differ |
 | The page has no link to the UX Audit page, because its address is not set | Add it in the comparison section when both pages are live |
+| Upload to `/wp-content/uploads/2026/12/`, same names: `saas-logo-voro-color.svg`, `saas-logo-qwary-color.svg`, `saas-portrait-daniel-shamooil.webp` (in `assets/images/industry-b2b-saas/`, shared with the B2B SaaS page) and `saravanan-vijayakumar.webp` (in `assets/images/people/`) | Images are missing in WordPress and in `dist/preview` |
+| "Read Story" links in the client tabs | `#`, as on the B2B SaaS page |
+| The client tabs are styled twice, here and in the B2B SaaS page's PART W | Merge into one shared PART when both pages are on main |
 | Agree PART AE (`uxt-workshop-*`) and draw the page in Figma | In `dist/css/uxteam-site-additions.css`, not live yet |
 | The workshop card on What we do shows the UX audit intro | Developers' file: ask the developers to use the workshop intro from the design |
 

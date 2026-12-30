@@ -4,7 +4,7 @@
      Header, "Book a Discovery Call" and footer come from the global
      sections, so they are not in this file.
      CSS: uxteam-site.css (PART B and C) + PART AE
-     (src/css/parts/part-ae-workshop.css). No script.
+     (src/css/parts/part-ae-workshop.css). One script: workshop-voices-script.html.
      Copy and strategy: docs/content/ux-strategy-workshop.md
      ============================================================ -->
 <div class="uxt-home uxt-workshop">
@@ -24,24 +24,27 @@
   </span>
 </a>
       </div>
-      <div class="uxt-workshop-board" role="img" aria-label="Illustrative workshop board with three columns, Problem, Journey and Priorities. Each holds notes with votes, and the most voted priority is to cut getting started to 2 steps.">
-  <div class="uxt-workshop-board-col uxt-workshop-problem">
-    <span class="uxt-workshop-board-chip">Problem</span>
-    <span class="uxt-workshop-note">People give up before they&nbsp;finish<span class="uxt-workshop-note-foot"><i>AK</i><b>4 votes</b></span></span>
-    <span class="uxt-workshop-note uxt-workshop-note-extra">Key details are hard to&nbsp;find<span class="uxt-workshop-note-foot"><i>JR</i><b>2 votes</b></span></span>
-    <span class="uxt-workshop-cursor uxt-workshop-cursor-uxteam"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M1 1l14 5.5-6 2.5-2.5 6z" fill="currentColor"/></svg><span>UXTeam</span></span>
+      <div class="uxt-workshop-map" role="img" aria-label="Illustrative workshop result. Five ideas are placed on a map by how much they help and how easy they are to do. The best one, fewer steps to start, becomes the first step in the agreed plan.">
+  <div class="uxt-workshop-plot">
+    <span class="uxt-workshop-map-title">Where should we start?</span>
+    <div class="uxt-workshop-plot-area">
+      <span class="uxt-workshop-axis uxt-workshop-axis-up">Helps users more</span>
+      <span class="uxt-workshop-axis uxt-workshop-axis-right">Easier to do</span>
+      <span class="uxt-workshop-zone">Start here</span>
+      <span class="uxt-workshop-idea uxt-workshop-idea-1">Fewer steps to&nbsp;start</span>
+      <span class="uxt-workshop-idea uxt-workshop-idea-2">Clearer navigation</span>
+      <span class="uxt-workshop-idea uxt-workshop-idea-3">More features</span>
+      <span class="uxt-workshop-idea uxt-workshop-idea-4">Full redesign</span>
+      <span class="uxt-workshop-idea uxt-workshop-idea-5">New colors</span>
+      <span class="uxt-workshop-cursor uxt-workshop-cursor-uxteam"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M1 1l14 5.5-6 2.5-2.5 6z" fill="currentColor"/></svg><span>UXTeam</span></span>
+      <span class="uxt-workshop-cursor uxt-workshop-cursor-you"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M1 1l14 5.5-6 2.5-2.5 6z" fill="currentColor"/></svg><span>Your team</span></span>
+    </div>
   </div>
-  <div class="uxt-workshop-board-col uxt-workshop-journey">
-    <span class="uxt-workshop-board-chip">Journey</span>
-    <span class="uxt-workshop-note">Getting started takes 6&nbsp;steps<span class="uxt-workshop-note-foot"><i>TM</i><b>3 votes</b></span></span>
-    <span class="uxt-workshop-note uxt-workshop-note-extra">The same question comes up&nbsp;twice<span class="uxt-workshop-note-foot"><i>JR</i><b>1 vote</b></span></span>
-    <span class="uxt-workshop-cursor uxt-workshop-cursor-team"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M1 1l14 5.5-6 2.5-2.5 6z" fill="currentColor"/></svg><span>Your team</span></span>
-  </div>
-  <div class="uxt-workshop-board-col uxt-workshop-priorities">
-    <span class="uxt-workshop-board-chip">Priorities</span>
-    <span class="uxt-workshop-note">Cut getting started to 2&nbsp;steps<span class="uxt-workshop-note-foot"><i>JR</i><b>6 votes</b></span></span>
-    <span class="uxt-workshop-note uxt-workshop-note-extra is-active">Put key details&nbsp;first<span class="uxt-workshop-note-foot"><i>LS</i><b>4 votes</b></span></span>
-    <span class="uxt-workshop-cursor uxt-workshop-cursor-you"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M1 1l14 5.5-6 2.5-2.5 6z" fill="currentColor"/></svg><span>You</span></span>
+  <div class="uxt-workshop-agreed">
+    <span class="uxt-workshop-map-title">What we agreed</span>
+    <span class="uxt-workshop-agreed-row"><i>The problem</i>People give up before they&nbsp;finish</span>
+    <span class="uxt-workshop-agreed-row"><i>The goal</i>More people finish</span>
+    <span class="uxt-workshop-agreed-row"><i>The first step</i>Fewer steps to&nbsp;start</span>
   </div>
 </div>
     </div>
@@ -83,28 +86,39 @@
 
   <!-- ================= 2. FOUR ANSWERS, ONE PROBLEM ================= -->
   <!--
-  SECTION: Four answers, one problem (PART AE, only inside .uxt-workshop).
-  Four opinions on top, joined by hairlines to the one statement below.
-  Four quotes with no names or roles, one statement of up to about 14 words, one metric.
+  SECTION: The problem (PART AE, only inside .uxt-workshop).
+  Three things that go wrong without a shared plan, joined by hairlines to what
+  the workshop does about them. Name no job roles and no industry.
 -->
 <div class="uxt-full uxt-section uxt-workshop-answers">
   <div class="uxt-container">
     <div class="uxt-heading">
-  <p class="uxt-subheading underline-sky-blue">Sound familiar?</p>
-  <h2 class="uxt-h2">Ask four people what's wrong, get&nbsp;four&nbsp;answers</h2>
-  <p class="uxt-p">Each of them is partly right. The trouble starts when design begins before anyone has settled&nbsp;it.</p>
+  <p class="uxt-subheading underline-sky-blue">The problem</p>
+  <h2 class="uxt-h2">Projects slow down without a shared&nbsp;plan</h2>
+  <p class="uxt-p">When design starts before your team agrees on what to build, time and budget go into the wrong&nbsp;things.</p>
 </div>
-    <ul class="uxt-workshop-quotes">
-      <li class="uxt-workshop-quote"><p class="uxt-h3-sm">&ldquo;It takes too many&nbsp;steps.&rdquo;</p></li>
-      <li class="uxt-workshop-quote"><p class="uxt-h3-sm">&ldquo;People can&rsquo;t find what they&nbsp;need.&rdquo;</p></li>
-      <li class="uxt-workshop-quote"><p class="uxt-h3-sm">&ldquo;It&rsquo;s missing key&nbsp;features.&rdquo;</p></li>
-      <li class="uxt-workshop-quote"><p class="uxt-h3-sm">&ldquo;The whole thing feels&nbsp;dated.&rdquo;</p></li>
+    <ul class="uxt-workshop-issues">
+      <li class="uxt-workshop-issue">
+        <svg class="uxt-workshop-issue-art" viewBox="0 0 120 72" width="120" height="72" aria-hidden="true"><defs><linearGradient id="uxt-ws-g1" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#a9fbff"/><stop offset="1" stop-color="#fedfba"/></linearGradient></defs><g fill="none" stroke="#0a1b33" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M52 29L24 12M24 12h9M24 12l4 8M68 29L96 12M96 12h-9M96 12l-4 8M60 46V68M60 68l-5-7M60 68l5-7"/><circle cx="60" cy="34" r="11" fill="url(#uxt-ws-g1)"/></g></svg>
+        <h3 class="uxt-h3">Everyone has a different&nbsp;goal</h3>
+        <p class="uxt-p">People agree that something has to change, but not on what or&nbsp;why.</p>
+      </li>
+      <li class="uxt-workshop-issue">
+        <svg class="uxt-workshop-issue-art" viewBox="0 0 120 72" width="120" height="72" aria-hidden="true"><defs><linearGradient id="uxt-ws-g2" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#a9fbff"/><stop offset="1" stop-color="#fedfba"/></linearGradient></defs><g fill="none" stroke="#0a1b33" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="12" y="6" width="66" height="16" rx="4"/><rect x="24" y="28" width="66" height="16" rx="4" fill="url(#uxt-ws-g2)"/><rect x="12" y="50" width="66" height="16" rx="4"/><path d="M102 58V14M102 14l-6 7M102 14l6 7M102 58l-6-7M102 58l6-7"/></g></svg>
+        <h3 class="uxt-h3">Priorities keep changing</h3>
+        <p class="uxt-p">New ideas keep coming in, and it's hard to say which ones can&nbsp;wait.</p>
+      </li>
+      <li class="uxt-workshop-issue">
+        <svg class="uxt-workshop-issue-art" viewBox="0 0 120 72" width="120" height="72" aria-hidden="true"><defs><linearGradient id="uxt-ws-g3" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#a9fbff"/><stop offset="1" stop-color="#fedfba"/></linearGradient></defs><g fill="none" stroke="#0a1b33" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="45" y="21" width="30" height="30" rx="4" fill="url(#uxt-ws-g3)"/><path d="M88.500 26A30 30 0 1 0 90 36M88.500 26l2-10M88.500 26l-10-2"/></g></svg>
+        <h3 class="uxt-h3">Finished work gets&nbsp;redone</h3>
+        <p class="uxt-p">Feedback arrives after the design is done, so the work starts&nbsp;again.</p>
+      </li>
     </ul>
-    <svg class="uxt-workshop-lines" viewBox="0 0 1200 96" preserveAspectRatio="none" aria-hidden="true"><path d="M139 0V24Q139 48 170 48H570Q600 48 600 72V96M446 0V24Q446 48 470 48M754 0V24Q754 48 730 48M1061 0V24Q1061 48 1030 48H630Q600 48 600 72" fill="none" stroke="currentColor" vector-effect="non-scaling-stroke"/></svg>
+    <svg class="uxt-workshop-lines" viewBox="0 0 1200 96" preserveAspectRatio="none" aria-hidden="true"><path d="M190 0V24Q190 48 220 48H570Q600 48 600 72V96M600 0V96M1010 0V24Q1010 48 980 48H630Q600 48 600 72" fill="none" stroke="currentColor" vector-effect="non-scaling-stroke"/></svg>
     <div class="uxt-workshop-statement">
-      <span class="uxt-accent">After the workshop</span>
-      <p class="uxt-h3 uxt-white">People who want to get started give up before they&nbsp;finish.</p>
-      <p class="uxt-p uxt-p-sm uxt-white">One problem, in words everyone signed off&nbsp;on.</p>
+      <span class="uxt-accent">With a workshop</span>
+      <p class="uxt-h3 uxt-white">Your team agrees on the problem, the users, and the priorities&nbsp;first.</p>
+      <p class="uxt-p uxt-p-sm uxt-white">Design starts with one clear plan, so there's less to&nbsp;redo.</p>
     </div>
   </div>
 </div>
@@ -112,7 +126,7 @@
   <!-- ================= 3. WHO TO BRING ================= -->
   <!--
   SECTION: What to bring (PART AE, only inside .uxt-workshop).
-  Five things the session needs, in one hairline row: Phosphor Light icon,
+  Four things the session needs, in one hairline row: Phosphor Light icon,
   name, one line. Never list job titles: every project and industry differs.
 -->
 <div class="uxt-full uxt-section uxt-workshop-room">
@@ -123,22 +137,27 @@
   <p class="uxt-p">Every project is different, so we decide with you who joins. These are the answers we need in the&nbsp;room.</p>
 </div>
     <ul class="uxt-workshop-roles">
-      <li class="uxt-workshop-role"><svg class="uxt-workshop-icon" width="32" height="32" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M220.06,84a102.06,102.06,0,1,1-24.31-32.27l24-24a6,6,0,0,1,8.48,8.49l-96,96a6,6,0,1,1-8.48-8.49l29.39-29.4a42,42,0,1,0,16.78,31.24,6,6,0,1,1,12-.68A54,54,0,1,1,161.7,85.83l25.54-25.55a89.91,89.91,0,1,0,22,28.93A6,6,0,1,1,220.06,84Z"/></svg><h3 class="uxt-h3-sm">The goal</h3><p class="uxt-p uxt-p-sm">What has to change, and why now</p></li>
-      <li class="uxt-workshop-role"><svg class="uxt-workshop-icon" width="32" height="32" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M229.12,142.65a22.43,22.43,0,0,0-19.55-3.88l-4.32,1C227,119.55,238,99.51,238,80c0-25.36-20.39-46-45.46-46A45.51,45.51,0,0,0,156,52a45.51,45.51,0,0,0-36.54-18C94.39,34,74,54.64,74,80c0,11.38,3.63,22.49,11.29,34.36a29.73,29.73,0,0,0-16.56,8.43L45.52,146H16A14,14,0,0,0,2,160v40a14,14,0,0,0,14,14H120a6,6,0,0,0,1.46-.18l64-16a7.16,7.16,0,0,0,.89-.3L225.17,181l.33-.15a22.6,22.6,0,0,0,3.62-38.18ZM119.46,46a33.16,33.16,0,0,1,31,20.28,6,6,0,0,0,11.1,0,33.16,33.16,0,0,1,31-20.28C210.68,46,226,61.57,226,80c0,20.24-16.18,43-46.8,65.75l-14.87,3.42A26,26,0,0,0,140,114H99.67C90.36,101.67,86,90.81,86,80,86,61.57,101.32,46,119.46,46ZM14,200V160a2,2,0,0,1,2-2H42v44H16A2,2,0,0,1,14,200Zm206.28-30-38.2,16.27L119.26,202H54V154.49l23.21-23.22A17.88,17.88,0,0,1,89.94,126H140a14,14,0,0,1,0,28H112a6,6,0,0,0,0,12h32a6,6,0,0,0,1.34-.15l67-15.41.24-.06A10.6,10.6,0,0,1,220.28,170Z"/></svg><h3 class="uxt-h3-sm">The people you&nbsp;serve</h3><p class="uxt-p uxt-p-sm">Who they are, and what they come to you for</p></li>
-      <li class="uxt-workshop-role"><svg class="uxt-workshop-icon" width="32" height="32" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M134,80v44.6l37.09,22.25a6,6,0,0,1-6.18,10.3l-40-24A6,6,0,0,1,122,128V80a6,6,0,0,1,12,0Zm-6-46A93.4,93.4,0,0,0,61.51,61.56c-8.58,8.68-16,17-23.51,25.8V64a6,6,0,0,0-12,0v40a6,6,0,0,0,6,6H72a6,6,0,0,0,0-12H44.73C52.86,88.29,60.79,79.35,70,70a82,82,0,1,1,1.7,117.62,6,6,0,1,0-8.24,8.72A94,94,0,1,0,128,34Z"/></svg><h3 class="uxt-h3-sm">What you've tried</h3><p class="uxt-p uxt-p-sm">What worked, what didn't, and what you learned</p></li>
-      <li class="uxt-workshop-role"><svg class="uxt-workshop-icon" width="32" height="32" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M233.91,74.79,181.22,22.1a14,14,0,0,0-19.8,0L22.09,161.41a14,14,0,0,0,0,19.8L74.78,233.9a14,14,0,0,0,19.8,0L233.91,94.59A14,14,0,0,0,233.91,74.79ZM225.42,86.1,86.1,225.41h0a2,2,0,0,1-2.83,0L30.58,172.73a2,2,0,0,1,0-2.83L64,136.48l27.76,27.76a6,6,0,1,0,8.48-8.48L72.48,128,96,104.48l27.76,27.76a6,6,0,0,0,8.48-8.48L104.48,96,128,72.49l27.76,27.75a6,6,0,0,0,8.48-8.48L136.49,64,169.9,30.59a2,2,0,0,1,2.83,0l52.69,52.68A2,2,0,0,1,225.42,86.1Z"/></svg><h3 class="uxt-h3-sm">The limits</h3><p class="uxt-p uxt-p-sm">The budget, timing, and rules you work within</p></li>
-      <li class="uxt-workshop-role"><svg class="uxt-workshop-icon" width="32" height="32" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M172.24,99.76a6,6,0,0,1,0,8.48l-56,56a6,6,0,0,1-8.48,0l-24-24a6,6,0,0,1,8.48-8.48L112,151.51l51.76-51.75A6,6,0,0,1,172.24,99.76ZM230,128A102,102,0,1,1,128,26,102.12,102.12,0,0,1,230,128Zm-12,0a90,90,0,1,0-90,90A90.1,90.1,0,0,0,218,128Z"/></svg><h3 class="uxt-h3-sm">The final&nbsp;say</h3><p class="uxt-p uxt-p-sm">Someone who can say yes to the plan</p></li>
+      <li class="uxt-workshop-role"><svg class="uxt-workshop-icon" width="32" height="32" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M228.24,59.76l-32-32a6,6,0,0,0-8.48,0l-96,96A6,6,0,0,0,90,128v32a6,6,0,0,0,6,6h32a6,6,0,0,0,4.24-1.76l96-96A6,6,0,0,0,228.24,59.76ZM125.51,154H102V130.49l66-66L191.51,88ZM200,79.51,176.49,56,192,40.49,215.51,64ZM222,128v80a14,14,0,0,1-14,14H48a14,14,0,0,1-14-14V48A14,14,0,0,1,48,34h80a6,6,0,0,1,0,12H48a2,2,0,0,0-2,2V208a2,2,0,0,0,2,2H208a2,2,0,0,0,2-2V128a6,6,0,0,1,12,0Z"/></svg><h3 class="uxt-h3-sm">The problem statement</h3><p class="uxt-p uxt-p-sm">What isn't working today, in a sentence or two. Rough is fine.</p></li>
+      <li class="uxt-workshop-role"><svg class="uxt-workshop-icon" width="32" height="32" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M229.12,142.65a22.43,22.43,0,0,0-19.55-3.88l-4.32,1C227,119.55,238,99.51,238,80c0-25.36-20.39-46-45.46-46A45.51,45.51,0,0,0,156,52a45.51,45.51,0,0,0-36.54-18C94.39,34,74,54.64,74,80c0,11.38,3.63,22.49,11.29,34.36a29.73,29.73,0,0,0-16.56,8.43L45.52,146H16A14,14,0,0,0,2,160v40a14,14,0,0,0,14,14H120a6,6,0,0,0,1.46-.18l64-16a7.16,7.16,0,0,0,.89-.3L225.17,181l.33-.15a22.6,22.6,0,0,0,3.62-38.18ZM119.46,46a33.16,33.16,0,0,1,31,20.28,6,6,0,0,0,11.1,0,33.16,33.16,0,0,1,31-20.28C210.68,46,226,61.57,226,80c0,20.24-16.18,43-46.8,65.75l-14.87,3.42A26,26,0,0,0,140,114H99.67C90.36,101.67,86,90.81,86,80,86,61.57,101.32,46,119.46,46ZM14,200V160a2,2,0,0,1,2-2H42v44H16A2,2,0,0,1,14,200Zm206.28-30-38.2,16.27L119.26,202H54V154.49l23.21-23.22A17.88,17.88,0,0,1,89.94,126H140a14,14,0,0,1,0,28H112a6,6,0,0,0,0,12h32a6,6,0,0,0,1.34-.15l67-15.41.24-.06A10.6,10.6,0,0,1,220.28,170Z"/></svg><h3 class="uxt-h3-sm">The people you&nbsp;serve</h3><p class="uxt-p uxt-p-sm">Who they are, what they need, and what they tell you.</p></li>
+      <li class="uxt-workshop-role"><svg class="uxt-workshop-icon" width="32" height="32" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M134,80v44.6l37.09,22.25a6,6,0,0,1-6.18,10.3l-40-24A6,6,0,0,1,122,128V80a6,6,0,0,1,12,0Zm-6-46A93.4,93.4,0,0,0,61.51,61.56c-8.58,8.68-16,17-23.51,25.8V64a6,6,0,0,0-12,0v40a6,6,0,0,0,6,6H72a6,6,0,0,0,0-12H44.73C52.86,88.29,60.79,79.35,70,70a82,82,0,1,1,1.7,117.62,6,6,0,1,0-8.24,8.72A94,94,0,1,0,128,34Z"/></svg><h3 class="uxt-h3-sm">What you've tried</h3><p class="uxt-p uxt-p-sm">What worked, what didn't, and any data you already have.</p></li>
+      <li class="uxt-workshop-role"><svg class="uxt-workshop-icon" width="32" height="32" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M220.06,84a102.06,102.06,0,1,1-24.31-32.27l24-24a6,6,0,0,1,8.48,8.49l-96,96a6,6,0,1,1-8.48-8.49l29.39-29.4a42,42,0,1,0,16.78,31.24,6,6,0,1,1,12-.68A54,54,0,1,1,161.7,85.83l25.54-25.55a89.91,89.91,0,1,0,22,28.93A6,6,0,1,1,220.06,84Z"/></svg><h3 class="uxt-h3-sm">The goal and the&nbsp;limits</h3><p class="uxt-p uxt-p-sm">The result you want, your budget and timing, and who can say yes.</p></li>
     </ul>
-    <p class="uxt-p uxt-workshop-room-note">Missing one? Bring what you have, and we'll plan around the&nbsp;gaps.</p>
+    <p class="uxt-p uxt-workshop-room-note">Missing any of these? Bring what you have, and we'll work out the rest&nbsp;together.</p>
+    <div class="uxt-workshop-center"><a href="#book-call" class="uxt-button uxt-button-primary">
+  <span class="uxt-button-label">Book a Discovery Call</span>
+  <span class="uxt-button-circle">
+    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </span>
+</a></div>
   </div>
 </div>
 
   <!-- ================= 4. IN THE SESSION ================= -->
   <!--
   SECTION: What we decide together (PART AE, only inside .uxt-workshop).
-  The page's Deep Navy band. Three columns in the board's colors, same four
-  parts in each: question, how we settle it, a note from the board, what is
-  decided. Notes are illustrative.
+  The page's Deep Navy band. Three columns, same three parts in each:
+  question, how we settle it, what is decided.
 -->
 <div class="uxt-full uxt-section uxt-workshop-session">
   <div class="uxt-container">
@@ -152,33 +171,30 @@
         <span class="uxt-accent uxt-white">1.&nbsp; Problem</span>
         <h3 class="uxt-h3 uxt-white">What are we solving, and how will we know it&nbsp;worked?</h3>
         <p class="uxt-p uxt-p-sm uxt-white">Everyone writes their version down before anyone speaks. Then we work toward&nbsp;one.</p>
-        <div class="uxt-workshop-example"><span class="uxt-workshop-example-label">Sample note</span><p class="uxt-p uxt-p-sm">People give up before they&nbsp;finish</p></div>
         <p class="uxt-p uxt-white uxt-workshop-decided"><span class="uxt-accent">Decided</span>One problem and one&nbsp;metric</p>
       </li>
       <li class="uxt-workshop-decision uxt-workshop-journey">
         <span class="uxt-accent uxt-white">2.&nbsp; Journey</span>
         <h3 class="uxt-h3 uxt-white">Who is it for, and where do they get&nbsp;stuck?</h3>
         <p class="uxt-p uxt-p-sm uxt-white">We walk the path as your users would, step by&nbsp;step.</p>
-        <div class="uxt-workshop-example"><span class="uxt-workshop-example-label">Sample note</span><p class="uxt-p uxt-p-sm">Getting started takes 6&nbsp;steps</p></div>
         <p class="uxt-p uxt-white uxt-workshop-decided"><span class="uxt-accent">Decided</span>The moments that matter&nbsp;most</p>
       </li>
       <li class="uxt-workshop-decision uxt-workshop-priorities">
         <span class="uxt-accent uxt-white">3.&nbsp; Priorities</span>
         <h3 class="uxt-h3 uxt-white">What do we design first, and what can&nbsp;wait?</h3>
         <p class="uxt-p uxt-p-sm uxt-white">We weigh each idea by its effect on the metric and the effort it&nbsp;takes.</p>
-        <div class="uxt-workshop-example"><span class="uxt-workshop-example-label">Sample note</span><p class="uxt-p uxt-p-sm">Cut getting started to 2&nbsp;steps</p></div>
         <p class="uxt-p uxt-white uxt-workshop-decided"><span class="uxt-accent">Decided</span>An order everyone can&nbsp;defend</p>
       </li>
     </ol>
   </div>
 </div>
 
-  <!-- ================= 5. HOW IT RUNS (homepage steps, Part C) ================= -->
+  <!-- ================= 5. HOW IT WORKS (homepage steps, Part C) ================= -->
   <div class="uxt-full uxt-section uxt-process">
     <div class="uxt-container">
       <div class="uxt-heading">
-  <p class="uxt-subheading underline-sky-blue">How it runs</p>
-  <h2 class="uxt-h2">We do the homework, so your team can do the&nbsp;thinking</h2>
+  <p class="uxt-subheading underline-sky-blue">How it works</p>
+  <h2 class="uxt-h2">From first call to clear plan in three&nbsp;steps</h2>
 </div>
       <div class="uxt-steps">
         <div class="uxt-step">
@@ -186,25 +202,24 @@
 <path d="M14 6.75H40a5 5 0 0 1 5 5V51a5 5 0 0 1-5 5H14a5 5 0 0 1-5-5V11.75a5 5 0 0 1 5-5Z" stroke="#0A1B33" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M18 18.75H36M18 27.75H28M18 36.75H25" stroke="#0A1B33" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
 <circle cx="41" cy="39" r="11.25" fill="url(#gwsbefore)" stroke="#0A1B33" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M49.2 47.2L57.25 55.25" stroke="#0A1B33" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
           <span class="uxt-accent">1.&nbsp; Before</span>
-          <h3 class="uxt-h3">We get up to&nbsp;speed.</h3>
-          <p class="uxt-p">We talk through your goal, read what you already have, and agree with you who should&nbsp;join.</p>
+          <h3 class="uxt-h3">We prepare.</h3>
+          <p class="uxt-p">We learn about your project and set the&nbsp;agenda.</p>
         </div>
         <div class="uxt-step">
           <div class="uxt-step-icon"><svg width="64" height="64" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none"><!-- UX Strategy Workshop, step 2 In the session: people around one table. Family 1 rules (docs/GRAPHICS.md 3). --><defs><linearGradient id="gwssession" x1="8" y1="8" x2="54" y2="56" gradientUnits="userSpaceOnUse"><stop stop-color="#A9FBFF"/><stop offset="1" stop-color="#FEDFBA"/></linearGradient></defs>
 <circle cx="32" cy="32" r="13.25" fill="url(#gwssession)" stroke="#0A1B33" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="32" cy="9.5" r="4.25" stroke="#0A1B33" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="53.4" cy="25" r="4.25" stroke="#0A1B33" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="45.2" cy="50.2" r="4.25" stroke="#0A1B33" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="18.8" cy="50.2" r="4.25" stroke="#0A1B33" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="10.6" cy="25" r="4.25" stroke="#0A1B33" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-          <span class="uxt-accent">2.&nbsp; In the session</span>
-          <h3 class="uxt-h3">We run the&nbsp;room.</h3>
-          <p class="uxt-p">A senior facilitator keeps it moving, makes sure everyone is heard, and pushes for a&nbsp;decision.</p>
+          <span class="uxt-accent">2.&nbsp; During</span>
+          <h3 class="uxt-h3">We decide&nbsp;together.</h3>
+          <p class="uxt-p">We guide your team through each decision, one at a&nbsp;time.</p>
         </div>
         <div class="uxt-step">
           <div class="uxt-step-icon"><svg width="64" height="64" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none"><!-- UX Strategy Workshop, step 3 After: the roadmap, first item marked. Family 1 rules (docs/GRAPHICS.md 3). --><defs><linearGradient id="gwsafter" x1="8" y1="8" x2="54" y2="56" gradientUnits="userSpaceOnUse"><stop stop-color="#A9FBFF"/><stop offset="1" stop-color="#FEDFBA"/></linearGradient></defs>
 <rect x="6.75" y="9.75" width="50.5" height="44.5" rx="5" stroke="#0A1B33" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M6.75 20.75H57.25" stroke="#0A1B33" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><rect x="12.75" y="26.75" width="20" height="6.5" rx="3.25" fill="url(#gwsafter)" stroke="#0A1B33" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M26 40H42M38 47.5H51" stroke="#0A1B33" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
           <span class="uxt-accent">3.&nbsp; After</span>
-          <h3 class="uxt-h3">We write it&nbsp;up.</h3>
-          <p class="uxt-p">You get the roadmap and a summary your team can share with anyone who wasn't&nbsp;there.</p>
+          <h3 class="uxt-h3">You get the&nbsp;plan.</h3>
+          <p class="uxt-p">We send a written roadmap your team can start&nbsp;using.</p>
         </div>
       </div>
-      <p class="uxt-p uxt-workshop-format">There's no fixed format. We shape the session around your team and your project, and you'll know the plan before you&nbsp;commit.</p>
     </div>
   </div>
 
@@ -228,9 +243,9 @@
           <p class="uxt-p uxt-p-sm uxt-white">What to design first, what comes next, and what can wait, each with the reason beside&nbsp;it.</p>
         </div>
         <div class="uxt-workshop-roadmap" aria-hidden="true">
-          <div class="uxt-workshop-lane"><b>Now</b><span class="uxt-workshop-item">Cut getting started to 2&nbsp;steps<em>Most people stop here</em></span></div>
-          <div class="uxt-workshop-lane"><b>Next</b><span class="uxt-workshop-item">Put key details&nbsp;first<em>Asked for most often</em></span></div>
-          <div class="uxt-workshop-lane"><b>Later</b><span class="uxt-workshop-item">Show progress along the&nbsp;way<em>Once the path is clear</em></span></div>
+          <div class="uxt-workshop-lane"><b>Now</b><span class="uxt-workshop-item">Fewer steps to&nbsp;start<em>Most people stop here</em></span></div>
+          <div class="uxt-workshop-lane"><b>Next</b><span class="uxt-workshop-item">Clearer navigation<em>Asked for most often</em></span></div>
+          <div class="uxt-workshop-lane"><b>Later</b><span class="uxt-workshop-item">More features<em>Once the path is clear</em></span></div>
         </div>
       </li>
       <li class="uxt-workshop-tile">
@@ -281,32 +296,95 @@
     </div>
   </div>
 
-  <!-- ================= 8. WHAT CLIENTS SAY ================= -->
-  <div class="uxt-full uxt-section uxt-workshop-clients">
+  <!-- ================= 8. WHAT CLIENTS SAY (same as the B2B SaaS page) ================= -->
+  <div class="uxt-full uxt-section uxt-workshop-voices">
     <div class="uxt-container">
       <div class="uxt-heading">
   <p class="uxt-subheading underline-sky-blue">What clients say</p>
-  <h2 class="uxt-h2">Partners in the thinking,&nbsp;too</h2>
+  <h2 class="uxt-h2">What it's like to work with&nbsp;us</h2>
 </div>
-      <div class="uxt-workshop-voices">
-        <figure class="uxt-workshop-voice">
-          <blockquote class="uxt-p uxt-p-sm">&ldquo;UXTeam became a trusted extension of our innovation team, helping us rapidly transform ideas into meaningful digital experiences across multiple markets. Their strategic thinking, responsiveness, and ability to consistently deliver high-quality prototypes made them an invaluable partner throughout our innovation journey.&rdquo;</blockquote>
-          <figcaption><span class="uxt-label">Murtaza Ghulamali Kanchwala</span><span class="uxt-accent">Former Group Head of Innovation, FWD&nbsp;Group</span></figcaption>
-        </figure>
-        <figure class="uxt-workshop-voice">
-          <blockquote class="uxt-p uxt-p-sm">&ldquo;UXTeam helped us improve complex insurance and investment journeys into more intuitive, conversion focused experiences driven by UX strategy and structured execution, while maintaining clarity and trust for end users.&rdquo;</blockquote>
-          <figcaption><span class="uxt-label">Hussain Fakhruddin</span><span class="uxt-accent">Group CTO, Alfred&nbsp;Holdings</span></figcaption>
-        </figure>
-        <figure class="uxt-workshop-voice">
-          <blockquote class="uxt-p uxt-p-sm">&ldquo;Working with UXTeam never felt like a supplier engagement. It felt like an extension of our team. Their clarity of thinking, ownership in delivery, and reliability has meaningfully improved how we scale and deliver work across clients.&rdquo;</blockquote>
-          <figcaption><span class="uxt-label">Saravanan Vijayakumar</span><span class="uxt-accent">Founder and CEO, Squaircle</span></figcaption>
-        </figure>
+      <div class="uxt-workshop-voices-card">
+        <div class="uxt-workshop-voices-tabs" role="tablist" aria-label="Client quotes">
+          <button type="button" role="tab" class="uxt-workshop-voices-tab is-active" id="uxt-workshop-tab-voro" aria-controls="uxt-workshop-voice-voro" aria-selected="true"><img src="/wp-content/uploads/2026/12/saas-logo-voro-color.svg" alt="VORO" width="102" height="24" loading="lazy" decoding="async"></button>
+          <button type="button" role="tab" class="uxt-workshop-voices-tab" id="uxt-workshop-tab-squaircle" aria-controls="uxt-workshop-voice-squaircle" aria-selected="false" tabindex="-1"><img src="/wp-content/uploads/2026/10/homepage_banner_logo07_2x.webp" alt="Squaircle" width="72" height="40" class="uxt-workshop-voices-logo" loading="lazy" decoding="async"></button>
+          <button type="button" role="tab" class="uxt-workshop-voices-tab" id="uxt-workshop-tab-qwary" aria-controls="uxt-workshop-voice-qwary" aria-selected="false" tabindex="-1"><img src="/wp-content/uploads/2026/12/saas-logo-qwary-color.svg" alt="Qwary" width="99" height="33" loading="lazy" decoding="async"></button>
+        </div>
+        <div class="uxt-workshop-voice" role="tabpanel" id="uxt-workshop-voice-voro" aria-labelledby="uxt-workshop-tab-voro">
+          <div class="uxt-workshop-voice-content">
+            <div class="uxt-workshop-voice-person">
+              <div>
+                <h3 class="uxt-h3-sm">Daniel Shamooil</h3>
+                <p class="uxt-p uxt-p-sm">Founder and CEO, VORO</p>
+              </div>
+              <p class="uxt-accent">PropTech · Brokerage platform<br> New York · USA</p>
+            </div>
+            <blockquote class="uxt-workshop-voice-text">&ldquo;UXTeam has been a reliable and professional partner that consistently delivers high-quality work while integrating seamlessly with our team. They've made scaling and execution significantly easier for us.&rdquo;</blockquote>
+            <div class="uxt-workshop-voice-foot">
+              <ul class="uxt-workshop-voice-stats">
+                <li><p class="uxt-h3">4.0% → 5.4%</p><p class="uxt-p uxt-p-xs">Agent sign-ups</p></li>
+                <li><p class="uxt-h3">21% → 30.7%</p><p class="uxt-p uxt-p-xs">Onboarding completion</p></li>
+              </ul>
+              <a href="#" class="uxt-button uxt-button-secondary">
+  <span class="uxt-button-label">Read Story</span>
+  <span class="uxt-button-circle">
+    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </span>
+</a>
+            </div>
+          </div>
+          <div class="uxt-workshop-voice-media"><img src="/wp-content/uploads/2026/12/saas-portrait-daniel-shamooil.webp" alt="Daniel Shamooil" width="640" height="510" class="uxt-workshop-voice-portrait" loading="lazy" decoding="async"></div>
+        </div>
+        <div class="uxt-workshop-voice" role="tabpanel" id="uxt-workshop-voice-squaircle" aria-labelledby="uxt-workshop-tab-squaircle" hidden>
+          <div class="uxt-workshop-voice-content">
+            <div class="uxt-workshop-voice-person">
+              <div>
+                <h3 class="uxt-h3-sm">Saravanan Vijayakumar</h3>
+                <p class="uxt-p uxt-p-sm">Founder and CEO, Squaircle</p>
+              </div>
+              <p class="uxt-accent">AI studio<br> USA · India</p>
+            </div>
+            <blockquote class="uxt-workshop-voice-text">&ldquo;Working with UXTeam never felt like a supplier engagement. It felt like an extension of our team. Their clarity of thinking, ownership in delivery, and reliability has meaningfully improved how we scale and deliver work across clients.&rdquo;</blockquote>
+            <div class="uxt-workshop-voice-foot">
+              <a href="#" class="uxt-button uxt-button-secondary">
+  <span class="uxt-button-label">Read Story</span>
+  <span class="uxt-button-circle">
+    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </span>
+</a>
+            </div>
+          </div>
+          <div class="uxt-workshop-voice-media"><img src="/wp-content/uploads/2026/12/saravanan-vijayakumar.webp" alt="Saravanan Vijayakumar" width="400" height="400" class="uxt-workshop-voice-portrait uxt-workshop-voice-portrait-square" loading="lazy" decoding="async"></div>
+        </div>
+        <div class="uxt-workshop-voice" role="tabpanel" id="uxt-workshop-voice-qwary" aria-labelledby="uxt-workshop-tab-qwary" hidden>
+          <div class="uxt-workshop-voice-content">
+            <div class="uxt-workshop-voice-person">
+              <div>
+                <h3 class="uxt-h3-sm">Vishal Rana</h3>
+                <p class="uxt-p uxt-p-sm">Co-Founder, Qwary</p>
+              </div>
+              <p class="uxt-accent">AI SaaS · Experience management<br> USA</p>
+            </div>
+            <blockquote class="uxt-workshop-voice-text">&ldquo;UXTeam has been our design team from day one. If you want senior design talent that thinks like a partner and not a vendor, this is the team to work with.&rdquo;</blockquote>
+            <div class="uxt-workshop-voice-foot">
+              <a href="#" class="uxt-button uxt-button-secondary">
+  <span class="uxt-button-label">Read Story</span>
+  <span class="uxt-button-circle">
+    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <svg class="uxt-button-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </span>
+</a>
+            </div>
+          </div>
+          <div class="uxt-workshop-voice-media"><img src="/wp-content/uploads/2026/12/saas-logo-qwary-color.svg" alt="" width="198" height="66" loading="lazy" decoding="async"></div>
+        </div>
       </div>
     </div>
   </div>
 
-  <!-- ================= 9. WHY UXTEAM (the page's Warm Glow band) ================= -->
-  <div class="uxt-full uxt-section uxt-workshop-why">
+  <!-- ================= 9. WHY UXTEAM ================= -->
+  <div class="uxt-full uxt-section">
     <div class="uxt-container">
       <div class="uxt-heading">
   <p class="uxt-subheading underline-sky-blue">Why UXTeam</p>
@@ -394,5 +472,34 @@
 
   <!-- Book a Discovery Call and the footer come from the footer global section
        (src/global/footer-global.html). -->
+
+  <script>
+(function () {
+  var card = document.querySelector('.uxt-workshop .uxt-workshop-voices-card');
+  if (!card) return;
+  var tabs = [].slice.call(card.querySelectorAll('.uxt-workshop-voices-tab'));
+
+  function show(next, focus) {
+    tabs.forEach(function (tab) {
+      var on = tab === next;
+      tab.classList.toggle('is-active', on);
+      tab.setAttribute('aria-selected', on ? 'true' : 'false');
+      tab.tabIndex = on ? 0 : -1;
+      document.getElementById(tab.getAttribute('aria-controls')).hidden = !on;
+    });
+    if (focus) next.focus();
+  }
+
+  tabs.forEach(function (tab, i) {
+    tab.addEventListener('click', function () { show(tab); });
+    tab.addEventListener('keydown', function (e) {
+      var step = { ArrowRight: 1, ArrowLeft: -1 }[e.key];
+      if (!step) return;
+      e.preventDefault();
+      show(tabs[(i + step + tabs.length) % tabs.length], true);
+    });
+  });
+})();
+</script>
 
 </div>

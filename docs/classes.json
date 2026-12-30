@@ -110,7 +110,6 @@
     "partials/sections/faq.html",
     "partials/sections/insights.html",
     "partials/sections/why.html",
-    "partials/sections/workshop-answers.html",
     "partials/sections/workshop-leave.html",
     "partials/sections/workshop-room.html"
    ]
@@ -170,8 +169,7 @@
    "example": ".uxt-label",
    "usedIn": [
     "global/footer-global.html",
-    "pages/careers.html",
-    "pages/ux-strategy-workshop.html"
+    "pages/careers.html"
    ]
   },
   "uxt-accent": {
@@ -317,6 +315,7 @@
    "scopes": [],
    "example": ".uxt-p.uxt-p-xs",
    "usedIn": [
+    "pages/ux-strategy-workshop.html",
     "pages/what-we-do.html",
     "partials/elements/placeholder.html",
     "partials/sections/capabilities.html"
@@ -655,6 +654,7 @@
     "PART G",
     "PART P",
     "PART R",
+    "PART AE (new)",
     "PART V (new)"
    ],
    "scope": "global",
@@ -1824,10 +1824,10 @@
    "example": ".uxt-home .uxt-industry.is-active",
    "usedIn": [
     "pages/homepage.html",
+    "pages/ux-strategy-workshop.html",
     "pages/what-we-do.html",
     "partials/sections/capabilities.html",
-    "partials/sections/industries.html",
-    "partials/sections/workshop-board.html"
+    "partials/sections/industries.html"
    ]
   },
   "uxt-industry-img": {
@@ -3910,7 +3910,6 @@
    ],
    "example": ".uxt-workshop .uxt-workshop-problem",
    "usedIn": [
-    "partials/sections/workshop-board.html",
     "partials/sections/workshop-session.html"
    ]
   },
@@ -3925,7 +3924,6 @@
    ],
    "example": ".uxt-workshop .uxt-workshop-journey",
    "usedIn": [
-    "partials/sections/workshop-board.html",
     "partials/sections/workshop-session.html"
    ]
   },
@@ -3940,11 +3938,10 @@
    ],
    "example": ".uxt-workshop .uxt-workshop-priorities",
    "usedIn": [
-    "partials/sections/workshop-board.html",
     "partials/sections/workshop-session.html"
    ]
   },
-  "uxt-workshop-board": {
+  "uxt-workshop-map": {
    "kind": "styled",
    "sources": [
     "PART AE (new)"
@@ -3953,12 +3950,12 @@
    "scopes": [
     ".uxt-workshop"
    ],
-   "example": ".uxt-workshop .uxt-workshop-board",
+   "example": ".uxt-workshop .uxt-workshop-map",
    "usedIn": [
-    "partials/sections/workshop-board.html"
+    "partials/sections/workshop-map.html"
    ]
   },
-  "uxt-workshop-board-col": {
+  "uxt-workshop-plot": {
    "kind": "styled",
    "sources": [
     "PART AE (new)"
@@ -3967,12 +3964,12 @@
    "scopes": [
     ".uxt-workshop"
    ],
-   "example": ".uxt-workshop .uxt-workshop-board-col",
+   "example": ".uxt-workshop .uxt-workshop-plot",
    "usedIn": [
-    "partials/sections/workshop-board.html"
+    "partials/sections/workshop-map.html"
    ]
   },
-  "uxt-workshop-board-chip": {
+  "uxt-workshop-agreed": {
    "kind": "styled",
    "sources": [
     "PART AE (new)"
@@ -3981,12 +3978,12 @@
    "scopes": [
     ".uxt-workshop"
    ],
-   "example": ".uxt-workshop .uxt-workshop-board-chip",
+   "example": ".uxt-workshop .uxt-workshop-agreed",
    "usedIn": [
-    "partials/sections/workshop-board.html"
+    "partials/sections/workshop-map.html"
    ]
   },
-  "uxt-workshop-note": {
+  "uxt-workshop-map-title": {
    "kind": "styled",
    "sources": [
     "PART AE (new)"
@@ -3995,12 +3992,12 @@
    "scopes": [
     ".uxt-workshop"
    ],
-   "example": ".uxt-workshop .uxt-workshop-note",
+   "example": ".uxt-workshop .uxt-workshop-map-title",
    "usedIn": [
-    "partials/sections/workshop-board.html"
+    "partials/sections/workshop-map.html"
    ]
   },
-  "uxt-workshop-note-foot": {
+  "uxt-workshop-plot-area": {
    "kind": "styled",
    "sources": [
     "PART AE (new)"
@@ -4009,9 +4006,163 @@
    "scopes": [
     ".uxt-workshop"
    ],
-   "example": ".uxt-workshop .uxt-workshop-note-foot",
+   "example": ".uxt-workshop .uxt-workshop-plot-area",
    "usedIn": [
-    "partials/sections/workshop-board.html"
+    "partials/sections/workshop-map.html"
+   ]
+  },
+  "uxt-workshop-axis": {
+   "kind": "styled",
+   "sources": [
+    "PART AE (new)"
+   ],
+   "scope": ".uxt-workshop",
+   "scopes": [
+    ".uxt-workshop"
+   ],
+   "example": ".uxt-workshop .uxt-workshop-axis",
+   "usedIn": [
+    "partials/sections/workshop-map.html"
+   ]
+  },
+  "uxt-workshop-axis-up": {
+   "kind": "styled",
+   "sources": [
+    "PART AE (new)"
+   ],
+   "scope": ".uxt-workshop",
+   "scopes": [
+    ".uxt-workshop"
+   ],
+   "example": ".uxt-workshop .uxt-workshop-axis-up",
+   "usedIn": [
+    "partials/sections/workshop-map.html"
+   ]
+  },
+  "uxt-workshop-axis-right": {
+   "kind": "styled",
+   "sources": [
+    "PART AE (new)"
+   ],
+   "scope": ".uxt-workshop",
+   "scopes": [
+    ".uxt-workshop"
+   ],
+   "example": ".uxt-workshop .uxt-workshop-axis-right",
+   "usedIn": [
+    "partials/sections/workshop-map.html"
+   ]
+  },
+  "uxt-workshop-zone": {
+   "kind": "styled",
+   "sources": [
+    "PART AE (new)"
+   ],
+   "scope": ".uxt-workshop",
+   "scopes": [
+    ".uxt-workshop"
+   ],
+   "example": ".uxt-workshop .uxt-workshop-zone",
+   "usedIn": [
+    "partials/sections/workshop-map.html"
+   ]
+  },
+  "uxt-workshop-idea": {
+   "kind": "styled",
+   "sources": [
+    "PART AE (new)"
+   ],
+   "scope": ".uxt-workshop",
+   "scopes": [
+    ".uxt-workshop"
+   ],
+   "example": ".uxt-workshop .uxt-workshop-idea",
+   "usedIn": [
+    "partials/sections/workshop-map.html"
+   ]
+  },
+  "uxt-workshop-idea-1": {
+   "kind": "styled",
+   "sources": [
+    "PART AE (new)"
+   ],
+   "scope": ".uxt-workshop",
+   "scopes": [
+    ".uxt-workshop"
+   ],
+   "example": ".uxt-workshop .uxt-workshop-idea-1",
+   "usedIn": [
+    "partials/sections/workshop-map.html"
+   ]
+  },
+  "uxt-workshop-idea-2": {
+   "kind": "styled",
+   "sources": [
+    "PART AE (new)"
+   ],
+   "scope": ".uxt-workshop",
+   "scopes": [
+    ".uxt-workshop"
+   ],
+   "example": ".uxt-workshop .uxt-workshop-idea-2",
+   "usedIn": [
+    "partials/sections/workshop-map.html"
+   ]
+  },
+  "uxt-workshop-idea-3": {
+   "kind": "styled",
+   "sources": [
+    "PART AE (new)"
+   ],
+   "scope": ".uxt-workshop",
+   "scopes": [
+    ".uxt-workshop"
+   ],
+   "example": ".uxt-workshop .uxt-workshop-idea-3",
+   "usedIn": [
+    "partials/sections/workshop-map.html"
+   ]
+  },
+  "uxt-workshop-idea-4": {
+   "kind": "styled",
+   "sources": [
+    "PART AE (new)"
+   ],
+   "scope": ".uxt-workshop",
+   "scopes": [
+    ".uxt-workshop"
+   ],
+   "example": ".uxt-workshop .uxt-workshop-idea-4",
+   "usedIn": [
+    "partials/sections/workshop-map.html"
+   ]
+  },
+  "uxt-workshop-idea-5": {
+   "kind": "styled",
+   "sources": [
+    "PART AE (new)"
+   ],
+   "scope": ".uxt-workshop",
+   "scopes": [
+    ".uxt-workshop"
+   ],
+   "example": ".uxt-workshop .uxt-workshop-idea-5",
+   "usedIn": [
+    "partials/sections/workshop-map.html"
+   ]
+  },
+  "uxt-workshop-agreed-row": {
+   "kind": "styled",
+   "sources": [
+    "PART AE (new)"
+   ],
+   "scope": ".uxt-workshop",
+   "scopes": [
+    ".uxt-workshop"
+   ],
+   "example": ".uxt-workshop .uxt-workshop-agreed-row",
+   "usedIn": [
+    "partials/sections/workshop-map.html"
    ]
   },
   "uxt-workshop-cursor": {
@@ -4025,7 +4176,7 @@
    ],
    "example": ".uxt-workshop .uxt-workshop-cursor",
    "usedIn": [
-    "partials/sections/workshop-board.html"
+    "partials/sections/workshop-map.html"
    ]
   },
   "uxt-workshop-cursor-uxteam": {
@@ -4039,21 +4190,7 @@
    ],
    "example": ".uxt-workshop .uxt-workshop-cursor-uxteam",
    "usedIn": [
-    "partials/sections/workshop-board.html"
-   ]
-  },
-  "uxt-workshop-cursor-team": {
-   "kind": "styled",
-   "sources": [
-    "PART AE (new)"
-   ],
-   "scope": ".uxt-workshop",
-   "scopes": [
-    ".uxt-workshop"
-   ],
-   "example": ".uxt-workshop .uxt-workshop-cursor-team",
-   "usedIn": [
-    "partials/sections/workshop-board.html"
+    "partials/sections/workshop-map.html"
    ]
   },
   "uxt-workshop-cursor-you": {
@@ -4067,7 +4204,7 @@
    ],
    "example": ".uxt-workshop .uxt-workshop-cursor-you",
    "usedIn": [
-    "partials/sections/workshop-board.html"
+    "partials/sections/workshop-map.html"
    ]
   },
   "uxt-workshop-answers": {
@@ -4084,7 +4221,7 @@
     "partials/sections/workshop-answers.html"
    ]
   },
-  "uxt-workshop-quotes": {
+  "uxt-workshop-issues": {
    "kind": "styled",
    "sources": [
     "PART AE (new)"
@@ -4093,12 +4230,12 @@
    "scopes": [
     ".uxt-workshop"
    ],
-   "example": ".uxt-workshop .uxt-workshop-quotes",
+   "example": ".uxt-workshop .uxt-workshop-issues",
    "usedIn": [
     "partials/sections/workshop-answers.html"
    ]
   },
-  "uxt-workshop-quote": {
+  "uxt-workshop-issue": {
    "kind": "styled",
    "sources": [
     "PART AE (new)"
@@ -4107,7 +4244,21 @@
    "scopes": [
     ".uxt-workshop"
    ],
-   "example": ".uxt-workshop .uxt-workshop-quote",
+   "example": ".uxt-workshop .uxt-workshop-issue",
+   "usedIn": [
+    "partials/sections/workshop-answers.html"
+   ]
+  },
+  "uxt-workshop-issue-art": {
+   "kind": "styled",
+   "sources": [
+    "PART AE (new)"
+   ],
+   "scope": ".uxt-workshop",
+   "scopes": [
+    ".uxt-workshop"
+   ],
+   "example": ".uxt-workshop .uxt-workshop-issue-art",
    "usedIn": [
     "partials/sections/workshop-answers.html"
    ]
@@ -4196,20 +4347,6 @@
     "partials/sections/workshop-room.html"
    ]
   },
-  "uxt-workshop-format": {
-   "kind": "styled",
-   "sources": [
-    "PART AE (new)"
-   ],
-   "scope": ".uxt-workshop",
-   "scopes": [
-    ".uxt-workshop"
-   ],
-   "example": ".uxt-workshop .uxt-workshop-format",
-   "usedIn": [
-    "pages/ux-strategy-workshop.html"
-   ]
-  },
   "uxt-workshop-session": {
    "kind": "styled",
    "sources": [
@@ -4248,34 +4385,6 @@
     ".uxt-workshop"
    ],
    "example": ".uxt-workshop .uxt-workshop-decision",
-   "usedIn": [
-    "partials/sections/workshop-session.html"
-   ]
-  },
-  "uxt-workshop-example": {
-   "kind": "styled",
-   "sources": [
-    "PART AE (new)"
-   ],
-   "scope": ".uxt-workshop",
-   "scopes": [
-    ".uxt-workshop"
-   ],
-   "example": ".uxt-workshop .uxt-workshop-example",
-   "usedIn": [
-    "partials/sections/workshop-session.html"
-   ]
-  },
-  "uxt-workshop-example-label": {
-   "kind": "styled",
-   "sources": [
-    "PART AE (new)"
-   ],
-   "scope": ".uxt-workshop",
-   "scopes": [
-    ".uxt-workshop"
-   ],
-   "example": ".uxt-workshop .uxt-workshop-example-label",
    "usedIn": [
     "partials/sections/workshop-session.html"
    ]
@@ -4473,7 +4582,8 @@
    ],
    "example": ".uxt-workshop .uxt-workshop-center",
    "usedIn": [
-    "partials/sections/workshop-leave.html"
+    "partials/sections/workshop-leave.html",
+    "partials/sections/workshop-room.html"
    ]
   },
   "uxt-workshop-compare": {
@@ -4486,20 +4596,6 @@
     ".uxt-workshop"
    ],
    "example": ".uxt-workshop .uxt-workshop-compare",
-   "usedIn": [
-    "pages/ux-strategy-workshop.html"
-   ]
-  },
-  "uxt-workshop-clients": {
-   "kind": "styled",
-   "sources": [
-    "PART AE (new)"
-   ],
-   "scope": ".uxt-workshop",
-   "scopes": [
-    ".uxt-workshop"
-   ],
-   "example": ".uxt-workshop .uxt-workshop-clients",
    "usedIn": [
     "pages/ux-strategy-workshop.html"
    ]
@@ -4532,6 +4628,48 @@
     "pages/ux-strategy-workshop.html"
    ]
   },
+  "uxt-workshop-voices-card": {
+   "kind": "styled",
+   "sources": [
+    "PART AE (new)"
+   ],
+   "scope": ".uxt-workshop",
+   "scopes": [
+    ".uxt-workshop"
+   ],
+   "example": ".uxt-workshop .uxt-workshop-voices-card",
+   "usedIn": [
+    "pages/ux-strategy-workshop.html"
+   ]
+  },
+  "uxt-workshop-voices-tabs": {
+   "kind": "styled",
+   "sources": [
+    "PART AE (new)"
+   ],
+   "scope": ".uxt-workshop",
+   "scopes": [
+    ".uxt-workshop"
+   ],
+   "example": ".uxt-workshop .uxt-workshop-voices-tabs",
+   "usedIn": [
+    "pages/ux-strategy-workshop.html"
+   ]
+  },
+  "uxt-workshop-voices-tab": {
+   "kind": "styled",
+   "sources": [
+    "PART AE (new)"
+   ],
+   "scope": ".uxt-workshop",
+   "scopes": [
+    ".uxt-workshop"
+   ],
+   "example": ".uxt-workshop .uxt-workshop-voices-tab",
+   "usedIn": [
+    "pages/ux-strategy-workshop.html"
+   ]
+  },
   "uxt-workshop-voice": {
    "kind": "styled",
    "sources": [
@@ -4546,7 +4684,7 @@
     "pages/ux-strategy-workshop.html"
    ]
   },
-  "uxt-workshop-why": {
+  "uxt-workshop-voice-content": {
    "kind": "styled",
    "sources": [
     "PART AE (new)"
@@ -4555,7 +4693,119 @@
    "scopes": [
     ".uxt-workshop"
    ],
-   "example": ".uxt-workshop .uxt-workshop-why",
+   "example": ".uxt-workshop .uxt-workshop-voice-content",
+   "usedIn": [
+    "pages/ux-strategy-workshop.html"
+   ]
+  },
+  "uxt-workshop-voice-person": {
+   "kind": "styled",
+   "sources": [
+    "PART AE (new)"
+   ],
+   "scope": ".uxt-workshop",
+   "scopes": [
+    ".uxt-workshop"
+   ],
+   "example": ".uxt-workshop .uxt-workshop-voice-person",
+   "usedIn": [
+    "pages/ux-strategy-workshop.html"
+   ]
+  },
+  "uxt-workshop-voice-foot": {
+   "kind": "styled",
+   "sources": [
+    "PART AE (new)"
+   ],
+   "scope": ".uxt-workshop",
+   "scopes": [
+    ".uxt-workshop"
+   ],
+   "example": ".uxt-workshop .uxt-workshop-voice-foot",
+   "usedIn": [
+    "pages/ux-strategy-workshop.html"
+   ]
+  },
+  "uxt-workshop-voice-stats": {
+   "kind": "styled",
+   "sources": [
+    "PART AE (new)"
+   ],
+   "scope": ".uxt-workshop",
+   "scopes": [
+    ".uxt-workshop"
+   ],
+   "example": ".uxt-workshop .uxt-workshop-voice-stats",
+   "usedIn": [
+    "pages/ux-strategy-workshop.html"
+   ]
+  },
+  "uxt-workshop-voice-media": {
+   "kind": "styled",
+   "sources": [
+    "PART AE (new)"
+   ],
+   "scope": ".uxt-workshop",
+   "scopes": [
+    ".uxt-workshop"
+   ],
+   "example": ".uxt-workshop .uxt-workshop-voice-media",
+   "usedIn": [
+    "pages/ux-strategy-workshop.html"
+   ]
+  },
+  "uxt-workshop-voice-portrait": {
+   "kind": "styled",
+   "sources": [
+    "PART AE (new)"
+   ],
+   "scope": ".uxt-workshop",
+   "scopes": [
+    ".uxt-workshop"
+   ],
+   "example": ".uxt-workshop .uxt-workshop-voice-portrait",
+   "usedIn": [
+    "pages/ux-strategy-workshop.html"
+   ]
+  },
+  "uxt-workshop-voice-text": {
+   "kind": "styled",
+   "sources": [
+    "PART AE (new)"
+   ],
+   "scope": ".uxt-workshop",
+   "scopes": [
+    ".uxt-workshop"
+   ],
+   "example": ".uxt-workshop .uxt-workshop-voice-text",
+   "usedIn": [
+    "pages/ux-strategy-workshop.html"
+   ]
+  },
+  "uxt-workshop-voices-logo": {
+   "kind": "styled",
+   "sources": [
+    "PART AE (new)"
+   ],
+   "scope": ".uxt-workshop",
+   "scopes": [
+    ".uxt-workshop"
+   ],
+   "example": ".uxt-workshop .uxt-workshop-voices-logo",
+   "usedIn": [
+    "pages/ux-strategy-workshop.html"
+   ]
+  },
+  "uxt-workshop-voice-portrait-square": {
+   "kind": "styled",
+   "sources": [
+    "PART AE (new)"
+   ],
+   "scope": ".uxt-workshop",
+   "scopes": [
+    ".uxt-workshop"
+   ],
+   "example": ".uxt-workshop .uxt-workshop-voice-portrait-square",
    "usedIn": [
     "pages/ux-strategy-workshop.html"
    ]
@@ -4614,20 +4864,6 @@
    "example": ".uxt-workshop .uxt-workshop-path",
    "usedIn": [
     "pages/ux-strategy-workshop.html"
-   ]
-  },
-  "uxt-workshop-note-extra": {
-   "kind": "styled",
-   "sources": [
-    "PART AE (new)"
-   ],
-   "scope": ".uxt-workshop",
-   "scopes": [
-    ".uxt-workshop"
-   ],
-   "example": ".uxt-workshop .uxt-workshop-note-extra",
-   "usedIn": [
-    "partials/sections/workshop-board.html"
    ]
   },
   "uxt-placeholder": {
