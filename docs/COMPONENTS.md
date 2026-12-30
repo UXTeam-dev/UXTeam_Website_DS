@@ -47,7 +47,7 @@ Icons: `<!-- @icon name size="32" class="uxt-…" -->` inlines a Phosphor Light 
 | `audit-needs.html` | Four things to share; each switch turns an estimate in the finding into a fact and raises the accuracy line (CSS only) | `.uxt-audit` only | `uxt-audit-give`, `uxt-audit-tools`, `uxt-audit-accuracy`, `uxt-audit-slot` |
 | `audit-audexa.html` | Card for Audexa, a separate product: features, prices, and a looping player with pause (CSS only) | `.uxt-audit` only | `uxt-audit-audexa-card`, `uxt-audit-play` |
 | `audit-count-script.html` | Counts numbers up once in view; opens layers on hover (How we find it) | `.uxt-audit` only | `uxt-audit-up` |
-| `audit-timeline.html` | One board: four equal steps, then a full-width row per audit with a check under every step | `.uxt-audit` only | `uxt-audit-steps`, `uxt-audit-spans` |
+| `audit-timeline.html` | One board: four equal steps, then both audits with a block per business day | `.uxt-audit` only | `uxt-audit-steps`, `uxt-audit-spans` |
 
 A section that works only inside `.uxt-wwd` or `.uxt-about` is used on another page only after its styles move to a shared PART (CSS-GUIDE 5.4).
 

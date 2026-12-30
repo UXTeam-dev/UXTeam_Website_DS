@@ -23,7 +23,7 @@ Page: `src/pages/ux-audit.html`. Styles: PART AD (`src/css/parts/part-ad-audit.c
 | 5 | What we look at | What do you check? | New: six moments everyone has lived through, each with a visitor's thought |
 | 6 | How we find it | What makes yours different? | New: four layers side by side, hover or click opens one; closing strip below |
 | 7 | What you get | What do I get? | New: bento of five tiles |
-| 8 | How it runs | How long, and what happens? | New: one board, four equal steps, then a row per audit checked at every step |
+| 8 | How it runs | How long, and what happens? | New: one board, four equal steps, a block per business day |
 | 9 | Is an audit right for you | Why not AI, or a redesign? | Why choose UXTeam: comparison table |
 | 10 | Audexa card | I run a store. Is there something faster? | A small card in Audexa's own colors, with its own logo, one sentence, three features, free homepage audit beside the button |
 | 11 | Client work: VORO, Profit First, Qwary | Does it work? | The B2B SaaS page, same cases and design |
