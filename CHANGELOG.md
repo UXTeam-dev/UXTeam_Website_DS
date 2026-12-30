@@ -2,6 +2,11 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.3.3 · 30 Dec 2026
+
+CX audit blueprint: store merchandise added to the journey map on all three tabs, by the owner's request: "Merchandise" in Explores and "Buy merchandise" in Takes a step, joined to Checkout, plus one drop-off.
+- **Handover:** updated page file only.
+
 ## 2.3.2 · 29 Dec 2026
 
 CX audit blueprint: in What we audit the title sits above the tags, both centered, by the owner's request.
