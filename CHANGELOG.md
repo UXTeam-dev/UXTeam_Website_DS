@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.146
+
+- VORO website audit (643:337): "Where visits went" (720:10) rebuilt in the style of the Profit First chart (576:382). Title and one-line description on the left ("On the old homepage, 96 of every 100 visitors left without an account. Fewer than 1 in 100 finished onboarding."); on the right, thin bars on one 0 to 100% scale with label and value: visited the homepage 100%, clicked a Join button 11.0%, started the application 7.8%, signed up 4.0%, finished onboarding 0.84% (navy, bold label). VORO's warm card color kept. The previous funnel graphic stays hidden (643:394); the card is 192 px shorter and the page reflows through auto layout.
+
 ## 2.2.145
 
 - Profit First, KPIs at the screens copy (707:10): polish pass. All added pills share the 14 px radius of the existing callout. Old dashboard: the two data pills now stack under the existing callout at its width and left edge, so the debit card ad and its highlight stay visible. Module callouts sit at the plate title inset (32 px) and 24 px from the bottom, on one line where they fit. Gamification KPI tiles moved out of the 61 px stack and sit 24 px under the habit loop plate, like the other KPI rows. Mobile stat numbers share one column width. Sections restacked (section 12 "How we worked" was removed in both frames by UXTeam).
