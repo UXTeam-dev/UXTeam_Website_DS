@@ -5627,4 +5627,44 @@
         visibility: hidden;
     }
 }
+/* =====================================================================
+   PART AG | SITE HEADER ON A LIGHT HERO  (Figma "About Us - Light"
+             2516:14843)
+   HTML: src/global/site-header-new.html, with the second class
+         uxt-site-header-light on the <header>. The build adds it for a
+         page that has "Site header: light" in its opening comment.
+   Scope: .uxt-site
+   Navy logo, menu and button while the header lies on the hero. The open
+   mobile menu and the bar on scroll up stay ink, as in PART X.
+   ===================================================================== */
+
+/* The white logo file in navy (#0a1b33) */
+.uxt-site-header-light:not(.is-pinned):not(.is-menu-open) .uxt-site-logo img {
+    filter: brightness(0) invert(8%) sepia(38%) saturate(2700%) hue-rotate(187deg);
+}
+
+.uxt-site-header-light:not(.is-pinned):not(.is-menu-open) .uxt-site-burger span {
+    background: var(--uxt-color-navy);
+}
+
+.uxt-site-header-light:not(.is-pinned):not(.is-menu-open) .uxt-button-glass {
+    background: var(--uxt-color-navy) !important;
+}
+
+.uxt-site-header-light:not(.is-pinned):not(.is-menu-open) .uxt-button-glass .uxt-button-circle {
+    background: rgba(255, 255, 255, 0.3);
+    color: #ffffff;
+}
+
+@media (min-width: 1025px) {
+    .uxt-site-header-light:not(.is-pinned) .uxt-site-menu > li > a,
+    .uxt-site-header-light:not(.is-pinned) .uxt-site-menu .uxt-site-menu-toggle {
+        color: var(--uxt-color-navy) !important;
+    }
+
+    .uxt-site-header-light:not(.is-pinned) .uxt-site-menu > li > a:hover,
+    .uxt-site-header-light:not(.is-pinned) .uxt-site-menu .uxt-site-menu-toggle:hover {
+        color: #5c6d85 !important;
+    }
+}
 

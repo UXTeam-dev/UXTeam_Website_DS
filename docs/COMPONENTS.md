@@ -55,7 +55,9 @@ A section that works only inside `.uxt-wwd` or `.uxt-about` is used on another p
 
 | File | What it is |
 |---|---|
-| `footer-global.html` | Booking card (`#book-call`, form and founder card) and the main footer. The developers' footer global section; never part of a page |
+| `site-header-new.html` | The site header and navigation (PART X, PART AG on a light hero). The build adds it to every preview |
+| `site-footer-new.html` | Let's talk (`#book-call`, founder card and message form) and the footer (PART X, D). The build adds it to every preview |
+| `footer-global.html` | The older booking card and footer, live today. The developers' file, not shown in previews |
 
 ## Starter
 
