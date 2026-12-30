@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.1.41 · 30 Dec 2026
+
+- UX Audit, How it runs: removed the line "Both audits include all four steps". The Besley labels in the cards are blue instead of gray.
+
 ## 2.1.40 · 30 Dec 2026
 
 - UX Audit, How it runs: the time is on the left, the audit name on the right, and the day blocks below.

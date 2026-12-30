@@ -2709,7 +2709,8 @@
 
 .uxt-audit .uxt-audit-step .uxt-accent {
     margin: 0 0 32px !important;
-    color: #5c6d85 !important;
+    color: #1678a1 !important;
+    opacity: 1;
 }
 
 .uxt-audit .uxt-audit-step svg {
@@ -2772,14 +2773,6 @@
 
 .uxt-audit .uxt-audit-spans li:nth-child(2) .uxt-audit-days i {
     background: var(--uxt-color-navy);
-}
-
-.uxt-audit .uxt-audit-board-note {
-    margin: 0 !important;
-    padding: 14px 28px !important;
-    border-top: 1px solid #c1ccde;
-    text-align: center;
-    color: var(--uxt-color-navy) !important;
 }
 
 /* ---------- Responsive ---------- */
