@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.161
+
+- Profit First, KPIs at the screens copy (707:10), "Portal findings, and what we shipped" (729:523): the same round minus button as the website findings table (40 px, right end of the title row) marks it as an open accordion; on this light card the outline is grey and the minus ink, so it stays visible.
+
 ## 2.2.160
 
 - Profit First, KPIs at the screens copy (707:10), Mobile app plate (707:638): a second zig zag row of five phones, 24 px under the first and staggered the same way (up, down, up, down, up), with screens from the redesign file (only read): Profit planner introduction (2669:17387), Debt accounts (2570:10186), Profit distributor introduction (2227:1983), "Profit is stacking up" (2363:36330) and "How to improve your score" (2363:28813). Plate 916 px tall; content below moved down 448 px; page restacked.
