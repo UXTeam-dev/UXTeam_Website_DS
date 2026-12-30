@@ -50,7 +50,7 @@ Fonts, colours, spacing and the button never change. Only the composition can be
 
 1. Copy `src/starters/page.html` to `src/pages/<page-name>.html`.
 2. Set the header comment (page name, Figma frame) and the wrapper `<div class="uxt-home uxt-<key>">`.
-3. Fill it with section includes (`<!-- @include partials/sections/… -->`). No header, booking card or footer: they are global.
+3. Fill it with section includes (`<!-- @include partials/sections/… -->`). No header or footer: the build adds the real ones. For a light hero, write `Site header: light` in the opening comment.
 4. Images go in the WordPress media library; use `/wp-content/uploads/<year>/<month>/<file>` paths and list new ones for the developers. Missing client images are placeholders (`partials/elements/placeholder.html`).
 5. Do the "Finish" steps below.
 

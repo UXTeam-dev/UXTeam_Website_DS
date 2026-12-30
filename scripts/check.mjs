@@ -96,7 +96,7 @@ function checkPage(file, html, { starter = false } = {}) {
   if (!first || wrapper[0] !== 'uxt-home') r.error(`must start with the page wrapper <div class="uxt-home …">, as the developers' pages do (${G} 3.1).`);
   else if (!starter && key !== 'homepage' && !wrapper.some((c) => c !== 'uxt-home' && /^uxt-[a-z0-9]+$/.test(c))) r.error(`wrapper needs a page key after uxt-home, for example <div class="uxt-home uxt-${key.split('-')[0]}"> (${G} 3.1).`);
   if (first && outer(body.trim(), 0).length < body.trim().length - 2) r.error(`has markup after the closing wrapper </div>. Everything goes inside the wrapper (${G} 3.1).`);
-  if (/<(header|footer)\b/i.test(body) || /class="[^"]*\buxt-(cta|main-footer)\b/.test(body)) r.error(`contains a header, footer or the booking card. They come from Salient and the footer global section, never from the page (${G} 3.2).`);
+  if (/<(header|footer)\b/i.test(body) || /class="[^"]*\buxt-(cta|main-footer|site-(header|talk|end))\b/.test(body)) r.error(`contains a header, footer or the booking card. They are global (src/global/site-header-new.html, site-footer-new.html): the build adds them to every preview (${G} 3.2).`);
 
   // 1.4 every class in the registry
   const seen = new Set();
@@ -272,6 +272,9 @@ const reg = JSON.parse(readFileSync(join(ROOT, 'docs', 'classes.json'), 'utf8'))
 if (Object.keys(reg.allowed).sort().join() !== Object.keys(allowed).sort().join()) repo.error(`docs/classes.json is out of date. Run npm run classes.`);
 for (const f of pages) {
   const built = join(ROOT, 'dist', 'wordpress', basename(f));
+  const preview = join(ROOT, 'dist', 'preview', basename(f));
+  const shown = existsSync(preview) ? readFileSync(preview, 'utf8') : '';
+  if (!/<header class="uxt-full uxt-site-header/.test(shown) || !/class="uxt-full uxt-site-end"/.test(shown) || /preview-header|uxt-cta-box/.test(shown)) repo.error(`dist/preview/${basename(f)} does not show the site header and footer (src/global/site-header-new.html, site-footer-new.html). Merge the latest main and run npm run build (${G} 3.2).`);
   if (!existsSync(built)) repo.error(`dist/wordpress/${basename(f)} is missing. Run npm run build.`);
   else if (readFileSync(built, 'utf8') !== expand(readFileSync(f, 'utf8'), basename(f)).trim() + '\n') repo.error(`dist/wordpress/${basename(f)} is out of date. Run npm run build.`);
 }
