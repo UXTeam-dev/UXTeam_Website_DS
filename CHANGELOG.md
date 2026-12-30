@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.147
+
+- Profit First, KPIs at the screens copy (707:10), "What we found" (707:217): intro line under the headline, in the App audit intro style: "We followed new owners along their path, from buying the book to using the app. Each card is one step on that path, and its number shows how many owners made it that far." Cards moved down; sections restacked.
+
 ## 2.2.146
 
 - VORO website audit (643:337): "Where visits went" (720:10) rebuilt in the style of the Profit First chart (576:382). Title and one-line description on the left ("On the old homepage, 96 of every 100 visitors left without an account. Fewer than 1 in 100 finished onboarding."); on the right, thin bars on one 0 to 100% scale with label and value: visited the homepage 100%, clicked a Join button 11.0%, started the application 7.8%, signed up 4.0%, finished onboarding 0.84% (navy, bold label). VORO's warm card color kept. The previous funnel graphic stays hidden (643:394); the card is 192 px shorter and the page reflows through auto layout.
