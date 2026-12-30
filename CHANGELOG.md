@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.150
+
+- Profit First, KPIs at the screens copy (707:10), Three decisions, Flow (707:482): bullets rewritten around the reason to sign up and learning by doing: "Owners see the Profit First method set up with their own numbers"; "That personal plan is the reason to sign up: creating an account saves it"; "Account creation is short, with only what is needed to save the plan"; "Onboarding teaches by doing: owners connect a bank and run a first split as they set up". Title unchanged.
+
 ## 2.2.149
 
 - Profit First, KPIs at the screens copy (707:10), App audit (707:363): the audit now covers more than signup and onboarding. New heading "The rest of the app had the same problems" and six cards in the dark card style, each with an old screen from the App Audit file (Ra92HQLk0kRI9uaTnEW871, only read; cropped so no names or emails show), a title, one plain line and a stat: Settings held the money controls (26% of all page views were on Settings, moved here from the dashboard card), splits ran by hand (26.9% went on from allocation to planning), the tools were hard to find (7.4% of dashboard users opened the profit distributor), the score owners loved was a small badge, cancelling meant writing to support (44% of support tickets were about cancelling), bank links often failed (0.73 failed links for every link that worked). Stats sit on one line across each row. Section 1,389 px taller; page restacked.
