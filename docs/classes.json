@@ -762,7 +762,8 @@
   "uxt-button-circle": {
    "kind": "styled",
    "sources": [
-    "PART B"
+    "PART B",
+    "PART AG (new)"
    ],
    "scope": "global",
    "scopes": [],
@@ -831,7 +832,8 @@
   "uxt-button-glass": {
    "kind": "styled",
    "sources": [
-    "PART B"
+    "PART B",
+    "PART AG (new)"
    ],
    "scope": "global",
    "scopes": [],
@@ -3355,6 +3357,7 @@
    "kind": "styled",
    "sources": [
     "PART Q",
+    "PART AG (new)",
     "PART X (new)"
    ],
    "scope": "global",
@@ -5764,6 +5767,79 @@
     "partials/graphics/cro-hero-funnel.html"
    ]
   },
+  "uxt-site-header-light": {
+   "kind": "styled",
+   "sources": [
+    "PART AG (new)"
+   ],
+   "scope": "global",
+   "scopes": [],
+   "example": ".uxt-site-header-light:not(.is-pinned):not(.is-menu-open) .uxt-site-logo img",
+   "usedIn": []
+  },
+  "is-menu-open": {
+   "kind": "styled",
+   "sources": [
+    "PART AG (new)",
+    "PART X (new)"
+   ],
+   "scope": "global",
+   "scopes": [],
+   "example": ".uxt-site-header-light:not(.is-pinned):not(.is-menu-open) .uxt-site-logo img",
+   "usedIn": []
+  },
+  "uxt-site-logo": {
+   "kind": "styled",
+   "sources": [
+    "PART AG (new)",
+    "PART X (new)"
+   ],
+   "scope": "global",
+   "scopes": [],
+   "example": ".uxt-site-header-light:not(.is-pinned):not(.is-menu-open) .uxt-site-logo img",
+   "usedIn": [
+    "global/site-header-new.html"
+   ]
+  },
+  "uxt-site-burger": {
+   "kind": "styled",
+   "sources": [
+    "PART AG (new)",
+    "PART X (new)"
+   ],
+   "scope": "global",
+   "scopes": [],
+   "example": ".uxt-site-header-light:not(.is-pinned):not(.is-menu-open) .uxt-site-burger span",
+   "usedIn": [
+    "global/site-header-new.html"
+   ]
+  },
+  "uxt-site-menu": {
+   "kind": "styled",
+   "sources": [
+    "PART AG (new)",
+    "PART X (new)"
+   ],
+   "scope": "global",
+   "scopes": [],
+   "example": ".uxt-site-header-light:not(.is-pinned) .uxt-site-menu > li > a",
+   "usedIn": [
+    "global/site-header-new.html"
+   ]
+  },
+  "uxt-site-menu-toggle": {
+   "kind": "styled",
+   "sources": [
+    "PART AG (new)",
+    "PART X (new)"
+   ],
+   "scope": "global",
+   "scopes": [],
+   "example": ".uxt-site-header-light:not(.is-pinned) .uxt-site-menu .uxt-site-menu-toggle",
+   "usedIn": [
+    "global/site-header-new.html"
+   ]
+  },
   "uxt-placeholder": {
    "kind": "styled",
    "sources": [
@@ -6422,18 +6498,6 @@
     "global/site-header-new.html"
    ]
   },
-  "uxt-site-logo": {
-   "kind": "styled",
-   "sources": [
-    "PART X (new)"
-   ],
-   "scope": "global",
-   "scopes": [],
-   "example": ".uxt-site-logo img",
-   "usedIn": [
-    "global/site-header-new.html"
-   ]
-  },
   "uxt-site-nav": {
    "kind": "styled",
    "sources": [
@@ -6442,30 +6506,6 @@
    "scope": "global",
    "scopes": [],
    "example": ".uxt-site-nav",
-   "usedIn": [
-    "global/site-header-new.html"
-   ]
-  },
-  "uxt-site-menu": {
-   "kind": "styled",
-   "sources": [
-    "PART X (new)"
-   ],
-   "scope": "global",
-   "scopes": [],
-   "example": ".uxt-site-nav .uxt-site-menu",
-   "usedIn": [
-    "global/site-header-new.html"
-   ]
-  },
-  "uxt-site-menu-toggle": {
-   "kind": "styled",
-   "sources": [
-    "PART X (new)"
-   ],
-   "scope": "global",
-   "scopes": [],
-   "example": ".uxt-site-menu .uxt-site-menu-toggle",
    "usedIn": [
     "global/site-header-new.html"
    ]
@@ -6515,28 +6555,6 @@
    "usedIn": [
     "global/site-header-new.html"
    ]
-  },
-  "uxt-site-burger": {
-   "kind": "styled",
-   "sources": [
-    "PART X (new)"
-   ],
-   "scope": "global",
-   "scopes": [],
-   "example": ".uxt-site-header .uxt-site-burger",
-   "usedIn": [
-    "global/site-header-new.html"
-   ]
-  },
-  "is-menu-open": {
-   "kind": "styled",
-   "sources": [
-    "PART X (new)"
-   ],
-   "scope": "global",
-   "scopes": [],
-   "example": ".uxt-site-header.is-menu-open .uxt-site-burger span:first-child",
-   "usedIn": []
   },
   "is-shown": {
    "kind": "styled",
