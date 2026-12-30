@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.151
+
+- Profit First, KPIs at the screens copy (707:10), Three decisions, Architecture (707:505): bullets rewritten: "Clearer navigation: income, allocation and planning sit in the order owners use them"; "The tools share one set of numbers, so no tool is set up from scratch"; "Charts and numbers show owners that the method is working"; "Stages, tasks and badges bring owners back on every allocation day". Title unchanged.
+
 ## 2.2.150
 
 - Profit First, KPIs at the screens copy (707:10), Three decisions, Flow (707:482): bullets rewritten around the reason to sign up and learning by doing: "Owners see the Profit First method set up with their own numbers"; "That personal plan is the reason to sign up: creating an account saves it"; "Account creation is short, with only what is needed to save the plan"; "Onboarding teaches by doing: owners connect a bank and run a first split as they set up". Title unchanged.
