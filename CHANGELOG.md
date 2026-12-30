@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.1.14 · 30 Dec 2026
+
+New page outline for review: AI Design for B2B Products (`docs/outlines/ai-design-for-b2b-products.html`). One self-contained HTML file with ten sections in order, full draft copy, review notes, the open questions and what the five reference pages taught us. It is a wireframe, not a coded page: nothing in `src/` changed. Build the page from it once the outline is approved.
+
 ## 2.1.13 · 7 Dec 2026
 
 Careers hero photo strip: the photos no longer use `loading="lazy"` (now `decoding="async"`). In the moving strip the browser did not always notice a lazy photo coming into view, so the last photo showed as a blank grey box. The strip is in the hero, so loading it straight away is also right for speed.
