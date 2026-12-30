@@ -13,8 +13,8 @@ If something here conflicts with a direct instruction from the person you are wo
 Breaking any of these means the page is wrong, however good it looks.
 
 1. **Only the developers' classes, only their stylesheet** ([docs/CSS-GUIDE.md](docs/CSS-GUIDE.md), mandatory). The live site runs one stylesheet, `src/css/uxteam-site.css`. A page uses only classes in [docs/CLASS-REGISTRY.md](docs/CLASS-REGISTRY.md): no `<style>` blocks, no inline styles, no invented, Bootstrap, Salient or old `ux-` classes. When nothing fits, add a new PART in `src/css/parts/` the developers' way (CSS-GUIDE section 5), never CSS in a page. A page built here pastes into WordPress as it is. **Build from the repo, never from scratch:** a page is the wrapper `<div class="uxt-home uxt-<key>">` plus sections copied from `src/partials/` (`<!-- @include partials/... -->`), with only text, links and images changed.
-2. **Global sections are fixed and never in the page.** The header is Salient's own; the booking card and the footer are the footer global section (`src/global/footer-global.html`), on every page, with the card overlapping the footer. A page body never contains a header, a footer or a booking card; buttons that book a call link to `#book-call` (16.5).
-3. **Header navigation is the site navigation** (What We Do, UXAudit, Work, About, Insights, Contact), never anchor links to the current page's sections.
+2. **Every page is shown with the real site header and footer, without being asked.** They are `src/global/site-header-new.html` (the navigation) and `src/global/site-footer-new.html` (Let's talk and the footer, from the B2B SaaS page). `npm run build` adds both to every preview. Any page you design, change, screenshot, share or export shows exactly these two: never a stand-in menu, never the older booking card footer. They are global, so the page body itself never contains a header, footer or booking card; buttons that book a call link to `#book-call` (16.5).
+3. **Header navigation is the site navigation** (What We Do, White Label, Success Stories, Company (About Us, Contact Us, How We Work, Why Choose UXTeam), Insights, and the "Let's Talk" button), never anchor links to the current page's sections.
 4. **Every button is the developers' Arrow Glide button** (`uxt-button` + one type, `src/partials/elements/button.html`), always with the circle and its two arrow SVGs. No plain pills, no underlined links as CTAs, no buttons without the arrow.
 5. **A hero uses the existing hero section** (`partials/sections/hero.html`): centered, one CTA, the dark hero that fades to white. No flat dark blocks, no glow blobs, no left aligned hero unless the design says so.
 6. **Reuse the matching section first, whole.** Process or steps use the process section with icons. Ways to work use the engagement section. FAQ uses the FAQ component. Stories use story cards. Reuse approved sections with their approved copy, labels and layout, and never merge two of them (12.5). Only content with no matching section gets a new design.
@@ -107,7 +107,7 @@ Before saying the work is done:
 1. Run `npm run classes` if you changed CSS, then `npm run build` and `npm run check`. Fix every error it reports. Treat warnings as things to justify or fix. A page with a `<style>` block, an inline style or a class outside the registry is not done.
 2. Screenshot the page at 1440, 768 and 375 and put it beside the closest approved page (`reference/pages/` holds screenshots of every approved page). Look for anything that does not appear on an approved page: a new color, a new card style, a different header or footer, a plain button, a flat hero. Remove it or justify it.
 3. Go through section 19.3 (failures seen before) and confirm none of them is present. Check every section for an eyebrow (the hero too), card fills (no gradients), icon files (SVG only), the logo marquee and the composition of content heavy sections.
-4. In the browser: read every heading and card at 1440, 768 and 375 and fix breaks that split a phrase (5.4); hover every card and confirm its arrow glides; scroll to the end of the preview and confirm the booking card and footer follow the page. (The header and its scroll behaviour are Salient's and show only on the live site.)
+4. In the browser: read every heading and card at 1440, 768 and 375 and fix breaks that split a phrase (5.4); hover every card and confirm its arrow glides; scroll to the end of the preview and confirm the real site header (menu, Company dropdown, mobile menu, ink bar on scroll up) and the Let's talk section and footer show on the page.
 5. For any page or High weight section, run the review in the `uxteam-creative-review` skill and fix everything it ranks as important.
 6. Report what you checked and anything you could not check.
 
@@ -214,7 +214,7 @@ src/css/parts/             New PARTs written here, the developers' way (CSS-GUID
 src/css/uxteam-site-additions.css  Imports the new PARTs in order
 src/css/hooks.json         Classes needed by markup or scripts that have no CSS
 src/pages/                 Page bodies. homepage.html and what-we-do.html are the developers' files (never edited)
-src/global/                footer-global.html: booking card and footer, the developers' file
+src/global/                site-header-new.html and site-footer-new.html: the header and footer of every page. footer-global.html: the older footer, the developers' file
 src/partials/sections/     Every section of the developers' pages, ready to copy (hero, logos, outcomes, stories, services…)
 src/partials/elements/     Button, heading, FAQ item: the developers' exact markup with fill-in fields
 src/starters/page.html     Start every new page from this
@@ -222,8 +222,8 @@ src/starters/page.html     Start every new page from this
 scripts/build.mjs          npm run build
 scripts/classes.mjs        npm run classes (writes the registry)
 scripts/check.mjs          npm run check: the mandatory gate for pages and CSS
-dist/wordpress/            Paste-ready page bodies and the footer global section
-dist/preview/              Full pages to review in a browser (stand-in header, images from new.ux.team)
+dist/wordpress/            Paste-ready page bodies, site-header.html, site-footer.html and the older footer-global.html
+dist/preview/              Full pages to review in a browser (real site header and footer, images from new.ux.team)
 dist/css/                  uxteam-site.css and uxteam-site-additions.css
 
 legacy/                    The old ux- system (before the developers' CSS). Not used for new pages; kept as a visual reference while its designs are converted
@@ -416,7 +416,7 @@ No claim goes live unless it is true on every project and we can show how we kno
 - Follow it **strictly**, word for word.
 - Change copy only where it does not fit the website's layout (too long for a card, a heading that will not fit the design). Keep the meaning, make the smallest change, and list every change for the person.
 - Content files are **content references, not layout references.** You decide the section design.
-- If the document has its own CTA or footer copy, ignore it. The booking card and footer are standard on every page.
+- If the document has its own CTA or footer copy, ignore it. The Let's talk section and footer are standard on every page.
 - If a section's content matches content already designed on another page (for example success story cards), reuse that exact designed section.
 - Image notes in the document become image placeholders with a clear description of the intended visual.
 - Flag any claim that breaks section 4 instead of publishing it.
@@ -674,7 +674,7 @@ Sections touch each other (0 gap). Space comes from each section's own top and b
 | Light section into the Deep Navy band | 120 | 160 (inside the band) | 280 |
 | Out of the Deep Navy band into light | 180 (inside the band) | 160 | 340 |
 | Two grids that belong together (second list of the same type) | 120 | 40 | 160 |
-| Last section before the booking card | 100 | 0 | booking card brings its own space |
+| Last section before Let's talk | 100 | 0 | Let's talk brings its own space |
 | Listing or detail page sections | 120 | 120 | 240 |
 | Related items row | 120 | 120 | |
 | Booking card into footer | card overlaps the footer top by 40, footer padding top 160 | | |
@@ -727,7 +727,7 @@ Only use: 4, 6, 8, 12, 16, 20, 24, 32, 40, 48, 64, 80, 100, 120.
 - **Header and hero:** dark (Hero Dusk, glass CTA) or light (light hero, primary CTA). Vary between pages so every page does not look the same.
 - **A dark hero always fades fully to white before it ends.** No visible edge where the next section starts. See 13.1.
 - On dark backgrounds, foreground elements must **blend in**: navy or glass cards, gradient strokes. A bright white strip on a dark fade looks wrong.
-- Every page ends dark with the footer. The booking card floats across the white to dark boundary.
+- Every page ends dark with the footer. The Let's talk cards sit across the white to dark boundary.
 - Contrast at least 4.5 to 1 for all text, including grey text and captions. If a gradient makes text hard to read, adjust the gradient, not the text color.
 
 ---
@@ -896,7 +896,7 @@ These rules fix the details that make a page feel finished. They apply to every 
 
 - When content ends a section with a question and an action (for example "Need something outside these three?"), give it a CTA band instead of loose text and a button.
 - A CTA band sits inside the 1200 container: radius 8, a Mist panel on light pages (as on the live What we do page, never a gradient fill), a navy card with a gradient stroke on dark, a heading in the 30 style, one line of body, one Primary button on the right (stacked under the text on mobile).
-- At most 2 per page. Never directly above the booking card. It counts as that screen's one main CTA.
+- At most 2 per page. Never directly above the Let's talk section. It counts as that screen's one main CTA.
 
 ### 13.10 High section checklist
 
@@ -969,8 +969,8 @@ Each section is either **live** (the developers built it; copy its partial from 
 
 | Code | Section | Where it comes from |
 |---|---|---|
-| SL-01 | Site header | Salient's header (PART O hides it on scroll down) |
-| SL-02, SL-03 | Booking card and footer | Footer global section, `src/global/footer-global.html` (PART E, L, D). Buttons link to `#book-call` |
+| SL-01 | Site header | `src/global/site-header-new.html` (PART X; PART AG on a light hero). Added by the build |
+| SL-02, SL-03 | Let's talk and footer | `src/global/site-footer-new.html` (PART X, D). Added by the build. Buttons link to `#book-call` |
 | SL-04 | Section heading (eyebrow, H2, optional intro) | `partials/elements/heading.html`, `heading-intro.html` (PART B) |
 
 ### Live sections
@@ -1018,7 +1018,7 @@ Fields for every partial are in `docs/COMPONENTS.md`. Every class with where it 
 
 ## 15. Page blueprints
 
-Every page shares the same shell: **header → hero → body → booking card → footer.** Insights listing and detail end with the footer only (intentional).
+Every page shares the same shell: **header → hero → body → Let's talk → footer.** Insights listing and detail end with the footer only (intentional).
 
 ### 15.1 BP-1 Homepage (approved)
 
@@ -1073,7 +1073,7 @@ Code: the whole page is `src/pages/what-we-do.html` (the developers' file); its 
 
 ### 15.5 Wrapper, hero and page end for each page type
 
-The booking card and footer are the same on every page (the footer global section). What changes per page is the wrapper and the hero.
+The header, Let's talk and footer are the same on every page (16.5). What changes per page is the wrapper and the hero.
 
 | Page type | Example | Wrapper | Hero |
 |---|---|---|---|
@@ -1152,9 +1152,20 @@ A page task adds a page, and the new sections that page needs as reusable sectio
 
 ### 16.5 Global header and page end
 
-**Header:** Salient's own header, not part of any page. PART O hides it on scroll down and shows it on scroll up. Never add a header, a sticky bar, a border or a background to a page.
+**This is the default for every page, new or changed. Nobody should have to ask for it.**
 
-**Booking card and footer:** the footer global section (`src/global/footer-global.html`, PART E, L and D), with fixed copy, on every page. The card overlaps the top of the footer, as in Figma. A page never contains either one; a button that books a call links to `#book-call`, which scrolls to the card.
+| Part | File | Styles |
+|---|---|---|
+| Header (navigation) | `src/global/site-header-new.html` | PART X, and PART AG on a light hero |
+| Let's talk (`#book-call`) and footer | `src/global/site-footer-new.html` | PART X, on the live footer styles (PART D) |
+
+- **`npm run build` adds both to every preview.** `npm run check` fails if a preview does not show them.
+- **The menu:** What We Do, White Label, Success Stories, Company (About Us, Contact Us, How We Work, Why Choose UXTeam), Insights, and the "Let's Talk" button. When the live menu changes, change it in this one file, never in a page.
+- **Light hero:** put `Site header: light` in the page's opening comment. The logo, menu and button turn navy. Without it the header is white, for dark heroes.
+- **Sharing a page** (a standalone HTML file, an artifact, a screenshot, a Figma export): make it from `dist/preview/<page>.html`, so the header and footer come with it.
+- **Working on an older branch:** merge the latest `main` first. If the branch has its own version of the preview header or footer in `scripts/build.mjs`, keep the one from `main`.
+- **The page body never contains them.** No header, sticky bar, footer or booking card in `src/pages/`.
+- **WordPress:** hand over `dist/wordpress/site-header.html` and `site-footer.html` with the page. Until they are live, the site shows Salient's header and the older `footer-global.html` (the developers' file, never edited). Never show both versions on one page.
 
 ---
 
@@ -1192,7 +1203,7 @@ A page or section is done when it matches the approved design **at least 95%** a
 - [ ] Copy read in place at 1440, 768 and 375: no break splits a phrase, no lone last word
 - [ ] Scrolling up brings back the Ink header bar; there is no line under the header
 - [ ] Hovering each card plays its arrow glide
-- [ ] The booking card overlaps the footer (page end after `</main>`)
+- [ ] The page ends with the Let's talk section and footer from `site-footer-new.html`
 - [ ] No gradient filled content card, and no gradient surface on a gradient background
 - [ ] Every icon and graphic is SVG
 - [ ] The trusted-by logos are the logo marquee include, unchanged
@@ -1202,7 +1213,7 @@ A page or section is done when it matches the approved design **at least 95%** a
 - [ ] Claims pass section 4
 - [ ] Web quality standards in 13.12 are met (focus, contrast, tap targets, image sizes, motion, forms)
 - [ ] Every section maps to a repo partial, or is a documented new section
-- [ ] Header, booking card and footer are the standard includes, unchanged
+- [ ] The preview, and any file shared from it, shows the real site header and footer (16.5), unchanged
 - [ ] The page file contains no `<style>`, inline styles, hex colors or classes outside the registry, and `npm run check` passes
 - [ ] Nothing on the page appears that does not exist on an approved page, unless it is a planned new section
 - [ ] Treatment matches the approved direction: the right sections are emphasized, approved sections are reused whole, equal items are treated equally
@@ -1236,7 +1247,7 @@ Check by screenshotting the built page at the three widths and comparing side by
 - Put an eyebrow above every hero H1, written by you when the content has none (detail page heroes may go without, 8.4).
 - Read copy in place and break lines at phrase boundaries.
 - Use the Arrow Glide icon for every arrow in a card, so the card hover plays its glide.
-- Leave the header, booking card and footer out of the page: they are global.
+- Leave the header, Let's talk and footer out of the page body: they are global, and the build adds them to the preview (16.5).
 - Brainstorm two or three compositions for a content heavy section before building it.
 
 ### 19.2 Don't
@@ -1259,13 +1270,13 @@ Check by screenshotting the built page at the three widths and comparing side by
 - Don't use PNG, JPG, WebP or data images for icons or graphics.
 - Don't add a line under the header or build your own sticky header.
 - Don't draw a separate arrow in a card or use "→" as a CTA.
-- Don't put the booking card inside `<main>`, and don't edit its copy.
+- Don't edit the copy or layout of the Let's talk section, the header or the footer for one page.
 - Don't leave a heading that breaks mid-phrase or ends on a lone word.
 - Don't pour every point of the content into one section.
 - Don't stack two dark bands or repeat the same layout back to back.
 - Don't use spacer elements or pick padding by eye.
 - Don't put the founder photo anywhere except the booking section.
-- Don't change the booking card or footer per page. Pick the booking version by page type (15.5).
+- Don't show a stand-in menu, or the older booking card footer, on any page you design, change or share (16.5).
 - Don't merge approved sections, rewrite their labels, or feature one item of a set over the others.
 - Don't write "Contact us", "Get a quote", "in UX" (for the 20+ years), or "450+ B2B projects".
 - Don't publish anything listed in section 20.

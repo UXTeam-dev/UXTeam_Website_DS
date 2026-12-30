@@ -4,7 +4,10 @@
  *
  *   src/pages/<page>.html        -> dist/wordpress/<page>.html   paste into one Salient "Raw HTML" element
  *                                -> dist/preview/<page>.html     full page for review (not for WordPress)
- *   src/global/footer-global.html-> dist/wordpress/footer-global.html (the footer global section)
+ *   src/global/site-header-new.html, site-footer-new.html
+ *                                -> the header and footer of every preview, and
+ *                                   dist/wordpress/site-header.html, site-footer.html
+ *   src/global/footer-global.html-> dist/wordpress/footer-global.html (the footer live today)
  *   src/css/uxteam-site.css      -> dist/css/uxteam-site.css     copied byte for byte (the live Custom CSS)
  *   src/css/uxteam-site-additions.css + src/css/parts/*.css
  *                                -> dist/css/uxteam-site-additions.css (new PARTs, appended after PART R)
@@ -14,7 +17,7 @@
  *   attributes. The doc comment at the top of a partial is not copied into the output.
  *
  * The preview is the only place this build adds anything that is not in the
- * page: a stand-in header, the footer global section, the two stylesheets and
+ * page: the site header and footer, the two stylesheets and
  * a stand-in FAQ script (the live site has its own). Nothing from the preview
  * shell goes to WordPress.
  */
@@ -90,15 +93,21 @@ function additions() {
 /* ---------- preview shell ---------- */
 const forPreview = (html) => html.replace(/(["'(])\/wp-content\//g, `$1${LIVE}/wp-content/`);
 
-const STANDIN_HEADER = `<!-- PREVIEW ONLY: stand-in for Salient's native header. Not part of the page. -->
-<header class="preview-header"><a href="#" class="preview-logo">UXTeam</a><nav><a href="#">What We Do</a><a href="#">UXAudit</a><a href="#">Work</a><a href="#">About</a><a href="#">Insights</a><a href="#">Contact</a></nav></header>`;
+/* Every preview gets the real site header and footer, with nothing to switch on per page.
+ * A page with a light hero has "Site header: light" in its opening comment (PART AG). */
+const LIGHT_HEADER = /^<!--(?:(?!-->)[\s\S])*Site header: light/;
+const HEADER_CLASS = 'class="uxt-full uxt-site-header"';
+function siteHeader(light) {
+  const html = globalPart('site-header-new.html');
+  if (!html.includes(HEADER_CLASS)) throw new Error(`site-header-new.html must have <header ${HEADER_CLASS}>`);
+  return light ? html.replace(HEADER_CLASS, 'class="uxt-full uxt-site-header uxt-site-header-light"') : html;
+}
+const globalPart = (f) => expand(readFileSync(join(SRC, 'global', f), 'utf8'), f).trim();
 
-const STANDIN_CSS = `/* PREVIEW ONLY. Not part of uxteam-site.css. */
-body{margin:0}
-.preview-header{position:sticky;top:0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:18px 120px;background:#0a1b33;font:500 16px/1 'Manrope',sans-serif}
-.preview-header a{color:#fff;text-decoration:none;margin-left:28px}.preview-logo{margin-left:0!important;font-weight:600;font-size:20px}
-.preview-note{font:13px/1.4 'Manrope',sans-serif;background:#fedfba;color:#0a1b33;padding:8px 120px}
-@media (max-width:999px){.preview-header,.preview-note{padding-left:24px;padding-right:24px}.preview-header nav{display:none}}`;
+/* The footer images are not on the live site yet, so the preview carries them. */
+const FOOTER_IMAGES = join(ROOT, 'assets', 'images', 'site-footer');
+const IMAGE_TYPES = { svg: 'image/svg+xml', webp: 'image/webp' };
+const inlineFooterImages = (html) => html.replace(/\/wp-content\/uploads\/\d+\/\d+\/(site-footer-[\w-]+\.(svg|webp))/g, (_, f, ext) => `data:${IMAGE_TYPES[ext]};base64,${readFileSync(join(FOOTER_IMAGES, f)).toString('base64')}`);
 
 const STANDIN_JS = `<!-- PREVIEW ONLY: stand-in FAQ toggle. The live site uses its own global script. -->
 <script>
@@ -113,26 +122,7 @@ document.querySelectorAll('.uxt-faq-question').forEach(function (b) {
 });
 </script>`;
 
-// A page that ends with the footer only (LLM.md 15.5) says so with
-// <!-- footer only: uxt-key-end -->. The build then takes the main footer out of
-// footer-global.html (no booking card), puts it in a wrapper with that class for
-// the page's own background, uses it in the preview and writes it to
-// dist/wordpress/footer-<page>.html, to use on that page in place of the global one.
-const FOOTER_ONLY = /<!--\s*footer only: (uxt-[a-z0-9-]+)\s*-->/;
-const footerOnly = (footer, cls) => {
-  const i = footer.search(/<!-- =+ 2\. MAIN FOOTER/);
-  if (i < 0) throw new Error('footer-global.html: "2. MAIN FOOTER" comment not found');
-  return `<div class="uxt-full ${cls}">\n${footer.slice(i).trim()}\n</div>\n`;
-};
-
-// A page with "Preview: new header" in its opening comment shows the real site header
-// (src/global/site-header-new.html) in the preview, with no note. A footer only page has
-// no booking card to jump to, so its Let's Talk button opens the booking page. That
-// header is written to dist/wordpress/header-<page>.html.
-const NEW_HEADER = /^<!--(?:(?!-->)[\s\S])*Preview: new header(?! and footer)/;
-const BOOKING = `${LIVE}/book-a-discovery-call/`;
-
-function previewDoc(title, body, footer, header = '') {
+function previewDoc(title, body) {
   return `<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -141,13 +131,12 @@ function previewDoc(title, body, footer, header = '') {
 <title>${title} | UXTeam preview</title>
 <link rel="stylesheet" href="../css/uxteam-site.css">
 <link rel="stylesheet" href="../css/uxteam-site-additions.css">
-<style>${STANDIN_CSS}</style>
+<style>body{margin:0}</style>
 </head>
 <body>
-${header ? forPreview(header) : `${STANDIN_HEADER}
-<p class="preview-note">Preview. Images load from ${LIVE}. Aeonik shows only where it is installed. Header and FAQ script are stand-ins.</p>`}
+${forPreview(siteHeader(LIGHT_HEADER.test(body)))}
 ${forPreview(body)}
-${forPreview(footer)}
+${forPreview(inlineFooterImages(globalPart('site-footer-new.html')))}
 ${STANDIN_JS}
 </body>
 </html>
@@ -164,22 +153,15 @@ export function build({ quiet = false } = {}) {
 
   const footer = expand(readFileSync(join(SRC, 'global', 'footer-global.html'), 'utf8'), 'footer-global.html');
   writeFileSync(join(DIST, 'wordpress', 'footer-global.html'), footer.trim() + '\n');
+  writeFileSync(join(DIST, 'wordpress', 'site-header.html'), siteHeader(false) + '\n');
+  writeFileSync(join(DIST, 'wordpress', 'site-footer.html'), globalPart('site-footer-new.html') + '\n');
 
   const pages = readdirSync(join(SRC, 'pages')).filter((f) => f.endsWith('.html'));
   for (const f of pages) {
     const body = expand(readFileSync(join(SRC, 'pages', f), 'utf8'), f).trim() + '\n';
     writeFileSync(join(DIST, 'wordpress', f), body);
     const title = basename(f, '.html').replace(/-/g, ' ').replace(/^./, (c) => c.toUpperCase());
-    const only = body.match(FOOTER_ONLY);
-    const end = only ? footerOnly(footer, only[1]) : footer;
-    if (only) writeFileSync(join(DIST, 'wordpress', `footer-${f}`), end);
-    let header = '';
-    if (NEW_HEADER.test(body)) {
-      header = expand(readFileSync(join(SRC, 'global', 'site-header-new.html'), 'utf8'), 'site-header-new.html').trim() + '\n';
-      if (only) header = header.replace('href="#book-call"', `href="${BOOKING}"`);
-      writeFileSync(join(DIST, 'wordpress', `header-${f}`), header);
-    }
-    writeFileSync(join(DIST, 'preview', f), previewDoc(title, body, end, header));
+    writeFileSync(join(DIST, 'preview', f), previewDoc(title, body));
   }
 
   // starters build too, so a broken include in a starter is caught early
