@@ -2,6 +2,14 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.0 · 30 Dec 2026
+
+New page: UX Strategy Workshop (`src/pages/ux-strategy-workshop.html`), 11 sections, no script. No Figma frame yet; the hero board follows the approved drawing on the Graphics board (2638:6786).
+- **PART AE** (`src/css/parts/part-ae-workshop.css`, `uxt-workshop-*`) is new and goes in the handover: paste `dist/css/uxteam-site-additions.css` after PART R.
+- New partials: `workshop-board`, `workshop-answers`, `workshop-room`, `workshop-session`, `workshop-leave` in `src/partials/sections/`.
+- New 64px step icons: `workshop-before`, `workshop-session`, `workshop-after` in `assets/icons/process/`.
+- No new images to upload.
+
 ## 2.1.14 · 30 Dec 2026
 
 UX Strategy Workshop page: outline and draft content in `docs/content/ux-strategy-workshop.md` (strategy, 11 sections, full copy, open questions). No design or code yet.

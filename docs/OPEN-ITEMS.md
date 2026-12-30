@@ -30,7 +30,9 @@ Things that are placeholders, pending a decision, or waiting for a file. Remove 
 
 | Item | Until then |
 |---|---|
-| Remote, in person, or both; a client quote about a workshop; whether the described session matches how the team runs it | Confirm with Chintan before the page is built |
+| Remote, in person, or both; a client quote about a workshop; whether the described session matches how the team runs it | Confirm with Chintan before launch. FAQ 4 shows a visible [confirm] placeholder |
+| The page has no link to the UX Audit page, because its address is not set | Add it in the comparison section when both pages are live |
+| Agree PART AE (`uxt-workshop-*`) and draw the page in Figma | In `dist/css/uxteam-site-additions.css`, not live yet |
 | The workshop card on What we do shows the UX audit intro | Developers' file: ask the developers to use the workshop intro from the design |
 
 ## Waiting for files

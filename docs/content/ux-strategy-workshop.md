@@ -1,7 +1,7 @@
 # UX Strategy Workshop page: outline and content
 
-Status: draft outline, waiting for approval. No design or code yet.
-Planned files: `src/pages/ux-strategy-workshop.html`, one new PART, wrapper `uxt-home uxt-workshop`.
+Status: outline approved and coded, 30 Dec 2026. Copy still needs Chintan's sign off (section 5).
+Files: `src/pages/ux-strategy-workshop.html`, PART AE (`src/css/parts/part-ae-workshop.css`), wrapper `uxt-home uxt-workshop`.
 Previous capability page, for consistency: `src/pages/ux-audit.html` (branch `claude/affectionate-pascal-5hcfbb`, not merged yet).
 
 ## 1. Strategy
@@ -39,17 +39,17 @@ Previous capability page, for consistency: `src/pages/ux-audit.html` (branch `cl
 | 1 | Hero with the workshop board, logo strip | What is this? | High | Existing hero and `sections/logos`; the approved board drawing from the What we do card |
 | 2 | Four answers, one problem | Is this us? | High (6) | New: four opinions on the left settle into one shared statement |
 | 3 | Who should be in the room | Who do I need to bring? | Medium (4) | New: five roles in one hairline row, icon and one line each |
-| 4 | What we decide together | What happens in the session? | High (6) | New: three columns in the board's own colors, filled left to right |
+| 4 | What we decide together | What happens in the session? | High (6) | New: three columns in the board's own colors, on the page's Deep Navy band |
 | 5 | How it runs | What does it ask of us? | Medium (4) | Process steps (`sections/process` markup), three steps, new step icons |
 | 6 | What you leave with, closing button | What do I get? | High (7) | New: one large roadmap tile and four smaller tiles |
 | 7 | Is a workshop right for you | Why not an audit, or just start? | Medium (4) | The comparison table from the UX Audit page |
-| 8 | What clients say | Can they think, or only draw? | Medium (5) | The testimonial design from the B2B SaaS page |
+| 8 | What clients say | Can they think, or only draw? | Medium (5) | Three quote cards (the B2B SaaS testimonial design needs photos and results we don't have for these clients) |
 | 9 | Why have us run it | Why not run it ourselves? | Medium (4) | Why grid with icons, the page's one Warm Glow band |
 | 10 | After the workshop | Am I locked in? | Low (3) | Three columns, as on the UX Audit page |
 | 11 | FAQ | What's left? | Low (3) | `sections/faq` |
 | | Booking card and footer | | | Global, not part of the page |
 
-Four sections score High, one over the limit of three (LLM.md 6.4). Section 4 is therefore drawn quietly, as flat columns without a scene, so sections 2 and 6 stay the strongest after the hero.
+Four sections score High, one over the limit of three (LLM.md 6.4). Section 4 gets the Deep Navy band for rhythm but no drawing, so sections 2 and 6 carry the visuals after the hero.
 
 ## 3. Content
 
@@ -153,7 +153,7 @@ Four sections score High, one over the limit of three (LLM.md 6.4). Section 4 is
 | You end with | A prioritized roadmap everyone agreed to | A report on what's wrong and what to fix first | Finished designs |
 | Works for a new product | Yes | No, there has to be something to audit | Yes, once the plan is settled |
 
-- **Link in the UX audit column:** See the UX Audit
+- No link to the UX Audit page yet: its address is not set
 
 ### Section 8. What clients say
 
@@ -181,7 +181,7 @@ These clients speak about our strategic work, not about a workshop, so the page 
 | Title | Text |
 |---|---|
 | No side to take | We don't belong to a department, so we can ask the question nobody wants to. |
-| Senior people in the room | Experienced B2B designers and strategists lead it, not a note taker with a template. |
+| Senior people lead | Experienced B2B designers and strategists run it, not a note taker with a template. |
 | Plans you can build | We design and develop, so we'll say when an idea costs more than it looks. |
 | Private, and yours | Mutual NDA from the start. You own everything that comes out of it. |
 
