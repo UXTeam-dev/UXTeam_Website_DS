@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.6.3 · 30 Dec 2026
+
+UX Strategy Workshop, Why UXTeam: centered title, four cards in a row, then the three numbers below.
+
 ## 2.6.2 · 30 Dec 2026
 
 UX Strategy Workshop, Why UXTeam: new layout without tiles. A large two-tone statement, three numbers on the left, four reasons beside them.
