@@ -116,7 +116,6 @@
             <div class="uxt-cxaudit-nodes">
               <button type="button" class="uxt-cxaudit-node" data-node="chat" aria-expanded="false">Chat · AI agent</button>
               <button type="button" class="uxt-cxaudit-node" data-node="price" aria-expanded="false">Plans &amp; offers</button>
-              <button type="button" class="uxt-cxaudit-node" data-node="merch" aria-expanded="false">Merchandise</button>
               <button type="button" class="uxt-cxaudit-node" data-node="inapp" aria-expanded="false">Inside the app</button>
               <button type="button" class="uxt-cxaudit-node" data-node="rev" aria-expanded="false">Reviews</button>
               <button type="button" class="uxt-cxaudit-node" data-node="cls" aria-expanded="false">Classes &amp; locations</button>
@@ -132,7 +131,6 @@
             <p class="uxt-label uxt-cxaudit-drop-title">Drop-offs</p>
             <ul class="uxt-cxaudit-drop-list" data-stage-drop>
               <li class="uxt-p uxt-p-xs">Picked join, trial, offer or inquiry, but left before checkout</li>
-              <li class="uxt-p uxt-p-xs">Added merchandise to the cart, but never bought it</li>
             </ul>
           </div>
           <div class="uxt-cxaudit-path">
@@ -140,7 +138,6 @@
               <button type="button" class="uxt-cxaudit-node" data-node="join" aria-expanded="false">Join now</button>
               <button type="button" class="uxt-cxaudit-node" data-node="trial" aria-expanded="false">Book a trial or tour</button>
               <button type="button" class="uxt-cxaudit-node" data-node="intro" aria-expanded="false">Buy an intro offer</button>
-              <button type="button" class="uxt-cxaudit-node" data-node="buym" aria-expanded="false">Buy merchandise</button>
               <button type="button" class="uxt-cxaudit-node" data-node="enq" aria-expanded="false">Inquire</button>
             </div>
           </div>
@@ -204,6 +201,7 @@
           <div class="uxt-cxaudit-path">
             <div class="uxt-cxaudit-nodes">
               <button type="button" class="uxt-cxaudit-node" data-node="conv" aria-expanded="false">Trial to membership</button>
+              <button type="button" class="uxt-cxaudit-node" data-node="merch" aria-expanded="false" hidden>Merchandise</button>
               <button type="button" class="uxt-cxaudit-node" data-node="rem" aria-expanded="false">Reminders · offers</button>
               <button type="button" class="uxt-cxaudit-node" data-node="app" aria-expanded="false">Member app</button>
               <button type="button" class="uxt-cxaudit-node" data-node="portal" aria-expanded="false">Member portal</button>
@@ -419,25 +417,23 @@
     } },
     { title: 'Lands on', drop: ['Left the landing page or website without exploring','Saw the app store page, but never installed'], nodes: {
       lp: {l:'Landing page',a:['UX audit','Positioning and messaging','Funnel and conversion','Data and tracking audit','Competitive analysis'],t:['Heatmaps, scroll and rage clicks','Drop-off by section, device and segment','Conversion by channel and segment','Page speed'],s:'GA4, Microsoft Clarity, PageSpeed',to:['price','cls','rev','chat']},
-      web: {l:'Website',a:['UX audit','Positioning and messaging','Brand consistency','Funnel and conversion','Data and tracking audit','Competitive analysis'],t:['Heatmaps, scroll and rage clicks','Exit pages and drop-off by device and segment','Conversion by channel and segment','Page speed'],s:'GA4, Microsoft Clarity, PageSpeed',to:['price','merch','cls','rev','chat']},
+      web: {l:'Website',a:['UX audit','Positioning and messaging','Brand consistency','Funnel and conversion','Data and tracking audit','Competitive analysis'],t:['Heatmaps, scroll and rage clicks','Exit pages and drop-off by device and segment','Conversion by channel and segment','Page speed'],s:'GA4, Microsoft Clarity, PageSpeed',to:['price','cls','rev','chat']},
       store: {l:'App stores',a:['Branding and messaging','Competitive analysis'],t:['Store views to installs, by country and device'],s:'App Store Connect, Play Console',to:['rev','inapp']},
-      prof: {l:'Social profile',a:['Brand consistency','Messaging','Competitive analysis'],t:[],s:'',to:['price','merch','cls','rev','chat']},
-      list: {l:'Google listing',a:['Brand consistency','Messaging, photos and details','Competitive analysis'],t:[],s:'',to:['price','merch','cls','rev','chat']},
+      prof: {l:'Social profile',a:['Brand consistency','Messaging','Competitive analysis'],t:[],s:'',to:['price','cls','rev','chat']},
+      list: {l:'Google listing',a:['Brand consistency','Messaging, photos and details','Competitive analysis'],t:[],s:'',to:['price','cls','rev','chat']},
       mkt: {l:'Marketplace page',a:['Brand consistency','Messaging, photos and details','Competitive analysis'],t:[],s:'',to:['price','cls','rev']}
     } },
     { title: 'Explores', drop: ['Browsed plans, classes, reviews or chat, but took no step'], nodes: {
       chat: {l:'Chat · AI agent',a:['AI agent tone and messaging','AI agent answers and handover to staff','Their issue sheet: recurring issues, mapped to the journey','Competitive analysis'],t:['Top questions, unanswered chats','Chats that end without a next step'],s:'Chat and AI agent logs',to:['join','trial','intro','enq']},
       price: {l:'Plans & offers',a:['Pricing clarity','Positioning','Messaging','Competitive analysis'],t:['Clicks per plan, heatmaps','Plan view to sign-up start drop-off, by plan and segment'],s:'GA4, Microsoft Clarity',to:['join','trial','intro','enq']},
-      merch: {l:'Merchandise',a:['Product pages: apparel, gear and supplements','Findability from the website and social','Brand consistency','Competitive analysis'],t:['Product views and add-to-cart, by segment','Product view to cart drop-off'],s:'Shopify, GA4',to:['buym']},
       inapp: {l:'Inside the app',a:['App UX audit','Onboarding','Competitive analysis'],t:['Onboarding drop-off by screen and segment','Sign-up starts'],s:'Firebase, Mixpanel, Amplitude',to:['join','trial','intro','enq']},
       rev: {l:'Reviews',a:['What people praise and complain about','Competitive analysis'],t:['Rating over time'],s:'Google, marketplaces, app stores',to:['join','trial','intro','enq']},
       cls: {l:'Classes & locations',a:['Findability','Schedule and location UX','Competitive analysis'],t:['Views and searches','Schedule to booking-start drop-off, by location'],s:'GA4, booking platform',to:['join','trial','intro','enq']}
     } },
-    { title: 'Takes a step', drop: ['Picked join, trial, offer or inquiry, but left before checkout','Added merchandise to the cart, but never bought it'], nodes: {
+    { title: 'Takes a step', drop: ['Picked join, trial, offer or inquiry, but left before checkout'], nodes: {
       join: {l:'Join now',a:['Call-to-action clarity','Offer messaging','Competitive analysis'],t:['Starts by channel and segment','Start to finish drop-off by segment'],s:'GA4, booking platform',to:['f1']},
       trial: {l:'Book a trial or tour',a:['Booking flow UX','Competitive analysis'],t:['Bookings started vs finished, by channel and segment'],s:'Booking platform, CRM',to:['f1']},
       intro: {l:'Buy an intro offer',a:['Offer positioning','Purchase flow UX','Competitive analysis'],t:['Purchases started vs finished, by channel and segment'],s:'Booking platform, Shopify',to:['f1']},
-      buym: {l:'Buy merchandise',a:['Cart UX','Delivery or in-store pickup messaging','Competitive analysis'],t:['Carts started vs bought, by product and segment'],s:'Shopify, point of sale',to:['f1']},
       enq: {l:'Inquire',a:['Form UX','Competitive analysis'],t:['Leads by source and segment','Form starts vs submits'],s:'Forms, CRM',to:['f1']}
     } },
     { title: 'Checkout', drop: ['Left at details or payment','Confirmed, but never showed up'], nodes: {
@@ -447,13 +443,14 @@
     } },
     { title: 'First 30 days', drop: ['Ignored the welcome email or never installed the app','Trial ended, never joined'], nodes: {
       fol: {l:'AI agent follow-up',a:['AI agent tone and messaging','Brand voice'],t:[],s:'',to:['conv','rem']},
-      visit: {l:'First visit or trial',a:['Pre-visit info and reminders'],t:['Show-up rate and no-shows by segment'],s:'Check-in data',to:['conv','app','rem']},
+      visit: {l:'First visit or trial',a:['Pre-visit info and reminders'],t:['Show-up rate and no-shows by segment'],s:'Check-in data',to:['conv','merch','app','rem']},
       wel: {l:'Welcome email',a:['Email design','Onboarding messaging','Competitive analysis'],t:['Clicks by segment','People who never engage, by segment'],s:'Email platform',to:['conv','app','portal','rem']},
       book: {l:'First booking',a:['Booking UX','Competitive analysis'],t:['Time to first booking'],s:'Booking platform',to:['app','portal','rem']},
       appd: {l:'App download',a:['Download prompts','Store page'],t:['Prompt to store to install drop-off'],s:'App Store Connect, Play Console',to:['app']}
     } },
     { title: 'Becomes a member', drop: ['Stopped visiting or using the app','Ignored reminders and offers'], nodes: {
       conv: {l:'Trial to membership',a:['Conversion funnel, campaigns, and messaging','Competitive analysis'],t:['Trial-to-member rate by segment','Trials that end without joining, by segment'],s:'CRM, booking platform',to:['renew','fail','cancel']},
+      merch: {only:['wellness','beauty'],l:'Merchandise',a:['Product pages and store display','Product suggestions after a visit','Brand consistency','Competitive analysis'],t:['Product sales by segment','Repeat purchases','Clients who buy products and rebook'],s:'Point of sale, Shopify',to:['renew']},
       rem: {l:'Reminders · offers',a:['Email and push design','Messaging and tone','Competitive analysis'],t:['Clicks, return visits','Members going quiet, by segment'],s:'Email platform, push',to:['renew','cancel']},
       app: {l:'Member app',a:['App UX audit','Brand consistency','Competitive analysis'],t:['Day 7 and day 30 drop-off by segment','Crashes, store ratings'],s:'Firebase, Mixpanel, store consoles',to:['renew','fail','cancel']},
       portal: {l:'Member portal',a:['Self-service UX'],t:['Tasks started vs finished, errors'],s:'GA4, product analytics',to:['renew','fail','cancel']}
@@ -472,10 +469,9 @@
   ];
   var SECTORS = {
     fitness: { seg: 'age · device · plan · location', stage: {}, drop: {}, nodes: {} },
-    wellness: { seg: 'age · device · treatment · location', stage: {5:'First visit',6:'Becomes a regular',7:'Rebooks or leaves'}, drop: {2:['Browsed treatments, practitioners, reviews or chat, but took no step'],3:['Picked a package, consultation or treatment, but left before checkout','Added merchandise to the cart, but never bought it'],4:['Left at details, intake form or payment','Booked, but never showed up'],5:['Ignored the aftercare email or never installed the app'],6:['Package ran out, never rebooked','Ignored reminders, stopped using the app'],7:['Payment failed and was never updated','Cancelled or no-show, never came back'],8:['Ignored the win-back','Gift card never redeemed','Never left a review or referred anyone']}, nodes: {
+    wellness: { seg: 'age · device · treatment · location', stage: {5:'First visit',6:'Becomes a regular',7:'Rebooks or leaves'}, drop: {2:['Browsed treatments, practitioners, reviews or chat, but took no step'],3:['Picked a package, consultation or treatment, but left before checkout'],4:['Left at details, intake form or payment','Booked, but never showed up'],5:['Ignored the aftercare email or never installed the app'],6:['Package ran out, never rebooked','Ignored reminders, stopped using the app'],7:['Payment failed and was never updated','Cancelled or no-show, never came back'],8:['Ignored the win-back','Gift card never redeemed','Never left a review or referred anyone']}, nodes: {
       mktsrc: {s:'Treatwell, Fresha, Mindbody, ClassPass'},
       price: {l:'Treatments & prices',a:['Treatment and package clarity','Positioning','Messaging','Competitive analysis'],t:['Clicks per treatment or package, heatmaps','Treatment view to booking-start drop-off']},
-      merch: {a:['Product pages: skincare, oils and home care','Findability from the website and social','Brand consistency','Competitive analysis']},
       cls: {l:'Practitioners & locations',a:['Practitioner profiles and trust','Findability','Competitive analysis'],t:['Views and exits','Practitioner view to booking-start drop-off']},
       join: {l:'Buy a package or gift card',a:['Package and gift card messaging','Purchase flow UX','Competitive analysis'],t:['Started vs finished, by package and segment'],s:'Booking platform, Shopify'},
       trial: {l:'Book a consultation',t:['Consultations started vs finished, by segment']},
@@ -495,11 +491,10 @@
       win: {t:['Win-back email to rebooking drop-off']},
       refer: {l:'Refers a friend · gift card',t:['Gift cards bought vs redeemed','Referral bookings']}
     } },
-    beauty: { seg: 'age · device · service · stylist', stage: {5:'First visit',6:'Becomes a regular',7:'Rebooks or leaves'}, drop: {2:['Browsed services, stylists, reviews or chat, but took no step'],3:['Picked a service, consultation or offer, but left before checkout','Added merchandise to the cart, but never bought it'],4:['Left at details, stylist choice or payment','Booked, but never showed up'],5:['Ignored the reminder email or never installed the app'],6:['Missed their usual rebook window','Ignored reminders, stopped using the app'],7:['No-show or late cancel','Stopped rebooking, never came back'],8:['Ignored the win-back','Never left a review or referred anyone']}, nodes: {
+    beauty: { seg: 'age · device · service · stylist', stage: {5:'First visit',6:'Becomes a regular',7:'Rebooks or leaves'}, drop: {2:['Browsed services, stylists, reviews or chat, but took no step'],3:['Picked a service, consultation or offer, but left before checkout'],4:['Left at details, stylist choice or payment','Booked, but never showed up'],5:['Ignored the reminder email or never installed the app'],6:['Missed their usual rebook window','Ignored reminders, stopped using the app'],7:['No-show or late cancel','Stopped rebooking, never came back'],8:['Ignored the win-back','Never left a review or referred anyone']}, nodes: {
       soc: {a:['Social media design','Brand and messaging alignment','Portfolio and before-and-after posts','A list of what is off-brand','Competitive analysis']},
       mktsrc: {s:'Fresha, Booksy, Vagaro, Treatwell'},
       price: {l:'Services & prices',a:['Service menu clarity','Positioning','Messaging','Competitive analysis'],t:['Clicks per service, heatmaps','Service view to booking-start drop-off']},
-      merch: {a:['Product pages: hair care, skincare and makeup','Findability from the website and social','Brand consistency','Competitive analysis']},
       cls: {l:'Stylists & their work',a:['Portfolio presentation','Stylist profiles and trust','Competitive analysis'],t:['Stylist and portfolio views','Portfolio to booking-start drop-off']},
       rev: {l:'Reviews & photos'},
       join: {l:'Book online',a:['Booking flow UX','Service picker clarity','Competitive analysis'],t:['Started vs finished, by service and segment'],s:'Booking platform'},
@@ -538,11 +533,6 @@
   var pinned = null;
   var lastWidth = window.innerWidth;
 
-  STAGES.forEach(function (st) {
-    Object.keys(st.nodes).forEach(function (id) {
-      st.nodes[id].to.forEach(function (t) { links.push([id, t]); });
-    });
-  });
 
   function esc(s) { return s.replace(/ · /g, '\u00a0·\u00a0').replace(/&/g, '&amp;').replace(/</g, '&lt;'); }
   function items(list) { return list.map(function (x) { return '<li class="uxt-p uxt-p-xs">' + esc(x) + '</li>'; }).join(''); }
@@ -553,6 +543,7 @@
     if (!sec) { key = 'fitness'; sec = SECTORS.fitness; }
     close();
     info = {};
+    links = [];
     STAGES.forEach(function (st, i) {
       var title = sec.stage[i] || st.title;
       rows[i].querySelector('[data-stage-title]').textContent = title;
@@ -560,10 +551,15 @@
       Object.keys(st.nodes).forEach(function (id) {
         var base = st.nodes[id];
         var own = sec.nodes[id] || {};
+        /* only: a touchpoint that some sectors do not have */
+        buttons[id].hidden = !!base.only && base.only.indexOf(key) < 0;
+        if (buttons[id].hidden) return;
+        base.to.forEach(function (t) { links.push([id, t]); });
         info[id] = { l: own.l || base.l, a: own.a || base.a, t: own.t || base.t, s: own.s || base.s, stage: title, n: i + 1 };
         buttons[id].textContent = info[id].l.replace(' · ', '\u00a0· ');
       });
     });
+    links = links.filter(function (l) { return info[l[0]] && info[l[1]]; });
     page.querySelector('[data-segments]').textContent = sec.seg;
     tabs.forEach(function (t) {
       var on = t.getAttribute('data-sector') === key;

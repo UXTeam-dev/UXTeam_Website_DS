@@ -2,6 +2,11 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.3.5 · 30 Dec 2026
+
+CX audit blueprint: merchandise only where it fits, by the owner's request. Removed from Fitness, and the "Buy merchandise" step and its drop-off are gone. Wellness and Beauty keep one "Merchandise" box in Becomes a regular, between the first visit and rebooking. In the script, `only` on a touchpoint limits it to some sectors.
+- **Handover:** updated page file and PART W in `dist/css/uxteam-site-additions.css`.
+
 ## 2.3.4 · 30 Dec 2026
 
 CX audit blueprint keeps its solid Navy footer without Let's talk, by the owner's choice, as the one exception to the shared footer rule (LLM.md 16.5). Every other page keeps the shared header and footer.
