@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.148
+
+- Profit First App case study, every frame on the Figma page (298:1690, 584:2, 576:2, 600:1673, 707:10): the study period now reads 8 weeks instead of 90 days in 11 places: "We studied 8 weeks of visits…" (website audit intros), "We read 8 weeks of website analytics…" (baseline step), "about 2,500 homepage visits in 8 weeks" and "visits over 8 weeks" (visit charts and notes). Retention measures ("still active at 90 days", "Active at 90 days", "90 day retention") are unchanged, as are the coded page and docs, which only use 90 days for retention.
+
 ## 2.2.147
 
 - Profit First, KPIs at the screens copy (707:10), "What we found" (707:217): intro line under the headline, in the App audit intro style: "We followed new owners along their path, from buying the book to using the app. Each card is one step on that path, and its number shows how many owners made it that far." Cards moved down; sections restacked.
