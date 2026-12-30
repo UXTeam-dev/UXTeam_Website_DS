@@ -87,7 +87,7 @@
 /* ---------- 1. Hero ---------- */
 .uxt-workshop .uxt-hero {
     padding-bottom: 140px;
-    background: linear-gradient(180deg, #0d1315 0%, rgba(10, 27, 51, 0.9) 40%, #5c6d85 84%, #ffffff 100%), #ffffff;
+    background: linear-gradient(180deg, #0d1315 0%, rgba(10, 27, 51, 0.9) 40%, #5c6d85 84%, #ffffff 100%) no-repeat, #ffffff;
 }
 
 .uxt-workshop .uxt-hero-content .uxt-p {
@@ -234,7 +234,7 @@
 
 .uxt-workshop .uxt-workshop-cursor-sales {
     --uxt-workshop-cursor: #24328c;
-    top: 146px;
+    top: 163px;
     right: -24px;
     animation-delay: 450ms;
 }
@@ -336,6 +336,10 @@
 
 .uxt-workshop .uxt-workshop-role .uxt-h3-sm {
     margin-top: 12px !important;
+}
+
+.uxt-workshop .uxt-workshop-role .uxt-p {
+    text-wrap: balance;
 }
 
 .uxt-workshop .uxt-workshop-role.is-key {

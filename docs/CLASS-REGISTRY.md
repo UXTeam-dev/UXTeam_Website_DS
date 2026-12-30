@@ -437,7 +437,7 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 
 | Class | Works | Used in |
 |---|---|---|
-| `uxt-nowrap` | anywhere | partials/sections/workshop-board.html |
+| `uxt-nowrap` | anywhere | not used yet |
 | `uxt-placeholder` | anywhere | partials/elements/placeholder.html |
 | `uxt-placeholder-label` | inside `.uxt-placeholder` | partials/elements/placeholder.html |
 | `uxt-placeholder-square` | anywhere | not used yet |
