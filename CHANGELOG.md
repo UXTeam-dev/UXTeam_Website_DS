@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.155
+
+- Profit First, KPIs at the screens copy (707:10), Web and mobile apps (707:582), mobile onboarding (729:389): Before and After now sit side by side as two equal plates (588 wide) instead of stacked. Each plate holds a carousel: a clipped viewport (scrolls sideways in prototypes) with the phones at one size (150 wide) and their captions, a row of progress dots (8 before, 4 after, first active) and a "Plays on hover" hint. Titles "Before · 15 steps, 8 shown" and "After · 4 steps"; the "15 → 4" note is hidden (the KPI tiles below carry the onboarding results). Content below moved up 479 px; page restacked. The auto play on hover is meant for the coded page; in Figma the carousel shows its first frame.
+
 ## 2.2.154
 
 - Profit First, KPIs at the screens copy (707:10), Web and mobile apps (707:582): the web dashboard before and after pair (729:385, now hidden) is replaced by one wide slider card ("before after · dashboard slider", 749:18), built the same way as the website slider: one 1104 px browser window, old dashboard left of a white divider with a round handle, new dashboard right, "Before" and "After" pills, label "Before and after" and hint "Drag the handle to compare the dashboards". Content below moved down 160 px; page restacked.
