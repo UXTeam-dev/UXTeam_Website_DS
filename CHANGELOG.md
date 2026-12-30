@@ -2,6 +2,14 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.0 · 30 Dec 2026
+
+New page: Conversion Optimization (`src/pages/conversion-optimization.html`, coded directly, no Figma frame yet).
+- Ten sections, copy written from the What we do card and the brand and knowledge files. Strategy, sources and points to confirm: `docs/content/conversion-optimization.md`.
+- New PART AF (`part-af-cro.css`, scope `.uxt-cro`), six section partials (`cro-*.html`) and one graphic (`graphics/cro-hero-funnel.html`). The Today / What we'd test switch is CSS only.
+- Brought over unchanged from the UX Audit branch, so both pages share one preview shell: PART X (`part-x-site.css`), `site-header-new.html`, `site-footer-new.html`, `assets/images/site-footer/`, and the matching update to `scripts/build.mjs`.
+- Handover for developers: PART AF and PART X are not on the live site yet, and the two footer images still need uploading.
+
 ## 2.1.13 · 7 Dec 2026
 
 Careers hero photo strip: the photos no longer use `loading="lazy"` (now `decoding="async"`). In the moving strip the browser did not always notice a lazy photo coming into view, so the last photo showed as a blank grey box. The strip is in the hero, so loading it straight away is also right for speed.

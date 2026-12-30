@@ -56,6 +56,7 @@ Each is built as a partial with a new PART the first time a page needs it (LLM.m
 
 ## To confirm
 
+- Conversion Optimization page: seven points in `docs/content/conversion-optimization.md`, section 4 (testing process and rules, pricing wording, AgentSelect period and logo, funnel template, booking headline). It also needs PART AF and PART X live, the two footer images uploaded, a Figma frame, and the What we do card's "See How CRO works" button linked to it.
 - The no gradient cards rule (LLM.md 8.5) keeps the G6 rows on the approved Success Story detail page as they are. Confirm, or switch them to white cards.
 - The eyebrow rule (LLM.md 8.4) does not apply to detail pages, whose body blocks and "Other success stories" / "Other insights" rows have no eyebrow in Figma. Confirm, or add eyebrows there too.
 

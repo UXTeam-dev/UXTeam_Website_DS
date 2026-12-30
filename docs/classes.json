@@ -7,6 +7,7 @@
     "PART B",
     "PART C",
     "PART R",
+    "PART AF (new)",
     "PART V (new)"
    ],
    "scope": "global",
@@ -14,6 +15,7 @@
    "example": ".uxt-h1",
    "usedIn": [
     "pages/careers.html",
+    "pages/conversion-optimization.html",
     "pages/homepage.html",
     "pages/what-we-do.html",
     "partials/sections/hero.html",
@@ -28,14 +30,18 @@
     "PART E",
     "PART D",
     "PART R",
-    "PART V (new)"
+    "PART AF (new)",
+    "PART V (new)",
+    "PART X (new)"
    ],
    "scope": "global",
    "scopes": [],
    "example": ".uxt-h2",
    "usedIn": [
     "global/footer-global.html",
+    "global/site-footer-new.html",
     "pages/careers.html",
+    "pages/conversion-optimization.html",
     "pages/homepage.html",
     "pages/what-we-do.html",
     "partials/elements/heading-intro.html",
@@ -60,17 +66,24 @@
     "PART C",
     "PART M",
     "PART R",
-    "PART V (new)"
+    "PART AF (new)",
+    "PART V (new)",
+    "PART X (new)"
    ],
    "scope": "global",
    "scopes": [],
    "example": ".uxt-h3",
    "usedIn": [
+    "global/site-footer-new.html",
     "pages/careers.html",
+    "pages/conversion-optimization.html",
     "pages/homepage.html",
     "pages/what-we-do.html",
     "partials/sections/approach-stats.html",
     "partials/sections/capabilities.html",
+    "partials/sections/cro-get.html",
+    "partials/sections/cro-results.html",
+    "partials/sections/cro-ways.html",
     "partials/sections/engage.html",
     "partials/sections/industries.html",
     "partials/sections/outcomes.html",
@@ -85,6 +98,7 @@
     "PART B",
     "PART M",
     "PART R",
+    "PART AF (new)",
     "PART V (new)"
    ],
    "scope": "global",
@@ -92,11 +106,15 @@
    "example": ".uxt-h3-sm",
    "usedIn": [
     "pages/careers.html",
+    "pages/conversion-optimization.html",
     "pages/homepage.html",
     "pages/what-we-do.html",
     "partials/elements/faq-item-open.html",
     "partials/elements/faq-item.html",
     "partials/sections/capabilities.html",
+    "partials/sections/cro-get.html",
+    "partials/sections/cro-leaks.html",
+    "partials/sections/cro-winner.html",
     "partials/sections/faq.html",
     "partials/sections/insights.html",
     "partials/sections/why.html"
@@ -112,13 +130,16 @@
     "PART N",
     "PART P",
     "PART R",
+    "PART AF (new)",
     "PART V (new)"
    ],
    "scope": "global",
    "scopes": [],
    "example": ".uxt-p",
    "usedIn": [
+    "global/site-footer-new.html",
     "pages/careers.html",
+    "pages/conversion-optimization.html",
     "pages/homepage.html",
     "pages/what-we-do.html",
     "partials/elements/faq-item-open.html",
@@ -127,6 +148,12 @@
     "partials/elements/placeholder.html",
     "partials/sections/approach-stats.html",
     "partials/sections/capabilities.html",
+    "partials/sections/cro-get.html",
+    "partials/sections/cro-leaks.html",
+    "partials/sections/cro-method.html",
+    "partials/sections/cro-results.html",
+    "partials/sections/cro-ways.html",
+    "partials/sections/cro-winner.html",
     "partials/sections/engage.html",
     "partials/sections/faq.html",
     "partials/sections/hero.html",
@@ -151,7 +178,10 @@
    "example": ".uxt-label",
    "usedIn": [
     "global/footer-global.html",
-    "pages/careers.html"
+    "global/site-footer-new.html",
+    "pages/careers.html",
+    "pages/conversion-optimization.html",
+    "partials/graphics/cro-hero-funnel.html"
    ]
   },
   "uxt-accent": {
@@ -161,18 +191,26 @@
     "PART C",
     "PART D",
     "PART M",
-    "PART R"
+    "PART R",
+    "PART AF (new)"
    ],
    "scope": "global",
    "scopes": [],
    "example": ".uxt-accent",
    "usedIn": [
     "global/footer-global.html",
+    "global/site-footer-new.html",
     "pages/careers.html",
+    "pages/conversion-optimization.html",
     "pages/homepage.html",
     "pages/what-we-do.html",
+    "partials/graphics/cro-hero-funnel.html",
     "partials/sections/approach-stats.html",
     "partials/sections/capabilities.html",
+    "partials/sections/cro-leaks.html",
+    "partials/sections/cro-method.html",
+    "partials/sections/cro-results.html",
+    "partials/sections/cro-ways.html",
     "partials/sections/engage.html",
     "partials/sections/faq.html",
     "partials/sections/industries.html",
@@ -194,7 +232,9 @@
    "example": ".uxt-subheading",
    "usedIn": [
     "global/footer-global.html",
+    "global/site-footer-new.html",
     "pages/careers.html",
+    "pages/conversion-optimization.html",
     "pages/homepage.html",
     "pages/what-we-do.html",
     "partials/elements/heading-intro.html",
@@ -264,12 +304,16 @@
    "scopes": [],
    "example": ".uxt-p.uxt-p-sm",
    "usedIn": [
+    "global/site-footer-new.html",
     "pages/careers.html",
+    "pages/conversion-optimization.html",
     "pages/homepage.html",
     "pages/what-we-do.html",
     "partials/elements/faq-item-open.html",
     "partials/elements/faq-item.html",
     "partials/sections/capabilities.html",
+    "partials/sections/cro-results.html",
+    "partials/sections/cro-ways.html",
     "partials/sections/faq.html",
     "partials/sections/hero.html",
     "partials/sections/industries.html",
@@ -285,9 +329,17 @@
    "scopes": [],
    "example": ".uxt-p.uxt-p-xs",
    "usedIn": [
+    "global/site-footer-new.html",
+    "pages/conversion-optimization.html",
     "pages/what-we-do.html",
     "partials/elements/placeholder.html",
-    "partials/sections/capabilities.html"
+    "partials/sections/capabilities.html",
+    "partials/sections/cro-get.html",
+    "partials/sections/cro-leaks.html",
+    "partials/sections/cro-method.html",
+    "partials/sections/cro-results.html",
+    "partials/sections/cro-ways.html",
+    "partials/sections/cro-winner.html"
    ]
   },
   "underline-sky-blue": {
@@ -299,7 +351,9 @@
    "scopes": [],
    "example": ".underline-sky-blue",
    "usedIn": [
+    "global/site-footer-new.html",
     "pages/careers.html",
+    "pages/conversion-optimization.html",
     "pages/homepage.html",
     "pages/what-we-do.html",
     "partials/sections/approach-stats.html",
@@ -336,6 +390,7 @@
    "sources": [
     "PART B",
     "PART R",
+    "PART AF (new)",
     "PART V (new)"
    ],
    "scope": "global",
@@ -343,9 +398,15 @@
    "example": ".uxt-white",
    "usedIn": [
     "global/footer-global.html",
+    "global/site-footer-new.html",
     "pages/careers.html",
+    "pages/conversion-optimization.html",
     "pages/homepage.html",
     "pages/what-we-do.html",
+    "partials/graphics/cro-hero-funnel.html",
+    "partials/sections/cro-get.html",
+    "partials/sections/cro-method.html",
+    "partials/sections/cro-results.html",
     "partials/sections/hero.html",
     "partials/sections/outcomes.html",
     "partials/sections/services.html",
@@ -367,18 +428,28 @@
    "kind": "styled",
    "sources": [
     "PART B",
-    "PART M"
+    "PART M",
+    "PART X (new)"
    ],
    "scope": "global",
    "scopes": [],
    "example": ".uxt-full",
    "usedIn": [
     "global/footer-global.html",
+    "global/site-footer-new.html",
+    "global/site-header-new.html",
     "pages/careers.html",
+    "pages/conversion-optimization.html",
     "pages/homepage.html",
     "pages/what-we-do.html",
     "partials/sections/approach-stats.html",
     "partials/sections/capabilities.html",
+    "partials/sections/cro-get.html",
+    "partials/sections/cro-leaks.html",
+    "partials/sections/cro-method.html",
+    "partials/sections/cro-results.html",
+    "partials/sections/cro-ways.html",
+    "partials/sections/cro-winner.html",
     "partials/sections/engage.html",
     "partials/sections/faq.html",
     "partials/sections/hero.html",
@@ -400,13 +471,15 @@
     "PART F",
     "PART G",
     "PART H",
-    "PART N"
+    "PART N",
+    "PART X (new)"
    ],
    "scope": "global",
    "scopes": [],
    "example": ".uxt-home:has(.uxt-full)",
    "usedIn": [
     "pages/careers.html",
+    "pages/conversion-optimization.html",
     "pages/homepage.html",
     "pages/what-we-do.html",
     "starters/page.html"
@@ -422,11 +495,20 @@
    "example": ".uxt-container",
    "usedIn": [
     "global/footer-global.html",
+    "global/site-footer-new.html",
+    "global/site-header-new.html",
     "pages/careers.html",
+    "pages/conversion-optimization.html",
     "pages/homepage.html",
     "pages/what-we-do.html",
     "partials/sections/approach-stats.html",
     "partials/sections/capabilities.html",
+    "partials/sections/cro-get.html",
+    "partials/sections/cro-leaks.html",
+    "partials/sections/cro-method.html",
+    "partials/sections/cro-results.html",
+    "partials/sections/cro-ways.html",
+    "partials/sections/cro-winner.html",
     "partials/sections/engage.html",
     "partials/sections/faq.html",
     "partials/sections/hero.html",
@@ -453,7 +535,8 @@
   "uxt-section": {
    "kind": "styled",
    "sources": [
-    "PART B"
+    "PART B",
+    "PART AF (new)"
    ],
    "scope": "global",
    "scopes": [],
@@ -461,10 +544,17 @@
    "usedIn": [
     "global/footer-global.html",
     "pages/careers.html",
+    "pages/conversion-optimization.html",
     "pages/homepage.html",
     "pages/what-we-do.html",
     "partials/sections/approach-stats.html",
     "partials/sections/capabilities.html",
+    "partials/sections/cro-get.html",
+    "partials/sections/cro-leaks.html",
+    "partials/sections/cro-method.html",
+    "partials/sections/cro-results.html",
+    "partials/sections/cro-ways.html",
+    "partials/sections/cro-winner.html",
     "partials/sections/engage.html",
     "partials/sections/faq.html",
     "partials/sections/hero.html",
@@ -486,6 +576,7 @@
     "PART L",
     "PART M",
     "PART R",
+    "PART AF (new)",
     "PART V (new)"
    ],
    "scope": "global",
@@ -493,6 +584,7 @@
    "example": ".uxt-heading",
    "usedIn": [
     "global/footer-global.html",
+    "global/site-footer-new.html",
     "pages/homepage.html",
     "pages/what-we-do.html",
     "partials/elements/heading-intro.html",
@@ -600,13 +692,16 @@
     "PART G",
     "PART P",
     "PART R",
-    "PART V (new)"
+    "PART AF (new)",
+    "PART V (new)",
+    "PART X (new)"
    ],
    "scope": "global",
    "scopes": [],
    "example": ".uxt-button",
    "usedIn": [
     "global/footer-global.html",
+    "global/site-footer-new.html",
     "pages/homepage.html",
     "pages/what-we-do.html",
     "partials/elements/button-icon.html",
@@ -633,6 +728,7 @@
    "example": ".uxt-button-label",
    "usedIn": [
     "global/footer-global.html",
+    "global/site-footer-new.html",
     "pages/homepage.html",
     "pages/what-we-do.html",
     "partials/elements/button-in-card.html",
@@ -648,13 +744,15 @@
   "uxt-button-primary": {
    "kind": "styled",
    "sources": [
-    "PART B"
+    "PART B",
+    "PART X (new)"
    ],
    "scope": "global",
    "scopes": [],
    "example": "button.uxt-button.uxt-button-primary",
    "usedIn": [
     "global/footer-global.html",
+    "global/site-footer-new.html",
     "pages/homepage.html",
     "pages/what-we-do.html",
     "partials/sections/capabilities.html",
@@ -671,6 +769,7 @@
    "example": ".uxt-button-circle",
    "usedIn": [
     "global/footer-global.html",
+    "global/site-footer-new.html",
     "pages/homepage.html",
     "pages/what-we-do.html",
     "partials/elements/button-icon.html",
@@ -697,6 +796,7 @@
    "example": ".uxt-button-arrow",
    "usedIn": [
     "global/footer-global.html",
+    "global/site-footer-new.html",
     "pages/homepage.html",
     "pages/what-we-do.html",
     "partials/elements/button-icon.html",
@@ -825,6 +925,7 @@
    ],
    "example": ".uxt-home .uxt-accent.uxt-accent-strong",
    "usedIn": [
+    "pages/conversion-optimization.html",
     "pages/homepage.html",
     "pages/what-we-do.html",
     "partials/sections/approach-stats.html",
@@ -887,11 +988,13 @@
   "uxt-logos-title": {
    "kind": "styled",
    "sources": [
-    "PART C"
+    "PART C",
+    "PART AF (new)"
    ],
    "scope": ".uxt-home",
    "scopes": [
-    ".uxt-home"
+    ".uxt-home",
+    ".uxt-cro"
    ],
    "example": ".uxt-home .uxt-logos-title",
    "usedIn": [
@@ -1998,6 +2101,7 @@
    ],
    "example": ".uxt-home .uxt-faq .uxt-heading",
    "usedIn": [
+    "pages/conversion-optimization.html",
     "pages/homepage.html",
     "pages/what-we-do.html",
     "partials/sections/faq.html"
@@ -2014,6 +2118,7 @@
    ],
    "example": ".uxt-home .uxt-faq-grid",
    "usedIn": [
+    "pages/conversion-optimization.html",
     "pages/homepage.html",
     "pages/what-we-do.html",
     "partials/sections/faq.html"
@@ -2030,6 +2135,7 @@
    ],
    "example": ".uxt-home .uxt-faq-col > .uxt-accent",
    "usedIn": [
+    "pages/conversion-optimization.html",
     "pages/homepage.html",
     "pages/what-we-do.html",
     "partials/sections/faq.html"
@@ -2048,6 +2154,7 @@
    ],
    "example": ".uxt-home .uxt-faq-list",
    "usedIn": [
+    "pages/conversion-optimization.html",
     "pages/homepage.html",
     "pages/what-we-do.html",
     "partials/sections/faq.html"
@@ -2352,11 +2459,13 @@
   "is-invalid": {
    "kind": "styled",
    "sources": [
-    "PART E"
+    "PART E",
+    "PART X (new)"
    ],
    "scope": ".uxt-cta-form",
    "scopes": [
-    ".uxt-cta-form"
+    ".uxt-cta-form",
+    ".uxt-site-talk-form"
    ],
    "example": ".uxt-cta-form input.is-invalid",
    "usedIn": []
@@ -2414,13 +2523,15 @@
   "uxt-main-footer": {
    "kind": "styled",
    "sources": [
-    "PART D"
+    "PART D",
+    "PART X (new)"
    ],
    "scope": "global",
    "scopes": [],
    "example": ".uxt-main-footer",
    "usedIn": [
-    "global/footer-global.html"
+    "global/footer-global.html",
+    "global/site-footer-new.html"
    ]
   },
   "uxt-main-footer-inner": {
@@ -2432,7 +2543,8 @@
    "scopes": [],
    "example": ".uxt-main-footer-inner",
    "usedIn": [
-    "global/footer-global.html"
+    "global/footer-global.html",
+    "global/site-footer-new.html"
    ]
   },
   "uxt-main-footer-top": {
@@ -2444,7 +2556,8 @@
    "scopes": [],
    "example": ".uxt-main-footer-top",
    "usedIn": [
-    "global/footer-global.html"
+    "global/footer-global.html",
+    "global/site-footer-new.html"
    ]
   },
   "uxt-main-footer-brand": {
@@ -2456,7 +2569,8 @@
    "scopes": [],
    "example": ".uxt-main-footer-brand",
    "usedIn": [
-    "global/footer-global.html"
+    "global/footer-global.html",
+    "global/site-footer-new.html"
    ]
   },
   "uxt-main-footer-logo": {
@@ -2468,33 +2582,39 @@
    "scopes": [],
    "example": ".uxt-main-footer-logo",
    "usedIn": [
-    "global/footer-global.html"
+    "global/footer-global.html",
+    "global/site-footer-new.html"
    ]
   },
   "uxt-main-footer-tagline": {
    "kind": "styled",
    "sources": [
-    "PART D"
+    "PART D",
+    "PART X (new)"
    ],
    "scope": ".uxt-main-footer",
    "scopes": [
-    ".uxt-main-footer"
+    ".uxt-main-footer",
+    ".uxt-site-end"
    ],
    "example": ".uxt-main-footer .uxt-main-footer-tagline",
    "usedIn": [
-    "global/footer-global.html"
+    "global/footer-global.html",
+    "global/site-footer-new.html"
    ]
   },
   "uxt-main-footer-offices": {
    "kind": "styled",
    "sources": [
-    "PART D"
+    "PART D",
+    "PART X (new)"
    ],
    "scope": "global",
    "scopes": [],
    "example": ".uxt-main-footer-offices",
    "usedIn": [
-    "global/footer-global.html"
+    "global/footer-global.html",
+    "global/site-footer-new.html"
    ]
   },
   "uxt-main-footer-office": {
@@ -2506,19 +2626,22 @@
    "scopes": [],
    "example": ".uxt-main-footer-office",
    "usedIn": [
-    "global/footer-global.html"
+    "global/footer-global.html",
+    "global/site-footer-new.html"
    ]
   },
   "uxt-main-footer-address": {
    "kind": "styled",
    "sources": [
-    "PART D"
+    "PART D",
+    "PART X (new)"
    ],
    "scope": "global",
    "scopes": [],
    "example": ".uxt-main-footer-address",
    "usedIn": [
-    "global/footer-global.html"
+    "global/footer-global.html",
+    "global/site-footer-new.html"
    ]
   },
   "uxt-main-footer-bottom": {
@@ -2530,7 +2653,8 @@
    "scopes": [],
    "example": ".uxt-main-footer-bottom",
    "usedIn": [
-    "global/footer-global.html"
+    "global/footer-global.html",
+    "global/site-footer-new.html"
    ]
   },
   "uxt-main-footer-social": {
@@ -2542,7 +2666,8 @@
    "scopes": [],
    "example": ".uxt-main-footer-social",
    "usedIn": [
-    "global/footer-global.html"
+    "global/footer-global.html",
+    "global/site-footer-new.html"
    ]
   },
   "uxt-main-footer-line": {
@@ -2554,7 +2679,8 @@
    "scopes": [],
    "example": ".uxt-main-footer-line",
    "usedIn": [
-    "global/footer-global.html"
+    "global/footer-global.html",
+    "global/site-footer-new.html"
    ]
   },
   "uxt-main-footer-links": {
@@ -2566,7 +2692,8 @@
    "scopes": [],
    "example": ".uxt-main-footer-links",
    "usedIn": [
-    "global/footer-global.html"
+    "global/footer-global.html",
+    "global/site-footer-new.html"
    ]
   },
   "uxt-main-footer-shape": {
@@ -2578,7 +2705,8 @@
    "scopes": [],
    "example": ".uxt-main-footer-shape",
    "usedIn": [
-    "global/footer-global.html"
+    "global/footer-global.html",
+    "global/site-footer-new.html"
    ]
   },
   "uxt-main-footer-shape-box": {
@@ -2590,7 +2718,8 @@
    "scopes": [],
    "example": ".uxt-main-footer-shape-box",
    "usedIn": [
-    "global/footer-global.html"
+    "global/footer-global.html",
+    "global/site-footer-new.html"
    ]
   },
   "uxt-story-link": {
@@ -3225,12 +3354,11 @@
   "is-pinned": {
    "kind": "styled",
    "sources": [
-    "PART Q"
+    "PART Q",
+    "PART X (new)"
    ],
-   "scope": ".uxt-wwd",
-   "scopes": [
-    ".uxt-wwd"
-   ],
+   "scope": "global",
+   "scopes": [],
    "example": ".uxt-wwd .uxt-cap-tabs.is-pinned",
    "usedIn": []
   },
@@ -3795,6 +3923,1846 @@
    ],
    "example": ".uxt-about .uxt-about-desk-br",
    "usedIn": []
+  },
+  "uxt-cro": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": "global",
+   "scopes": [],
+   "example": ".uxt-cro .uxt-h2",
+   "usedIn": [
+    "pages/conversion-optimization.html"
+   ]
+  },
+  "uxt-cro-blue": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-blue",
+   "usedIn": [
+    "pages/conversion-optimization.html",
+    "partials/sections/cro-leaks.html",
+    "partials/sections/cro-ways.html"
+   ]
+  },
+  "uxt-cro-aqua": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-aqua",
+   "usedIn": [
+    "partials/sections/cro-method.html"
+   ]
+  },
+  "uxt-cro-stamp": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-stamp",
+   "usedIn": [
+    "partials/graphics/cro-hero-funnel.html",
+    "partials/sections/cro-get.html",
+    "partials/sections/cro-winner.html"
+   ]
+  },
+  "uxt-cro-stamp-light": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-stamp-light",
+   "usedIn": [
+    "partials/sections/cro-winner.html"
+   ]
+  },
+  "uxt-cro-t": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-t",
+   "usedIn": [
+    "partials/sections/cro-get.html",
+    "partials/sections/cro-leaks.html"
+   ]
+  },
+  "uxt-cro-t-bold": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-t-bold",
+   "usedIn": [
+    "partials/sections/cro-get.html",
+    "partials/sections/cro-leaks.html"
+   ]
+  },
+  "uxt-cro-t-head": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-t-head",
+   "usedIn": [
+    "partials/sections/cro-leaks.html"
+   ]
+  },
+  "uxt-cro-t-price": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-t-price",
+   "usedIn": [
+    "partials/sections/cro-leaks.html"
+   ]
+  },
+  "uxt-cro-t-tag": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-t-tag",
+   "usedIn": [
+    "partials/sections/cro-get.html",
+    "partials/sections/cro-leaks.html"
+   ]
+  },
+  "uxt-cro-t-field": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-t-field",
+   "usedIn": [
+    "partials/sections/cro-leaks.html"
+   ]
+  },
+  "uxt-cro-t-blue": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-t-blue",
+   "usedIn": [
+    "partials/sections/cro-leaks.html"
+   ]
+  },
+  "uxt-cro-t-white": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-t-white",
+   "usedIn": [
+    "partials/sections/cro-get.html",
+    "partials/sections/cro-leaks.html"
+   ]
+  },
+  "uxt-cro-hero": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-hero",
+   "usedIn": [
+    "pages/conversion-optimization.html"
+   ]
+  },
+  "uxt-cro-hero-content": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-hero-content",
+   "usedIn": [
+    "pages/conversion-optimization.html"
+   ]
+  },
+  "uxt-cro-hero-intro": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-hero-intro",
+   "usedIn": [
+    "pages/conversion-optimization.html"
+   ]
+  },
+  "uxt-cro-scene": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-scene",
+   "usedIn": [
+    "partials/graphics/cro-hero-funnel.html"
+   ]
+  },
+  "uxt-cro-scene-bar": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-scene-bar",
+   "usedIn": [
+    "partials/graphics/cro-hero-funnel.html"
+   ]
+  },
+  "uxt-cro-scene-date": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-scene-date",
+   "usedIn": [
+    "partials/graphics/cro-hero-funnel.html"
+   ]
+  },
+  "uxt-cro-stages": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-stages",
+   "usedIn": [
+    "partials/graphics/cro-hero-funnel.html"
+   ]
+  },
+  "uxt-cro-stage": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-stage",
+   "usedIn": [
+    "partials/graphics/cro-hero-funnel.html"
+   ]
+  },
+  "uxt-cro-stage-name": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-stage-name",
+   "usedIn": [
+    "partials/graphics/cro-hero-funnel.html"
+   ]
+  },
+  "uxt-cro-stage-num": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-stage-num",
+   "usedIn": [
+    "partials/graphics/cro-hero-funnel.html"
+   ]
+  },
+  "uxt-cro-stage-bar": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-stage-bar",
+   "usedIn": [
+    "partials/graphics/cro-hero-funnel.html"
+   ]
+  },
+  "uxt-cro-flow": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-flow",
+   "usedIn": [
+    "partials/graphics/cro-hero-funnel.html"
+   ]
+  },
+  "uxt-cro-stream": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-stream",
+   "usedIn": [
+    "partials/graphics/cro-hero-funnel.html"
+   ]
+  },
+  "uxt-cro-drop": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-drop",
+   "usedIn": [
+    "partials/graphics/cro-hero-funnel.html"
+   ]
+  },
+  "uxt-cro-drop-one": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-drop-one",
+   "usedIn": [
+    "partials/graphics/cro-hero-funnel.html"
+   ]
+  },
+  "uxt-cro-drop-two": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-drop-two",
+   "usedIn": [
+    "partials/graphics/cro-hero-funnel.html"
+   ]
+  },
+  "uxt-cro-drop-three": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-drop-three",
+   "usedIn": [
+    "partials/graphics/cro-hero-funnel.html"
+   ]
+  },
+  "uxt-cro-note-label": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-note-label",
+   "usedIn": [
+    "partials/graphics/cro-hero-funnel.html"
+   ]
+  },
+  "uxt-cro-note-title": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-note-title",
+   "usedIn": [
+    "partials/graphics/cro-hero-funnel.html"
+   ]
+  },
+  "uxt-cro-note": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-note",
+   "usedIn": [
+    "partials/graphics/cro-hero-funnel.html"
+   ]
+  },
+  "uxt-cro-try": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-try",
+   "usedIn": [
+    "partials/graphics/cro-hero-funnel.html"
+   ]
+  },
+  "uxt-cro-try-row": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-try-row",
+   "usedIn": [
+    "partials/graphics/cro-hero-funnel.html"
+   ]
+  },
+  "uxt-cro-try-side": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-try-side",
+   "usedIn": [
+    "partials/graphics/cro-hero-funnel.html"
+   ]
+  },
+  "uxt-cro-try-win": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-try-win",
+   "usedIn": [
+    "partials/graphics/cro-hero-funnel.html"
+   ]
+  },
+  "uxt-cro-try-name": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-try-name",
+   "usedIn": [
+    "partials/graphics/cro-hero-funnel.html"
+   ]
+  },
+  "uxt-cro-mini": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-mini",
+   "usedIn": [
+    "partials/graphics/cro-hero-funnel.html"
+   ]
+  },
+  "uxt-cro-try-rate": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-try-rate",
+   "usedIn": [
+    "partials/graphics/cro-hero-funnel.html"
+   ]
+  },
+  "uxt-cro-ways-grid": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-ways-grid",
+   "usedIn": [
+    "partials/sections/cro-ways.html"
+   ]
+  },
+  "uxt-cro-way": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-way",
+   "usedIn": [
+    "partials/sections/cro-ways.html"
+   ]
+  },
+  "uxt-cro-way-ours": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-way-ours",
+   "usedIn": [
+    "partials/sections/cro-ways.html"
+   ]
+  },
+  "uxt-cro-meter": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-meter",
+   "usedIn": [
+    "partials/sections/cro-ways.html"
+   ]
+  },
+  "uxt-cro-meter-row": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-meter-row",
+   "usedIn": [
+    "partials/sections/cro-ways.html"
+   ]
+  },
+  "uxt-cro-track": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-meter .uxt-cro-track",
+   "usedIn": [
+    "partials/sections/cro-ways.html"
+   ]
+  },
+  "uxt-cro-fill": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-fill",
+   "usedIn": [
+    "partials/sections/cro-ways.html"
+   ]
+  },
+  "uxt-cro-fill-visits": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-fill-visits",
+   "usedIn": [
+    "partials/sections/cro-ways.html"
+   ]
+  },
+  "uxt-cro-fill-paid": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-fill-paid",
+   "usedIn": [
+    "partials/sections/cro-ways.html"
+   ]
+  },
+  "uxt-cro-fill-users": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-fill-users",
+   "usedIn": [
+    "partials/sections/cro-ways.html"
+   ]
+  },
+  "uxt-cro-fill-gain": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-fill-gain",
+   "usedIn": [
+    "partials/sections/cro-ways.html"
+   ]
+  },
+  "uxt-cro-way-end": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-way-end",
+   "usedIn": [
+    "partials/sections/cro-ways.html"
+   ]
+  },
+  "uxt-cro-source": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-source",
+   "usedIn": [
+    "partials/sections/cro-ways.html"
+   ]
+  },
+  "uxt-cro-results": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-results",
+   "usedIn": [
+    "partials/sections/cro-results.html"
+   ]
+  },
+  "uxt-cro-results-grid": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-results-grid",
+   "usedIn": [
+    "partials/sections/cro-results.html"
+   ]
+  },
+  "uxt-cro-result": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-result",
+   "usedIn": [
+    "partials/sections/cro-results.html"
+   ]
+  },
+  "uxt-cro-result-top": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-result-top",
+   "usedIn": [
+    "partials/sections/cro-results.html"
+   ]
+  },
+  "uxt-cro-result-band": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-result-band",
+   "usedIn": [
+    "partials/sections/cro-results.html"
+   ]
+  },
+  "uxt-cro-band-voro": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-band-voro",
+   "usedIn": [
+    "partials/sections/cro-results.html"
+   ]
+  },
+  "uxt-cro-band-agent": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-band-agent",
+   "usedIn": [
+    "partials/sections/cro-results.html"
+   ]
+  },
+  "uxt-cro-figure": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-figure",
+   "usedIn": [
+    "partials/sections/cro-results.html"
+   ]
+  },
+  "uxt-cro-measured": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-measured",
+   "usedIn": [
+    "partials/sections/cro-results.html"
+   ]
+  },
+  "uxt-cro-band": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-band",
+   "usedIn": [
+    "partials/sections/cro-results.html"
+   ]
+  },
+  "uxt-cro-leaks": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-leaks",
+   "usedIn": [
+    "partials/sections/cro-leaks.html"
+   ]
+  },
+  "uxt-cro-leaks-box": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-leaks-box",
+   "usedIn": [
+    "partials/sections/cro-leaks.html"
+   ]
+  },
+  "uxt-cro-pick": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-pick",
+   "usedIn": [
+    "partials/sections/cro-leaks.html"
+   ]
+  },
+  "uxt-cro-switch": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-switch",
+   "usedIn": [
+    "partials/sections/cro-leaks.html"
+   ]
+  },
+  "uxt-cro-pick-now": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-pick-now:checked ~ .uxt-cro-switch .uxt-cro-switch-now",
+   "usedIn": [
+    "partials/sections/cro-leaks.html"
+   ]
+  },
+  "uxt-cro-switch-now": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-pick-now:checked ~ .uxt-cro-switch .uxt-cro-switch-now",
+   "usedIn": [
+    "partials/sections/cro-leaks.html"
+   ]
+  },
+  "uxt-cro-pick-new": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-pick-new:checked ~ .uxt-cro-switch .uxt-cro-switch-new",
+   "usedIn": [
+    "partials/sections/cro-leaks.html"
+   ]
+  },
+  "uxt-cro-switch-new": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-pick-new:checked ~ .uxt-cro-switch .uxt-cro-switch-new",
+   "usedIn": [
+    "partials/sections/cro-leaks.html"
+   ]
+  },
+  "uxt-cro-now": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-now",
+   "usedIn": [
+    "partials/sections/cro-leaks.html"
+   ]
+  },
+  "uxt-cro-new": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-new",
+   "usedIn": [
+    "partials/sections/cro-leaks.html"
+   ]
+  },
+  "uxt-cro-leak-grid": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-pick-new:checked ~ .uxt-cro-leak-grid .uxt-cro-new",
+   "usedIn": [
+    "partials/sections/cro-leaks.html"
+   ]
+  },
+  "uxt-cro-leak-item": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-leak-item",
+   "usedIn": [
+    "partials/sections/cro-leaks.html"
+   ]
+  },
+  "uxt-cro-pane": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-pane",
+   "usedIn": [
+    "partials/sections/cro-leaks.html"
+   ]
+  },
+  "uxt-cro-pane-sky": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-pane-sky",
+   "usedIn": [
+    "partials/sections/cro-leaks.html"
+   ]
+  },
+  "uxt-cro-pane-peach": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-pane-peach",
+   "usedIn": [
+    "partials/sections/cro-leaks.html"
+   ]
+  },
+  "uxt-cro-pane-violet": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-pane-violet",
+   "usedIn": [
+    "partials/sections/cro-leaks.html"
+   ]
+  },
+  "uxt-cro-pane-aqua": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-pane-aqua",
+   "usedIn": [
+    "partials/sections/cro-leaks.html"
+   ]
+  },
+  "uxt-cro-try-line": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-try-line",
+   "usedIn": [
+    "partials/sections/cro-leaks.html"
+   ]
+  },
+  "uxt-cro-method": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-method",
+   "usedIn": [
+    "partials/sections/cro-method.html"
+   ]
+  },
+  "uxt-cro-steps": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-steps",
+   "usedIn": [
+    "partials/sections/cro-method.html"
+   ]
+  },
+  "uxt-cro-step": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-step",
+   "usedIn": [
+    "partials/sections/cro-method.html"
+   ]
+  },
+  "uxt-cro-step-icon": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-step-icon",
+   "usedIn": [
+    "partials/sections/cro-method.html"
+   ]
+  },
+  "uxt-cro-step-text": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-step-text",
+   "usedIn": [
+    "partials/sections/cro-method.html"
+   ]
+  },
+  "uxt-cro-step-eg": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-step-eg",
+   "usedIn": [
+    "partials/sections/cro-method.html"
+   ]
+  },
+  "uxt-cro-loop": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-loop",
+   "usedIn": [
+    "partials/sections/cro-method.html"
+   ]
+  },
+  "uxt-cro-winner-row": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-winner-row",
+   "usedIn": [
+    "partials/sections/cro-winner.html"
+   ]
+  },
+  "uxt-cro-proof": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-proof",
+   "usedIn": [
+    "partials/sections/cro-winner.html"
+   ]
+  },
+  "uxt-cro-proof-head": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-proof-head",
+   "usedIn": [
+    "partials/sections/cro-winner.html"
+   ]
+  },
+  "uxt-cro-proof-rows": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-proof-rows",
+   "usedIn": [
+    "partials/sections/cro-winner.html"
+   ]
+  },
+  "uxt-cro-proof-row": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-proof-row",
+   "usedIn": [
+    "partials/sections/cro-winner.html"
+   ]
+  },
+  "uxt-cro-proof-win": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-proof-win",
+   "usedIn": [
+    "partials/sections/cro-winner.html"
+   ]
+  },
+  "uxt-cro-proof-num": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-proof-num b",
+   "usedIn": [
+    "partials/sections/cro-winner.html"
+   ]
+  },
+  "uxt-cro-lane": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-lane",
+   "usedIn": [
+    "partials/sections/cro-winner.html"
+   ]
+  },
+  "uxt-cro-range": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-range",
+   "usedIn": [
+    "partials/sections/cro-winner.html"
+   ]
+  },
+  "uxt-cro-range-a": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-range-a",
+   "usedIn": [
+    "partials/sections/cro-winner.html"
+   ]
+  },
+  "uxt-cro-range-b": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-range-b",
+   "usedIn": [
+    "partials/sections/cro-winner.html"
+   ]
+  },
+  "uxt-cro-axis": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-axis",
+   "usedIn": [
+    "partials/sections/cro-winner.html"
+   ]
+  },
+  "uxt-cro-proof-end": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-proof-end",
+   "usedIn": [
+    "partials/sections/cro-winner.html"
+   ]
+  },
+  "uxt-cro-rules": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-rules",
+   "usedIn": [
+    "partials/sections/cro-winner.html"
+   ]
+  },
+  "uxt-cro-get": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-get",
+   "usedIn": [
+    "partials/sections/cro-get.html"
+   ]
+  },
+  "uxt-cro-log": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-log",
+   "usedIn": [
+    "partials/sections/cro-get.html"
+   ]
+  },
+  "uxt-cro-log-head": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-log-head",
+   "usedIn": [
+    "partials/sections/cro-get.html"
+   ]
+  },
+  "uxt-cro-table": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-table",
+   "usedIn": [
+    "partials/sections/cro-get.html"
+   ]
+  },
+  "uxt-cro-tag": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-tag",
+   "usedIn": [
+    "partials/sections/cro-get.html"
+   ]
+  },
+  "uxt-cro-tag-won": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-tag-won",
+   "usedIn": [
+    "partials/sections/cro-get.html"
+   ]
+  },
+  "uxt-cro-tag-lost": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-tag-lost",
+   "usedIn": [
+    "partials/sections/cro-get.html"
+   ]
+  },
+  "uxt-cro-tag-run": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-tag-run",
+   "usedIn": [
+    "partials/sections/cro-get.html"
+   ]
+  },
+  "uxt-cro-gets": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-gets",
+   "usedIn": [
+    "partials/sections/cro-get.html"
+   ]
+  },
+  "uxt-cro-gets-sky": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-gets-sky",
+   "usedIn": [
+    "partials/sections/cro-get.html"
+   ]
+  },
+  "uxt-cro-gets-peach": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-gets-peach",
+   "usedIn": [
+    "partials/sections/cro-get.html"
+   ]
+  },
+  "uxt-cro-gets-aqua": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-gets-aqua",
+   "usedIn": [
+    "partials/sections/cro-get.html"
+   ]
+  },
+  "uxt-cro-center": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-center",
+   "usedIn": [
+    "partials/sections/cro-get.html"
+   ]
+  },
+  "uxt-cro-start": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-start",
+   "usedIn": [
+    "pages/conversion-optimization.html"
+   ]
+  },
+  "uxt-cro-start-list": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-start-list",
+   "usedIn": [
+    "pages/conversion-optimization.html"
+   ]
+  },
+  "uxt-cro-dots": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-dots",
+   "usedIn": [
+    "pages/conversion-optimization.html"
+   ]
+  },
+  "uxt-cro-dots-few": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-dots-few",
+   "usedIn": [
+    "pages/conversion-optimization.html"
+   ]
+  },
+  "uxt-cro-dots-some": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-dots-some",
+   "usedIn": [
+    "pages/conversion-optimization.html"
+   ]
+  },
+  "uxt-cro-dots-many": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-dots-many",
+   "usedIn": [
+    "pages/conversion-optimization.html"
+   ]
+  },
+  "uxt-cro-start-end": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-start-end",
+   "usedIn": [
+    "pages/conversion-optimization.html"
+   ]
+  },
+  "uxt-cro-why": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-why",
+   "usedIn": [
+    "pages/conversion-optimization.html"
+   ]
+  },
+  "uxt-cro-why-top": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-why-top",
+   "usedIn": [
+    "pages/conversion-optimization.html"
+   ]
+  },
+  "uxt-cro-why-list": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-why-list",
+   "usedIn": [
+    "pages/conversion-optimization.html"
+   ]
+  },
+  "uxt-cro-quote": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-quote",
+   "usedIn": [
+    "pages/conversion-optimization.html"
+   ]
+  },
+  "uxt-cro-stage-leak": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-stage-leak .uxt-cro-stage-bar",
+   "usedIn": [
+    "partials/graphics/cro-hero-funnel.html"
+   ]
+  },
+  "uxt-cro-w-100": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-w-100",
+   "usedIn": [
+    "partials/graphics/cro-hero-funnel.html"
+   ]
+  },
+  "uxt-cro-w-77": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-w-77",
+   "usedIn": [
+    "partials/graphics/cro-hero-funnel.html"
+   ]
+  },
+  "uxt-cro-w-25": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-w-25",
+   "usedIn": [
+    "partials/graphics/cro-hero-funnel.html"
+   ]
+  },
+  "uxt-cro-w-23": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-w-23",
+   "usedIn": [
+    "partials/graphics/cro-hero-funnel.html"
+   ]
   },
   "uxt-placeholder": {
    "kind": "styled",
@@ -4428,6 +6396,392 @@
    "example": ".uxt-careers .uxt-careers-hire",
    "usedIn": [
     "pages/careers.html"
+   ]
+  },
+  "uxt-site-header": {
+   "kind": "styled",
+   "sources": [
+    "PART X (new)"
+   ],
+   "scope": "global",
+   "scopes": [],
+   "example": ".uxt-site-header",
+   "usedIn": [
+    "global/site-header-new.html"
+   ]
+  },
+  "uxt-site-header-bar": {
+   "kind": "styled",
+   "sources": [
+    "PART X (new)"
+   ],
+   "scope": "global",
+   "scopes": [],
+   "example": ".uxt-site-header-bar",
+   "usedIn": [
+    "global/site-header-new.html"
+   ]
+  },
+  "uxt-site-logo": {
+   "kind": "styled",
+   "sources": [
+    "PART X (new)"
+   ],
+   "scope": "global",
+   "scopes": [],
+   "example": ".uxt-site-logo img",
+   "usedIn": [
+    "global/site-header-new.html"
+   ]
+  },
+  "uxt-site-nav": {
+   "kind": "styled",
+   "sources": [
+    "PART X (new)"
+   ],
+   "scope": "global",
+   "scopes": [],
+   "example": ".uxt-site-nav",
+   "usedIn": [
+    "global/site-header-new.html"
+   ]
+  },
+  "uxt-site-menu": {
+   "kind": "styled",
+   "sources": [
+    "PART X (new)"
+   ],
+   "scope": "global",
+   "scopes": [],
+   "example": ".uxt-site-nav .uxt-site-menu",
+   "usedIn": [
+    "global/site-header-new.html"
+   ]
+  },
+  "uxt-site-menu-toggle": {
+   "kind": "styled",
+   "sources": [
+    "PART X (new)"
+   ],
+   "scope": "global",
+   "scopes": [],
+   "example": ".uxt-site-menu .uxt-site-menu-toggle",
+   "usedIn": [
+    "global/site-header-new.html"
+   ]
+  },
+  "is-open": {
+   "kind": "styled",
+   "sources": [
+    "PART X (new)"
+   ],
+   "scope": "global",
+   "scopes": [],
+   "example": ".uxt-site-menu .is-open .uxt-site-menu-toggle",
+   "usedIn": []
+  },
+  "uxt-site-menu-parent": {
+   "kind": "styled",
+   "sources": [
+    "PART X (new)"
+   ],
+   "scope": "global",
+   "scopes": [],
+   "example": ".uxt-site-menu-parent.is-open .uxt-site-menu-toggle svg",
+   "usedIn": [
+    "global/site-header-new.html"
+   ]
+  },
+  "uxt-site-submenu": {
+   "kind": "styled",
+   "sources": [
+    "PART X (new)"
+   ],
+   "scope": "global",
+   "scopes": [],
+   "example": ".uxt-site-nav .uxt-site-submenu",
+   "usedIn": [
+    "global/site-header-new.html"
+   ]
+  },
+  "uxt-site-header-actions": {
+   "kind": "styled",
+   "sources": [
+    "PART X (new)"
+   ],
+   "scope": "global",
+   "scopes": [],
+   "example": ".uxt-site-header-actions",
+   "usedIn": [
+    "global/site-header-new.html"
+   ]
+  },
+  "uxt-site-burger": {
+   "kind": "styled",
+   "sources": [
+    "PART X (new)"
+   ],
+   "scope": "global",
+   "scopes": [],
+   "example": ".uxt-site-header .uxt-site-burger",
+   "usedIn": [
+    "global/site-header-new.html"
+   ]
+  },
+  "is-menu-open": {
+   "kind": "styled",
+   "sources": [
+    "PART X (new)"
+   ],
+   "scope": "global",
+   "scopes": [],
+   "example": ".uxt-site-header.is-menu-open .uxt-site-burger span:first-child",
+   "usedIn": []
+  },
+  "is-shown": {
+   "kind": "styled",
+   "sources": [
+    "PART X (new)"
+   ],
+   "scope": "global",
+   "scopes": [],
+   "example": ".uxt-site-header.is-pinned.is-shown",
+   "usedIn": []
+  },
+  "uxt-site-end": {
+   "kind": "styled",
+   "sources": [
+    "PART X (new)"
+   ],
+   "scope": "global",
+   "scopes": [],
+   "example": ".uxt-site-end",
+   "usedIn": [
+    "global/site-footer-new.html"
+   ]
+  },
+  "uxt-site-talk": {
+   "kind": "styled",
+   "sources": [
+    "PART X (new)"
+   ],
+   "scope": "global",
+   "scopes": [],
+   "example": ".uxt-site-talk",
+   "usedIn": [
+    "global/site-footer-new.html"
+   ]
+  },
+  "uxt-site-talk-heading": {
+   "kind": "styled",
+   "sources": [
+    "PART X (new)"
+   ],
+   "scope": "global",
+   "scopes": [],
+   "example": ".uxt-site-talk-heading",
+   "usedIn": [
+    "global/site-footer-new.html"
+   ]
+  },
+  "uxt-site-talk-write": {
+   "kind": "styled",
+   "sources": [
+    "PART X (new)"
+   ],
+   "scope": "global",
+   "scopes": [],
+   "example": ".uxt-site-talk-write .uxt-h3",
+   "usedIn": [
+    "global/site-footer-new.html"
+   ]
+  },
+  "uxt-site-talk-cards": {
+   "kind": "styled",
+   "sources": [
+    "PART X (new)"
+   ],
+   "scope": "global",
+   "scopes": [],
+   "example": ".uxt-site-talk-cards",
+   "usedIn": [
+    "global/site-footer-new.html"
+   ]
+  },
+  "uxt-site-talk-founder": {
+   "kind": "styled",
+   "sources": [
+    "PART X (new)"
+   ],
+   "scope": "global",
+   "scopes": [],
+   "example": ".uxt-site-talk-founder",
+   "usedIn": [
+    "global/site-footer-new.html"
+   ]
+  },
+  "uxt-site-talk-title": {
+   "kind": "styled",
+   "sources": [
+    "PART X (new)"
+   ],
+   "scope": ".uxt-site-talk",
+   "scopes": [
+    ".uxt-site-talk"
+   ],
+   "example": ".uxt-site-talk .uxt-site-talk-title",
+   "usedIn": [
+    "global/site-footer-new.html"
+   ]
+  },
+  "uxt-site-talk-copy": {
+   "kind": "styled",
+   "sources": [
+    "PART X (new)"
+   ],
+   "scope": "global",
+   "scopes": [],
+   "example": ".uxt-site-talk-copy",
+   "usedIn": [
+    "global/site-footer-new.html"
+   ]
+  },
+  "uxt-site-talk-person": {
+   "kind": "styled",
+   "sources": [
+    "PART X (new)"
+   ],
+   "scope": "global",
+   "scopes": [],
+   "example": ".uxt-site-talk-person",
+   "usedIn": [
+    "global/site-footer-new.html"
+   ]
+  },
+  "uxt-site-talk-name": {
+   "kind": "styled",
+   "sources": [
+    "PART X (new)"
+   ],
+   "scope": ".uxt-site-talk",
+   "scopes": [
+    ".uxt-site-talk"
+   ],
+   "example": ".uxt-site-talk .uxt-site-talk-name",
+   "usedIn": [
+    "global/site-footer-new.html"
+   ]
+  },
+  "uxt-site-talk-photo": {
+   "kind": "styled",
+   "sources": [
+    "PART X (new)"
+   ],
+   "scope": ".uxt-site-talk",
+   "scopes": [
+    ".uxt-site-talk"
+   ],
+   "example": ".uxt-site-talk .uxt-site-talk-photo",
+   "usedIn": [
+    "global/site-footer-new.html"
+   ]
+  },
+  "uxt-site-talk-form": {
+   "kind": "styled",
+   "sources": [
+    "PART X (new)"
+   ],
+   "scope": "global",
+   "scopes": [],
+   "example": ".uxt-site-talk-form",
+   "usedIn": [
+    "global/site-footer-new.html"
+   ]
+  },
+  "uxt-site-talk-sent": {
+   "kind": "styled",
+   "sources": [
+    "PART X (new)"
+   ],
+   "scope": "global",
+   "scopes": [],
+   "example": ".uxt-site-talk-sent[hidden]",
+   "usedIn": [
+    "global/site-footer-new.html"
+   ]
+  },
+  "uxt-site-talk-row": {
+   "kind": "styled",
+   "sources": [
+    "PART X (new)"
+   ],
+   "scope": "global",
+   "scopes": [],
+   "example": ".uxt-site-talk-row",
+   "usedIn": [
+    "global/site-footer-new.html"
+   ]
+  },
+  "uxt-site-talk-field": {
+   "kind": "styled",
+   "sources": [
+    "PART X (new)"
+   ],
+   "scope": "global",
+   "scopes": [],
+   "example": ".uxt-site-talk-field",
+   "usedIn": [
+    "global/site-footer-new.html"
+   ]
+  },
+  "uxt-site-talk-error": {
+   "kind": "styled",
+   "sources": [
+    "PART X (new)"
+   ],
+   "scope": "global",
+   "scopes": [],
+   "example": ".uxt-site-talk .uxt-site-talk-error",
+   "usedIn": [
+    "global/site-footer-new.html"
+   ]
+  },
+  "uxt-site-talk-hp": {
+   "kind": "styled",
+   "sources": [
+    "PART X (new)"
+   ],
+   "scope": ".uxt-site-talk-form",
+   "scopes": [
+    ".uxt-site-talk-form"
+   ],
+   "example": ".uxt-site-talk-form .uxt-site-talk-hp",
+   "usedIn": [
+    "global/site-footer-new.html"
+   ]
+  },
+  "uxt-site-talk-actions": {
+   "kind": "styled",
+   "sources": [
+    "PART X (new)"
+   ],
+   "scope": "global",
+   "scopes": [],
+   "example": ".uxt-site-talk-actions",
+   "usedIn": [
+    "global/site-footer-new.html"
+   ]
+  },
+  "uxt-site-talk-note": {
+   "kind": "styled",
+   "sources": [
+    "PART X (new)"
+   ],
+   "scope": "global",
+   "scopes": [],
+   "example": ".uxt-site-talk .uxt-site-talk-note",
+   "usedIn": [
+    "global/site-footer-new.html"
    ]
   },
   "uxt-insights": {

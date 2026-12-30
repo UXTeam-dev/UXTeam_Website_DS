@@ -1,0 +1,54 @@
+<!--
+  Conversion Optimization hero drawing: one funnel, its biggest leak, and the test
+  that fixes it. Numbers are the example on the What we do card (Figma 2638:19701):
+  12.4K, 9.6K, 3.1K, 2.8K. All illustrative, no client data.
+  The stream is SVG and stretches with the panel; on mobile it gives way to bars.
+  Works inside .uxt-cro (PART AF). No fields.
+-->
+<div class="uxt-cro-scene" role="group" aria-label="Sample funnel. 12.4K visits, 9.6K start sign-up, 3.1K finish it, 2.8K become new users. The biggest leak is the sign-up form. A test with four fields in place of six lifts the share who finish from 32% to 43%.">
+  <div class="uxt-cro-scene-bar">
+    <span class="uxt-label uxt-white">Sign-up funnel</span>
+    <span class="uxt-cro-scene-date">Last 28 days</span>
+    <span class="uxt-cro-stamp">Sample</span>
+  </div>
+  <ol class="uxt-cro-stages">
+    <li class="uxt-cro-stage"><span class="uxt-cro-stage-name">Visit</span><b class="uxt-cro-stage-num">12.4K</b><i class="uxt-cro-stage-bar uxt-cro-w-100"></i></li>
+    <li class="uxt-cro-stage"><span class="uxt-cro-stage-name">Start sign-up</span><b class="uxt-cro-stage-num">9.6K</b><i class="uxt-cro-stage-bar uxt-cro-w-77"></i></li>
+    <li class="uxt-cro-stage uxt-cro-stage-leak"><span class="uxt-cro-stage-name">Finish sign-up</span><b class="uxt-cro-stage-num">3.1K</b><i class="uxt-cro-stage-bar uxt-cro-w-25"></i></li>
+    <li class="uxt-cro-stage"><span class="uxt-cro-stage-name">New users</span><b class="uxt-cro-stage-num">2.8K</b><i class="uxt-cro-stage-bar uxt-cro-w-23"></i></li>
+  </ol>
+  <div class="uxt-cro-flow">
+    <svg class="uxt-cro-stream" viewBox="0 0 1200 420" preserveAspectRatio="none" fill="none" aria-hidden="true" focusable="false">
+      <defs>
+        <linearGradient id="uxt-cro-stream-fill" x1="0" y1="0" x2="0" y2="270" gradientUnits="userSpaceOnUse"><stop stop-color="#A5ECFF"/><stop offset="1" stop-color="#1678A1"/></linearGradient>
+        <linearGradient id="uxt-cro-loss-fill" x1="0" y1="200" x2="0" y2="410" gradientUnits="userSpaceOnUse"><stop stop-color="#E4F0FF" stop-opacity="0.32"/><stop offset="1" stop-color="#E4F0FF" stop-opacity="0"/></linearGradient>
+        <linearGradient id="uxt-cro-leak-fill" x1="0" y1="80" x2="0" y2="415" gradientUnits="userSpaceOnUse"><stop stop-color="#C62828"/><stop offset="0.55" stop-color="#C62828" stop-opacity="0.75"/><stop offset="1" stop-color="#C62828" stop-opacity="0"/></linearGradient>
+      </defs>
+      <path d="M180 212C262 212 296 300 306 420H250C244 336 222 268 180 268Z" fill="url(#uxt-cro-loss-fill)"/>
+      <path d="M500 82C628 82 700 230 712 420H582C574 300 552 212 500 212Z" fill="url(#uxt-cro-leak-fill)"/>
+      <path d="M0 28Q0 20 8 20H1192Q1200 20 1200 28V68Q1200 76 1192 76H930C880 76 850 82 800 82H680C610 82 570 212 500 212H340C280 212 240 268 180 268H8Q0 268 0 260Z" fill="url(#uxt-cro-stream-fill)"/>
+    </svg>
+    <span class="uxt-cro-drop uxt-cro-drop-one">-23%</span>
+    <span class="uxt-cro-drop uxt-cro-drop-two">-68%</span>
+    <span class="uxt-cro-drop uxt-cro-drop-three">-10%</span>
+    <div class="uxt-cro-note">
+      <p class="uxt-accent uxt-cro-note-label">The biggest leak</p>
+      <p class="uxt-cro-note-title">6.5K people start the form and never finish</p>
+    </div>
+    <div class="uxt-cro-try">
+      <p class="uxt-accent uxt-cro-note-label">The test</p><p class="uxt-cro-note-title">Ask for four things, not&nbsp;six</p>
+      <div class="uxt-cro-try-row">
+        <div class="uxt-cro-try-side">
+          <p class="uxt-cro-try-name">A. Today</p>
+          <div class="uxt-cro-mini" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <p class="uxt-cro-try-rate"><b>32%</b> finish</p>
+        </div>
+        <div class="uxt-cro-try-side uxt-cro-try-win">
+          <p class="uxt-cro-try-name">B. New version</p>
+          <div class="uxt-cro-mini" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+          <p class="uxt-cro-try-rate"><b>43%</b> finish</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
