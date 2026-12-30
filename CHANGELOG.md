@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.157
+
+- Profit First, KPIs at the screens copy (707:10), mobile onboarding carousels (729:389): no hover play. The dots are replaced by a line progress bar (200 px track, white fill for the part in view: 3.4 of 8 phones before, 3.4 of 4 after) and the "Plays on hover" hint by two arrow buttons on the right: previous (outlined, dimmed at the start) and next (white, navy arrow), the same pattern as the design system carousel.
+
 ## 2.2.156
 
 - Profit First, KPIs at the screens copy (707:10), "Every website finding, and what we shipped" (729:390): a round minus button (40 px, light outline, white minus) at the right end of the title row marks the table as an open accordion.
