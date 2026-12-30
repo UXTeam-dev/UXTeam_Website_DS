@@ -69,7 +69,7 @@ Each layout comes from what the section says.
 | What you get | One large tile, four small | Each deliverable is previewed |
 | Is it right for you | Table | Choosing between three options |
 | What clients say | Client tabs | As on the B2B SaaS page |
-| Why UXTeam | Text beside a tile grid with two numbers | As on the B2B SaaS page |
+| Why UXTeam | Large statement, numbers on the left, four reasons, no cards | Close to the Finance and Insurance page |
 | After the workshop | One roadmap, three routes | The same plan can go three ways |
 
 ### Section 1. Hero
@@ -180,9 +180,8 @@ Quotes are word for word from the live site. The clients speak about working wit
 ### Section 9. Why have us run it
 
 - **Eyebrow:** Why UXTeam
-- **Heading:** Why teams trust us to lead the room
-- **Intro:** We know what to ask and what to look for, because we do this work every day.
-- **Numbers:** 450+ projects designed, 8+ years in business
+- **Heading:** Why teams trust us to lead the room. We know what to ask, what to look for, and what it takes to build it. (second sentence in slate)
+- **Numbers:** 450+ projects designed, 8+ years in business, 3 locations: India, UAE, USA
 
 | Title | Text |
 |---|---|

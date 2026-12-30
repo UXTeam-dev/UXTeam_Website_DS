@@ -42,6 +42,7 @@
     "global/site-footer-new.html",
     "pages/careers.html",
     "pages/homepage.html",
+    "pages/ux-strategy-workshop.html",
     "pages/what-we-do.html",
     "partials/elements/heading-intro.html",
     "partials/elements/heading.html",
@@ -216,7 +217,8 @@
    "sources": [
     "PART B",
     "PART C",
-    "PART F"
+    "PART F",
+    "PART AE (new)"
    ],
    "scope": "global",
    "scopes": [],
@@ -4179,7 +4181,6 @@
    ],
    "example": ".uxt-workshop .uxt-workshop-split",
    "usedIn": [
-    "pages/ux-strategy-workshop.html",
     "partials/sections/workshop-room.html"
    ]
   },
@@ -4813,6 +4814,48 @@
     "pages/ux-strategy-workshop.html"
    ]
   },
+  "uxt-workshop-aside": {
+   "kind": "styled",
+   "sources": [
+    "PART AE (new)"
+   ],
+   "scope": ".uxt-workshop",
+   "scopes": [
+    ".uxt-workshop"
+   ],
+   "example": ".uxt-workshop .uxt-workshop-aside",
+   "usedIn": [
+    "pages/ux-strategy-workshop.html"
+   ]
+  },
+  "uxt-workshop-facts": {
+   "kind": "styled",
+   "sources": [
+    "PART AE (new)"
+   ],
+   "scope": ".uxt-workshop",
+   "scopes": [
+    ".uxt-workshop"
+   ],
+   "example": ".uxt-workshop .uxt-workshop-facts",
+   "usedIn": [
+    "pages/ux-strategy-workshop.html"
+   ]
+  },
+  "uxt-workshop-fact": {
+   "kind": "styled",
+   "sources": [
+    "PART AE (new)"
+   ],
+   "scope": ".uxt-workshop",
+   "scopes": [
+    ".uxt-workshop"
+   ],
+   "example": ".uxt-workshop .uxt-workshop-fact",
+   "usedIn": [
+    "pages/ux-strategy-workshop.html"
+   ]
+  },
   "uxt-workshop-reasons": {
    "kind": "styled",
    "sources": [
@@ -4837,34 +4880,6 @@
     ".uxt-workshop"
    ],
    "example": ".uxt-workshop .uxt-workshop-reason",
-   "usedIn": [
-    "pages/ux-strategy-workshop.html"
-   ]
-  },
-  "uxt-workshop-count": {
-   "kind": "styled",
-   "sources": [
-    "PART AE (new)"
-   ],
-   "scope": ".uxt-workshop",
-   "scopes": [
-    ".uxt-workshop"
-   ],
-   "example": ".uxt-workshop .uxt-workshop-count",
-   "usedIn": [
-    "pages/ux-strategy-workshop.html"
-   ]
-  },
-  "uxt-workshop-fact": {
-   "kind": "styled",
-   "sources": [
-    "PART AE (new)"
-   ],
-   "scope": ".uxt-workshop",
-   "scopes": [
-    ".uxt-workshop"
-   ],
-   "example": ".uxt-workshop .uxt-workshop-fact",
    "usedIn": [
     "pages/ux-strategy-workshop.html"
    ]
