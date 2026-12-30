@@ -26,6 +26,13 @@ Things that are placeholders, pending a decision, or waiting for a file. Remove 
 | Salient header in light mode for this page, as on About | Developer setting in WordPress |
 | The booking card ("Book a Discovery Call") is global, so it also shows on Careers | Decide whether Careers should end with the footer only, like Insights |
 
+## UX Strategy Workshop page (outline: `docs/content/ux-strategy-workshop.md`)
+
+| Item | Until then |
+|---|---|
+| Remote, in person, or both; a client quote about a workshop; whether the described session matches how the team runs it | Confirm with Chintan before the page is built |
+| The workshop card on What we do shows the UX audit intro | Developers' file: ask the developers to use the workshop intro from the design |
+
 ## Waiting for files
 
 | Item | Where it goes | Until then |

@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.1.14 · 30 Dec 2026
+
+UX Strategy Workshop page: outline and draft content in `docs/content/ux-strategy-workshop.md` (strategy, 11 sections, full copy, open questions). No design or code yet.
+
 ## 2.1.13 · 7 Dec 2026
 
 Careers hero photo strip: the photos no longer use `loading="lazy"` (now `decoding="async"`). In the moving strip the browser did not always notice a lazy photo coming into view, so the last photo showed as a blank grey box. The strip is in the hero, so loading it straight away is also right for speed.
