@@ -50,6 +50,16 @@ Careers hero photo strip: removed the team dinner photo, so the strip has eight 
 
 Careers hero photo strip: the nine graded photos are now in the repo at `assets/images/careers/careers-life-01.webp` to `-09.webp`. They are made at 2x straight from the original photos with the same grade as the Figma strip (Test Pages, component 3233:3705), WebP quality 88: 760px tall (05 and 06 are 486 x 364), 30 to 230 KB each. A 2x export from Figma was tried first but resampled and softened four of them, so it is not used. Upload them to `/wp-content/uploads/2026/12/` with the same names.
 
+## 2.2.0 · 30 Dec 2026
+
+The real site header and footer now show on every page by default.
+- `src/global/site-header-new.html` (navigation, Figma 4156:4311) and `src/global/site-footer-new.html` (Let's talk and footer, Figma 4156:5426), with PART X and two images, come from the B2B SaaS page branch. They were only on page branches, so new pages started with a stand-in.
+- `npm run build` adds both to every preview, in place of the stand-in menu and the older booking card footer, and writes `dist/wordpress/site-header.html` and `site-footer.html`. `npm run check` fails if a preview does not show them.
+- New PART AG: navy logo, menu and button on a light hero, switched on with `Site header: light` in the page's opening comment (used by Careers).
+- The rule is in CLAUDE.md, AGENTS.md, LLM.md (non-negotiables 2 and 3, 16.5), CSS-GUIDE.md 3.2 and the hand-over docs.
+
+Handover: PART X and PART AG in `dist/css/uxteam-site-additions.css`, the two WordPress files above, and the two images in `assets/images/site-footer/`.
+
 ## 2.1.13 · 7 Dec 2026
 
 Careers hero photo strip: the photos no longer use `loading="lazy"` (now `decoding="async"`). In the moving strip the browser did not always notice a lazy photo coming into view, so the last photo showed as a blank grey box. The strip is in the hero, so loading it straight away is also right for speed.

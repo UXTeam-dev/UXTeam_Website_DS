@@ -971,4 +971,629 @@
         padding: 32px 24px;
     }
 }
+/* =====================================================================
+   PART X | NEW SITE HEADER AND FOOTER  (Figma "Industry - B2B SaaS":
+            Navigation 4156:4311, Footer 4156:5426)
+   HTML: src/global/site-header-new.html, src/global/site-footer-new.html
+   Scope: .uxt-site
+   The footer keeps its live content and styles (PART D). This part puts it
+   on one gradient with the Let's talk cards.
+   ===================================================================== */
+
+/* ---------- Header ---------- */
+.uxt-site-header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 9000;
+    margin: 0 !important;
+    overflow: visible;
+    color: #ffffff;
+}
+
+/* The hero makes room for the header */
+.uxt-site-header ~ .uxt-home > .uxt-full:first-child {
+    padding-top: 120px;
+}
+
+.uxt-site-header-bar {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 71px;
+}
+
+.uxt-site-logo img {
+    display: block;
+    width: 125px !important;
+    height: auto !important;
+    margin: 0 !important;
+}
+
+.uxt-site-nav {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.uxt-site-nav ul,
+.uxt-site-nav li {
+    margin: 0 !important;
+    padding: 0 !important;
+    list-style: none !important;
+}
+
+.uxt-site-nav .uxt-site-menu {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.uxt-site-menu a,
+.uxt-site-menu .uxt-site-menu-toggle {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin: 0 !important;
+    padding: 10px 0 !important;
+    border: 0 !important;
+    background: none !important;
+    font-family: var(--uxt-font-manrope) !important;
+    font-weight: 400 !important;
+    font-size: 16px !important;
+    line-height: 1.6 !important;
+    letter-spacing: 0 !important;
+    text-decoration: none !important;
+    text-transform: none !important;
+    white-space: nowrap;
+    color: #ffffff !important;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.uxt-site-menu a:hover,
+.uxt-site-menu .uxt-site-menu-toggle:hover,
+.uxt-site-menu .is-open .uxt-site-menu-toggle {
+    color: #a5ecff !important;
+}
+
+.uxt-site-menu-toggle svg {
+    transition: transform 0.3s ease;
+}
+
+.uxt-site-menu-parent.is-open .uxt-site-menu-toggle svg {
+    transform: rotate(180deg);
+}
+
+.uxt-site-menu-parent {
+    position: relative;
+}
+
+.uxt-site-nav .uxt-site-submenu {
+    position: absolute;
+    top: 100%;
+    left: -20px;
+    min-width: 220px;
+    padding: 8px 20px !important;
+    border-radius: 6px;
+    background: #ffffff;
+    box-shadow: 0 16px 40px rgba(8, 18, 25, 0.18);
+    visibility: hidden;
+    opacity: 0;
+    transform: translateY(8px);
+    transition:
+        opacity 0.2s ease,
+        transform 0.2s ease,
+        visibility 0.2s;
+}
+
+.uxt-site-menu-parent.is-open .uxt-site-submenu {
+    visibility: visible;
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.uxt-site-submenu li + li {
+    border-top: 1px solid rgba(111, 118, 128, 0.2);
+}
+
+.uxt-site-submenu a {
+    color: var(--uxt-color-navy) !important;
+}
+
+.uxt-site-submenu a:hover {
+    color: #5c6d85 !important;
+}
+
+.uxt-site-header-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.uxt-site-header a:focus-visible,
+.uxt-site-header button:focus-visible {
+    outline: 2px solid #a5ecff !important;
+    outline-offset: 4px;
+}
+
+.uxt-site-header .uxt-site-burger {
+    display: none;
+    position: relative;
+    width: 44px;
+    height: 44px;
+    margin: 0 -10px 0 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+    background: none !important;
+    cursor: pointer;
+}
+
+.uxt-site-burger span {
+    position: absolute;
+    top: 17px;
+    left: 10px;
+    width: 24px;
+    height: 2px;
+    background: #ffffff;
+    transition: transform 0.3s ease;
+}
+
+.uxt-site-burger span:last-child {
+    top: 25px;
+}
+
+.uxt-site-header.is-menu-open .uxt-site-burger span:first-child {
+    transform: translateY(4px) rotate(45deg);
+}
+
+.uxt-site-header.is-menu-open .uxt-site-burger span:last-child {
+    transform: translateY(-4px) rotate(-45deg);
+}
+
+/* After the first screen: an ink bar that shows on scroll up */
+.uxt-site-header.is-pinned {
+    position: fixed;
+    background: #0d1315;
+    transform: translateY(-110%);
+    visibility: hidden;
+    transition:
+        transform 0.3s ease,
+        visibility 0.3s;
+}
+
+.uxt-site-header.is-pinned.is-shown {
+    transform: translateY(0);
+    visibility: visible;
+}
+
+/* ---------- Let's talk ---------- */
+.uxt-site-end {
+    background: linear-gradient(180deg, #ffffff 0%, #ffffff 10%, #5c6d85 35%, rgba(10, 27, 51, 0.9) 55%, #0d1315 100%), #ffffff;
+}
+
+.uxt-site-talk {
+    padding: 80px 0 0;
+}
+
+.uxt-site-talk-heading {
+    margin-bottom: 48px;
+}
+
+.uxt-site-talk-heading .uxt-h2,
+.uxt-site-talk-write .uxt-h3 {
+    color: var(--uxt-color-navy) !important;
+}
+
+.uxt-site-talk-cards {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px;
+}
+
+.uxt-site-talk-founder,
+.uxt-site-talk-write {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    min-height: 606px;
+    padding: 56px;
+    border-radius: 8px;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+.uxt-site-talk-founder {
+    justify-content: space-between;
+    background: linear-gradient(180deg, #0d1315 0%, #0a1b33 100%);
+}
+
+.uxt-site-talk-write {
+    background: #ffffff;
+}
+
+.uxt-site-talk .uxt-site-talk-title {
+    margin: 0 0 16px !important;
+    font-size: 40px !important;
+    line-height: 1.2 !important;
+}
+
+.uxt-site-talk-copy,
+.uxt-site-talk-person {
+    position: relative;
+    z-index: 2;
+}
+
+.uxt-site-talk-copy .uxt-button {
+    margin-top: 40px;
+}
+
+.uxt-site-talk .uxt-site-talk-name {
+    margin: 0 0 4px !important;
+    font-size: 22px !important;
+    line-height: 1.4 !important;
+    letter-spacing: 0 !important;
+}
+
+.uxt-site-talk .uxt-site-talk-photo {
+    position: absolute;
+    right: -29px;
+    bottom: 0;
+    z-index: 1;
+    width: min(400px, calc(108% - 190px)) !important;
+    max-width: none;
+    height: auto !important;
+}
+
+.uxt-site-talk-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin: 32px 0 0 !important;
+}
+
+.uxt-site-talk-form[hidden],
+.uxt-site-talk-sent[hidden] {
+    display: none !important;
+}
+
+.uxt-site-talk-row {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.uxt-site-talk-field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin: 0 !important;
+}
+
+.uxt-site-talk-form .uxt-site-talk-field input,
+.uxt-site-talk-form .uxt-site-talk-field textarea {
+    width: 100% !important;
+    height: 50px !important;
+    margin: 0 !important;
+    padding: 0 16px !important;
+    box-sizing: border-box;
+    font-family: var(--uxt-font-manrope) !important;
+    font-weight: 400 !important;
+    font-size: 16px !important;
+    line-height: 1.6 !important;
+    color: var(--uxt-color-heading) !important;
+    background: #ffffff !important;
+    border: 1px solid #6f7680 !important;
+    border-radius: 4px !important;
+    box-shadow: none !important;
+}
+
+.uxt-site-talk-form .uxt-site-talk-field textarea {
+    height: 120px !important;
+    padding: 12px 16px !important;
+    resize: vertical;
+}
+
+.uxt-site-talk-field input::placeholder,
+.uxt-site-talk-field textarea::placeholder {
+    color: #6f7680;
+    opacity: 1;
+}
+
+.uxt-site-talk-form .uxt-site-talk-field input:focus,
+.uxt-site-talk-form .uxt-site-talk-field textarea:focus {
+    border-color: var(--uxt-color-navy) !important;
+    outline: 2px solid #a5ecff !important;
+}
+
+.uxt-site-talk-form .uxt-site-talk-field .is-invalid {
+    border-color: #c62828 !important;
+}
+
+.uxt-site-talk .uxt-site-talk-error {
+    margin: 0 !important;
+    color: #c62828 !important;
+}
+
+.uxt-site-talk-error:empty {
+    display: none;
+}
+
+.uxt-site-talk-form .uxt-site-talk-hp {
+    position: absolute !important;
+    left: -9999px !important;
+}
+
+.uxt-site-talk-actions {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+    margin-top: 12px;
+}
+
+.uxt-site-talk-actions .uxt-button.uxt-button-primary {
+    margin: 0 !important;
+}
+
+.uxt-site-talk .uxt-site-talk-note {
+    margin: 0 !important;
+    font-size: 14px !important;
+}
+
+.uxt-site-talk-note a {
+    font-weight: 600;
+    text-decoration: none;
+    color: inherit !important;
+}
+
+.uxt-site-talk-note a:hover {
+    text-decoration: underline;
+}
+
+.uxt-site-talk .uxt-site-talk-sent {
+    margin: 32px 0 0 !important;
+    outline: none;
+}
+
+/* ---------- Footer on the shared gradient ---------- */
+.uxt-site-end .uxt-main-footer {
+    padding-top: 97px;
+    background: none;
+}
+
+.uxt-site-end .uxt-main-footer .uxt-main-footer-tagline {
+    margin-top: 52px !important;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 1280px) {
+    .uxt-site-talk-founder,
+    .uxt-site-talk-write {
+        padding: 48px 40px;
+    }
+
+    .uxt-site-talk .uxt-site-talk-title {
+        font-size: 36px !important;
+    }
+
+    .uxt-site-nav .uxt-site-menu {
+        gap: 24px;
+    }
+
+    .uxt-site-end .uxt-main-footer-offices {
+        gap: 24px;
+    }
+
+    .uxt-site-end .uxt-main-footer-address {
+        white-space: normal;
+    }
+}
+
+@media (max-width: 1024px) {
+    .uxt-site-header-bar {
+        height: 69px;
+    }
+
+    .uxt-site-header .uxt-site-burger {
+        display: block;
+    }
+
+    /* The menu opens under the bar */
+    .uxt-site-nav {
+        display: none;
+        top: 100%;
+        right: 0;
+        left: 0;
+        max-height: calc(100vh - 70px);
+        padding: 8px 30px 32px;
+        overflow-y: auto;
+        background: #0d1315;
+        transform: none;
+    }
+
+    .uxt-site-header.is-menu-open .uxt-site-nav {
+        display: block;
+    }
+
+    .uxt-site-header.is-menu-open {
+        background: #0d1315;
+    }
+
+    .uxt-site-nav .uxt-site-menu {
+        display: block;
+    }
+
+    .uxt-site-menu > li {
+        border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .uxt-site-menu a,
+    .uxt-site-menu .uxt-site-menu-toggle {
+        justify-content: space-between;
+        width: 100%;
+        padding: 14px 0 !important;
+        font-size: 18px !important;
+    }
+
+    .uxt-site-nav .uxt-site-submenu {
+        display: none;
+        position: static;
+        padding: 0 0 12px 16px !important;
+        background: none;
+        box-shadow: none;
+        transform: none;
+    }
+
+    .uxt-site-menu-parent.is-open .uxt-site-submenu {
+        display: block;
+    }
+
+    .uxt-site-submenu li + li {
+        border-top: 0;
+    }
+
+    .uxt-site-submenu a {
+        padding: 10px 0 !important;
+        font-size: 16px !important;
+        color: #e4f0ff !important;
+    }
+
+    .uxt-site-submenu a:hover {
+        color: #a5ecff !important;
+    }
+
+    .uxt-site-talk-cards {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .uxt-site-talk-founder {
+        min-height: 460px;
+    }
+
+    .uxt-site-end .uxt-main-footer .uxt-main-footer-tagline {
+        margin-top: 28px !important;
+    }
+
+    .uxt-site-talk-write {
+        min-height: 0;
+    }
+}
+
+@media (max-width: 767px) {
+    .uxt-site-header .uxt-button {
+        padding: 8px 8px 8px 16px !important;
+    }
+
+    .uxt-site-nav {
+        padding: 8px 15px 32px;
+    }
+
+    .uxt-site-talk {
+        padding-top: 60px;
+    }
+
+    .uxt-site-talk-heading {
+        margin-bottom: 32px;
+    }
+
+    .uxt-site-talk-founder,
+    .uxt-site-talk-write {
+        padding: 32px 24px;
+    }
+
+    .uxt-site-talk-founder {
+        justify-content: flex-start;
+        gap: 28px;
+        min-height: 650px;
+    }
+
+    .uxt-site-talk .uxt-site-talk-title {
+        font-size: 28px !important;
+    }
+
+    .uxt-site-talk-copy .uxt-button {
+        margin-top: 24px;
+    }
+
+    .uxt-site-talk .uxt-site-talk-photo {
+        right: -20px;
+        width: 330px !important;
+    }
+
+    .uxt-site-talk-row {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 20px;
+    }
+
+    .uxt-site-talk-actions {
+        gap: 20px;
+    }
+
+    .uxt-site-end .uxt-main-footer {
+        padding-top: 72px;
+    }
+}
+
+@media (max-width: 375px) {
+    .uxt-site-header .uxt-button {
+        gap: 6px !important;
+        padding-left: 12px !important;
+    }
+
+    .uxt-site-header .uxt-site-logo img {
+        width: auto !important;
+        max-width: 30vw !important;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .uxt-site-header.is-pinned,
+    .uxt-site-nav .uxt-site-submenu,
+    .uxt-site-menu-toggle svg,
+    .uxt-site-burger span {
+        transition: none;
+    }
+}
+/* =====================================================================
+   PART AG | SITE HEADER ON A LIGHT HERO  (Figma "About Us - Light"
+             2516:14843)
+   HTML: src/global/site-header-new.html, with the second class
+         uxt-site-header-light on the <header>. The build adds it for a
+         page that has "Site header: light" in its opening comment.
+   Scope: .uxt-site
+   Navy logo, menu and button while the header lies on the hero. The open
+   mobile menu and the bar on scroll up stay ink, as in PART X.
+   ===================================================================== */
+
+/* The white logo file in navy (#0a1b33) */
+.uxt-site-header-light:not(.is-pinned):not(.is-menu-open) .uxt-site-logo img {
+    filter: brightness(0) invert(8%) sepia(38%) saturate(2700%) hue-rotate(187deg);
+}
+
+.uxt-site-header-light:not(.is-pinned):not(.is-menu-open) .uxt-site-burger span {
+    background: var(--uxt-color-navy);
+}
+
+.uxt-site-header-light:not(.is-pinned):not(.is-menu-open) .uxt-button-glass {
+    background: var(--uxt-color-navy) !important;
+}
+
+.uxt-site-header-light:not(.is-pinned):not(.is-menu-open) .uxt-button-glass .uxt-button-circle {
+    background: rgba(255, 255, 255, 0.3);
+    color: #ffffff;
+}
+
+@media (min-width: 1025px) {
+    .uxt-site-header-light:not(.is-pinned) .uxt-site-menu > li > a,
+    .uxt-site-header-light:not(.is-pinned) .uxt-site-menu .uxt-site-menu-toggle {
+        color: var(--uxt-color-navy) !important;
+    }
+
+    .uxt-site-header-light:not(.is-pinned) .uxt-site-menu > li > a:hover,
+    .uxt-site-header-light:not(.is-pinned) .uxt-site-menu .uxt-site-menu-toggle:hover {
+        color: #5c6d85 !important;
+    }
+}
 

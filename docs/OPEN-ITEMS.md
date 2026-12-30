@@ -14,6 +14,15 @@ Things that are placeholders, pending a decision, or waiting for a file. Remove 
 | Insights pages end with the footer only | The booking card is global; switching it off for Insights is a WordPress setting | Pages keep the global booking card |
 | Agree PART S (`uxt-placeholder`, `uxt-nowrap`) | The first new PART, global, for image placeholders and no-wrap spans | In `dist/css/uxteam-site-additions.css`, not live yet |
 
+## New site header and footer (`src/global/site-header-new.html`, `site-footer-new.html`)
+
+| Item | Until then |
+|---|---|
+| Put both on the live site, with PART X and PART AG, and turn off Salient's header and the older footer global section | The live site keeps the older ones |
+| Upload both files in `assets/images/site-footer/` to `/wp-content/uploads/2026/12/`, same names | Previews carry the images themselves |
+| Careers link in the footer | The link shows, as designed. Publish the careers page or remove the link |
+| Send one real test message from the footer form on the live site | Tested only with a simulated reply |
+
 ## Careers page (`src/pages/careers.html`)
 
 | Item | Until then |
@@ -34,6 +43,7 @@ Things that are placeholders, pending a decision, or waiting for a file. Remove 
 | Location shows "Ahmedabad" only; the document gives no office address or work mode (on site, hybrid) | Confirm, then add if needed |
 | No booking card ("Book a Discovery Call") above the footer on job pages, as in Figma. It is part of the footer global section, so hide it on job pages in WordPress | Shows on the page until hidden |
 | The first line of "About the role" also appears in the hero (as in Figma) | Keep or drop one; say which |
+| The booking card ("Book a Discovery Call") is global, so the Let's talk section also shows on Careers | Decide whether Careers should end with the footer only, like Insights |
 
 ## Waiting for files
 
@@ -75,8 +85,6 @@ Each is built as a partial with a new PART the first time a page needs it (LLM.m
 ## Not designed yet
 
 - Tablet and mobile frames for Insights listing, Insights detail and About. They currently follow the rules of the designed pages (same breakpoints, the detail page TOC becomes the floating bottom menu).
-- Header navigation dropdowns (carets are ready as buttons).
-- Nav will change later; it is built as designed for now.
 
 ## Decisions made while building (old system pages, carry over when converting)
 
