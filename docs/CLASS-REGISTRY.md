@@ -576,6 +576,7 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 | `uxt-workshop-art` | inside `.uxt-workshop` | partials/sections/workshop-leave.html |
 | `uxt-workshop-art-statement` | inside `.uxt-workshop` | partials/sections/workshop-leave.html |
 | `uxt-workshop-branch` | inside `.uxt-workshop` | pages/ux-strategy-workshop.html |
+| `uxt-workshop-bring` | inside `.uxt-workshop` | partials/sections/workshop-room.html |
 | `uxt-workshop-center` | inside `.uxt-workshop` | partials/sections/workshop-leave.html |
 | `uxt-workshop-client` | inside `.uxt-workshop` | pages/ux-strategy-workshop.html |
 | `uxt-workshop-compare` | inside `.uxt-workshop` | pages/ux-strategy-workshop.html |
@@ -599,11 +600,8 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 | `uxt-workshop-lead` | inside `.uxt-workshop` | partials/sections/workshop-flow.html |
 | `uxt-workshop-lead-row` | inside `.uxt-workshop` | partials/sections/workshop-flow.html |
 | `uxt-workshop-leave` | inside `.uxt-workshop` | partials/sections/workshop-leave.html |
-| `uxt-workshop-need` | inside `.uxt-workshop` | partials/sections/workshop-room.html |
-| `uxt-workshop-needs` | inside `.uxt-workshop` | partials/sections/workshop-room.html |
 | `uxt-workshop-path` | inside `.uxt-workshop` | pages/ux-strategy-workshop.html |
 | `uxt-workshop-paths` | inside `.uxt-workshop` | pages/ux-strategy-workshop.html |
-| `uxt-workshop-pieces` | inside `.uxt-workshop` | partials/sections/workshop-room.html |
 | `uxt-workshop-plan` | inside `.uxt-workshop` | partials/sections/workshop-flow.html |
 | `uxt-workshop-plan-row` | inside `.uxt-workshop` | partials/sections/workshop-flow.html |
 | `uxt-workshop-priorities` | inside `.uxt-workshop` | partials/sections/workshop-session.html |
@@ -615,9 +613,11 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 | `uxt-workshop-room` | inside `.uxt-workshop` | partials/sections/workshop-room.html |
 | `uxt-workshop-room-note` | inside `.uxt-workshop` | partials/sections/workshop-room.html |
 | `uxt-workshop-session` | inside `.uxt-workshop` | partials/sections/workshop-session.html |
+| `uxt-workshop-sheet` | inside `.uxt-workshop` | partials/sections/workshop-room.html |
 | `uxt-workshop-shift` | inside `.uxt-workshop` | partials/sections/workshop-answers.html |
 | `uxt-workshop-sides` | inside `.uxt-workshop` | partials/sections/workshop-answers.html |
 | `uxt-workshop-split` | inside `.uxt-workshop` | pages/ux-strategy-workshop.html, partials/sections/workshop-room.html |
+| `uxt-workshop-split-text` | inside `.uxt-workshop` | partials/sections/workshop-room.html |
 | `uxt-workshop-start` | inside `.uxt-workshop` | pages/ux-strategy-workshop.html |
 | `uxt-workshop-svg-label` | inside `.uxt-workshop` | partials/sections/workshop-leave.html |
 | `uxt-workshop-svg-strong` | inside `.uxt-workshop` | partials/sections/workshop-leave.html |

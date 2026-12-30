@@ -65,7 +65,7 @@ Each layout comes from what the section says.
 | The problem | Two sides, joined row by row | Each problem sits next to what changes with us |
 | How it works | Homepage steps | Same pattern as the homepage |
 | In the session | Three columns on Deep Navy | Three decisions with the same parts |
-| What we need from you | Details left, drawing right | The drawing shows the same four things coming together |
+| What we need from you | Heading left, a sheet with the four details right | The details stay easy to read |
 | What you get | One large tile, four small | Each deliverable is previewed |
 | Is it right for you | Table | Choosing between three options |
 | What clients say | Client tabs | As on the B2B SaaS page |

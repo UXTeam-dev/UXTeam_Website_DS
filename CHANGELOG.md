@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.6.1 · 30 Dec 2026
+
+UX Strategy Workshop, What we need from you: the sheet with the four details is back, now on the right and without checkboxes. The drawing is removed.
+
 ## 2.6.0 · 30 Dec 2026
 
 UX Strategy Workshop, review changes:

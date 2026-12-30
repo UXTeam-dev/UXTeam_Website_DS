@@ -8,7 +8,7 @@
      2. The problem: three pairs, what goes wrong and what changes
      3. How we run it (homepage steps)
      4. Three decisions on the page's Deep Navy band
-     5. What we need from you: details left, drawing right
+     5. What we need from you: heading left, sheet of four items right
      6. What you leave with: one large tile, four small
      7. Comparison table, as on the UX Audit page (PART AD)
      8. Client quotes in tabs, as on the B2B SaaS page (PART W)
@@ -406,40 +406,38 @@
     padding-top: 80px;
 }
 
-.uxt-workshop .uxt-workshop-needs {
-    border-top: 1px solid var(--uxt-color-border);
-}
-
-.uxt-workshop .uxt-workshop-need {
-    display: grid;
-    grid-template-columns: 210px minmax(0, 1fr);
-    gap: 24px;
-    padding: 20px 0;
-    border-bottom: 1px solid var(--uxt-color-border);
-}
-
-.uxt-workshop .uxt-workshop-need .uxt-h3-sm {
-    text-wrap: wrap;
-}
-
-.uxt-workshop .uxt-workshop-need .uxt-p {
-    margin: 0 !important;
-    padding: 0 !important;
-}
-
 .uxt-workshop .uxt-workshop-room-note {
-    margin: 24px 0 !important;
+    margin: 0 0 32px !important;
 }
 
 .uxt-workshop .uxt-workshop-desk {
+    padding: 48px 48px 0;
     border-radius: 8px;
     background: #f2f3f8;
 }
 
-.uxt-workshop .uxt-workshop-pieces {
-    display: block;
-    width: 100%;
-    height: auto;
+.uxt-workshop .uxt-workshop-sheet {
+    padding: 16px 32px !important;
+    border: 1px solid var(--uxt-color-border);
+    border-bottom: 0;
+    border-radius: 8px 8px 0 0;
+    background: #ffffff;
+}
+
+.uxt-workshop .uxt-workshop-bring {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 24px 0;
+}
+
+.uxt-workshop .uxt-workshop-bring + .uxt-workshop-bring {
+    border-top: 1px solid #c1ccde;
+}
+
+.uxt-workshop .uxt-workshop-bring .uxt-p {
+    margin: 0 !important;
+    padding: 0 !important;
 }
 /* ---------- 6. What you leave with ---------- */
 .uxt-workshop .uxt-workshop-leave {
@@ -969,14 +967,12 @@
 
 /* ---------- Responsive ---------- */
 @media (max-width: 1280px) {
-    .uxt-workshop .uxt-workshop-decision {
-        padding: 24px;
+    .uxt-workshop .uxt-workshop-desk {
+        padding: 32px 32px 0;
     }
 
-    .uxt-workshop .uxt-workshop-need {
-        grid-template-columns: minmax(0, 1fr);
-        gap: 4px;
-        padding: 16px 0;
+    .uxt-workshop .uxt-workshop-decision {
+        padding: 24px;
     }
 
     .uxt-workshop .uxt-workshop-split {
@@ -1050,6 +1046,29 @@
 }
 
 @media (max-width: 999px) {
+    /* The sheet comes before the note and the button */
+    .uxt-workshop .uxt-workshop-room .uxt-workshop-split {
+        gap: 32px;
+    }
+
+    .uxt-workshop .uxt-workshop-room .uxt-heading {
+        margin-bottom: 0 !important;
+    }
+
+    .uxt-workshop .uxt-workshop-split-text {
+        display: contents;
+    }
+
+    .uxt-workshop .uxt-workshop-room .uxt-workshop-room-note {
+        order: 3;
+        margin: 0 !important;
+    }
+
+    .uxt-workshop .uxt-workshop-room .uxt-button {
+        order: 3;
+        justify-self: start;
+    }
+
     .uxt-workshop .uxt-workshop-session {
         padding: 100px 0 120px;
     }
@@ -1084,11 +1103,6 @@
 
     .uxt-workshop .uxt-workshop-sides .uxt-accent:last-child {
         padding-left: 44px !important;
-    }
-
-    .uxt-workshop .uxt-workshop-pieces {
-        max-width: 520px;
-        margin: 0 auto;
     }
 
     .uxt-workshop .uxt-workshop-split {
@@ -1171,6 +1185,14 @@
 }
 
 @media (max-width: 767px) {
+    .uxt-workshop .uxt-workshop-desk {
+        padding: 16px 16px 0;
+    }
+
+    .uxt-workshop .uxt-workshop-sheet {
+        padding: 8px 20px !important;
+    }
+
     .uxt-workshop .uxt-workshop-session {
         padding: 80px 0;
     }
