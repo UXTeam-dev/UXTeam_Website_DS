@@ -12,9 +12,9 @@ The live site (new.ux.team) runs on the Salient WordPress theme. The developers 
 
 | Part of the page | Where it lives in WordPress | Where it lives in this repo |
 |---|---|---|
-| Header | Salient's own header | not in the repo (the preview shows a stand-in) |
+| Header | today Salient's own header; `src/global/site-header-new.html` replaces it | `src/global/site-header-new.html` → `dist/wordpress/site-header.html` |
 | Page body | one Salient **Raw HTML** element per page | `src/pages/<page>.html` → `dist/wordpress/<page>.html` |
-| Booking card ("Book a Discovery Call") and footer | the **footer global section**, on every page | `src/global/footer-global.html` |
+| Let's talk (`#book-call`) and footer | today the **footer global section** (`src/global/footer-global.html`); the new footer replaces it | `src/global/site-footer-new.html` → `dist/wordpress/site-footer.html` |
 | All CSS | **Salient > Custom CSS**, one file in PARTs A to R | `src/css/uxteam-site.css` (byte for byte copy) |
 | New CSS written here | added after PART R | `src/css/parts/part-<letter>-<scope>.css` → `dist/css/uxteam-site-additions.css` |
 
@@ -48,8 +48,8 @@ The page body is one element: the wrapper. Everything goes inside it.
 
 ### 3.2 What never goes in a page
 
-- **The header.** Salient renders it. PART O hides it on scroll down.
-- **The booking card and the footer.** They come from the footer global section on every page. A button that should open the booking card links to `#book-call`. Never add a second booking card and never use `id="book-call"` in a page.
+- **The header.** It is global (`src/global/site-header-new.html`). The build adds it to every preview. For a light hero, write `Site header: light` in the page's opening comment.
+- **Let's talk and the footer.** They are global (`src/global/site-footer-new.html`) and the build adds them to every preview. A button that books a call links to `#book-call`. Never add a booking card and never use `id="book-call"` in a page.
 - **`<header>`, `<footer>`, `<main>`, `<html>`, `<head>`, `<body>`.** The page is a fragment.
 
 ### 3.3 Scoped classes
