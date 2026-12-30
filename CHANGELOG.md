@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.152
+
+- Profit First, KPIs at the screens copy (707:10), Website (707:510): the before and after pair (707:516, now hidden) is replaced by one wide card with a before and after slider ("before after · slider", 740:10). One browser window, 1104 wide, holds both homepages at the same scale: the old site on the left of a white divider, the new site on the right; a round white handle with two arrows sits on the divider; "Before" and "After" pills in the top corners; card label "Before and after" and the hint "Drag the handle to compare the homepages". Card keeps the Midnight teal plate. Section 239 px taller; page restacked.
+
 ## 2.2.151
 
 - Profit First, KPIs at the screens copy (707:10), Three decisions, Architecture (707:505): bullets rewritten: "Clearer navigation: income, allocation and planning sit in the order owners use them"; "The tools share one set of numbers, so no tool is set up from scratch"; "Charts and numbers show owners that the method is working"; "Stages, tasks and badges bring owners back on every allocation day". Title unchanged.
