@@ -4,7 +4,7 @@
      Header, "Book a Discovery Call" and footer come from the global
      sections, so they are not in this file.
      CSS: uxteam-site.css (PART B and C) + PART AE
-     (src/css/parts/part-ae-workshop.css). One script: workshop-voices-script.html.
+     (src/css/parts/part-ae-workshop.css). No script.
      Copy and strategy: docs/content/ux-strategy-workshop.md
      ============================================================ -->
 <div class="uxt-home uxt-workshop">
@@ -26,36 +26,30 @@
   <!-- ================= 2. THE PROBLEM ================= -->
   <!-- @include partials/sections/workshop-answers.html -->
 
-  <!-- ================= 3. HOW IT WORKS (three steps down) ================= -->
-  <div class="uxt-full uxt-section">
+  <!-- ================= 3. HOW IT WORKS (homepage steps, Part C) ================= -->
+  <div class="uxt-full uxt-section uxt-process">
     <div class="uxt-container">
       <!-- @include partials/elements/heading.html sub="How it works" title="How we run your&nbsp;workshop" -->
-      <ol class="uxt-workshop-stairs">
-        <li class="uxt-workshop-stair">
-          <!-- @icon workshop-before set="process" size="64" -->
-          <div>
+      <div class="uxt-steps">
+        <div class="uxt-step">
+          <div class="uxt-step-icon"><!-- @icon workshop-before set="process" size="64" --></div>
           <span class="uxt-accent">1.&nbsp; Before</span>
           <h3 class="uxt-h3">We do the&nbsp;homework.</h3>
           <p class="uxt-p">We review your product, your users, and the data you&nbsp;have.</p>
-          </div>
-        </li>
-        <li class="uxt-workshop-stair">
-          <!-- @icon workshop-session set="process" size="64" -->
-          <div>
+        </div>
+        <div class="uxt-step">
+          <div class="uxt-step-icon"><!-- @icon workshop-session set="process" size="64" --></div>
           <span class="uxt-accent">2.&nbsp; During</span>
           <h3 class="uxt-h3">We lead the&nbsp;session.</h3>
           <p class="uxt-p">We share what we found and guide your team to each&nbsp;decision.</p>
-          </div>
-        </li>
-        <li class="uxt-workshop-stair">
-          <!-- @icon workshop-after set="process" size="64" -->
-          <div>
+        </div>
+        <div class="uxt-step">
+          <div class="uxt-step-icon"><!-- @icon workshop-after set="process" size="64" --></div>
           <span class="uxt-accent">3.&nbsp; After</span>
           <h3 class="uxt-h3">We write the&nbsp;plan.</h3>
           <p class="uxt-p">You get a roadmap that says what to do first, and&nbsp;why.</p>
-          </div>
-        </li>
-      </ol>
+        </div>
+      </div>
     </div>
   </div>
 
@@ -85,17 +79,20 @@
     </div>
   </div>
 
-  <!-- ================= 8. WHAT CLIENTS SAY (same as the B2B SaaS page) ================= -->
+  <!-- ================= 8. WHAT CLIENTS SAY (same look as the B2B SaaS page, switches with radio buttons, no script) ================= -->
   <div class="uxt-full uxt-section uxt-workshop-voices">
     <div class="uxt-container">
       <!-- @include partials/elements/heading.html sub="What clients say" title="What it's like to work with&nbsp;us" -->
-      <div class="uxt-workshop-voices-card">
-        <div class="uxt-workshop-voices-tabs" role="tablist" aria-label="Client quotes">
-          <button type="button" role="tab" class="uxt-workshop-voices-tab is-active" id="uxt-workshop-tab-voro" aria-controls="uxt-workshop-voice-voro" aria-selected="true"><img src="/wp-content/uploads/2026/12/saas-logo-voro-color.svg" alt="VORO" width="102" height="24" loading="lazy" decoding="async"></button>
-          <button type="button" role="tab" class="uxt-workshop-voices-tab" id="uxt-workshop-tab-squaircle" aria-controls="uxt-workshop-voice-squaircle" aria-selected="false" tabindex="-1"><img src="/wp-content/uploads/2026/10/homepage_banner_logo07_2x.webp" alt="Squaircle" width="72" height="40" class="uxt-workshop-voices-logo" loading="lazy" decoding="async"></button>
-          <button type="button" role="tab" class="uxt-workshop-voices-tab" id="uxt-workshop-tab-qwary" aria-controls="uxt-workshop-voice-qwary" aria-selected="false" tabindex="-1"><img src="/wp-content/uploads/2026/12/saas-logo-qwary-color.svg" alt="Qwary" width="99" height="33" loading="lazy" decoding="async"></button>
+      <div class="uxt-workshop-voices-card" role="group" aria-label="Choose a client quote">
+        <input type="radio" name="uxt-workshop-client" id="uxt-workshop-client-voro" class="uxt-workshop-client" checked>
+        <input type="radio" name="uxt-workshop-client" id="uxt-workshop-client-squaircle" class="uxt-workshop-client">
+        <input type="radio" name="uxt-workshop-client" id="uxt-workshop-client-qwary" class="uxt-workshop-client">
+        <div class="uxt-workshop-voices-tabs">
+          <label class="uxt-workshop-voices-tab" for="uxt-workshop-client-voro"><img src="/wp-content/uploads/2026/12/saas-logo-voro-color.svg" alt="VORO" width="102" height="24" loading="lazy" decoding="async"></label>
+          <label class="uxt-workshop-voices-tab" for="uxt-workshop-client-squaircle"><img src="/wp-content/uploads/2026/10/homepage_banner_logo07_2x.webp" alt="Squaircle" width="72" height="40" class="uxt-workshop-voices-logo" loading="lazy" decoding="async"></label>
+          <label class="uxt-workshop-voices-tab" for="uxt-workshop-client-qwary"><img src="/wp-content/uploads/2026/12/saas-logo-qwary-color.svg" alt="Qwary" width="99" height="33" loading="lazy" decoding="async"></label>
         </div>
-        <div class="uxt-workshop-voice" role="tabpanel" id="uxt-workshop-voice-voro" aria-labelledby="uxt-workshop-tab-voro">
+        <div class="uxt-workshop-voice">
           <div class="uxt-workshop-voice-content">
             <div class="uxt-workshop-voice-person">
               <div>
@@ -110,12 +107,12 @@
                 <li><p class="uxt-h3">4.0% → 5.4%</p><p class="uxt-p uxt-p-xs">Agent sign-ups</p></li>
                 <li><p class="uxt-h3">21% → 30.7%</p><p class="uxt-p uxt-p-xs">Onboarding completion</p></li>
               </ul>
-              <!-- @include partials/elements/button.html type="secondary" label="Read Story" href="#" -->
+              <!-- @include partials/elements/button.html type="secondary" label="Read Story" href="/success-story/scalable-design-partnership-for-a-fast-growing-real-estate-technology-company/" -->
             </div>
           </div>
           <div class="uxt-workshop-voice-media"><img src="/wp-content/uploads/2026/12/saas-portrait-daniel-shamooil.webp" alt="Daniel Shamooil" width="640" height="510" class="uxt-workshop-voice-portrait" loading="lazy" decoding="async"></div>
         </div>
-        <div class="uxt-workshop-voice" role="tabpanel" id="uxt-workshop-voice-squaircle" aria-labelledby="uxt-workshop-tab-squaircle" hidden>
+        <div class="uxt-workshop-voice">
           <div class="uxt-workshop-voice-content">
             <div class="uxt-workshop-voice-person">
               <div>
@@ -126,12 +123,12 @@
             </div>
             <blockquote class="uxt-workshop-voice-text">&ldquo;Working with UXTeam never felt like a supplier engagement. It felt like an extension of our team. Their clarity of thinking, ownership in delivery, and reliability has meaningfully improved how we scale and deliver work across clients.&rdquo;</blockquote>
             <div class="uxt-workshop-voice-foot">
-              <!-- @include partials/elements/button.html type="secondary" label="Read Story" href="#" -->
+              <!-- @include partials/elements/button.html type="secondary" label="Read Story" href="/success-story/premium-ux-strategy-partnership-for-a-digital-product-studio/" -->
             </div>
           </div>
           <div class="uxt-workshop-voice-media"><img src="/wp-content/uploads/2026/12/saravanan-vijayakumar.webp" alt="Saravanan Vijayakumar" width="400" height="400" class="uxt-workshop-voice-portrait uxt-workshop-voice-portrait-square" loading="lazy" decoding="async"></div>
         </div>
-        <div class="uxt-workshop-voice" role="tabpanel" id="uxt-workshop-voice-qwary" aria-labelledby="uxt-workshop-tab-qwary" hidden>
+        <div class="uxt-workshop-voice">
           <div class="uxt-workshop-voice-content">
             <div class="uxt-workshop-voice-person">
               <div>
@@ -142,7 +139,7 @@
             </div>
             <blockquote class="uxt-workshop-voice-text">&ldquo;UXTeam has been our design team from day one. If you want senior design talent that thinks like a partner and not a vendor, this is the team to work with.&rdquo;</blockquote>
             <div class="uxt-workshop-voice-foot">
-              <!-- @include partials/elements/button.html type="secondary" label="Read Story" href="#" -->
+              <!-- @include partials/elements/button.html type="secondary" label="Read Story" href="/success-story/product-design-partnership-for-fast-growing-experience-management-platform/" -->
             </div>
           </div>
           <div class="uxt-workshop-voice-media"><img src="/wp-content/uploads/2026/12/saas-logo-qwary-color.svg" alt="" width="198" height="66" loading="lazy" decoding="async"></div>
@@ -151,25 +148,18 @@
     </div>
   </div>
 
-  <!-- ================= 9. WHY UXTEAM (team photo and reasons) ================= -->
+  <!-- ================= 9. WHY UXTEAM (text beside a tile grid, as on the B2B SaaS page) ================= -->
   <div class="uxt-full uxt-section">
-    <div class="uxt-container">
+    <div class="uxt-container uxt-workshop-split uxt-workshop-why">
       <!-- @include partials/elements/heading-intro.html sub="Why UXTeam" title="Why teams trust us to lead the&nbsp;room" intro="We know what to ask and what to look for, because we do this work every&nbsp;day." -->
-      <div class="uxt-workshop-why">
-        <div class="uxt-workshop-team">
-          <img src="/wp-content/uploads/2026/12/uxteam-team-studio.webp" alt="The UXTeam team in the Ahmedabad studio" width="1400" height="728" class="uxt-workshop-team-photo" loading="lazy" decoding="async">
-          <ul class="uxt-workshop-facts">
-            <li><span class="uxt-workshop-fact">450+</span><span class="uxt-p uxt-p-sm">projects designed</span></li>
-            <li><span class="uxt-workshop-fact">8+</span><span class="uxt-p uxt-p-sm">years in business</span></li>
-          </ul>
-        </div>
-        <ul class="uxt-workshop-reasons">
-          <li class="uxt-workshop-reason"><!-- @icon magnifying-glass size="32" class="uxt-workshop-icon" --><h3 class="uxt-h3-sm">We come prepared</h3><p class="uxt-p uxt-p-sm">We study your product, users, and data before the session&nbsp;starts.</p></li>
-          <li class="uxt-workshop-reason"><!-- @icon users-three size="32" class="uxt-workshop-icon" --><h3 class="uxt-h3-sm">Senior people lead</h3><p class="uxt-p uxt-p-sm">Experienced designers and strategists run it, not a note taker with a&nbsp;template.</p></li>
-          <li class="uxt-workshop-reason"><!-- @icon scales size="32" class="uxt-workshop-icon" --><h3 class="uxt-h3-sm">An outside view</h3><p class="uxt-p uxt-p-sm">We're not tied to any side, so we can ask the questions others&nbsp;avoid.</p></li>
-          <li class="uxt-workshop-reason"><!-- @icon wrench size="32" class="uxt-workshop-icon" --><h3 class="uxt-h3-sm">Plans you can&nbsp;build</h3><p class="uxt-p uxt-p-sm">We design and develop, so we'll say when an idea costs more than it&nbsp;looks.</p></li>
-        </ul>
-      </div>
+      <ul class="uxt-workshop-reasons">
+        <li class="uxt-workshop-reason"><!-- @icon magnifying-glass size="32" class="uxt-workshop-icon" --><div><h3 class="uxt-h3-sm">We come prepared</h3><p class="uxt-p uxt-p-sm">We study your product, users, and data before the session&nbsp;starts.</p></div></li>
+        <li class="uxt-workshop-count"><span class="uxt-workshop-fact">450+</span><p class="uxt-p uxt-p-sm">projects designed</p></li>
+        <li class="uxt-workshop-reason"><!-- @icon users-three size="32" class="uxt-workshop-icon" --><div><h3 class="uxt-h3-sm">Senior people lead</h3><p class="uxt-p uxt-p-sm">Experienced designers and strategists run it, not a note taker with a&nbsp;template.</p></div></li>
+        <li class="uxt-workshop-reason"><!-- @icon scales size="32" class="uxt-workshop-icon" --><div><h3 class="uxt-h3-sm">An outside view</h3><p class="uxt-p uxt-p-sm">We're not tied to any side, so we can ask the questions others&nbsp;avoid.</p></div></li>
+        <li class="uxt-workshop-count"><span class="uxt-workshop-fact">8+</span><p class="uxt-p uxt-p-sm">years in&nbsp;business</p></li>
+        <li class="uxt-workshop-reason"><!-- @icon wrench size="32" class="uxt-workshop-icon" --><div><h3 class="uxt-h3-sm">Plans you can&nbsp;build</h3><p class="uxt-p uxt-p-sm">We design and develop, so we'll say when an idea costs more than it&nbsp;looks.</p></div></li>
+      </ul>
     </div>
   </div>
 
@@ -218,7 +208,5 @@
 
   <!-- Book a Discovery Call and the footer come from the footer global section
        (src/global/footer-global.html). -->
-
-  <!-- @include partials/sections/workshop-voices-script.html -->
 
 </div>

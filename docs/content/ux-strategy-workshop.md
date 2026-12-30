@@ -57,19 +57,19 @@ Four sections score High, one over the limit of three (LLM.md 6.4). Section 4 ge
 
 ### Layouts
 
-No two sections share a structure. Each layout comes from what the section says.
+Each layout comes from what the section says.
 
 | Section | Layout | Why |
 |---|---|---|
 | Hero | Flow drawing | Shows the order: we review, we lead, you get a plan |
-| The problem | Split with a loop | Guessing leads back to the start |
-| How it works | Three steps down | Each step leads to the next |
-| In the session | Wide rows, question to result | One decision at a time |
-| What we need from you | Checklist sheet beside the heading | It is a list to bring |
+| The problem | Two sides, joined row by row | Each problem sits next to what changes with us |
+| How it works | Homepage steps | Same pattern as the homepage |
+| In the session | Three columns on Deep Navy | Three decisions with the same parts |
+| What we need from you | Details left, drawing right | The drawing shows the same four things coming together |
 | What you get | One large tile, four small | Each deliverable is previewed |
 | Is it right for you | Table | Choosing between three options |
 | What clients say | Client tabs | As on the B2B SaaS page |
-| Why UXTeam | Team photo, two numbers, reasons | The people are the proof |
+| Why UXTeam | Text beside a tile grid with two numbers | As on the B2B SaaS page |
 | After the workshop | One roadmap, three routes | The same plan can go three ways |
 
 ### Section 1. Hero
@@ -87,13 +87,11 @@ No two sections share a structure. Each layout comes from what the section says.
 - **Heading:** Projects slow down when they start with guesses
 - **Intro:** When nobody has looked closely at the problem, time and budget go into the wrong things.
 
-| Title | Text |
+| When you start with guesses | When you start with UXTeam |
 |---|---|
-| Everyone has a different goal | People agree that something has to change, but not on what or why. |
-| Choices come down to opinion | Nobody has checked what users do, so it's hard to say which idea is right. |
-| Finished work gets redone | Feedback arrives after the design is done, so the work starts again. |
-
-- **Joined below, "How we help":** We review the facts first, then lead your team to one clear plan. Design starts with what everyone has seen and agreed on.
+| **Everyone has a different goal.** People agree that something has to change, but not on what or why. | **One goal, agreed together.** We lead your team to one problem and one result to aim for. |
+| **Choices come down to opinion.** Nobody has checked what users do, so it's hard to say which idea is right. | **Choices come from facts.** We review your product, users, and data before the session. |
+| **Finished work gets redone.** Feedback arrives after the design is done, so the work starts again. | **Fewer surprises later.** The big questions are settled before design starts. |
 
 ### Section 3. How it works
 
@@ -175,6 +173,7 @@ Same design as the B2B SaaS page: three client tabs, quote, result, photo.
 - **VORO:** Daniel Shamooil, with agent sign-ups 4.0% to 5.4% and onboarding completion 21% to 30.7% (as on the B2B SaaS page)
 - **Squaircle:** Saravanan Vijayakumar. Takes the place of Profit First, which has no approved quote yet
 - **Qwary:** Vishal Rana. No photo supplied, so the logo shows
+- **Read Story:** links to each client's published success story
 
 Quotes are word for word from the live site. The clients speak about working with us, not about a workshop, so the page must not say they attended one.
 
@@ -183,7 +182,6 @@ Quotes are word for word from the live site. The clients speak about working wit
 - **Eyebrow:** Why UXTeam
 - **Heading:** Why teams trust us to lead the room
 - **Intro:** We know what to ask and what to look for, because we do this work every day.
-- **Photo:** the UXTeam team in the Ahmedabad studio
 - **Numbers:** 450+ projects designed, 8+ years in business
 
 | Title | Text |

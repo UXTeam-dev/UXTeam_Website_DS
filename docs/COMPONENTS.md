@@ -41,10 +41,9 @@ Icons: `<!-- @icon name size="32" class="uxt-…" -->` inlines a Phosphor Light 
 | `capabilities.html` | Sticky tabs + stacked capability cards | `.uxt-wwd` only | `uxt-cap-tab`, `uxt-cap-card`. Needs `capabilities-script.html` once at the end of the page |
 | `why.html` | Why choose UXTeam, four icon columns | `.uxt-wwd` only | `uxt-why-item`, `uxt-why-icon` |
 | `workshop-flow.html` | Hero drawing: what UXTeam reviews first, the session it leads, the plan | `.uxt-workshop` only | `uxt-workshop-flow` |
-| `workshop-answers.html` | Split: how we help beside a loop of three problems | `.uxt-workshop` only | `uxt-workshop-loop`, `uxt-workshop-statement` |
-| `workshop-room.html` | Split: checklist sheet of four things to bring (never job titles), and a button | `.uxt-workshop` only | `uxt-workshop-sheet` |
-| `workshop-session.html` | Deep Navy band: three wide rows, question to result | `.uxt-workshop` only | `uxt-workshop-decision` |
-| `workshop-voices-script.html` | Script for the client tabs, once at the end of the page | `.uxt-workshop` only | `uxt-workshop-voices-tab` |
+| `workshop-answers.html` | Two sides joined row by row: what goes wrong, what changes with UXTeam | `.uxt-workshop` only | `uxt-workshop-shift` |
+| `workshop-room.html` | Split: four things to bring (never job titles) and a button, drawing on the right | `.uxt-workshop` only | `uxt-workshop-need`, `uxt-workshop-pieces` |
+| `workshop-session.html` | Deep Navy band: three decisions, question to result | `.uxt-workshop` only | `uxt-workshop-decision` |
 | `workshop-leave.html` | One large roadmap tile, four small tiles | `.uxt-workshop` only | `uxt-workshop-tile`, `uxt-workshop-tile-main` |
 
 A section that works only inside `.uxt-wwd` or `.uxt-about` is used on another page only after its styles move to a shared PART (CSS-GUIDE 5.4).

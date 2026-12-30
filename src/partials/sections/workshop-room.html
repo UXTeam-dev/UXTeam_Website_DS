@@ -1,22 +1,32 @@
 <!--
   SECTION: What we need from you (PART AE, only inside .uxt-workshop).
-  Split. Left: a checklist sheet with four things to bring. Right: heading and
-  button. Never list job titles: every project and industry differs.
+  Split. Left: heading, the four details and the button. Right: a drawing of
+  the same four things coming together. Never list job titles.
 -->
 <div class="uxt-full uxt-section uxt-workshop-room">
-  <div class="uxt-container uxt-workshop-split uxt-workshop-split-flip">
-    <div class="uxt-workshop-split-text">
+  <div class="uxt-container uxt-workshop-split">
+    <div>
       <!-- @include partials/elements/heading-intro.html sub="What we need from you" title="Bring what you know and we'll do the&nbsp;rest" intro="You don't need to prepare a presentation. A few basics give us a head&nbsp;start, and we decide with you who&nbsp;joins." -->
-      <p class="uxt-p uxt-workshop-room-note">Missing any of these? Bring what you have, and we'll help you find the&nbsp;rest.</p>
+      <ul class="uxt-workshop-needs">
+        <li class="uxt-workshop-need"><h3 class="uxt-h3-sm">The problem statement</h3><p class="uxt-p uxt-p-sm">What isn't working today, in a sentence or two. Rough is&nbsp;fine.</p></li>
+        <li class="uxt-workshop-need"><h3 class="uxt-h3-sm">The people you&nbsp;serve</h3><p class="uxt-p uxt-p-sm">Who they are, what they need, and what they tell&nbsp;you.</p></li>
+        <li class="uxt-workshop-need"><h3 class="uxt-h3-sm">What you've tried</h3><p class="uxt-p uxt-p-sm">What worked, what didn't, and any data you already&nbsp;have.</p></li>
+        <li class="uxt-workshop-need"><h3 class="uxt-h3-sm">The goal and the&nbsp;limits</h3><p class="uxt-p uxt-p-sm">The result you want, your budget and timing, and who can say&nbsp;yes.</p></li>
+      </ul>
+      <p class="uxt-p uxt-p-sm uxt-workshop-room-note">Missing any of these? Bring what you have, and we'll help you find the&nbsp;rest.</p>
       <!-- @include partials/elements/button.html type="primary" label="Book a Discovery Call" -->
     </div>
     <div class="uxt-workshop-desk">
-      <ul class="uxt-workshop-sheet">
-        <li class="uxt-workshop-bring"><span class="uxt-workshop-box" aria-hidden="true"></span><h3 class="uxt-h3-sm">The problem statement</h3><p class="uxt-p uxt-p-sm">What isn't working today, in a sentence or two. Rough is&nbsp;fine.</p></li>
-        <li class="uxt-workshop-bring"><span class="uxt-workshop-box" aria-hidden="true"></span><h3 class="uxt-h3-sm">The people you&nbsp;serve</h3><p class="uxt-p uxt-p-sm">Who they are, what they need, and what they tell&nbsp;you.</p></li>
-        <li class="uxt-workshop-bring"><span class="uxt-workshop-box" aria-hidden="true"></span><h3 class="uxt-h3-sm">What you've tried</h3><p class="uxt-p uxt-p-sm">What worked, what didn't, and any data you already&nbsp;have.</p></li>
-        <li class="uxt-workshop-bring"><span class="uxt-workshop-box" aria-hidden="true"></span><h3 class="uxt-h3-sm">The goal and the&nbsp;limits</h3><p class="uxt-p uxt-p-sm">The result you want, your budget and timing, and who can say&nbsp;yes.</p></li>
-      </ul>
+      <svg class="uxt-workshop-pieces" viewBox="0 0 520 600" role="img" aria-label="Illustrative. Four things you bring, the problem, the people, what you've tried, and the goal, lead into one line: UXTeam takes it from here.">
+        <g fill="none" stroke="#0a1b33" stroke-width="1.5" stroke-dasharray="4 5"><path d="M144 210V240M376 190V262M144 406V440Q144 460 164 460H240Q260 460 260 480V500M376 426V440Q376 460 356 460H280Q260 460 260 480"/></g>
+        <g fill="#ffffff" stroke="#0a1b33" stroke-width="1.5"><rect x="36" y="44" width="216" height="166" rx="8"/><rect x="276" y="64" width="208" height="166" rx="8"/><rect x="36" y="240" width="216" height="166" rx="8"/><rect x="276" y="260" width="208" height="166" rx="8"/></g>
+        <g font-family="Manrope, sans-serif" font-weight="500" font-size="17" fill="#0a1b33"><text x="56" y="76">The problem</text><text x="296" y="96">The people</text><text x="56" y="272">What you've tried</text><text x="296" y="292">The goal</text></g>
+        <rect x="52" y="131" width="132" height="26" rx="3" fill="#fedfba"/><g font-family="Manrope, sans-serif" font-size="17" fill="#0a1b33"><text x="56" y="120">Most people</text><text x="56" y="150">stop at this step</text></g><path d="M56 180H200" stroke="#c1ccde" stroke-width="6" stroke-linecap="round"/>
+        <g stroke="#0a1b33" stroke-width="1.5"><g fill="#f2f3f8"><circle cx="326" cy="136" r="13"/><path d="M302 186c0-18 10-28 24-28s24 10 24 28z"/><circle cx="434" cy="136" r="13"/><path d="M410 186c0-18 10-28 24-28s24 10 24 28z"/></g><g fill="#fedfba"><circle cx="380" cy="130" r="15"/><path d="M352 188c0-21 12-32 28-32s28 11 28 32z"/></g></g>
+        <g fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M58 306l6 6 11-12M58 372l6 6 11-12" stroke="#1678a1"/><path d="M59 334l14 14M73 334l-14 14" stroke="#0a1b33"/></g><g stroke="#c1ccde" stroke-width="6" stroke-linecap="round"><path d="M92 308H208M92 341H176M92 374H224"/></g>
+        <g fill="none" stroke="#0a1b33" stroke-width="1.5"><circle cx="352" cy="364" r="42" fill="#f2f3f8"/><circle cx="352" cy="364" r="26" fill="#ffffff"/><circle cx="352" cy="364" r="10" fill="#fedfba"/><path d="M352 364L418 316M418 316v-14M418 316h15M418 316l14-14" stroke-linecap="round"/></g>
+        <rect x="76" y="500" width="368" height="64" rx="8" fill="#0a1b33"/><path d="M104 532l7 7 13-14" fill="none" stroke="#fedfba" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><text x="142" y="539" font-family="Manrope, sans-serif" font-weight="500" font-size="19" fill="#ffffff">UXTeam takes it from here</text>
+      </svg>
     </div>
   </div>
 </div>

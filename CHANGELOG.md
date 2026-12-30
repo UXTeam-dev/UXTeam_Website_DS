@@ -2,6 +2,15 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.6.0 · 30 Dec 2026
+
+UX Strategy Workshop, review changes:
+- The problem: centered heading, then three pairs, what goes wrong next to what changes with UXTeam.
+- How it works and In the session: back to their earlier layouts.
+- What we need from you: the four details on the left, a new drawing on the right.
+- What clients say: tabs now work without a script (`workshop-voices-script.html` removed), and Read Story links to each published story.
+- Why UXTeam: text beside a tile grid, as on the B2B SaaS page. The team photo is removed, so `uxteam-team-studio.webp` is no longer needed.
+
 ## 2.5.0 · 30 Dec 2026
 
 UX Strategy Workshop: a different layout for each section, chosen from its content, instead of repeated card rows.
