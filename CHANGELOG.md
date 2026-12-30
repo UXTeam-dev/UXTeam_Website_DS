@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.154
+
+- Profit First, KPIs at the screens copy (707:10), Web and mobile apps (707:582): the web dashboard before and after pair (729:385, now hidden) is replaced by one wide slider card ("before after · dashboard slider", 749:18), built the same way as the website slider: one 1104 px browser window, old dashboard left of a white divider with a round handle, new dashboard right, "Before" and "After" pills, label "Before and after" and hint "Drag the handle to compare the dashboards". Content below moved down 160 px; page restacked.
+
 ## 2.2.153
 
 - Profit First, KPIs at the screens copy (707:10), Website (707:510): new bottom row of two plates in the same style as the rows above. "Section: ROI calculator from the pricing page" (Sky plate) shows the pricing page calculator "Pennies on the profit you achieve"; "Section: Dream First Bank or your own bank" (Mint plate) shows "Automatic, or on your own bank", ProfitFirst.bank against your current bank. Screens taken from the Profit First website design file (r5T8JMkEX0ramiQEq5r4V3, nodes 695:1116 and 832:707; the file was only read), cropped to the content. Section 439 px taller; page restacked.
