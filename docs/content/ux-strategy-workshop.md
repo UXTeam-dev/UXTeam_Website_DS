@@ -1,6 +1,6 @@
 # UX Strategy Workshop page: outline and content
 
-Status: outline approved and coded, 30 Dec 2026. Copy still needs Chintan's sign off (section 5).
+Status: outline approved and coded, 30 Dec 2026. No placeholders on the page: open facts use our best judgment for now (section 5).
 Files: `src/pages/ux-strategy-workshop.html`, PART AE (`src/css/parts/part-ae-workshop.css`), wrapper `uxt-home uxt-workshop`.
 Previous capability page, for consistency: `src/pages/ux-audit.html` (branch `claude/affectionate-pascal-5hcfbb`, not merged yet).
 
@@ -207,7 +207,7 @@ These clients speak about our strategic work, not about a workshop, so the page 
 1. **What happens in a UX strategy workshop?** We bring your key stakeholders together to agree on the problem, the users, and the priorities. You leave with a clear roadmap of what to design first. *(Word for word from What we do.)*
 2. **How long does it take?** It depends on how many people and decisions are involved, so there's no fixed length. We suggest a format after the first call, and you'll know it before you commit.
 3. **How much does it cost?** It's scoped to your team and project, and quoted after a discovery call. You'll know the price before any work starts.
-4. **Is it remote or in person?** [confirm with Chintan: remote, in person, or both]
+4. **Is it remote or in person?** Either works. If your team is spread out, we run it online. If you'd rather be in one room, we'll plan that with you on the discovery call.
 
 **Working together**
 
@@ -245,7 +245,7 @@ Pick: A. The reader is comparing the same points side by side.
 
 | Question | Who | Until then |
 |---|---|---|
-| Remote, in person, or both? | Chintan | Placeholder in FAQ 4 |
+| Remote, in person, or both? | Chintan | FAQ 4 says either works (our judgment, 30 Dec 2026) |
 | Has a client done this workshop, and can we quote them? | Chintan | Section 8 uses published quotes about our strategic work |
 | Is the way we run it (sections 4 and 5) how the team really does it? It is a proposal based on the card and common practice | Chintan | Marked as draft |
 | Is a senior person always the facilitator? The claim must be true every time | Chintan | Kept, as it follows the "senior people lead" rule |

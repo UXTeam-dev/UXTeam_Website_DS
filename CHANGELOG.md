@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.1 · 30 Dec 2026
+
+UX Strategy Workshop: FAQ 4 ("Is it remote or in person?") now has an answer in place of the [confirm] placeholder.
+
 ## 2.2.0 · 30 Dec 2026
 
 New page: UX Strategy Workshop (`src/pages/ux-strategy-workshop.html`), 11 sections, no script. No Figma frame yet; the hero board follows the approved drawing on the Graphics board (2638:6786).
