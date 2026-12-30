@@ -61,7 +61,7 @@ Each is built as a partial with a new PART the first time a page needs it (LLM.m
 
 ## AI Design for B2B Products (outline in review)
 
-Outline: `docs/outlines/ai-design-for-b2b-products.html`. Before the page is built, confirm:
+Outline: `docs/outlines/ai-design-for-b2b-products.html`. Draft 2 settles these for now (listed at the end of the outline). Before the page goes live, confirm:
 - The AI interface case study (or an anonymized version), the biggest gap on the page.
 - Whether Vitrina can be named.
 - Whether this page replaces the planned "AI agent experience" page or is its parent.

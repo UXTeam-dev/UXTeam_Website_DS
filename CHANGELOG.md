@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.1.15 · 30 Dec 2026
+
+AI Design for B2B Products outline, draft 2: open questions settled for now so the page can be reviewed clean. The unapproved case study slot is removed, the marketplace client is unnamed, the AI model FAQ no longer makes an unconfirmed claim, and the choices are listed at the end of the file.
+
 ## 2.1.14 · 30 Dec 2026
 
 New page outline for review: AI Design for B2B Products (`docs/outlines/ai-design-for-b2b-products.html`). One self-contained HTML file with ten sections in order, full draft copy, review notes, the open questions and what the five reference pages taught us. It is a wireframe, not a coded page: nothing in `src/` changed. Build the page from it once the outline is approved.
