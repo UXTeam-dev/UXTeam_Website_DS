@@ -2,6 +2,11 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.3.7 · 31 Dec 2026
+
+CX audit blueprint: the Fitness product touchpoint is now labeled "Member shop", a generic name, by the owner's request. Protein, supplements and gym wear are named only in its details card.
+- **Handover:** updated page file only.
+
 ## 2.3.6 · 31 Dec 2026
 
 CX audit blueprint: Fitness gets its own product touchpoint, "Protein · gym wear", in Becomes a member, by the owner's request (reference: Burn Boot Camp, which sells protein, supplements and activewear as add-ons to membership). Wellness and Beauty are unchanged. The `only` option in the script is gone, as every sector now has the box.
