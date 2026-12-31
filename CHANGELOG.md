@@ -2,6 +2,11 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.3.6 · 31 Dec 2026
+
+CX audit blueprint: Fitness gets its own product touchpoint, "Protein · gym wear", in Becomes a member, by the owner's request (reference: Burn Boot Camp, which sells protein, supplements and activewear as add-ons to membership). Wellness and Beauty are unchanged. The `only` option in the script is gone, as every sector now has the box.
+- **Handover:** updated page file and PART W in `dist/css/uxteam-site-additions.css`.
+
 ## 2.3.5 · 30 Dec 2026
 
 CX audit blueprint: merchandise only where it fits, by the owner's request. Removed from Fitness, and the "Buy merchandise" step and its drop-off are gone. Wellness and Beauty keep one "Merchandise" box in Becomes a regular, between the first visit and rebooking. In the script, `only` on a touchpoint limits it to some sectors.

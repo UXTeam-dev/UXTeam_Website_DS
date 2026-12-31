@@ -57,7 +57,7 @@
     } },
     { title: 'Becomes a member', drop: ['Stopped visiting or using the app','Ignored reminders and offers'], nodes: {
       conv: {l:'Trial to membership',a:['Conversion funnel, campaigns, and messaging','Competitive analysis'],t:['Trial-to-member rate by segment','Trials that end without joining, by segment'],s:'CRM, booking platform',to:['renew','fail','cancel']},
-      merch: {only:['wellness','beauty'],l:'Merchandise',a:['Product pages and store display','Product suggestions after a visit','Brand consistency','Competitive analysis'],t:['Product sales by segment','Repeat purchases','Clients who buy products and rebook'],s:'Point of sale, Shopify',to:['renew']},
+      merch: {l:'Protein · gym wear',a:['Shop pages: protein, supplements and gym wear','Offers in the app and at the front desk','Brand consistency','Competitive analysis'],t:['Sales by product and segment','Repeat protein and supplement orders','Members who buy and renew'],s:'Shopify, member app, point of sale',to:['renew']},
       rem: {l:'Reminders · offers',a:['Email and push design','Messaging and tone','Competitive analysis'],t:['Clicks, return visits','Members going quiet, by segment'],s:'Email platform, push',to:['renew','cancel']},
       app: {l:'Member app',a:['App UX audit','Brand consistency','Competitive analysis'],t:['Day 7 and day 30 drop-off by segment','Crashes, store ratings'],s:'Firebase, Mixpanel, store consoles',to:['renew','fail','cancel']},
       portal: {l:'Member portal',a:['Self-service UX'],t:['Tasks started vs finished, errors'],s:'GA4, product analytics',to:['renew','fail','cancel']}
@@ -90,6 +90,7 @@
       book: {l:'Next booking',a:['Rebooking UX','Competitive analysis'],t:['Time to next booking']},
       visit: {l:'First treatment',t:['Show-up rate and no-shows by treatment and segment'],s:'Booking platform check-ins'},
       conv: {l:'Package or membership',a:['Conversion funnel, campaigns, and messaging','Competitive analysis'],t:['Take-up by segment','Clients who stop after one package'],s:'Booking platform, CRM'},
+      merch: {l:'Merchandise',a:['Product pages and store display','Product suggestions after a visit','Brand consistency','Competitive analysis'],t:['Product sales by segment','Repeat purchases','Clients who buy products and rebook'],s:'Point of sale, Shopify'},
       app: {l:'Client app'},
       portal: {l:'Client account',t:['Tasks started vs finished, package balance views, errors']},
       rem: {l:'Rebooking reminders'},
@@ -114,6 +115,7 @@
       book: {l:'Next booking',a:['Rebooking UX','Competitive analysis'],t:['Time to next booking']},
       visit: {l:'First appointment',t:['Show-up rate and no-shows by service and segment'],s:'Booking platform check-ins'},
       conv: {l:'Regular rebook cycle',a:['Conversion funnel, campaigns, and messaging','Competitive analysis'],t:['Rebook rate, weeks between visits','Clients past their usual rebook window'],s:'Booking platform'},
+      merch: {l:'Merchandise',a:['Product pages and store display','Product suggestions after a visit','Brand consistency','Competitive analysis'],t:['Product sales by segment','Repeat purchases','Clients who buy products and rebook'],s:'Point of sale, Shopify'},
       app: {l:'Client app'},
       portal: {l:'Client account',t:['Tasks started vs finished, saved stylist, errors']},
       rem: {l:'Rebook reminders · offers'},
@@ -158,15 +160,11 @@
       Object.keys(st.nodes).forEach(function (id) {
         var base = st.nodes[id];
         var own = sec.nodes[id] || {};
-        /* only: a touchpoint that some sectors do not have */
-        buttons[id].hidden = !!base.only && base.only.indexOf(key) < 0;
-        if (buttons[id].hidden) return;
         base.to.forEach(function (t) { links.push([id, t]); });
         info[id] = { l: own.l || base.l, a: own.a || base.a, t: own.t || base.t, s: own.s || base.s, stage: title, n: i + 1 };
         buttons[id].textContent = info[id].l.replace(' · ', '\u00a0· ');
       });
     });
-    links = links.filter(function (l) { return info[l[0]] && info[l[1]]; });
     page.querySelector('[data-segments]').textContent = sec.seg;
     tabs.forEach(function (t) {
       var on = t.getAttribute('data-sector') === key;

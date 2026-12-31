@@ -992,11 +992,6 @@
     transition: border-color 0.2s ease, background-color 0.2s ease, color 0.2s ease;
 }
 
-/* Merchandise is not on the Fitness map */
-.uxt-cxaudit .uxt-cxaudit-node[hidden] {
-    display: none !important;
-}
-
 .uxt-cxaudit .uxt-cxaudit-node:hover {
     border-color: var(--uxt-color-navy) !important;
 }
