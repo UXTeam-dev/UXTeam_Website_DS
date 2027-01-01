@@ -40,7 +40,7 @@ Icons: `<!-- @icon name size="32" class="uxt-…" -->` inlines a Phosphor Light 
 | `faq.html` | FAQ, two columns | `.uxt-home` | `uxt-faq-col`, `uxt-faq-item` (use `elements/faq-item.html`) |
 | `capabilities.html` | Sticky tabs + stacked capability cards | `.uxt-wwd` only | `uxt-cap-tab`, `uxt-cap-card`. Needs `capabilities-script.html` once at the end of the page |
 | `why.html` | Why choose UXTeam, four icon columns | `.uxt-wwd` only | `uxt-why-item`, `uxt-why-icon` |
-| `cro-ways.html`, `cro-results.html`, `cro-leaks.html`, `cro-method.html`, `cro-winner.html`, `cro-get.html` | Conversion Optimization page: two ways to grow with a growth chart, client results, leaks with a CSS switch, five test steps, result ranges, test log | `.uxt-cro` only (PART AF) | `uxt-cro-*`. The hero drawing is `src/partials/graphics/cro-hero-funnel.html` |
+| `cro-ways.html`, `cro-results.html`, `cro-leaks.html`, `cro-method.html`, `cro-winner.html`, `cro-get.html` | Conversion Optimization page: two ways to grow with a growth chart, client results, leaks with a CSS switch, five test steps, a line chart of a four-week test, test log | `.uxt-cro` only (PART AF) | `uxt-cro-*`. The hero drawing is `src/partials/graphics/cro-hero-funnel.html` |
 
 A section that works only inside `.uxt-wwd` or `.uxt-about` is used on another page only after its styles move to a shared PART (CSS-GUIDE 5.4).
 

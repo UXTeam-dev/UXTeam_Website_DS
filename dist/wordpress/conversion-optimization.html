@@ -348,9 +348,12 @@
 
   <!-- ================= 6. HOW WE CALL A WINNER ================= -->
   <!--
-  SECTION: How we call a winner (Conversion Optimization). The sample result with
-  its margin of error, and four rules. Ranges are 95% intervals for 4.8K visitors
-  per version: 32.3% is 31.0 to 33.6, 43.3% is 41.9 to 44.7. Works inside .uxt-cro. No fields.
+  SECTION: How we call a winner (Conversion Optimization). The sample test over its
+  four weeks, and four rules. Lines are running totals at about 170 people a day per
+  version; shaded areas are their 95% ranges, so they narrow as people add up. They end
+  at the page's sample result: A 32.3% (31.0 to 33.6), B 43.3% (41.9 to 44.7), 4.8K people
+  each. Plot: 10 units per day, 10 per point, 55% at the top, 25% at the bottom.
+  Works inside .uxt-cro. No fields.
 -->
 <div class="uxt-full uxt-section">
   <div class="uxt-container">
@@ -362,12 +365,23 @@
     <div class="uxt-cro-winner-row">
       <figure class="uxt-cro-proof">
         <figcaption class="uxt-cro-proof-head"><span class="uxt-h3-sm">Who finished the form?</span><span class="uxt-cro-stamp uxt-cro-stamp-light">Sample</span></figcaption>
-        <div class="uxt-cro-proof-rows">
-          <div class="uxt-cro-proof-row"><p><b>A. Six fields</b><span>4.8K people</span></p><div class="uxt-cro-lane" aria-hidden="true"><i class="uxt-cro-range uxt-cro-range-a"></i></div><p class="uxt-cro-proof-num"><b>32%</b><span>31 to 34%</span></p></div>
-          <div class="uxt-cro-proof-row uxt-cro-proof-win"><p><b>B. Four fields</b><span>4.8K people</span></p><div class="uxt-cro-lane" aria-hidden="true"><i class="uxt-cro-range uxt-cro-range-b"></i></div><p class="uxt-cro-proof-num"><b>43%</b><span>42 to 45%</span></p></div>
-          <p class="uxt-cro-axis" aria-hidden="true"><span>25%</span><span>50%</span></p>
+        <div class="uxt-cro-trend" role="img" aria-label="Line chart of a four-week test, 4.8K people per version. In the first days, version A with six fields leads, but the ranges overlap, so it is too early to call. B, with four fields, then moves ahead. At the planned end B is at 43% and A is at 32%, and their ranges do not touch.">
+          <div class="uxt-cro-trend-ticks"><span>50%</span><span>40%</span><span>30%</span></div>
+          <div class="uxt-cro-trend-plot">
+            <span class="uxt-cro-trend-early">Too early to call</span>
+            <svg viewBox="0 0 280 300" preserveAspectRatio="none" fill="none" aria-hidden="true" focusable="false">
+              <path d="M10 86.6C13.3 96.4 16.7 108.7 20 116.1C26.7 130.9 33.3 144.5 40 153.3C50 166.5 60 175.3 70 182.2C80 189.2 90 191.9 100 194.8C113.3 198.6 126.7 199.6 140 202.4C153.3 205.2 166.7 210.4 180 211.7C190 212.6 200 208.8 210 209C220 209.2 230 212.4 240 213C253.3 213.8 266.7 213.1 280 213.1L280 240.9C266.7 241.6 253.3 243 240 243C230 243 220 240.5 210 241C200 241.6 190 246.2 180 246.3C166.7 246.4 153.3 242.5 140 241.6C126.7 240.8 113.3 242 100 241.2C90 240.7 80 240.2 70 237.8C60 235.3 50 230.3 40 226.7C33.3 224.3 26.7 218.4 20 219.9C16.7 220.7 13.3 228.9 10 233.4Z" fill="#5c6d85" fill-opacity="0.2"/>
+              <path d="M10 111.6C13.3 117.1 16.7 127.3 20 128.1C26.7 129.6 33.3 120.7 40 118.3C50 114.7 60 112.8 70 110.2C80 107.7 90 104 100 102.8C113.3 101.1 126.7 102.7 140 101.4C153.3 100 166.7 94.6 180 94.7C190 94.8 200 100.9 210 102C220 103 230 100.8 240 101C253.3 101.2 266.7 102.4 280 103.1L280 130.9C266.7 130.9 253.3 130.4 240 131C230 131.4 220 134.3 210 134C200 133.7 190 128.4 180 129.3C166.7 130.6 153.3 137.3 140 140.6C126.7 143.9 113.3 144.4 100 149.2C90 152.8 80 158.7 70 165.8C60 172.8 50 178.5 40 191.7C33.3 200.5 26.7 217.1 20 231.9C16.7 239.3 13.3 249.6 10 258.4Z" fill="#1678A1" fill-opacity="0.2"/>
+              <path d="M10 160C13.3 162.7 16.7 164.7 20 168C26.7 174.7 33.3 184.4 40 190C50 198.4 60 205.3 70 210C80 214.7 90 216.3 100 218C113.3 220.3 126.7 220.2 140 222C153.3 223.8 166.7 228.4 180 229C190 229.4 200 225.2 210 225C220 224.8 230 227.7 240 228C253.3 228.4 266.7 227.3 280 227" stroke="#5c6d85" stroke-width="3" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+              <path d="M10 185C13.3 183.3 16.7 183.3 20 180C26.7 173.3 33.3 160.6 40 155C50 146.6 60 142.8 70 138C80 133.2 90 128.4 100 126C113.3 122.8 126.7 123.3 140 121C153.3 118.7 166.7 112.6 180 112C190 111.6 200 117.3 210 118C220 118.7 230 116.1 240 116C253.3 115.8 266.7 116.7 280 117" stroke="#1678A1" stroke-width="3" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+            </svg>
+            <span class="uxt-cro-trend-stop">Planned end</span>
+            <i class="uxt-cro-trend-dot uxt-cro-trend-b"></i><i class="uxt-cro-trend-dot uxt-cro-trend-a"></i>
+          </div>
+          <div class="uxt-cro-trend-ends"><p class="uxt-cro-trend-b"><b>43%</b><span>B. Four fields</span></p><p class="uxt-cro-trend-a"><b>32%</b><span>A. Six fields</span></p></div>
+          <div class="uxt-cro-trend-weeks"><span>Week 1</span><span><em>Week </em>2</span><span><em>Week </em>3</span><span><em>Week </em>4</span></div>
         </div>
-        <p class="uxt-cro-proof-end"><b>B wins.</b> Each bar shows where the true rate most likely sits. They don't touch, so this is very unlikely to be&nbsp;luck.</p>
+        <p class="uxt-cro-proof-end"><b>A led at first. B won.</b> The shaded areas show where the true rate most likely sits. By the planned end they're far apart, so this is very unlikely to be&nbsp;luck.</p>
       </figure>
       <ul class="uxt-cro-rules">
         <li><h3 class="uxt-h3-sm">The rules come first</h3><p class="uxt-p uxt-p-xs">The number, the sample size, and the end date are set before the test&nbsp;starts.</p></li>

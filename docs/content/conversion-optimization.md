@@ -41,7 +41,7 @@ Previous capability page, for consistency: UX Audit (branch `claude/affectionate
 | 3 | What changed for our clients | Does it work? | High | New: two number-led result cards |
 | 4 | Four places B2B funnels leak | Do they know my problem? | High | New: switch between Today and What we'd test |
 | 5 | How one test runs | What happens? | Medium | Five steps on Deep Navy, one example carried through |
-| 6 | A good week isn't a result | Can I trust the numbers? | Medium | New: result ranges and four rules |
+| 6 | A good week isn't a result | Can I trust the numbers? | Medium | New: line chart of the four-week test and four rules |
 | 7 | A record of what works on your buyers | What do I get? | High | New: sample test log and three tiles |
 | 8 | Do you have enough traffic to test? | Is it right for us? | Medium | New: three starting points by traffic |
 | 9 | Why UXTeam | Why them? | Medium | Why grid and Warm Glow, as on the UX Audit page |
@@ -58,7 +58,7 @@ Previous capability page, for consistency: UX Audit (branch `claude/affectionate
 - Version A 32%, version B 43% finish. That is the card's +34% (32.3% to 43.3%).
 - Hero: at 43%, 9.6K starts give about 3.8K new users.
 - Section 2 adds a second gain: 10.5K starts (85% of visits, was 77%) give 3.1K new users at the old form rate, and 4.1K with 43% finishing. That is 1.3K more than today's 2.8K.
-- Ranges in section 6 are 95% intervals at 4.8K people per version: 31.0 to 33.6% and 41.9 to 44.7%.
+- Section 6 line chart: running totals at about 170 people a day per version, with 95% ranges. They end at 31.0 to 33.6% and 41.9 to 44.7% (4.8K people each). The day-by-day path, with A ahead in the first days, is an invented example.
 - The other rows of the test log are invented examples.
 
 ## 4. To confirm before going live

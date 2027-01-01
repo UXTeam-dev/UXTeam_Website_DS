@@ -5190,7 +5190,7 @@
     "partials/sections/cro-winner.html"
    ]
   },
-  "uxt-cro-proof-rows": {
+  "uxt-cro-trend": {
    "kind": "styled",
    "sources": [
     "PART AF (new)"
@@ -5199,12 +5199,12 @@
    "scopes": [
     ".uxt-cro"
    ],
-   "example": ".uxt-cro .uxt-cro-proof-rows",
+   "example": ".uxt-cro .uxt-cro-trend",
    "usedIn": [
     "partials/sections/cro-winner.html"
    ]
   },
-  "uxt-cro-proof-row": {
+  "uxt-cro-trend-ticks": {
    "kind": "styled",
    "sources": [
     "PART AF (new)"
@@ -5213,12 +5213,12 @@
    "scopes": [
     ".uxt-cro"
    ],
-   "example": ".uxt-cro .uxt-cro-proof-row",
+   "example": ".uxt-cro .uxt-cro-trend-ticks",
    "usedIn": [
     "partials/sections/cro-winner.html"
    ]
   },
-  "uxt-cro-proof-win": {
+  "uxt-cro-trend-ends": {
    "kind": "styled",
    "sources": [
     "PART AF (new)"
@@ -5227,12 +5227,12 @@
    "scopes": [
     ".uxt-cro"
    ],
-   "example": ".uxt-cro .uxt-cro-proof-win",
+   "example": ".uxt-cro .uxt-cro-trend-ends",
    "usedIn": [
     "partials/sections/cro-winner.html"
    ]
   },
-  "uxt-cro-proof-num": {
+  "uxt-cro-trend-plot": {
    "kind": "styled",
    "sources": [
     "PART AF (new)"
@@ -5241,12 +5241,12 @@
    "scopes": [
     ".uxt-cro"
    ],
-   "example": ".uxt-cro .uxt-cro-proof-num b",
+   "example": ".uxt-cro .uxt-cro-trend-plot",
    "usedIn": [
     "partials/sections/cro-winner.html"
    ]
   },
-  "uxt-cro-lane": {
+  "uxt-cro-trend-early": {
    "kind": "styled",
    "sources": [
     "PART AF (new)"
@@ -5255,12 +5255,12 @@
    "scopes": [
     ".uxt-cro"
    ],
-   "example": ".uxt-cro .uxt-cro-lane",
+   "example": ".uxt-cro .uxt-cro-trend-early",
    "usedIn": [
     "partials/sections/cro-winner.html"
    ]
   },
-  "uxt-cro-range": {
+  "uxt-cro-trend-stop": {
    "kind": "styled",
    "sources": [
     "PART AF (new)"
@@ -5269,12 +5269,12 @@
    "scopes": [
     ".uxt-cro"
    ],
-   "example": ".uxt-cro .uxt-cro-range",
+   "example": ".uxt-cro .uxt-cro-trend-stop",
    "usedIn": [
     "partials/sections/cro-winner.html"
    ]
   },
-  "uxt-cro-range-a": {
+  "uxt-cro-trend-dot": {
    "kind": "styled",
    "sources": [
     "PART AF (new)"
@@ -5283,12 +5283,12 @@
    "scopes": [
     ".uxt-cro"
    ],
-   "example": ".uxt-cro .uxt-cro-range-a",
+   "example": ".uxt-cro .uxt-cro-trend-dot",
    "usedIn": [
     "partials/sections/cro-winner.html"
    ]
   },
-  "uxt-cro-range-b": {
+  "uxt-cro-trend-a": {
    "kind": "styled",
    "sources": [
     "PART AF (new)"
@@ -5297,12 +5297,12 @@
    "scopes": [
     ".uxt-cro"
    ],
-   "example": ".uxt-cro .uxt-cro-range-b",
+   "example": ".uxt-cro .uxt-cro-trend-dot.uxt-cro-trend-a",
    "usedIn": [
     "partials/sections/cro-winner.html"
    ]
   },
-  "uxt-cro-axis": {
+  "uxt-cro-trend-b": {
    "kind": "styled",
    "sources": [
     "PART AF (new)"
@@ -5311,7 +5311,21 @@
    "scopes": [
     ".uxt-cro"
    ],
-   "example": ".uxt-cro .uxt-cro-axis",
+   "example": ".uxt-cro .uxt-cro-trend-ends .uxt-cro-trend-b b",
+   "usedIn": [
+    "partials/sections/cro-winner.html"
+   ]
+  },
+  "uxt-cro-trend-weeks": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-trend-weeks",
    "usedIn": [
     "partials/sections/cro-winner.html"
    ]

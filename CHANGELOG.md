@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.10 · 1 Jan 2027
+
+Conversion Optimization, How we call a winner: the two range bars are replaced by a line chart of the four-week test. A leads in the first days ("Too early to call"), B is clearly ahead at the planned end (43% against 32%). The four rules on the right now sit in equal rows with the same space above and below. Markup in `sections/cro-winner.html`, PART AF, section 6.
+
 ## 2.2.9 · 1 Jan 2027
 
 Conversion Optimization, band under the results cards: "Request Case Studies" and its NDA line are removed at the team's request. The band now reads "See more of our client work" and links to the Success Stories page. Markup in `sections/cro-results.html`.

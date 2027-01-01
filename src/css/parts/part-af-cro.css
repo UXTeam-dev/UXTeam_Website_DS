@@ -900,93 +900,136 @@
     gap: 16px;
 }
 
-.uxt-cro .uxt-cro-proof-rows {
+/* The test over four weeks. The plot runs from 55% at the top to 25% at the bottom,
+   so 1 point is 3.333% of its height. */
+.uxt-cro .uxt-cro-trend {
     display: grid;
-    gap: 16px;
-    margin: 28px 0;
-}
-
-.uxt-cro .uxt-cro-proof-row {
-    display: grid;
-    grid-template-columns: 120px minmax(0, 1fr) 80px;
-    gap: 20px;
-    align-items: center;
-    padding: 24px;
-    border-radius: 8px;
+    grid-template-columns: 36px minmax(0, 1fr) 96px;
+    grid-template-rows: 260px auto;
+    gap: 10px 12px;
+    margin: 24px 0;
+    padding: 24px 16px 18px 20px;
+    border-radius: 16px;
     background: #ffffff;
-    font-size: 15px;
-    line-height: 1.4;
-}
-
-.uxt-cro .uxt-cro-proof-win {
-    outline: 2px solid #1678a1;
-}
-
-.uxt-cro .uxt-cro-proof-row b,
-.uxt-cro .uxt-cro-proof-row span {
-    display: block;
-}
-
-.uxt-cro .uxt-cro-proof-row b {
-    font-weight: 700;
-}
-
-.uxt-cro .uxt-cro-proof-row span {
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 20px;
     color: #516076;
 }
 
-.uxt-cro .uxt-cro-proof-num b {
-    font-family: var(--uxt-font-aeonik);
-    font-weight: 500;
-    font-size: 30px;
-    line-height: 1.2;
-}
-
-.uxt-cro .uxt-cro-proof-num span {
-    font-size: 14px;
-    white-space: nowrap;
-}
-
-/* The lane runs from 25% to 50%, so 1 point is 4% of its width */
-.uxt-cro .uxt-cro-lane {
+.uxt-cro .uxt-cro-trend-ticks,
+.uxt-cro .uxt-cro-trend-ends,
+.uxt-cro .uxt-cro-trend-plot {
     position: relative;
-    height: 48px;
-    background: repeating-linear-gradient(90deg, #c1ccde 0 1px, transparent 1px 20%);
-    border-right: 1px solid #c1ccde;
 }
 
-.uxt-cro .uxt-cro-range {
+.uxt-cro .uxt-cro-trend-ticks span {
     position: absolute;
-    top: 16px;
-    width: 10.4%;
+    top: calc(16.667% - 10px);
+    left: 0;
+}
+
+.uxt-cro .uxt-cro-trend-ticks span:nth-child(2) {
+    top: calc(50% - 10px);
+}
+
+.uxt-cro .uxt-cro-trend-ticks span:nth-child(3) {
+    top: calc(83.333% - 10px);
+}
+
+.uxt-cro .uxt-cro-trend-plot {
+    border-right: 2px dashed #5c6d85;
+    border-bottom: 1px solid #c1ccde;
+    background: linear-gradient(#c1ccde, #c1ccde) 0 16.667% / 100% 1px no-repeat,
+        linear-gradient(#c1ccde, #c1ccde) 0 50% / 100% 1px no-repeat,
+        linear-gradient(#c1ccde, #c1ccde) 0 83.333% / 100% 1px no-repeat;
+}
+
+.uxt-cro .uxt-cro-trend-plot svg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+}
+
+/* Week 1, where the two ranges still overlap */
+.uxt-cro .uxt-cro-trend-early {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    width: 25%;
+    padding: 8px 4px;
+    border-radius: 12px 12px 0 0;
+    background: linear-gradient(rgba(254, 223, 186, 0.45), rgba(254, 223, 186, 0.45)) #ffffff;
+    font-weight: 600;
+    text-align: center;
+    text-wrap: balance;
+    color: var(--uxt-color-navy);
+}
+
+.uxt-cro .uxt-cro-trend-stop {
+    position: absolute;
+    top: 8px;
+    right: 10px;
+    font-weight: 600;
+    color: var(--uxt-color-navy);
+}
+
+.uxt-cro .uxt-cro-trend-dot {
+    position: absolute;
+    top: 39%;
+    right: -9px;
+    width: 16px;
     height: 16px;
-    border-radius: 4px;
-    background: #5c6d85;
-}
-
-.uxt-cro .uxt-cro-range-a {
-    left: 24%;
-}
-
-.uxt-cro .uxt-cro-range-b {
-    left: 67.6%;
-    width: 11.2%;
+    margin-top: -8px;
+    border: 3px solid #ffffff;
+    border-radius: 50%;
     background: #1678a1;
 }
 
-.uxt-cro .uxt-cro-axis {
-    display: flex;
-    justify-content: space-between;
-    margin: -4px 124px 0 164px !important;
-    font-size: 14px;
-    line-height: 1.4;
-    color: #516076;
+.uxt-cro .uxt-cro-trend-dot.uxt-cro-trend-a {
+    top: 75.667%;
+    background: #5c6d85;
 }
 
-.uxt-cro .uxt-cro-axis span {
-    width: 40px;
-    margin: 0 -20px;
+.uxt-cro .uxt-cro-trend-ends p {
+    position: absolute;
+    top: calc(39% - 20px);
+    left: 2px;
+}
+
+.uxt-cro .uxt-cro-trend-ends .uxt-cro-trend-a {
+    top: calc(75.667% - 20px);
+}
+
+.uxt-cro .uxt-cro-trend-ends b,
+.uxt-cro .uxt-cro-trend-ends span {
+    display: block;
+}
+
+.uxt-cro .uxt-cro-trend-ends b {
+    font-family: var(--uxt-font-aeonik);
+    font-weight: 500;
+    font-size: 30px;
+    line-height: 36px;
+    color: #5c6d85;
+}
+
+.uxt-cro .uxt-cro-trend-ends .uxt-cro-trend-b b {
+    color: #1678a1;
+}
+
+.uxt-cro .uxt-cro-trend-weeks {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-column: 2;
     text-align: center;
+    white-space: nowrap;
+}
+
+.uxt-cro .uxt-cro-trend-weeks em {
+    font-style: normal;
 }
 
 .uxt-cro .uxt-cro-proof-end {
@@ -996,24 +1039,19 @@
     text-wrap: pretty;
 }
 
+/* Four equal rows, each with its text centered, so the space above and below matches */
 .uxt-cro .uxt-cro-rules {
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
+    display: grid;
+    grid-auto-rows: 1fr;
+    border-bottom: 1px solid #c1ccde;
 }
 
 .uxt-cro .uxt-cro-rules li {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
     padding: 22px 0;
     border-top: 1px solid #c1ccde;
-}
-
-.uxt-cro .uxt-cro-rules li:first-child {
-    padding-top: 0;
-    border-top: 0;
-}
-
-.uxt-cro .uxt-cro-rules li:last-child {
-    padding-bottom: 0;
 }
 
 .uxt-cro .uxt-cro-rules .uxt-p {
@@ -1690,28 +1728,29 @@
         left: 24px;
     }
 
-    .uxt-cro .uxt-cro-proof-row {
-        grid-template-columns: 1fr auto;
-        gap: 12px;
-        padding: 20px 16px;
+    .uxt-cro .uxt-cro-trend {
+        grid-template-columns: 28px minmax(0, 1fr) 54px;
+        grid-template-rows: 280px auto;
+        gap: 8px 6px;
+        padding: 16px 10px 14px 12px;
+        font-size: 13px;
+        line-height: 18px;
     }
 
-    .uxt-cro .uxt-cro-lane {
-        grid-row: 2;
-        grid-column: 1 / -1;
-        height: 36px;
+    .uxt-cro .uxt-cro-trend-weeks {
+        justify-items: center;
     }
 
-    .uxt-cro .uxt-cro-range {
-        top: 10px;
+    .uxt-cro .uxt-cro-trend-weeks em {
+        display: none;
     }
 
-    .uxt-cro .uxt-cro-axis {
-        margin: -4px 26px 0 !important;
+    .uxt-cro .uxt-cro-trend-early {
+        padding: 8px 0;
     }
 
-    .uxt-cro .uxt-cro-proof-num {
-        text-align: right;
+    .uxt-cro .uxt-cro-trend-ends b {
+        font-size: 24px;
     }
 
     /* The log: one block per test */
