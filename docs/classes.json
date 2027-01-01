@@ -4226,7 +4226,7 @@
     "partials/graphics/cro-hero-funnel.html"
    ]
   },
-  "uxt-cro-sides": {
+  "uxt-cro-shape": {
    "kind": "styled",
    "sources": [
     "PART AF (new)"
@@ -4235,7 +4235,35 @@
    "scopes": [
     ".uxt-cro"
    ],
-   "example": ".uxt-cro .uxt-cro-sides",
+   "example": ".uxt-cro .uxt-cro-shape",
+   "usedIn": [
+    "partials/graphics/cro-hero-funnel.html"
+   ]
+  },
+  "uxt-cro-leak-run": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-leak-run",
+   "usedIn": [
+    "partials/graphics/cro-hero-funnel.html"
+   ]
+  },
+  "uxt-cro-leak-line": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-leak-line path",
    "usedIn": [
     "partials/graphics/cro-hero-funnel.html"
    ]

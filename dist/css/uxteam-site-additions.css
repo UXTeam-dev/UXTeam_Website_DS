@@ -1520,13 +1520,12 @@
     color: #c1ccde;
 }
 
-/* The funnel: 67px bars with 62.4px slopes between them (455px in all, the
-   height of the cards beside it). The SVG draws the slopes in the same
-   proportions (60 and 56 of 408 units), so they always meet the bars. */
+/* The funnel: 4 steps of 67px with 62.4px between them (455px in all, the height
+   of the cards beside it). The SVG is drawn on the same 455 units. */
 .uxt-cro .uxt-cro-flow {
     display: grid;
     grid-template-columns: minmax(0, 1fr) 420px;
-    gap: 84px;
+    gap: 110px;
     margin-top: 32px;
 }
 
@@ -1535,12 +1534,28 @@
     align-self: start;
 }
 
-.uxt-cro .uxt-cro-sides {
+.uxt-cro .uxt-cro-shape {
     position: absolute;
     top: 0;
     left: 130px;
     width: calc(100% - 130px);
     height: 100%;
+}
+
+/* The stream starts behind the funnel and ends at the card, 110px further */
+.uxt-cro .uxt-cro-leak-run {
+    position: absolute;
+    top: 0;
+    left: calc(130px + (100% - 130px) * 0.6);
+    width: calc((100% - 130px) * 0.4 + 110px);
+    height: 100%;
+}
+
+.uxt-cro .uxt-cro-leak-line path {
+    stroke: #fedfba;
+    stroke-opacity: 0.55;
+    stroke-width: 1;
+    vector-effect: non-scaling-stroke;
 }
 
 .uxt-cro .uxt-cro-stages {
@@ -1568,11 +1583,9 @@
     justify-content: center;
     height: 67px;
     margin: 0 auto;
-    border-radius: 6px;
-    background: #a5ecff;
     font-family: var(--uxt-font-aeonik);
     font-weight: 500;
-    font-size: 28px;
+    font-size: 32px;
     line-height: 1;
     letter-spacing: -0.02em;
     color: var(--uxt-color-navy);
@@ -1620,35 +1633,12 @@
     top: 78.4%;
 }
 
-/* The fix, joined to the leak by a red line */
+/* The fix, at the end of the red stream */
 .uxt-cro .uxt-cro-fix {
     position: relative;
     display: flex;
     flex-direction: column;
     gap: 12px;
-}
-
-.uxt-cro .uxt-cro-funnel::after {
-    content: "";
-    position: absolute;
-    top: 50%;
-    left: calc(130px + (100% - 130px) * 0.887);
-    right: -42px;
-    height: 2px;
-    background: #c62828;
-}
-
-.uxt-cro .uxt-cro-fix::before {
-    content: "";
-    position: absolute;
-    box-sizing: border-box;
-    top: 48px;
-    left: -42px;
-    width: 42px;
-    height: 181px;
-    border: 0 solid #c62828;
-    border-width: 2px 0 0 2px;
-    border-radius: 8px 0 0 0;
 }
 
 .uxt-cro .uxt-cro-note-label {
@@ -1665,6 +1655,10 @@
     line-height: 1.25;
     color: var(--uxt-color-navy);
     text-wrap: balance;
+}
+
+.uxt-cro .uxt-cro-note-title b {
+    font-weight: 500;
 }
 
 .uxt-cro .uxt-cro-note {
@@ -2659,6 +2653,10 @@
         grid-template-columns: minmax(0, 1fr) 360px;
     }
 
+    .uxt-cro .uxt-cro-stage-bar {
+        font-size: 24px;
+    }
+
     .uxt-cro .uxt-cro-winner-row {
         gap: 40px;
     }
@@ -2784,9 +2782,13 @@
         gap: 32px;
     }
 
-    .uxt-cro .uxt-cro-funnel::after,
-    .uxt-cro .uxt-cro-fix::before {
-        display: none;
+    /* No card beside it: the stream fades out at the panel's edge */
+    .uxt-cro .uxt-cro-flow {
+        overflow: hidden;
+    }
+
+    .uxt-cro .uxt-cro-leak-run {
+        mask-image: linear-gradient(90deg, #000000 25%, transparent 63%);
     }
 
     .uxt-cro .uxt-cro-gets {
@@ -2849,9 +2851,14 @@
         padding: 20px 16px;
     }
 
-    .uxt-cro .uxt-cro-sides {
+    .uxt-cro .uxt-cro-shape {
         left: 78px;
         width: calc(100% - 78px);
+    }
+
+    .uxt-cro .uxt-cro-leak-run {
+        left: calc(78px + (100% - 78px) * 0.6);
+        width: calc((100% - 78px) * 0.4 + 60px);
     }
 
     .uxt-cro .uxt-cro-stages {
@@ -2870,7 +2877,7 @@
 
     .uxt-cro .uxt-cro-stage-bar {
         height: 45px;
-        font-size: 18px;
+        font-size: 17px;
     }
 
     .uxt-cro .uxt-cro-drop {
