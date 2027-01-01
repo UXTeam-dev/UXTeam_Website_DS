@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.3.2 · 1 Jan 2027
+
+AI Design for B2B Products: removed the blue lines above the three titles in Where to start.
+
 ## 2.3.1 · 1 Jan 2027
 
 AI Design for B2B Products: the drawings are now live AI chats instead of still pictures. Prompts are typed, the AI works through its steps, sources tick off, answers stream in, and a person approves or undoes. The four levels play each time one is chosen.
