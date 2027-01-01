@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.3.9 · 1 Jan 2027
+
+AI Design for B2B Products: the three people chats are now three separate examples (a renewal offer, access to company files, a supply order) instead of one connected story.
+
 ## 2.3.8 · 1 Jan 2027
 
 AI Design for B2B Products: simpler sample names in the drawings. The customer is John in every chat (was Ana at Halden Foods), and the sales rep is Emma (was Maya).
