@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.8 · 1 Jan 2027
+
+Conversion Optimization, Measured results cards: "How it was measured" now sits under the text, and the statistics band closes the card at the bottom. Order and spacing only. Markup in `sections/cro-results.html`, PART AF.
+
 ## 2.2.7 · 1 Jan 2027
 
 Conversion Optimization hero: the slope from Start sign-up to Finish sign-up is now a red gradient, so the big drop-off shows at a glance. Markup in `graphics/cro-hero-funnel.html`.
