@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.7.3 · 1 Jan 2027
+
+UX Strategy Workshop: How we run your workshop (the three steps) is removed. In the session now follows What we need from you.
+
 ## 2.7.2 · 1 Jan 2027
 
 UX Strategy Workshop: What we need from you now comes before How we run your workshop. No design changes.

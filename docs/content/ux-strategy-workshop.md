@@ -34,9 +34,9 @@ Previous capability page, for consistency: `src/pages/ux-audit.html` (branch `cl
 
 ## 2. Outline
 
-**Page order, set in review on 1 Jan 2027** (section numbers below are the original ones; designs did not change):
+**Page order, set in review on 1 Jan 2027** (section numbers below are the original ones; designs did not change; How it works was removed from the page):
 
-1. Hero. 2. Trusted by brands (logo strip). 3. The problem. 4. What we need from you. 5. How we run your workshop, followed by In the session (the three decisions). 6. What you get, followed by After the workshop (the next steps). 7. Workshop, audit or straight to design. 8. What clients say. 9. Why UXTeam. 10. FAQs. 11. Final CTA (Let's talk, in the global footer).
+1. Hero. 2. Trusted by brands (logo strip). 3. The problem. 4. What we need from you. 5. In the session (the three decisions). 6. What you get, followed by After the workshop (the next steps). 7. Workshop, audit or straight to design. 8. What clients say. 9. Why UXTeam. 10. FAQs. 11. Final CTA (Let's talk, in the global footer).
 
 | # | Section | Question it answers | Weight (score) | Design source |
 |---|---|---|---|---|
@@ -97,7 +97,7 @@ Each layout comes from what the section says.
 | **Choices come down to opinion.** Nobody has checked what users do, so it's hard to say which idea is right. | **Choices come from facts.** We review your product, users, and data before the session. |
 | **Finished work gets redone.** Feedback arrives after the design is done, so the work starts again. | **Fewer surprises later.** The big questions are settled before design starts. |
 
-### Section 3. How it works
+### Section 3. How it works (removed from the page, 1 Jan 2027)
 
 - **Eyebrow:** How it works
 - **Heading:** How we run your workshop

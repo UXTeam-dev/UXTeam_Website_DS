@@ -121,7 +121,7 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 | `uxt-outcomes` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/outcomes.html |
 | `uxt-p` | anywhere | global/site-footer-new.html, pages/careers.html, pages/homepage.html +22 |
 | `uxt-play` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/stories.html |
-| `uxt-process` | inside `.uxt-home` | pages/homepage.html, pages/ux-strategy-workshop.html, pages/what-we-do.html +1 |
+| `uxt-process` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/process.html |
 | `uxt-service-card` | inside `.uxt-home` | pages/homepage.html, partials/sections/services.html |
 | `uxt-service-featured` | inside `.uxt-home` | not used yet |
 | `uxt-service-groups` | inside `.uxt-home` | pages/homepage.html, partials/sections/services.html |
@@ -133,9 +133,9 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 | `uxt-stat-num` | anywhere | pages/homepage.html, partials/sections/approach-stats.html |
 | `uxt-stat-text` | inside `.uxt-home` | pages/homepage.html, partials/sections/approach-stats.html |
 | `uxt-stats` | inside `.uxt-home` | pages/homepage.html, partials/sections/approach-stats.html |
-| `uxt-step` | inside `.uxt-home` | pages/careers.html, pages/homepage.html, pages/ux-strategy-workshop.html +2 |
-| `uxt-step-icon` | inside `.uxt-home` | pages/careers.html, pages/homepage.html, pages/ux-strategy-workshop.html +2 |
-| `uxt-steps` | inside `.uxt-home` | pages/careers.html, pages/homepage.html, pages/ux-strategy-workshop.html +2 |
+| `uxt-step` | inside `.uxt-home` | pages/careers.html, pages/homepage.html, pages/what-we-do.html +1 |
+| `uxt-step-icon` | inside `.uxt-home` | pages/careers.html, pages/homepage.html, pages/what-we-do.html +1 |
+| `uxt-steps` | inside `.uxt-home` | pages/careers.html, pages/homepage.html, pages/what-we-do.html +1 |
 | `uxt-story-body` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/stories.html |
 | `uxt-story-card` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/stories.html |
 | `uxt-story-card-logo` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/stories.html |
@@ -497,9 +497,9 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 | `uxt-heading` | anywhere | global/footer-global.html, global/site-footer-new.html, pages/homepage.html +15 |
 | `uxt-label` | anywhere | global/footer-global.html, global/site-footer-new.html, pages/careers.html |
 | `uxt-p` | anywhere | global/site-footer-new.html, pages/careers.html, pages/homepage.html +22 |
-| `uxt-step` | inside `.uxt-home` | pages/careers.html, pages/homepage.html, pages/ux-strategy-workshop.html +2 |
-| `uxt-step-icon` | inside `.uxt-home` | pages/careers.html, pages/homepage.html, pages/ux-strategy-workshop.html +2 |
-| `uxt-steps` | inside `.uxt-home` | pages/careers.html, pages/homepage.html, pages/ux-strategy-workshop.html +2 |
+| `uxt-step` | inside `.uxt-home` | pages/careers.html, pages/homepage.html, pages/what-we-do.html +1 |
+| `uxt-step-icon` | inside `.uxt-home` | pages/careers.html, pages/homepage.html, pages/what-we-do.html +1 |
+| `uxt-steps` | inside `.uxt-home` | pages/careers.html, pages/homepage.html, pages/what-we-do.html +1 |
 | `uxt-white` | anywhere | global/footer-global.html, global/site-footer-new.html, pages/careers.html +11 |
 
 ## PART X (new): NEW SITE HEADER AND FOOTER  (Figma "Industry - B2B SaaS": (src/css/parts/part-x-site.css)
@@ -568,8 +568,6 @@ A page may use only the classes listed here (plus `is-*` and `has-*` state class
 | `uxt-logos` | inside `.uxt-home` | pages/homepage.html, pages/what-we-do.html, partials/sections/hero.html +1 |
 | `uxt-p` | anywhere | global/site-footer-new.html, pages/careers.html, pages/homepage.html +22 |
 | `uxt-p-sm` | anywhere | global/site-footer-new.html, pages/careers.html, pages/homepage.html +13 |
-| `uxt-step-icon` | inside `.uxt-home` | pages/careers.html, pages/homepage.html, pages/ux-strategy-workshop.html +2 |
-| `uxt-steps` | inside `.uxt-home` | pages/careers.html, pages/homepage.html, pages/ux-strategy-workshop.html +2 |
 | `uxt-white` | anywhere | global/footer-global.html, global/site-footer-new.html, pages/careers.html +11 |
 | `uxt-workshop` | anywhere | pages/ux-strategy-workshop.html |
 | `uxt-workshop-answers` | inside `.uxt-workshop` | partials/sections/workshop-answers.html |

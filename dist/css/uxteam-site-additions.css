@@ -746,10 +746,9 @@
    HTML: src/pages/ux-strategy-workshop.html, wrapped in
          <div class="uxt-home uxt-workshop">
    Scope: .uxt-workshop
-   Reuses the homepage hero, logo strip, steps and FAQ (Part C). New here:
+   Reuses the homepage hero, logo strip and FAQ (Part C). New here:
      1. The drawing of how we run it, under the hero text, and a hero gradient sized to it
      2. The problem: three pairs, what goes wrong and what changes
-     3. How we run it (homepage steps)
      4. Three decisions on the page's Deep Navy band
      5. What we need from you: heading left, sheet of four items right
      6. What you leave with: one large tile, four small
@@ -1090,12 +1089,6 @@
 }
 .uxt-workshop .uxt-workshop-answers {
     padding-top: 80px;
-}
-
-/* ---------- 3. How it works (homepage steps, three across) ---------- */
-.uxt-workshop .uxt-steps {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 48px;
 }
 
 /* ---------- 4. In the session (Deep Navy band) ---------- */
@@ -1842,10 +1835,6 @@
         row-gap: 16px;
     }
 
-    .uxt-workshop .uxt-steps {
-        gap: 24px;
-    }
-
     .uxt-workshop .uxt-workshop-from {
         padding: 24px 44px 24px 24px;
     }
@@ -1975,16 +1964,6 @@
 
     .uxt-workshop .uxt-workshop-session {
         padding: 80px 0;
-    }
-
-    .uxt-workshop .uxt-steps {
-        grid-template-columns: 1fr;
-        gap: 0;
-    }
-
-    .uxt-workshop .uxt-step-icon svg {
-        width: 32px;
-        height: 32px;
     }
 
     /* Each pair becomes one card: the problem on top, the change below */
