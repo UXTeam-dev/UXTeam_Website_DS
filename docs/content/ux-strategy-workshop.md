@@ -36,7 +36,7 @@ Previous capability page, for consistency: `src/pages/ux-audit.html` (branch `cl
 
 **Page order, set in review on 1 Jan 2027** (section numbers below are the original ones; designs did not change):
 
-1. Hero. 2. Trusted by brands (logo strip). 3. The problem. 4. How we run your workshop, followed by In the session (the three decisions). 5. What you get, followed by After the workshop (the next steps). 6. What we need from you. 7. Workshop, audit or straight to design. 8. What clients say. 9. Why UXTeam. 10. FAQs. 11. Final CTA (Let's talk, in the global footer).
+1. Hero. 2. Trusted by brands (logo strip). 3. The problem. 4. What we need from you. 5. How we run your workshop, followed by In the session (the three decisions). 6. What you get, followed by After the workshop (the next steps). 7. Workshop, audit or straight to design. 8. What clients say. 9. Why UXTeam. 10. FAQs. 11. Final CTA (Let's talk, in the global footer).
 
 | # | Section | Question it answers | Weight (score) | Design source |
 |---|---|---|---|---|

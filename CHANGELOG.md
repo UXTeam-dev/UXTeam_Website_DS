@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.7.2 · 1 Jan 2027
+
+UX Strategy Workshop: What we need from you now comes before How we run your workshop. No design changes.
+
 ## 2.7.1 · 1 Jan 2027
 
 UX Strategy Workshop: every section has the design it had in 2.6.4 again. Only the order changed.
