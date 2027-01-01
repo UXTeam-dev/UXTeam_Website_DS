@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.6 · 1 Jan 2027
+
+Conversion Optimization hero, after the team's Payments dashboard reference: the funnel is now a bar chart with a scale, names and numbers on top, striped bars with pale slopes between them, and one solid bar for the step that leaks, with a note at the pointer (6.5K leave here, conversion 32%, drop-off 68%). A prompt-style bar under it holds the test and its result. Replaces the band funnel and the two form drawings. PART AF, section 1; markup in `graphics/cro-hero-funnel.html`.
+
 ## 2.2.5 · 1 Jan 2027
 
 Conversion Optimization hero, after two dashboard references from the team: the drawing is now a light product card. Four flat bands run edge to edge and get deeper in color at each step, with thin guide lines, white pills for the share who go on (77%, 32%, 90%), and names and numbers below. The people who leave the form are a striped red area with a note joined to it. The test sits in a soft grey panel under the funnel. The dark panel, red stream and gradient leak card are gone. PART AF, section 1; markup in `graphics/cro-hero-funnel.html`.

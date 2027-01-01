@@ -26,56 +26,48 @@
   </span>
 </a>
       </div>
-      <div class="uxt-cro-scene" role="group" aria-label="Sample funnel. 12.4K visits, 9.6K start sign-up, 3.1K finish it, 2.8K become new users. The biggest leak is the sign-up form. A test with four fields in place of six lifts the share who finish from 32% to 43%, and new users from 2.8K to 3.8K.">
+      <div class="uxt-cro-scene" role="group" aria-label="Sample funnel. 12.4K visits, 9.6K start sign-up, 3.1K finish it, 2.8K become new users. The biggest leak is the sign-up form, where 6.5K people leave. Asking for four things in place of six lifts the share who finish from 32% to 43%, and new users from 2.8K to 3.8K.">
   <div class="uxt-cro-scene-bar">
-    <div>
-      <p class="uxt-cro-scene-title">Sign-up funnel</p>
-      <p class="uxt-cro-scene-date">How many people go on to the next step</p>
-    </div>
+    <p class="uxt-cro-scene-title">Sign-up funnel</p>
     <span class="uxt-cro-stamp uxt-cro-stamp-light">Sample</span>
   </div>
-  <div class="uxt-cro-funnel">
-    <svg class="uxt-cro-shape" viewBox="0 0 1200 260" preserveAspectRatio="none" fill="none" aria-hidden="true" focusable="false">
-      <defs><pattern id="uxt-cro-lost" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V9" stroke="#C62828" stroke-width="3"/></pattern></defs>
-      <path d="M390 29.4C495 29.4 495 97.5 600 97.5V47.4Q600 29.4 582 29.4ZM390 230.6C495 230.6 495 162.5 600 162.5V212.6Q600 230.6 582 230.6Z" fill="#C62828" fill-opacity="0.08"/>
-      <path d="M390 29.4C495 29.4 495 97.5 600 97.5V47.4Q600 29.4 582 29.4ZM390 230.6C495 230.6 495 162.5 600 162.5V212.6Q600 230.6 582 230.6Z" fill="url(#uxt-cro-lost)" fill-opacity="0.55"/>
-      <path d="M0 0H90C195 0 195 29.4 300 29.4V230.6C195 230.6 195 260 90 260H0Z" fill="#E4F0FF"/>
-      <path d="M300 29.4H390C495 29.4 495 97.5 600 97.5V162.5C495 162.5 495 230.6 390 230.6H300Z" fill="#A5ECFF"/>
-      <path d="M600 97.5H690C795 97.5 795 100.6 900 100.6V159.4C795 159.4 795 162.5 690 162.5H600Z" fill="#1678A1"/>
-      <path d="M900 100.6H990C1095 100.6 1095 100.6 1200 100.6V159.4C1095 159.4 1095 159.4 990 159.4H900Z" fill="#0A1B33"/>
-    </svg>
-    <span class="uxt-cro-pass uxt-cro-pass-one">77% <i aria-hidden="true">&rarr;</i></span>
-    <span class="uxt-cro-pass uxt-cro-pass-two">32% <i aria-hidden="true">&rarr;</i></span>
-    <span class="uxt-cro-pass uxt-cro-pass-three">90% <i aria-hidden="true">&rarr;</i></span>
-    <ol class="uxt-cro-stages">
-      <li class="uxt-cro-stage"><span class="uxt-cro-stage-name">Visit</span><b class="uxt-cro-stage-num">12.4K</b></li>
-      <li class="uxt-cro-stage"><span class="uxt-cro-stage-name">Start <span>sign-up</span></span><b class="uxt-cro-stage-num">9.6K</b></li>
-      <li class="uxt-cro-stage"><span class="uxt-cro-stage-name">Finish <span>sign-up</span></span><b class="uxt-cro-stage-num">3.1K</b></li>
-      <li class="uxt-cro-stage"><span class="uxt-cro-stage-name">New users</span><b class="uxt-cro-stage-num">2.8K</b></li>
-    </ol>
-    <div class="uxt-cro-tip">
-      <p class="uxt-accent uxt-cro-note-label">The biggest leak</p>
-      <p class="uxt-cro-tip-text"><b>6.5K</b> people start the form and never&nbsp;finish</p>
+  <div class="uxt-cro-chart">
+    <div class="uxt-cro-axis-y" aria-hidden="true"><span>12K</span><span>9K</span><span>6K</span><span>3K</span></div>
+    <div class="uxt-cro-plot">
+      <ol class="uxt-cro-stages">
+        <li class="uxt-cro-stage"><span class="uxt-cro-stage-name">Visit</span><b class="uxt-cro-stage-num">12.4K</b></li>
+        <li class="uxt-cro-stage"><span class="uxt-cro-stage-name">Start <span>sign-up</span></span><b class="uxt-cro-stage-num">9.6K</b></li>
+        <li class="uxt-cro-stage uxt-cro-stage-on"><span class="uxt-cro-stage-name">Finish <span>sign-up</span></span><b class="uxt-cro-stage-num">3.1K</b></li>
+        <li class="uxt-cro-stage"><span class="uxt-cro-stage-name">New users</span><b class="uxt-cro-stage-num">2.8K</b></li>
+      </ol>
+      <svg class="uxt-cro-bars" viewBox="0 0 1120 280" preserveAspectRatio="none" fill="none" aria-hidden="true" focusable="false">
+        <defs>
+          <linearGradient id="uxt-cro-bar-fill" x1="0" y1="28" x2="0" y2="280" gradientUnits="userSpaceOnUse"><stop stop-color="#1678A1"/><stop offset="1" stop-color="#A5ECFF"/></linearGradient>
+          <linearGradient id="uxt-cro-bar-on" x1="560" y1="0" x2="748" y2="0" gradientUnits="userSpaceOnUse"><stop stop-color="#0A1B33"/><stop offset="1" stop-color="#1678A1"/></linearGradient>
+          <linearGradient id="uxt-cro-slope-fill" x1="0" y1="28" x2="0" y2="280" gradientUnits="userSpaceOnUse"><stop stop-color="#A5ECFF" stop-opacity="0.55"/><stop offset="1" stop-color="#E4F0FF" stop-opacity="0.5"/></linearGradient>
+          <pattern id="uxt-cro-hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V8" stroke="#fff" stroke-width="2.4"/></pattern>
+        </defs>
+        <path d="M176 280V28.4H188C234 28.4 234 81.6 280 81.6H292V280ZM456 280V81.6H468C514 81.6 514 205.1 560 205.1H572V280ZM736 280V205.1H748C794 205.1 794 210.8 840 210.8H852V280ZM1016 280V210.8H1028C1074 210.8 1074 210.8 1120 210.8H1120V280Z" fill="url(#uxt-cro-slope-fill)"/>
+        <path d="M0 280V40.4Q0 28.4 12 28.4H176Q188 28.4 188 40.4V280ZM280 280V93.6Q280 81.6 292 81.6H456Q468 81.6 468 93.6V280ZM840 280V222.8Q840 210.8 852 210.8H1016Q1028 210.8 1028 222.8V280Z" fill="url(#uxt-cro-bar-fill)"/>
+        <path d="M0 280V40.4Q0 28.4 12 28.4H176Q188 28.4 188 40.4V280ZM280 280V93.6Q280 81.6 292 81.6H456Q468 81.6 468 93.6V280ZM840 280V222.8Q840 210.8 852 210.8H1016Q1028 210.8 1028 222.8V280Z" fill="url(#uxt-cro-hatch)" fill-opacity="0.5"/>
+        <path d="M560 280V217.1Q560 205.1 572 205.1H736Q748 205.1 748 217.1V280Z" fill="url(#uxt-cro-bar-on)"/>
+        <g fill="#1678A1"><rect x="80" y="16.4" width="28" height="4" rx="2"/><rect x="360" y="69.6" width="28" height="4" rx="2"/><rect x="640" y="193.1" width="28" height="4" rx="2"/><rect x="920" y="198.8" width="28" height="4" rx="2"/></g>
+      </svg>
+      <div class="uxt-cro-tip">
+        <svg class="uxt-cro-cursor" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 3l16 7.5-6.8 2.3L10.5 20Z" fill="#0A1B33" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/></svg>
+        <span><b>6.5K</b> leave here</span><span>Conversion: <b>32%</b></span><span>Drop-off: <b class="uxt-cro-tip-loss">68%</b></span>
+      </div>
     </div>
   </div>
-  <div class="uxt-cro-try">
-    <div class="uxt-cro-try-text">
-      <p class="uxt-accent uxt-cro-note-label">The test</p>
-      <p class="uxt-cro-note-title">Ask for four things, not&nbsp;six</p>
-      <p class="uxt-cro-try-gain">New users, same traffic <b>2.8K &rarr; 3.8K</b></p>
+  <div class="uxt-cro-ask">
+    <p class="uxt-cro-ask-head"><svg width="20" height="20" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M196.89,130.94,144.4,111.6,125.06,59.11a13.92,13.92,0,0,0-26.12,0L79.6,111.6,27.11,130.94a13.92,13.92,0,0,0,0,26.12L79.6,176.4l19.34,52.49a13.92,13.92,0,0,0,26.12,0L144.4,176.4l52.49-19.34a13.92,13.92,0,0,0,0-26.12Zm-4.15,14.86-55.08,20.3a6,6,0,0,0-3.56,3.56l-20.3,55.08a1.92,1.92,0,0,1-3.6,0L89.9,169.66a6,6,0,0,0-3.56-3.56L31.26,145.8a1.92,1.92,0,0,1,0-3.6l55.08-20.3a6,6,0,0,0,3.56-3.56l20.3-55.08a1.92,1.92,0,0,1,3.6,0l20.3,55.08a6,6,0,0,0,3.56,3.56l55.08,20.3a1.92,1.92,0,0,1,0,3.6ZM146,40a6,6,0,0,1,6-6h18V16a6,6,0,0,1,12,0V34h18a6,6,0,0,1,0,12H182V64a6,6,0,0,1-12,0V46H152A6,6,0,0,1,146,40ZM246,88a6,6,0,0,1-6,6H230v10a6,6,0,0,1-12,0V94H208a6,6,0,0,1,0-12h10V72a6,6,0,0,1,12,0V82h10A6,6,0,0,1,246,88Z"/></svg> What should we test first?</p>
+    <div class="uxt-cro-ask-row">
+      <p class="uxt-cro-ask-text">Ask for four things, not six, on the <span class="uxt-cro-ask-tag">/sign-up&nbsp;form</span></p>
+      <dl class="uxt-cro-ask-result">
+        <div><dt>Finish the form</dt><dd>32% &rarr; <b>43%</b></dd></div>
+        <div><dt>New users</dt><dd>2.8K &rarr; <b>3.8K</b></dd></div>
+      </dl>
     </div>
-      <div class="uxt-cro-try-row">
-        <div class="uxt-cro-try-side">
-          <p class="uxt-cro-try-name">A. Today</p>
-          <div class="uxt-cro-mini" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
-          <p class="uxt-cro-try-rate"><b>32%</b> finish</p>
-        </div>
-        <div class="uxt-cro-try-side uxt-cro-try-win">
-          <p class="uxt-cro-try-name">B. New version</p>
-          <div class="uxt-cro-mini" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
-          <p class="uxt-cro-try-rate"><b>43%</b> finish</p>
-        </div>
-      </div>
   </div>
 </div>
     </div>

@@ -181,9 +181,10 @@
 
 .uxt-cro .uxt-cro-scene-bar {
     display: flex;
-    align-items: flex-start;
+    align-items: center;
+    justify-content: space-between;
     gap: 16px;
-    padding: 28px 32px 24px;
+    padding: 24px 32px 16px;
 }
 
 .uxt-cro .uxt-cro-scene-title {
@@ -193,55 +194,71 @@
     line-height: 1.3;
 }
 
-.uxt-cro .uxt-cro-scene-date {
-    font-size: 16px;
-    line-height: 1.5;
-    color: #516076;
-}
-
 .uxt-cro .uxt-cro-scene .uxt-cro-stamp {
     border-radius: 999px;
 }
 
-/* The funnel: 260px tall, edge to edge, with names and numbers under it. The
-   thin lines are the left borders of the four steps and run the full height. */
-.uxt-cro .uxt-cro-funnel {
-    position: relative;
+/* The chart: names and numbers 96px, then bars 280px. The bars run 16px past the
+   base line, and the bar below covers that part. */
+.uxt-cro .uxt-cro-chart {
+    display: grid;
+    grid-template-columns: 52px minmax(0, 1fr);
+    padding: 0 0 0 32px;
 }
 
-.uxt-cro .uxt-cro-shape {
-    display: block;
-    width: 100%;
-    height: 260px;
+.uxt-cro .uxt-cro-axis-y {
+    position: relative;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 20px;
+    color: #5c6d85;
+}
+
+.uxt-cro .uxt-cro-axis-y span {
+    position: absolute;
+    left: 0;
+    top: 122px;
+}
+
+.uxt-cro .uxt-cro-axis-y span:nth-child(2) {
+    top: 179px;
+}
+
+.uxt-cro .uxt-cro-axis-y span:nth-child(3) {
+    top: 236px;
+}
+
+.uxt-cro .uxt-cro-axis-y span:nth-child(4) {
+    top: 293px;
+}
+
+.uxt-cro .uxt-cro-plot {
+    position: relative;
+    height: 376px;
 }
 
 .uxt-cro .uxt-cro-stages {
     display: grid;
     grid-template-columns: repeat(4, minmax(0, 1fr));
+    height: 100%;
 }
 
 .uxt-cro .uxt-cro-stage {
-    position: relative;
     display: flex;
     flex-direction: column;
-    padding: 20px 16px 4px 32px;
+    padding: 14px 8px 0 20px;
+    border-left: 1px solid rgba(92, 109, 133, 0.2);
 }
 
-.uxt-cro .uxt-cro-stage + .uxt-cro-stage::before {
-    content: "";
-    position: absolute;
-    top: -260px;
-    bottom: 0;
-    left: 0;
-    width: 1px;
-    background: rgba(92, 109, 133, 0.28);
+.uxt-cro .uxt-cro-stage-on {
+    background: linear-gradient(180deg, rgba(165, 236, 255, 0) 0%, rgba(165, 236, 255, 0.5) 100%);
 }
 
 .uxt-cro .uxt-cro-stage-name {
     font-weight: 500;
     font-size: 16px;
     line-height: 1.4;
-    color: #516076;
+    color: #5c6d85;
 }
 
 .uxt-cro .uxt-cro-stage-name span {
@@ -252,187 +269,139 @@
     font-family: var(--uxt-font-aeonik);
     font-weight: 500;
     font-size: 32px;
-    line-height: 1.2;
+    line-height: 1.25;
     letter-spacing: -0.02em;
-}
-
-.uxt-cro .uxt-cro-pass {
-    position: absolute;
-    top: 130px;
-    z-index: 1;
-    padding: 5px 14px;
-    border-radius: 999px;
-    background: #ffffff;
-    box-shadow: 0 2px 10px rgba(10, 27, 51, 0.18);
-    font-weight: 600;
-    font-size: 15px;
-    line-height: 1.4;
-    white-space: nowrap;
-    transform: translate(-50%, -50%);
-}
-
-.uxt-cro .uxt-cro-pass i {
-    font-style: normal;
     color: #5c6d85;
 }
 
-.uxt-cro .uxt-cro-pass-one {
-    left: 25%;
+.uxt-cro .uxt-cro-stage-on .uxt-cro-stage-name,
+.uxt-cro .uxt-cro-stage-on .uxt-cro-stage-num {
+    color: var(--uxt-color-navy);
 }
 
-.uxt-cro .uxt-cro-pass-two {
-    left: 50%;
-    color: #c62828;
+.uxt-cro .uxt-cro-stage-on .uxt-cro-stage-name {
+    font-weight: 700;
 }
 
-.uxt-cro .uxt-cro-pass-three {
-    left: 75%;
+.uxt-cro .uxt-cro-bars {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 280px;
+    mask-image: linear-gradient(180deg, #000000 calc(100% - 22px), transparent 100%);
 }
 
-/* The note on the leak, joined to the striped part by a dot and a line */
+/* The note on the leak, at the pointer */
 .uxt-cro .uxt-cro-tip {
     position: absolute;
-    top: 6px;
-    left: calc(50% + 32px);
-    padding: 12px 20px 14px;
-    border-radius: 16px;
-    background: #ffffff;
-    box-shadow: 0 4px 24px rgba(10, 27, 51, 0.16);
-}
-
-.uxt-cro .uxt-cro-tip::before {
-    content: "";
-    position: absolute;
-    top: 50%;
-    right: 100%;
-    width: 56px;
-    height: 2px;
-    background: #c62828;
-}
-
-.uxt-cro .uxt-cro-tip::after {
-    content: "";
-    position: absolute;
-    top: calc(50% - 5px);
-    right: calc(100% + 50px);
-    width: 12px;
-    height: 12px;
-    border: 2px solid #ffffff;
-    border-radius: 50%;
-    background: #c62828;
-    box-sizing: border-box;
-}
-
-.uxt-cro .uxt-cro-tip-text {
-    font-weight: 500;
-    font-size: 17px;
-    line-height: 1.4;
-}
-
-.uxt-cro .uxt-cro-tip-text b {
-    font-weight: 700;
-    color: #c62828;
-}
-
-.uxt-cro .uxt-cro-note-label {
-    font-size: 15px !important;
-    color: #5c6d85 !important;
-    opacity: 1;
-}
-
-.uxt-cro .uxt-cro-note-title {
-    margin-top: 4px !important;
-    font-family: var(--uxt-font-aeonik);
-    font-weight: 500;
-    font-size: 20px;
-    line-height: 1.25;
-    color: var(--uxt-color-navy);
-    text-wrap: balance;
-}
-
-.uxt-cro .uxt-cro-try {
-    display: grid;
-    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
-    gap: 32px;
-    margin: 28px 24px 24px;
-    padding: 24px;
-    border-radius: 20px;
-    background: #f2f3f8;
-}
-
-.uxt-cro .uxt-cro-try-text {
+    bottom: 104px;
+    left: calc(50% + 72px);
     display: flex;
-    flex-direction: column;
-}
-
-.uxt-cro .uxt-cro-try-row {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 12px;
-}
-
-.uxt-cro .uxt-cro-try-side {
-    display: flex;
-    flex-direction: column;
-    padding: 12px 14px;
-    border: 1px solid #c1ccde;
-    background: #ffffff;
-    border-radius: 14px;
-}
-
-.uxt-cro .uxt-cro-try-win {
-    border-color: #1678a1;
-    background: #edfdff;
-}
-
-.uxt-cro .uxt-cro-try-name {
-    font-weight: 600;
-    font-size: 14px;
-    line-height: 1.4;
-}
-
-.uxt-cro .uxt-cro-mini {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    align-content: start;
-    gap: 6px;
-    height: 72px;
-    margin: 12px 0;
-}
-
-.uxt-cro .uxt-cro-mini i {
-    height: 20px;
-    border: 1px solid #acb5c2;
+    padding: 9px 6px;
     border-radius: 999px;
     background: #ffffff;
-}
-
-.uxt-cro .uxt-cro-try-rate {
-    font-size: 14px;
-    line-height: 1.3;
-    color: #516076;
-}
-
-.uxt-cro .uxt-cro-try-rate b {
-    font-family: var(--uxt-font-aeonik);
-    font-weight: 500;
-    font-size: 26px;
-    color: var(--uxt-color-navy);
-}
-
-.uxt-cro .uxt-cro-try-gain {
-    margin-top: auto !important;
-    padding-top: 16px !important;
+    box-shadow: 0 6px 24px rgba(10, 27, 51, 0.18);
     font-weight: 500;
     font-size: 15px;
     line-height: 1.4;
+    color: #516076;
+    white-space: nowrap;
 }
 
-.uxt-cro .uxt-cro-try-gain b {
-    font-family: var(--uxt-font-aeonik);
+.uxt-cro .uxt-cro-tip span {
+    padding: 0 12px;
+}
+
+.uxt-cro .uxt-cro-tip span + span {
+    border-left: 1px solid #c1ccde;
+}
+
+.uxt-cro .uxt-cro-tip b {
+    font-weight: 700;
+    color: var(--uxt-color-navy);
+}
+
+.uxt-cro .uxt-cro-tip .uxt-cro-tip-loss {
+    color: #c62828;
+}
+
+.uxt-cro .uxt-cro-cursor {
+    position: absolute;
+    top: 30px;
+    left: -24px;
+    width: 30px;
+    height: 30px;
+}
+
+/* The test, as a prompt under the chart */
+.uxt-cro .uxt-cro-ask {
+    position: relative;
+    margin: -16px 20px 20px;
+    padding: 16px 20px 20px;
+    border-radius: 20px;
+    background: #e4f0ff;
+}
+
+.uxt-cro .uxt-cro-ask .uxt-cro-ask-head {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 14px;
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+.uxt-cro .uxt-cro-ask-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    padding: 16px 24px;
+    border-radius: 14px;
+    background: #ffffff;
+}
+
+.uxt-cro .uxt-cro-ask-text {
     font-weight: 500;
-    display: block;
-    font-size: 28px;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.uxt-cro .uxt-cro-ask-tag {
+    padding: 3px 10px;
+    border-radius: 8px;
+    background: #fedfba;
+    font-weight: 600;
+}
+
+.uxt-cro .uxt-cro-ask-result {
+    display: flex;
+    gap: 36px;
+    flex: none;
+    margin: 0;
+}
+
+.uxt-cro .uxt-cro-ask-result dt,
+.uxt-cro .uxt-cro-ask-result dd {
+    margin: 0;
+    padding: 0;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 1.4;
+    color: #516076;
+}
+
+.uxt-cro .uxt-cro-ask-result dd {
+    font-family: var(--uxt-font-aeonik);
+    font-size: 20px;
+    line-height: 1.3;
+}
+
+.uxt-cro .uxt-cro-ask-result b {
+    font-weight: 500;
+    font-size: 24px;
     color: #1678a1;
 }
 
@@ -1327,6 +1296,23 @@
 
 /* ---------- Small laptops ---------- */
 @media (max-width: 1280px) {
+    /* Hero dashboard: the note stacks */
+    .uxt-cro .uxt-cro-tip {
+        bottom: 92px;
+        flex-direction: column;
+        padding: 10px 4px;
+        border-radius: 16px;
+    }
+
+    .uxt-cro .uxt-cro-tip span + span {
+        border-left: 0;
+    }
+
+    .uxt-cro .uxt-cro-cursor {
+        top: auto;
+        bottom: -14px;
+    }
+
     .uxt-cro .uxt-cro-leak-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 0 24px;
@@ -1450,37 +1436,32 @@
         min-height: 0;
     }
 
-    /* Hero funnel: the note on the leak moves under the numbers */
+    /* Hero dashboard: the result moves under the prompt */
     .uxt-cro .uxt-cro-scene {
         margin: 48px 0 40px;
     }
 
-    .uxt-cro .uxt-cro-scene-bar {
-        padding: 24px 24px 20px;
+    .uxt-cro .uxt-cro-chart {
+        padding-left: 20px;
     }
 
     .uxt-cro .uxt-cro-stage {
-        padding: 16px 8px 4px 24px;
+        padding-left: 14px;
     }
 
     .uxt-cro .uxt-cro-stage-num {
         font-size: 26px;
     }
 
-    .uxt-cro .uxt-cro-tip {
-        position: static;
-        margin: 20px 24px 0;
-        box-shadow: none;
-        border: 1px solid #c62828;
+    .uxt-cro .uxt-cro-ask-row {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 14px;
     }
 
-    .uxt-cro .uxt-cro-tip::before,
-    .uxt-cro .uxt-cro-tip::after {
-        display: none;
-    }
-
-    .uxt-cro .uxt-cro-try {
-        margin-top: 16px;
+    .uxt-cro .uxt-cro-ask-result {
+        padding-top: 14px;
+        border-top: 1px solid #c1ccde;
     }
 
     .uxt-cro .uxt-cro-gets {
@@ -1524,37 +1505,43 @@
 
 /* ---------- Mobile ---------- */
 @media (max-width: 767px) {
-    .uxt-cro .uxt-cro-flow,
     .uxt-cro .uxt-cro-leak-grid {
         grid-template-columns: 1fr;
     }
 
+    /* Names and numbers 88px, bars 200px, no axis */
     .uxt-cro .uxt-cro-scene-bar {
-        padding: 20px 16px 16px;
+        padding: 18px 16px 10px;
     }
 
     .uxt-cro .uxt-cro-scene-title {
         font-size: 20px;
     }
 
-    .uxt-cro .uxt-cro-scene-date {
-        font-size: 14px;
+    .uxt-cro .uxt-cro-chart {
+        grid-template-columns: minmax(0, 1fr);
+        padding-left: 0;
     }
 
-    .uxt-cro .uxt-cro-shape {
-        height: 180px;
+    .uxt-cro .uxt-cro-axis-y {
+        display: none;
+    }
+
+    .uxt-cro .uxt-cro-plot {
+        height: 288px;
+    }
+
+    .uxt-cro .uxt-cro-bars {
+        height: 200px;
     }
 
     .uxt-cro .uxt-cro-stage {
-        padding: 12px 2px 4px 8px;
+        padding: 10px 2px 0 8px;
     }
 
     .uxt-cro .uxt-cro-stage:first-child {
         padding-left: 16px;
-    }
-
-    .uxt-cro .uxt-cro-stage + .uxt-cro-stage::before {
-        top: -180px;
+        border-left: 0;
     }
 
     .uxt-cro .uxt-cro-stage-name {
@@ -1567,22 +1554,47 @@
         font-size: 20px;
     }
 
-    .uxt-cro .uxt-cro-pass {
-        top: 90px;
-        padding: 3px 8px;
+    .uxt-cro .uxt-cro-tip {
+        right: 10px;
+        bottom: 84px;
+        left: auto;
+        padding: 8px 2px;
         font-size: 13px;
     }
 
-    .uxt-cro .uxt-cro-tip {
-        margin: 16px 12px 0;
-        padding: 12px 16px 14px;
+    .uxt-cro .uxt-cro-tip span {
+        padding: 0 10px;
     }
 
-    .uxt-cro .uxt-cro-try {
-        grid-template-columns: minmax(0, 1fr);
-        gap: 16px;
-        margin: 12px;
-        padding: 20px 16px 16px;
+    .uxt-cro .uxt-cro-cursor {
+        left: -14px;
+        width: 24px;
+        height: 24px;
+    }
+
+    .uxt-cro .uxt-cro-ask {
+        margin: -16px 10px 10px;
+        padding: 14px 12px 12px;
+    }
+
+    .uxt-cro .uxt-cro-ask-row {
+        padding: 14px 16px;
+    }
+
+    .uxt-cro .uxt-cro-ask-text {
+        font-size: 16px;
+    }
+
+    .uxt-cro .uxt-cro-ask-result {
+        gap: 20px;
+    }
+
+    .uxt-cro .uxt-cro-ask-result dd {
+        font-size: 16px;
+    }
+
+    .uxt-cro .uxt-cro-ask-result b {
+        font-size: 20px;
     }
 
     .uxt-cro .uxt-cro-way,
