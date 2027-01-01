@@ -3510,10 +3510,16 @@
     grid-row: span 4;
     grid-template-rows: subgrid;
     gap: 0;
-    padding: 32px;
+    padding: 32px 32px 0;
     border: 1px solid var(--uxt-color-border);
     border-radius: 8px;
     background: #ffffff;
+    overflow: hidden;
+}
+
+.uxt-ai .uxt-ai-people-pane {
+    margin: 28px -32px 0;
+    padding: 28px 24px;
 }
 
 .uxt-ai .uxt-ai-people-grid .uxt-h3 {
@@ -3521,7 +3527,7 @@
 }
 
 .uxt-ai .uxt-ai-mini {
-    margin-top: 28px;
+    height: 100%;
     font-family: var(--uxt-font-manrope);
     font-weight: 500;
     font-size: 15px;
@@ -3907,16 +3913,21 @@
     }
 
     .uxt-ai .uxt-ai-people-grid > li {
+        padding-top: 0;
         grid-row: auto;
         grid-template-columns: 1fr 1fr;
         grid-template-rows: auto auto 1fr;
         column-gap: 32px;
     }
 
-    .uxt-ai .uxt-ai-mini {
+    .uxt-ai .uxt-ai-people-grid > li > .uxt-accent {
+        padding-top: 32px !important;
+    }
+
+    .uxt-ai .uxt-ai-people-pane {
         grid-row: 1 / 4;
         grid-column: 2;
-        margin-top: 0;
+        margin: 0 -32px 0 0;
     }
 
     .uxt-ai .uxt-ai-work-band {
@@ -4057,11 +4068,16 @@
 
     .uxt-ai .uxt-ai-people-grid > li {
         display: block;
-        padding: 28px 20px;
+        padding: 28px 20px 0;
     }
 
-    .uxt-ai .uxt-ai-mini {
-        margin-top: 24px;
+    .uxt-ai .uxt-ai-people-grid > li > .uxt-accent {
+        padding-top: 0 !important;
+    }
+
+    .uxt-ai .uxt-ai-people-pane {
+        margin: 24px -20px 0;
+        padding: 20px 16px;
     }
 
     .uxt-ai .uxt-ai-work-band,

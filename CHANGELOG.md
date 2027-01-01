@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.3.7 · 1 Jan 2027
+
+AI Design for B2B Products: the three people chats sit on soft color panels (sky, violet, peach), as in the four parts section. New title, intro, and card copy, written for a B2B account.
+
 ## 2.3.6 · 1 Jan 2027
 
 AI Design for B2B Products: the three people now share one live scenario, a renewal offer with a 15% discount that goes over the 10% limit, shown as three AI chats (rep, admin, director). Invented names and numbers, marked as an illustrative example.
