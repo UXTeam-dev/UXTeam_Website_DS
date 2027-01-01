@@ -2,6 +2,13 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.7.0 · 1 Jan 2027
+
+UX Strategy Workshop: new page order, 11 sections.
+- In the session is no longer its own section. Its three decisions sit in a panel under the steps in How we run your workshop.
+- After the workshop is no longer its own section. Its three next steps sit under the tiles in What you get.
+- What you get now comes before What we need from you.
+
 ## 2.6.4 · 1 Jan 2027
 
 UX Strategy Workshop: the Priorities card, the roadmap tile and the first FAQ answer now talk about which user problems to fix first, not what to design first.

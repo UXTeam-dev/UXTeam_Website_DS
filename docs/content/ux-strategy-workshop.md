@@ -29,31 +29,29 @@ Previous capability page, for consistency: `src/pages/ux-audit.html` (branch `cl
 
 1. "We can do this ourselves." (Section 9)
 2. "Shouldn't we just get an audit, or start designing?" (Section 7)
-3. "Our people are busy." (Sections 3, 5)
-4. "Is this a sales pitch for a bigger project?" (Section 10, FAQ)
+3. "Our people are busy." (Sections 4, 6)
+4. "Is this a sales pitch for a bigger project?" (Section 5, FAQ)
 
 ## 2. Outline
 
 | # | Section | Question it answers | Weight (score) | Design source |
 |---|---|---|---|---|
-| 1 | Hero with the workshop board, logo strip | What is this? | High | Existing hero and `sections/logos`; the approved board drawing from the What we do card |
-| 2 | The problem | Is this us? | High (6) | New: three problems joined to what the workshop does about them |
-| 3 | How it works | What does it ask of us? | Medium (4) | Process steps (`sections/process` markup), three steps, new step icons |
-| 4 | What we decide together | What happens in the session? | High (6) | New: three columns in the board's own colors, on the page's Deep Navy band |
-| 5 | What we need from you | What do you need from us? | Medium (4) | New: four things, not people, in one hairline row, icon and one line each |
-| 6 | What you leave with, closing button | What do I get? | High (7) | New: one large roadmap tile and four smaller tiles |
-| 7 | Is a workshop right for you | Why not an audit, or just start? | Medium (4) | The comparison table from the UX Audit page |
-| 8 | What clients say | Can they think, or only draw? | Medium (5) | The client tabs from the B2B SaaS page |
-| 9 | Why have us run it | Why not run it ourselves? | Medium (4) | Why grid with icons, on white with no top line |
-| 10 | After the workshop | Am I locked in? | Low (3) | Three columns, as on the UX Audit page |
-| 11 | FAQ | What's left? | Low (3) | `sections/faq` |
-| | Booking card and footer | | | Global, not part of the page |
+| 1, 2 | Hero, trusted by brands | What is this? | High | Existing hero and `sections/logos`, own drawing |
+| 3 | The problem | Is this us? | High (6) | Two sides joined row by row |
+| 4 | How we run your workshop, with the three decisions | What happens, and when? | High (6) | Homepage steps, then a Deep Navy panel |
+| 5 | What you get, with the next steps | What do I get, and am I locked in? | High (7) | One large roadmap tile, four smaller tiles, three rows |
+| 6 | What we need from you | What do you need from us? | Medium (4) | Heading left, sheet of four details right |
+| 7 | Workshop, audit or straight to design | Why not an audit, or just start? | Medium (4) | The comparison table from the UX Audit page |
+| 8 | Client success stories | Can they think, or only draw? | Medium (5) | The client tabs from the B2B SaaS page |
+| 9 | Why UXTeam | Why not run it ourselves? | Medium (4) | Title, four cards, three numbers |
+| 10 | FAQs | What's left? | Low (3) | `sections/faq` |
+| 11 | Final CTA | How do I start? | | The Let's talk section in the global footer |
 
-Four sections score High, one over the limit of three (LLM.md 6.4). Section 4 gets the Deep Navy band for rhythm but no drawing, so sections 2 and 6 carry the visuals after the hero.
+Order set in review, 1 Jan 2027.
 
 ## 3. Content
 
-**One example runs through the page.** The drawings in sections 1, 2, 4 and 6 use the example already on the approved board: people who want to get started and give up before they finish. It names no industry and no job role, so it fits a website, an app or an internal tool. It replaces the sign-up and demo example on the What we do card. It is invented, uses no client data and is labeled "Illustrative".
+**One example runs through the page.** The drawings in sections 1 and 5 use the example already on the approved board: people who want to get started and give up before they finish. It names no industry and no job role, so it fits a website, an app or an internal tool. It replaces the sign-up and demo example on the What we do card. It is invented, uses no client data and is labeled "Illustrative".
 
 ### Layouts
 
@@ -63,16 +61,14 @@ Each layout comes from what the section says.
 |---|---|---|
 | Hero | Flow drawing | Shows the order: we review, we lead, you get a plan |
 | The problem | Two sides, joined row by row | Each problem sits next to what changes with us |
-| How it works | Homepage steps | Same pattern as the homepage |
-| In the session | Three columns on Deep Navy | Three decisions with the same parts |
+| How we run your workshop | Homepage steps, then a navy panel | The three decisions happen in step 2, so they sit right under the steps |
 | What we need from you | Heading left, a sheet with the four details right | The details stay easy to read |
-| What you get | One large tile, four small | Each deliverable is previewed |
+| What you get | One large tile, four small, then three rows | Each deliverable is previewed, then what to do with it |
 | Is it right for you | Table | Choosing between three options |
 | What clients say | Client tabs | As on the B2B SaaS page |
 | Why UXTeam | Title, four cards, three numbers below | Reasons first, then the proof |
-| After the workshop | One roadmap, three routes | The same plan can go three ways |
 
-### Section 1. Hero
+### Section 1 and 2. Hero, trusted by brands
 
 - **Eyebrow:** UX strategy workshop
 - **H1:** Know what to build before you build it
@@ -81,7 +77,7 @@ Each layout comes from what the section says.
 - **Graphic:** how UXTeam runs it. "What we review first" (your product, your users, your data) leads into "Your workshop, led by UXTeam", which leads to "A clear plan" (now, next, later)
 - **Below:** logo strip, "Trusted by B2B companies worldwide"
 
-### Section 2. The problem
+### Section 3. The problem
 
 - **Eyebrow:** The problem
 - **Heading:** Projects slow down when they start with guesses
@@ -93,7 +89,7 @@ Each layout comes from what the section says.
 | **Choices come down to opinion.** Nobody has checked what users do, so it's hard to say which idea is right. | **Choices come from facts.** We review your product, users, and data before the session. |
 | **Finished work gets redone.** Feedback arrives after the design is done, so the work starts again. | **Fewer surprises later.** The big questions are settled before design starts. |
 
-### Section 3. How it works
+### Section 4. How we run your workshop
 
 - **Eyebrow:** How it works
 - **Heading:** How we run your workshop
@@ -104,11 +100,10 @@ Each layout comes from what the section says.
 | 2. During | We lead the session. | We share what we found and guide your team to each decision. |
 | 3. After | We write the plan. | You get a roadmap that says what to do first, and why. |
 
-### Section 4. What we decide together
+**The three decisions**, in a panel under the steps
 
-- **Eyebrow:** In the session
-- **Heading:** We guide your team through three decisions
-- **Intro:** We bring what we found to each one, so nobody has to guess.
+- **Title:** In the session, we guide your team through three decisions
+- **Text:** We bring what we found to each one, so nobody has to guess.
 
 | | 1. Problem | 2. Journey | 3. Priorities |
 |---|---|---|---|
@@ -116,23 +111,7 @@ Each layout comes from what the section says.
 | How we lead it | We share what we found and help your team agree on one problem and one number to track. | We show how people use your product today, and where they stop. | We compare each idea by how much easier it makes things for your users, and how much work it takes. |
 | You leave with | One problem and one metric | The moments that matter most | A clear order, based on what users need |
 
-### Section 5. What we need from you
-
-- **Eyebrow:** What we need from you
-- **Heading:** Bring what you know and we'll do the rest
-- **Intro:** You don't need to prepare a presentation. A few basics give us a head start, and we decide with you who joins.
-
-| What | Text |
-|---|---|
-| The problem statement | What isn't working today, in a sentence or two. Rough is fine. |
-| The people you serve | Who they are, what they need, and what they tell you. |
-| What you've tried | What worked, what didn't, and any data you already have. |
-| The goal and the limits | The result you want, your budget and timing, and who can say yes. |
-
-- **Closing line:** Missing any of these? Bring what you have, and we'll help you find the rest.
-- **Button:** Book a Discovery Call
-
-### Section 6. What you leave with
+### Section 5. What you get
 
 - **Eyebrow:** What you get
 - **Heading:** We turn the session into a plan you can use
@@ -146,6 +125,34 @@ Each layout comes from what the section says.
 | 3 | Mapped user journeys | Each step your users take, with the biggest opportunities marked. | A path of six steps, one marked |
 | 4 | A workshop summary | What was decided, why, and what we recommend next. | A one page document |
 
+- **Button:** Book a Discovery Call
+
+**Next steps**, under the tiles
+
+- **Label:** Next steps
+- **Title:** Take the roadmap wherever you like
+- **Text:** It's yours, and it stands on its own.
+
+| Label | Title | Text |
+|---|---|---|
+| You have the team | Run with it in-house | Your own people start on the first item. The reasons are written down, so nobody has to guess. |
+| You want it built | Turn it into a project | We design and build the first priorities as one defined piece of work. |
+| You want to keep going | Make it a partnership | Senior design and testing every month, measured against the metric you agreed in the room. |
+
+### Section 6. What we need from you
+
+- **Eyebrow:** What we need from you
+- **Heading:** Bring what you know and we'll do the rest
+- **Intro:** You don't need to prepare a presentation. A few basics give us a head start, and we decide with you who joins.
+
+| What | Text |
+|---|---|
+| The problem statement | What isn't working today, in a sentence or two. Rough is fine. |
+| The people you serve | Who they are, what they need, and what they tell you. |
+| What you've tried | What worked, what didn't, and any data you already have. |
+| The goal and the limits | The result you want, your budget and timing, and who can say yes. |
+
+- **Closing line:** Missing any of these? Bring what you have, and we'll help you find the rest.
 - **Button:** Book a Discovery Call
 
 ### Section 7. Is a workshop right for you
@@ -191,19 +198,7 @@ Quotes are word for word from the live site. The clients speak about working wit
 | An outside view | We're not tied to any side, so we can ask the questions others avoid. |
 | Plans you can build | We design and develop, so we'll say when an idea costs more than it looks. |
 
-### Section 10. After the workshop
-
-- **Eyebrow:** After the workshop
-- **Heading:** Take the roadmap wherever you like
-- **Intro:** It's yours, and it stands on its own.
-
-| Label | Title | Text |
-|---|---|---|
-| You have the team | Run with it in-house | Your own people start on the first item. The reasons are written down, so nobody has to guess. |
-| You want it built | Turn it into a project | We design and build the first priorities as one defined piece of work. |
-| You want to keep going | Make it a partnership | Senior design and testing every month, measured against the metric you agreed in the room. |
-
-### Section 11. FAQ
+### Section 10. FAQ
 
 - **Eyebrow:** FAQs
 - **Heading:** Questions we hear before a workshop
@@ -226,6 +221,10 @@ Quotes are word for word from the live site. The clients speak about working wit
 
 - **Title:** UX Strategy Workshop for B2B Teams | UXTeam
 - **Description:** We review your product, users, and data, then lead your team through a focused session. Agree on the problem, the users, and the priorities, and leave with a prioritized roadmap.
+
+### Section 11. Final CTA
+
+The Let's talk section in the global footer. Not part of the page file.
 
 ## 4. Section brainstorms
 

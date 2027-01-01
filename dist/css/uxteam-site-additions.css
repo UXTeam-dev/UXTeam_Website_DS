@@ -749,14 +749,12 @@
    Reuses the homepage hero, logo strip, steps and FAQ (Part C). New here:
      1. The drawing of how we run it, under the hero text, and a hero gradient sized to it
      2. The problem: three pairs, what goes wrong and what changes
-     3. How we run it (homepage steps)
-     4. Three decisions on the page's Deep Navy band
+     3. How we run it (homepage steps), then the three decisions in a Deep Navy panel
+     4. What you get: one large tile, four small, then the next steps
      5. What we need from you: heading left, sheet of four items right
-     6. What you leave with: one large tile, four small
-     7. Comparison table, as on the UX Audit page (PART AD)
-     8. Client quotes in tabs, as on the B2B SaaS page (PART W)
-     9. Why UXTeam: title, four cards, numbers below
-    10. One roadmap, three routes
+     6. Comparison table, as on the UX Audit page (PART AD)
+     7. Client quotes in tabs, as on the B2B SaaS page (PART W)
+     8. Why UXTeam: title, four cards, numbers below
    Letter AE: letters up to AD are taken by pages on other branches.
    ===================================================================== */
 
@@ -966,12 +964,6 @@
     font-style: normal;
 }
 
-.uxt-workshop .uxt-workshop-center {
-    display: flex;
-    justify-content: center;
-    margin-top: 48px;
-}
-
 /* ---------- Split: heading on one side, the content on the other ---------- */
 .uxt-workshop .uxt-workshop-split {
     display: grid;
@@ -1098,28 +1090,42 @@
     gap: 48px;
 }
 
-/* ---------- 4. In the session (Deep Navy band) ---------- */
+/* The three decisions, in a Deep Navy panel under the steps */
 .uxt-workshop .uxt-workshop-session {
-    padding: 160px 0 180px;
-    background: linear-gradient(180deg, #0d1315 0%, rgba(10, 27, 51, 0.9) 98.24%);
+    margin-top: 72px;
+    padding: 56px 48px;
+    border-radius: 8px;
+    background: var(--uxt-color-navy);
+}
+
+.uxt-workshop .uxt-workshop-session-head {
+    margin-bottom: 40px;
+}
+
+.uxt-workshop .uxt-workshop-session-head .uxt-p {
+    margin: 8px 0 0 !important;
+    padding: 0 !important;
 }
 
 .uxt-workshop .uxt-workshop-decisions {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
     grid-template-rows: auto auto auto auto;
-    gap: 0 30px;
+    gap: 0 40px;
 }
 
 .uxt-workshop .uxt-workshop-decision {
     display: grid;
     grid-row: span 4;
     grid-template-rows: subgrid;
-    row-gap: 20px;
-    padding: 32px;
-    border: 1px solid #5c6d85;
+    row-gap: 16px;
+    padding-top: 24px;
     border-top: 4px solid var(--uxt-workshop-tint);
-    border-radius: 8px;
+}
+
+.uxt-workshop .uxt-workshop-decision .uxt-h3-sm {
+    margin: 0 !important;
+    color: #ffffff !important;
 }
 
 .uxt-workshop .uxt-workshop-decision p {
@@ -1182,7 +1188,7 @@
     margin: 0 !important;
     padding: 0 !important;
 }
-/* ---------- 6. What you leave with ---------- */
+/* ---------- 4. What you get ---------- */
 .uxt-workshop .uxt-workshop-leave {
     padding-top: 80px;
 }
@@ -1329,7 +1335,42 @@
     color: var(--uxt-color-navy);
 }
 
-/* ---------- 7. Comparison (as on the UX Audit page) ---------- */
+/* Next steps: heading left, three ways to use the roadmap right */
+.uxt-workshop .uxt-workshop-next {
+    display: grid;
+    grid-template-columns: minmax(0, 4fr) minmax(0, 8fr);
+    align-items: start;
+    gap: 64px;
+    margin-top: 72px;
+}
+
+.uxt-workshop .uxt-workshop-next .uxt-p {
+    margin: 8px 0 0 !important;
+    padding: 0 !important;
+}
+
+.uxt-workshop .uxt-workshop-next .uxt-button {
+    margin-top: 32px;
+}
+
+.uxt-workshop .uxt-workshop-next .uxt-h3 {
+    margin-top: 12px !important;
+}
+
+.uxt-workshop .uxt-workshop-path {
+    display: grid;
+    grid-template-columns: 200px minmax(0, 1fr);
+    align-items: baseline;
+    gap: 32px;
+    padding: 24px 0;
+    border-top: 1px solid var(--uxt-color-border);
+}
+
+.uxt-workshop .uxt-workshop-path:last-child {
+    border-bottom: 1px solid var(--uxt-color-border);
+}
+
+/* ---------- 6. Comparison (as on the UX Audit page) ---------- */
 .uxt-workshop .uxt-workshop-compare {
     padding-top: 80px;
 }
@@ -1404,7 +1445,7 @@
     border-radius: 0 0 8px 8px;
 }
 
-/* ---------- 8. What clients say (as on the B2B SaaS page, PART W) ---------- */
+/* ---------- 7. What clients say (as on the B2B SaaS page, PART W) ---------- */
 .uxt-workshop .uxt-workshop-voices {
     padding: 80px 0;
     background: linear-gradient(152.9deg, rgba(142, 246, 251, 0.7) -25%, rgba(255, 214, 164, 0.7) 122%), #ffffff;
@@ -1615,7 +1656,7 @@
     height: auto !important;
 }
 
-/* ---------- 9. Why UXTeam (title, four cards, numbers below) ---------- */
+/* ---------- 8. Why UXTeam (title, four cards, numbers below) ---------- */
 .uxt-workshop .uxt-workshop-reasons {
     display: grid;
     grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -1665,64 +1706,22 @@
     line-height: 1;
     color: var(--uxt-color-navy);
 }
-/* ---------- 10. After the workshop ---------- */
-.uxt-workshop .uxt-workshop-fork {
-    display: grid;
-    grid-template-columns: 280px 120px minmax(0, 1fr);
-    align-items: center;
-}
-
-.uxt-workshop .uxt-workshop-start {
-    display: flex;
-    flex-direction: column;
-    gap: 20px;
-    padding: 40px 32px;
-    border-radius: 8px;
-    background: var(--uxt-color-navy);
-    color: var(--uxt-color-peach);
-}
-
-.uxt-workshop .uxt-workshop-branch {
-    align-self: stretch;
-    display: block;
-    width: 100%;
-    height: 100%;
-    color: var(--uxt-color-border);
-}
-
-.uxt-workshop .uxt-workshop-paths {
-    display: grid;
-    grid-auto-rows: 1fr;
-    gap: 16px;
-}
-
-.uxt-workshop .uxt-workshop-path {
-    display: grid;
-    grid-template-columns: 180px minmax(0, 1fr);
-    align-items: center;
-    gap: 32px;
-    padding: 28px 32px;
-    border: 1px solid var(--uxt-color-border);
-    border-radius: 8px;
-}
-
-.uxt-workshop .uxt-workshop-path .uxt-p {
-    margin: 8px 0 0 !important;
-    padding: 0 !important;
-}
-
 /* ---------- Responsive ---------- */
 @media (max-width: 1280px) {
+    .uxt-workshop .uxt-workshop-session {
+        padding: 48px 32px;
+    }
+
+    .uxt-workshop .uxt-workshop-decisions {
+        column-gap: 24px;
+    }
+
     .uxt-workshop .uxt-workshop-reason {
         padding: 24px !important;
     }
 
     .uxt-workshop .uxt-workshop-desk {
         padding: 32px 32px 0;
-    }
-
-    .uxt-workshop .uxt-workshop-decision {
-        padding: 24px;
     }
 
     .uxt-workshop .uxt-workshop-split {
@@ -1758,12 +1757,6 @@
 }
 
 @media (max-width: 1024px) {
-    .uxt-workshop .uxt-workshop-path {
-        grid-template-columns: minmax(0, 1fr);
-        align-content: center;
-        gap: 8px;
-    }
-
     .uxt-workshop .uxt-workshop-voices-tabs,
     .uxt-workshop .uxt-workshop-voice {
         margin-right: 0;
@@ -1791,6 +1784,29 @@
 }
 
 @media (max-width: 999px) {
+    .uxt-workshop .uxt-workshop-session {
+        margin-top: 56px;
+        padding: 40px 32px;
+    }
+
+    .uxt-workshop .uxt-workshop-decisions {
+        grid-template-columns: minmax(0, 1fr);
+        grid-template-rows: none;
+        gap: 40px;
+    }
+
+    .uxt-workshop .uxt-workshop-decision {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .uxt-workshop .uxt-workshop-next {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 32px;
+        margin-top: 56px;
+    }
+
     .uxt-workshop .uxt-workshop-reasons {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
@@ -1826,22 +1842,6 @@
         justify-self: start;
     }
 
-    .uxt-workshop .uxt-workshop-session {
-        padding: 100px 0 120px;
-    }
-
-    .uxt-workshop .uxt-workshop-decisions {
-        grid-template-columns: 1fr;
-        grid-template-rows: none;
-        gap: 20px;
-    }
-
-    .uxt-workshop .uxt-workshop-decision {
-        grid-row: auto;
-        grid-template-rows: none;
-        row-gap: 16px;
-    }
-
     .uxt-workshop .uxt-steps {
         gap: 24px;
     }
@@ -1868,21 +1868,6 @@
 
     .uxt-workshop .uxt-workshop-split .uxt-heading {
         margin-bottom: 24px !important;
-    }
-
-    .uxt-workshop .uxt-workshop-fork {
-        grid-template-columns: 200px 56px minmax(0, 1fr);
-    }
-
-    .uxt-workshop .uxt-workshop-start {
-        padding: 32px 24px;
-    }
-
-    .uxt-workshop .uxt-workshop-path {
-        grid-template-columns: minmax(0, 1fr);
-        align-content: center;
-        gap: 8px;
-        padding: 24px;
     }
 
     .uxt-workshop .uxt-workshop-flow {
@@ -1921,10 +1906,6 @@
         font-size: 26px !important;
     }
 
-    .uxt-workshop .uxt-workshop-session {
-        padding: 100px 0 120px;
-    }
-
     .uxt-workshop .uxt-workshop-tiles {
         grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 20px;
@@ -1942,6 +1923,17 @@
 }
 
 @media (max-width: 767px) {
+    .uxt-workshop .uxt-workshop-session {
+        margin-top: 40px;
+        padding: 32px 20px;
+    }
+
+    .uxt-workshop .uxt-workshop-path {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 8px;
+        padding: 20px 0;
+    }
+
     .uxt-workshop .uxt-workshop-reasons {
         grid-template-columns: minmax(0, 1fr);
         gap: 16px;
@@ -1971,10 +1963,6 @@
 
     .uxt-workshop .uxt-workshop-sheet {
         padding: 8px 20px !important;
-    }
-
-    .uxt-workshop .uxt-workshop-session {
-        padding: 80px 0;
     }
 
     .uxt-workshop .uxt-steps {
@@ -2023,28 +2011,6 @@
 
     .uxt-workshop .uxt-workshop-split {
         gap: 40px;
-    }
-
-    .uxt-workshop .uxt-workshop-fork {
-        grid-template-columns: minmax(0, 1fr);
-    }
-
-    .uxt-workshop .uxt-workshop-start {
-        flex-direction: row;
-        align-items: center;
-        gap: 16px;
-        padding: 24px;
-    }
-
-    .uxt-workshop .uxt-workshop-branch {
-        width: 1px;
-        height: 32px;
-        margin-left: 48px;
-        background: var(--uxt-color-border);
-    }
-
-    .uxt-workshop .uxt-workshop-branch path {
-        display: none;
     }
 
     .uxt-workshop .uxt-workshop-flow {
@@ -2130,10 +2096,6 @@
 
     .uxt-workshop .uxt-workshop-tiles {
         grid-template-columns: 1fr;
-    }
-
-    .uxt-workshop .uxt-workshop-session {
-        padding: 80px 0;
     }
 
     .uxt-workshop .uxt-workshop-tile-main {
