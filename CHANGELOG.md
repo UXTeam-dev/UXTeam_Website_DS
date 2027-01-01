@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.4 · 1 Jan 2027
+
+Conversion Optimization hero: the funnel now runs left to right across the whole panel, in four rounded pieces, one per step. The leak flows down into "The biggest leak" card, and both cards sit under the funnel so nothing covers it. Softer corners on the panel, cards, form fields and Sample tag, in this drawing only. On tablet and mobile the numbers sit above the same funnel. PART AF, section 1; markup in `graphics/cro-hero-funnel.html`.
+
 ## 2.2.3 · 1 Jan 2027
 
 Conversion Optimization hero: the stacked bars are now one smooth, layered funnel with the same four steps and numbers. The people who leave the form flow out as a red stream into "The biggest leak" card, in place of the red line. On tablet and mobile the stream fades at the panel's edge. No motion. New `uxt-cro-shape` and `uxt-cro-leak-*` rules in PART AF; markup in `graphics/cro-hero-funnel.html`.
