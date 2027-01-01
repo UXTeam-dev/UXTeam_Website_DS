@@ -59,7 +59,7 @@ Previous capability page, for consistency: UX Audit (branch `claude/affectionate
 - Hero: at 43%, 9.6K starts give about 3.8K new users.
 - Section 2 adds a second gain: 10.5K starts (85% of visits, was 77%) give 3.1K new users at the old form rate, and 4.1K with 43% finishing. That is 1.3K more than today's 2.8K.
 - Section 6 line chart: running totals at about 170 people a day per version, with 95% ranges. They end at 31.0 to 33.6% and 41.9 to 44.7% (4.8K people each). The day-by-day path, with A ahead in the first days, is an invented example.
-- The other rows of the test log are invented examples.
+- Test log: row 1 is the sample test (9.6K starts, 32% to 43%). The other rows, with their sizes, results and lessons, are invented examples. At 12.4K people, 4.8% to 3.6% is outside the margin of error; at 4.2K, 6.1% to 6.2% is well inside it.
 
 ## 4. To confirm before going live
 

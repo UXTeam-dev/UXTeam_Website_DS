@@ -205,6 +205,7 @@
     "pages/what-we-do.html",
     "partials/sections/approach-stats.html",
     "partials/sections/capabilities.html",
+    "partials/sections/cro-get.html",
     "partials/sections/cro-leaks.html",
     "partials/sections/cro-method.html",
     "partials/sections/cro-results.html",
@@ -5386,6 +5387,34 @@
     "partials/sections/cro-get.html"
    ]
   },
+  "uxt-cro-log-why": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-log-why",
+   "usedIn": [
+    "partials/sections/cro-get.html"
+   ]
+  },
+  "uxt-cro-log-sub": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-log-sub",
+   "usedIn": [
+    "partials/sections/cro-get.html"
+   ]
+  },
   "uxt-cro-tag": {
    "kind": "styled",
    "sources": [
@@ -5395,7 +5424,77 @@
    "scopes": [
     ".uxt-cro"
    ],
-   "example": ".uxt-cro .uxt-cro-tag",
+   "example": ".uxt-cro .uxt-cro-tag + .uxt-cro-log-why",
+   "usedIn": [
+    "partials/sections/cro-get.html"
+   ]
+  },
+  "uxt-cro-log-num": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-table tbody .uxt-cro-log-num",
+   "usedIn": [
+    "partials/sections/cro-get.html"
+   ]
+  },
+  "uxt-cro-log-change": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-log-change",
+   "usedIn": [
+    "partials/sections/cro-get.html"
+   ]
+  },
+  "uxt-cro-log-up": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-log-up",
+   "usedIn": [
+    "partials/sections/cro-get.html"
+   ]
+  },
+  "uxt-cro-log-down": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-log-down",
+   "usedIn": [
+    "partials/sections/cro-get.html"
+   ]
+  },
+  "uxt-cro-log-progress": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-log-progress",
    "usedIn": [
     "partials/sections/cro-get.html"
    ]

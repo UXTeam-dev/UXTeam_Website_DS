@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.14 · 1 Jan 2027
+
+Conversion Optimization, the test log says more: each test now shows its page, the reason we tried it, how many people and weeks, the number before and after with the change, the decision, and what we learned. The running test has a progress line in place of a result. Below 1000px each test is its own block. Markup in `sections/cro-get.html`, PART AF, section 7.
+
 ## 2.2.13 · 1 Jan 2027
 
 Conversion Optimization hero funnel: the full dashboard is back (title, scale, steps, three-part note, test and result), after the cut in 2.2.12 removed too much. It is calmer now: bars and slopes are one soft blue, the panel is light grey, and strong color marks only the leak (navy bar, soft red slope, red 68%) and the result (blue). The card is 1080px wide, a little shorter, and the chart no longer runs to its edges. PART AF, section 1.

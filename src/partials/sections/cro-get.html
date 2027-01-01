@@ -7,14 +7,34 @@
   <div class="uxt-container">
     <!-- @include partials/elements/heading-intro.html sub="What you get" title="A record of what works on your&nbsp;buyers" intro="It grows with every test, and it's yours to&nbsp;keep." -->
     <div class="uxt-cro-log">
-      <div class="uxt-cro-log-head"><h3 class="uxt-h3 uxt-white">The test log</h3><p class="uxt-p uxt-p-xs uxt-white">What we tried, what happened, and what we decided.</p><span class="uxt-cro-stamp">Sample</span></div>
+      <div class="uxt-cro-log-head"><h3 class="uxt-h3 uxt-white">The test log</h3><p class="uxt-p uxt-p-xs uxt-white">What we tried, why, what happened, and what we&nbsp;learned.</p><span class="uxt-cro-stamp">Sample</span></div>
       <table class="uxt-cro-table">
-        <thead><tr><th scope="col">What we tried</th><th scope="col">Number to move</th><th scope="col">Before and after</th><th scope="col">Result</th></tr></thead>
+        <thead><tr><th scope="col">What we tried, and why</th><th scope="col">Test size</th><th scope="col">Result</th><th scope="col">Decision, and what we learned</th></tr></thead>
         <tbody>
-          <tr><th scope="row">Four fields on the sign-up form</th><td data-label="Number to move">Forms finished</td><td data-label="Before and after">32% &rarr; 43%</td><td data-label="Result"><span class="uxt-cro-tag uxt-cro-tag-won">Won, now live</span></td></tr>
-          <tr><th scope="row">Who each plan is for, on pricing</th><td data-label="Number to move">Plans picked</td><td data-label="Before and after">6.1% &rarr; 6.2%</td><td data-label="Result"><span class="uxt-cro-tag">No difference</span></td></tr>
-          <tr><th scope="row">Customer quote above the headline</th><td data-label="Number to move">Demo requests</td><td data-label="Before and after">2.4% &rarr; 2.0%</td><td data-label="Result"><span class="uxt-cro-tag uxt-cro-tag-lost">Lost, not launched</span></td></tr>
-          <tr><th scope="row">One first task after login</th><td data-label="Number to move">Setup completed</td><td data-label="Before and after">After the end date</td><td data-label="Result"><span class="uxt-cro-tag uxt-cro-tag-run">Running</span></td></tr>
+          <tr>
+            <th scope="row"><span class="uxt-accent">Sign-up form</span><b>Four fields, not six</b><span class="uxt-cro-log-why">Each extra field gives people a reason to&nbsp;stop.</span></th>
+            <td data-label="Test size"><b>9.6K people</b><span class="uxt-cro-log-sub">4 weeks</span></td>
+            <td data-label="Result"><span class="uxt-cro-log-sub">Forms finished</span><b class="uxt-cro-log-num">32% &rarr; 43%</b><span class="uxt-cro-log-change uxt-cro-log-up">34% more</span></td>
+            <td data-label="Decision"><span class="uxt-cro-tag uxt-cro-tag-won">Won, now live</span><span class="uxt-cro-log-why">The phone field put people off. We now ask for it&nbsp;later.</span></td>
+          </tr>
+          <tr>
+            <th scope="row"><span class="uxt-accent">Pricing page</span><b>Who each plan is for</b><span class="uxt-cro-log-why">Buyers couldn't tell which plan was&nbsp;theirs.</span></th>
+            <td data-label="Test size"><b>4.2K people</b><span class="uxt-cro-log-sub">4 weeks</span></td>
+            <td data-label="Result"><span class="uxt-cro-log-sub">Plans picked</span><b class="uxt-cro-log-num">6.1% &rarr; 6.2%</b><span class="uxt-cro-log-change">Too close to call</span></td>
+            <td data-label="Decision"><span class="uxt-cro-tag">No difference</span><span class="uxt-cro-log-why">A line of text wasn't enough. Next, we test the price&nbsp;layout.</span></td>
+          </tr>
+          <tr>
+            <th scope="row"><span class="uxt-accent">Landing page</span><b>Customer quote above the headline</b><span class="uxt-cro-log-why">Proof up front should build trust&nbsp;sooner.</span></th>
+            <td data-label="Test size"><b>12.4K people</b><span class="uxt-cro-log-sub">4 weeks</span></td>
+            <td data-label="Result"><span class="uxt-cro-log-sub">Demo requests</span><b class="uxt-cro-log-num">4.8% &rarr; 3.6%</b><span class="uxt-cro-log-change uxt-cro-log-down">25% fewer</span></td>
+            <td data-label="Decision"><span class="uxt-cro-tag uxt-cro-tag-lost">Lost, not launched</span><span class="uxt-cro-log-why">People want to know what it does before who likes&nbsp;it.</span></td>
+          </tr>
+          <tr>
+            <th scope="row"><span class="uxt-accent">First login</span><b>One first task</b><span class="uxt-cro-log-why">An empty screen doesn't say where to&nbsp;begin.</span></th>
+            <td data-label="Test size"><b>1.4K of 2.8K people</b><span class="uxt-cro-log-sub">Week 2 of 4</span><i class="uxt-cro-log-progress" aria-hidden="true"></i></td>
+            <td data-label="Result"><span class="uxt-cro-log-sub">Setup completed</span><b>Opens on the end&nbsp;date</b></td>
+            <td data-label="Decision"><span class="uxt-cro-tag uxt-cro-tag-run">Running</span><span class="uxt-cro-log-why">Nothing to decide yet. We don't stop a test&nbsp;early.</span></td>
+          </tr>
         </tbody>
       </table>
     </div>

@@ -1084,44 +1084,109 @@
 
 .uxt-cro .uxt-cro-table th,
 .uxt-cro .uxt-cro-table td {
-    padding: 22px 16px;
+    padding: 28px 16px;
     border: 0;
     border-top: 1px solid #c1ccde;
     background: transparent;
-    text-align: left;
-    vertical-align: middle;
-    color: var(--uxt-color-navy);
     font-family: var(--uxt-font-manrope);
-    font-size: 17px;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 1.5;
+    text-align: left;
+    vertical-align: top;
+    color: var(--uxt-color-navy);
 }
 
 .uxt-cro .uxt-cro-table th:first-child {
-    width: 38%;
+    width: 33%;
     padding-left: 40px;
+}
+
+.uxt-cro .uxt-cro-table th:nth-child(2) {
+    width: 17%;
+}
+
+.uxt-cro .uxt-cro-table th:nth-child(3) {
+    width: 20%;
 }
 
 .uxt-cro .uxt-cro-table td:last-child,
 .uxt-cro .uxt-cro-table th:last-child {
-    width: 210px;
     padding-right: 40px;
 }
 
 .uxt-cro .uxt-cro-table thead th {
-    padding-top: 16px;
-    padding-bottom: 16px;
+    padding-top: 14px;
+    padding-bottom: 14px;
     border-top: 0;
-    font-family: var(--uxt-font-besley);
-    font-weight: 500;
-    font-size: 16px;
-    color: #5c6d85;
+    background: #f2f3f8;
+    font-weight: 600;
+    font-size: 14px;
+    color: #516076;
 }
 
-.uxt-cro .uxt-cro-table tbody th {
+.uxt-cro .uxt-cro-table tbody b,
+.uxt-cro .uxt-cro-log-why,
+.uxt-cro .uxt-cro-log-sub {
+    display: block;
+}
+
+.uxt-cro .uxt-cro-table tbody b {
     font-weight: 600;
 }
 
-.uxt-cro .uxt-cro-table td {
-    font-variant-numeric: tabular-nums;
+.uxt-cro .uxt-cro-table tbody th b {
+    margin: 4px 0;
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 1.4;
+}
+
+.uxt-cro .uxt-cro-table .uxt-accent {
+    font-size: 16px;
+    color: #1678a1 !important;
+    opacity: 1;
+}
+
+.uxt-cro .uxt-cro-log-why,
+.uxt-cro .uxt-cro-log-sub {
+    color: #516076;
+}
+
+.uxt-cro .uxt-cro-tag + .uxt-cro-log-why {
+    margin-top: 10px;
+}
+
+/* The result: the number we wanted to move, before and after, and by how much */
+.uxt-cro .uxt-cro-table tbody .uxt-cro-log-num {
+    font-family: var(--uxt-font-aeonik);
+    font-weight: 500;
+    font-size: 24px;
+    line-height: 1.4;
+    white-space: nowrap;
+}
+
+.uxt-cro .uxt-cro-log-change {
+    font-weight: 600;
+    color: #516076;
+}
+
+.uxt-cro .uxt-cro-log-up {
+    color: #1678a1;
+}
+
+.uxt-cro .uxt-cro-log-down {
+    color: #c62828;
+}
+
+/* A running test: two of four weeks done */
+.uxt-cro .uxt-cro-log-progress {
+    display: block;
+    max-width: 140px;
+    height: 6px;
+    margin-top: 12px;
+    border-radius: 3px;
+    background: linear-gradient(90deg, #1678a1 50%, #e4f0ff 50%);
 }
 
 .uxt-cro .uxt-cro-tag {
@@ -1486,6 +1551,48 @@
         border-top: 1px solid #c1ccde;
     }
 
+    /* The log: one block per test, size and result side by side */
+    .uxt-cro .uxt-cro-table thead {
+        display: none;
+    }
+
+    .uxt-cro .uxt-cro-table,
+    .uxt-cro .uxt-cro-table tbody {
+        display: block;
+    }
+
+    .uxt-cro .uxt-cro-table tr {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+        gap: 20px 16px;
+        padding: 28px 40px;
+    }
+
+    .uxt-cro .uxt-cro-table tr + tr {
+        border-top: 1px solid #c1ccde;
+    }
+
+    .uxt-cro .uxt-cro-table tbody th,
+    .uxt-cro .uxt-cro-table tbody td {
+        display: block;
+        width: auto !important;
+        padding: 0 !important;
+        border: 0;
+    }
+
+    .uxt-cro .uxt-cro-table tbody th,
+    .uxt-cro .uxt-cro-table tbody td:last-child {
+        grid-column: 1 / -1;
+    }
+
+    .uxt-cro .uxt-cro-table tbody td:not(:last-child)::before {
+        content: attr(data-label);
+        display: block;
+        margin-bottom: 4px;
+        font-weight: 600;
+        font-size: 14px;
+    }
+
     .uxt-cro .uxt-cro-gets {
         grid-template-columns: 1fr;
     }
@@ -1745,39 +1852,12 @@
         width: 100%;
     }
 
-    .uxt-cro .uxt-cro-table thead {
-        display: none;
-    }
-
-    .uxt-cro .uxt-cro-table,
-    .uxt-cro .uxt-cro-table tbody,
     .uxt-cro .uxt-cro-table tr {
-        display: block;
+        padding: 24px 20px;
     }
 
-    .uxt-cro .uxt-cro-table tr {
-        padding: 20px;
-    }
-
-    .uxt-cro .uxt-cro-table tr + tr {
-        border-top: 1px solid #c1ccde;
-    }
-
-    .uxt-cro .uxt-cro-table tbody th,
-    .uxt-cro .uxt-cro-table tbody td {
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-        gap: 16px;
-        width: auto !important;
-        padding: 4px 0 !important;
-        border: 0;
-        font-size: 16px;
-    }
-
-    .uxt-cro .uxt-cro-table tbody td::before {
-        content: attr(data-label);
-        color: #5c6d85;
+    .uxt-cro .uxt-cro-table tbody .uxt-cro-log-num {
+        font-size: 20px;
     }
 
     .uxt-cro .uxt-cro-gets li {
