@@ -26,9 +26,9 @@ npm run dev       # build, check, then serve
 
 | On the site | In WordPress | In this repo |
 |---|---|---|
-| Header | Salient's header | not in the repo |
+| Header | Salient's header, to be replaced by the new one | `src/global/site-header-new.html` |
 | Page body | one Raw HTML element | `src/pages/<page>.html` → `dist/wordpress/<page>.html` |
-| Booking card and footer | footer global section | `src/global/footer-global.html` |
+| Let's talk and footer | footer global section, to be replaced by the new one | `src/global/site-footer-new.html` |
 | CSS | Salient > Custom CSS (PART A to R) | `src/css/uxteam-site.css`, a byte for byte copy |
 | New CSS | added after PART R | `src/css/parts/` → `dist/css/uxteam-site-additions.css` |
 
@@ -48,7 +48,7 @@ npm run dev       # build, check, then serve
 │   ├── css/hooks.json             Classes needed by markup or scripts that have no CSS
 │   ├── css/source.lock.json       Fingerprints of the developers' files
 │   ├── pages/                     Page bodies (homepage and what-we-do are the developers')
-│   ├── global/footer-global.html  Booking card and footer
+│   ├── global/                    Site header and footer, shown on every page
 │   ├── partials/sections/         Every section of the developers' pages, ready to copy
 │   ├── partials/elements/         Button, heading, FAQ item, placeholder
 │   └── starters/page.html         Start every new page here
