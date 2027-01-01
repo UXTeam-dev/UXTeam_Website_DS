@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.13 · 1 Jan 2027
+
+Conversion Optimization hero funnel: the full dashboard is back (title, scale, steps, three-part note, test and result), after the cut in 2.2.12 removed too much. It is calmer now: bars and slopes are one soft blue, the panel is light grey, and strong color marks only the leak (navy bar, soft red slope, red 68%) and the result (blue). The card is 1080px wide, a little shorter, and the chart no longer runs to its edges. PART AF, section 1.
+
 ## 2.2.12 · 1 Jan 2027
 
 Conversion Optimization hero funnel, cut down so the headline leads: the card is 960px wide and less than half as tall. The title bar, scale, stripes, bar caps, pointer and prompt panel are gone. What stays: four steps, the red drop-off with one note (68% drop off here), and the test with its result in one line. PART AF, section 1; markup in `graphics/cro-hero-funnel.html`.

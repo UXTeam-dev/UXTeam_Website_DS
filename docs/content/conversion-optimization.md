@@ -56,6 +56,7 @@ Previous capability page, for consistency: UX Audit (branch `claude/affectionate
 
 - 9.6K start and 3.1K finish: 6.5K (68%) leave the form.
 - Version A 32%, version B 43% finish. That is the card's +34% (32.3% to 43.3%).
+- Hero: at 43%, 9.6K starts give about 3.8K new users.
 - Section 2 adds a second gain: 10.5K starts (85% of visits, was 77%) give 3.1K new users at the old form rate, and 4.1K with 43% finishing. That is 1.3K more than today's 2.8K.
 - Section 6 line chart: running totals at about 170 people a day per version, with 95% ranges. They end at 31.0 to 33.6% and 41.9 to 44.7% (4.8K people each). The day-by-day path, with A ahead in the first days, is an invented example.
 - The other rows of the test log are invented examples.
