@@ -4118,10 +4118,7 @@
    ],
    "example": ".uxt-ai .uxt-ai-ui-meta",
    "usedIn": [
-    "partials/graphics/ai-hero-scene.html",
-    "partials/sections/ai-levels.html",
-    "partials/sections/ai-parts.html",
-    "partials/sections/ai-people.html"
+    "partials/graphics/ai-hero-scene.html"
    ]
   },
   "uxt-ai-ui-title": {
@@ -4137,21 +4134,6 @@
    "usedIn": [
     "partials/graphics/ai-hero-scene.html",
     "partials/sections/ai-levels.html"
-   ]
-  },
-  "uxt-ai-source": {
-   "kind": "styled",
-   "sources": [
-    "PART AH (new)"
-   ],
-   "scope": ".uxt-ai",
-   "scopes": [
-    ".uxt-ai"
-   ],
-   "example": ".uxt-ai .uxt-ai-source",
-   "usedIn": [
-    "partials/graphics/ai-hero-scene.html",
-    "partials/sections/ai-answers.html"
    ]
   },
   "uxt-ai-acts": {
@@ -4216,21 +4198,7 @@
    ],
    "example": ".uxt-ai p.uxt-ai-ask",
    "usedIn": [
-    "partials/sections/ai-answers.html",
-    "partials/sections/ai-parts.html"
-   ]
-  },
-  "uxt-ai-reply": {
-   "kind": "styled",
-   "sources": [
-    "PART AH (new)"
-   ],
-   "scope": ".uxt-ai",
-   "scopes": [
-    ".uxt-ai"
-   ],
-   "example": ".uxt-ai .uxt-ai-reply",
-   "usedIn": [
+    "partials/graphics/ai-hero-scene.html",
     "partials/sections/ai-answers.html",
     "partials/sections/ai-parts.html"
    ]
@@ -4305,20 +4273,6 @@
     "partials/sections/ai-people.html"
    ]
   },
-  "uxt-ai-board": {
-   "kind": "styled",
-   "sources": [
-    "PART AH (new)"
-   ],
-   "scope": ".uxt-ai",
-   "scopes": [
-    ".uxt-ai"
-   ],
-   "example": ".uxt-ai .uxt-ai-board p",
-   "usedIn": [
-    "partials/sections/ai-parts.html"
-   ]
-  },
   "uxt-ai-settle": {
    "kind": "styled",
    "sources": [
@@ -4329,48 +4283,6 @@
     ".uxt-ai"
    ],
    "example": ".uxt-ai .uxt-ai-settle b",
-   "usedIn": [
-    "partials/sections/ai-parts.html"
-   ]
-  },
-  "uxt-ai-plan": {
-   "kind": "styled",
-   "sources": [
-    "PART AH (new)"
-   ],
-   "scope": ".uxt-ai",
-   "scopes": [
-    ".uxt-ai"
-   ],
-   "example": ".uxt-ai .uxt-ai-plan b",
-   "usedIn": [
-    "partials/graphics/ai-hero-scene.html"
-   ]
-  },
-  "uxt-ai-plan-note": {
-   "kind": "styled",
-   "sources": [
-    "PART AH (new)"
-   ],
-   "scope": ".uxt-ai",
-   "scopes": [
-    ".uxt-ai"
-   ],
-   "example": ".uxt-ai .uxt-ai-plan-note",
-   "usedIn": [
-    "partials/graphics/ai-hero-scene.html"
-   ]
-  },
-  "uxt-ai-relay": {
-   "kind": "styled",
-   "sources": [
-    "PART AH (new)"
-   ],
-   "scope": ".uxt-ai",
-   "scopes": [
-    ".uxt-ai"
-   ],
-   "example": ".uxt-ai .uxt-ai-relay b",
    "usedIn": [
     "partials/sections/ai-parts.html"
    ]
@@ -4415,6 +4327,1465 @@
    "example": ".uxt-ai .uxt-ai-table th",
    "usedIn": [
     "partials/sections/ai-get.html"
+   ]
+  },
+  "uxt-ai-orb": {
+   "kind": "styled",
+   "sources": [
+    "PART AH (new)"
+   ],
+   "scope": ".uxt-ai",
+   "scopes": [
+    ".uxt-ai"
+   ],
+   "example": ".uxt-ai .uxt-ai-orb",
+   "usedIn": [
+    "partials/graphics/ai-hero-scene.html",
+    "partials/sections/ai-answers.html",
+    "partials/sections/ai-levels.html",
+    "partials/sections/ai-parts.html",
+    "partials/sections/ai-people.html"
+   ]
+  },
+  "uxt-ai-app-head": {
+   "kind": "styled",
+   "sources": [
+    "PART AH (new)"
+   ],
+   "scope": ".uxt-ai",
+   "scopes": [
+    ".uxt-ai"
+   ],
+   "example": ".uxt-ai .uxt-ai-app-head",
+   "usedIn": [
+    "partials/sections/ai-levels.html",
+    "partials/sections/ai-parts.html",
+    "partials/sections/ai-people.html"
+   ]
+  },
+  "uxt-ai-agent-head": {
+   "kind": "styled",
+   "sources": [
+    "PART AH (new)"
+   ],
+   "scope": ".uxt-ai",
+   "scopes": [
+    ".uxt-ai"
+   ],
+   "example": ".uxt-ai .uxt-ai-agent-head",
+   "usedIn": [
+    "partials/graphics/ai-hero-scene.html"
+   ]
+  },
+  "uxt-ai-app": {
+   "kind": "styled",
+   "sources": [
+    "PART AH (new)"
+   ],
+   "scope": ".uxt-ai",
+   "scopes": [
+    ".uxt-ai"
+   ],
+   "example": ".uxt-ai .uxt-ai-app",
+   "usedIn": [
+    "partials/sections/ai-parts.html"
+   ]
+  },
+  "uxt-ai-app-body": {
+   "kind": "styled",
+   "sources": [
+    "PART AH (new)"
+   ],
+   "scope": ".uxt-ai",
+   "scopes": [
+    ".uxt-ai"
+   ],
+   "example": ".uxt-ai .uxt-ai-app-body",
+   "usedIn": [
+    "partials/sections/ai-parts.html"
+   ]
+  },
+  "uxt-ai-swap": {
+   "kind": "styled",
+   "sources": [
+    "PART AH (new)"
+   ],
+   "scope": ".uxt-ai",
+   "scopes": [
+    ".uxt-ai"
+   ],
+   "example": ".uxt-ai .uxt-ai-swap",
+   "usedIn": [
+    "partials/graphics/ai-hero-scene.html",
+    "partials/sections/ai-answers.html",
+    "partials/sections/ai-levels.html",
+    "partials/sections/ai-parts.html",
+    "partials/sections/ai-people.html"
+   ]
+  },
+  "uxt-ai-stream": {
+   "kind": "styled",
+   "sources": [
+    "PART AH (new)"
+   ],
+   "scope": ".uxt-ai",
+   "scopes": [
+    ".uxt-ai"
+   ],
+   "example": ".uxt-ai .uxt-ai-stream",
+   "usedIn": [
+    "partials/graphics/ai-hero-scene.html",
+    "partials/sections/ai-answers.html",
+    "partials/sections/ai-levels.html",
+    "partials/sections/ai-parts.html",
+    "partials/sections/ai-people.html"
+   ]
+  },
+  "uxt-ai-rest": {
+   "kind": "styled",
+   "sources": [
+    "PART AH (new)"
+   ],
+   "scope": ".uxt-ai",
+   "scopes": [
+    ".uxt-ai"
+   ],
+   "example": ".uxt-ai [class*=\"\"]:not(.uxt-ai-rest)",
+   "usedIn": [
+    "partials/graphics/ai-hero-scene.html",
+    "partials/sections/ai-parts.html"
+   ]
+  },
+  "uxt-ai-cursor": {
+   "kind": "styled",
+   "sources": [
+    "PART AH (new)"
+   ],
+   "scope": ".uxt-ai",
+   "scopes": [
+    ".uxt-ai"
+   ],
+   "example": ".uxt-ai .uxt-ai-cursor",
+   "usedIn": [
+    "partials/graphics/ai-hero-scene.html",
+    "partials/sections/ai-parts.html"
+   ]
+  },
+  "uxt-ai-think": {
+   "kind": "styled",
+   "sources": [
+    "PART AH (new)"
+   ],
+   "scope": ".uxt-ai",
+   "scopes": [
+    ".uxt-ai"
+   ],
+   "example": ".uxt-ai .uxt-ai-think",
+   "usedIn": [
+    "partials/graphics/ai-hero-scene.html",
+    "partials/sections/ai-answers.html",
+    "partials/sections/ai-levels.html",
+    "partials/sections/ai-parts.html",
+    "partials/sections/ai-people.html"
+   ]
+  },
+  "uxt-ai-wait": {
+   "kind": "styled",
+   "sources": [
+    "PART AH (new)"
+   ],
+   "scope": ".uxt-ai",
+   "scopes": [
+    ".uxt-ai"
+   ],
+   "example": ".uxt-ai .uxt-ai-wait",
+   "usedIn": [
+    "partials/sections/ai-answers.html",
+    "partials/sections/ai-parts.html"
+   ]
+  },
+  "uxt-ai-dots": {
+   "kind": "styled",
+   "sources": [
+    "PART AH (new)"
+   ],
+   "scope": ".uxt-ai",
+   "scopes": [
+    ".uxt-ai"
+   ],
+   "example": ".uxt-ai .uxt-ai-dots",
+   "usedIn": [
+    "partials/sections/ai-answers.html",
+    "partials/sections/ai-parts.html"
+   ]
+  },
+  "uxt-ai-work-icon": {
+   "kind": "styled",
+   "sources": [
+    "PART AH (new)"
+   ],
+   "scope": ".uxt-ai",
+   "scopes": [
+    ".uxt-ai"
+   ],
+   "example": ".uxt-ai .uxt-ai-work-icon",
+   "usedIn": [
+    "partials/graphics/ai-hero-scene.html",
+    "partials/sections/ai-parts.html"
+   ]
+  },
+  "uxt-ai-spin": {
+   "kind": "styled",
+   "sources": [
+    "PART AH (new)"
+   ],
+   "scope": ".uxt-ai",
+   "scopes": [
+    ".uxt-ai"
+   ],
+   "example": ".uxt-ai .uxt-ai-spin::before",
+   "usedIn": [
+    "partials/graphics/ai-hero-scene.html",
+    "partials/sections/ai-parts.html"
+   ]
+  },
+  "uxt-ai-ok": {
+   "kind": "styled",
+   "sources": [
+    "PART AH (new)"
+   ],
+   "scope": ".uxt-ai",
+   "scopes": [
+    ".uxt-ai"
+   ],
+   "example": ".uxt-ai .uxt-ai-ok",
+   "usedIn": [
+    "partials/graphics/ai-hero-scene.html",
+    "partials/sections/ai-parts.html"
+   ]
+  },
+  "uxt-ai-cite": {
+   "kind": "styled",
+   "sources": [
+    "PART AH (new)"
+   ],
+   "scope": ".uxt-ai",
+   "scopes": [
+    ".uxt-ai"
+   ],
+   "example": ".uxt-ai .uxt-ai-cite",
+   "usedIn": [
+    "partials/graphics/ai-hero-scene.html",
+    "partials/sections/ai-answers.html"
+   ]
+  },
+  "uxt-ai-composer": {
+   "kind": "styled",
+   "sources": [
+    "PART AH (new)"
+   ],
+   "scope": ".uxt-ai",
+   "scopes": [
+    ".uxt-ai"
+   ],
+   "example": ".uxt-ai .uxt-ai-composer",
+   "usedIn": [
+    "partials/graphics/ai-hero-scene.html",
+    "partials/sections/ai-parts.html"
+   ]
+  },
+  "uxt-ai-hint": {
+   "kind": "styled",
+   "sources": [
+    "PART AH (new)"
+   ],
+   "scope": ".uxt-ai",
+   "scopes": [
+    ".uxt-ai"
+   ],
+   "example": ".uxt-ai .uxt-ai-hint",
+   "usedIn": [
+    "partials/graphics/ai-hero-scene.html",
+    "partials/sections/ai-parts.html"
+   ]
+  },
+  "uxt-ai-typed": {
+   "kind": "styled",
+   "sources": [
+    "PART AH (new)"
+   ],
+   "scope": ".uxt-ai",
+   "scopes": [
+    ".uxt-ai"
+   ],
+   "example": ".uxt-ai .uxt-ai-typed",
+   "usedIn": [
+    "partials/graphics/ai-hero-scene.html",
+    "partials/sections/ai-parts.html"
+   ]
+  },
+  "uxt-ai-send": {
+   "kind": "styled",
+   "sources": [
+    "PART AH (new)"
+   ],
+   "scope": ".uxt-ai",
+   "scopes": [
+    ".uxt-ai"
+   ],
+   "example": ".uxt-ai .uxt-ai-send",
+   "usedIn": [
+    "partials/graphics/ai-hero-scene.html",
+    "partials/sections/ai-parts.html"
+   ]
+  },
+  "uxt-ai-voice": {
+   "kind": "styled",
+   "sources": [
+    "PART AH (new)"
+   ],
+   "scope": ".uxt-ai",
+   "scopes": [
+    ".uxt-ai"
+   ],
+   "example": ".uxt-ai .uxt-ai-voice",
+   "usedIn": [
+    "partials/sections/ai-parts.html"
+   ]
+  },
+  "uxt-ai-sent": {
+   "kind": "styled",
+   "sources": [
+    "PART AH (new)"
+   ],
+   "scope": ".uxt-ai",
+   "scopes": [
+    ".uxt-ai"
+   ],
+   "example": ".uxt-ai .uxt-ai-sent",
+   "usedIn": [
+    "partials/graphics/ai-hero-scene.html",
+    "partials/sections/ai-parts.html"
+   ]
+  },
+  "uxt-ai-log-list": {
+   "kind": "styled",
+   "sources": [
+    "PART AH (new)"
+   ],
+   "scope": ".uxt-ai",
+   "scopes": [
+    ".uxt-ai"
+   ],
+   "example": ".uxt-ai .uxt-ai-log-list .uxt-ai-swap",
+   "usedIn": [
+    "partials/sections/ai-parts.html"
+   ]
+  },
+  "uxt-ai-live": {
+   "kind": "styled",
+   "sources": [
+    "PART AH (new)"
+   ],
+   "scope": ".uxt-ai",
+   "scopes": [
+    ".uxt-ai"
+   ],
+   "example": ".uxt-ai .uxt-ai-live",
+   "usedIn": [
+    "partials/graphics/ai-hero-scene.html",
+    "partials/sections/ai-answers.html",
+    "partials/sections/ai-levels.html",
+    "partials/sections/ai-parts.html",
+    "partials/sections/ai-people.html"
+   ]
+  },
+  "uxt-ai-live-slow": {
+   "kind": "styled",
+   "sources": [
+    "PART AH (new)"
+   ],
+   "scope": ".uxt-ai",
+   "scopes": [
+    ".uxt-ai"
+   ],
+   "example": ".uxt-ai .uxt-ai-live-slow",
+   "usedIn": [
+    "partials/graphics/ai-hero-scene.html"
+   ]
+  },
+  "uxt-ai-press": {
+   "kind": "styled",
+   "sources": [
+    "PART AH (new)"
+   ],
+   "scope": ".uxt-ai",
+   "scopes": [
+    ".uxt-ai"
+   ],
+   "example": ".uxt-ai .uxt-ai-live .uxt-ai-press",
+   "usedIn": [
+    "partials/graphics/ai-hero-scene.html",
+    "partials/sections/ai-parts.html"
+   ]
+  },
+  "uxt-ai-progress": {
+   "kind": "styled",
+   "sources": [
+    "PART AH (new)"
+   ],
+   "scope": ".uxt-ai",
+   "scopes": [
+    ".uxt-ai"
+   ],
+   "example": ".uxt-ai .uxt-ai-progress i",
+   "usedIn": [
+    "partials/sections/ai-parts.html"
+   ]
+  },
+  "uxt-ai-bars": {
+   "kind": "styled",
+   "sources": [
+    "PART AH (new)"
+   ],
+   "scope": ".uxt-ai",
+   "scopes": [
+    ".uxt-ai"
+   ],
+   "example": ".uxt-ai .uxt-ai-bars i",
+   "usedIn": [
+    "partials/sections/ai-parts.html"
+   ]
+  },
+  "uxt-ai-at-1": {
+   "kind": "styled",
+   "sources": [
+    "PART AH (new)"
+   ],
+   "scope": ".uxt-ai",
+   "scopes": [
+    ".uxt-ai"
+   ],
+   "example": ".uxt-ai .uxt-ai-at-1",
+   "usedIn": [
+    "partials/sections/ai-parts.html",
+    "partials/sections/ai-people.html"
+   ]
+  },
+  "uxt-ai-at-2": {
+   "kind": "styled",
+   "sources": [
+    "PART AH (new)"
+   ],
+   "scope": ".uxt-ai",
+   "scopes": [
+    ".uxt-ai"
+   ],
+   "example": ".uxt-ai .uxt-ai-at-2",
+   "usedIn": [
+    "partials/graphics/ai-hero-scene.html",
+    "partials/sections/ai-parts.html"
+   ]
+  },
+  "uxt-ai-at-3": {
+   "kind": "styled",
+   "sources": [
+    "PART AH (new)"
+   ],
+   "scope": ".uxt-ai",
+   "scopes": [
+    ".uxt-ai"
+   ],
+   "example": ".uxt-ai .uxt-ai-at-3",
+   "usedIn": [
+    "partials/graphics/ai-hero-scene.html",
+    "partials/sections/ai-answers.html",
+    "partials/sections/ai-parts.html",
+    "partials/sections/ai-people.html"
+   ]
+  },
+  "uxt-ai-at-4": {
+   "kind": "styled",
+   "sources": [
+    "PART AH (new)"
+   ],
+   "scope": ".uxt-ai",
+   "scopes": [
+    ".uxt-ai"
+   ],
+   "example": ".uxt-ai .uxt-ai-at-4",
+   "usedIn": [
+    "partials/graphics/ai-hero-scene.html",
+    "partials/sections/ai-answers.html",
+    "partials/sections/ai-levels.html",
+    "partials/sections/ai-parts.html"
+   ]
+  },
+  "uxt-ai-at-5": {
+   "kind": "styled",
+   "sources": [
+    "PART AH (new)"
+   ],
+   "scope": ".uxt-ai",
+   "scopes": [
+    ".uxt-ai"
+   ],
+   "example": ".uxt-ai .uxt-ai-at-5",
+   "usedIn": [
+    "partials/graphics/ai-hero-scene.html",
+    "partials/sections/ai-answers.html",
+    "partials/sections/ai-levels.html",
+    "partials/sections/ai-parts.html",
+    "partials/sections/ai-people.html"
+   ]
+  },
+  "uxt-ai-at-6": {
+   "kind": "styled",
+   "sources": [
+    "PART AH (new)"
+   ],
+   "scope": ".uxt-ai",
+   "scopes": [
+    ".uxt-ai"
+   ],
+   "example": ".uxt-ai .uxt-ai-at-6",
+   "usedIn": [
+    "partials/graphics/ai-hero-scene.html",
+    "partials/sections/ai-answers.html",
+    "partials/sections/ai-levels.html",
+    "partials/sections/ai-parts.html"
+   ]
+  },
+  "uxt-ai-at-7": {
+   "kind": "styled",
+   "sources": [
+    "PART AH (new)"
+   ],
+   "scope": ".uxt-ai",
+   "scopes": [
+    ".uxt-ai"
+   ],
+   "example": ".uxt-ai .uxt-ai-at-7",
+   "usedIn": [
+    "partials/sections/ai-parts.html"
+   ]
+  },
+  "uxt-ai-at-9": {
+   "kind": "styled",
+   "sources": [
+    "PART AH (new)"
+   ],
+   "scope": ".uxt-ai",
+   "scopes": [
+    ".uxt-ai"
+   ],
+   "example": ".uxt-ai .uxt-ai-at-9",
+   "usedIn": [
+    "partials/graphics/ai-hero-scene.html"
+   ]
+  },
+  "uxt-ai-only-0-1": {
+   "kind": "styled",
+   "sources": [
+    "PART AH (new)"
+   ],
+   "scope": ".uxt-ai",
+   "scopes": [
+    ".uxt-ai"
+   ],
+   "example": ".uxt-ai .uxt-ai-only-0-1",
+   "usedIn": [
+    "partials/graphics/ai-hero-scene.html"
+   ]
+  },
+  "uxt-ai-only-0-2": {
+   "kind": "styled",
+   "sources": [
+    "PART AH (new)"
+   ],
+   "scope": ".uxt-ai",
+   "scopes": [
+    ".uxt-ai"
+   ],
+   "example": ".uxt-ai .uxt-ai-only-0-2",
+   "usedIn": [
+    "partials/graphics/ai-hero-scene.html",
+    "partials/sections/ai-levels.html",
+    "partials/sections/ai-parts.html",
+    "partials/sections/ai-people.html"
+   ]
+  },
+  "uxt-ai-only-0-3": {
+   "kind": "styled",
+   "sources": [
+    "PART AH (new)"
+   ],
+   "scope": ".uxt-ai",
+   "scopes": [
+    ".uxt-ai"
+   ],
+   "example": ".uxt-ai .uxt-ai-only-0-3",
+   "usedIn": [
+    "partials/sections/ai-parts.html"
+   ]
+  },
+  "uxt-ai-only-1-2": {
+   "kind": "styled",
+   "sources": [
+    "PART AH (new)"
+   ],
+   "scope": ".uxt-ai",
+   "scopes": [
+    ".uxt-ai"
+   ],
+   "example": ".uxt-ai .uxt-ai-only-1-2",
+   "usedIn": [
+    "partials/sections/ai-answers.html",
+    "partials/sections/ai-parts.html"
+   ]
+  },
+  "uxt-ai-only-1-4": {
+   "kind": "styled",
+   "sources": [
+    "PART AH (new)"
+   ],
+   "scope": ".uxt-ai",
+   "scopes": [
+    ".uxt-ai"
+   ],
+   "example": ".uxt-ai .uxt-ai-only-1-4",
+   "usedIn": [
+    "partials/sections/ai-parts.html"
+   ]
+  },
+  "uxt-ai-only-2-4": {
+   "kind": "styled",
+   "sources": [
+    "PART AH (new)"
+   ],
+   "scope": ".uxt-ai",
+   "scopes": [
+    ".uxt-ai"
+   ],
+   "example": ".uxt-ai .uxt-ai-only-2-4",
+   "usedIn": [
+    "partials/sections/ai-parts.html"
+   ]
+  },
+  "uxt-ai-only-2-13": {
+   "kind": "styled",
+   "sources": [
+    "PART AH (new)"
+   ],
+   "scope": ".uxt-ai",
+   "scopes": [
+    ".uxt-ai"
+   ],
+   "example": ".uxt-ai .uxt-ai-only-2-13",
+   "usedIn": [
+    "partials/graphics/ai-hero-scene.html"
+   ]
+  },
+  "uxt-ai-only-3-4": {
+   "kind": "styled",
+   "sources": [
+    "PART AH (new)"
+   ],
+   "scope": ".uxt-ai",
+   "scopes": [
+    ".uxt-ai"
+   ],
+   "example": ".uxt-ai .uxt-ai-only-3-4",
+   "usedIn": [
+    "partials/graphics/ai-hero-scene.html",
+    "partials/sections/ai-parts.html"
+   ]
+  },
+  "uxt-ai-only-3-9": {
+   "kind": "styled",
+   "sources": [
+    "PART AH (new)"
+   ],
+   "scope": ".uxt-ai",
+   "scopes": [
+    ".uxt-ai"
+   ],
+   "example": ".uxt-ai .uxt-ai-only-3-9",
+   "usedIn": [
+    "partials/graphics/ai-hero-scene.html"
+   ]
+  },
+  "uxt-ai-only-3-13": {
+   "kind": "styled",
+   "sources": [
+    "PART AH (new)"
+   ],
+   "scope": ".uxt-ai",
+   "scopes": [
+    ".uxt-ai"
+   ],
+   "example": ".uxt-ai .uxt-ai-only-3-13",
+   "usedIn": [
+    "partials/sections/ai-parts.html"
+   ]
+  },
+  "uxt-ai-only-4-5": {
+   "kind": "styled",
+   "sources": [
+    "PART AH (new)"
+   ],
+   "scope": ".uxt-ai",
+   "scopes": [
+    ".uxt-ai"
+   ],
+   "example": ".uxt-ai .uxt-ai-only-4-5",
+   "usedIn": [
+    "partials/graphics/ai-hero-scene.html",
+    "partials/sections/ai-parts.html"
+   ]
+  },
+  "uxt-ai-only-4-13": {
+   "kind": "styled",
+   "sources": [
+    "PART AH (new)"
+   ],
+   "scope": ".uxt-ai",
+   "scopes": [
+    ".uxt-ai"
+   ],
+   "example": ".uxt-ai .uxt-ai-only-4-13",
+   "usedIn": [
+    "partials/sections/ai-parts.html"
+   ]
+  },
+  "uxt-ai-only-5-6": {
+   "kind": "styled",
+   "sources": [
+    "PART AH (new)"
+   ],
+   "scope": ".uxt-ai",
+   "scopes": [
+    ".uxt-ai"
+   ],
+   "example": ".uxt-ai .uxt-ai-only-5-6",
+   "usedIn": [
+    "partials/graphics/ai-hero-scene.html",
+    "partials/sections/ai-parts.html"
+   ]
+  },
+  "uxt-ai-only-6-7": {
+   "kind": "styled",
+   "sources": [
+    "PART AH (new)"
+   ],
+   "scope": ".uxt-ai",
+   "scopes": [
+    ".uxt-ai"
+   ],
+   "example": ".uxt-ai .uxt-ai-only-6-7",
+   "usedIn": [
+    "partials/graphics/ai-hero-scene.html"
+   ]
+  },
+  "uxt-ai-only-6-9": {
+   "kind": "styled",
+   "sources": [
+    "PART AH (new)"
+   ],
+   "scope": ".uxt-ai",
+   "scopes": [
+    ".uxt-ai"
+   ],
+   "example": ".uxt-ai .uxt-ai-only-6-9",
+   "usedIn": [
+    "partials/sections/ai-parts.html"
+   ]
+  },
+  "uxt-ai-only-7-10": {
+   "kind": "styled",
+   "sources": [
+    "PART AH (new)"
+   ],
+   "scope": ".uxt-ai",
+   "scopes": [
+    ".uxt-ai"
+   ],
+   "example": ".uxt-ai .uxt-ai-only-7-10",
+   "usedIn": [
+    "partials/sections/ai-parts.html"
+   ]
+  },
+  "uxt-ai-only-9-11": {
+   "kind": "styled",
+   "sources": [
+    "PART AH (new)"
+   ],
+   "scope": ".uxt-ai",
+   "scopes": [
+    ".uxt-ai"
+   ],
+   "example": ".uxt-ai .uxt-ai-only-9-11",
+   "usedIn": [
+    "partials/graphics/ai-hero-scene.html"
+   ]
+  },
+  "uxt-ai-only-9-13": {
+   "kind": "styled",
+   "sources": [
+    "PART AH (new)"
+   ],
+   "scope": ".uxt-ai",
+   "scopes": [
+    ".uxt-ai"
+   ],
+   "example": ".uxt-ai .uxt-ai-only-9-13",
+   "usedIn": [
+    "partials/sections/ai-parts.html"
+   ]
+  },
+  "uxt-ai-only-10-13": {
+   "kind": "styled",
+   "sources": [
+    "PART AH (new)"
+   ],
+   "scope": ".uxt-ai",
+   "scopes": [
+    ".uxt-ai"
+   ],
+   "example": ".uxt-ai .uxt-ai-only-10-13",
+   "usedIn": [
+    "partials/sections/ai-parts.html"
+   ]
+  },
+  "uxt-ai-only-11-13": {
+   "kind": "styled",
+   "sources": [
+    "PART AH (new)"
+   ],
+   "scope": ".uxt-ai",
+   "scopes": [
+    ".uxt-ai"
+   ],
+   "example": ".uxt-ai .uxt-ai-only-11-13",
+   "usedIn": [
+    "partials/graphics/ai-hero-scene.html"
+   ]
+  },
+  "uxt-ai-from-0": {
+   "kind": "styled",
+   "sources": [
+    "PART AH (new)"
+   ],
+   "scope": ".uxt-ai",
+   "scopes": [
+    ".uxt-ai"
+   ],
+   "example": ".uxt-ai .uxt-ai-from-0 i",
+   "usedIn": [
+    "partials/graphics/ai-hero-scene.html"
+   ]
+  },
+  "uxt-ai-from-2": {
+   "kind": "styled",
+   "sources": [
+    "PART AH (new)"
+   ],
+   "scope": ".uxt-ai",
+   "scopes": [
+    ".uxt-ai"
+   ],
+   "example": ".uxt-ai .uxt-ai-from-2 i",
+   "usedIn": [
+    "partials/sections/ai-answers.html",
+    "partials/sections/ai-levels.html",
+    "partials/sections/ai-parts.html",
+    "partials/sections/ai-people.html"
+   ]
+  },
+  "uxt-ai-from-3": {
+   "kind": "styled",
+   "sources": [
+    "PART AH (new)"
+   ],
+   "scope": ".uxt-ai",
+   "scopes": [
+    ".uxt-ai"
+   ],
+   "example": ".uxt-ai .uxt-ai-from-3 i",
+   "usedIn": [
+    "partials/sections/ai-levels.html"
+   ]
+  },
+  "uxt-ai-from-4": {
+   "kind": "styled",
+   "sources": [
+    "PART AH (new)"
+   ],
+   "scope": ".uxt-ai",
+   "scopes": [
+    ".uxt-ai"
+   ],
+   "example": ".uxt-ai .uxt-ai-from-4 i",
+   "usedIn": [
+    "partials/sections/ai-parts.html"
+   ]
+  },
+  "uxt-ai-from-5": {
+   "kind": "styled",
+   "sources": [
+    "PART AH (new)"
+   ],
+   "scope": ".uxt-ai",
+   "scopes": [
+    ".uxt-ai"
+   ],
+   "example": ".uxt-ai .uxt-ai-from-5 i",
+   "usedIn": [
+    "partials/sections/ai-parts.html"
+   ]
+  },
+  "uxt-ai-from-6": {
+   "kind": "styled",
+   "sources": [
+    "PART AH (new)"
+   ],
+   "scope": ".uxt-ai",
+   "scopes": [
+    ".uxt-ai"
+   ],
+   "example": ".uxt-ai .uxt-ai-from-6 i",
+   "usedIn": [
+    "partials/sections/ai-parts.html"
+   ]
+  },
+  "uxt-ai-from-7": {
+   "kind": "styled",
+   "sources": [
+    "PART AH (new)"
+   ],
+   "scope": ".uxt-ai",
+   "scopes": [
+    ".uxt-ai"
+   ],
+   "example": ".uxt-ai .uxt-ai-from-7 i",
+   "usedIn": [
+    "partials/graphics/ai-hero-scene.html"
+   ]
+  },
+  "uxt-ai-cursor-8": {
+   "kind": "styled",
+   "sources": [
+    "PART AH (new)"
+   ],
+   "scope": ".uxt-ai",
+   "scopes": [
+    ".uxt-ai"
+   ],
+   "example": ".uxt-ai .uxt-ai-cursor-8",
+   "usedIn": [
+    "partials/sections/ai-parts.html"
+   ]
+  },
+  "uxt-ai-cursor-9": {
+   "kind": "styled",
+   "sources": [
+    "PART AH (new)"
+   ],
+   "scope": ".uxt-ai",
+   "scopes": [
+    ".uxt-ai"
+   ],
+   "example": ".uxt-ai .uxt-ai-cursor-9",
+   "usedIn": [
+    "partials/sections/ai-parts.html"
+   ]
+  },
+  "uxt-ai-cursor-10": {
+   "kind": "styled",
+   "sources": [
+    "PART AH (new)"
+   ],
+   "scope": ".uxt-ai",
+   "scopes": [
+    ".uxt-ai"
+   ],
+   "example": ".uxt-ai .uxt-ai-cursor-10",
+   "usedIn": [
+    "partials/graphics/ai-hero-scene.html"
+   ]
+  },
+  "uxt-ai-live-once": {
+   "kind": "styled",
+   "sources": [
+    "PART AH (new)"
+   ],
+   "scope": ".uxt-ai",
+   "scopes": [
+    ".uxt-ai"
+   ],
+   "example": ".uxt-ai .uxt-ai-live-once [class*=\"\"]",
+   "usedIn": [
+    "partials/sections/ai-levels.html"
+   ]
+  },
+  "uxt-ai-pick-one": {
+   "kind": "styled",
+   "sources": [
+    "PART AH (new)"
+   ],
+   "scope": ".uxt-ai",
+   "scopes": [
+    ".uxt-ai"
+   ],
+   "example": ".uxt-ai .uxt-ai-pick-one:checked ~ .uxt-ai-level-stage .uxt-ai-level-one .uxt-ai-think",
+   "usedIn": [
+    "partials/sections/ai-levels.html"
+   ]
+  },
+  "uxt-ai-level-stage": {
+   "kind": "styled",
+   "sources": [
+    "PART AH (new)"
+   ],
+   "scope": ".uxt-ai",
+   "scopes": [
+    ".uxt-ai"
+   ],
+   "example": ".uxt-ai .uxt-ai-pick-one:checked ~ .uxt-ai-level-stage .uxt-ai-level-one .uxt-ai-think",
+   "usedIn": [
+    "partials/sections/ai-levels.html"
+   ]
+  },
+  "uxt-ai-level-one": {
+   "kind": "styled",
+   "sources": [
+    "PART AH (new)"
+   ],
+   "scope": ".uxt-ai",
+   "scopes": [
+    ".uxt-ai"
+   ],
+   "example": ".uxt-ai .uxt-ai-pick-one:checked ~ .uxt-ai-level-stage .uxt-ai-level-one .uxt-ai-think",
+   "usedIn": [
+    "partials/sections/ai-levels.html"
+   ]
+  },
+  "uxt-ai-pick-two": {
+   "kind": "styled",
+   "sources": [
+    "PART AH (new)"
+   ],
+   "scope": ".uxt-ai",
+   "scopes": [
+    ".uxt-ai"
+   ],
+   "example": ".uxt-ai .uxt-ai-pick-two:checked ~ .uxt-ai-level-stage .uxt-ai-level-two .uxt-ai-think",
+   "usedIn": [
+    "partials/sections/ai-levels.html"
+   ]
+  },
+  "uxt-ai-level-two": {
+   "kind": "styled",
+   "sources": [
+    "PART AH (new)"
+   ],
+   "scope": ".uxt-ai",
+   "scopes": [
+    ".uxt-ai"
+   ],
+   "example": ".uxt-ai .uxt-ai-pick-two:checked ~ .uxt-ai-level-stage .uxt-ai-level-two .uxt-ai-think",
+   "usedIn": [
+    "partials/sections/ai-levels.html"
+   ]
+  },
+  "uxt-ai-pick-three": {
+   "kind": "styled",
+   "sources": [
+    "PART AH (new)"
+   ],
+   "scope": ".uxt-ai",
+   "scopes": [
+    ".uxt-ai"
+   ],
+   "example": ".uxt-ai .uxt-ai-pick-three:checked ~ .uxt-ai-level-stage .uxt-ai-level-three .uxt-ai-think",
+   "usedIn": [
+    "partials/sections/ai-levels.html"
+   ]
+  },
+  "uxt-ai-level-three": {
+   "kind": "styled",
+   "sources": [
+    "PART AH (new)"
+   ],
+   "scope": ".uxt-ai",
+   "scopes": [
+    ".uxt-ai"
+   ],
+   "example": ".uxt-ai .uxt-ai-pick-three:checked ~ .uxt-ai-level-stage .uxt-ai-level-three .uxt-ai-think",
+   "usedIn": [
+    "partials/sections/ai-levels.html"
+   ]
+  },
+  "uxt-ai-pick-four": {
+   "kind": "styled",
+   "sources": [
+    "PART AH (new)"
+   ],
+   "scope": ".uxt-ai",
+   "scopes": [
+    ".uxt-ai"
+   ],
+   "example": ".uxt-ai .uxt-ai-pick-four:checked ~ .uxt-ai-level-stage .uxt-ai-level-four .uxt-ai-think",
+   "usedIn": [
+    "partials/sections/ai-levels.html"
+   ]
+  },
+  "uxt-ai-level-four": {
+   "kind": "styled",
+   "sources": [
+    "PART AH (new)"
+   ],
+   "scope": ".uxt-ai",
+   "scopes": [
+    ".uxt-ai"
+   ],
+   "example": ".uxt-ai .uxt-ai-pick-four:checked ~ .uxt-ai-level-stage .uxt-ai-level-four .uxt-ai-think",
+   "usedIn": [
+    "partials/sections/ai-levels.html"
+   ]
+  },
+  "uxt-ai-stop": {
+   "kind": "styled",
+   "sources": [
+    "PART AH (new)"
+   ],
+   "scope": "global",
+   "scopes": [],
+   "example": ".uxt-ai:has(.uxt-ai-stop:checked) .uxt-ai-live",
+   "usedIn": [
+    "partials/graphics/ai-hero-scene.html"
+   ]
+  },
+  "uxt-ai-stop-label": {
+   "kind": "styled",
+   "sources": [
+    "PART AH (new)"
+   ],
+   "scope": ".uxt-ai",
+   "scopes": [
+    ".uxt-ai"
+   ],
+   "example": ".uxt-ai .uxt-ai-stop-label",
+   "usedIn": [
+    "partials/graphics/ai-hero-scene.html"
+   ]
+  },
+  "uxt-ai-stop-off": {
+   "kind": "styled",
+   "sources": [
+    "PART AH (new)"
+   ],
+   "scope": ".uxt-ai",
+   "scopes": [
+    ".uxt-ai"
+   ],
+   "example": ".uxt-ai .uxt-ai-stop-label .uxt-ai-stop-off",
+   "usedIn": [
+    "partials/graphics/ai-hero-scene.html"
+   ]
+  },
+  "uxt-ai-stop-on": {
+   "kind": "styled",
+   "sources": [
+    "PART AH (new)"
+   ],
+   "scope": ".uxt-ai",
+   "scopes": [
+    ".uxt-ai"
+   ],
+   "example": ".uxt-ai .uxt-ai-stop:checked + .uxt-ai-stop-label .uxt-ai-stop-on",
+   "usedIn": [
+    "partials/graphics/ai-hero-scene.html"
+   ]
+  },
+  "uxt-ai-states": {
+   "kind": "styled",
+   "sources": [
+    "PART AH (new)"
+   ],
+   "scope": ".uxt-ai",
+   "scopes": [
+    ".uxt-ai"
+   ],
+   "example": ".uxt-ai .uxt-ai-states",
+   "usedIn": [
+    "partials/graphics/ai-hero-scene.html"
+   ]
+  },
+  "uxt-ai-chip": {
+   "kind": "styled",
+   "sources": [
+    "PART AH (new)"
+   ],
+   "scope": ".uxt-ai",
+   "scopes": [
+    ".uxt-ai"
+   ],
+   "example": ".uxt-ai .uxt-ai-chip",
+   "usedIn": [
+    "partials/graphics/ai-hero-scene.html"
+   ]
+  },
+  "uxt-ai-chip-work": {
+   "kind": "styled",
+   "sources": [
+    "PART AH (new)"
+   ],
+   "scope": ".uxt-ai",
+   "scopes": [
+    ".uxt-ai"
+   ],
+   "example": ".uxt-ai .uxt-ai-chip-work",
+   "usedIn": [
+    "partials/graphics/ai-hero-scene.html"
+   ]
+  },
+  "uxt-ai-chip-done": {
+   "kind": "styled",
+   "sources": [
+    "PART AH (new)"
+   ],
+   "scope": ".uxt-ai",
+   "scopes": [
+    ".uxt-ai"
+   ],
+   "example": ".uxt-ai .uxt-ai-chip-done",
+   "usedIn": [
+    "partials/graphics/ai-hero-scene.html"
+   ]
+  },
+  "uxt-ai-thread": {
+   "kind": "styled",
+   "sources": [
+    "PART AH (new)"
+   ],
+   "scope": ".uxt-ai",
+   "scopes": [
+    ".uxt-ai"
+   ],
+   "example": ".uxt-ai .uxt-ai-thread",
+   "usedIn": [
+    "partials/graphics/ai-hero-scene.html"
+   ]
+  },
+  "uxt-ai-steps": {
+   "kind": "styled",
+   "sources": [
+    "PART AH (new)"
+   ],
+   "scope": ".uxt-ai",
+   "scopes": [
+    ".uxt-ai"
+   ],
+   "example": ".uxt-ai .uxt-ai-steps",
+   "usedIn": [
+    "partials/graphics/ai-hero-scene.html"
+   ]
+  },
+  "uxt-ai-answer": {
+   "kind": "styled",
+   "sources": [
+    "PART AH (new)"
+   ],
+   "scope": ".uxt-ai",
+   "scopes": [
+    ".uxt-ai"
+   ],
+   "example": ".uxt-ai .uxt-ai-answer",
+   "usedIn": [
+    "partials/graphics/ai-hero-scene.html"
+   ]
+  },
+  "uxt-ai-approve": {
+   "kind": "styled",
+   "sources": [
+    "PART AH (new)"
+   ],
+   "scope": ".uxt-ai",
+   "scopes": [
+    ".uxt-ai"
+   ],
+   "example": ".uxt-ai .uxt-ai-approve",
+   "usedIn": [
+    "partials/graphics/ai-hero-scene.html"
+   ]
+  },
+  "uxt-ai-turn": {
+   "kind": "styled",
+   "sources": [
+    "PART AH (new)"
+   ],
+   "scope": ".uxt-ai",
+   "scopes": [
+    ".uxt-ai"
+   ],
+   "example": ".uxt-ai .uxt-ai-turn",
+   "usedIn": [
+    "partials/sections/ai-answers.html"
+   ]
+  },
+  "uxt-ai-meter": {
+   "kind": "styled",
+   "sources": [
+    "PART AH (new)"
+   ],
+   "scope": ".uxt-ai",
+   "scopes": [
+    ".uxt-ai"
+   ],
+   "example": ".uxt-ai .uxt-ai-meter",
+   "usedIn": [
+    "partials/sections/ai-answers.html"
+   ]
+  },
+  "uxt-ai-pair": {
+   "kind": "styled",
+   "sources": [
+    "PART AH (new)"
+   ],
+   "scope": ".uxt-ai",
+   "scopes": [
+    ".uxt-ai"
+   ],
+   "example": ".uxt-ai .uxt-ai-pair li",
+   "usedIn": [
+    "partials/sections/ai-parts.html"
+   ]
+  },
+  "uxt-ai-bar-d": {
+   "kind": "styled",
+   "sources": [
+    "PART AH (new)"
+   ],
+   "scope": ".uxt-ai",
+   "scopes": [
+    ".uxt-ai"
+   ],
+   "example": ".uxt-ai .uxt-ai-bars .uxt-ai-bar-d",
+   "usedIn": [
+    "partials/sections/ai-parts.html"
+   ]
+  },
+  "uxt-ai-insight": {
+   "kind": "styled",
+   "sources": [
+    "PART AH (new)"
+   ],
+   "scope": ".uxt-ai",
+   "scopes": [
+    ".uxt-ai"
+   ],
+   "example": ".uxt-ai .uxt-ai-insight",
+   "usedIn": [
+    "partials/sections/ai-parts.html"
+   ]
+  },
+  "uxt-ai-roles": {
+   "kind": "styled",
+   "sources": [
+    "PART AH (new)"
+   ],
+   "scope": ".uxt-ai",
+   "scopes": [
+    ".uxt-ai"
+   ],
+   "example": ".uxt-ai .uxt-ai-roles li",
+   "usedIn": [
+    "partials/sections/ai-people.html"
+   ]
+  },
+  "uxt-ai-switch": {
+   "kind": "styled",
+   "sources": [
+    "PART AH (new)"
+   ],
+   "scope": ".uxt-ai",
+   "scopes": [
+    ".uxt-ai"
+   ],
+   "example": ".uxt-ai .uxt-ai-switch",
+   "usedIn": [
+    "partials/sections/ai-people.html"
+   ]
+  },
+  "uxt-ai-switch-off": {
+   "kind": "styled",
+   "sources": [
+    "PART AH (new)"
+   ],
+   "scope": ".uxt-ai",
+   "scopes": [
+    ".uxt-ai"
+   ],
+   "example": ".uxt-ai .uxt-ai-switch-off",
+   "usedIn": [
+    "partials/sections/ai-people.html"
+   ]
+  },
+  "uxt-ai-bills": {
+   "kind": "styled",
+   "sources": [
+    "PART AH (new)"
+   ],
+   "scope": ".uxt-ai",
+   "scopes": [
+    ".uxt-ai"
+   ],
+   "example": ".uxt-ai .uxt-ai-bills",
+   "usedIn": [
+    "partials/graphics/ai-hero-scene.html"
+   ]
+  },
+  "uxt-ai-ticket": {
+   "kind": "styled",
+   "sources": [
+    "PART AH (new)"
+   ],
+   "scope": ".uxt-ai",
+   "scopes": [
+    ".uxt-ai"
+   ],
+   "example": ".uxt-ai .uxt-ai-ticket",
+   "usedIn": [
+    "partials/graphics/ai-hero-scene.html"
+   ]
+  },
+  "uxt-ai-agent": {
+   "kind": "styled",
+   "sources": [
+    "PART AH (new)"
+   ],
+   "scope": ".uxt-ai",
+   "scopes": [
+    ".uxt-ai"
+   ],
+   "example": ".uxt-ai .uxt-ai-agent",
+   "usedIn": [
+    "partials/graphics/ai-hero-scene.html"
+   ]
+  },
+  "uxt-ai-sure": {
+   "kind": "styled",
+   "sources": [
+    "PART AH (new)"
+   ],
+   "scope": ".uxt-ai",
+   "scopes": [
+    ".uxt-ai"
+   ],
+   "example": ".uxt-ai .uxt-ai-chat .uxt-ai-sure",
+   "usedIn": [
+    "partials/sections/ai-answers.html"
    ]
   },
   "uxt-ai-hero": {
@@ -4473,20 +5844,6 @@
     "partials/graphics/ai-hero-scene.html"
    ]
   },
-  "uxt-ai-ticket": {
-   "kind": "styled",
-   "sources": [
-    "PART AH (new)"
-   ],
-   "scope": ".uxt-ai",
-   "scopes": [
-    ".uxt-ai"
-   ],
-   "example": ".uxt-ai .uxt-ai-ticket",
-   "usedIn": [
-    "partials/graphics/ai-hero-scene.html"
-   ]
-  },
   "uxt-ai-mail": {
    "kind": "styled",
    "sources": [
@@ -4539,90 +5896,6 @@
     ".uxt-ai"
    ],
    "example": ".uxt-ai .uxt-ai-facts",
-   "usedIn": [
-    "partials/graphics/ai-hero-scene.html"
-   ]
-  },
-  "uxt-ai-agent": {
-   "kind": "styled",
-   "sources": [
-    "PART AH (new)"
-   ],
-   "scope": ".uxt-ai",
-   "scopes": [
-    ".uxt-ai"
-   ],
-   "example": ".uxt-ai .uxt-ai-agent",
-   "usedIn": [
-    "partials/graphics/ai-hero-scene.html"
-   ]
-  },
-  "uxt-ai-agent-head": {
-   "kind": "styled",
-   "sources": [
-    "PART AH (new)"
-   ],
-   "scope": ".uxt-ai",
-   "scopes": [
-    ".uxt-ai"
-   ],
-   "example": ".uxt-ai .uxt-ai-agent-head",
-   "usedIn": [
-    "partials/graphics/ai-hero-scene.html"
-   ]
-  },
-  "uxt-ai-chip": {
-   "kind": "styled",
-   "sources": [
-    "PART AH (new)"
-   ],
-   "scope": ".uxt-ai",
-   "scopes": [
-    ".uxt-ai"
-   ],
-   "example": ".uxt-ai .uxt-ai-chip",
-   "usedIn": [
-    "partials/graphics/ai-hero-scene.html"
-   ]
-  },
-  "uxt-ai-dot": {
-   "kind": "styled",
-   "sources": [
-    "PART AH (new)"
-   ],
-   "scope": ".uxt-ai",
-   "scopes": [
-    ".uxt-ai"
-   ],
-   "example": ".uxt-ai .uxt-ai-dot",
-   "usedIn": [
-    "partials/graphics/ai-hero-scene.html"
-   ]
-  },
-  "uxt-ai-plan-done": {
-   "kind": "styled",
-   "sources": [
-    "PART AH (new)"
-   ],
-   "scope": ".uxt-ai",
-   "scopes": [
-    ".uxt-ai"
-   ],
-   "example": ".uxt-ai .uxt-ai-plan-done .uxt-ai-dot",
-   "usedIn": [
-    "partials/graphics/ai-hero-scene.html"
-   ]
-  },
-  "uxt-ai-plan-now": {
-   "kind": "styled",
-   "sources": [
-    "PART AH (new)"
-   ],
-   "scope": ".uxt-ai",
-   "scopes": [
-    ".uxt-ai"
-   ],
-   "example": ".uxt-ai .uxt-ai-plan-now .uxt-ai-dot",
    "usedIn": [
     "partials/graphics/ai-hero-scene.html"
    ]
@@ -4706,7 +5979,7 @@
    "scopes": [
     ".uxt-ai"
    ],
-   "example": ".uxt-ai .uxt-ai-reply .uxt-ai-reply-main",
+   "example": ".uxt-ai .uxt-ai-chat .uxt-ai-reply-main",
    "usedIn": [
     "partials/sections/ai-answers.html"
    ]
@@ -4721,20 +5994,6 @@
     ".uxt-ai"
    ],
    "example": ".uxt-ai .uxt-ai-why-rows",
-   "usedIn": [
-    "partials/sections/ai-answers.html"
-   ]
-  },
-  "uxt-ai-sure": {
-   "kind": "styled",
-   "sources": [
-    "PART AH (new)"
-   ],
-   "scope": ".uxt-ai",
-   "scopes": [
-    ".uxt-ai"
-   ],
-   "example": ".uxt-ai .uxt-ai-reply .uxt-ai-sure",
    "usedIn": [
     "partials/sections/ai-answers.html"
    ]
@@ -4854,62 +6113,6 @@
     "partials/sections/ai-parts.html"
    ]
   },
-  "uxt-ai-relay-you": {
-   "kind": "styled",
-   "sources": [
-    "PART AH (new)"
-   ],
-   "scope": ".uxt-ai",
-   "scopes": [
-    ".uxt-ai"
-   ],
-   "example": ".uxt-ai .uxt-ai-relay .uxt-ai-relay-you",
-   "usedIn": [
-    "partials/sections/ai-parts.html"
-   ]
-  },
-  "uxt-ai-relay-next": {
-   "kind": "styled",
-   "sources": [
-    "PART AH (new)"
-   ],
-   "scope": ".uxt-ai",
-   "scopes": [
-    ".uxt-ai"
-   ],
-   "example": ".uxt-ai .uxt-ai-relay .uxt-ai-relay-next",
-   "usedIn": [
-    "partials/sections/ai-parts.html"
-   ]
-  },
-  "uxt-ai-who": {
-   "kind": "styled",
-   "sources": [
-    "PART AH (new)"
-   ],
-   "scope": ".uxt-ai",
-   "scopes": [
-    ".uxt-ai"
-   ],
-   "example": ".uxt-ai .uxt-ai-who",
-   "usedIn": [
-    "partials/sections/ai-parts.html"
-   ]
-  },
-  "uxt-ai-bars": {
-   "kind": "styled",
-   "sources": [
-    "PART AH (new)"
-   ],
-   "scope": ".uxt-ai",
-   "scopes": [
-    ".uxt-ai"
-   ],
-   "example": ".uxt-ai .uxt-ai-bars",
-   "usedIn": [
-    "partials/sections/ai-parts.html"
-   ]
-  },
   "uxt-ai-bar-a": {
    "kind": "styled",
    "sources": [
@@ -4952,20 +6155,6 @@
     "partials/sections/ai-parts.html"
    ]
   },
-  "uxt-ai-bar-d": {
-   "kind": "styled",
-   "sources": [
-    "PART AH (new)"
-   ],
-   "scope": ".uxt-ai",
-   "scopes": [
-    ".uxt-ai"
-   ],
-   "example": ".uxt-ai .uxt-ai-bars .uxt-ai-bar-d",
-   "usedIn": [
-    "partials/sections/ai-parts.html"
-   ]
-  },
   "uxt-ai-bar-e": {
    "kind": "styled",
    "sources": [
@@ -4990,62 +6179,6 @@
     ".uxt-ai"
    ],
    "example": ".uxt-ai .uxt-ai-bar-f",
-   "usedIn": [
-    "partials/sections/ai-parts.html"
-   ]
-  },
-  "uxt-ai-insight": {
-   "kind": "styled",
-   "sources": [
-    "PART AH (new)"
-   ],
-   "scope": ".uxt-ai",
-   "scopes": [
-    ".uxt-ai"
-   ],
-   "example": ".uxt-ai .uxt-ai-board .uxt-ai-insight",
-   "usedIn": [
-    "partials/sections/ai-parts.html"
-   ]
-  },
-  "uxt-ai-talk": {
-   "kind": "styled",
-   "sources": [
-    "PART AH (new)"
-   ],
-   "scope": ".uxt-ai",
-   "scopes": [
-    ".uxt-ai"
-   ],
-   "example": ".uxt-ai .uxt-ai-talk",
-   "usedIn": [
-    "partials/sections/ai-parts.html"
-   ]
-  },
-  "uxt-ai-log-list": {
-   "kind": "styled",
-   "sources": [
-    "PART AH (new)"
-   ],
-   "scope": ".uxt-ai",
-   "scopes": [
-    ".uxt-ai"
-   ],
-   "example": ".uxt-ai .uxt-ai-log-list",
-   "usedIn": [
-    "partials/sections/ai-parts.html"
-   ]
-  },
-  "uxt-ai-log-off": {
-   "kind": "styled",
-   "sources": [
-    "PART AH (new)"
-   ],
-   "scope": ".uxt-ai",
-   "scopes": [
-    ".uxt-ai"
-   ],
-   "example": ".uxt-ai .uxt-ai-log-off b",
    "usedIn": [
     "partials/sections/ai-parts.html"
    ]
@@ -5134,20 +6267,6 @@
     "partials/sections/ai-levels.html"
    ]
   },
-  "uxt-ai-pick-one": {
-   "kind": "styled",
-   "sources": [
-    "PART AH (new)"
-   ],
-   "scope": ".uxt-ai",
-   "scopes": [
-    ".uxt-ai"
-   ],
-   "example": ".uxt-ai .uxt-ai-pick-one:checked ~ .uxt-ai-level-tabs .uxt-ai-tab-one",
-   "usedIn": [
-    "partials/sections/ai-levels.html"
-   ]
-  },
   "uxt-ai-tab-one": {
    "kind": "styled",
    "sources": [
@@ -5158,20 +6277,6 @@
     ".uxt-ai"
    ],
    "example": ".uxt-ai .uxt-ai-pick-one:checked ~ .uxt-ai-level-tabs .uxt-ai-tab-one",
-   "usedIn": [
-    "partials/sections/ai-levels.html"
-   ]
-  },
-  "uxt-ai-pick-two": {
-   "kind": "styled",
-   "sources": [
-    "PART AH (new)"
-   ],
-   "scope": ".uxt-ai",
-   "scopes": [
-    ".uxt-ai"
-   ],
-   "example": ".uxt-ai .uxt-ai-pick-two:checked ~ .uxt-ai-level-tabs .uxt-ai-tab-two",
    "usedIn": [
     "partials/sections/ai-levels.html"
    ]
@@ -5190,20 +6295,6 @@
     "partials/sections/ai-levels.html"
    ]
   },
-  "uxt-ai-pick-three": {
-   "kind": "styled",
-   "sources": [
-    "PART AH (new)"
-   ],
-   "scope": ".uxt-ai",
-   "scopes": [
-    ".uxt-ai"
-   ],
-   "example": ".uxt-ai .uxt-ai-pick-three:checked ~ .uxt-ai-level-tabs .uxt-ai-tab-three",
-   "usedIn": [
-    "partials/sections/ai-levels.html"
-   ]
-  },
   "uxt-ai-tab-three": {
    "kind": "styled",
    "sources": [
@@ -5214,20 +6305,6 @@
     ".uxt-ai"
    ],
    "example": ".uxt-ai .uxt-ai-pick-three:checked ~ .uxt-ai-level-tabs .uxt-ai-tab-three",
-   "usedIn": [
-    "partials/sections/ai-levels.html"
-   ]
-  },
-  "uxt-ai-pick-four": {
-   "kind": "styled",
-   "sources": [
-    "PART AH (new)"
-   ],
-   "scope": ".uxt-ai",
-   "scopes": [
-    ".uxt-ai"
-   ],
-   "example": ".uxt-ai .uxt-ai-pick-four:checked ~ .uxt-ai-level-tabs .uxt-ai-tab-four",
    "usedIn": [
     "partials/sections/ai-levels.html"
    ]
@@ -5246,20 +6323,6 @@
     "partials/sections/ai-levels.html"
    ]
   },
-  "uxt-ai-level-stage": {
-   "kind": "styled",
-   "sources": [
-    "PART AH (new)"
-   ],
-   "scope": ".uxt-ai",
-   "scopes": [
-    ".uxt-ai"
-   ],
-   "example": ".uxt-ai .uxt-ai-level-stage",
-   "usedIn": [
-    "partials/sections/ai-levels.html"
-   ]
-  },
   "uxt-ai-level": {
    "kind": "styled",
    "sources": [
@@ -5270,62 +6333,6 @@
     ".uxt-ai"
    ],
    "example": ".uxt-ai .uxt-ai-level",
-   "usedIn": [
-    "partials/sections/ai-levels.html"
-   ]
-  },
-  "uxt-ai-level-one": {
-   "kind": "styled",
-   "sources": [
-    "PART AH (new)"
-   ],
-   "scope": ".uxt-ai",
-   "scopes": [
-    ".uxt-ai"
-   ],
-   "example": ".uxt-ai .uxt-ai-pick-one:checked ~ .uxt-ai-level-stage .uxt-ai-level-one",
-   "usedIn": [
-    "partials/sections/ai-levels.html"
-   ]
-  },
-  "uxt-ai-level-two": {
-   "kind": "styled",
-   "sources": [
-    "PART AH (new)"
-   ],
-   "scope": ".uxt-ai",
-   "scopes": [
-    ".uxt-ai"
-   ],
-   "example": ".uxt-ai .uxt-ai-pick-two:checked ~ .uxt-ai-level-stage .uxt-ai-level-two",
-   "usedIn": [
-    "partials/sections/ai-levels.html"
-   ]
-  },
-  "uxt-ai-level-three": {
-   "kind": "styled",
-   "sources": [
-    "PART AH (new)"
-   ],
-   "scope": ".uxt-ai",
-   "scopes": [
-    ".uxt-ai"
-   ],
-   "example": ".uxt-ai .uxt-ai-pick-three:checked ~ .uxt-ai-level-stage .uxt-ai-level-three",
-   "usedIn": [
-    "partials/sections/ai-levels.html"
-   ]
-  },
-  "uxt-ai-level-four": {
-   "kind": "styled",
-   "sources": [
-    "PART AH (new)"
-   ],
-   "scope": ".uxt-ai",
-   "scopes": [
-    ".uxt-ai"
-   ],
-   "example": ".uxt-ai .uxt-ai-pick-four:checked ~ .uxt-ai-level-stage .uxt-ai-level-four",
    "usedIn": [
     "partials/sections/ai-levels.html"
    ]
@@ -5414,20 +6421,6 @@
     "partials/sections/ai-people.html"
    ]
   },
-  "uxt-ai-lines": {
-   "kind": "styled",
-   "sources": [
-    "PART AH (new)"
-   ],
-   "scope": ".uxt-ai",
-   "scopes": [
-    ".uxt-ai"
-   ],
-   "example": ".uxt-ai .uxt-ai-lines",
-   "usedIn": [
-    "partials/sections/ai-people.html"
-   ]
-  },
   "uxt-ai-tick": {
    "kind": "styled",
    "sources": [
@@ -5438,20 +6431,6 @@
     ".uxt-ai"
    ],
    "example": ".uxt-ai .uxt-ai-mini .uxt-ai-tick",
-   "usedIn": [
-    "partials/sections/ai-people.html"
-   ]
-  },
-  "uxt-ai-roles": {
-   "kind": "styled",
-   "sources": [
-    "PART AH (new)"
-   ],
-   "scope": ".uxt-ai",
-   "scopes": [
-    ".uxt-ai"
-   ],
-   "example": ".uxt-ai .uxt-ai-roles li",
    "usedIn": [
     "partials/sections/ai-people.html"
    ]

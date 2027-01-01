@@ -2,6 +2,12 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.3.1 · 1 Jan 2027
+
+AI Design for B2B Products: the drawings are now live AI chats instead of still pictures. Prompts are typed, the AI works through its steps, sources tick off, answers stream in, and a person approves or undoes. The four levels play each time one is chosen.
+- CSS only, in PART AH ("Live drawings"); no script. New classes: see `docs/CLASS-REGISTRY.md`.
+- Exception to the LLM.md motion rules (no decorative or looping motion), made on request for this page only. To keep it accessible there is a Stop motion control above the hero drawing, and reduced motion shows each drawing at rest.
+
 ## 2.3.0 · 1 Jan 2027
 
 New page: AI Design for B2B Products (`src/pages/ai-design-for-b2b-products.html`), built in the same structure as the other capability pages (UX Audit, UX Strategy Workshop, Conversion Optimization). It replaces the earlier wireframe outline, which is removed.

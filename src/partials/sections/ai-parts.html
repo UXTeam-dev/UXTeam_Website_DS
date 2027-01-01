@@ -5,23 +5,33 @@
       <!-- @include partials/elements/heading-intro.html sub="What we design" title="Four parts of AI design, one&nbsp;team" intro="Each one answers a question your users will ask&nbsp;anyway." -->
       <ul class="uxt-ai-part-grid">
         <li class="uxt-ai-part">
-          <div class="uxt-ai-pane uxt-ai-pane-sky" aria-hidden="true">
-            <ol class="uxt-ai-relay">
-              <li><span class="uxt-ai-who">Agent</span><b>Matched 46 invoices</b></li>
-              <li class="uxt-ai-relay-you"><span class="uxt-ai-who">You</span><b>2 don't match. Which is right?</b><span class="uxt-ai-acts"><i class="uxt-ai-act uxt-ai-act-main">Review both</i></span></li>
-              <li class="uxt-ai-relay-next"><span class="uxt-ai-who">Agent</span><b>Sends the batch</b></li>
-            </ol>
+          <div class="uxt-ai-pane uxt-ai-pane-sky uxt-ai-live" aria-hidden="true">
+            <div class="uxt-ai-app">
+              <p class="uxt-ai-app-head"><span class="uxt-ai-orb"></span><b>Invoice agent</b><span>46 invoices</span></p>
+              <div class="uxt-ai-app-body">
+                <div class="uxt-ai-progress uxt-ai-at-1"><i></i></div>
+                <div class="uxt-ai-swap"><p class="uxt-ai-think uxt-ai-only-1-4">Matching invoices to orders</p><p class="uxt-ai-stream uxt-ai-from-4"><i>45 match.</i> <i>One doesn't,</i> <i>so I stopped.</i> <i>Which is&nbsp;right?</i></p></div>
+                <ul class="uxt-ai-pair">
+                  <li class="uxt-ai-at-5"><span>Invoice 1207</span><b>$480</b></li>
+                  <li class="uxt-ai-at-6"><span>Purchase order</span><b>$450</b></li>
+                </ul>
+                <div class="uxt-ai-swap"><p class="uxt-ai-acts uxt-ai-rest uxt-ai-only-7-10"><i class="uxt-ai-act">Pay $480</i><i class="uxt-ai-act uxt-ai-act-main uxt-ai-press">Pay $450</i><span class="uxt-ai-cursor uxt-ai-cursor-9"><svg viewBox="0 0 24 24" width="24" height="24"><path d="M5 3l14 8.2-6.2 1.6L9.6 19z" fill="#0A1B33" stroke="#FFFFFF" stroke-width="1.5" stroke-linejoin="round"/></svg></span></p><p class="uxt-ai-sent uxt-ai-only-10-13"><!-- @icon check-circle size="22" --> Got it, paying $450</p></div>
+              </div>
+            </div>
           </div>
           <h3 class="uxt-h3">AI Agent Experience</h3>
           <p class="uxt-p uxt-p-sm">Design for agents that act on a user's behalf, with clear handoffs, approvals, and the right level of&nbsp;control.</p>
           <p class="uxt-ai-settle"><span class="uxt-accent uxt-ai-blue">We settle</span><b>What can it do alone, and when must it&nbsp;ask?</b></p>
         </li>
         <li class="uxt-ai-part">
-          <div class="uxt-ai-pane uxt-ai-pane-peach" aria-hidden="true">
-            <div class="uxt-ai-board">
-              <p class="uxt-ai-ui-meta">Orders by week</p>
-              <div class="uxt-ai-bars"><i class="uxt-ai-bar-a"></i><i class="uxt-ai-bar-b"></i><i class="uxt-ai-bar-c"></i><i class="uxt-ai-bar-d"></i><i class="uxt-ai-bar-e"></i><i class="uxt-ai-bar-f"></i></div>
-              <p class="uxt-ai-insight"><!-- @icon sparkle size="20" --><span><b>Week 4 dipped.</b> One item was out of stock in&nbsp;Leeds.</span></p>
+          <div class="uxt-ai-pane uxt-ai-pane-peach uxt-ai-live" aria-hidden="true">
+            <div class="uxt-ai-app">
+              <p class="uxt-ai-app-head"><span class="uxt-ai-orb"></span><b>Orders</b><span>6 weeks</span></p>
+              <div class="uxt-ai-app-body">
+                <div class="uxt-ai-bars"><i class="uxt-ai-bar-a"></i><i class="uxt-ai-bar-b"></i><i class="uxt-ai-bar-c"></i><i class="uxt-ai-bar-d"></i><i class="uxt-ai-bar-e"></i><i class="uxt-ai-bar-f"></i></div>
+                <div class="uxt-ai-insight uxt-ai-at-5"><!-- @icon sparkle size="20" --><div class="uxt-ai-swap"><p class="uxt-ai-think uxt-ai-only-5-6">Looking at week 4</p><p class="uxt-ai-stream uxt-ai-from-6"><i><b>Stock ran out</b></i> <i>in Leeds</i> <i>for three days.</i> <i>Orders are</i> <i>back to&nbsp;normal.</i></p></div></div>
+              </div>
+              <div class="uxt-ai-composer"><span class="uxt-ai-swap"><span class="uxt-ai-hint uxt-ai-only-0-2">Ask about this chart</span><span class="uxt-ai-hint uxt-ai-rest uxt-ai-only-4-13">Ask about this chart</span><span class="uxt-ai-stream uxt-ai-from-2 uxt-ai-typed uxt-ai-only-2-4"><i>Why did</i> <i>week 4</i> <i>dip?</i></span></span><span class="uxt-ai-send"><!-- @icon arrow-up size="18" --></span></div>
             </div>
           </div>
           <h3 class="uxt-h3">AI Interface Design</h3>
@@ -29,11 +39,15 @@
           <p class="uxt-ai-settle"><span class="uxt-accent uxt-ai-blue">We settle</span><b>Where does AI belong in the screens people&nbsp;know?</b></p>
         </li>
         <li class="uxt-ai-part">
-          <div class="uxt-ai-pane uxt-ai-pane-violet" aria-hidden="true">
-            <div class="uxt-ai-talk">
-              <p class="uxt-ai-ask">Can I move my contract date?</p>
-              <div class="uxt-ai-reply"><p>I can't change contracts, but Priya on your account team can. Want me to pass this&nbsp;on?</p></div>
-              <p class="uxt-ai-acts"><i class="uxt-ai-act uxt-ai-act-main">Yes, send it</i><i class="uxt-ai-act">Not now</i></p>
+          <div class="uxt-ai-pane uxt-ai-pane-violet uxt-ai-live" aria-hidden="true">
+            <div class="uxt-ai-app">
+              <p class="uxt-ai-app-head"><span class="uxt-ai-orb"></span><b>Help</b><span>Replies in seconds</span></p>
+              <div class="uxt-ai-app-body">
+                <p class="uxt-ai-ask uxt-ai-at-3">Can I move my contract&nbsp;date?</p>
+                <div class="uxt-ai-swap"><p class="uxt-ai-wait uxt-ai-only-4-5"><span class="uxt-ai-dots"><i></i><i></i><i></i></span></p><p class="uxt-ai-stream uxt-ai-from-5"><i>I can't change</i> <i>contracts,</i> <i>but Priya</i> <i>on your account</i> <i>team can.</i> <i>Want me to</i> <i>pass this&nbsp;on?</i></p></div>
+                <p class="uxt-ai-acts uxt-ai-at-7"><i class="uxt-ai-act uxt-ai-act-main">Yes, send it</i><i class="uxt-ai-act">Not now</i></p>
+              </div>
+              <div class="uxt-ai-composer"><span class="uxt-ai-swap"><span class="uxt-ai-hint uxt-ai-rest uxt-ai-only-3-13">Type or talk</span><span class="uxt-ai-voice uxt-ai-only-0-3"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></span><span class="uxt-ai-send"><!-- @icon microphone size="18" --></span></div>
             </div>
           </div>
           <h3 class="uxt-h3">AI Conversational Design</h3>
@@ -41,14 +55,16 @@
           <p class="uxt-ai-settle"><span class="uxt-accent uxt-ai-blue">We settle</span><b>What does it say when it doesn't&nbsp;know?</b></p>
         </li>
         <li class="uxt-ai-part">
-          <div class="uxt-ai-pane uxt-ai-pane-aqua" aria-hidden="true">
-            <div class="uxt-ai-board">
-              <p class="uxt-ai-ui-meta">What the AI did today</p>
-              <ul class="uxt-ai-log-list">
-                <li><span>09:14</span><b>Updated 3 contacts</b><i class="uxt-ai-act">Undo</i></li>
-                <li><span>09:12</span><b>Merged 2 duplicates</b><i class="uxt-ai-act">Undo</i></li>
-                <li class="uxt-ai-log-off"><span>08:57</span><b>Renamed a deal</b><em>You undid this</em></li>
-              </ul>
+          <div class="uxt-ai-pane uxt-ai-pane-aqua uxt-ai-live" aria-hidden="true">
+            <div class="uxt-ai-app">
+              <p class="uxt-ai-app-head"><span class="uxt-ai-orb"></span><b>Activity</b><span>Live</span></p>
+              <div class="uxt-ai-app-body">
+                <ul class="uxt-ai-log-list">
+                  <li class="uxt-ai-at-1"><span class="uxt-ai-work-icon"><i class="uxt-ai-spin uxt-ai-only-1-2"></i><span class="uxt-ai-ok uxt-ai-at-2"><!-- @icon check size="14" --></span></span><span><b>Updated 3 contacts</b><span>New titles in their emails</span></span><i class="uxt-ai-act">Undo</i></li>
+                  <li class="uxt-ai-at-3"><span class="uxt-ai-work-icon"><i class="uxt-ai-spin uxt-ai-only-3-4"></i><span class="uxt-ai-ok uxt-ai-at-4"><!-- @icon check size="14" --></span></span><span><b>Merged 2 duplicates</b><span>Same email address</span></span><i class="uxt-ai-act">Undo</i></li>
+                  <li class="uxt-ai-at-5"><span class="uxt-ai-work-icon"><i class="uxt-ai-spin uxt-ai-only-5-6"></i><span class="uxt-ai-ok uxt-ai-at-6"><!-- @icon check size="14" --></span></span><span><b>Renamed a deal</b><span>Not sure, please check</span></span><span class="uxt-ai-swap"><i class="uxt-ai-act uxt-ai-rest uxt-ai-only-6-9 uxt-ai-press">Undo</i><em class="uxt-ai-only-9-13">Undone</em><span class="uxt-ai-cursor uxt-ai-cursor-8"><svg viewBox="0 0 24 24" width="24" height="24"><path d="M5 3l14 8.2-6.2 1.6L9.6 19z" fill="#0A1B33" stroke="#FFFFFF" stroke-width="1.5" stroke-linejoin="round"/></svg></span></span></li>
+                </ul>
+              </div>
             </div>
           </div>
           <h3 class="uxt-h3">Trust and Transparency</h3>

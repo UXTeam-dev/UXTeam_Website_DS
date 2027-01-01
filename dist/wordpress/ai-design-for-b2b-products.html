@@ -26,33 +26,52 @@
   </span>
 </a>
       </div>
-      <div class="uxt-ai-scene" role="img" aria-label="Illustration: an AI agent shows its plan for a refund, names its sources, and waits for a person to approve it.">
-  <div class="uxt-ai-window" aria-hidden="true">
-    <div class="uxt-ai-ticket">
+      <div class="uxt-ai-scene">
+  <input type="checkbox" id="uxt-ai-stop" class="uxt-ai-stop">
+  <label for="uxt-ai-stop" class="uxt-ai-stop-label"><span class="uxt-ai-stop-on"><svg width="16" height="16" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M200,34H160a14,14,0,0,0-14,14V208a14,14,0,0,0,14,14h40a14,14,0,0,0,14-14V48A14,14,0,0,0,200,34Zm2,174a2,2,0,0,1-2,2H160a2,2,0,0,1-2-2V48a2,2,0,0,1,2-2h40a2,2,0,0,1,2,2ZM96,34H56A14,14,0,0,0,42,48V208a14,14,0,0,0,14,14H96a14,14,0,0,0,14-14V48A14,14,0,0,0,96,34Zm2,174a2,2,0,0,1-2,2H56a2,2,0,0,1-2-2V48a2,2,0,0,1,2-2H96a2,2,0,0,1,2,2Z"/></svg> Stop motion</span><span class="uxt-ai-stop-off"><svg width="16" height="16" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M231.36,116.19,87.28,28.06a14,14,0,0,0-14.18-.27A13.69,13.69,0,0,0,66,39.87V216.13a13.69,13.69,0,0,0,7.1,12.08,14,14,0,0,0,14.18-.27l144.08-88.13a13.82,13.82,0,0,0,0-23.62Zm-6.26,13.38L81,217.7a2,2,0,0,1-2.06,0,1.78,1.78,0,0,1-1-1.61V39.87a1.78,1.78,0,0,1,1-1.61A2.06,2.06,0,0,1,80,38a2,2,0,0,1,1,.31L225.1,126.43a1.82,1.82,0,0,1,0,3.14Z"/></svg> Play motion</span></label>
+  <div class="uxt-ai-window uxt-ai-live uxt-ai-live-slow" role="img" aria-label="Illustration: a support rep asks an AI assistant to sort out a double charge. It shows its steps and sources, then waits for a person to approve the refund.">
+    <div class="uxt-ai-ticket" aria-hidden="true">
       <p class="uxt-ai-ui-meta">Ticket 4821 <span class="uxt-ai-stamp">Sample</span></p>
       <p class="uxt-ai-ui-title">Charged twice in November</p>
       <div class="uxt-ai-mail">
         <p class="uxt-ai-mail-from"><span class="uxt-ai-face">AR</span><b>Ana Ruiz</b> Halden Foods</p>
-        <p>Hi, our card was charged twice for the same month. Can you refund one of them?</p>
+        <p>Hi, our card was charged twice for the same month. Can you refund one of&nbsp;them?</p>
       </div>
+      <ul class="uxt-ai-bills">
+        <li><span>Invoice 1182</span><span>Nov 3</span><b>$1,240</b><i class="uxt-ai-at-5"></i></li>
+        <li><span>Invoice 1183</span><span>Nov 3</span><b>$1,240</b><i class="uxt-ai-at-5"></i></li>
+      </ul>
       <dl class="uxt-ai-facts">
         <div><dt>Plan</dt><dd>Business, 40 seats</dd></div>
         <div><dt>Customer since</dt><dd>2022</dd></div>
-        <div><dt>Open tickets</dt><dd>1</dd></div>
       </dl>
     </div>
-    <div class="uxt-ai-agent">
-      <p class="uxt-ai-agent-head"><svg width="22" height="22" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M196.89,130.94,144.4,111.6,125.06,59.11a13.92,13.92,0,0,0-26.12,0L79.6,111.6,27.11,130.94a13.92,13.92,0,0,0,0,26.12L79.6,176.4l19.34,52.49a13.92,13.92,0,0,0,26.12,0L144.4,176.4l52.49-19.34a13.92,13.92,0,0,0,0-26.12Zm-4.15,14.86-55.08,20.3a6,6,0,0,0-3.56,3.56l-20.3,55.08a1.92,1.92,0,0,1-3.6,0L89.9,169.66a6,6,0,0,0-3.56-3.56L31.26,145.8a1.92,1.92,0,0,1,0-3.6l55.08-20.3a6,6,0,0,0,3.56-3.56l20.3-55.08a1.92,1.92,0,0,1,3.6,0l20.3,55.08a6,6,0,0,0,3.56,3.56l55.08,20.3a1.92,1.92,0,0,1,0,3.6ZM146,40a6,6,0,0,1,6-6h18V16a6,6,0,0,1,12,0V34h18a6,6,0,0,1,0,12H182V64a6,6,0,0,1-12,0V46H152A6,6,0,0,1,146,40ZM246,88a6,6,0,0,1-6,6H230v10a6,6,0,0,1-12,0V94H208a6,6,0,0,1,0-12h10V72a6,6,0,0,1,12,0V82h10A6,6,0,0,1,246,88Z"/></svg><b>Agent plan</b><span class="uxt-ai-chip">Waiting for you</span></p>
-      <ol class="uxt-ai-plan">
-        <li class="uxt-ai-plan-done"><span class="uxt-ai-dot"><svg width="14" height="14" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M228.24,76.24l-128,128a6,6,0,0,1-8.48,0l-56-56a6,6,0,0,1,8.48-8.48L96,191.51,219.76,67.76a6,6,0,0,1,8.48,8.48Z"/></svg></span><div><b>Found two matching charges</b><span class="uxt-ai-source"><svg width="16" height="16" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M212.24,83.76l-56-56A6,6,0,0,0,152,26H56A14,14,0,0,0,42,40V216a14,14,0,0,0,14,14H200a14,14,0,0,0,14-14V88A6,6,0,0,0,212.24,83.76ZM158,46.48,193.52,82H158ZM200,218H56a2,2,0,0,1-2-2V40a2,2,0,0,1,2-2h90V88a6,6,0,0,0,6,6h50V216A2,2,0,0,1,200,218Zm-34-82a6,6,0,0,1-6,6H96a6,6,0,0,1,0-12h64A6,6,0,0,1,166,136Zm0,32a6,6,0,0,1-6,6H96a6,6,0,0,1,0-12h64A6,6,0,0,1,166,168Z"/></svg> Invoices 1182 and 1183</span></div></li>
-        <li class="uxt-ai-plan-done"><span class="uxt-ai-dot"><svg width="14" height="14" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M228.24,76.24l-128,128a6,6,0,0,1-8.48,0l-56-56a6,6,0,0,1,8.48-8.48L96,191.51,219.76,67.76a6,6,0,0,1,8.48,8.48Z"/></svg></span><div><b>Checked the refund policy</b><span class="uxt-ai-source"><svg width="16" height="16" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M212.24,83.76l-56-56A6,6,0,0,0,152,26H56A14,14,0,0,0,42,40V216a14,14,0,0,0,14,14H200a14,14,0,0,0,14-14V88A6,6,0,0,0,212.24,83.76ZM158,46.48,193.52,82H158ZM200,218H56a2,2,0,0,1-2-2V40a2,2,0,0,1,2-2h90V88a6,6,0,0,0,6,6h50V216A2,2,0,0,1,200,218Zm-34-82a6,6,0,0,1-6,6H96a6,6,0,0,1,0-12h64A6,6,0,0,1,166,136Zm0,32a6,6,0,0,1-6,6H96a6,6,0,0,1,0-12h64A6,6,0,0,1,166,168Z"/></svg> Billing policy, section 4</span></div></li>
-        <li class="uxt-ai-plan-now"><span class="uxt-ai-dot">3</span><div><b>Refund $1,240 to Halden Foods</b><span class="uxt-ai-plan-note">Over your $500 limit, so I need a yes.</span><span class="uxt-ai-acts"><i class="uxt-ai-act uxt-ai-act-main">Approve</i><i class="uxt-ai-act">Edit plan</i></span></div></li>
-        <li><span class="uxt-ai-dot">4</span><div><b>Reply to Ana</b></div></li>
-      </ol>
+    <div class="uxt-ai-agent" aria-hidden="true">
+      <p class="uxt-ai-agent-head"><span class="uxt-ai-orb"></span><b>Assistant</b><span class="uxt-ai-states"><span class="uxt-ai-chip uxt-ai-chip-work uxt-ai-only-3-9">Working</span><span class="uxt-ai-chip uxt-ai-rest uxt-ai-only-9-11">Waiting for you</span><span class="uxt-ai-chip uxt-ai-chip-done uxt-ai-only-11-13">Done</span></span></p>
+      <div class="uxt-ai-thread">
+        <div class="uxt-ai-swap"><p class="uxt-ai-answer uxt-ai-only-0-1">Hi Sam, what should we do with this&nbsp;ticket?</p><p class="uxt-ai-ask uxt-ai-at-2">Sort out Ana's double&nbsp;charge</p></div>
+        <ul class="uxt-ai-steps">
+          <li class="uxt-ai-at-3"><span class="uxt-ai-work-icon"><i class="uxt-ai-spin uxt-ai-only-3-4"></i><span class="uxt-ai-ok uxt-ai-at-4"><svg width="14" height="14" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M228.24,76.24l-128,128a6,6,0,0,1-8.48,0l-56-56a6,6,0,0,1,8.48-8.48L96,191.51,219.76,67.76a6,6,0,0,1,8.48,8.48Z"/></svg></span></span><span>Read the ticket</span><span class="uxt-ai-cite uxt-ai-at-4"><svg width="16" height="16" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M212.24,83.76l-56-56A6,6,0,0,0,152,26H56A14,14,0,0,0,42,40V216a14,14,0,0,0,14,14H200a14,14,0,0,0,14-14V88A6,6,0,0,0,212.24,83.76ZM158,46.48,193.52,82H158ZM200,218H56a2,2,0,0,1-2-2V40a2,2,0,0,1,2-2h90V88a6,6,0,0,0,6,6h50V216A2,2,0,0,1,200,218Zm-34-82a6,6,0,0,1-6,6H96a6,6,0,0,1,0-12h64A6,6,0,0,1,166,136Zm0,32a6,6,0,0,1-6,6H96a6,6,0,0,1,0-12h64A6,6,0,0,1,166,168Z"/></svg> Ticket 4821</span></li>
+          <li class="uxt-ai-at-4"><span class="uxt-ai-work-icon"><i class="uxt-ai-spin uxt-ai-only-4-5"></i><span class="uxt-ai-ok uxt-ai-at-5"><svg width="14" height="14" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M228.24,76.24l-128,128a6,6,0,0,1-8.48,0l-56-56a6,6,0,0,1,8.48-8.48L96,191.51,219.76,67.76a6,6,0,0,1,8.48,8.48Z"/></svg></span></span><span>Found two matching charges</span><span class="uxt-ai-cite uxt-ai-at-5"><svg width="16" height="16" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M212.24,83.76l-56-56A6,6,0,0,0,152,26H56A14,14,0,0,0,42,40V216a14,14,0,0,0,14,14H200a14,14,0,0,0,14-14V88A6,6,0,0,0,212.24,83.76ZM158,46.48,193.52,82H158ZM200,218H56a2,2,0,0,1-2-2V40a2,2,0,0,1,2-2h90V88a6,6,0,0,0,6,6h50V216A2,2,0,0,1,200,218Zm-34-82a6,6,0,0,1-6,6H96a6,6,0,0,1,0-12h64A6,6,0,0,1,166,136Zm0,32a6,6,0,0,1-6,6H96a6,6,0,0,1,0-12h64A6,6,0,0,1,166,168Z"/></svg> Invoices 1182, 1183</span></li>
+          <li class="uxt-ai-at-5"><span class="uxt-ai-work-icon"><i class="uxt-ai-spin uxt-ai-only-5-6"></i><span class="uxt-ai-ok uxt-ai-at-6"><svg width="14" height="14" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M228.24,76.24l-128,128a6,6,0,0,1-8.48,0l-56-56a6,6,0,0,1,8.48-8.48L96,191.51,219.76,67.76a6,6,0,0,1,8.48,8.48Z"/></svg></span></span><span>Checked the refund policy</span><span class="uxt-ai-cite uxt-ai-at-6"><svg width="16" height="16" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M212.24,83.76l-56-56A6,6,0,0,0,152,26H56A14,14,0,0,0,42,40V216a14,14,0,0,0,14,14H200a14,14,0,0,0,14-14V88A6,6,0,0,0,212.24,83.76ZM158,46.48,193.52,82H158ZM200,218H56a2,2,0,0,1-2-2V40a2,2,0,0,1,2-2h90V88a6,6,0,0,0,6,6h50V216A2,2,0,0,1,200,218Zm-34-82a6,6,0,0,1-6,6H96a6,6,0,0,1,0-12h64A6,6,0,0,1,166,136Zm0,32a6,6,0,0,1-6,6H96a6,6,0,0,1,0-12h64A6,6,0,0,1,166,168Z"/></svg> Billing policy, section 4</span></li>
+        </ul>
+        <div class="uxt-ai-swap">
+          <p class="uxt-ai-think uxt-ai-only-6-7">Writing a reply</p>
+          <p class="uxt-ai-stream uxt-ai-from-7 uxt-ai-answer"><i>Ana was charged</i> <i>twice on</i> <i>November 3.</i> <i>I can refund</i> <i>one charge,</i> <i>but it's over</i> <i>your $500 limit.</i> <i>Is that&nbsp;OK?</i></p>
+        </div>
+        <div class="uxt-ai-approve uxt-ai-at-9">
+          <p><b>Refund $1,240 to Halden Foods</b><span>Card ending 0417</span></p>
+          <div class="uxt-ai-swap">
+            <p class="uxt-ai-acts uxt-ai-rest uxt-ai-only-9-11"><i class="uxt-ai-act uxt-ai-act-main uxt-ai-press">Approve</i><i class="uxt-ai-act">Edit</i><span class="uxt-ai-cursor uxt-ai-cursor-10"><svg viewBox="0 0 24 24" width="24" height="24"><path d="M5 3l14 8.2-6.2 1.6L9.6 19z" fill="#0A1B33" stroke="#FFFFFF" stroke-width="1.5" stroke-linejoin="round"/></svg></span></p>
+            <p class="uxt-ai-sent uxt-ai-only-11-13"><svg width="22" height="22" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M172.24,99.76a6,6,0,0,1,0,8.48l-56,56a6,6,0,0,1-8.48,0l-24-24a6,6,0,0,1,8.48-8.48L112,151.51l51.76-51.75A6,6,0,0,1,172.24,99.76ZM230,128A102,102,0,1,1,128,26,102.12,102.12,0,0,1,230,128Zm-12,0a90,90,0,1,0-90,90A90.1,90.1,0,0,0,218,128Z"/></svg> Approved by you, refund sent</p>
+          </div>
+        </div>
+      </div>
+      <div class="uxt-ai-composer"><span class="uxt-ai-swap"><span class="uxt-ai-hint uxt-ai-rest uxt-ai-only-2-13">Ask a follow-up</span><span class="uxt-ai-stream uxt-ai-from-0 uxt-ai-typed uxt-ai-only-0-2"><i>Sort out</i> <i>Ana's</i> <i>double charge</i></span></span><svg width="20" height="20" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M128,174a46.06,46.06,0,0,0,46-46V64a46,46,0,0,0-92,0v64A46.06,46.06,0,0,0,128,174ZM94,64a34,34,0,0,1,68,0v64a34,34,0,0,1-68,0Zm40,141.75V240a6,6,0,0,1-12,0V205.75A78.09,78.09,0,0,1,50,128a6,6,0,0,1,12,0,66,66,0,0,0,132,0,6,6,0,0,1,12,0A78.09,78.09,0,0,1,134,205.75Z"/></svg><span class="uxt-ai-send"><svg width="18" height="18" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M204.24,116.24a6,6,0,0,1-8.48,0L134,54.49V216a6,6,0,0,1-12,0V54.49L60.24,116.24a6,6,0,0,1-8.48-8.48l72-72a6,6,0,0,1,8.48,0l72,72A6,6,0,0,1,204.24,116.24Z"/></svg></span></div>
     </div>
   </div>
   <ul class="uxt-ai-keys" aria-hidden="true">
-    <li><svg width="24" height="24" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M222,128a6,6,0,0,1-6,6H128a6,6,0,0,1,0-12h88A6,6,0,0,1,222,128ZM128,70h88a6,6,0,0,0,0-12H128a6,6,0,0,0,0,12Zm88,116H128a6,6,0,0,0,0,12h88a6,6,0,0,0,0-12ZM83.76,43.76,56,71.51,44.24,59.76a6,6,0,0,0-8.48,8.48l16,16a6,6,0,0,0,8.48,0l32-32a6,6,0,0,0-8.48-8.48Zm0,64L56,135.51,44.24,123.76a6,6,0,1,0-8.48,8.48l16,16a6,6,0,0,0,8.48,0l32-32a6,6,0,0,0-8.48-8.48Zm0,64L56,199.51,44.24,187.76a6,6,0,0,0-8.48,8.48l16,16a6,6,0,0,0,8.48,0l32-32a6,6,0,0,0-8.48-8.48Z"/></svg><span>See the plan</span></li>
+    <li><svg width="24" height="24" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M222,128a6,6,0,0,1-6,6H128a6,6,0,0,1,0-12h88A6,6,0,0,1,222,128ZM128,70h88a6,6,0,0,0,0-12H128a6,6,0,0,0,0,12Zm88,116H128a6,6,0,0,0,0,12h88a6,6,0,0,0,0-12ZM83.76,43.76,56,71.51,44.24,59.76a6,6,0,0,0-8.48,8.48l16,16a6,6,0,0,0,8.48,0l32-32a6,6,0,0,0-8.48-8.48Zm0,64L56,135.51,44.24,123.76a6,6,0,1,0-8.48,8.48l16,16a6,6,0,0,0,8.48,0l32-32a6,6,0,0,0-8.48-8.48Zm0,64L56,199.51,44.24,187.76a6,6,0,0,0-8.48,8.48l16,16a6,6,0,0,0,8.48,0l32-32a6,6,0,0,0-8.48-8.48Z"/></svg><span>See the steps</span></li>
     <li><svg width="24" height="24" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M212.24,83.76l-56-56A6,6,0,0,0,152,26H56A14,14,0,0,0,42,40V216a14,14,0,0,0,14,14H200a14,14,0,0,0,14-14V88A6,6,0,0,0,212.24,83.76ZM158,46.48,193.52,82H158ZM200,218H56a2,2,0,0,1-2-2V40a2,2,0,0,1,2-2h90V88a6,6,0,0,0,6,6h50V216A2,2,0,0,1,200,218Zm-34-82a6,6,0,0,1-6,6H96a6,6,0,0,1,0-12h64A6,6,0,0,1,166,136Zm0,32a6,6,0,0,1-6,6H96a6,6,0,0,1,0-12h64A6,6,0,0,1,166,168Z"/></svg><span>Check the source</span></li>
     <li><svg width="24" height="24" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M188,90a25.8,25.8,0,0,0-14,4.11V60a26,26,0,0,0-40.59-21.51A26,26,0,0,0,82,44V54.11A26,26,0,0,0,42,76v76a86,86,0,0,0,172,0V116A26,26,0,0,0,188,90Zm14,62a74,74,0,0,1-148,0V76a14,14,0,0,1,28,0v44a6,6,0,0,0,12,0V44a14,14,0,0,1,28,0v68a6,6,0,0,0,12,0V60a14,14,0,0,1,28,0v70.39A46.07,46.07,0,0,0,122,176a6,6,0,0,0,12,0,34,34,0,0,1,34-34,6,6,0,0,0,6-6V116a14,14,0,0,1,28,0Z"/></svg><span>Decide what happens</span></li>
   </ul>
@@ -107,31 +126,31 @@
         <div class="uxt-ai-gap-side">
           <p class="uxt-accent uxt-ai-slate">Before design</p>
           <h3 class="uxt-h3">An answer people doubt</h3>
-          <div class="uxt-ai-chat">
-            <p class="uxt-ai-ask">Which accounts might not renew?</p>
-            <div class="uxt-ai-reply"><p class="uxt-ai-reply-main">Halden Foods is likely to&nbsp;churn.</p></div>
+          <div class="uxt-ai-chat uxt-ai-live">
+            <p class="uxt-ai-ask">Which accounts might not&nbsp;renew?</p>
+            <div class="uxt-ai-turn"><span class="uxt-ai-orb"></span><div class="uxt-ai-swap"><p class="uxt-ai-wait uxt-ai-only-1-2" aria-hidden="true"><span class="uxt-ai-dots"><i></i><i></i><i></i></span></p><p class="uxt-ai-stream uxt-ai-from-2 uxt-ai-reply-main"><i>Halden Foods</i> <i>is likely</i> <i>to&nbsp;churn.</i></p></div></div>
+            <ul class="uxt-ai-doubts">
+              <li class="uxt-ai-at-4"><svg width="22" height="22" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M138,180a10,10,0,1,1-10-10A10,10,0,0,1,138,180ZM128,74c-21,0-38,15.25-38,34v4a6,6,0,0,0,12,0v-4c0-12.13,11.66-22,26-22s26,9.87,26,22-11.66,22-26,22a6,6,0,0,0-6,6v8a6,6,0,0,0,12,0v-2.42c18.11-2.58,32-16.66,32-33.58C166,89.25,149,74,128,74Zm102,54A102,102,0,1,1,128,26,102.12,102.12,0,0,1,230,128Zm-12,0a90,90,0,1,0-90,90A90.1,90.1,0,0,0,218,128Z"/></svg> Where did this come&nbsp;from?</li>
+              <li class="uxt-ai-at-5"><svg width="22" height="22" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M138,180a10,10,0,1,1-10-10A10,10,0,0,1,138,180ZM128,74c-21,0-38,15.25-38,34v4a6,6,0,0,0,12,0v-4c0-12.13,11.66-22,26-22s26,9.87,26,22-11.66,22-26,22a6,6,0,0,0-6,6v8a6,6,0,0,0,12,0v-2.42c18.11-2.58,32-16.66,32-33.58C166,89.25,149,74,128,74Zm102,54A102,102,0,1,1,128,26,102.12,102.12,0,0,1,230,128Zm-12,0a90,90,0,1,0-90,90A90.1,90.1,0,0,0,218,128Z"/></svg> How sure is&nbsp;it?</li>
+              <li class="uxt-ai-at-6"><svg width="22" height="22" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M138,180a10,10,0,1,1-10-10A10,10,0,0,1,138,180ZM128,74c-21,0-38,15.25-38,34v4a6,6,0,0,0,12,0v-4c0-12.13,11.66-22,26-22s26,9.87,26,22-11.66,22-26,22a6,6,0,0,0-6,6v8a6,6,0,0,0,12,0v-2.42c18.11-2.58,32-16.66,32-33.58C166,89.25,149,74,128,74Zm102,54A102,102,0,1,1,128,26,102.12,102.12,0,0,1,230,128Zm-12,0a90,90,0,1,0-90,90A90.1,90.1,0,0,0,218,128Z"/></svg> What do I do&nbsp;now?</li>
+            </ul>
           </div>
-          <ul class="uxt-ai-doubts">
-            <li><svg width="22" height="22" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M138,180a10,10,0,1,1-10-10A10,10,0,0,1,138,180ZM128,74c-21,0-38,15.25-38,34v4a6,6,0,0,0,12,0v-4c0-12.13,11.66-22,26-22s26,9.87,26,22-11.66,22-26,22a6,6,0,0,0-6,6v8a6,6,0,0,0,12,0v-2.42c18.11-2.58,32-16.66,32-33.58C166,89.25,149,74,128,74Zm102,54A102,102,0,1,1,128,26,102.12,102.12,0,0,1,230,128Zm-12,0a90,90,0,1,0-90,90A90.1,90.1,0,0,0,218,128Z"/></svg> Where did this come&nbsp;from?</li>
-            <li><svg width="22" height="22" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M138,180a10,10,0,1,1-10-10A10,10,0,0,1,138,180ZM128,74c-21,0-38,15.25-38,34v4a6,6,0,0,0,12,0v-4c0-12.13,11.66-22,26-22s26,9.87,26,22-11.66,22-26,22a6,6,0,0,0-6,6v8a6,6,0,0,0,12,0v-2.42c18.11-2.58,32-16.66,32-33.58C166,89.25,149,74,128,74Zm102,54A102,102,0,1,1,128,26,102.12,102.12,0,0,1,230,128Zm-12,0a90,90,0,1,0-90,90A90.1,90.1,0,0,0,218,128Z"/></svg> How sure is&nbsp;it?</li>
-            <li><svg width="22" height="22" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M138,180a10,10,0,1,1-10-10A10,10,0,0,1,138,180ZM128,74c-21,0-38,15.25-38,34v4a6,6,0,0,0,12,0v-4c0-12.13,11.66-22,26-22s26,9.87,26,22-11.66,22-26,22a6,6,0,0,0-6,6v8a6,6,0,0,0,12,0v-2.42c18.11-2.58,32-16.66,32-33.58C166,89.25,149,74,128,74Zm102,54A102,102,0,1,1,128,26,102.12,102.12,0,0,1,230,128Zm-12,0a90,90,0,1,0-90,90A90.1,90.1,0,0,0,218,128Z"/></svg> What do I do&nbsp;now?</li>
-          </ul>
           <p class="uxt-p uxt-p-sm uxt-ai-gap-end">So they check it by hand, or go back to the&nbsp;spreadsheet.</p>
         </div>
         <div class="uxt-ai-gap-side uxt-ai-gap-ours">
           <p class="uxt-accent uxt-ai-blue">After design</p>
           <h3 class="uxt-h3">An answer people can use</h3>
-          <div class="uxt-ai-chat">
-            <p class="uxt-ai-ask">Which accounts might not renew?</p>
-            <div class="uxt-ai-reply">
-              <p class="uxt-ai-reply-main">Halden Foods may not renew in&nbsp;March.</p>
+          <div class="uxt-ai-chat uxt-ai-live">
+            <p class="uxt-ai-ask">Which accounts might not&nbsp;renew?</p>
+            <div class="uxt-ai-turn"><span class="uxt-ai-orb"></span><div>
+              <div class="uxt-ai-swap"><p class="uxt-ai-think uxt-ai-only-1-2" aria-hidden="true">Checking usage and tickets</p><p class="uxt-ai-stream uxt-ai-from-2 uxt-ai-reply-main"><i>Halden Foods</i> <i>may not renew</i> <i>in&nbsp;March.</i></p></div>
               <ul class="uxt-ai-why-rows">
-                <li><span>Logins fell from 41 to 12 a&nbsp;week</span><span class="uxt-ai-source"><svg width="16" height="16" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M212.24,83.76l-56-56A6,6,0,0,0,152,26H56A14,14,0,0,0,42,40V216a14,14,0,0,0,14,14H200a14,14,0,0,0,14-14V88A6,6,0,0,0,212.24,83.76ZM158,46.48,193.52,82H158ZM200,218H56a2,2,0,0,1-2-2V40a2,2,0,0,1,2-2h90V88a6,6,0,0,0,6,6h50V216A2,2,0,0,1,200,218Zm-34-82a6,6,0,0,1-6,6H96a6,6,0,0,1,0-12h64A6,6,0,0,1,166,136Zm0,32a6,6,0,0,1-6,6H96a6,6,0,0,1,0-12h64A6,6,0,0,1,166,168Z"/></svg> Usage report</span></li>
-                <li><span>A ticket has been open for 19&nbsp;days</span><span class="uxt-ai-source"><svg width="16" height="16" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M212.24,83.76l-56-56A6,6,0,0,0,152,26H56A14,14,0,0,0,42,40V216a14,14,0,0,0,14,14H200a14,14,0,0,0,14-14V88A6,6,0,0,0,212.24,83.76ZM158,46.48,193.52,82H158ZM200,218H56a2,2,0,0,1-2-2V40a2,2,0,0,1,2-2h90V88a6,6,0,0,0,6,6h50V216A2,2,0,0,1,200,218Zm-34-82a6,6,0,0,1-6,6H96a6,6,0,0,1,0-12h64A6,6,0,0,1,166,136Zm0,32a6,6,0,0,1-6,6H96a6,6,0,0,1,0-12h64A6,6,0,0,1,166,168Z"/></svg> Ticket 4790</span></li>
+                <li class="uxt-ai-at-3"><span>Logins fell from 41 to 12 a&nbsp;week</span><span class="uxt-ai-cite"><svg width="16" height="16" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M212.24,83.76l-56-56A6,6,0,0,0,152,26H56A14,14,0,0,0,42,40V216a14,14,0,0,0,14,14H200a14,14,0,0,0,14-14V88A6,6,0,0,0,212.24,83.76ZM158,46.48,193.52,82H158ZM200,218H56a2,2,0,0,1-2-2V40a2,2,0,0,1,2-2h90V88a6,6,0,0,0,6,6h50V216A2,2,0,0,1,200,218Zm-34-82a6,6,0,0,1-6,6H96a6,6,0,0,1,0-12h64A6,6,0,0,1,166,136Zm0,32a6,6,0,0,1-6,6H96a6,6,0,0,1,0-12h64A6,6,0,0,1,166,168Z"/></svg> Usage report</span></li>
+                <li class="uxt-ai-at-4"><span>A ticket has been open for 19&nbsp;days</span><span class="uxt-ai-cite"><svg width="16" height="16" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M212.24,83.76l-56-56A6,6,0,0,0,152,26H56A14,14,0,0,0,42,40V216a14,14,0,0,0,14,14H200a14,14,0,0,0,14-14V88A6,6,0,0,0,212.24,83.76ZM158,46.48,193.52,82H158ZM200,218H56a2,2,0,0,1-2-2V40a2,2,0,0,1,2-2h90V88a6,6,0,0,0,6,6h50V216A2,2,0,0,1,200,218Zm-34-82a6,6,0,0,1-6,6H96a6,6,0,0,1,0-12h64A6,6,0,0,1,166,136Zm0,32a6,6,0,0,1-6,6H96a6,6,0,0,1,0-12h64A6,6,0,0,1,166,168Z"/></svg> Ticket 4790</span></li>
               </ul>
-              <p class="uxt-ai-sure"><b>Fairly sure.</b> I can't see their budget, so ask about&nbsp;it.</p>
-              <p class="uxt-ai-acts" aria-hidden="true"><i class="uxt-ai-act uxt-ai-act-main">Draft a check-in</i><i class="uxt-ai-act">Not useful</i></p>
-            </div>
+              <p class="uxt-ai-sure uxt-ai-at-5"><span class="uxt-ai-meter" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span><b>Fairly sure.</b> I can't see their budget, so ask about&nbsp;it.</span></p>
+              <p class="uxt-ai-acts uxt-ai-at-6" aria-hidden="true"><i class="uxt-ai-act uxt-ai-act-main">Draft a check-in</i><i class="uxt-ai-act"><svg width="16" height="16" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M232.49,81.44A22,22,0,0,0,216,74H158V56a38,38,0,0,0-38-38,6,6,0,0,0-5.37,3.32L76.29,98H32a14,14,0,0,0-14,14v88a14,14,0,0,0,14,14H204a22,22,0,0,0,21.83-19.27l12-96A22,22,0,0,0,232.49,81.44ZM30,200V112a2,2,0,0,1,2-2H74v92H32A2,2,0,0,1,30,200ZM225.92,97.24l-12,96A10,10,0,0,1,204,202H86V105.42l37.58-75.17A26,26,0,0,1,146,56V80a6,6,0,0,0,6,6h64a10,10,0,0,1,9.92,11.24Z"/></svg></i><i class="uxt-ai-act"><svg width="16" height="16" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M237.83,157.27l-12-96A22,22,0,0,0,204,42H32A14,14,0,0,0,18,56v88a14,14,0,0,0,14,14H76.29l38.34,76.68A6,6,0,0,0,120,238a38,38,0,0,0,38-38V182h58a22,22,0,0,0,21.83-24.73ZM74,146H32a2,2,0,0,1-2-2V56a2,2,0,0,1,2-2H74Zm149.5,20.62A9.89,9.89,0,0,1,216,170H152a6,6,0,0,0-6,6v24a26,26,0,0,1-22.42,25.75L86,150.58V54H204a10,10,0,0,1,9.92,8.76l12,96A9.89,9.89,0,0,1,223.5,166.62Z"/></svg></i></p>
+            </div></div>
           </div>
           <p class="uxt-p uxt-p-sm uxt-ai-gap-end">They can check it in seconds and act on&nbsp;it.</p>
         </div>
@@ -152,23 +171,33 @@
 </div>
       <ul class="uxt-ai-part-grid">
         <li class="uxt-ai-part">
-          <div class="uxt-ai-pane uxt-ai-pane-sky" aria-hidden="true">
-            <ol class="uxt-ai-relay">
-              <li><span class="uxt-ai-who">Agent</span><b>Matched 46 invoices</b></li>
-              <li class="uxt-ai-relay-you"><span class="uxt-ai-who">You</span><b>2 don't match. Which is right?</b><span class="uxt-ai-acts"><i class="uxt-ai-act uxt-ai-act-main">Review both</i></span></li>
-              <li class="uxt-ai-relay-next"><span class="uxt-ai-who">Agent</span><b>Sends the batch</b></li>
-            </ol>
+          <div class="uxt-ai-pane uxt-ai-pane-sky uxt-ai-live" aria-hidden="true">
+            <div class="uxt-ai-app">
+              <p class="uxt-ai-app-head"><span class="uxt-ai-orb"></span><b>Invoice agent</b><span>46 invoices</span></p>
+              <div class="uxt-ai-app-body">
+                <div class="uxt-ai-progress uxt-ai-at-1"><i></i></div>
+                <div class="uxt-ai-swap"><p class="uxt-ai-think uxt-ai-only-1-4">Matching invoices to orders</p><p class="uxt-ai-stream uxt-ai-from-4"><i>45 match.</i> <i>One doesn't,</i> <i>so I stopped.</i> <i>Which is&nbsp;right?</i></p></div>
+                <ul class="uxt-ai-pair">
+                  <li class="uxt-ai-at-5"><span>Invoice 1207</span><b>$480</b></li>
+                  <li class="uxt-ai-at-6"><span>Purchase order</span><b>$450</b></li>
+                </ul>
+                <div class="uxt-ai-swap"><p class="uxt-ai-acts uxt-ai-rest uxt-ai-only-7-10"><i class="uxt-ai-act">Pay $480</i><i class="uxt-ai-act uxt-ai-act-main uxt-ai-press">Pay $450</i><span class="uxt-ai-cursor uxt-ai-cursor-9"><svg viewBox="0 0 24 24" width="24" height="24"><path d="M5 3l14 8.2-6.2 1.6L9.6 19z" fill="#0A1B33" stroke="#FFFFFF" stroke-width="1.5" stroke-linejoin="round"/></svg></span></p><p class="uxt-ai-sent uxt-ai-only-10-13"><svg width="22" height="22" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M172.24,99.76a6,6,0,0,1,0,8.48l-56,56a6,6,0,0,1-8.48,0l-24-24a6,6,0,0,1,8.48-8.48L112,151.51l51.76-51.75A6,6,0,0,1,172.24,99.76ZM230,128A102,102,0,1,1,128,26,102.12,102.12,0,0,1,230,128Zm-12,0a90,90,0,1,0-90,90A90.1,90.1,0,0,0,218,128Z"/></svg> Got it, paying $450</p></div>
+              </div>
+            </div>
           </div>
           <h3 class="uxt-h3">AI Agent Experience</h3>
           <p class="uxt-p uxt-p-sm">Design for agents that act on a user's behalf, with clear handoffs, approvals, and the right level of&nbsp;control.</p>
           <p class="uxt-ai-settle"><span class="uxt-accent uxt-ai-blue">We settle</span><b>What can it do alone, and when must it&nbsp;ask?</b></p>
         </li>
         <li class="uxt-ai-part">
-          <div class="uxt-ai-pane uxt-ai-pane-peach" aria-hidden="true">
-            <div class="uxt-ai-board">
-              <p class="uxt-ai-ui-meta">Orders by week</p>
-              <div class="uxt-ai-bars"><i class="uxt-ai-bar-a"></i><i class="uxt-ai-bar-b"></i><i class="uxt-ai-bar-c"></i><i class="uxt-ai-bar-d"></i><i class="uxt-ai-bar-e"></i><i class="uxt-ai-bar-f"></i></div>
-              <p class="uxt-ai-insight"><svg width="20" height="20" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M196.89,130.94,144.4,111.6,125.06,59.11a13.92,13.92,0,0,0-26.12,0L79.6,111.6,27.11,130.94a13.92,13.92,0,0,0,0,26.12L79.6,176.4l19.34,52.49a13.92,13.92,0,0,0,26.12,0L144.4,176.4l52.49-19.34a13.92,13.92,0,0,0,0-26.12Zm-4.15,14.86-55.08,20.3a6,6,0,0,0-3.56,3.56l-20.3,55.08a1.92,1.92,0,0,1-3.6,0L89.9,169.66a6,6,0,0,0-3.56-3.56L31.26,145.8a1.92,1.92,0,0,1,0-3.6l55.08-20.3a6,6,0,0,0,3.56-3.56l20.3-55.08a1.92,1.92,0,0,1,3.6,0l20.3,55.08a6,6,0,0,0,3.56,3.56l55.08,20.3a1.92,1.92,0,0,1,0,3.6ZM146,40a6,6,0,0,1,6-6h18V16a6,6,0,0,1,12,0V34h18a6,6,0,0,1,0,12H182V64a6,6,0,0,1-12,0V46H152A6,6,0,0,1,146,40ZM246,88a6,6,0,0,1-6,6H230v10a6,6,0,0,1-12,0V94H208a6,6,0,0,1,0-12h10V72a6,6,0,0,1,12,0V82h10A6,6,0,0,1,246,88Z"/></svg><span><b>Week 4 dipped.</b> One item was out of stock in&nbsp;Leeds.</span></p>
+          <div class="uxt-ai-pane uxt-ai-pane-peach uxt-ai-live" aria-hidden="true">
+            <div class="uxt-ai-app">
+              <p class="uxt-ai-app-head"><span class="uxt-ai-orb"></span><b>Orders</b><span>6 weeks</span></p>
+              <div class="uxt-ai-app-body">
+                <div class="uxt-ai-bars"><i class="uxt-ai-bar-a"></i><i class="uxt-ai-bar-b"></i><i class="uxt-ai-bar-c"></i><i class="uxt-ai-bar-d"></i><i class="uxt-ai-bar-e"></i><i class="uxt-ai-bar-f"></i></div>
+                <div class="uxt-ai-insight uxt-ai-at-5"><svg width="20" height="20" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M196.89,130.94,144.4,111.6,125.06,59.11a13.92,13.92,0,0,0-26.12,0L79.6,111.6,27.11,130.94a13.92,13.92,0,0,0,0,26.12L79.6,176.4l19.34,52.49a13.92,13.92,0,0,0,26.12,0L144.4,176.4l52.49-19.34a13.92,13.92,0,0,0,0-26.12Zm-4.15,14.86-55.08,20.3a6,6,0,0,0-3.56,3.56l-20.3,55.08a1.92,1.92,0,0,1-3.6,0L89.9,169.66a6,6,0,0,0-3.56-3.56L31.26,145.8a1.92,1.92,0,0,1,0-3.6l55.08-20.3a6,6,0,0,0,3.56-3.56l20.3-55.08a1.92,1.92,0,0,1,3.6,0l20.3,55.08a6,6,0,0,0,3.56,3.56l55.08,20.3a1.92,1.92,0,0,1,0,3.6ZM146,40a6,6,0,0,1,6-6h18V16a6,6,0,0,1,12,0V34h18a6,6,0,0,1,0,12H182V64a6,6,0,0,1-12,0V46H152A6,6,0,0,1,146,40ZM246,88a6,6,0,0,1-6,6H230v10a6,6,0,0,1-12,0V94H208a6,6,0,0,1,0-12h10V72a6,6,0,0,1,12,0V82h10A6,6,0,0,1,246,88Z"/></svg><div class="uxt-ai-swap"><p class="uxt-ai-think uxt-ai-only-5-6">Looking at week 4</p><p class="uxt-ai-stream uxt-ai-from-6"><i><b>Stock ran out</b></i> <i>in Leeds</i> <i>for three days.</i> <i>Orders are</i> <i>back to&nbsp;normal.</i></p></div></div>
+              </div>
+              <div class="uxt-ai-composer"><span class="uxt-ai-swap"><span class="uxt-ai-hint uxt-ai-only-0-2">Ask about this chart</span><span class="uxt-ai-hint uxt-ai-rest uxt-ai-only-4-13">Ask about this chart</span><span class="uxt-ai-stream uxt-ai-from-2 uxt-ai-typed uxt-ai-only-2-4"><i>Why did</i> <i>week 4</i> <i>dip?</i></span></span><span class="uxt-ai-send"><svg width="18" height="18" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M204.24,116.24a6,6,0,0,1-8.48,0L134,54.49V216a6,6,0,0,1-12,0V54.49L60.24,116.24a6,6,0,0,1-8.48-8.48l72-72a6,6,0,0,1,8.48,0l72,72A6,6,0,0,1,204.24,116.24Z"/></svg></span></div>
             </div>
           </div>
           <h3 class="uxt-h3">AI Interface Design</h3>
@@ -176,11 +205,15 @@
           <p class="uxt-ai-settle"><span class="uxt-accent uxt-ai-blue">We settle</span><b>Where does AI belong in the screens people&nbsp;know?</b></p>
         </li>
         <li class="uxt-ai-part">
-          <div class="uxt-ai-pane uxt-ai-pane-violet" aria-hidden="true">
-            <div class="uxt-ai-talk">
-              <p class="uxt-ai-ask">Can I move my contract date?</p>
-              <div class="uxt-ai-reply"><p>I can't change contracts, but Priya on your account team can. Want me to pass this&nbsp;on?</p></div>
-              <p class="uxt-ai-acts"><i class="uxt-ai-act uxt-ai-act-main">Yes, send it</i><i class="uxt-ai-act">Not now</i></p>
+          <div class="uxt-ai-pane uxt-ai-pane-violet uxt-ai-live" aria-hidden="true">
+            <div class="uxt-ai-app">
+              <p class="uxt-ai-app-head"><span class="uxt-ai-orb"></span><b>Help</b><span>Replies in seconds</span></p>
+              <div class="uxt-ai-app-body">
+                <p class="uxt-ai-ask uxt-ai-at-3">Can I move my contract&nbsp;date?</p>
+                <div class="uxt-ai-swap"><p class="uxt-ai-wait uxt-ai-only-4-5"><span class="uxt-ai-dots"><i></i><i></i><i></i></span></p><p class="uxt-ai-stream uxt-ai-from-5"><i>I can't change</i> <i>contracts,</i> <i>but Priya</i> <i>on your account</i> <i>team can.</i> <i>Want me to</i> <i>pass this&nbsp;on?</i></p></div>
+                <p class="uxt-ai-acts uxt-ai-at-7"><i class="uxt-ai-act uxt-ai-act-main">Yes, send it</i><i class="uxt-ai-act">Not now</i></p>
+              </div>
+              <div class="uxt-ai-composer"><span class="uxt-ai-swap"><span class="uxt-ai-hint uxt-ai-rest uxt-ai-only-3-13">Type or talk</span><span class="uxt-ai-voice uxt-ai-only-0-3"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></span><span class="uxt-ai-send"><svg width="18" height="18" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M128,174a46.06,46.06,0,0,0,46-46V64a46,46,0,0,0-92,0v64A46.06,46.06,0,0,0,128,174ZM94,64a34,34,0,0,1,68,0v64a34,34,0,0,1-68,0Zm40,141.75V240a6,6,0,0,1-12,0V205.75A78.09,78.09,0,0,1,50,128a6,6,0,0,1,12,0,66,66,0,0,0,132,0,6,6,0,0,1,12,0A78.09,78.09,0,0,1,134,205.75Z"/></svg></span></div>
             </div>
           </div>
           <h3 class="uxt-h3">AI Conversational Design</h3>
@@ -188,14 +221,16 @@
           <p class="uxt-ai-settle"><span class="uxt-accent uxt-ai-blue">We settle</span><b>What does it say when it doesn't&nbsp;know?</b></p>
         </li>
         <li class="uxt-ai-part">
-          <div class="uxt-ai-pane uxt-ai-pane-aqua" aria-hidden="true">
-            <div class="uxt-ai-board">
-              <p class="uxt-ai-ui-meta">What the AI did today</p>
-              <ul class="uxt-ai-log-list">
-                <li><span>09:14</span><b>Updated 3 contacts</b><i class="uxt-ai-act">Undo</i></li>
-                <li><span>09:12</span><b>Merged 2 duplicates</b><i class="uxt-ai-act">Undo</i></li>
-                <li class="uxt-ai-log-off"><span>08:57</span><b>Renamed a deal</b><em>You undid this</em></li>
-              </ul>
+          <div class="uxt-ai-pane uxt-ai-pane-aqua uxt-ai-live" aria-hidden="true">
+            <div class="uxt-ai-app">
+              <p class="uxt-ai-app-head"><span class="uxt-ai-orb"></span><b>Activity</b><span>Live</span></p>
+              <div class="uxt-ai-app-body">
+                <ul class="uxt-ai-log-list">
+                  <li class="uxt-ai-at-1"><span class="uxt-ai-work-icon"><i class="uxt-ai-spin uxt-ai-only-1-2"></i><span class="uxt-ai-ok uxt-ai-at-2"><svg width="14" height="14" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M228.24,76.24l-128,128a6,6,0,0,1-8.48,0l-56-56a6,6,0,0,1,8.48-8.48L96,191.51,219.76,67.76a6,6,0,0,1,8.48,8.48Z"/></svg></span></span><span><b>Updated 3 contacts</b><span>New titles in their emails</span></span><i class="uxt-ai-act">Undo</i></li>
+                  <li class="uxt-ai-at-3"><span class="uxt-ai-work-icon"><i class="uxt-ai-spin uxt-ai-only-3-4"></i><span class="uxt-ai-ok uxt-ai-at-4"><svg width="14" height="14" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M228.24,76.24l-128,128a6,6,0,0,1-8.48,0l-56-56a6,6,0,0,1,8.48-8.48L96,191.51,219.76,67.76a6,6,0,0,1,8.48,8.48Z"/></svg></span></span><span><b>Merged 2 duplicates</b><span>Same email address</span></span><i class="uxt-ai-act">Undo</i></li>
+                  <li class="uxt-ai-at-5"><span class="uxt-ai-work-icon"><i class="uxt-ai-spin uxt-ai-only-5-6"></i><span class="uxt-ai-ok uxt-ai-at-6"><svg width="14" height="14" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M228.24,76.24l-128,128a6,6,0,0,1-8.48,0l-56-56a6,6,0,0,1,8.48-8.48L96,191.51,219.76,67.76a6,6,0,0,1,8.48,8.48Z"/></svg></span></span><span><b>Renamed a deal</b><span>Not sure, please check</span></span><span class="uxt-ai-swap"><i class="uxt-ai-act uxt-ai-rest uxt-ai-only-6-9 uxt-ai-press">Undo</i><em class="uxt-ai-only-9-13">Undone</em><span class="uxt-ai-cursor uxt-ai-cursor-8"><svg viewBox="0 0 24 24" width="24" height="24"><path d="M5 3l14 8.2-6.2 1.6L9.6 19z" fill="#0A1B33" stroke="#FFFFFF" stroke-width="1.5" stroke-linejoin="round"/></svg></span></span></li>
+                </ul>
+              </div>
             </div>
           </div>
           <h3 class="uxt-h3">Trust and Transparency</h3>
@@ -229,19 +264,39 @@
         </div>
         <div class="uxt-ai-level-stage">
           <div class="uxt-ai-level uxt-ai-level-one">
-            <div class="uxt-ai-card"><p class="uxt-ai-ui-meta">Ticket 4821, Halden Foods <span class="uxt-ai-stamp">Sample</span></p><p class="uxt-ai-ui-title">This looks like a double charge</p><p>Invoices 1182 and 1183 have the same amount, date, and&nbsp;card.</p><p class="uxt-ai-acts" aria-hidden="true"><i class="uxt-ai-act uxt-ai-act-main">Open refund form</i><i class="uxt-ai-act">Dismiss</i></p></div>
+            <div class="uxt-ai-card uxt-ai-live uxt-ai-live-once">
+              <p class="uxt-ai-app-head"><span class="uxt-ai-orb"></span><b>Assistant</b><span>Ticket 4821</span><span class="uxt-ai-stamp">Sample</span></p>
+              <div class="uxt-ai-swap"><p class="uxt-ai-think uxt-ai-only-0-2" aria-hidden="true">Reading the ticket</p><p class="uxt-ai-stream uxt-ai-from-2 uxt-ai-ui-title"><i>This looks like</i> <i>a double</i> <i>charge</i></p></div>
+              <p class="uxt-ai-stream uxt-ai-from-3"><i>Invoices 1182</i> <i>and 1183 have</i> <i>the same amount,</i> <i>date, and&nbsp;card.</i></p>
+              <p class="uxt-ai-acts uxt-ai-at-5" aria-hidden="true"><i class="uxt-ai-act uxt-ai-act-main">Open refund form</i><i class="uxt-ai-act">Dismiss</i></p>
+            </div>
             <dl class="uxt-ai-level-notes"><div><dt class="uxt-accent uxt-ai-peach">Good for</dt><dd>New features, and calls that need judgment</dd></div><div><dt class="uxt-accent uxt-ai-peach">The design needs</dt><dd>The evidence, and an easy way to dismiss&nbsp;it</dd></div></dl>
           </div>
           <div class="uxt-ai-level uxt-ai-level-two">
-            <div class="uxt-ai-card"><p class="uxt-ai-ui-meta">Ticket 4821, Halden Foods <span class="uxt-ai-stamp">Sample</span></p><p class="uxt-ai-ui-title">Draft reply, not sent</p><p class="uxt-ai-letter">Hi Ana, you're right. We charged you twice in November. I've asked for a refund of $1,240 to the same&nbsp;card.</p><p class="uxt-ai-acts" aria-hidden="true"><i class="uxt-ai-act uxt-ai-act-main">Send</i><i class="uxt-ai-act">Edit</i></p></div>
+            <div class="uxt-ai-card uxt-ai-live uxt-ai-live-once">
+              <p class="uxt-ai-app-head"><span class="uxt-ai-orb"></span><b>Assistant</b><span>Ticket 4821</span><span class="uxt-ai-stamp">Sample</span></p>
+              <div class="uxt-ai-swap"><p class="uxt-ai-think uxt-ai-only-0-2" aria-hidden="true">Writing a draft</p><p class="uxt-ai-stream uxt-ai-from-2 uxt-ai-ui-title"><i>I've drafted</i> <i>a reply</i> <i>for&nbsp;you</i></p></div>
+              <p class="uxt-ai-stream uxt-ai-from-3 uxt-ai-letter"><i>Hi Ana,</i> <i>you're right.</i> <i>We charged you</i> <i>twice in November.</i> <i>I've asked for</i> <i>a refund of $1,240</i> <i>to the same&nbsp;card.</i></p>
+              <p class="uxt-ai-acts uxt-ai-at-6" aria-hidden="true"><i class="uxt-ai-act uxt-ai-act-main">Send</i><i class="uxt-ai-act">Edit</i></p>
+            </div>
             <dl class="uxt-ai-level-notes"><div><dt class="uxt-accent uxt-ai-peach">Good for</dt><dd>Writing that goes out under someone's&nbsp;name</dd></div><div><dt class="uxt-accent uxt-ai-peach">The design needs</dt><dd>A clear draft label, and quick&nbsp;edits</dd></div></dl>
           </div>
           <div class="uxt-ai-level uxt-ai-level-three">
-            <div class="uxt-ai-card"><p class="uxt-ai-ui-meta">Ticket 4821, Halden Foods <span class="uxt-ai-stamp">Sample</span></p><p class="uxt-ai-ui-title">Refund $1,240 to Ana's card?</p><ul class="uxt-ai-impact"><li><span>Why I'm asking</span><b>Over your $500 limit</b></li><li><span>Also happens</span><b>Ana gets a confirmation email</b></li></ul><p class="uxt-ai-acts" aria-hidden="true"><i class="uxt-ai-act uxt-ai-act-main">Approve</i><i class="uxt-ai-act">Reject</i></p></div>
+            <div class="uxt-ai-card uxt-ai-live uxt-ai-live-once">
+              <p class="uxt-ai-app-head"><span class="uxt-ai-orb"></span><b>Assistant</b><span>Ticket 4821</span><span class="uxt-ai-stamp">Sample</span></p>
+              <div class="uxt-ai-swap"><p class="uxt-ai-think uxt-ai-only-0-2" aria-hidden="true">Checking the policy</p><p class="uxt-ai-stream uxt-ai-from-2 uxt-ai-ui-title"><i>Refund $1,240</i> <i>to Ana's</i> <i>card?</i></p></div>
+              <ul class="uxt-ai-impact"><li class="uxt-ai-at-4"><span>Why I'm asking</span><b>Over your $500 limit</b></li><li class="uxt-ai-at-5"><span>Also happens</span><b>Ana gets a confirmation email</b></li></ul>
+              <p class="uxt-ai-acts uxt-ai-at-6" aria-hidden="true"><i class="uxt-ai-act uxt-ai-act-main">Approve</i><i class="uxt-ai-act">Reject</i></p>
+            </div>
             <dl class="uxt-ai-level-notes"><div><dt class="uxt-accent uxt-ai-peach">Good for</dt><dd>Money, contracts, and anything hard to&nbsp;undo</dd></div><div><dt class="uxt-accent uxt-ai-peach">The design needs</dt><dd>The plan, its impact, and a real way to say&nbsp;no</dd></div></dl>
           </div>
           <div class="uxt-ai-level uxt-ai-level-four">
-            <div class="uxt-ai-card"><p class="uxt-ai-ui-meta">Ticket 4821, Halden Foods <span class="uxt-ai-stamp">Sample</span></p><p class="uxt-ai-ui-title">Refunded $1,240 at 10:42</p><ul class="uxt-ai-impact"><li><span>Why it went ahead</span><b>Under your $2,000 limit</b></li><li><span>You can undo until</span><b>6:00 PM today</b></li></ul><p class="uxt-ai-acts" aria-hidden="true"><i class="uxt-ai-act uxt-ai-act-main">See the log</i><i class="uxt-ai-act">Undo</i></p></div>
+            <div class="uxt-ai-card uxt-ai-live uxt-ai-live-once">
+              <p class="uxt-ai-app-head"><span class="uxt-ai-orb"></span><b>Assistant</b><span>Ticket 4821</span><span class="uxt-ai-stamp">Sample</span></p>
+              <div class="uxt-ai-swap"><p class="uxt-ai-think uxt-ai-only-0-2" aria-hidden="true">Sending the refund</p><p class="uxt-ai-stream uxt-ai-from-2 uxt-ai-ui-title"><i>I refunded</i> <i>$1,240</i> <i>at&nbsp;10:42</i></p></div>
+              <ul class="uxt-ai-impact"><li class="uxt-ai-at-4"><span>Why it went ahead</span><b>Under your $2,000 limit</b></li><li class="uxt-ai-at-5"><span>You can undo until</span><b>6:00 PM today</b></li></ul>
+              <p class="uxt-ai-acts uxt-ai-at-6" aria-hidden="true"><i class="uxt-ai-act uxt-ai-act-main">See the log</i><i class="uxt-ai-act">Undo</i></p>
+            </div>
             <dl class="uxt-ai-level-notes"><div><dt class="uxt-accent uxt-ai-peach">Good for</dt><dd>Frequent, low-risk work</dd></div><div><dt class="uxt-accent uxt-ai-peach">The design needs</dt><dd>Limits people set, a log, and&nbsp;undo</dd></div></dl>
           </div>
         </div>
@@ -273,19 +328,19 @@
           <p class="uxt-accent uxt-ai-blue">The daily user</p>
           <h3 class="uxt-h3">&ldquo;Can I put my name on&nbsp;this?&rdquo;</h3>
           <p class="uxt-p uxt-p-sm">They get sources, quick edits, and the last word before anything goes&nbsp;out.</p>
-          <div class="uxt-ai-mini" aria-hidden="true"><p class="uxt-ai-ui-meta">Monthly summary</p><p class="uxt-ai-lines"><i></i><i></i><i></i></p><p class="uxt-ai-tick"><svg width="20" height="20" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M172.24,99.76a6,6,0,0,1,0,8.48l-56,56a6,6,0,0,1-8.48,0l-24-24a6,6,0,0,1,8.48-8.48L112,151.51l51.76-51.75A6,6,0,0,1,172.24,99.76ZM230,128A102,102,0,1,1,128,26,102.12,102.12,0,0,1,230,128Zm-12,0a90,90,0,1,0-90,90A90.1,90.1,0,0,0,218,128Z"/></svg> Checked by you, 2 edits</p></div>
+          <div class="uxt-ai-mini uxt-ai-live" aria-hidden="true"><p class="uxt-ai-app-head"><span class="uxt-ai-orb"></span><b>Monthly summary</b></p><div class="uxt-ai-swap"><p class="uxt-ai-think uxt-ai-only-0-2">Writing your summary</p><p class="uxt-ai-stream uxt-ai-from-2"><i>Renewals are up</i> <i>in the north <sup>1</sup></i> <i>and two accounts</i> <i>need a call&nbsp;<sup>2</sup></i></p></div><p class="uxt-ai-tick uxt-ai-at-5"><svg width="20" height="20" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M172.24,99.76a6,6,0,0,1,0,8.48l-56,56a6,6,0,0,1-8.48,0l-24-24a6,6,0,0,1,8.48-8.48L112,151.51l51.76-51.75A6,6,0,0,1,172.24,99.76ZM230,128A102,102,0,1,1,128,26,102.12,102.12,0,0,1,230,128Zm-12,0a90,90,0,1,0-90,90A90.1,90.1,0,0,0,218,128Z"/></svg> Checked by you, 2 edits</p></div>
         </li>
         <li>
           <p class="uxt-accent uxt-ai-blue">The admin</p>
           <h3 class="uxt-h3">&ldquo;Who can let it do&nbsp;what?&rdquo;</h3>
           <p class="uxt-p uxt-p-sm">They set limits by role, by task, and by amount, without asking a&nbsp;developer.</p>
-          <div class="uxt-ai-mini" aria-hidden="true"><p class="uxt-ai-ui-meta">AI can issue refunds</p><ul class="uxt-ai-roles"><li><span>Support reps</span><b>Up to $500</b></li><li><span>Managers</span><b>Up to $2,000</b></li><li><span>Contractors</span><b>Off</b></li></ul></div>
+          <div class="uxt-ai-mini uxt-ai-live" aria-hidden="true"><p class="uxt-ai-app-head"><span class="uxt-ai-orb"></span><b>What it can refund</b></p><ul class="uxt-ai-roles"><li><span>Support reps</span><b>Up to $500</b><i class="uxt-ai-switch"></i></li><li><span>Managers</span><b>Up to $2,000</b><i class="uxt-ai-switch"></i></li><li><span>Contractors</span><b>Off</b><i class="uxt-ai-switch uxt-ai-switch-off"></i></li></ul></div>
         </li>
         <li>
           <p class="uxt-accent uxt-ai-blue">The buyer</p>
           <h3 class="uxt-h3">&ldquo;What happens when it's&nbsp;wrong?&rdquo;</h3>
           <p class="uxt-p uxt-p-sm">They can see what the AI did, who approved it, and how it was put&nbsp;right.</p>
-          <div class="uxt-ai-mini" aria-hidden="true"><p class="uxt-ai-ui-meta">Refund 0147</p><ul class="uxt-ai-trail"><li>Agent proposed $1,420</li><li>Manager changed it to $1,240</li><li>Approved and sent</li></ul></div>
+          <div class="uxt-ai-mini uxt-ai-live" aria-hidden="true"><p class="uxt-ai-app-head"><span class="uxt-ai-orb"></span><b>Refund 0147</b></p><ul class="uxt-ai-trail"><li class="uxt-ai-at-1">Assistant suggested $1,420</li><li class="uxt-ai-at-3">Manager changed it to $1,240</li><li class="uxt-ai-at-5">Approved and sent</li></ul></div>
         </li>
       </ul>
     </div>
