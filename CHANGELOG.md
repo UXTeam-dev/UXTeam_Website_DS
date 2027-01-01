@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.1 · 1 Jan 2027
+
+Conversion Optimization hero: the drawing is now a standing funnel in place of the sideways stream. Each bar is as wide as the number of people at that step, the people who leave the form are red, and a red line leads from that leak to the test. The test card now ends with the result, new users 2.8K to 3.8K. The same funnel shows on tablet and mobile, where it used to turn into plain bars. Rules in PART AF, section 1; markup in `graphics/cro-hero-funnel.html`.
+
 ## 2.2.0 · 30 Dec 2026
 
 New page: Conversion Optimization (`src/pages/conversion-optimization.html`, coded directly, no Figma frame yet).
