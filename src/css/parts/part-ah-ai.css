@@ -1299,6 +1299,10 @@
     left: 34px;
 }
 
+.uxt-ai .uxt-ai-mini .uxt-ai-cursor-9 {
+    left: 104px;
+}
+
 .uxt-ai .uxt-ai-mini sup {
     display: inline-grid;
     place-items: center;
@@ -1322,8 +1326,34 @@
     border-top: 1px solid #c1ccde;
 }
 
-.uxt-ai .uxt-ai-roles b {
-    margin-left: auto;
+.uxt-ai .uxt-ai-roles li:first-child {
+    padding-top: 0;
+    border-top: 0;
+}
+
+.uxt-ai .uxt-ai-roles li > span:first-child {
+    margin-right: auto;
+}
+
+.uxt-ai .uxt-ai-roles .uxt-ai-swap {
+    position: relative;
+    grid-template-columns: auto;
+    flex: none;
+    justify-items: end;
+}
+
+/* Tom switches partners off at the start of his loop. */
+.uxt-ai .uxt-ai-cursor-2 {
+    top: 8px;
+    left: 18px;
+    animation-name: uxt-ai-cursor-2;
+}
+
+@keyframes uxt-ai-cursor-2 {
+    0%, 3% { opacity: 0; transform: translate(-90px, 50px); }
+    5% { opacity: 1; transform: translate(-90px, 50px); }
+    12%, 17% { opacity: 1; transform: none; }
+    19%, 100% { opacity: 0; transform: none; }
 }
 
 .uxt-ai .uxt-ai-switch {
@@ -2123,14 +2153,7 @@
 }
 
 .uxt-ai .uxt-ai-mini {
-    display: flex;
-    flex-direction: column;
-    gap: 14px;
-    min-height: 200px;
     margin-top: 28px;
-    padding: 20px 22px;
-    border-radius: 8px;
-    background: #f2f3f8;
     font-family: var(--uxt-font-manrope);
     font-weight: 500;
     font-size: 15px;
@@ -2138,15 +2161,55 @@
     color: var(--uxt-color-navy);
 }
 
-.uxt-ai .uxt-ai-mini .uxt-ai-tick {
+.uxt-ai .uxt-ai-flag {
     display: flex;
     align-items: center;
     gap: 8px;
-    margin-top: auto;
-    padding: 12px 14px;
-    border-radius: 6px;
-    background: #ffffff;
-    font-weight: 600;
+    padding: 8px 12px !important;
+    border-radius: 8px;
+    background: rgba(254, 223, 186, 0.6);
+}
+
+.uxt-ai .uxt-ai-flag svg {
+    flex: none;
+}
+
+.uxt-ai .uxt-ai-flag-ok {
+    background: #e4edd3;
+}
+
+/* The offer itself changes from 15% to 10%. */
+.uxt-ai .uxt-ai-flip {
+    display: inline-grid;
+}
+
+.uxt-ai .uxt-ai-flip b {
+    grid-area: 1 / 1;
+}
+
+.uxt-ai .uxt-ai-only-0-10 {
+    animation-name: uxt-ai-only-0-10;
+}
+
+@keyframes uxt-ai-only-0-10 {
+    0%, 61% { opacity: 1; }
+    62%, 100% { opacity: 0; }
+}
+
+.uxt-ai .uxt-ai-only-5-10 {
+    animation-name: uxt-ai-only-5-10;
+}
+
+@keyframes uxt-ai-only-5-10 {
+    0%, 29% { opacity: 0; }
+    30%, 61% { opacity: 1; }
+    62%, 100% { opacity: 0; }
+}
+
+.uxt-ai .uxt-ai-trail span {
+    display: inline-block;
+    width: 40px;
+    color: #5c6d85;
 }
 
 .uxt-ai .uxt-ai-trail li {
@@ -2630,7 +2693,6 @@
     }
 
     .uxt-ai .uxt-ai-mini {
-        min-height: 0;
         margin-top: 24px;
     }
 

@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.3.6 · 1 Jan 2027
+
+AI Design for B2B Products: the three people now share one live scenario, a renewal offer with a 15% discount that goes over the 10% limit, shown as three AI chats (rep, admin, director). Invented names and numbers, marked as an illustrative example.
+
 ## 2.3.5 · 1 Jan 2027
 
 AI Design for B2B Products: the four levels now play in turn, 7 seconds each, with a time bar on the active tab. Starts from Suggest when the section scrolls into view (in browsers that support it). Choosing a level holds it; Stop motion and reduced motion turn it off. CSS only.
