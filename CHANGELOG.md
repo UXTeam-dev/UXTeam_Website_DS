@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.7 · 1 Jan 2027
+
+Conversion Optimization hero: the slope from Start sign-up to Finish sign-up is now a red gradient, so the big drop-off shows at a glance. Markup in `graphics/cro-hero-funnel.html`.
+
 ## 2.2.6 · 1 Jan 2027
 
 Conversion Optimization hero, after the team's Payments dashboard reference: the funnel is now a bar chart with a scale, names and numbers on top, striped bars with pale slopes between them, and one solid bar for the step that leaks, with a note at the pointer (6.5K leave here, conversion 32%, drop-off 68%). A prompt-style bar under it holds the test and its result. Replaces the band funnel and the two form drawings. PART AF, section 1; markup in `graphics/cro-hero-funnel.html`.
