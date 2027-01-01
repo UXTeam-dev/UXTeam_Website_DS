@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.3.5 · 1 Jan 2027
+
+AI Design for B2B Products: the four levels now play in turn, 7 seconds each, with a time bar on the active tab. Starts from Suggest when the section scrolls into view (in browsers that support it). Choosing a level holds it; Stop motion and reduced motion turn it off. CSS only.
+
 ## 2.3.4 · 1 Jan 2027
 
 AI Design for B2B Products: the four levels now open on the first one, Suggest, and the intro says they run from the least AI to the most. Opening on the third looked like a bug.

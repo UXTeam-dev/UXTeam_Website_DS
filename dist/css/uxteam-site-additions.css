@@ -2360,47 +2360,47 @@
 }
 
 .uxt-ai .uxt-ai-live-once .uxt-ai-from-2 i {
-    animation-delay: 1s;
+    animation-delay: calc(var(--uxt-ai-turn, 0s) + 1s);
 }
 
 .uxt-ai .uxt-ai-live-once .uxt-ai-from-2 i:nth-child(2) {
-    animation-delay: 1120ms;
+    animation-delay: calc(var(--uxt-ai-turn, 0s) + 1120ms);
 }
 
 .uxt-ai .uxt-ai-live-once .uxt-ai-from-2 i:nth-child(3) {
-    animation-delay: 1240ms;
+    animation-delay: calc(var(--uxt-ai-turn, 0s) + 1240ms);
 }
 
 .uxt-ai .uxt-ai-live-once .uxt-ai-from-3 i {
-    animation-delay: 1500ms;
+    animation-delay: calc(var(--uxt-ai-turn, 0s) + 1500ms);
 }
 
 .uxt-ai .uxt-ai-live-once .uxt-ai-from-3 i:nth-child(2) {
-    animation-delay: 1620ms;
+    animation-delay: calc(var(--uxt-ai-turn, 0s) + 1620ms);
 }
 
 .uxt-ai .uxt-ai-live-once .uxt-ai-from-3 i:nth-child(3) {
-    animation-delay: 1740ms;
+    animation-delay: calc(var(--uxt-ai-turn, 0s) + 1740ms);
 }
 
 .uxt-ai .uxt-ai-live-once .uxt-ai-from-3 i:nth-child(4) {
-    animation-delay: 1860ms;
+    animation-delay: calc(var(--uxt-ai-turn, 0s) + 1860ms);
 }
 
 .uxt-ai .uxt-ai-live-once .uxt-ai-from-3 i:nth-child(n + 5) {
-    animation-delay: 1980ms;
+    animation-delay: calc(var(--uxt-ai-turn, 0s) + 1980ms);
 }
 
 .uxt-ai .uxt-ai-live-once .uxt-ai-at-4 {
-    animation-delay: 1600ms;
+    animation-delay: calc(var(--uxt-ai-turn, 0s) + 1600ms);
 }
 
 .uxt-ai .uxt-ai-live-once .uxt-ai-at-5 {
-    animation-delay: 1900ms;
+    animation-delay: calc(var(--uxt-ai-turn, 0s) + 1900ms);
 }
 
 .uxt-ai .uxt-ai-live-once .uxt-ai-at-6 {
-    animation-delay: 2300ms;
+    animation-delay: calc(var(--uxt-ai-turn, 0s) + 2300ms);
 }
 
 @keyframes uxt-ai-once {
@@ -2414,6 +2414,9 @@
 }
 
 /* Stop motion: every drawing on the page goes to its resting state. */
+.uxt-ai:has(.uxt-ai-stop:checked) .uxt-ai-level-box *,
+.uxt-ai:has(.uxt-ai-stop:checked) .uxt-ai-level-box *::before,
+.uxt-ai:has(.uxt-ai-stop:checked) .uxt-ai-level-box *::after,
 .uxt-ai:has(.uxt-ai-stop:checked) .uxt-ai-live,
 .uxt-ai:has(.uxt-ai-stop:checked) .uxt-ai-live *,
 .uxt-ai:has(.uxt-ai-stop:checked) .uxt-ai-live *::before,
@@ -3311,6 +3314,156 @@
     flex-shrink: 0;
 }
 
+/* ---------- 4. Four levels: play in turn, 7s each ----------
+   28s loop. Every level uses the same keyframes, started 7s after the one before.
+   Without motion, level one shows. */
+.uxt-ai .uxt-ai-level-tab {
+    position: relative;
+    overflow: hidden;
+}
+
+.uxt-ai .uxt-ai-level-tab::before,
+.uxt-ai .uxt-ai-level-tab::after {
+    content: '';
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    height: 4px;
+    background: var(--uxt-color-navy);
+    opacity: 0;
+}
+
+.uxt-ai .uxt-ai-level-tab::after {
+    transform-origin: left;
+}
+
+.uxt-ai .uxt-ai-pick-auto:checked ~ .uxt-ai-level-tabs .uxt-ai-tab-one {
+    border-color: #a9fbff;
+    background: #a9fbff;
+    color: var(--uxt-color-navy);
+}
+
+.uxt-ai .uxt-ai-pick-auto:checked ~ .uxt-ai-level-stage .uxt-ai-level-one {
+    opacity: 1;
+    visibility: visible;
+}
+
+.uxt-ai .uxt-ai-pick-auto:checked ~ .uxt-ai-level-tabs .uxt-ai-level-tab,
+.uxt-ai .uxt-ai-pick-auto:checked ~ .uxt-ai-level-tabs .uxt-ai-level-tab::before,
+.uxt-ai .uxt-ai-pick-auto:checked ~ .uxt-ai-level-tabs .uxt-ai-level-tab::after,
+.uxt-ai .uxt-ai-pick-auto:checked ~ .uxt-ai-level-stage .uxt-ai-level {
+    animation: uxt-ai-tab-turn 28s linear var(--uxt-ai-turn, 0s) infinite;
+}
+
+.uxt-ai .uxt-ai-pick-auto:checked ~ .uxt-ai-level-tabs .uxt-ai-level-tab::before {
+    animation-name: uxt-ai-track-turn;
+}
+
+.uxt-ai .uxt-ai-pick-auto:checked ~ .uxt-ai-level-tabs .uxt-ai-level-tab::after {
+    animation-name: uxt-ai-bar-turn;
+}
+
+.uxt-ai .uxt-ai-pick-auto:checked ~ .uxt-ai-level-stage .uxt-ai-level {
+    animation-name: uxt-ai-level-turn;
+}
+
+.uxt-ai .uxt-ai-pick-auto:checked ~ .uxt-ai-level-tabs .uxt-ai-tab-two,
+.uxt-ai .uxt-ai-pick-auto:checked ~ .uxt-ai-level-stage .uxt-ai-level-two {
+    --uxt-ai-turn: 7s;
+}
+
+.uxt-ai .uxt-ai-pick-auto:checked ~ .uxt-ai-level-tabs .uxt-ai-tab-three,
+.uxt-ai .uxt-ai-pick-auto:checked ~ .uxt-ai-level-stage .uxt-ai-level-three {
+    --uxt-ai-turn: 14s;
+}
+
+.uxt-ai .uxt-ai-pick-auto:checked ~ .uxt-ai-level-tabs .uxt-ai-tab-four,
+.uxt-ai .uxt-ai-pick-auto:checked ~ .uxt-ai-level-stage .uxt-ai-level-four {
+    --uxt-ai-turn: 21s;
+}
+
+.uxt-ai .uxt-ai-pick-auto:checked ~ .uxt-ai-level-stage .uxt-ai-live-once {
+    --uxt-ai-loop: 28s;
+}
+
+.uxt-ai .uxt-ai-pick-auto:checked ~ .uxt-ai-level-stage .uxt-ai-live-once .uxt-ai-stream i,
+.uxt-ai .uxt-ai-pick-auto:checked ~ .uxt-ai-level-stage .uxt-ai-live-once [class*='uxt-ai-at-'] {
+    animation-name: uxt-ai-words-turn;
+}
+
+.uxt-ai .uxt-ai-pick-auto:checked ~ .uxt-ai-level-stage .uxt-ai-live-once .uxt-ai-think {
+    animation-name: uxt-ai-think-turn;
+    animation-duration: 28s;
+    animation-delay: var(--uxt-ai-turn, 0s);
+}
+
+.uxt-ai .uxt-ai-pick-auto:focus-visible ~ .uxt-ai-level-tabs {
+    outline: 2px solid #ffffff;
+    outline-offset: 6px;
+    border-radius: 8px;
+}
+
+/* Where the browser can, wait until the section is in view, so people see it from Suggest. */
+@supports (animation-timeline: view()) {
+    .uxt-ai .uxt-ai-level-box {
+        animation: uxt-ai-in-view linear both;
+        animation-timeline: view();
+        animation-range: entry 0% cover 30%;
+    }
+}
+
+@container style(--uxt-ai-play: paused) {
+    .uxt-ai .uxt-ai-pick-auto:checked ~ .uxt-ai-level-tabs .uxt-ai-level-tab,
+    .uxt-ai .uxt-ai-pick-auto:checked ~ .uxt-ai-level-tabs .uxt-ai-level-tab::before,
+    .uxt-ai .uxt-ai-pick-auto:checked ~ .uxt-ai-level-tabs .uxt-ai-level-tab::after,
+    .uxt-ai .uxt-ai-pick-auto:checked ~ .uxt-ai-level-stage .uxt-ai-level,
+    .uxt-ai .uxt-ai-pick-auto:checked ~ .uxt-ai-level-stage .uxt-ai-live-once .uxt-ai-stream i,
+    .uxt-ai .uxt-ai-pick-auto:checked ~ .uxt-ai-level-stage .uxt-ai-live-once [class*='uxt-ai-at-'],
+    .uxt-ai .uxt-ai-pick-auto:checked ~ .uxt-ai-level-stage .uxt-ai-live-once .uxt-ai-think {
+        animation-play-state: paused;
+    }
+}
+
+@keyframes uxt-ai-in-view {
+    0%, 99% { --uxt-ai-play: paused; }
+    100% { --uxt-ai-play: running; }
+}
+
+@keyframes uxt-ai-tab-turn {
+    0%, 24% { border-color: #a9fbff; background: #a9fbff; color: var(--uxt-color-navy); }
+    25%, 99% { border-color: #5c6d85; background: transparent; color: #e4f0ff; }
+    100% { border-color: #a9fbff; background: #a9fbff; color: var(--uxt-color-navy); }
+}
+
+@keyframes uxt-ai-track-turn {
+    0%, 24% { opacity: 0.15; }
+    25%, 100% { opacity: 0; }
+}
+
+@keyframes uxt-ai-bar-turn {
+    0% { opacity: 1; transform: scaleX(0); }
+    24% { opacity: 1; transform: none; }
+    25%, 100% { opacity: 0; transform: none; }
+}
+
+@keyframes uxt-ai-level-turn {
+    0%, 24% { opacity: 1; visibility: visible; }
+    25%, 99% { opacity: 0; visibility: hidden; }
+    100% { opacity: 1; visibility: visible; }
+}
+
+@keyframes uxt-ai-words-turn {
+    0% { opacity: 0; transform: translateY(6px); }
+    2%, 27% { opacity: 1; transform: none; }
+    28%, 100% { opacity: 0; transform: none; }
+}
+
+@keyframes uxt-ai-think-turn {
+    0%, 3% { opacity: 1; }
+    4%, 100% { opacity: 0; }
+}
+
 /* ---------- 5. Three people ---------- */
 .uxt-ai .uxt-ai-people .uxt-h3 {
     color: var(--uxt-color-navy) !important;
@@ -3907,6 +4060,9 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
+    .uxt-ai .uxt-ai-level-box *,
+    .uxt-ai .uxt-ai-level-box *::before,
+    .uxt-ai .uxt-ai-level-box *::after,
     .uxt-ai .uxt-ai-live,
     .uxt-ai .uxt-ai-live *,
     .uxt-ai .uxt-ai-live *::before,

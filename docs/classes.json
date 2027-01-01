@@ -5443,9 +5443,23 @@
    ],
    "scope": "global",
    "scopes": [],
-   "example": ".uxt-ai:has(.uxt-ai-stop:checked) .uxt-ai-live",
+   "example": ".uxt-ai:has(.uxt-ai-stop:checked) .uxt-ai-level-box *",
    "usedIn": [
     "partials/graphics/ai-hero-scene.html"
+   ]
+  },
+  "uxt-ai-level-box": {
+   "kind": "styled",
+   "sources": [
+    "PART AH (new)"
+   ],
+   "scope": ".uxt-ai",
+   "scopes": [
+    ".uxt-ai"
+   ],
+   "example": ".uxt-ai:has(.uxt-ai-stop:checked) .uxt-ai-level-box *",
+   "usedIn": [
+    "partials/sections/ai-levels.html"
    ]
   },
   "uxt-ai-stop-label": {
@@ -6179,20 +6193,6 @@
     "partials/sections/ai-levels.html"
    ]
   },
-  "uxt-ai-level-box": {
-   "kind": "styled",
-   "sources": [
-    "PART AH (new)"
-   ],
-   "scope": ".uxt-ai",
-   "scopes": [
-    ".uxt-ai"
-   ],
-   "example": ".uxt-ai .uxt-ai-level-box",
-   "usedIn": [
-    "partials/sections/ai-levels.html"
-   ]
-  },
   "uxt-ai-pick": {
    "kind": "styled",
    "sources": [
@@ -6371,6 +6371,20 @@
     ".uxt-ai"
    ],
    "example": ".uxt-ai .uxt-ai-band",
+   "usedIn": [
+    "partials/sections/ai-levels.html"
+   ]
+  },
+  "uxt-ai-pick-auto": {
+   "kind": "styled",
+   "sources": [
+    "PART AH (new)"
+   ],
+   "scope": ".uxt-ai",
+   "scopes": [
+    ".uxt-ai"
+   ],
+   "example": ".uxt-ai .uxt-ai-pick-auto:checked ~ .uxt-ai-level-tabs .uxt-ai-tab-one",
    "usedIn": [
     "partials/sections/ai-levels.html"
    ]
