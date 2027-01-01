@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.12 · 1 Jan 2027
+
+Conversion Optimization hero funnel, cut down so the headline leads: the card is 960px wide and less than half as tall. The title bar, scale, stripes, bar caps, pointer and prompt panel are gone. What stays: four steps, the red drop-off with one note (68% drop off here), and the test with its result in one line. PART AF, section 1; markup in `graphics/cro-hero-funnel.html`.
+
 ## 2.2.11 · 1 Jan 2027
 
 Conversion Optimization: every section now uses the standard `uxt-section` spacing (LLM.md 9.1: 220px between light sections). Measured results, Four places B2B funnels leak, What you get, and Where to start had lost their top padding, and Why UXTeam had its own. PART AF.

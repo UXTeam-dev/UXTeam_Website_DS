@@ -164,11 +164,13 @@
     color: #e4f0ff !important;
 }
 
+/* Smaller than the page, so the headline leads */
 .uxt-cro .uxt-cro-scene {
-    margin: 72px 0 56px;
-    border-radius: 24px;
+    max-width: 960px;
+    margin: 56px auto;
+    border-radius: 20px;
     background: #ffffff;
-    box-shadow: 0 24px 64px rgba(0, 0, 0, 0.28);
+    box-shadow: 0 16px 40px rgba(0, 0, 0, 0.2);
     font-family: var(--uxt-font-manrope);
     color: var(--uxt-color-navy);
     overflow: hidden;
@@ -179,62 +181,10 @@
     padding: 0;
 }
 
-.uxt-cro .uxt-cro-scene-bar {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 16px;
-    padding: 24px 32px 16px;
-}
-
-.uxt-cro .uxt-cro-scene-title {
-    font-family: var(--uxt-font-aeonik);
-    font-weight: 500;
-    font-size: 24px;
-    line-height: 1.3;
-}
-
-.uxt-cro .uxt-cro-scene .uxt-cro-stamp {
-    border-radius: 999px;
-}
-
-/* The chart: names and numbers 96px, then bars 280px. The bars run 16px past the
-   base line, and the bar below covers that part. */
-.uxt-cro .uxt-cro-chart {
-    display: grid;
-    grid-template-columns: 52px minmax(0, 1fr);
-    padding: 0 0 0 32px;
-}
-
-.uxt-cro .uxt-cro-axis-y {
-    position: relative;
-    font-weight: 500;
-    font-size: 14px;
-    line-height: 20px;
-    color: #5c6d85;
-}
-
-.uxt-cro .uxt-cro-axis-y span {
-    position: absolute;
-    left: 0;
-    top: 122px;
-}
-
-.uxt-cro .uxt-cro-axis-y span:nth-child(2) {
-    top: 179px;
-}
-
-.uxt-cro .uxt-cro-axis-y span:nth-child(3) {
-    top: 236px;
-}
-
-.uxt-cro .uxt-cro-axis-y span:nth-child(4) {
-    top: 293px;
-}
-
+/* Names and numbers 78px, then bars 150px */
 .uxt-cro .uxt-cro-plot {
     position: relative;
-    height: 376px;
+    height: 236px;
 }
 
 .uxt-cro .uxt-cro-stages {
@@ -246,17 +196,12 @@
 .uxt-cro .uxt-cro-stage {
     display: flex;
     flex-direction: column;
-    padding: 14px 8px 0 20px;
-    border-left: 1px solid rgba(92, 109, 133, 0.2);
-}
-
-.uxt-cro .uxt-cro-stage-on {
-    background: linear-gradient(180deg, rgba(165, 236, 255, 0) 0%, rgba(165, 236, 255, 0.5) 100%);
+    padding: 18px 8px 0 20px;
 }
 
 .uxt-cro .uxt-cro-stage-name {
     font-weight: 500;
-    font-size: 16px;
+    font-size: 15px;
     line-height: 1.4;
     color: #5c6d85;
 }
@@ -268,9 +213,8 @@
 .uxt-cro .uxt-cro-stage-num {
     font-family: var(--uxt-font-aeonik);
     font-weight: 500;
-    font-size: 32px;
-    line-height: 1.25;
-    letter-spacing: -0.02em;
+    font-size: 24px;
+    line-height: 1.3;
     color: #5c6d85;
 }
 
@@ -279,130 +223,60 @@
     color: var(--uxt-color-navy);
 }
 
-.uxt-cro .uxt-cro-stage-on .uxt-cro-stage-name {
-    font-weight: 700;
-}
-
 .uxt-cro .uxt-cro-bars {
     position: absolute;
     bottom: 0;
     left: 0;
     width: 100%;
-    height: 280px;
-    mask-image: linear-gradient(180deg, #000000 calc(100% - 22px), transparent 100%);
+    height: 150px;
 }
 
-/* The note on the leak, at the pointer */
-.uxt-cro .uxt-cro-tip {
+/* The one note, over the step that leaks */
+.uxt-cro .uxt-cro-scene .uxt-cro-tip {
     position: absolute;
-    bottom: 104px;
-    left: calc(50% + 72px);
-    display: flex;
-    padding: 9px 6px;
+    bottom: 50px;
+    left: calc(50% + 20px);
+    padding: 5px 14px;
     border-radius: 999px;
     background: #ffffff;
-    box-shadow: 0 6px 24px rgba(10, 27, 51, 0.18);
+    box-shadow: 0 4px 16px rgba(10, 27, 51, 0.16);
     font-weight: 500;
     font-size: 15px;
     line-height: 1.4;
-    color: #516076;
     white-space: nowrap;
-}
-
-.uxt-cro .uxt-cro-tip span {
-    padding: 0 12px;
-}
-
-.uxt-cro .uxt-cro-tip span + span {
-    border-left: 1px solid #c1ccde;
 }
 
 .uxt-cro .uxt-cro-tip b {
     font-weight: 700;
-    color: var(--uxt-color-navy);
-}
-
-.uxt-cro .uxt-cro-tip .uxt-cro-tip-loss {
     color: #c62828;
 }
 
-.uxt-cro .uxt-cro-cursor {
-    position: absolute;
-    top: 30px;
-    left: -24px;
-    width: 30px;
-    height: 30px;
-}
-
-/* The test, as a prompt under the chart */
+/* The test and its result, in one line */
 .uxt-cro .uxt-cro-ask {
-    position: relative;
-    margin: -16px 20px 20px;
-    padding: 16px 20px 20px;
-    border-radius: 20px;
-    background: #e4f0ff;
-}
-
-.uxt-cro .uxt-cro-ask .uxt-cro-ask-head {
     display: flex;
     align-items: center;
-    gap: 10px;
-    margin-bottom: 14px;
-    font-weight: 600;
+    gap: 24px;
+    padding: 14px 20px;
+    background: #e4f0ff;
+    font-weight: 500;
     font-size: 16px;
     line-height: 1.5;
 }
 
-.uxt-cro .uxt-cro-ask-row {
+.uxt-cro .uxt-cro-ask-text {
     display: flex;
     align-items: center;
-    justify-content: space-between;
-    gap: 24px;
-    padding: 16px 24px;
-    border-radius: 14px;
-    background: #ffffff;
-}
-
-.uxt-cro .uxt-cro-ask-text {
-    font-weight: 500;
-    font-size: 18px;
-    line-height: 1.6;
-}
-
-.uxt-cro .uxt-cro-ask-tag {
-    padding: 3px 10px;
-    border-radius: 8px;
-    background: #fedfba;
-    font-weight: 600;
-}
-
-.uxt-cro .uxt-cro-ask-result {
-    display: flex;
-    gap: 36px;
-    flex: none;
-    margin: 0;
-}
-
-.uxt-cro .uxt-cro-ask-result dt,
-.uxt-cro .uxt-cro-ask-result dd {
-    margin: 0;
-    padding: 0;
-    font-weight: 500;
-    font-size: 14px;
-    line-height: 1.4;
-    color: #516076;
-}
-
-.uxt-cro .uxt-cro-ask-result dd {
-    font-family: var(--uxt-font-aeonik);
-    font-size: 20px;
-    line-height: 1.3;
+    gap: 10px;
 }
 
 .uxt-cro .uxt-cro-ask-result b {
-    font-weight: 500;
-    font-size: 24px;
+    font-weight: 700;
     color: #1678a1;
+}
+
+.uxt-cro .uxt-cro-ask .uxt-cro-stamp {
+    margin-left: auto;
+    border-radius: 999px;
 }
 
 /* ---------- 2. Two ways to grow ---------- */
@@ -1317,23 +1191,6 @@
 
 /* ---------- Small laptops ---------- */
 @media (max-width: 1280px) {
-    /* Hero dashboard: the note stacks */
-    .uxt-cro .uxt-cro-tip {
-        bottom: 92px;
-        flex-direction: column;
-        padding: 10px 4px;
-        border-radius: 16px;
-    }
-
-    .uxt-cro .uxt-cro-tip span + span {
-        border-left: 0;
-    }
-
-    .uxt-cro .uxt-cro-cursor {
-        top: auto;
-        bottom: -14px;
-    }
-
     .uxt-cro .uxt-cro-leak-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 0 24px;
@@ -1457,34 +1314,6 @@
         min-height: 0;
     }
 
-    /* Hero dashboard: the result moves under the prompt */
-    .uxt-cro .uxt-cro-scene {
-        margin: 48px 0 40px;
-    }
-
-    .uxt-cro .uxt-cro-chart {
-        padding-left: 20px;
-    }
-
-    .uxt-cro .uxt-cro-stage {
-        padding-left: 14px;
-    }
-
-    .uxt-cro .uxt-cro-stage-num {
-        font-size: 26px;
-    }
-
-    .uxt-cro .uxt-cro-ask-row {
-        flex-direction: column;
-        align-items: stretch;
-        gap: 14px;
-    }
-
-    .uxt-cro .uxt-cro-ask-result {
-        padding-top: 14px;
-        border-top: 1px solid #c1ccde;
-    }
-
     .uxt-cro .uxt-cro-gets {
         grid-template-columns: 1fr;
     }
@@ -1526,43 +1355,26 @@
         grid-template-columns: 1fr;
     }
 
-    /* Names and numbers 88px, bars 200px, no axis */
-    .uxt-cro .uxt-cro-scene-bar {
-        padding: 18px 16px 10px;
-    }
-
-    .uxt-cro .uxt-cro-scene-title {
-        font-size: 20px;
-    }
-
-    .uxt-cro .uxt-cro-chart {
-        grid-template-columns: minmax(0, 1fr);
-        padding-left: 0;
-    }
-
-    .uxt-cro .uxt-cro-axis-y {
-        display: none;
+    /* Hero funnel: names and numbers 88px, bars 110px */
+    .uxt-cro .uxt-cro-scene {
+        margin: 40px 0;
+        border-radius: 16px;
     }
 
     .uxt-cro .uxt-cro-plot {
-        height: 288px;
+        height: 198px;
     }
 
     .uxt-cro .uxt-cro-bars {
-        height: 200px;
+        height: 110px;
     }
 
     .uxt-cro .uxt-cro-stage {
-        padding: 10px 2px 0 8px;
-    }
-
-    .uxt-cro .uxt-cro-stage:first-child {
-        padding-left: 16px;
-        border-left: 0;
+        padding: 14px 2px 0 12px;
     }
 
     .uxt-cro .uxt-cro-stage-name {
-        min-height: 37px;
+        min-height: 36px;
         font-size: 14px;
         line-height: 1.3;
     }
@@ -1571,47 +1383,26 @@
         font-size: 20px;
     }
 
-    .uxt-cro .uxt-cro-tip {
-        right: 10px;
-        bottom: 84px;
-        left: auto;
-        padding: 8px 2px;
-        font-size: 13px;
-    }
-
-    .uxt-cro .uxt-cro-tip span {
-        padding: 0 10px;
-    }
-
-    .uxt-cro .uxt-cro-cursor {
-        left: -14px;
-        width: 24px;
-        height: 24px;
+    .uxt-cro .uxt-cro-scene .uxt-cro-tip {
+        bottom: 38px;
+        left: calc(50% + 8px);
+        padding: 4px 12px;
+        font-size: 14px;
     }
 
     .uxt-cro .uxt-cro-ask {
-        margin: -16px 10px 10px;
-        padding: 14px 12px 12px;
-    }
-
-    .uxt-cro .uxt-cro-ask-row {
-        padding: 14px 16px;
+        flex-wrap: wrap;
+        gap: 4px 12px;
+        padding: 12px;
+        font-size: 15px;
     }
 
     .uxt-cro .uxt-cro-ask-text {
-        font-size: 16px;
+        width: 100%;
     }
 
     .uxt-cro .uxt-cro-ask-result {
-        gap: 20px;
-    }
-
-    .uxt-cro .uxt-cro-ask-result dd {
-        font-size: 16px;
-    }
-
-    .uxt-cro .uxt-cro-ask-result b {
-        font-size: 20px;
+        padding-left: 30px !important;
     }
 
     .uxt-cro .uxt-cro-way,
@@ -1802,6 +1593,11 @@
 }
 
 @media (max-width: 450px) {
+    .uxt-cro .uxt-cro-scene .uxt-cro-tip {
+        right: 10px;
+        left: auto;
+    }
+
     .uxt-cro .uxt-cro-why-list {
         grid-template-columns: 1fr;
     }
