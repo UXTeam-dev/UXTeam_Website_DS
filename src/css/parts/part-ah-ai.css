@@ -3,7 +3,7 @@
    HTML: src/pages/ai-design-for-b2b-products.html, wrapped in
          <div class="uxt-home uxt-ai">
    Scope: .uxt-ai
-   Same shared text rules, hero, Where to start, Why UXTeam and glow as the
+   Same shared text rules, hero, Why UXTeam and glow as the
    Conversion Optimization page (PART AF), so the capability pages read as
    one set. New here: the agent scene, the two answers, the four parts, the
    four levels, the three people and the rules table.
@@ -184,7 +184,6 @@
 .uxt-ai .uxt-ai-settle b,
 .uxt-ai .uxt-ai-ask,
 .uxt-ai .uxt-ai-gap-end,
-.uxt-ai .uxt-ai-start-end,
 .uxt-ai .uxt-ai-table th,
 .uxt-ai .uxt-ai-table td {
     text-wrap: balance;
@@ -2204,47 +2203,7 @@
     margin-top: auto;
 }
 
-/* ---------- 8. How we work ---------- */
-.uxt-ai .uxt-process {
-    padding-top: 0;
-}
-
-/* ---------- 9. Where to start ---------- */
-.uxt-ai .uxt-ai-start {
-    padding-top: 0;
-}
-
-.uxt-ai .uxt-ai-start-list {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    border: 1px solid #5c6d85;
-    border-radius: 8px;
-    overflow: hidden;
-}
-
-.uxt-ai .uxt-ai-start-list li {
-    padding: 32px;
-}
-
-.uxt-ai .uxt-ai-start-list li + li {
-    border-left: 1px solid #5c6d85;
-}
-
-.uxt-ai .uxt-ai-start-list .uxt-h3 {
-    margin: 4px 0 12px !important;
-}
-
-.uxt-ai .uxt-ai-start-list svg {
-    margin-bottom: 24px;
-    color: var(--uxt-color-navy);
-}
-
-.uxt-ai .uxt-ai-start-end {
-    margin-top: 28px !important;
-    text-align: center;
-}
-
-/* ---------- 10. Why UXTeam (the page's Warm Glow) ---------- */
+/* ---------- 8. Why UXTeam (the page's Warm Glow) ---------- */
 .uxt-ai .uxt-ai-why {
     padding: 100px 0 140px;
     background: radial-gradient(60% 70% at 50% 100%, rgba(255, 236, 188, 0.75), rgba(255, 236, 188, 0) 70%), radial-gradient(90% 90% at 50% 75%, rgba(165, 236, 255, 0.38), rgba(165, 236, 255, 0) 75%), #ffffff;
@@ -2355,8 +2314,7 @@
 
     .uxt-ai .uxt-ai-people-grid,
     .uxt-ai .uxt-ai-work-grid,
-    .uxt-ai .uxt-ai-gets,
-    .uxt-ai .uxt-ai-start-list {
+    .uxt-ai .uxt-ai-gets {
         grid-template-columns: 1fr;
     }
 
@@ -2387,11 +2345,6 @@
     .uxt-ai .uxt-ai-gets svg {
         grid-row: 1 / 3;
         grid-column: 2;
-    }
-
-    .uxt-ai .uxt-ai-start-list li + li {
-        border-top: 1px solid #5c6d85;
-        border-left: 0;
     }
 
     .uxt-ai .uxt-ai-why {
@@ -2563,10 +2516,6 @@
 
     .uxt-ai .uxt-ai-gets li {
         display: flex;
-        padding: 28px 20px;
-    }
-
-    .uxt-ai .uxt-ai-start-list li {
         padding: 28px 20px;
     }
 

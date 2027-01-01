@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.3.3 · 1 Jan 2027
+
+AI Design for B2B Products: removed two sections on request, How we work and Where to start, with their styles in PART AH. The page now has nine sections.
+
 ## 2.3.2 · 1 Jan 2027
 
 AI Design for B2B Products: removed the blue lines above the three titles in Where to start.

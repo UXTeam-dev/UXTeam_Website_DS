@@ -302,7 +302,6 @@
    "example": ".uxt-p.uxt-p-sm",
    "usedIn": [
     "global/site-footer-new.html",
-    "pages/ai-design-for-b2b-products.html",
     "pages/careers.html",
     "pages/homepage.html",
     "pages/what-we-do.html",
@@ -1716,13 +1715,11 @@
   "uxt-process": {
    "kind": "styled",
    "sources": [
-    "PART C",
-    "PART AH (new)"
+    "PART C"
    ],
    "scope": ".uxt-home",
    "scopes": [
-    ".uxt-home",
-    ".uxt-ai"
+    ".uxt-home"
    ],
    "example": ".uxt-home .uxt-process .uxt-heading",
    "usedIn": [
@@ -4015,7 +4012,6 @@
    ],
    "example": ".uxt-ai .uxt-ai-blue",
    "usedIn": [
-    "pages/ai-design-for-b2b-products.html",
     "partials/sections/ai-answers.html",
     "partials/sections/ai-parts.html",
     "partials/sections/ai-people.html"
@@ -4299,20 +4295,6 @@
    "example": ".uxt-ai .uxt-ai-gap-end",
    "usedIn": [
     "partials/sections/ai-answers.html"
-   ]
-  },
-  "uxt-ai-start-end": {
-   "kind": "styled",
-   "sources": [
-    "PART AH (new)"
-   ],
-   "scope": ".uxt-ai",
-   "scopes": [
-    ".uxt-ai"
-   ],
-   "example": ".uxt-ai .uxt-ai-start-end",
-   "usedIn": [
-    "pages/ai-design-for-b2b-products.html"
    ]
   },
   "uxt-ai-table": {
@@ -6655,34 +6637,6 @@
     ".uxt-ai"
    ],
    "example": ".uxt-ai .uxt-ai-work-body",
-   "usedIn": [
-    "pages/ai-design-for-b2b-products.html"
-   ]
-  },
-  "uxt-ai-start": {
-   "kind": "styled",
-   "sources": [
-    "PART AH (new)"
-   ],
-   "scope": ".uxt-ai",
-   "scopes": [
-    ".uxt-ai"
-   ],
-   "example": ".uxt-ai .uxt-ai-start",
-   "usedIn": [
-    "pages/ai-design-for-b2b-products.html"
-   ]
-  },
-  "uxt-ai-start-list": {
-   "kind": "styled",
-   "sources": [
-    "PART AH (new)"
-   ],
-   "scope": ".uxt-ai",
-   "scopes": [
-    ".uxt-ai"
-   ],
-   "example": ".uxt-ai .uxt-ai-start-list",
    "usedIn": [
     "pages/ai-design-for-b2b-products.html"
    ]

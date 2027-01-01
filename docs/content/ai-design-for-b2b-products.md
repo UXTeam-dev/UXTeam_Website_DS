@@ -27,10 +27,8 @@ Built to match the other capability pages: UX Audit, UX Strategy Workshop and Co
 | 5 | The user, the admin, the buyer | Do you understand B2B? | Medium | New |
 | 6 | Rules table and three deliverables | What do we get? | Medium | Table as on Conversion Optimization |
 | 7 | AI work: Qwary, FWD, a content marketplace | Have you done this? | Medium | New cards |
-| 8 | How we work | How does it run? | Medium | Approved homepage section, whole |
-| 9 | Where to start | What is our first step? | Medium | As on Conversion Optimization |
-| 10 | Why UXTeam (Warm Glow) and Qwary quote | Why you? | Medium | As on UX Audit and Conversion Optimization |
-| 11 | FAQ | Last doubts | Low | FAQ component |
+| 8 | Why UXTeam (Warm Glow) and Qwary quote | Why you? | Medium | As on UX Audit and Conversion Optimization |
+| 9 | FAQ | Last doubts | Low | FAQ component |
 
 ## 3. Content notes
 
