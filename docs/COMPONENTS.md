@@ -43,8 +43,8 @@ Icons: `<!-- @icon name size="32" class="uxt-…" -->` inlines a Phosphor Light 
 | `workshop-flow.html` | Hero drawing: what UXTeam reviews first, the session it leads, the plan | `.uxt-workshop` only | `uxt-workshop-flow` |
 | `workshop-answers.html` | Two sides joined row by row: what goes wrong, what changes with UXTeam | `.uxt-workshop` only | `uxt-workshop-shift` |
 | `workshop-room.html` | Split: heading and button, with a sheet of four things to bring on the right (never job titles, no checkboxes) | `.uxt-workshop` only | `uxt-workshop-sheet` |
-| `workshop-session.html` | Deep Navy panel under the steps: three decisions, question to result | `.uxt-workshop` only | `uxt-workshop-decision` |
-| `workshop-leave.html` | One large roadmap tile, four small tiles, then the next steps in three rows | `.uxt-workshop` only | `uxt-workshop-tile`, `uxt-workshop-tile-main`, `uxt-workshop-next` |
+| `workshop-session.html` | Deep Navy band: three decisions, question to result | `.uxt-workshop` only | `uxt-workshop-decision` |
+| `workshop-leave.html` | One large roadmap tile, four small tiles | `.uxt-workshop` only | `uxt-workshop-tile`, `uxt-workshop-tile-main` |
 
 A section that works only inside `.uxt-wwd` or `.uxt-about` is used on another page only after its styles move to a shared PART (CSS-GUIDE 5.4).
 

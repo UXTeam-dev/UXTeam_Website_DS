@@ -2,12 +2,16 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.7.1 · 1 Jan 2027
+
+UX Strategy Workshop: every section has the design it had in 2.6.4 again. Only the order changed.
+- In the session follows How we run your workshop, as before.
+- After the workshop now follows What you get.
+- What we need from you now comes after both.
+
 ## 2.7.0 · 1 Jan 2027
 
-UX Strategy Workshop: new page order, 11 sections.
-- In the session is no longer its own section. Its three decisions sit in a panel under the steps in How we run your workshop.
-- After the workshop is no longer its own section. Its three next steps sit under the tiles in What you get.
-- What you get now comes before What we need from you.
+UX Strategy Workshop: new page order, with the three decisions and the next steps folded into other sections. Replaced by 2.7.1.
 
 ## 2.6.4 · 1 Jan 2027
 
