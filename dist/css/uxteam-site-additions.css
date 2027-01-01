@@ -1494,12 +1494,12 @@
 
 .uxt-cro .uxt-cro-scene {
     margin: 72px 0 56px;
-    padding: 28px 32px 32px;
-    border: 1px solid rgba(255, 255, 255, 0.22);
     border-radius: 24px;
-    background: rgba(13, 19, 21, 0.45);
+    background: #ffffff;
+    box-shadow: 0 24px 64px rgba(0, 0, 0, 0.28);
     font-family: var(--uxt-font-manrope);
-    color: #ffffff;
+    color: var(--uxt-color-navy);
+    overflow: hidden;
 }
 
 .uxt-cro .uxt-cro-scene p {
@@ -1509,119 +1509,157 @@
 
 .uxt-cro .uxt-cro-scene-bar {
     display: flex;
-    align-items: center;
+    align-items: flex-start;
     gap: 16px;
-    padding-bottom: 20px;
-    border-bottom: 1px solid rgba(255, 255, 255, 0.16);
+    padding: 28px 32px 24px;
+}
+
+.uxt-cro .uxt-cro-scene-title {
+    font-family: var(--uxt-font-aeonik);
+    font-weight: 500;
+    font-size: 24px;
+    line-height: 1.3;
 }
 
 .uxt-cro .uxt-cro-scene-date {
-    font-size: 14px;
-    color: #c1ccde;
-}
-
-/* The funnel: names 40px, the funnel 260px, then 90px for the stream to reach
-   the cards. The SVG covers the last two, 350px, on the same units. */
-.uxt-cro .uxt-cro-flow {
-    margin-top: 28px;
-}
-
-.uxt-cro .uxt-cro-funnel {
-    position: relative;
-    height: 390px;
-}
-
-.uxt-cro .uxt-cro-shape {
-    position: absolute;
-    top: 40px;
-    left: 0;
-    width: 100%;
-    height: 350px;
-}
-
-.uxt-cro .uxt-cro-leak-line path {
-    stroke: #fedfba;
-    stroke-opacity: 0.55;
-    stroke-width: 1;
-    vector-effect: non-scaling-stroke;
-}
-
-.uxt-cro .uxt-cro-stages {
-    position: relative;
-    display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    text-align: center;
-}
-
-.uxt-cro .uxt-cro-stage {
-    display: flex;
-    flex-direction: column;
-}
-
-.uxt-cro .uxt-cro-stage-name {
-    height: 40px;
-    font-weight: 500;
     font-size: 16px;
-    line-height: 1.4;
-}
-
-.uxt-cro .uxt-cro-stage-num {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    height: 260px;
-    font-family: var(--uxt-font-aeonik);
-    font-weight: 500;
-    font-size: 32px;
-    line-height: 1;
-    letter-spacing: -0.02em;
-    color: var(--uxt-color-navy);
-}
-
-.uxt-cro .uxt-cro-stage-name span {
-    white-space: nowrap;
-}
-
-/* The first piece is the deep blue end of the gradient */
-.uxt-cro .uxt-cro-stage:first-child .uxt-cro-stage-num {
-    color: #ffffff;
+    line-height: 1.5;
+    color: #516076;
 }
 
 .uxt-cro .uxt-cro-scene .uxt-cro-stamp {
     border-radius: 999px;
 }
 
-.uxt-cro .uxt-cro-drop {
+/* The funnel: 260px tall, edge to edge, with names and numbers under it. The
+   thin lines are the left borders of the four steps and run the full height. */
+.uxt-cro .uxt-cro-funnel {
+    position: relative;
+}
+
+.uxt-cro .uxt-cro-shape {
+    display: block;
+    width: 100%;
+    height: 260px;
+}
+
+.uxt-cro .uxt-cro-stages {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.uxt-cro .uxt-cro-stage {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    padding: 20px 16px 4px 32px;
+}
+
+.uxt-cro .uxt-cro-stage + .uxt-cro-stage::before {
+    content: "";
     position: absolute;
-    top: 170px;
-    padding: 4px 12px;
+    top: -260px;
+    bottom: 0;
+    left: 0;
+    width: 1px;
+    background: rgba(92, 109, 133, 0.28);
+}
+
+.uxt-cro .uxt-cro-stage-name {
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 1.4;
+    color: #516076;
+}
+
+.uxt-cro .uxt-cro-stage-name span {
+    white-space: nowrap;
+}
+
+.uxt-cro .uxt-cro-stage-num {
+    font-family: var(--uxt-font-aeonik);
+    font-weight: 500;
+    font-size: 32px;
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+}
+
+.uxt-cro .uxt-cro-pass {
+    position: absolute;
+    top: 130px;
+    z-index: 1;
+    padding: 5px 14px;
     border-radius: 999px;
-    background: var(--uxt-color-navy);
+    background: #ffffff;
+    box-shadow: 0 2px 10px rgba(10, 27, 51, 0.18);
     font-weight: 600;
-    font-size: 14px;
+    font-size: 15px;
     line-height: 1.4;
     white-space: nowrap;
     transform: translate(-50%, -50%);
 }
 
-.uxt-cro .uxt-cro-drop-one {
+.uxt-cro .uxt-cro-pass i {
+    font-style: normal;
+    color: #5c6d85;
+}
+
+.uxt-cro .uxt-cro-pass-one {
     left: 25%;
 }
 
-.uxt-cro .uxt-cro-drop-two {
+.uxt-cro .uxt-cro-pass-two {
     left: 50%;
-    background: #c62828;
+    color: #c62828;
 }
 
-.uxt-cro .uxt-cro-drop-three {
+.uxt-cro .uxt-cro-pass-three {
     left: 75%;
 }
 
-/* The fix, at the end of the red stream */
-.uxt-cro .uxt-cro-fix {
-    display: grid;
-    grid-template-columns: 4fr 7fr;
-    gap: 20px;
+/* The note on the leak, joined to the striped part by a dot and a line */
+.uxt-cro .uxt-cro-tip {
+    position: absolute;
+    top: 6px;
+    left: calc(50% + 32px);
+    padding: 12px 20px 14px;
+    border-radius: 16px;
+    background: #ffffff;
+    box-shadow: 0 4px 24px rgba(10, 27, 51, 0.16);
+}
+
+.uxt-cro .uxt-cro-tip::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    right: 100%;
+    width: 56px;
+    height: 2px;
+    background: #c62828;
+}
+
+.uxt-cro .uxt-cro-tip::after {
+    content: "";
+    position: absolute;
+    top: calc(50% - 5px);
+    right: calc(100% + 50px);
+    width: 12px;
+    height: 12px;
+    border: 2px solid #ffffff;
+    border-radius: 50%;
+    background: #c62828;
+    box-sizing: border-box;
+}
+
+.uxt-cro .uxt-cro-tip-text {
+    font-weight: 500;
+    font-size: 17px;
+    line-height: 1.4;
+}
+
+.uxt-cro .uxt-cro-tip-text b {
+    font-weight: 700;
+    color: #c62828;
 }
 
 .uxt-cro .uxt-cro-note-label {
@@ -1640,30 +1678,14 @@
     text-wrap: balance;
 }
 
-.uxt-cro .uxt-cro-note-num {
-    margin-top: 6px !important;
-    font-family: var(--uxt-font-aeonik);
-    font-weight: 500;
-    font-size: 48px;
-    line-height: 1.1;
-    letter-spacing: -0.02em;
-    color: var(--uxt-color-navy);
-}
-
-.uxt-cro .uxt-cro-note {
-    padding: 24px 28px;
-    border-radius: 20px;
-    background: linear-gradient(120deg, #a9fbff 0%, #fedfba 80%);
-}
-
 .uxt-cro .uxt-cro-try {
     display: grid;
     grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
-    gap: 28px;
-    padding: 24px 28px;
+    gap: 32px;
+    margin: 28px 24px 24px;
+    padding: 24px;
     border-radius: 20px;
-    background: #ffffff;
-    color: var(--uxt-color-navy);
+    background: #f2f3f8;
 }
 
 .uxt-cro .uxt-cro-try-text {
@@ -1682,6 +1704,7 @@
     flex-direction: column;
     padding: 12px 14px;
     border: 1px solid #c1ccde;
+    background: #ffffff;
     border-radius: 14px;
 }
 
@@ -2755,38 +2778,37 @@
         min-height: 0;
     }
 
-    /* Hero funnel */
+    /* Hero funnel: the note on the leak moves under the numbers */
     .uxt-cro .uxt-cro-scene {
         margin: 48px 0 40px;
-        padding: 24px;
     }
 
-    .uxt-cro .uxt-cro-fix {
-        grid-template-columns: minmax(0, 1fr);
-        gap: 16px;
+    .uxt-cro .uxt-cro-scene-bar {
+        padding: 24px 24px 20px;
     }
 
-    /* Names and numbers 76px, then the same drawing */
-    .uxt-cro .uxt-cro-funnel {
-        height: 426px;
-    }
-
-    .uxt-cro .uxt-cro-shape {
-        top: 76px;
-    }
-
-    .uxt-cro .uxt-cro-stage-name {
-        height: 26px;
+    .uxt-cro .uxt-cro-stage {
+        padding: 16px 8px 4px 24px;
     }
 
     .uxt-cro .uxt-cro-stage-num {
-        height: 34px;
         font-size: 26px;
-        color: #ffffff;
     }
 
-    .uxt-cro .uxt-cro-drop {
-        top: 206px;
+    .uxt-cro .uxt-cro-tip {
+        position: static;
+        margin: 20px 24px 0;
+        box-shadow: none;
+        border: 1px solid #c62828;
+    }
+
+    .uxt-cro .uxt-cro-tip::before,
+    .uxt-cro .uxt-cro-tip::after {
+        display: none;
+    }
+
+    .uxt-cro .uxt-cro-try {
+        margin-top: 16px;
     }
 
     .uxt-cro .uxt-cro-gets {
@@ -2830,71 +2852,65 @@
 
 /* ---------- Mobile ---------- */
 @media (max-width: 767px) {
-    .uxt-cro .uxt-cro-scene {
-        padding: 20px 16px;
-    }
-
     .uxt-cro .uxt-cro-flow,
     .uxt-cro .uxt-cro-leak-grid {
         grid-template-columns: 1fr;
     }
 
     .uxt-cro .uxt-cro-scene-bar {
-        flex-wrap: wrap;
-        gap: 4px 12px;
-    }
-
-    /* Names and numbers 76px, then the same drawing at 215px */
-    .uxt-cro .uxt-cro-scene {
         padding: 20px 16px 16px;
     }
 
-    .uxt-cro .uxt-cro-funnel {
-        height: 291px;
+    .uxt-cro .uxt-cro-scene-title {
+        font-size: 20px;
+    }
+
+    .uxt-cro .uxt-cro-scene-date {
+        font-size: 14px;
     }
 
     .uxt-cro .uxt-cro-shape {
-        height: 215px;
+        height: 180px;
+    }
+
+    .uxt-cro .uxt-cro-stage {
+        padding: 12px 2px 4px 8px;
+    }
+
+    .uxt-cro .uxt-cro-stage:first-child {
+        padding-left: 16px;
+    }
+
+    .uxt-cro .uxt-cro-stage + .uxt-cro-stage::before {
+        top: -180px;
     }
 
     .uxt-cro .uxt-cro-stage-name {
-        display: flex;
-        align-items: flex-end;
-        justify-content: center;
-        flex-wrap: wrap;
-        align-content: flex-end;
-        gap: 0 4px;
-        height: 40px;
+        min-height: 37px;
         font-size: 14px;
         line-height: 1.3;
     }
 
     .uxt-cro .uxt-cro-stage-num {
-        height: 30px;
         font-size: 20px;
     }
 
-    .uxt-cro .uxt-cro-drop {
-        top: 156px;
-        padding: 2px 8px;
+    .uxt-cro .uxt-cro-pass {
+        top: 90px;
+        padding: 3px 8px;
         font-size: 13px;
     }
 
-    .uxt-cro .uxt-cro-drop span {
-        position: absolute;
-        width: 1px;
-        height: 1px;
-        overflow: hidden;
-        clip-path: inset(50%);
+    .uxt-cro .uxt-cro-tip {
+        margin: 16px 12px 0;
+        padding: 12px 16px 14px;
     }
 
     .uxt-cro .uxt-cro-try {
         grid-template-columns: minmax(0, 1fr);
         gap: 16px;
-    }
-
-    .uxt-cro .uxt-cro-try {
-        padding: 20px 16px;
+        margin: 12px;
+        padding: 20px 16px 16px;
     }
 
     .uxt-cro .uxt-cro-way,

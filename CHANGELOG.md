@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.5 · 1 Jan 2027
+
+Conversion Optimization hero, after two dashboard references from the team: the drawing is now a light product card. Four flat bands run edge to edge and get deeper in color at each step, with thin guide lines, white pills for the share who go on (77%, 32%, 90%), and names and numbers below. The people who leave the form are a striped red area with a note joined to it. The test sits in a soft grey panel under the funnel. The dark panel, red stream and gradient leak card are gone. PART AF, section 1; markup in `graphics/cro-hero-funnel.html`.
+
 ## 2.2.4 · 1 Jan 2027
 
 Conversion Optimization hero: the funnel now runs left to right across the whole panel, in four rounded pieces, one per step. The leak flows down into "The biggest leak" card, and both cards sit under the funnel so nothing covers it. Softer corners on the panel, cards, form fields and Sample tag, in this drawing only. On tablet and mobile the numbers sit above the same funnel. PART AF, section 1; markup in `graphics/cro-hero-funnel.html`.

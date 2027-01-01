@@ -180,8 +180,7 @@
     "global/footer-global.html",
     "global/site-footer-new.html",
     "pages/careers.html",
-    "pages/conversion-optimization.html",
-    "partials/graphics/cro-hero-funnel.html"
+    "pages/conversion-optimization.html"
    ]
   },
   "uxt-accent": {
@@ -402,7 +401,6 @@
     "pages/conversion-optimization.html",
     "pages/homepage.html",
     "pages/what-we-do.html",
-    "partials/graphics/cro-hero-funnel.html",
     "partials/sections/cro-get.html",
     "partials/sections/cro-method.html",
     "partials/sections/cro-results.html",
@@ -3995,6 +3993,7 @@
    ],
    "example": ".uxt-cro .uxt-cro-stamp-light",
    "usedIn": [
+    "partials/graphics/cro-hero-funnel.html",
     "partials/sections/cro-winner.html"
    ]
   },
@@ -4184,6 +4183,20 @@
     "partials/graphics/cro-hero-funnel.html"
    ]
   },
+  "uxt-cro-scene-title": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-scene-title",
+   "usedIn": [
+    "partials/graphics/cro-hero-funnel.html"
+   ]
+  },
   "uxt-cro-scene-date": {
    "kind": "styled",
    "sources": [
@@ -4194,20 +4207,6 @@
     ".uxt-cro"
    ],
    "example": ".uxt-cro .uxt-cro-scene-date",
-   "usedIn": [
-    "partials/graphics/cro-hero-funnel.html"
-   ]
-  },
-  "uxt-cro-flow": {
-   "kind": "styled",
-   "sources": [
-    "PART AF (new)"
-   ],
-   "scope": ".uxt-cro",
-   "scopes": [
-    ".uxt-cro"
-   ],
-   "example": ".uxt-cro .uxt-cro-flow",
    "usedIn": [
     "partials/graphics/cro-hero-funnel.html"
    ]
@@ -4236,20 +4235,6 @@
     ".uxt-cro"
    ],
    "example": ".uxt-cro .uxt-cro-shape",
-   "usedIn": [
-    "partials/graphics/cro-hero-funnel.html"
-   ]
-  },
-  "uxt-cro-leak-line": {
-   "kind": "styled",
-   "sources": [
-    "PART AF (new)"
-   ],
-   "scope": ".uxt-cro",
-   "scopes": [
-    ".uxt-cro"
-   ],
-   "example": ".uxt-cro .uxt-cro-leak-line path",
    "usedIn": [
     "partials/graphics/cro-hero-funnel.html"
    ]
@@ -4310,7 +4295,7 @@
     "partials/graphics/cro-hero-funnel.html"
    ]
   },
-  "uxt-cro-drop": {
+  "uxt-cro-pass": {
    "kind": "styled",
    "sources": [
     "PART AF (new)"
@@ -4319,12 +4304,12 @@
    "scopes": [
     ".uxt-cro"
    ],
-   "example": ".uxt-cro .uxt-cro-drop",
+   "example": ".uxt-cro .uxt-cro-pass",
    "usedIn": [
     "partials/graphics/cro-hero-funnel.html"
    ]
   },
-  "uxt-cro-drop-one": {
+  "uxt-cro-pass-one": {
    "kind": "styled",
    "sources": [
     "PART AF (new)"
@@ -4333,12 +4318,12 @@
    "scopes": [
     ".uxt-cro"
    ],
-   "example": ".uxt-cro .uxt-cro-drop-one",
+   "example": ".uxt-cro .uxt-cro-pass-one",
    "usedIn": [
     "partials/graphics/cro-hero-funnel.html"
    ]
   },
-  "uxt-cro-drop-two": {
+  "uxt-cro-pass-two": {
    "kind": "styled",
    "sources": [
     "PART AF (new)"
@@ -4347,12 +4332,12 @@
    "scopes": [
     ".uxt-cro"
    ],
-   "example": ".uxt-cro .uxt-cro-drop-two",
+   "example": ".uxt-cro .uxt-cro-pass-two",
    "usedIn": [
     "partials/graphics/cro-hero-funnel.html"
    ]
   },
-  "uxt-cro-drop-three": {
+  "uxt-cro-pass-three": {
    "kind": "styled",
    "sources": [
     "PART AF (new)"
@@ -4361,12 +4346,12 @@
    "scopes": [
     ".uxt-cro"
    ],
-   "example": ".uxt-cro .uxt-cro-drop-three",
+   "example": ".uxt-cro .uxt-cro-pass-three",
    "usedIn": [
     "partials/graphics/cro-hero-funnel.html"
    ]
   },
-  "uxt-cro-fix": {
+  "uxt-cro-tip": {
    "kind": "styled",
    "sources": [
     "PART AF (new)"
@@ -4375,7 +4360,21 @@
    "scopes": [
     ".uxt-cro"
    ],
-   "example": ".uxt-cro .uxt-cro-fix",
+   "example": ".uxt-cro .uxt-cro-tip",
+   "usedIn": [
+    "partials/graphics/cro-hero-funnel.html"
+   ]
+  },
+  "uxt-cro-tip-text": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-tip-text",
    "usedIn": [
     "partials/graphics/cro-hero-funnel.html"
    ]
@@ -4404,34 +4403,6 @@
     ".uxt-cro"
    ],
    "example": ".uxt-cro .uxt-cro-note-title",
-   "usedIn": [
-    "partials/graphics/cro-hero-funnel.html"
-   ]
-  },
-  "uxt-cro-note-num": {
-   "kind": "styled",
-   "sources": [
-    "PART AF (new)"
-   ],
-   "scope": ".uxt-cro",
-   "scopes": [
-    ".uxt-cro"
-   ],
-   "example": ".uxt-cro .uxt-cro-note-num",
-   "usedIn": [
-    "partials/graphics/cro-hero-funnel.html"
-   ]
-  },
-  "uxt-cro-note": {
-   "kind": "styled",
-   "sources": [
-    "PART AF (new)"
-   ],
-   "scope": ".uxt-cro",
-   "scopes": [
-    ".uxt-cro"
-   ],
-   "example": ".uxt-cro .uxt-cro-note",
    "usedIn": [
     "partials/graphics/cro-hero-funnel.html"
    ]
@@ -5793,6 +5764,18 @@
    "usedIn": [
     "pages/conversion-optimization.html"
    ]
+  },
+  "uxt-cro-flow": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-flow",
+   "usedIn": []
   },
   "uxt-site-header-light": {
    "kind": "styled",
