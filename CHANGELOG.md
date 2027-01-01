@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.3.4 · 1 Jan 2027
+
+AI Design for B2B Products: the four levels now open on the first one, Suggest, and the intro says they run from the least AI to the most. Opening on the third looked like a bug.
+
 ## 2.3.3 · 1 Jan 2027
 
 AI Design for B2B Products: removed two sections on request, How we work and Where to start, with their styles in PART AH. The page now has nine sections.
