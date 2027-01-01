@@ -2,6 +2,15 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.3.0 · 1 Jan 2027
+
+New page: AI Design for B2B Products (`src/pages/ai-design-for-b2b-products.html`), built in the same structure as the other capability pages (UX Audit, UX Strategy Workshop, Conversion Optimization). It replaces the earlier wireframe outline, which is removed.
+- New: the agent scene in the hero, one question with two answers, the four parts of AI design, four levels of control on one refund, the three people in a B2B account, and the rules table.
+- Reused: logo strip, How we work (whole), FAQ, header and footer.
+- Copy, outline and sources: `docs/content/ai-design-for-b2b-products.md`.
+
+Handover: `dist/wordpress/ai-design-for-b2b-products.html` and PART AH in `dist/css/uxteam-site-additions.css`. No new images and no script.
+
 ## 2.2.0 · 30 Dec 2026
 
 The real site header and footer now show on every page by default.

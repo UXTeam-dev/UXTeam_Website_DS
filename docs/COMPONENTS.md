@@ -40,6 +40,7 @@ Icons: `<!-- @icon name size="32" class="uxt-…" -->` inlines a Phosphor Light 
 | `faq.html` | FAQ, two columns | `.uxt-home` | `uxt-faq-col`, `uxt-faq-item` (use `elements/faq-item.html`) |
 | `capabilities.html` | Sticky tabs + stacked capability cards | `.uxt-wwd` only | `uxt-cap-tab`, `uxt-cap-card`. Needs `capabilities-script.html` once at the end of the page |
 | `why.html` | Why choose UXTeam, four icon columns | `.uxt-wwd` only | `uxt-why-item`, `uxt-why-icon` |
+| `ai-answers.html`, `ai-parts.html`, `ai-levels.html`, `ai-people.html`, `ai-get.html` | AI Design page: one question with two answers, four parts, four levels with a CSS switch, three people, rules table | `.uxt-ai` only (PART AH) | `uxt-ai-*`. The hero drawing is `src/partials/graphics/ai-hero-scene.html` |
 
 A section that works only inside `.uxt-wwd` or `.uxt-about` is used on another page only after its styles move to a shared PART (CSS-GUIDE 5.4).
 

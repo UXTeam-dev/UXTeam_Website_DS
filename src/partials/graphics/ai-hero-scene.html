@@ -1,0 +1,36 @@
+<!--
+  AI Design hero drawing: a support ticket and the agent working on it. Shows the
+  page's idea in one look: see the plan, check the source, approve the step.
+  All names and amounts are invented. Works inside .uxt-ai (PART AH). No fields.
+-->
+<div class="uxt-ai-scene" role="img" aria-label="Illustration: an AI agent shows its plan for a refund, names its sources, and waits for a person to approve it.">
+  <div class="uxt-ai-window" aria-hidden="true">
+    <div class="uxt-ai-ticket">
+      <p class="uxt-ai-ui-meta">Ticket 4821 <span class="uxt-ai-stamp">Sample</span></p>
+      <p class="uxt-ai-ui-title">Charged twice in November</p>
+      <div class="uxt-ai-mail">
+        <p class="uxt-ai-mail-from"><span class="uxt-ai-face">AR</span><b>Ana Ruiz</b> Halden Foods</p>
+        <p>Hi, our card was charged twice for the same month. Can you refund one of them?</p>
+      </div>
+      <dl class="uxt-ai-facts">
+        <div><dt>Plan</dt><dd>Business, 40 seats</dd></div>
+        <div><dt>Customer since</dt><dd>2022</dd></div>
+        <div><dt>Open tickets</dt><dd>1</dd></div>
+      </dl>
+    </div>
+    <div class="uxt-ai-agent">
+      <p class="uxt-ai-agent-head"><!-- @icon sparkle size="22" --><b>Agent plan</b><span class="uxt-ai-chip">Waiting for you</span></p>
+      <ol class="uxt-ai-plan">
+        <li class="uxt-ai-plan-done"><span class="uxt-ai-dot"><!-- @icon check size="14" --></span><div><b>Found two matching charges</b><span class="uxt-ai-source"><!-- @icon file-text size="16" --> Invoices 1182 and 1183</span></div></li>
+        <li class="uxt-ai-plan-done"><span class="uxt-ai-dot"><!-- @icon check size="14" --></span><div><b>Checked the refund policy</b><span class="uxt-ai-source"><!-- @icon file-text size="16" --> Billing policy, section 4</span></div></li>
+        <li class="uxt-ai-plan-now"><span class="uxt-ai-dot">3</span><div><b>Refund $1,240 to Halden Foods</b><span class="uxt-ai-plan-note">Over your $500 limit, so I need a yes.</span><span class="uxt-ai-acts"><i class="uxt-ai-act uxt-ai-act-main">Approve</i><i class="uxt-ai-act">Edit plan</i></span></div></li>
+        <li><span class="uxt-ai-dot">4</span><div><b>Reply to Ana</b></div></li>
+      </ol>
+    </div>
+  </div>
+  <ul class="uxt-ai-keys" aria-hidden="true">
+    <li><!-- @icon list-checks size="24" --><span>See the plan</span></li>
+    <li><!-- @icon file-text size="24" --><span>Check the source</span></li>
+    <li><!-- @icon hand-palm size="24" --><span>Decide what happens</span></li>
+  </ul>
+</div>

@@ -67,13 +67,13 @@ Each is built as a partial with a new PART the first time a page needs it (LLM.m
 - The no gradient cards rule (LLM.md 8.5) keeps the G6 rows on the approved Success Story detail page as they are. Confirm, or switch them to white cards.
 - The eyebrow rule (LLM.md 8.4) does not apply to detail pages, whose body blocks and "Other success stories" / "Other insights" rows have no eyebrow in Figma. Confirm, or add eyebrows there too.
 
-## AI Design for B2B Products (outline in review)
+## AI Design for B2B Products (page in review)
 
-Outline: `docs/outlines/ai-design-for-b2b-products.html`. Draft 2 settles these for now (listed at the end of the outline). Before the page goes live, confirm:
+Page: `src/pages/ai-design-for-b2b-products.html`. Before it goes live, confirm:
 - The AI interface case study (or an anonymized version), the biggest gap on the page.
 - Whether Vitrina can be named.
 - Whether this page replaces the planned "AI agent experience" page or is its parent.
-- Two FAQ answers: that UXTeam does not build AI models, and the list of what a client receives.
+- The list of what a client receives (section 6).
 - The headline and the page address.
 - Whether the homepage should list conversational design as a fourth part of AI design.
 
