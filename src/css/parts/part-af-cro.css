@@ -549,10 +549,6 @@
 }
 
 /* ---------- 3. Results ---------- */
-.uxt-cro .uxt-cro-results {
-    padding-top: 0;
-}
-
 .uxt-cro .uxt-cro-results-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -635,10 +631,6 @@
 }
 
 /* ---------- 4. Four leaks and the switch ---------- */
-.uxt-cro .uxt-cro-leaks {
-    padding-top: 0;
-}
-
 .uxt-cro .uxt-cro-leaks .uxt-heading {
     margin-bottom: 32px;
 }
@@ -1059,10 +1051,6 @@
 }
 
 /* ---------- 7. What you get ---------- */
-.uxt-cro .uxt-cro-get {
-    padding-top: 0;
-}
-
 .uxt-cro .uxt-cro-log {
     border-radius: 8px;
     border: 1px solid var(--uxt-color-navy);
@@ -1205,10 +1193,6 @@
 }
 
 /* ---------- 8. Where to start ---------- */
-.uxt-cro .uxt-cro-start {
-    padding-top: 0;
-}
-
 .uxt-cro .uxt-cro-start-list {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -1264,7 +1248,6 @@
 
 /* ---------- 9. Why UXTeam (the page's Warm Glow) ---------- */
 .uxt-cro .uxt-cro-why {
-    padding: 100px 0 140px;
     background: radial-gradient(60% 70% at 50% 100%, rgba(255, 236, 188, 0.75), rgba(255, 236, 188, 0) 70%), radial-gradient(90% 90% at 50% 75%, rgba(165, 236, 255, 0.38), rgba(165, 236, 255, 0) 75%), #ffffff;
 }
 
@@ -1530,10 +1513,6 @@
     .uxt-cro .uxt-cro-dots {
         margin-top: 0;
         margin-bottom: 20px;
-    }
-
-    .uxt-cro .uxt-cro-why {
-        padding: 72px 0 96px;
     }
 
     .uxt-cro .uxt-cro-quote blockquote {

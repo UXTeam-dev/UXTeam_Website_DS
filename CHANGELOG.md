@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.11 · 1 Jan 2027
+
+Conversion Optimization: every section now uses the standard `uxt-section` spacing (LLM.md 9.1: 220px between light sections). Measured results, Four places B2B funnels leak, What you get, and Where to start had lost their top padding, and Why UXTeam had its own. PART AF.
+
 ## 2.2.10 · 1 Jan 2027
 
 Conversion Optimization, How we call a winner: the two range bars are replaced by a line chart of the four-week test. A leads in the first days ("Too early to call"), B is clearly ahead at the planned end (43% against 32%). The four rules on the right now sit in equal rows with the same space above and below. Markup in `sections/cro-winner.html`, PART AF, section 6.
