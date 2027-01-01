@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.3.8 · 1 Jan 2027
+
+AI Design for B2B Products: simpler sample names in the drawings. Maya is now John, and Halden Foods is now Acme.
+
 ## 2.3.7 · 1 Jan 2027
 
 AI Design for B2B Products: the three people chats sit on soft color panels (sky, violet, peach), as in the four parts section. New title, intro, and card copy, written for a B2B account.
