@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.9 · 1 Jan 2027
+
+Conversion Optimization, band under the results cards: "Request Case Studies" and its NDA line are removed at the team's request. The band now reads "See more of our client work" and links to the Success Stories page. Markup in `sections/cro-results.html`.
+
 ## 2.2.8 · 1 Jan 2027
 
 Conversion Optimization, Measured results cards: "How it was measured" now sits under the text, and the statistics band closes the card at the bottom. Order and spacing only. Markup in `sections/cro-results.html`, PART AF.

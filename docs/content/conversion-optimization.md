@@ -67,6 +67,6 @@ Previous capability page, for consistency: UX Audit (branch `claude/affectionate
 2. "Our own developers build the tests" holds for tests inside a client's own site or testing tool.
 3. FAQ: what we need from the client, monthly partnership pricing and the minimum term.
 4. AgentSelect: over what period the 20 to 30% was measured. A logo is also needed if the card should show one.
-5. "Request Case Studies" goes to the booking card. Is there a better destination?
+5. Settled 1 Jan 2027: "Request Case Studies" is removed. The band under the results now links to the Success Stories page.
 6. The card on What we do offers "Get Our Free Funnel Template". No such file exists in the repo, so this page leaves it out.
 7. The shared booking headline, "Let's make your product easier to adopt", was written for SaaS. A line about conversion would fit better here.
