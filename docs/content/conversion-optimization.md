@@ -20,7 +20,7 @@ Previous capability page, for consistency: UX Audit (branch `claude/affectionate
 
 **Beliefs to earn**
 
-1. Losing fewer visitors is cheaper than buying more. (Section 2)
+1. We can grow a lot without more traffic. (Section 2)
 2. They have moved real numbers. (Section 3)
 3. They understand where funnels like mine leak. (Section 4)
 4. Their results can be trusted. (Sections 5, 6)
@@ -37,7 +37,7 @@ Previous capability page, for consistency: UX Audit (branch `claude/affectionate
 | # | Section | Question it answers | Weight | Design source |
 |---|---|---|---|---|
 | 1 | Hero with the funnel, logo strip | What is this? | High | New drawing, numbers from the What we do card |
-| 2 | Buy more visitors, or lose fewer | Why this, not more ads? | High | New: two ways, same result, same scale |
+| 2 | Two ways to grow from the same traffic | What is it, and what do we gain? | High | New: win more over, help more finish, and a growth chart that adds them up |
 | 3 | What changed for our clients | Does it work? | High | New: two number-led result cards |
 | 4 | Four places B2B funnels leak | Do they know my problem? | High | New: switch between Today and What we'd test |
 | 5 | How one test runs | What happens? | Medium | Five steps on Deep Navy, one example carried through |
@@ -56,7 +56,8 @@ Previous capability page, for consistency: UX Audit (branch `claude/affectionate
 
 - 9.6K start and 3.1K finish: 6.5K (68%) leave the form.
 - Version A 32%, version B 43% finish. That is the card's +34% (32.3% to 43.3%).
-- At 43%, 9.6K starts give about 3.8K new users. At the old rate that takes 16.8K visits, 4.4K more.
+- Hero: at 43%, 9.6K starts give about 3.8K new users.
+- Section 2 adds a second gain: 10.5K starts (85% of visits, was 77%) give 3.1K new users at the old form rate, and 4.1K with 43% finishing. That is 1.3K more than today's 2.8K.
 - Ranges in section 6 are 95% intervals at 4.8K people per version: 31.0 to 33.6% and 41.9 to 44.7%.
 - The other rows of the test log are invented examples.
 

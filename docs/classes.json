@@ -210,7 +210,6 @@
     "partials/sections/cro-leaks.html",
     "partials/sections/cro-method.html",
     "partials/sections/cro-results.html",
-    "partials/sections/cro-ways.html",
     "partials/sections/engage.html",
     "partials/sections/faq.html",
     "partials/sections/industries.html",
@@ -407,6 +406,7 @@
     "partials/sections/cro-get.html",
     "partials/sections/cro-method.html",
     "partials/sections/cro-results.html",
+    "partials/sections/cro-ways.html",
     "partials/sections/hero.html",
     "partials/sections/outcomes.html",
     "partials/sections/services.html",
@@ -3951,8 +3951,7 @@
    "example": ".uxt-cro .uxt-cro-blue",
    "usedIn": [
     "pages/conversion-optimization.html",
-    "partials/sections/cro-leaks.html",
-    "partials/sections/cro-ways.html"
+    "partials/sections/cro-leaks.html"
    ]
   },
   "uxt-cro-aqua": {
@@ -4577,7 +4576,7 @@
     "partials/graphics/cro-hero-funnel.html"
    ]
   },
-  "uxt-cro-ways-grid": {
+  "uxt-cro-grow": {
    "kind": "styled",
    "sources": [
     "PART AF (new)"
@@ -4586,7 +4585,21 @@
    "scopes": [
     ".uxt-cro"
    ],
-   "example": ".uxt-cro .uxt-cro-ways-grid",
+   "example": ".uxt-cro .uxt-cro-grow",
+   "usedIn": [
+    "partials/sections/cro-ways.html"
+   ]
+  },
+  "uxt-cro-grow-ways": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-grow-ways",
    "usedIn": [
     "partials/sections/cro-ways.html"
    ]
@@ -4605,7 +4618,7 @@
     "partials/sections/cro-ways.html"
    ]
   },
-  "uxt-cro-way-ours": {
+  "uxt-cro-grow-head": {
    "kind": "styled",
    "sources": [
     "PART AF (new)"
@@ -4614,12 +4627,12 @@
    "scopes": [
     ".uxt-cro"
    ],
-   "example": ".uxt-cro .uxt-cro-way-ours",
+   "example": ".uxt-cro .uxt-cro-grow-head .uxt-p",
    "usedIn": [
     "partials/sections/cro-ways.html"
    ]
   },
-  "uxt-cro-meter": {
+  "uxt-cro-way-move": {
    "kind": "styled",
    "sources": [
     "PART AF (new)"
@@ -4628,12 +4641,12 @@
    "scopes": [
     ".uxt-cro"
    ],
-   "example": ".uxt-cro .uxt-cro-meter",
+   "example": ".uxt-cro .uxt-cro-way-move",
    "usedIn": [
     "partials/sections/cro-ways.html"
    ]
   },
-  "uxt-cro-meter-row": {
+  "uxt-cro-way-gain": {
    "kind": "styled",
    "sources": [
     "PART AF (new)"
@@ -4642,12 +4655,12 @@
    "scopes": [
     ".uxt-cro"
    ],
-   "example": ".uxt-cro .uxt-cro-meter-row",
+   "example": ".uxt-cro .uxt-cro-way-gain",
    "usedIn": [
     "partials/sections/cro-ways.html"
    ]
   },
-  "uxt-cro-track": {
+  "uxt-cro-way-gain-start": {
    "kind": "styled",
    "sources": [
     "PART AF (new)"
@@ -4656,12 +4669,12 @@
    "scopes": [
     ".uxt-cro"
    ],
-   "example": ".uxt-cro .uxt-cro-meter .uxt-cro-track",
+   "example": ".uxt-cro .uxt-cro-way-gain-start",
    "usedIn": [
     "partials/sections/cro-ways.html"
    ]
   },
-  "uxt-cro-fill": {
+  "uxt-cro-way-gain-finish": {
    "kind": "styled",
    "sources": [
     "PART AF (new)"
@@ -4670,12 +4683,12 @@
    "scopes": [
     ".uxt-cro"
    ],
-   "example": ".uxt-cro .uxt-cro-fill",
+   "example": ".uxt-cro .uxt-cro-way-gain-finish",
    "usedIn": [
     "partials/sections/cro-ways.html"
    ]
   },
-  "uxt-cro-fill-visits": {
+  "uxt-cro-grow-sum": {
    "kind": "styled",
    "sources": [
     "PART AF (new)"
@@ -4684,12 +4697,12 @@
    "scopes": [
     ".uxt-cro"
    ],
-   "example": ".uxt-cro .uxt-cro-fill-visits",
+   "example": ".uxt-cro .uxt-cro-grow-sum",
    "usedIn": [
     "partials/sections/cro-ways.html"
    ]
   },
-  "uxt-cro-fill-paid": {
+  "uxt-cro-cols": {
    "kind": "styled",
    "sources": [
     "PART AF (new)"
@@ -4698,12 +4711,12 @@
    "scopes": [
     ".uxt-cro"
    ],
-   "example": ".uxt-cro .uxt-cro-fill-paid",
+   "example": ".uxt-cro .uxt-cro-cols",
    "usedIn": [
     "partials/sections/cro-ways.html"
    ]
   },
-  "uxt-cro-fill-users": {
+  "uxt-cro-col": {
    "kind": "styled",
    "sources": [
     "PART AF (new)"
@@ -4712,12 +4725,12 @@
    "scopes": [
     ".uxt-cro"
    ],
-   "example": ".uxt-cro .uxt-cro-fill-users",
+   "example": ".uxt-cro .uxt-cro-col",
    "usedIn": [
     "partials/sections/cro-ways.html"
    ]
   },
-  "uxt-cro-fill-gain": {
+  "uxt-cro-col-base": {
    "kind": "styled",
    "sources": [
     "PART AF (new)"
@@ -4726,12 +4739,12 @@
    "scopes": [
     ".uxt-cro"
    ],
-   "example": ".uxt-cro .uxt-cro-fill-gain",
+   "example": ".uxt-cro .uxt-cro-col-base",
    "usedIn": [
     "partials/sections/cro-ways.html"
    ]
   },
-  "uxt-cro-way-end": {
+  "uxt-cro-col-start": {
    "kind": "styled",
    "sources": [
     "PART AF (new)"
@@ -4740,7 +4753,21 @@
    "scopes": [
     ".uxt-cro"
    ],
-   "example": ".uxt-cro .uxt-cro-way-end",
+   "example": ".uxt-cro .uxt-cro-col-start",
+   "usedIn": [
+    "partials/sections/cro-ways.html"
+   ]
+  },
+  "uxt-cro-col-finish": {
+   "kind": "styled",
+   "sources": [
+    "PART AF (new)"
+   ],
+   "scope": ".uxt-cro",
+   "scopes": [
+    ".uxt-cro"
+   ],
+   "example": ".uxt-cro .uxt-cro-col-finish",
    "usedIn": [
     "partials/sections/cro-ways.html"
    ]

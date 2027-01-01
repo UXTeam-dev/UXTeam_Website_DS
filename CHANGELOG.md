@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.2.2 · 1 Jan 2027
+
+Conversion Optimization, section 2: now about growth. "Two ways to grow from the same traffic" replaces "Buy more visitors, or lose fewer": win more visitors over, help more of them finish, and a chart that adds both gains (2.8K, 3.1K, 4.1K new users from the same visits). New `uxt-cro-grow*` and `uxt-cro-col*` rules in PART AF replace the meter rules. Markup in `sections/cro-ways.html`.
+
 ## 2.2.1 · 1 Jan 2027
 
 Conversion Optimization hero: the drawing is now a standing funnel in place of the sideways stream. Each bar is as wide as the number of people at that step, the people who leave the form are red, and a red line leads from that leak to the test. The test card now ends with the result, new users 2.8K to 3.8K. The same funnel shows on tablet and mobile, where it used to turn into plain bars. Rules in PART AF, section 1; markup in `graphics/cro-hero-funnel.html`.

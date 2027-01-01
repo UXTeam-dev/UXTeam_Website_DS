@@ -1,30 +1,38 @@
 <!--
-  SECTION: What it is (Conversion Optimization). Two ways to the same growth,
-  using the sample funnel. The maths: 2.8K of 12.4K visits is 22.6%, so 3.8K new
-  users need 16.8K visits at the old rate. With 43% finishing the form,
-  9.6K x 43% x 90% gives 3.8K from the same 12.4K. Works inside .uxt-cro. No fields.
+  SECTION: What it is (Conversion Optimization). Two ways to grow, added together,
+  using the sample funnel. The maths: today 12.4K visits give 9.6K starts and 2.8K
+  new users. With 10.5K starts (85% of visits, was 77%) that is 3.1K. With 43%
+  finishing the form as well (was 32%) it is 4.1K. Visits never change.
+  Column heights share one scale, 4.1K = 100%. Works inside .uxt-cro. No fields.
 -->
 <div class="uxt-full uxt-section">
   <div class="uxt-container">
-    <!-- @include partials/elements/heading-intro.html sub="What it is" title="Buy more visitors, or lose&nbsp;fewer" intro="Conversion optimization finds the step where people drop&nbsp;off, changes it, and tests whether the change&nbsp;worked." -->
-    <div class="uxt-cro-ways-grid">
-      <div class="uxt-cro-way">
-        <p class="uxt-accent uxt-cro-blue">One way</p>
-        <h3 class="uxt-h3">Buy more traffic</h3>
-        <dl class="uxt-cro-meter">
-          <div class="uxt-cro-meter-row"><dt>Visits a month</dt><dd>12.4K &rarr; <b>16.8K</b></dd><dd class="uxt-cro-track" aria-hidden="true"><i class="uxt-cro-fill uxt-cro-fill-visits"></i><i class="uxt-cro-fill uxt-cro-fill-paid"></i></dd></div>
-          <div class="uxt-cro-meter-row"><dt>New users</dt><dd>2.8K &rarr; <b>3.8K</b></dd><dd class="uxt-cro-track" aria-hidden="true"><i class="uxt-cro-fill uxt-cro-fill-users"></i><i class="uxt-cro-fill uxt-cro-fill-gain"></i></dd></div>
-        </dl>
-        <p class="uxt-p uxt-p-sm uxt-cro-way-end">You pay for 4.4K extra visits, every&nbsp;month.</p>
+    <!-- @include partials/elements/heading-intro.html sub="What it is" title="Two ways to grow from the same&nbsp;traffic" intro="Conversion optimization turns more of your visitors into users. We&nbsp;work on both ways, and test that each change&nbsp;helped." -->
+    <div class="uxt-cro-grow">
+      <div class="uxt-cro-grow-ways">
+        <div class="uxt-cro-way">
+          <h3 class="uxt-h3">Win more visitors over</h3>
+          <p class="uxt-p uxt-p-sm">A clearer page gives more people a reason to&nbsp;start.</p>
+          <p class="uxt-cro-way-move"><span>Start sign-up</span> <b>9.6K &rarr; 10.5K</b></p>
+          <p class="uxt-cro-way-gain uxt-cro-way-gain-start">+300 new users</p>
+        </div>
+        <div class="uxt-cro-way">
+          <h3 class="uxt-h3">Help more of them finish</h3>
+          <p class="uxt-p uxt-p-sm">A shorter form gets people through while they're still&nbsp;keen.</p>
+          <p class="uxt-cro-way-move"><span>Finish the form</span> <b>32% &rarr; 43%</b></p>
+          <p class="uxt-cro-way-gain uxt-cro-way-gain-finish">+1K new users</p>
+        </div>
       </div>
-      <div class="uxt-cro-way uxt-cro-way-ours">
-        <p class="uxt-accent uxt-cro-blue">Our way</p>
-        <h3 class="uxt-h3">Fix the step that leaks</h3>
-        <dl class="uxt-cro-meter">
-          <div class="uxt-cro-meter-row"><dt>Visits a month</dt><dd><b>12.4K</b>, no change</dd><dd class="uxt-cro-track" aria-hidden="true"><i class="uxt-cro-fill uxt-cro-fill-visits"></i></dd></div>
-          <div class="uxt-cro-meter-row"><dt>New users</dt><dd>2.8K &rarr; <b>3.8K</b></dd><dd class="uxt-cro-track" aria-hidden="true"><i class="uxt-cro-fill uxt-cro-fill-users"></i><i class="uxt-cro-fill uxt-cro-fill-gain"></i></dd></div>
-        </dl>
-        <p class="uxt-p uxt-p-sm uxt-cro-way-end">Your ad budget stays where it&nbsp;is.</p>
+      <div class="uxt-cro-grow-sum">
+        <div class="uxt-cro-grow-head">
+          <h3 class="uxt-h3 uxt-white">Together, 1.3K more new users a&nbsp;month</h3>
+          <p class="uxt-p uxt-p-sm uxt-white">From the same 12.4K visits.</p>
+        </div>
+        <ol class="uxt-cro-cols">
+          <li class="uxt-cro-col"><b>2.8K</b><i class="uxt-cro-col-base" aria-hidden="true"></i><span>Today</span></li>
+          <li class="uxt-cro-col"><b>3.1K</b><i class="uxt-cro-col-start" aria-hidden="true"></i><i class="uxt-cro-col-base" aria-hidden="true"></i><span>More start</span></li>
+          <li class="uxt-cro-col"><b>4.1K</b><i class="uxt-cro-col-finish" aria-hidden="true"></i><i class="uxt-cro-col-start" aria-hidden="true"></i><i class="uxt-cro-col-base" aria-hidden="true"></i><span>More finish&nbsp;too</span></li>
+        </ol>
       </div>
     </div>
     <p class="uxt-p uxt-p-xs uxt-cro-source">Illustrative, using the sample funnel above.</p>

@@ -1755,56 +1755,47 @@
     color: #1678a1;
 }
 
-/* ---------- 2. Two ways ---------- */
-.uxt-cro .uxt-cro-ways-grid {
+/* ---------- 2. Two ways to grow ---------- */
+.uxt-cro .uxt-cro-grow {
     display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 30px;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 24px;
+}
+
+.uxt-cro .uxt-cro-grow-ways {
+    display: grid;
+    gap: 24px;
 }
 
 .uxt-cro .uxt-cro-way {
-    display: flex;
-    flex-direction: column;
-    padding: 40px;
+    padding: 32px 36px;
     border: 1px solid #c1ccde;
     border-radius: 8px;
     background: #ffffff;
-}
-
-.uxt-cro .uxt-cro-way-ours {
-    border-color: #1678a1;
-    background: #edfdff;
-}
-
-.uxt-cro .uxt-cro-way .uxt-h3 {
-    margin-top: 4px !important;
-}
-
-.uxt-cro .uxt-cro-meter {
-    display: grid;
-    gap: 28px;
-    margin: 36px 0 32px;
     font-family: var(--uxt-font-manrope);
 }
 
-.uxt-cro .uxt-cro-meter-row {
-    display: grid;
-    grid-template-columns: 1fr auto;
-    gap: 10px 16px;
-    align-items: baseline;
+.uxt-cro .uxt-cro-way .uxt-p,
+.uxt-cro .uxt-cro-grow-head .uxt-p {
+    margin-top: 6px !important;
 }
 
-.uxt-cro .uxt-cro-meter dt,
-.uxt-cro .uxt-cro-meter dd {
-    margin: 0;
-    padding: 0;
+.uxt-cro .uxt-cro-way-move {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 2px 16px;
+    margin: 24px 0 0 !important;
+    padding: 20px 0 0 !important;
+    border-top: 1px solid #c1ccde;
     font-weight: 500;
     font-size: 16px;
     line-height: 1.5;
     color: #516076;
 }
 
-.uxt-cro .uxt-cro-meter b {
+.uxt-cro .uxt-cro-way-move b {
     font-family: var(--uxt-font-aeonik);
     font-weight: 500;
     font-size: 26px;
@@ -1812,52 +1803,93 @@
     color: var(--uxt-color-navy);
 }
 
-.uxt-cro .uxt-cro-meter .uxt-cro-track {
+/* The chip matches the color of its slice in the chart */
+.uxt-cro .uxt-cro-way-gain {
+    display: inline-block;
+    margin: 14px 0 0 !important;
+    padding: 5px 14px !important;
+    border-radius: 999px;
+    font-weight: 600;
+    font-size: 15px;
+    line-height: 1.4;
+}
+
+.uxt-cro .uxt-cro-way-gain-start {
+    background: #a9fbff;
+    color: var(--uxt-color-navy);
+}
+
+.uxt-cro .uxt-cro-way-gain-finish {
+    background: #fedfba;
+    color: var(--uxt-color-navy);
+}
+
+.uxt-cro .uxt-cro-grow-sum {
     display: flex;
-    grid-column: 1 / -1;
-    height: 16px;
-    border-radius: 4px;
-    background: #f2f3f8;
-    overflow: hidden;
-}
-
-.uxt-cro .uxt-cro-way-ours .uxt-cro-track {
-    background: #ffffff;
-}
-
-.uxt-cro .uxt-cro-fill {
-    height: 100%;
-    border-right: 2px solid #ffffff;
-}
-
-/* Widths share one scale: 16.8K visits fill the track */
-.uxt-cro .uxt-cro-fill-visits {
-    width: 73.8%;
+    flex-direction: column;
+    gap: 32px;
+    padding: 36px 40px 32px;
+    border-radius: 8px;
     background: var(--uxt-color-navy);
 }
 
-.uxt-cro .uxt-cro-fill-paid {
-    width: 26.2%;
-    border-right: 0;
-    background: #c62828;
+.uxt-cro .uxt-cro-cols {
+    flex: 1;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+    min-height: 320px;
+    font-family: var(--uxt-font-manrope);
 }
 
-.uxt-cro .uxt-cro-fill-users {
-    width: 16.7%;
-    background: var(--uxt-color-navy);
+.uxt-cro .uxt-cro-col {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    text-align: center;
 }
 
-.uxt-cro .uxt-cro-fill-gain {
-    width: 6%;
-    background: #1678a1;
+.uxt-cro .uxt-cro-col b {
+    margin-bottom: 8px;
+    font-family: var(--uxt-font-aeonik);
+    font-weight: 500;
+    font-size: 30px;
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+    color: #ffffff;
 }
 
-.uxt-cro .uxt-cro-way-end {
-    margin-top: auto !important;
-    padding-top: 24px !important;
-    border-top: 1px solid #c1ccde;
-    font-weight: 600 !important;
-    color: var(--uxt-color-navy) !important;
+.uxt-cro .uxt-cro-col span {
+    margin-top: 12px;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 1.4;
+    color: #ffffff;
+}
+
+/* Slices of one scale: 41 parts are 4.1K, and the labels take 78px */
+.uxt-cro .uxt-cro-col i {
+    flex: none;
+    border-bottom: 2px solid var(--uxt-color-navy);
+}
+
+.uxt-cro .uxt-cro-col i:first-of-type {
+    border-radius: 6px 6px 0 0;
+}
+
+.uxt-cro .uxt-cro-col-base {
+    height: calc((100% - 78px) * 28 / 41);
+    background: #5c6d85;
+}
+
+.uxt-cro .uxt-cro-col-start {
+    height: calc((100% - 78px) * 3 / 41);
+    background: #a9fbff;
+}
+
+.uxt-cro .uxt-cro-col-finish {
+    height: calc((100% - 78px) * 10 / 41);
+    background: #fedfba;
 }
 
 .uxt-cro .uxt-cro-source {
@@ -2724,6 +2756,10 @@
         margin-bottom: 44px;
     }
 
+    .uxt-cro .uxt-cro-grow {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
     .uxt-cro .uxt-cro-results-grid {
         gap: 24px;
         grid-template-columns: 1fr;
@@ -2799,7 +2835,6 @@
     }
 
     .uxt-cro .uxt-cro-flow,
-    .uxt-cro .uxt-cro-ways-grid,
     .uxt-cro .uxt-cro-leak-grid {
         grid-template-columns: 1fr;
     }
@@ -2848,18 +2883,33 @@
         padding: 20px 16px;
     }
 
-    .uxt-cro .uxt-cro-ways-grid {
-        gap: 20px;
-    }
-
     .uxt-cro .uxt-cro-way,
     .uxt-cro .uxt-cro-proof {
         padding: 28px 20px;
     }
 
-    .uxt-cro .uxt-cro-meter b {
+    .uxt-cro .uxt-cro-way-move b {
         font-size: 22px;
     }
+
+    .uxt-cro .uxt-cro-grow-sum {
+        padding: 28px 20px 24px;
+    }
+
+    .uxt-cro .uxt-cro-cols {
+        gap: 12px;
+        min-height: 300px;
+    }
+
+    .uxt-cro .uxt-cro-col b {
+        font-size: 24px;
+    }
+
+    .uxt-cro .uxt-cro-col span {
+        min-height: 40px;
+        font-size: 14px;
+    }
+
 
     .uxt-cro .uxt-cro-result-top,
     .uxt-cro .uxt-cro-result-band {
