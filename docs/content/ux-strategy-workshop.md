@@ -112,9 +112,9 @@ Each layout comes from what the section says.
 
 | | 1. Problem | 2. Journey | 3. Priorities |
 |---|---|---|---|
-| Question | What are we solving, and how will we know it worked? | Who is it for, and where do they get stuck? | What do we design first, and what can wait? |
-| How we lead it | We share what we found and help your team agree on one problem and one number to track. | We show how people use your product today, and where they stop. | We compare each idea by how much it helps and how much work it takes. |
-| You leave with | One problem and one metric | The moments that matter most | An order everyone can defend |
+| Question | What are we solving, and how will we know it worked? | Who is it for, and where do they get stuck? | Which user problem do we fix first, and what can wait? |
+| How we lead it | We share what we found and help your team agree on one problem and one number to track. | We show how people use your product today, and where they stop. | We compare each idea by how much easier it makes things for your users, and how much work it takes. |
+| You leave with | One problem and one metric | The moments that matter most | A clear order, based on what users need |
 
 ### Section 5. What we need from you
 
@@ -140,7 +140,7 @@ Each layout comes from what the section says.
 
 | Tile | Title | Text | Drawing |
 |---|---|---|---|
-| Large | A prioritized roadmap | What to design first, what comes next, and what can wait, each with the reason beside it. | Now, Next, Later columns: Fewer steps to start / Clearer navigation / More features |
+| Large | A prioritized roadmap | Which user problems to fix first, which come next, and which can wait, each with the reason beside it. | Now, Next, Later columns: Fewer steps to start / Clearer navigation / More features |
 | 1 | A clear problem statement | One sentence your whole team can repeat. | The sentence from section 2 |
 | 2 | Success metrics | The number you want to move, and where it stands today. | One dial: people who finish |
 | 3 | Mapped user journeys | Each step your users take, with the biggest opportunities marked. | A path of six steps, one marked |
@@ -210,7 +210,7 @@ Quotes are word for word from the live site. The clients speak about working wit
 
 **About the workshop**
 
-1. **What happens in a UX strategy workshop?** We review your product, users, and data first. Then we bring your key stakeholders together to agree on the problem, the users, and the priorities. You leave with a clear roadmap of what to design first.
+1. **What happens in a UX strategy workshop?** We review your product, users, and data first. Then we bring your key stakeholders together to agree on the problem, the users, and the priorities. You leave with a clear roadmap of which user problems to fix first.
 2. **How long does it take?** It depends on how many people and decisions are involved, so there's no fixed length. We suggest a format after the first call, and you'll know it before you commit.
 3. **How much does it cost?** It's scoped to your team and project, and quoted after a discovery call. You'll know the price before any work starts.
 4. **Is it remote or in person?** Either works. If your team is spread out, we run it online. If you'd rather be in one room, we'll plan that with you on the discovery call.

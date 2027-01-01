@@ -2,6 +2,10 @@
 
 Newest first. One entry per change that reaches GitHub. Name the Figma node when there is one.
 
+## 2.6.4 · 1 Jan 2027
+
+UX Strategy Workshop: the Priorities card, the roadmap tile and the first FAQ answer now talk about which user problems to fix first, not what to design first.
+
 ## 2.6.3 · 30 Dec 2026
 
 UX Strategy Workshop, Why UXTeam: centered title, four cards in a row, then the three numbers below.
